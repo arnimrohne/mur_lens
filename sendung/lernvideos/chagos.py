@@ -39,6 +39,95 @@ UI_EN: dict[str, str] = {
     'Unabhängigkeit ohne Chagos': 'Independence without Chagos', 'Vertreibung der Chagossen': 'Chagossians removed',
     'Kolonie Mauritius': 'Colony of Mauritius', 'Britisches Territorium': 'British territory',
     'IGH 2019': 'ICJ 2019', 'Die Vertreter waren nicht befugt': 'The representatives had no authority',
+    '+40': '+40',
+    '+40 Jahre Verlängerung möglich': '+40-year extension possible',
+    '1 dagegen': '1 against',
+    '13 dafür': '13 in favour',
+    '1966': '1966',
+    '22. MAI 2025': '22 MAY 2025',
+    '99 Jahre': '99 years',
+    '> Rs 25 Mio.?': '> Rs 25m?',
+    'APRIL 2026': 'APRIL 2026',
+    'Alle Quellen, Hintergründe und neue Meldungen': 'All sources, background and latest news',
+    'Analyse eines Londoner Instituts für internationale Politik': 'Analysis by a London international affairs think tank',
+    'Angabe der Regierung, April 2026': 'Government figure, April 2026',
+    'Anspruch Malediven': 'Maldives claim',
+    'Anspruch Mauritius': 'Mauritius claim',
+    'BEHAUPTUNG': 'CLAIM',
+    'BERATUNG DURCH AUSLÄNDISCHE ANWÄLTE SEIT NOV. 2024': 'ADVICE FROM FOREIGN LAWYERS SINCE NOV 2024',
+    'Bei der Umsiedlung zusammenarbeiten, auch von Chagossen': 'Cooperate in resettlement, including of Chagossians',
+    'CHAGOSSEN 1965 (SCHÄTZUNG HRW)': 'CHAGOSSIANS IN 1965 (HRW ESTIMATE)',
+    'CHATHAM HOUSE · JANUAR 2026': 'CHATHAM HOUSE · JANUARY 2026',
+    'Chagossen': 'Chagossians',
+    'DEZEMBER 2026': 'DECEMBER 2026',
+    'DOSSIER: CHAGOS-ARCHIPEL · STAND 28.11.2026': 'EXPLAINER: CHAGOS ARCHIPELAGO · AS OF 28 NOV 2026',
+    'Die Beteiligten': 'The main players',
+    'Entkolonialisierung 1968 nicht rechtmäßig abgeschlossen': 'Decolonisation not lawfully completed in 1968',
+    'FEBRUAR 2026': 'FEBRUARY 2026',
+    'Fahrplan': 'Roadmap',
+    'Fahrplan zur Ratifizierung bis Dezember': 'A roadmap to ratification by December',
+    'GUTACHTEN 2019': 'ADVISORY OPINION 2019',
+    'Ganzes Archipel an Mauritius': 'Entire archipelago to Mauritius',
+    'Grenze durch das umstrittene Gebiet gezogen': 'Boundary drawn through the disputed area',
+    'Internationaler Gerichtshof': 'International Court of Justice',
+    'Kurz gesagt': 'In short',
+    'Legt London bis Dezember einen vor?': 'Will London present one by December?',
+    'London legt das Ratifizierungsgesetz auf Eis': 'London shelves the ratification bill',
+    'Malediven erkennen die Souveränität von Mauritius nicht mehr an': 'Maldives no longer recognise Mauritian sovereignty',
+    'Mauritius setzt die diplomatischen Beziehungen aus': 'Mauritius suspends diplomatic relations',
+    'Offen bleibt': 'Still open',
+    'Opposition (MSM)': 'Opposition (MSM)',
+    'Oppositionsführer (MSM)': 'Leader of the Opposition (MSM)',
+    'PACHT DIEGO GARCIA': 'DIEGO GARCIA LEASE',
+    'Premierminister, 17. November 2026': 'Prime Minister, 17 November 2026',
+    'Präsident Trump lehnt den Vertrag laut Berichten ab: Ist die Basis sicher genug?': 'According to reports, President Trump opposes the treaty: is the base secure enough?',
+    'Ratifizierung durch London verstößt nicht gegen Völkerrecht': 'British ratification does not breach international law',
+    'Rechtliche Schritte': 'Legal action',
+    'Regierung Mauritius': 'Government of Mauritius',
+    'Rückgabe': 'Return',
+    'SEEGERICHTSHOF 2023': 'LAW OF THE SEA TRIBUNAL 2023',
+    'SOUVERÄNITÄT': 'SOVEREIGNTY',
+    'Schematische Darstellung': 'Schematic illustration',
+    'Sonst rechtliche Schritte im neuen Jahr': 'Otherwise legal action in the new year',
+    'Streit in Mauritius': 'Dispute in Mauritius',
+    'UK · USA': 'UK · USA',
+    'UMSETZUNG': 'IMPLEMENTATION',
+    'UN-Generalversammlung 2019': 'UN General Assembly 2019',
+    'UN: nicht zerstückeln': 'UN: do not dismember',
+    'USA': 'USA',
+    'Vertrag unterzeichnet': 'Treaty signed',
+    'Verwaltung der Inseln abziehen': 'Withdraw administration of the islands',
+    'Was Mauritius verlangt': 'What Mauritius wants',
+    'Welche Rechte auf Rückkehr?': 'What rights of return?',
+    'Welche folgen sonst?': 'What follows otherwise?',
+    'Wie geht der Streit weiter?': 'How will the dispute develop?',
+    'ZUM DOSSIER': 'TO THE EXPLAINER',
+    'andere Angaben: bis zu 2.000': 'other estimates: up to 2,000',
+    'erkennen Mauritius nicht mehr an': 'no longer recognise Mauritius',
+    'fordert Erklärungen': 'demands explanations',
+    'für Sir Geoffrey Cox?': 'for Sir Geoffrey Cox?',
+    'gespalten: Unterstützung und Ablehnung': 'divided: support and opposition',
+    'hat unterzeichnet, wartet auf die USA': 'has signed, waits for the USA',
+    'laut Défi Media, 27.11.2026': 'according to Défi Media, 27 Nov 2026',
+    'unabhängig': 'independent',
+    'verpachtet': 'leased',
+    'will die Ratifizierung': 'wants ratification',
+    'zweifeln am Vertrag': 'doubt the treaty',
+    'Über die Souveränität entschied das Gericht nicht': 'The court did not rule on sovereignty',
+    'Überschneidende Ansprüche': 'Overlapping claims',
+    '≈ Rs 25 Mio.': '≈ Rs 25m',
+    'Staatsgebiet': 'Territory',
+    'Meeresflächen': 'Maritime areas',
+    'Rückkehr der Chagossen': 'Return of the Chagossians',
+    'Unterschrieben': 'Signed',
+    'Nicht in Kraft': 'Not in force',
+    'Frist im Dezember': 'Deadline in December',
+    'IGH-Gutachten 2019': 'ICJ advisory opinion 2019',
+    'IGH, House of Lords': 'ICJ, House of Lords',
+    'IGH, Dossier': 'ICJ, explainer',
+    'Natural Earth, Dossier': 'Natural Earth, explainer',
+    'Dossier': 'Explainer',
+    'NICHT BELEGT': 'UNPROVEN',
 }
 UI_FR: dict[str, str] = {
     'VERTRAG': 'TRAITÉ', 'Mauritius · Vereinigtes Königreich': 'Maurice · Royaume-Uni',
@@ -728,7 +817,10 @@ def szene_anspruch(t: float, s: Szene) -> Image.Image:
          phase(t, 1.6, 0.5))
     spalte(bild, RECHTS, 200, L('Was Mauritius verlangt'), es.titel_schrift(52), es.WEISS, phase(t, 0.3, 0.5))
     for i, (_, name) in enumerate(zeilen):
-        text(bild, (RECHTS + 170, 450 + i * 170), L(name), es.titel_schrift(38), es.WEISS, 'lm', ps[i])
+        g = 38
+        while g > 28 and ImageDraw.Draw(bild).textlength(L(name), font=es.titel_schrift(g)) > 460:
+            g -= 2
+        text(bild, (RECHTS + 170, 450 + i * 170), L(name), es.titel_schrift(g), es.WEISS, 'lm', ps[i])
     return bild
 
 
@@ -1039,7 +1131,7 @@ def szene_kosten(t: float, s: Szene) -> Image.Image:
     text(bild, (B / 2, 300), L('BERATUNG DURCH AUSLÄNDISCHE ANWÄLTE SEIT NOV. 2024'), es.mono(28, True), es.HELLBLAU,
          'ma', phase(t, t1, 0.5))
     betrag = zahl_de(408028 * glatt(z), 0)
-    text(bild, (B / 2, 380), f'£ {betrag}' if lv.SPRACHE == 'en' else f'{betrag} £', es.titel_schrift(150),
+    text(bild, (B / 2, 380), f'£{betrag}' if lv.SPRACHE == 'en' else f'{betrag} £', es.titel_schrift(150),
          anker='ma', deckkraft=phase(t, t1, 0.4))
     text(bild, (B / 2, 590), L('≈ Rs 25 Mio.'), es.titel_schrift(80), (150, 230, 205), 'ma', phase(t, t1 + 2.0, 0.5))
     text(bild, (B / 2, 740), L('Angabe der Regierung, April 2026'), es.text_schrift(38), es.HELLBLAU, 'ma',
@@ -1253,7 +1345,59 @@ SZENEN = [
               'Bis bald!', '', szene_ende),
 ]
 
-TEXT_EN: dict[int, str] = {}
+TEXT_EN: dict[int, str] = {
+    1: 'In May 2025, Mauritius and the United Kingdom signed a treaty: the Chagos Archipelago is to go to Mauritius. '
+       'But to this day, the treaty has not come into force.',
+    2: 'Who owns the Chagos Archipelago, and why is it so disputed? As of the end of November 2026.',
+    3: 'The archipelago lies in the middle of the Indian Ocean, about 2,150 kilometres north-east of Mauritius. Its '
+       'best-known island is Diego Garcia: it is home to a military base used jointly by the United Kingdom and the '
+       'United States.',
+    4: 'In September 1965, before independence, representatives of the colony of Mauritius agreed in London to the '
+       'separation of the archipelago. In November, Britain made it the British Indian Ocean Territory.',
+    5: 'In 2019, the International Court of Justice found that the representatives had no authority to do so under '
+       'the constitution of the time.',
+    6: 'As early as December 1965, the UN General Assembly called on London not to dismember the territory of '
+       'Mauritius.',
+    7: 'In 1966, the United Kingdom and the United States agreed on the use of Diego Garcia. In March 1968, Mauritius '
+       'became independent, but without the Chagos Archipelago.',
+    8: "To make way for the base, the archipelago's entire population was expelled by 1973. Human Rights Watch "
+       'estimates that between 1,500 and 1,750 Chagossians lived there in 1965; other estimates put the figure at up '
+       'to 2,000. Most were taken to Mauritius and the Seychelles and were barred from returning.',
+    9: 'Mauritius sees the separation as a breach of the right to decolonisation and has demanded the return of the '
+       'islands for decades. At stake are territory, maritime areas and, for the displaced Chagossians, the right to '
+       'return.',
+    10: 'In 2019, in an advisory opinion, the International Court of Justice found that the decolonisation of '
+        'Mauritius had not been lawfully completed in 1968. The judges voted 13 to 1.',
+    11: 'According to experts, however, the court did not rule on sovereignty itself.',
+    12: 'The UN General Assembly then demanded that the United Kingdom withdraw its administration. London was also '
+        'to cooperate in resettling Mauritian nationals, including Chagossians.',
+    13: 'In 2023, the International Tribunal for the Law of the Sea divided the maritime areas where the claims of '
+        'Mauritius and the Maldives overlapped.',
+    14: 'On 22 May 2025, Mauritius and the United Kingdom signed the treaty. Mauritius is to gain sovereignty over the '
+        'entire archipelago. The United Kingdom will lease Diego Garcia for an initial 99 years, with a possible '
+        'extension of 40 years.',
+    15: 'In January 2026, the London think tank Chatham House argued that British ratification would not breach '
+        'international law.',
+    16: 'But implementation has stalled. According to reports, US President Trump opposes the treaty and doubts that '
+        'it adequately protects the base. In April 2026, London shelved its ratification bill.',
+    17: 'In February 2026, the President of the Maldives announced that his country would no longer recognise '
+        'Mauritian sovereignty over the archipelago. Mauritius then suspended diplomatic relations.',
+    18: 'The treaty is also disputed in Mauritius itself. According to the government, advice from foreign lawyers '
+        'since November 2024 cost around 408,000 pounds, about 25 million rupees.',
+    19: 'Opposition leader Pravind Jugnauth is questioning the role of British lawyer Sir Geoffrey Cox and speaks of '
+        'more than 25 million rupees. According to the report, he has not backed up this figure.',
+    20: 'Prime Minister Navin Ramgoolam wants London to present a roadmap for ratification by December 2026. '
+        'Otherwise, Mauritius intends to take legal action in the new year.',
+    21: 'Here are the main players. The government wants ratification, while the opposition is demanding '
+        'explanations. London has signed but will not move forward without the United States. The United States has '
+        'doubts about the treaty, and the Maldives no longer recognises Mauritian sovereignty. And the Chagossians '
+        'are divided: one group supports the treaty, while groups based in Britain oppose it.',
+    22: 'Still open: will London present a roadmap by December? What legal steps will follow if not? How will the '
+        'dispute with the Maldives develop? And what rights of return will the Chagossians have?',
+    23: "In short: a treaty has been signed but is not in force, and Mauritius's deadline runs out in December.",
+    24: 'More background, all sources and the latest news on the Chagos Archipelago are at gazet.morisyen.de. And our '
+        'daily news from Mauritius is right here on our channel. See you soon!',
+}
 TEXT_FR: dict[int, str] = {}
 TEXTE = {'en': TEXT_EN, 'fr': TEXT_FR}
 
