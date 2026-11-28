@@ -764,7 +764,7 @@ def szene_igh(t: float, s: Szene) -> Image.Image:
     saeulen(c, 420, 520, phase(t, 0.2, 0.6))
     t2 = s.satz_start(1)
     for i in range(14):
-        p = phase(t, t2 + 0.3 + i * 0.12, 0.3)
+        p = phase(t, t2 - 0.1 + i * 0.05, 0.3)
         x = 820 + (i % 7) * 140
         y = 430 + (i // 7) * 190
         figur(c, x, y, WASSER if i < 13 else ROT, p)
@@ -774,7 +774,7 @@ def szene_igh(t: float, s: Szene) -> Image.Image:
     text(bild, (420, 735), L('GUTACHTEN 2019'), es.mono(28, True), es.HELLBLAU, 'ma', phase(t, 0.6, 0.5))
     spalte(bild, 760, 190, L('Entkolonialisierung 1968 nicht rechtmäßig abgeschlossen'), es.titel_schrift(48),
            es.WEISS, phase(t, 1.2, 0.6), breite=1050)
-    v = phase(t, t2 + 2.0, 0.5)
+    v = phase(t, t2 + 1.0, 0.5)
     text(bild, (820 - 28, 740), L('13 dafür'), es.titel_schrift(56), (150, 230, 205), 'la', v)
     text(bild, (1660 + 28, 740), L('1 dagegen'), es.titel_schrift(56), ROT_HELL, 'ra', v)
     return bild
