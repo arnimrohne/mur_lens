@@ -632,13 +632,13 @@ def szene_vertreibung(t: float, s: Szene) -> Image.Image:
     z = phase(t, t1, 0.6)
     if z > 0:
         c.set_source_rgba(1, 1, 1, 0.08 * z)
-        runde_box(c, 700, 770, 420, 220, 18)
+        runde_box(c, 620, 770, 540, 230, 18)
         c.fill()
     bild = zu_pil(fl)
     karte_1965_texte(bild, punkt, t, starts)
-    text(bild, (730, 790), L('CHAGOSSEN 1965 (SCHÄTZUNG HRW)'), es.mono(22, True), es.HELLBLAU, 'la', z)
-    text(bild, (730, 830), f'{zahl_de(1500, 0)}–{zahl_de(1750, 0)}', es.titel_schrift(76), anker='la', deckkraft=z)
-    text(bild, (730, 935), L('andere Angaben: bis zu 2.000'), es.text_schrift(32), es.HELLBLAU, 'la',
+    text(bild, (650, 792), L('CHAGOSSEN 1965 (SCHÄTZUNG HRW)'), es.mono(22, True), es.HELLBLAU, 'la', z)
+    text(bild, (650, 832), f'{zahl_de(1500, 0)}–{zahl_de(1750, 0)}', es.titel_schrift(76), anker='la', deckkraft=z)
+    text(bild, (650, 940), L('andere Angaben: bis zu 2.000'), es.text_schrift(32), es.HELLBLAU, 'la',
          phase(t, t1 + 1.5, 0.5))
     return bild
 
@@ -724,11 +724,11 @@ def szene_anspruch(t: float, s: Szene) -> Image.Image:
     bild = zu_pil(fl)
     for name in ('Mauritius', 'Chagos-Archipel', 'Madagaskar', 'Seychellen', 'Malediven'):
         ort_name(bild, punkt, name, 1, groesse=30)
-    text(bild, ((cx + mx) / 2 + 90, (cy + my) / 2 + 20), L('Rückgabe'), es.titel_schrift(40), (150, 230, 205), 'la',
+    text(bild, ((cx + mx) / 2 + 150, (cy + my) / 2 + 10), L('Rückgabe'), es.titel_schrift(40), (150, 230, 205), 'la',
          phase(t, 1.6, 0.5))
     spalte(bild, RECHTS, 200, L('Was Mauritius verlangt'), es.titel_schrift(52), es.WEISS, phase(t, 0.3, 0.5))
     for i, (_, name) in enumerate(zeilen):
-        text(bild, (RECHTS + 180, 450 + i * 170), L(name), es.titel_schrift(42), es.WEISS, 'lm', ps[i])
+        text(bild, (RECHTS + 170, 450 + i * 170), L(name), es.titel_schrift(38), es.WEISS, 'lm', ps[i])
     return bild
 
 
@@ -987,7 +987,7 @@ def szene_vertrag2025(t: float, s: Szene) -> Image.Image:
     text(bild, (RECHTS, 600), L('PACHT DIEGO GARCIA'), es.mono(28, True), es.HELLBLAU, 'la', phase(t, t2 + 0.4, 0.5))
     text(bild, (RECHTS + 20, 708), L('99 Jahre'), es.titel_schrift(40), es.NAVY, 'lm', phase(t, t2 + 1.6, 0.4))
     text(bild, (RECHTS + 575, 708), L('+40'), es.titel_schrift(36), (255, 210, 110), 'mm', b40)
-    text(bild, (RECHTS + 480, 760), L('Verlängerung möglich'), es.text_schrift(30), es.HELLBLAU, 'la', b40)
+    text(bild, (RECHTS, 760), L('+40 Jahre Verlängerung möglich'), es.text_schrift(32), es.HELLBLAU, 'la', b40)
     return bild
 
 
