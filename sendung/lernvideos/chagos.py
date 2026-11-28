@@ -1442,7 +1442,7 @@ TEXT_EN: dict[int, str] = {
        'But to this day, the treaty has not come into force.',
     2: 'Who owns the Chagos Archipelago, and why is it so disputed? As of the end of November 2026.',
     3: 'The archipelago lies in the middle of the Indian Ocean, about 2,150 kilometres north-east of Mauritius. Its '
-       'best-known island is Diego Garcia: it is home to a military base used jointly by the United Kingdom and the '
+       'best-known island is Diego Garcia, home to a military base used jointly by the United Kingdom and the '
        'United States.',
     4: 'In September 1965, before independence, representatives of the colony of Mauritius agreed in London to the '
        'separation of the archipelago. In November, Britain made it the British Indian Ocean Territory.',
@@ -1493,7 +1493,7 @@ TEXT_EN: dict[int, str] = {
 TEXT_FR: dict[int, str] = {
     1: "En mai 2025, Maurice et le Royaume-Uni ont signé un traité : l'archipel des Chagos doit revenir à Maurice. Mais à ce jour, ce traité n'est toujours pas entré en vigueur.",
     2: "À qui appartient l'archipel des Chagos, et pourquoi est-ce si contesté ? Situation à la fin novembre 2026.",
-    3: "L'archipel se trouve au milieu de l'océan Indien, à environ 2 150 kilomètres au nord-est de Maurice. Son île la plus connue est Diego Garcia : elle abrite une base militaire utilisée conjointement par le Royaume-Uni et les États-Unis.",
+    3: "L'archipel se trouve au milieu de l'océan Indien, à environ 2 150 kilomètres au nord-est de Maurice. Son île la plus connue est Diego Garcia, qui abrite une base militaire utilisée conjointement par le Royaume-Uni et les États-Unis.",
     4: "En septembre 1965, avant l'indépendance, des représentants de la colonie de Maurice ont accepté à Londres la séparation de l'archipel. En novembre, le Royaume-Uni en a fait le Territoire britannique de l'océan Indien.",
     5: "En 2019, la Cour internationale de justice a estimé que ces représentants n'étaient pas habilités à le faire selon la Constitution de l'époque.",
     6: "Dès décembre 1965, l'Assemblée générale de l'ONU a demandé à Londres de ne pas démembrer le territoire de Maurice.",
