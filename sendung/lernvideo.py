@@ -368,7 +368,10 @@ def karten(t: float, s: Szene, eintraege: list[tuple[str, str]], titel: str, fra
         x = x0 + i * (b + abstand) + b / 2
         if fragen:
             text(bild, (x, 360), '?', es.titel_schrift(120), (255, 120, 128), 'ma', p)
-        text(bild, (x, 520 if fragen else 360), L(kopf), es.titel_schrift(44), anker='ma', deckkraft=p)
+        groesse = 44  # zu lange Überschriften verkleinern, damit sie in die Karte passen
+        while groesse > 28 and ImageDraw.Draw(bild).textlength(L(kopf), font=es.titel_schrift(groesse)) > b - 40:
+            groesse -= 2
+        text(bild, (x, 520 if fragen else 360), L(kopf), es.titel_schrift(groesse), anker='ma', deckkraft=p)
         z = ImageDraw.Draw(bild)
         for k, zl in enumerate(es.umbrechen(z, L(zeile), es.text_schrift(34), b - 60)):
             text(bild, (x, (590 if fragen else 450) + k * 46), zl, es.text_schrift(34), es.HELLBLAU, 'ma', p)
