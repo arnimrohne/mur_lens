@@ -437,6 +437,750 @@ def szene_befugnis(t: float, s: Szene) -> Image.Image:
     return bild
 
 
+# ----------------------------------------------------------------- Hilfen für die Textspalte
+
+def spalte(bild: Image.Image, x: float, y: float, inhalt: str, f, farbe, a: float, breite: int = 660,
+           zeile: int | None = None) -> float:
+    """Umbrochener Text, gibt die y-Position unter dem Absatz zurück."""
+    z = ImageDraw.Draw(bild)
+    hoehe = zeile or round(f.size * 1.25)
+    zeilen = es.umbrechen(z, inhalt, f, breite)
+    for k, zl in enumerate(zeilen):
+        text(bild, (x, y + k * hoehe), zl, f, farbe, 'la', a)
+    return y + len(zeilen) * hoehe
+
+
+def haken(c: cairo.Context, x: float, y: float, r: float, p: float, farbe=WASSER) -> None:
+    if p <= 0:
+        return
+    c.set_source_rgba(*farbe, 0.18 * p)
+    c.arc(x, y, r, 0, 2 * math.pi)
+    c.fill()
+    c.set_source_rgba(*farbe, p)
+    c.set_line_width(r * 0.14)
+    c.arc(x, y, r, -math.pi / 2, -math.pi / 2 + 2 * math.pi * min(1.0, p * 1.4))
+    c.stroke()
+    q = phase(p, 0.5, 0.5)
+    if q > 0:
+        pts = [(x - r * 0.45, y + r * 0.02), (x - r * 0.12, y + r * 0.35), (x + r * 0.5, y - r * 0.35)]
+        c.set_line_cap(cairo.LINE_CAP_ROUND)
+        c.set_line_join(cairo.LINE_JOIN_ROUND)
+        c.move_to(*pts[0])
+        if q < 0.4:
+            k = q / 0.4
+            c.line_to(pts[0][0] + (pts[1][0] - pts[0][0]) * k, pts[0][1] + (pts[1][1] - pts[0][1]) * k)
+        else:
+            k = (q - 0.4) / 0.6
+            c.line_to(*pts[1])
+            c.line_to(pts[1][0] + (pts[2][0] - pts[1][0]) * k, pts[1][1] + (pts[2][1] - pts[1][1]) * k)
+        c.stroke()
+
+
+def kreuz(c: cairo.Context, x: float, y: float, r: float, a: float) -> None:
+    if a <= 0:
+        return
+    c.set_source_rgba(*ROT, a)
+    c.set_line_width(r * 0.28)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for sx in (-1, 1):
+        c.move_to(x - r, y - r * sx)
+        c.line_to(x + r, y + r * sx)
+    c.stroke()
+
+
+def pause_zeichen(c: cairo.Context, x: float, y: float, r: float, a: float) -> None:
+    if a <= 0:
+        return
+    c.set_source_rgba(1, 0.78, 0.25, 0.2 * a)
+    c.arc(x, y, r, 0, 2 * math.pi)
+    c.fill()
+    c.set_source_rgba(1, 0.78, 0.25, a)
+    c.set_line_width(r * 0.1)
+    c.arc(x, y, r, 0, 2 * math.pi)
+    c.stroke()
+    for dx in (-0.28, 0.12):
+        runde_box(c, x + dx * r, y - r * 0.42, r * 0.17, r * 0.84, r * 0.05)
+        c.fill()
+
+
+def dokument(c: cairo.Context, x: float, y: float, b: float, h: float, a: float) -> None:
+    c.set_source_rgba(*PAPIER, a)
+    runde_box(c, x, y, b, h, 14)
+    c.fill()
+    for i in range(int((h - 120) / 34)):
+        c.set_source_rgba(*GRAU, 0.45 * a)
+        runde_box(c, x + b * 0.12, y + 70 + i * 34, b * (0.76 if i % 3 != 2 else 0.55), 10, 5)
+        c.fill()
+    unterschrift(c, x + b * 0.12, y + h - 50, b * 0.32, a)
+    unterschrift(c, x + b * 0.56, y + h - 50, b * 0.32, a)
+
+
+def kalender(c: cairo.Context, x: float, y: float, b: float, a: float, rot_tag: int | None = None,
+             ring: float = 0.0) -> list[tuple[float, float]]:
+    """Kalenderblatt (5 Wochen × 7 Tage), gibt die Mittelpunkte der Tage zurück."""
+    h = b * 0.95
+    c.set_source_rgba(*PAPIER, a)
+    runde_box(c, x, y, b, h, 16)
+    c.fill()
+    c.set_source_rgba(*ROT, a)
+    runde_box(c, x, y, b, b * 0.2, 16)
+    c.fill()
+    c.rectangle(x, y + b * 0.1, b, b * 0.1)
+    c.fill()
+    zelle = b / 7
+    tage = []
+    for i in range(31):
+        sp, ze = (i + 1) % 7, (i + 1) // 7  # Dezember 2026 beginnt an einem Dienstag
+        cx, cy = x + zelle * (sp + 0.5), y + b * 0.28 + zelle * 0.7 * (ze + 0.5) * 1.05
+        tage.append((cx, cy))
+        c.set_source_rgba(*GRAU, 0.6 * a)
+        c.arc(cx, cy, zelle * 0.16, 0, 2 * math.pi)
+        c.fill()
+    if rot_tag is not None and ring > 0:
+        cx, cy = tage[rot_tag - 1]
+        c.set_source_rgba(*ROT, ring)
+        c.set_line_width(5)
+        c.arc(cx, cy, zelle * 0.42, -math.pi / 2, -math.pi / 2 + 2 * math.pi * ring)
+        c.stroke()
+    return tage
+
+
+# ----------------------------------------------------------------- Szenen 6–8: weiter im Zeitstrahl
+
+def karte_1965(c: cairo.Context, t: float, starts: dict[int, float]):
+    punkt = karte_grund(c, 1)
+    karte_kolonie(c, [], punkt, t, 1, 1)
+    zeitstrahl(c, None, t, starts)
+    return punkt
+
+
+def karte_1965_texte(bild: Image.Image, punkt, t: float, starts: dict[int, float]) -> None:
+    for name in ('Mauritius', 'Chagos-Archipel', 'Madagaskar', 'Seychellen', 'Malediven'):
+        ort_name(bild, punkt, name, 1, groesse=30)
+    w, s_, o, n = CHAGOS_RAHMEN
+    x0, _ = punkt(w, s_)
+    x1, y1 = punkt(o, s_)
+    text(bild, ((x0 + x1) / 2, y1 + 16), L('Britisches Territorium'), es.mono(24, True), es.WEISS, 'ma', 1)
+    zeitstrahl(None, bild, t, starts)
+
+
+def szene_un1965(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    starts = {0: -1, 1: -1, 2: 0.3}
+    punkt = karte_1965(c, t, starts)
+    # „Nicht zerstückeln“: Klammer um Mauritius und Chagos
+    p = phase(t, 1.2, 0.8)
+    mx, my = punkt(57.55, -20.2)
+    cx, cy = punkt(72.0, -6.3)
+    gestrichelt(c, (mx, my), (cx, cy), p, WASSER, 0.7)
+    bild = zu_pil(fl)
+    karte_1965_texte(bild, punkt, t, starts)
+    text(bild, ((mx + cx) / 2 + 30, (my + cy) / 2 + 10), L('UN: nicht zerstückeln'), es.mono(24, True),
+         (150, 230, 205), 'la', p)
+    return bild
+
+
+def szene_1966(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    t2 = s.satz_start(1)
+    starts = {0: -1, 1: -1, 2: -1, 3: 0.3, 4: t2}
+    punkt = karte_1965(c, t, starts)
+    dx, dy = punkt(72.41, -7.31)
+    a = phase(t, 0.8, 0.5)
+    if a > 0:
+        c.save()
+        c.translate(dx + 46, dy - 26)
+        c.scale(0.5, 0.5)
+        pista(c, 0, 0, a)
+        c.restore()
+    u = phase(t, t2 + 0.3, 0.6)
+    ort_punkt(c, punkt, 'Mauritius', u, WASSER, (t - t2) if u > 0 else None)
+    bild = zu_pil(fl)
+    karte_1965_texte(bild, punkt, t, starts)
+    text(bild, (dx + 46, dy + 8), L('UK · USA'), es.mono(24, True), ROT_HELL, 'la', a)
+    mx, my = punkt(57.55, -20.2)
+    text(bild, (mx + 6, my + 62), L('unabhängig'), es.mono(24, True), (150, 230, 205), 'la', u)
+    return bild
+
+
+def szene_vertreibung(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    t1, t2 = s.satz_start(1), s.satz_start(2)
+    starts = {0: -1, 1: -1, 2: -1, 3: -1, 4: -1, 5: 0.3}
+    punkt = karte_1965(c, t, starts)
+    cx, cy = punkt(72.0, -6.3)
+    ziele = [punkt(57.55, -20.2), punkt(55.48, -4.68)]
+    for i in range(24):
+        w = i * 2.399
+        sx, sy = cx + 34 * math.cos(w) * (0.4 + (i % 3) * 0.3), cy + 50 * math.sin(w) * (0.4 + (i % 3) * 0.3)
+        zx, zy = ziele[0 if i % 3 else 1]
+        zx += 18 * math.cos(w * 3)
+        zy += 14 * math.sin(w * 3)
+        f = phase(t, t2 + (i % 8) * 0.12, 1.6)
+        bx = sx + (zx - sx) * f
+        by = sy + (zy - sy) * f - math.sin(f * math.pi) * 60
+        farbe = ROT if phase(t, 0.8, 0.5) > 0 else WEISS
+        c.set_source_rgba(*farbe, 0.9 * phase(t, 0.2, 0.5))
+        c.arc(bx, by, 6, 0, 2 * math.pi)
+        c.fill()
+    # Rückweg gesperrt
+    r = phase(t, t2 + 2.2, 0.8)
+    mx, my = ziele[0]
+    gestrichelt(c, (mx + 30, my - 30), (cx - 30, cy + 60), r, HELL, 0.8)
+    kreuz(c, (mx + cx) / 2 + 15, (my + cy) / 2 + 15, 22, phase(t, t2 + 3.0, 0.3))
+    # Zahlenkasten
+    z = phase(t, t1, 0.6)
+    if z > 0:
+        c.set_source_rgba(1, 1, 1, 0.08 * z)
+        runde_box(c, 700, 770, 420, 220, 18)
+        c.fill()
+    bild = zu_pil(fl)
+    karte_1965_texte(bild, punkt, t, starts)
+    text(bild, (730, 790), L('CHAGOSSEN 1965 (SCHÄTZUNG HRW)'), es.mono(22, True), es.HELLBLAU, 'la', z)
+    text(bild, (730, 830), f'{zahl_de(1500, 0)}–{zahl_de(1750, 0)}', es.titel_schrift(76), anker='la', deckkraft=z)
+    text(bild, (730, 935), L('andere Angaben: bis zu 2.000'), es.text_schrift(32), es.HELLBLAU, 'la',
+         phase(t, t1 + 1.5, 0.5))
+    return bild
+
+
+# ----------------------------------------------------------------- Szene 9: Anspruch von Mauritius
+
+def mini_symbol(c: cairo.Context, art: str, x: float, y: float, a: float) -> None:
+    c.set_source_rgba(*WEISS, a)
+    c.set_line_width(5)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.set_line_join(cairo.LINE_JOIN_ROUND)
+    if art == 'insel':
+        c.move_to(x - 45, y + 20)
+        c.curve_to(x - 25, y - 30, x + 25, y - 30, x + 45, y + 20)
+        c.close_path()
+        c.set_source_rgba(*HELL, 0.4 * a)
+        c.fill_preserve()
+        c.set_source_rgba(*WEISS, a)
+        c.stroke()
+    elif art == 'wellen':
+        for k in range(3):
+            for i in range(0, 91, 5):
+                yy = y - 20 + k * 20 + 6 * math.sin(i / 9)
+                (c.move_to if i == 0 else c.line_to)(x - 45 + i, yy)
+            c.stroke()
+    elif art == 'heim':
+        c.move_to(x - 10, y - 5)
+        c.line_to(x + 22, y - 35)
+        c.line_to(x + 54, y - 5)
+        c.rectangle(x - 2, y - 8, 48, 38)
+        c.stroke()
+        c.move_to(x - 55, y + 10)
+        c.line_to(x - 20, y + 10)
+        c.move_to(x - 32, y)
+        c.line_to(x - 20, y + 10)
+        c.line_to(x - 32, y + 20)
+        c.stroke()
+
+
+def szene_anspruch(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    punkt = karte_grund(c, 1)
+    for name in ('Madagaskar', 'Seychellen', 'Malediven'):
+        ort_punkt(c, punkt, name, 1)
+    ort_punkt(c, punkt, 'Mauritius', 1, WASSER)
+    ort_punkt(c, punkt, 'Chagos-Archipel', 1, HELL)
+    ort_punkt(c, punkt, 'Diego Garcia', 1, HELL)
+    chagos_rahmen(c, punkt, 1)
+    # Pfeil Chagos → Mauritius
+    p = phase(t, 0.8, 1.2)
+    cx, cy = punkt(71.5, -7.5)
+    mx, my = punkt(58.2, -19.4)
+    if p > 0:
+        c.set_source_rgba(*WASSER, 0.95)
+        c.set_line_width(6)
+        c.set_line_cap(cairo.LINE_CAP_ROUND)
+        n = 40
+        pts = []
+        for i in range(int(n * p) + 1):
+            u = i / n
+            pts.append((cx + (mx - cx) * u + math.sin(u * math.pi) * 90, cy + (my - cy) * u + math.sin(u * math.pi) * 40))
+        c.move_to(*pts[0])
+        for q in pts[1:]:
+            c.line_to(*q)
+        c.stroke()
+        if p >= 1:
+            ex, ey = pts[-1]
+            w = math.atan2(ey - pts[-3][1], ex - pts[-3][0])
+            c.move_to(ex, ey)
+            c.line_to(ex - 26 * math.cos(w - 0.45), ey - 26 * math.sin(w - 0.45))
+            c.move_to(ex, ey)
+            c.line_to(ex - 26 * math.cos(w + 0.45), ey - 26 * math.sin(w + 0.45))
+            c.stroke()
+    t2 = s.satz_start(1)
+    zeilen = [('insel', 'Staatsgebiet'), ('wellen', 'Meeresflächen'), ('heim', 'Rückkehr der Chagossen')]
+    ps = [phase(t, t2 + 0.6 + i * 1.3, 0.5) for i in range(3)]
+    for i, (art, _) in enumerate(zeilen):
+        if ps[i] > 0:
+            c.set_source_rgba(1, 1, 1, 0.08 * ps[i])
+            runde_box(c, RECHTS, 380 + i * 170, 660, 140, 18)
+            c.fill()
+            mini_symbol(c, art, RECHTS + 90, 450 + i * 170, ps[i])
+    bild = zu_pil(fl)
+    for name in ('Mauritius', 'Chagos-Archipel', 'Madagaskar', 'Seychellen', 'Malediven'):
+        ort_name(bild, punkt, name, 1, groesse=30)
+    text(bild, ((cx + mx) / 2 + 90, (cy + my) / 2 + 20), L('Rückgabe'), es.titel_schrift(40), (150, 230, 205), 'la',
+         phase(t, 1.6, 0.5))
+    spalte(bild, RECHTS, 200, L('Was Mauritius verlangt'), es.titel_schrift(52), es.WEISS, phase(t, 0.3, 0.5))
+    for i, (_, name) in enumerate(zeilen):
+        text(bild, (RECHTS + 180, 450 + i * 170), L(name), es.titel_schrift(42), es.WEISS, 'lm', ps[i])
+    return bild
+
+
+# ----------------------------------------------------------------- Szenen 10–12: Gerichtshof und UN
+
+def saeulen(c: cairo.Context, x: float, y: float, a: float) -> None:
+    """Gerichtsgebäude: Giebel, vier Säulen, Sockel."""
+    c.set_source_rgba(*HELL, a)
+    c.move_to(x - 150, y - 110)
+    c.line_to(x, y - 190)
+    c.line_to(x + 150, y - 110)
+    c.close_path()
+    c.fill()
+    for i in range(4):
+        c.rectangle(x - 120 + i * 72, y - 95, 28, 170)
+    c.fill()
+    c.rectangle(x - 160, y + 85, 320, 26)
+    c.fill()
+
+
+def figur(c: cairo.Context, x: float, y: float, farbe, a: float) -> None:
+    c.set_source_rgba(*farbe, a)
+    c.arc(x, y - 34, 18, 0, 2 * math.pi)
+    c.fill()
+    c.move_to(x - 28, y + 30)
+    c.curve_to(x - 28, y - 14, x + 28, y - 14, x + 28, y + 30)
+    c.close_path()
+    c.fill()
+
+
+def szene_igh(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    saeulen(c, 420, 520, phase(t, 0.2, 0.6))
+    t2 = s.satz_start(1)
+    for i in range(14):
+        p = phase(t, t2 + 0.3 + i * 0.12, 0.3)
+        x = 820 + (i % 7) * 140
+        y = 430 + (i // 7) * 190
+        figur(c, x, y, WASSER if i < 13 else ROT, p)
+    bild = zu_pil(fl)
+    text(bild, (420, 680), L('Internationaler Gerichtshof'), es.titel_schrift(40), anker='ma',
+         deckkraft=phase(t, 0.4, 0.5))
+    text(bild, (420, 735), L('GUTACHTEN 2019'), es.mono(28, True), es.HELLBLAU, 'ma', phase(t, 0.6, 0.5))
+    spalte(bild, 760, 190, L('Entkolonialisierung 1968 nicht rechtmäßig abgeschlossen'), es.titel_schrift(48),
+           es.WEISS, phase(t, 1.2, 0.6), breite=1050)
+    v = phase(t, t2 + 2.0, 0.5)
+    text(bild, (820 - 28, 740), L('13 dafür'), es.titel_schrift(56), (150, 230, 205), 'la', v)
+    text(bild, (1660 + 28, 740), L('1 dagegen'), es.titel_schrift(56), ROT_HELL, 'ra', v)
+    return bild
+
+
+def szene_souveraenitaet(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    a = phase(t, 0.2, 0.6)
+    c.save()
+    c.translate(B / 2, 560)
+    c.scale(2.6, 2.6)
+    waage(c, 0, 0, a, 0.25 * math.sin(t * 2.2) * (1 - phase(t, 2.5, 1.0)))
+    c.restore()
+    bild = zu_pil(fl)
+    text(bild, (B / 2, 210), '?', es.titel_schrift(150), ROT_HELL, 'ma', phase(t, 0.6, 0.5))
+    text(bild, (B / 2 - 200, 760), L('Mauritius'), es.titel_schrift(48), anker='ra', deckkraft=a)
+    text(bild, (B / 2 + 200, 760), L('Vereinigtes Königreich'), es.titel_schrift(48), anker='la', deckkraft=a)
+    text(bild, (B / 2, 880), L('Über die Souveränität entschied das Gericht nicht'), es.text_schrift(42),
+         es.HELLBLAU, 'ma', phase(t, 1.0, 0.6))
+    return bild
+
+
+def szene_un2019(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    ps = [phase(t, s.satz_start(i) + 0.3, 0.5) for i in range(2)]
+    for i, p in enumerate(ps):
+        if p > 0:
+            c.set_source_rgba(1, 1, 1, 0.08 * p)
+            runde_box(c, 360, 330 + i * 250 + 30 * (1 - p), 1200, 200, 20)
+            c.fill()
+            c.set_source_rgba(*WASSER, p)
+            runde_box(c, 360, 330 + i * 250 + 30 * (1 - p), 14, 200, 7)
+            c.fill()
+    mini_symbol(c, 'heim', 500, 680, ps[1])
+    if ps[0] > 0:  # Pfeil weg von den Inseln
+        c.set_source_rgba(*WEISS, ps[0])
+        c.set_line_width(6)
+        c.set_line_cap(cairo.LINE_CAP_ROUND)
+        c.move_to(450, 430)
+        c.line_to(550, 430)
+        c.move_to(525, 405)
+        c.line_to(550, 430)
+        c.line_to(525, 455)
+        c.stroke()
+    bild = zu_pil(fl)
+    ueberschrift(bild, L('UN-Generalversammlung 2019'), t, 170)
+    spalte(bild, 640, 395, L('Verwaltung der Inseln abziehen'), es.titel_schrift(52), es.WEISS, ps[0], 880)
+    spalte(bild, 640, 615, L('Bei der Umsiedlung zusammenarbeiten, auch von Chagossen'), es.titel_schrift(46),
+           es.WEISS, ps[1], 880, 58)
+    return bild
+
+
+# ----------------------------------------------------------------- Szenen 13 und 17: Malediven
+
+AUSSCHNITT_NORD = (64, -11, 82, 8)
+
+
+def zone(c: cairo.Context, x: float, y: float, r: float, farbe, a: float) -> None:
+    c.set_source_rgba(*farbe, 0.22 * a)
+    c.arc(x, y, r, 0, 2 * math.pi)
+    c.fill()
+    c.set_source_rgba(*farbe, 0.8 * a)
+    c.set_line_width(3)
+    c.arc(x, y, r, 0, 2 * math.pi)
+    c.stroke()
+
+
+def szene_seegericht(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    punkt = regionalkarte(c, AUSSCHNITT_NORD, 120, 150, 860)
+    m = 860 / 19  # Pixel je Breitengrad
+    r = 3.33 * m  # 200 Seemeilen
+    mal = punkt(73.2, -0.6)
+    cha = punkt(72.0, -6.0)
+    zone(c, *mal, r, HELL, phase(t, 0.4, 0.6))
+    zone(c, *cha, r, WASSER, phase(t, 0.9, 0.6))
+    # Schnittpunkte der beiden Kreise → Grenzlinie
+    dx, dy = cha[0] - mal[0], cha[1] - mal[1]
+    d = math.hypot(dx, dy)
+    mx, my = (mal[0] + cha[0]) / 2, (mal[1] + cha[1]) / 2
+    hh = math.sqrt(max(0.0, r * r - (d / 2) ** 2))
+    p1 = (mx - dy / d * hh, my + dx / d * hh)
+    p2 = (mx + dy / d * hh, my - dx / d * hh)
+    ueber = phase(t, 1.6, 0.6) * (1 - phase(t, s.dauer * 0.55, 0.5))
+    if ueber > 0:  # Überschneidung rot schraffiert
+        c.save()
+        c.arc(*mal, r, 0, 2 * math.pi)
+        c.clip()
+        c.arc(*cha, r, 0, 2 * math.pi)
+        c.set_source_rgba(*ROT, 0.35 * ueber)
+        c.fill()
+        c.restore()
+    g = phase(t, s.dauer * 0.5, 1.0)
+    if g > 0:
+        c.set_source_rgba(1, 0.78, 0.25, 1)
+        c.set_line_width(6)
+        c.move_to(*p1)
+        c.line_to(p1[0] + (p2[0] - p1[0]) * g, p1[1] + (p2[1] - p1[1]) * g)
+        c.stroke()
+    for lon, lat in ((73.5, 4.18), (72.41, -7.31), (72.0, -5.6)):
+        x, y = punkt(lon, lat)
+        c.set_source_rgba(*WEISS, 1)
+        c.arc(x, y, 7, 0, 2 * math.pi)
+        c.fill()
+    bild = zu_pil(fl)
+    text(bild, (mal[0] + r + 16, mal[1]), L('Anspruch Malediven'), es.mono(24, True), es.WEISS, 'lm',
+         phase(t, 0.6, 0.5))
+    text(bild, (cha[0], cha[1] + r + 18), L('Anspruch Mauritius'), es.mono(24, True), (150, 230, 205), 'ma',
+         phase(t, 1.1, 0.5))
+    x, y = punkt(73.5, 4.18)
+    text(bild, (x + 18, y), L('Malediven'), es.titel_schrift(30), es.WEISS, 'lm', 1)
+    x, y = punkt(72.41, -7.31)
+    text(bild, (x - 18, y + 6), L('Chagos-Archipel'), es.titel_schrift(30), es.WEISS, 'rm', 1)
+    text(bild, (RECHTS, 240), L('SEEGERICHTSHOF 2023'), es.mono(28, True), es.HELLBLAU, 'la', phase(t, 0.3, 0.5))
+    spalte(bild, RECHTS, 290, L('Überschneidende Ansprüche'), es.titel_schrift(52), ROT_HELL, ueber + g * 0)
+    spalte(bild, RECHTS, 430, L('Grenze durch das umstrittene Gebiet gezogen'), es.titel_schrift(52),
+           (255, 210, 110), g)
+    text(bild, (RECHTS, 940), L('Schematische Darstellung'), es.mono(22, True), es.HELLBLAU, 'la', 0.8)
+    return bild
+
+
+def szene_malediven(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    punkt = karte_grund(c, 1)
+    for name in ('Madagaskar', 'Seychellen', 'Malediven'):
+        ort_punkt(c, punkt, name, 1)
+    ort_punkt(c, punkt, 'Mauritius', 1, WASSER)
+    chagos_rahmen(c, punkt, 1, WASSER)
+    ort_punkt(c, punkt, 'Chagos-Archipel', 1, WASSER)
+    ort_punkt(c, punkt, 'Diego Garcia', 1, WASSER)
+    malx, maly = punkt(73.51, 4.18)
+    t2 = s.satz_start(1)
+    # Beziehung Malediven – Mauritius, reißt beim zweiten Satz
+    mx, my = punkt(57.55, -20.2)
+    bruch = phase(t, t2 + 0.3, 0.6)
+    gestrichelt(c, (malx - 10, maly + 10), (mx + 10, my - 10), phase(t, 0.2, 0.8), HELL, 0.6 * (1 - bruch))
+    kreuz(c, (malx + mx) / 2, (maly + my) / 2, 24, bruch)
+    # Pfeil Malediven → Chagos
+    p = phase(t, 0.8, 0.8)
+    cx, cy = punkt(72.2, -4.4)
+    if p > 0:
+        c.set_source_rgba(*ROT, 1)
+        c.set_line_width(6)
+        c.set_line_cap(cairo.LINE_CAP_ROUND)
+        ex, ey = malx + (cx - malx) * p, maly + 12 + (cy - maly - 12) * p
+        c.move_to(malx, maly + 12)
+        c.line_to(ex, ey)
+        c.stroke()
+    bild = zu_pil(fl)
+    for name in ('Mauritius', 'Chagos-Archipel', 'Madagaskar', 'Seychellen', 'Malediven'):
+        ort_name(bild, punkt, name, 1, groesse=30)
+    text(bild, (cx + 60, (maly + cy) / 2), '?', es.titel_schrift(80), ROT_HELL, 'lm', phase(t, 1.5, 0.4))
+    text(bild, (RECHTS, 220), L('FEBRUAR 2026'), es.mono(28, True), es.HELLBLAU, 'la', phase(t, 0.2, 0.5))
+    y = spalte(bild, RECHTS, 270, L('Malediven erkennen die Souveränität von Mauritius nicht mehr an'),
+               es.titel_schrift(48), es.WEISS, phase(t, 0.9, 0.5))
+    spalte(bild, RECHTS, y + 60, L('Mauritius setzt die diplomatischen Beziehungen aus'), es.titel_schrift(48),
+           ROT_HELL, phase(t, t2 + 0.4, 0.5))
+    return bild
+
+
+# ----------------------------------------------------------------- Szenen 14–16: der Vertrag von 2025
+
+def szene_vertrag2025(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    punkt = karte_grund(c, 1)
+    t1, t2 = s.satz_start(1), s.satz_start(2)
+    for name in ('Madagaskar', 'Seychellen', 'Malediven'):
+        ort_punkt(c, punkt, name, 1)
+    ort_punkt(c, punkt, 'Mauritius', 1, WASSER)
+    gruen = phase(t, t1 + 0.3, 0.8)
+    farbe = tuple(HELL[k] + (WASSER[k] - HELL[k]) * gruen for k in range(3))
+    chagos_rahmen(c, punkt, 1, farbe)
+    ort_punkt(c, punkt, 'Chagos-Archipel', 1, farbe)
+    dx, dy = punkt(72.41, -7.31)
+    v = phase(t, t2 + 0.2, 0.6)
+    if v > 0:  # Diego Garcia schraffiert: verpachtet
+        c.save()
+        c.arc(dx, dy, 26, 0, 2 * math.pi)
+        c.clip()
+        c.set_source_rgba(1, 0.78, 0.25, v)
+        c.set_line_width(4)
+        for k in range(-30, 31, 10):
+            c.move_to(dx + k - 30, dy + 30)
+            c.line_to(dx + k + 30, dy - 30)
+        c.stroke()
+        c.restore()
+    ort_punkt(c, punkt, 'Diego Garcia', 1, farbe)
+    # Pachtbalken
+    b99 = phase(t, t2 + 0.8, 1.2)
+    if b99 > 0:
+        c.set_source_rgba(1, 0.78, 0.25, 0.9)
+        runde_box(c, RECHTS, 680, 470 * b99, 56, 10)
+        c.fill()
+    b40 = phase(t, t2 + 2.4, 0.8)
+    if b40 > 0:
+        c.set_source_rgba(1, 0.78, 0.25, 0.9 * b40)
+        c.set_line_width(3)
+        c.set_dash([10, 7])
+        runde_box(c, RECHTS + 480, 680, 190 * b40, 56, 10)
+        c.stroke()
+        c.set_dash([])
+    bild = zu_pil(fl)
+    for name in ('Mauritius', 'Chagos-Archipel', 'Madagaskar', 'Seychellen', 'Malediven'):
+        ort_name(bild, punkt, name, 1, groesse=30)
+    text(bild, (dx + 34, dy + 8), L('verpachtet'), es.mono(24, True), (255, 210, 110), 'lm', v)
+    text(bild, (RECHTS, 200), L('22. MAI 2025'), es.mono(28, True), es.HELLBLAU, 'la', phase(t, 0.2, 0.5))
+    spalte(bild, RECHTS, 245, L('Vertrag unterzeichnet'), es.titel_schrift(56), es.WEISS, phase(t, 0.4, 0.5))
+    text(bild, (RECHTS, 380), L('SOUVERÄNITÄT'), es.mono(28, True), es.HELLBLAU, 'la', gruen)
+    spalte(bild, RECHTS, 425, L('Ganzes Archipel an Mauritius'), es.titel_schrift(48), (150, 230, 205), gruen)
+    text(bild, (RECHTS, 600), L('PACHT DIEGO GARCIA'), es.mono(28, True), es.HELLBLAU, 'la', phase(t, t2 + 0.4, 0.5))
+    text(bild, (RECHTS + 20, 708), L('99 Jahre'), es.titel_schrift(40), es.NAVY, 'lm', phase(t, t2 + 1.6, 0.4))
+    text(bild, (RECHTS + 575, 708), L('+40'), es.titel_schrift(36), (255, 210, 110), 'mm', b40)
+    text(bild, (RECHTS + 480, 760), L('Verlängerung möglich'), es.text_schrift(30), es.HELLBLAU, 'la', b40)
+    return bild
+
+
+def szene_chatham(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    haken(c, 520, 520, 170, phase(t, 0.6, 1.4))
+    bild = zu_pil(fl)
+    text(bild, (820, 330), L('CHATHAM HOUSE · JANUAR 2026'), es.mono(30, True), es.HELLBLAU, 'la', phase(t, 0.3, 0.5))
+    spalte(bild, 820, 390, L('Ratifizierung durch London verstößt nicht gegen Völkerrecht'), es.titel_schrift(64),
+           es.WEISS, phase(t, 0.9, 0.6), 900, 80)
+    text(bild, (820, 700), L('Analyse eines Londoner Instituts für internationale Politik'), es.text_schrift(34),
+         es.HELLBLAU, 'la', phase(t, 1.4, 0.6))
+    return bild
+
+
+def szene_stockt(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    t1, t2 = s.satz_start(1), s.satz_start(2)
+    dokument(c, 220, 230, 460, 560, phase(t, 0, 0.5))
+    # Fortschrittsbalken, der stehen bleibt
+    c.set_source_rgba(1, 1, 1, 0.12)
+    runde_box(c, 220, 850, 460, 26, 13)
+    c.fill()
+    c.set_source_rgba(1, 0.78, 0.25, 0.9)
+    runde_box(c, 220, 850, 460 * 0.6 * phase(t, 0.2, 1.2), 26, 13)
+    c.fill()
+    pause_zeichen(c, 450, 500, 120, phase(t, t2 + 0.3, 0.5))
+    pista(c, RECHTS, 330, phase(t, t1 + 0.2, 0.5))
+    bild = zu_pil(fl)
+    text(bild, (220, 900), L('UMSETZUNG'), es.mono(24, True), es.HELLBLAU, 'la', phase(t, 0.3, 0.5))
+    text(bild, (RECHTS, 220), L('USA'), es.titel_schrift(72), anker='la', deckkraft=phase(t, t1, 0.5))
+    text(bild, (RECHTS + 400, 355), '?', es.titel_schrift(96), ROT_HELL, 'lm', phase(t, t1 + 0.6, 0.4))
+    spalte(bild, RECHTS, 430, L('Präsident Trump lehnt den Vertrag laut Berichten ab: Ist die Basis sicher genug?'),
+           es.text_schrift(38), es.WEISS, phase(t, t1 + 0.4, 0.5), 640)
+    text(bild, (RECHTS, 680), L('APRIL 2026'), es.mono(28, True), es.HELLBLAU, 'la', phase(t, t2, 0.5))
+    spalte(bild, RECHTS, 725, L('London legt das Ratifizierungsgesetz auf Eis'), es.titel_schrift(48),
+           (255, 210, 110), phase(t, t2 + 0.3, 0.5), 660)
+    return bild
+
+
+# ----------------------------------------------------------------- Szenen 18–20: Streit in Mauritius
+
+def szene_kosten(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    t1 = s.satz_start(1)
+    bild = zu_pil(fl)
+    ueberschrift(bild, L('Streit in Mauritius'), t, 170)
+    z = phase(t, t1 + 0.3, 1.8)
+    text(bild, (B / 2, 300), L('BERATUNG DURCH AUSLÄNDISCHE ANWÄLTE SEIT NOV. 2024'), es.mono(28, True), es.HELLBLAU,
+         'ma', phase(t, t1, 0.5))
+    betrag = zahl_de(408028 * glatt(z), 0)
+    text(bild, (B / 2, 380), f'£ {betrag}' if lv.SPRACHE == 'en' else f'{betrag} £', es.titel_schrift(150),
+         anker='ma', deckkraft=phase(t, t1, 0.4))
+    text(bild, (B / 2, 590), L('≈ Rs 25 Mio.'), es.titel_schrift(80), (150, 230, 205), 'ma', phase(t, t1 + 2.0, 0.5))
+    text(bild, (B / 2, 740), L('Angabe der Regierung, April 2026'), es.text_schrift(38), es.HELLBLAU, 'ma',
+         phase(t, t1 + 2.4, 0.5))
+    return bild
+
+
+def szene_behauptung(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    t1 = s.satz_start(1)
+    a = phase(t, 0.3, 0.6)
+    if a > 0:  # Sprechblase
+        c.set_source_rgba(1, 1, 1, 0.1 * a)
+        runde_box(c, 260, 260, 860, 420, 40)
+        c.fill()
+        c.set_source_rgba(*HELL, 0.9 * a)
+        c.set_line_width(4)
+        runde_box(c, 260, 260, 860, 420, 40)
+        c.stroke()
+        c.move_to(400, 680)
+        c.line_to(360, 790)
+        c.line_to(500, 680)
+        c.close_path()
+        c.set_source_rgba(1, 1, 1, 0.1 * a)
+        c.fill_preserve()
+        c.set_source_rgba(*HELL, 0.9 * a)
+        c.stroke()
+    bild = zu_pil(fl)
+    text(bild, (300, 290), L('BEHAUPTUNG'), es.mono(28, True), (255, 210, 110), 'la', a)
+    text(bild, (690, 400), L('> Rs 25 Mio.?'), es.titel_schrift(110), anker='ma', deckkraft=phase(t, 0.8, 0.5))
+    text(bild, (690, 560), L('für Sir Geoffrey Cox?'), es.text_schrift(42), es.HELLBLAU, 'ma', phase(t, 1.2, 0.5))
+    text(bild, (560, 800), 'Pravind Jugnauth', es.titel_schrift(44), anker='la', deckkraft=phase(t, 0.5, 0.5))
+    text(bild, (560, 860), L('Oppositionsführer (MSM)'), es.text_schrift(36), es.HELLBLAU, 'la', phase(t, 0.7, 0.5))
+    stempel(bild, (1460, 470), L('NICHT BELEGT'), phase(t, t1 + 0.4, 0.45))
+    text(bild, (1460, 700), L('laut Défi Media, 27.11.2026'), es.text_schrift(32), es.HELLBLAU, 'ma',
+         phase(t, t1 + 0.9, 0.5))
+    return bild
+
+
+def szene_frist(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    t1 = s.satz_start(1)
+    a = phase(t, 0.2, 0.6)
+    kalender(c, 260, 260, 560, a, 31, phase(t, 1.2, 1.0))
+    p = phase(t, t1 + 0.3, 0.6)
+    bild = zu_pil(fl)
+    text(bild, (540, 285), L('DEZEMBER 2026'), es.mono(34, True), es.WEISS, 'ma', a)
+    text(bild, (960, 230), 'Navin Ramgoolam', es.titel_schrift(48), anker='la', deckkraft=phase(t, 0.4, 0.5))
+    text(bild, (960, 295), L('Premierminister, 17. November 2026'), es.text_schrift(34), es.HELLBLAU, 'la',
+         phase(t, 0.6, 0.5))
+    spalte(bild, 960, 390, L('Fahrplan zur Ratifizierung bis Dezember'), es.titel_schrift(56), es.WEISS,
+           phase(t, 1.0, 0.5), 820, 70)
+    text(bild, (960, 640), '§', es.titel_schrift(110), ROT_HELL, 'la', p)
+    spalte(bild, 1060, 650, L('Sonst rechtliche Schritte im neuen Jahr'), es.titel_schrift(48), ROT_HELL, p, 720, 60)
+    return bild
+
+
+# ----------------------------------------------------------------- Szenen 21–24
+
+AKTEURE = [  # (Titel, Zeile, Satz, in dem die Karte erscheint)
+    ('Regierung Mauritius', 'will die Ratifizierung', 1),
+    ('Opposition (MSM)', 'fordert Erklärungen', 1),
+    ('Vereinigtes Königreich', 'hat unterzeichnet, wartet auf die USA', 2),
+    ('USA', 'zweifeln am Vertrag', 3),
+    ('Malediven', 'erkennen Mauritius nicht mehr an', 3),
+    ('Chagossen', 'gespalten: Unterstützung und Ablehnung', 4),
+]
+
+
+def szene_akteure(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    b, h, ab = 520, 300, 40
+    x0 = (B - 3 * b - 2 * ab) / 2
+    ps = []
+    for i, (_, _, satz) in enumerate(AKTEURE):
+        p = phase(t, s.satz_start(satz) + (0.5 if i in (1, 4) else 0) - 0.1, 0.5)
+        ps.append(p)
+        if p <= 0:
+            continue
+        x, y = x0 + (i % 3) * (b + ab), 280 + (i // 3) * (h + ab) + 30 * (1 - p)
+        c.set_source_rgba(1, 1, 1, 0.1 * p)
+        runde_box(c, x, y, b, h, 20)
+        c.fill()
+        c.set_source_rgba(*WASSER, p)
+        runde_box(c, x, y, b, 12, 6)
+        c.fill()
+    bild = zu_pil(fl)
+    ueberschrift(bild, L('Die Beteiligten'), t, 160)
+    for i, (kopf, zeile, _) in enumerate(AKTEURE):
+        x, y = x0 + (i % 3) * (b + ab) + b / 2, 280 + (i // 3) * (h + ab) + 30 * (1 - ps[i])
+        text(bild, (x, y + 70), L(kopf), es.titel_schrift(42), anker='ma', deckkraft=ps[i])
+        z = ImageDraw.Draw(bild)
+        for k, zl in enumerate(es.umbrechen(z, L(zeile), es.text_schrift(34), b - 60)):
+            text(bild, (x, y + 150 + k * 46), zl, es.text_schrift(34), es.HELLBLAU, 'ma', ps[i])
+    return bild
+
+
+FRAGEN = [('Fahrplan', 'Legt London bis Dezember einen vor?'), ('Rechtliche Schritte', 'Welche folgen sonst?'),
+          ('Malediven', 'Wie geht der Streit weiter?'), ('Chagossen', 'Welche Rechte auf Rückkehr?')]
+
+
+def szene_offen(t: float, s: Szene) -> Image.Image:
+    return lv.karten(t, s, FRAGEN, L('Offen bleibt'), fragen=True)
+
+
+def szene_fazit(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    xs = [480, B / 2, 1440]
+    a = [phase(t, 0.3 + i * 0.7, 0.5) for i in range(3)]
+    if a[0] > 0:
+        dokument(c, xs[0] - 110, 300, 220, 300, a[0])
+    pause_zeichen(c, xs[1], 450, 120, a[1])
+    if a[2] > 0:
+        kalender(c, xs[2] - 140, 320, 280, a[2], 31, 1)
+    bild = zu_pil(fl)
+    ueberschrift(bild, L('Kurz gesagt'), t)
+    for x, name, p in zip(xs, ('Unterschrieben', 'Nicht in Kraft', 'Frist im Dezember'), a):
+        text(bild, (x, 720), L(name), es.titel_schrift(46), anker='ma', deckkraft=p)
+    return bild
+
+
+def szene_ende(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    bild = zu_pil(fl)
+    logo = es.logo_weiss(150)
+    a = phase(t, 0, 0.6)
+    if a > 0:
+        bild.paste(logo, (260, 300), logo)
+    text(bild, (440, 330), 'gazet.morisyen.de', es.titel_schrift(96), deckkraft=a)
+    text(bild, (444, 460), L('DOSSIER: CHAGOS-ARCHIPEL · STAND 28.11.2026'), es.mono(30, True), es.HELLBLAU, 'la',
+         phase(t, 0.5, 0.5))
+    text(bild, (444, 520), L('Alle Quellen, Hintergründe und neue Meldungen'), es.text_schrift(38), es.WEISS, 'la',
+         phase(t, 0.8, 0.5))
+    q = phase(t, 1.0, 0.5)
+    if q > 0:
+        qr = qr_bild(300, DOSSIER_URL)
+        bild.paste(Image.blend(Image.new('RGB', qr.size, es.NAVY), qr, q), (1380, 280))
+        text(bild, (1530, 600), L('ZUM DOSSIER'), es.mono(26, True), es.HELLBLAU, 'ma', q)
+    return bild
+
+
 # ----------------------------------------------------------------- Szenen und Texte
 
 SZENEN = [
@@ -453,6 +1197,60 @@ SZENEN = [
              'Indischen Ozean.', 'IGH, House of Lords', szene_1965),
     Szene(5, 'Der Internationale Gerichtshof stellte 2019 fest: Die Vertreter waren dazu nach der damaligen '
              'Verfassung nicht befugt.', 'IGH-Gutachten 2019', szene_befugnis),
+    Szene(6, 'Schon im Dezember 1965 forderte die UN-Generalversammlung London auf, das Gebiet von Mauritius nicht '
+             'zu zerstückeln.', 'House of Lords', szene_un1965),
+    Szene(7, '1966 vereinbarten Großbritannien und die USA die Nutzung von Diego Garcia. Im März 1968 wurde '
+             'Mauritius unabhängig, aber ohne das Chagos-Archipel.', 'ASIL, House of Lords', szene_1966),
+    Szene(8, 'Für den Stützpunkt wurde bis 1973 die gesamte Bevölkerung des Archipels vertrieben. Nach Schätzung '
+             'von Human Rights Watch lebten 1965 zwischen 1.500 und 1.750 Chagossen, andere Angaben nennen bis zu '
+             '2.000. Die meisten kamen nach Mauritius und auf die Seychellen, eine Rückkehr wurde ihnen verwehrt.',
+          'ASIL, Human Rights Watch', szene_vertreibung),
+    Szene(9, 'Mauritius sieht in der Abtrennung einen Verstoß gegen das Recht auf Entkolonialisierung und verlangt '
+             'seit Jahrzehnten die Rückgabe. Es geht um Staatsgebiet, um Meeresflächen und für die vertriebenen '
+             'Chagossen um die Rückkehr.', 'Dossier', szene_anspruch),
+    Szene(10, '2019 stellte der Internationale Gerichtshof in einem Gutachten fest: Die Entkolonialisierung von '
+              'Mauritius war 1968 nicht rechtmäßig abgeschlossen. Die Richter stimmten mit 13 zu 1.',
+          'IGH-Gutachten 2019', szene_igh),
+    Szene(11, 'Über die Souveränität selbst entschied das Gericht nach Darstellung von Fachleuten aber nicht.',
+          'IGH, Dossier', szene_souveraenitaet),
+    Szene(12, 'Die UN-Generalversammlung forderte Großbritannien daraufhin auf, seine Verwaltung abzuziehen. '
+              'Außerdem sollte London bei der Umsiedlung mauritischer Staatsangehöriger zusammenarbeiten, darunter '
+              'Chagossen.', 'UN', szene_un2019),
+    Szene(13, '2023 teilte der Internationale Seegerichtshof die Meeresgebiete auf, in denen sich die Ansprüche von '
+              'Mauritius und den Malediven überschnitten.', 'Maldives Independent', szene_seegericht),
+    Szene(14, 'Am 22. Mai 2025 unterzeichneten Mauritius und Großbritannien den Vertrag. Mauritius soll die '
+              'Souveränität über das gesamte Archipel erhalten. Großbritannien pachtet Diego Garcia zunächst für 99 '
+              'Jahre, mit möglicher Verlängerung um 40 Jahre.', 'House of Lords', szene_vertrag2025),
+    Szene(15, 'Im Januar 2026 argumentierte das Londoner Institut Chatham House, eine britische Ratifizierung würde '
+              'nicht gegen Völkerrecht verstoßen.', 'Chatham House', szene_chatham),
+    Szene(16, 'Doch die Umsetzung stockt. Nach Berichten lehnt US-Präsident Trump den Vertrag ab und bezweifelt, dass '
+              'er die Basis ausreichend schützt. Im April 2026 legte London sein Ratifizierungsgesetz auf Eis.',
+          'AsiaNews, MauritiusNews', szene_stockt),
+    Szene(17, 'Im Februar 2026 kündigte der Präsident der Malediven an, die Souveränität von Mauritius über das '
+              'Archipel nicht mehr anzuerkennen. Mauritius setzte daraufhin die diplomatischen Beziehungen aus.',
+          'ORF', szene_malediven),
+    Szene(18, 'Auch in Mauritius ist der Vertrag umstritten. Laut Regierung kostete die Beratung durch ausländische '
+              'Anwälte seit November 2024 rund 408.000 Pfund, etwa 25 Millionen Rupien.', "allAfrica / L'Express",
+          szene_kosten),
+    Szene(19, 'Oppositionsführer Pravind Jugnauth fragt nach der Rolle des britischen Juristen Sir Geoffrey Cox und '
+              'spricht von mehr als 25 Millionen Rupien. Belegt hat er diese Zahl laut Bericht nicht.', 'Défi Media',
+          szene_behauptung),
+    Szene(20, 'Premierminister Navin Ramgoolam verlangt von London bis Dezember 2026 einen Fahrplan zur '
+              'Ratifizierung. Sonst will Mauritius im neuen Jahr rechtlich vorgehen.', 'MauritiusNews',
+          szene_frist),
+    Szene(21, 'Die Beteiligten im Überblick. Die Regierung will die Ratifizierung, die Opposition fordert '
+              'Erklärungen. London hat unterzeichnet, zieht aber ohne die USA nicht weiter. Die USA zweifeln am '
+              'Vertrag, die Malediven erkennen die Souveränität von Mauritius nicht mehr an. Und die Chagossen sind '
+              'gespalten: Eine Gruppe unterstützt den Vertrag, in Großbritannien ansässige Gruppen lehnen ihn ab.',
+          'Dossier', szene_akteure),
+    Szene(22, 'Offen bleibt: Legt London bis Dezember einen Fahrplan vor? Welche rechtlichen Schritte folgen sonst? '
+              'Wie geht der Streit mit den Malediven weiter? Und welche Rechte erhalten die Chagossen auf Rückkehr?',
+          '', szene_offen),
+    Szene(23, 'Kurz gesagt: Ein Vertrag ist unterschrieben, aber nicht in Kraft, und im Dezember läuft die Frist von '
+              'Mauritius ab.', '', szene_fazit),
+    Szene(24, 'Mehr Hintergründe, alle Quellen und die neuesten Meldungen zum Chagos-Archipel finden Sie auf '
+              'gazet.morisyen.de. Und unsere täglichen Nachrichten aus Mauritius gibt es hier auf unserem Kanal. '
+              'Bis bald!', '', szene_ende),
 ]
 
 TEXT_EN: dict[int, str] = {}
@@ -464,4 +1262,6 @@ QUELLEN = [
      'https://www.worldcourts.com/icj/eng/decisions/2019.02.25_Mauritius.htm'),
     ('House of Lords Library – UK–Mauritius treaty',
      'https://lordslibrary.parliament.uk/uk-mauritius-treaty-on-the-chagos-archipelago/'),
+    ('Human Rights Watch – "That\'s When the Nightmare Started" (2023)',
+     'https://www.hrw.org/report/2023/02/15/thats-when-nightmare-started/uk-and-us-forced-displacement-chagossians-and'),
 ]
