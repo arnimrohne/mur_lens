@@ -51,7 +51,11 @@ export function FeiertageAbschnitt({ dossier, sprache, texte }: FeiertageAbschni
                 <span className="gz-feiertag-gruppe">{texte.feiertagGruppen[f.gruppe]}</span>
                 {f.kalender && <span>{f.kalender[sprache]}</span>}
               </p>
-              <p>{f.text[sprache]}</p>
+              {f.hintergrund ? (
+                f.hintergrund[sprache].split(/\n\s*\n/).map((absatz) => <p key={absatz.slice(0, 40)}>{absatz.trim()}</p>)
+              ) : (
+                <p>{f.text[sprache]}</p>
+              )}
               {f.wer && (
                 <p className="gz-feiertag-wer">
                   <strong>{texte.feiertagWer}:</strong> {f.wer[sprache]}

@@ -345,7 +345,10 @@ export function parseFeiertage(wert: unknown): DossierFeiertag[] {
     const gruppe = FEIERTAG_GRUPPEN.find((g) => g === roh.gruppe);
     if (!name || !t || !gruppe) return undefined;
     gesehen.add(roh.id);
-    return { id: roh.id, name, gruppe, kalender: mehrsprachig(roh.kalender), wer: mehrsprachig(roh.wer), text: t, quelle: sichereUrl(roh.quelle) };
+    return {
+      id: roh.id, name, gruppe, kalender: mehrsprachig(roh.kalender), wer: mehrsprachig(roh.wer), text: t,
+      hintergrund: mehrsprachig(roh.hintergrund), quelle: sichereUrl(roh.quelle),
+    };
   });
 }
 
