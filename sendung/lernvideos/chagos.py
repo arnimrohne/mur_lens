@@ -1555,16 +1555,17 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     c.line_to(dx, dy)
     c.stroke()
     c.set_dash([])
-    w, s_, o, n = CHAGOS_RAHMEN
-    x0, y0 = punkt(w, n)
-    x1, y1 = punkt(o, s_)
+    # Rahmen mittig um Diego Garcia (im Video umfasst er das ganze Archipel; hier ist er Markierung wie bei Mauritius)
+    c.set_source_rgb(*NAVY)
+    runde_box(c, dx - 48, dy - 48, 96, 96, 16)
+    c.fill()
     c.set_source_rgba(1, 1, 1, 0.9)
     c.set_line_width(4)
     c.set_dash([14, 10])
-    runde_box(c, x0, y0, x1 - x0, y1 - y0, 16)
+    runde_box(c, dx - 48, dy - 48, 96, 96, 16)
     c.stroke()
     c.set_dash([])
-    for r, a in ((52, 0.18), (34, 0.3)):
+    for r, a in ((40, 0.2), (28, 0.32)):
         c.set_source_rgba(*ROT, a)
         c.arc(dx, dy, r, 0, 2 * math.pi)
         c.fill()
