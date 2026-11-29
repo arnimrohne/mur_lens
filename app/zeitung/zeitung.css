@@ -487,3 +487,5 @@ html:has(.gazet) { background: #fdfaf5; }
   .gz-termine li { grid-template-columns: 1fr; }
   .gz-termin-zusatz, .gz-termin-vorlaeufig { grid-column: 1; }
 }
+.gz-feiertag-vortag { background: var(--bg); border-left-style: dashed; }
+.gz-feiertag-vortag .gz-feiertag-name { font-size: 1.02rem; }
