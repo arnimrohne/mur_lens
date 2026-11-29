@@ -1526,3 +1526,69 @@ QUELLEN = [
     ('Human Rights Watch – "That\'s When the Nightmare Started" (2023)',
      'https://www.hrw.org/report/2023/02/15/thats-when-nightmare-started/uk-and-us-forced-displacement-chagossians-and'),
 ]
+
+
+# ----------------------------------------------------------------- Vorschaubild und YouTube
+
+VORSCHAU_FOTO = None  # statt Foto: Karte (Natural Earth, gemeinfrei), siehe vorschau_grafik()
+
+
+def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
+    """Karte für das Vorschaubild: Mauritius, Chagos-Archipel mit Rahmen, Diego Garcia rot, Linie dazwischen.
+    Der Ausschnitt ist so gewählt, dass Mauritius und Diego Garcia rechts vom Verlauf zur Bildmitte liegen."""
+    m = 19.2  # Pixel je Breitengrad
+    nord = 5.5
+    k = math.cos(math.radians(nord - hoehe / m / 2))
+    west = 57.55 - 360 / (k * m)
+    ausschnitt = (west, nord - hoehe / m, west + breite / (k * m), nord)
+    fl = cairo.ImageSurface(cairo.FORMAT_ARGB32, breite, hoehe)
+    c = cairo.Context(fl)
+    c.set_source_rgb(*NAVY)
+    c.paint()
+    punkt = regionalkarte(c, ausschnitt, 0, 0, hoehe, 1.6)
+    mx, my = punkt(57.55, -20.2)
+    dx, dy = punkt(72.41, -7.31)
+    c.set_source_rgba(*HELL, 0.9)
+    c.set_line_width(5)
+    c.set_dash([18, 12])
+    c.move_to(mx, my)
+    c.line_to(dx, dy)
+    c.stroke()
+    c.set_dash([])
+    w, s_, o, n = CHAGOS_RAHMEN
+    x0, y0 = punkt(w, n)
+    x1, y1 = punkt(o, s_)
+    c.set_source_rgba(1, 1, 1, 0.9)
+    c.set_line_width(4)
+    c.set_dash([14, 10])
+    runde_box(c, x0, y0, x1 - x0, y1 - y0, 16)
+    c.stroke()
+    c.set_dash([])
+    for r, a in ((52, 0.18), (34, 0.3)):
+        c.set_source_rgba(*ROT, a)
+        c.arc(dx, dy, r, 0, 2 * math.pi)
+        c.fill()
+    c.set_source_rgb(*ROT)
+    c.arc(dx, dy, 16, 0, 2 * math.pi)
+    c.fill()
+    c.set_source_rgba(*WASSER, 0.3)
+    c.arc(mx, my, 30, 0, 2 * math.pi)
+    c.fill()
+    c.set_source_rgb(*WASSER)
+    c.arc(mx, my, 16, 0, 2 * math.pi)
+    c.fill()
+    fl.flush()
+    return Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
+
+
+VORSCHAU = {
+    'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Wem gehört', 'das Chagos-', 'Archipel?'],
+           'zahl': '99 Jahre', 'zahl_text': 'Pacht für Diego Garcia', 'stand': 'STAND: NOV. 2026',
+           'foto': 'Karte: Natural Earth'},
+    'en': {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['Who owns', 'the Chagos', 'Archipelago?'],
+           'zahl': '99 years', 'zahl_text': 'Diego Garcia lease', 'stand': 'AS OF NOV 2026',
+           'foto': 'Map: Natural Earth'},
+    'fr': {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['À qui appartient', "l'archipel", 'des Chagos ?'],
+           'zahl': '99 ans', 'zahl_text': 'bail de Diego Garcia', 'stand': 'SITUATION : NOV. 2026',
+           'foto': 'Carte : Natural Earth'},
+}

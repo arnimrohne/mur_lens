@@ -21,15 +21,21 @@ W, H = 1280, 720
 def vorschau(video, sprache: str, ziel: Path) -> None:
     t = video.VORSCHAU[sprache]
     bild = es.verlauf(es.NAVY, es.NAVY_TIEF).resize((W, H))
-    # rechts: Foto des Stausees mit trockenem Ufer, nach links weich in Navy
-    foto = Image.open(video.VORSCHAU_FOTO).convert('RGB')
+    # rechts: Foto (VORSCHAU_FOTO) oder eine gezeichnete Grafik (vorschau_grafik()), nach links weich in Navy
+    if getattr(video, 'VORSCHAU_FOTO', None):
+        foto = Image.open(video.VORSCHAU_FOTO).convert('RGB')
+    else:
+        foto = None
     fh = H
-    fw = round(foto.width * fh / foto.height)
-    foto = foto.resize((fw, fh), Image.LANCZOS)
     breite = 720
-    x0 = (fw - breite) // 2 + 80
-    ausschnitt = foto.crop((x0, 0, x0 + breite, fh))
-    ausschnitt = Image.blend(Image.new('RGB', ausschnitt.size, es.NAVY_TIEF), ausschnitt, 0.82)  # etwas abdunkeln
+    if foto is None:  # gezeichnete Grafik, schon passend 720 × 720
+        ausschnitt = video.vorschau_grafik(breite, fh)
+    else:
+        fw = round(foto.width * fh / foto.height)
+        foto = foto.resize((fw, fh), Image.LANCZOS)
+        x0 = (fw - breite) // 2 + 80
+        ausschnitt = foto.crop((x0, 0, x0 + breite, fh))
+        ausschnitt = Image.blend(Image.new('RGB', ausschnitt.size, es.NAVY_TIEF), ausschnitt, 0.82)  # etwas abdunkeln
     maske = Image.new('L', (breite, fh), 255)
     mz = ImageDraw.Draw(maske)
     for x in range(420):
