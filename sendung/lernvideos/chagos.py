@@ -1571,12 +1571,34 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     c.set_source_rgb(*ROT)
     c.arc(dx, dy, 16, 0, 2 * math.pi)
     c.fill()
-    c.set_source_rgba(*WASSER, 0.3)
-    c.arc(mx, my, 30, 0, 2 * math.pi)
+    # Mauritius als vergrößerter Umriss (in echter Größe nur ~20 px), mit gestricheltem Rahmen wie beim Archipel
+    ring = es._INSELN['mauritius']['umriss']
+    xs, ys = [q[0] for q in ring], [q[1] for q in ring]
+    kx = math.cos(math.radians(-20.2))
+    groesse = 64 / (max(ys) - min(ys))  # Inselhöhe in Pixeln
+    mlon, mlat = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
+    pts = es._chaikin([(mx + (x - mlon) * kx * groesse, my - (y - mlat) * groesse) for x, y in ring], 3)
+    bx0, bx1 = min(q[0] for q in pts) - 16, max(q[0] for q in pts) + 16
+    by0, by1 = min(q[1] for q in pts) - 16, max(q[1] for q in pts) + 16
+    c.set_source_rgb(*NAVY)  # Rahmen innen frei: keine Linie, kein Réunion-Rand unter der Insel
+    runde_box(c, bx0, by0, bx1 - bx0, by1 - by0, 16)
     c.fill()
+    c.new_path()
+    c.move_to(*pts[0])
+    for q in pts[1:]:
+        c.line_to(*q)
+    c.close_path()
     c.set_source_rgb(*WASSER)
-    c.arc(mx, my, 16, 0, 2 * math.pi)
-    c.fill()
+    c.fill_preserve()
+    c.set_source_rgba(1, 1, 1, 0.9)
+    c.set_line_width(2)
+    c.stroke()
+    c.set_source_rgba(1, 1, 1, 0.9)
+    c.set_line_width(4)
+    c.set_dash([14, 10])
+    runde_box(c, bx0, by0, bx1 - bx0, by1 - by0, 16)
+    c.stroke()
+    c.set_dash([])
     fl.flush()
     return Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
 
