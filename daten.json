@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-11-28T22:00:00+04:00",
- "laeufe": 11,
+ "stand": "2026-11-29T06:20:00+04:00",
+ "laeufe": 12,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -327,12 +327,57 @@
   },
   {
    "id": "chagos",
-   "aktualisiert": "2026-11-27T12:00:00+04:00",
+   "aktualisiert": "2026-11-29T12:00:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
    "status": "aktiv",
-   "titel": "Chagos: Fragen zur Rolle von Sir Geoffrey Cox",
+   "titel": "Chagos: Jugnauth wirft Cox Haltung gegen Souveränität vor",
    "updates": [
+    {
+     "zeit": "2026-11-29T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Chagos: Jugnauth wirft Cox Haltung gegen Souveränität vor",
+     "text": "Pravind Jugnauth wirft Sir Geoffrey Cox vor, gegen die Souveränität Mauritius’ zu sein.\n\nDie Angaben stammen aus der Berichterstattung von Le Mauricien.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chagos : Jugnauth reproche à Cox de s’opposer à la souveraineté de Maurice",
+       "text": "Pravind Jugnauth reproche à Sir Geoffrey Cox de s’opposer à la souveraineté de Maurice.\n\nLes informations proviennent de la couverture du Mauricien."
+      },
+      "en": {
+       "titel": "Chagos: Jugnauth accuses Cox of opposing Mauritian sovereignty",
+       "text": "Pravind Jugnauth accuses Sir Geoffrey Cox of opposing Mauritius’s sovereignty.\n\nThe information comes from Le Mauricien coverage."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Chagos-Streit wirft Pravind Jugnauth Sir Geoffrey Cox vor, gegen die Souveränität Mauritius’ zu sein. Zuvor hatte die Redaktion bereits über die Rolle von Cox berichtet.",
+       "stichpunkte": [
+        "Jugnauth wirft Cox Haltung gegen Souveränität vor",
+        "Vorwurf im Chagos-Streit"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans le dossier Chagos, Pravind Jugnauth reproche à Sir Geoffrey Cox de s’opposer à la souveraineté de Maurice. Auparavant, la rédaction avait déjà évoqué le rôle de Cox.",
+       "stichpunkte": [
+        "Jugnauth reproche à Cox son opposition",
+        "Accusation dans le dossier Chagos"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the Chagos dispute, Pravind Jugnauth accuses Sir Geoffrey Cox of opposing Mauritius’s sovereignty. Earlier, the newsroom had already reported on Cox’s role.",
+       "stichpunkte": [
+        "Jugnauth accuses Cox of opposing sovereignty",
+        "Allegation in the Chagos dispute"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-27T12:00:00+04:00",
      "nurDatum": true,
@@ -936,12 +981,57 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-11-26T12:00:00+04:00",
+   "aktualisiert": "2026-11-29T12:00:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Banken geben Leitzinserhöhung weiter",
+   "titel": "Notenbank: kein schnelles Mittel gegen Inflation",
    "updates": [
+    {
+     "zeit": "2026-11-29T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Notenbank: kein schnelles Mittel gegen Inflation",
+     "text": "Priscilla Muthoora Thakoor von der Bank of Mauritius sagt, es gebe kein sofortiges Mittel gegen die Inflation. Die Aussage fiel bei einer Konferenz von ICAEW und MCB.\n\nDie Angaben stammen aus der Berichterstattung von Le Mauricien.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Inflation : pas de remède immédiat, selon la Banque de Maurice",
+       "text": "Priscilla Muthoora Thakoor de la Banque de Maurice affirme qu’il n’existe pas de remède immédiat contre l’inflation.\n\nLes informations proviennent de la couverture du Mauricien."
+      },
+      "en": {
+       "titel": "Inflation: no immediate remedy, central bank says",
+       "text": "Priscilla Muthoora Thakoor of the Bank of Mauritius says there is no immediate remedy for inflation.\n\nThe information comes from Le Mauricien coverage."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Bank of Mauritius sieht kein schnelles Mittel gegen die Inflation. Das sagte Priscilla Muthoora Thakoor auf einer Konferenz von ICAEW und MCB. Zuvor hatte die Redaktion bereits über Zinsen und Inflation berichtet.",
+       "stichpunkte": [
+        "Bank of Mauritius: kein schnelles Mittel",
+        "Aussage auf ICAEW/MCB-Konferenz"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice estime qu’il n’existe pas de remède immédiat contre l’inflation. Priscilla Muthoora Thakoor l’a affirmé lors d’une conférence de l’ICAEW et de la MCB. Auparavant, la rédaction avait déjà couvert les taux d’intérêt et l’inflation.",
+       "stichpunkte": [
+        "Banque de Maurice : pas de remède immédiat",
+        "Propos lors d’une conférence ICAEW/MCB"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Bank of Mauritius says there is no immediate remedy for inflation. Priscilla Muthoora Thakoor made the remark at an ICAEW and MCB conference. Earlier, the newsroom had already covered interest rates and inflation.",
+       "stichpunkte": [
+        "Bank of Mauritius: no immediate remedy",
+        "Remark at ICAEW/MCB conference"
+       ]
+      }
+     }
+    },
     {
      "i18n": {
       "en": {
@@ -1942,12 +2032,60 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Lohnkompensation 2027: Regierung dämpft Erwartungen",
+   "titel": "Lohnkompensation 2027: geschätzte Inflation von 4,7 Prozent sorgt für Streit",
    "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-11-28T12:00:00+04:00",
+   "aktualisiert": "2026-11-29T12:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-11-29T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Lohnkompensation 2027: geschätzte Inflation von 4,7 Prozent sorgt für Streit",
+     "text": "Die geschätzte Inflation von 4,7 Prozent sorgt bei den Tripartite-Konsultationen zur Lohnkompensation 2027 für Spannungen.\n\nDie Angaben stammen aus der Berichterstattung von Le Mauricien.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Compensation salariale 2027 : une inflation estimée à 4,7 % divise les tripartites",
+       "text": "Une inflation estimée à 4,7 % provoque des tensions lors des consultations tripartites sur la compensation salariale 2027.\n\nLes informations proviennent de la couverture du Mauricien."
+      },
+      "en": {
+       "titel": "2027 wage compensation: estimated 4.7% inflation sparks dispute",
+       "text": "Estimated inflation of 4.7% is causing tension in the tripartite consultations on the 2027 wage compensation.\n\nThe information comes from Le Mauricien coverage."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei den Tripartite-Konsultationen zur Lohnkompensation 2027 sorgt eine geschätzte Inflation von 4,7 Prozent für Streit. Zuvor hatten die Gewerkschaften bis zu 1.700 Rupien gefordert.",
+       "stichpunkte": [
+        "Geschätzte Inflation von 4,7 %",
+        "Streit bei den Tripartite-Konsultationen",
+        "Gewerkschaften forderten bis Rs 1.700"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Lors des consultations tripartites sur la compensation salariale 2027, une inflation estimée à 4,7 pour cent provoque des tensions. Auparavant, les syndicats avaient réclamé jusqu’à 1 700 roupies.",
+       "stichpunkte": [
+        "Inflation estimée à 4,7 %",
+        "Tensions lors des tripartites",
+        "Syndicats : jusqu’à Rs 1 700"
+       ]
+      },
+      "en": {
+       "sprechtext": "At the tripartite consultations on the 2027 wage compensation, an estimated inflation of 4.7 per cent is causing tension. Earlier, the unions had asked for up to Rs 1,700.",
+       "stichpunkte": [
+        "Estimated inflation of 4.7%",
+        "Tension at tripartite talks",
+        "Unions had asked for up to Rs 1,700"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-28T12:00:00+04:00",
      "nurDatum": true,
@@ -2760,9 +2898,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-11-28T22:00:00+04:00",
-  "de": "Die Wasserreserven der Insel sind am 26. November nur noch zu 44 Prozent gefüllt. Die öffentlichen Schulden liegen bei 700,6 Milliarden Rupien. Für die öffentlichen Hochschulen gilt zum Jahresende ein einheitlicher Sonderurlaub.",
-  "fr": "Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %. La dette publique atteint 700,6 milliards de roupies. Les établissements publics d’enseignement supérieur auront un congé spécial harmonisé en fin d’année.",
-  "en": "On 26 November the island’s reservoirs were only 44% full. Public debt stands at Rs 700.6 billion. Public higher-education institutions will have a harmonised special leave at the end of the year."
+  "zeit": "2026-11-29T06:20:00+04:00",
+  "de": "Auf Mauritius sind die Wasserreserven am 26. November nur noch zu 44 Prozent gefüllt. Bei der Lohnkompensation 2027 sorgt eine geschätzte Inflation von 4,7 Prozent für Streit.",
+  "fr": "Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %. Pour la compensation salariale 2027, une inflation estimée à 4,7 % provoque des tensions.",
+  "en": "On 26 November the island’s reservoirs were only 44% full. For the 2027 wage compensation, an estimated inflation of 4.7% is causing tension."
  }
 }
