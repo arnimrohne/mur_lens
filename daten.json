@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-11-29T06:20:00+04:00",
- "laeufe": 12,
+ "stand": "2026-11-29T09:45:00+04:00",
+ "laeufe": 13,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -2713,6 +2713,62 @@
      }
     }
    ]
+  },
+  {
+   "id": "welt-aids-tag",
+   "rubrik": "soziales",
+   "titel": "Welt-Aids-Tag 2026: nationale Mobilisierung und Testkampagne",
+   "status": "aktiv",
+   "erstellt": "2026-11-29T12:00:00+04:00",
+   "aktualisiert": "2026-11-29T12:00:00+04:00",
+   "warTop": false,
+   "updates": [
+    {
+     "zeit": "2026-11-29T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Welt-Aids-Tag 2026: nationale Mobilisierung und Testkampagne",
+     "text": "Zum Welt-Aids-Tag 2026 ist auf Mauritius eine nationale Mobilisierung vorgesehen. Ab dem 1. Dezember startet zudem eine Testkampagne.\n\nDie Angaben stammen aus der Berichterstattung von ionnews.",
+     "quellen": [
+      {
+       "name": "ionnews",
+       "url": "https://ionnews.mu/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Journée mondiale de lutte contre le sida 2026 : mobilisation et dépistage",
+       "text": "Une mobilisation nationale est prévue à Maurice pour la Journée mondiale de lutte contre le sida 2026. Une campagne de dépistage démarre dès le 1er décembre.\n\nLes informations proviennent de la couverture d’ionnews."
+      },
+      "en": {
+       "titel": "World AIDS Day 2026: national mobilisation and testing drive",
+       "text": "A national mobilisation is planned in Mauritius for World AIDS Day 2026. A testing campaign starts on 1 December.\n\nThe information comes from ionnews coverage."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius ist für den Welt-Aids-Tag 2026 eine nationale Mobilisierung vorgesehen. Ab dem 1. Dezember beginnt eine Testkampagne. Weitere Einzelheiten nennt die Meldung nicht.",
+       "stichpunkte": [
+        "Welt-Aids-Tag 2026: nationale Mobilisierung",
+        "Testkampagne ab dem 1. Dezember"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une mobilisation nationale est prévue à Maurice pour la Journée mondiale de lutte contre le sida 2026. Une campagne de dépistage démarre dès le 1er décembre. Cette information ne donne pas davantage de détails.",
+       "stichpunkte": [
+        "Journée mondiale contre le sida 2026",
+        "Dépistage dès le 1er décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "A national mobilisation is planned in Mauritius for World AIDS Day 2026. A testing campaign starts on 1 December. No further details are given in this report.",
+       "stichpunkte": [
+        "World AIDS Day 2026: national mobilisation",
+        "Testing drive from 1 December"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -2898,9 +2954,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-11-29T06:20:00+04:00",
-  "de": "Auf Mauritius sind die Wasserreserven am 26. November nur noch zu 44 Prozent gefüllt. Bei der Lohnkompensation 2027 sorgt eine geschätzte Inflation von 4,7 Prozent für Streit.",
-  "fr": "Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %. Pour la compensation salariale 2027, une inflation estimée à 4,7 % provoque des tensions.",
-  "en": "On 26 November the island’s reservoirs were only 44% full. For the 2027 wage compensation, an estimated inflation of 4.7% is causing tension."
+  "zeit": "2026-11-29T09:45:00+04:00",
+  "de": "Auf Mauritius sind die Wasserreserven am 26. November nur noch zu 44 Prozent gefüllt. Zum Welt-Aids-Tag 2026 ist eine nationale Mobilisierung mit Testkampagne vorgesehen.",
+  "fr": "Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %. Pour la Journée mondiale de lutte contre le sida 2026, une mobilisation nationale est prévue.",
+  "en": "On 26 November the island’s reservoirs were only 44% full. A national mobilisation with a testing drive is planned for World AIDS Day 2026."
  }
 }
