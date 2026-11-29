@@ -1,14 +1,19 @@
 # Verschickt den Newsletter von Gazet Morisyen zu festen Zeiten.
 # Uhrzeiten in UTC; Mauritius = UTC+4 (keine Sommerzeit):
-#   03:00 UTC = 07:00 Morgen, 08:00 UTC = 12:00 Mittag, 14:00 UTC = 18:00 Abend.
+#   02:50 UTC = 06:50 Morgen, 07:50 UTC = 11:50 Mittag, 13:50 UTC = 17:50 Abend.
+# Pünktlich gestartet wird er von einer geplanten Claude-Aufgabe (workflow_dispatch); der GitHub-Zeitplan ist nur
+# die Reserve, weil GitHub geplante Läufe oft stundenlang verspätet startet. Damit kein Newsletter doppelt
+# rausgeht, wird nicht verschickt, wenn dieselbe Versandzeit in den letzten 12 Stunden schon erfolgreich lief
+# (außer mit erzwingen=true). Der Laufname „Newsletter <zeit>“ macht die Versandzeit dafür erkennbar.
 # Benötigt das Repository-Secret NEWSLETTER_GEHEIMNIS (gleicher Wert wie in Vercel).
 name: Newsletter
+run-name: "Newsletter ${{ inputs.zeit || (github.event.schedule == '50 2 * * *' && 'morgen') || (github.event.schedule == '50 7 * * *' && 'mittag') || 'abend' }}"
 
 on:
   schedule:
-    - cron: '0 3 * * *'
-    - cron: '0 8 * * *'
-    - cron: '0 14 * * *'
+    - cron: '50 2 * * *'
+    - cron: '50 7 * * *'
+    - cron: '50 13 * * *'
   workflow_dispatch:
     inputs:
       zeit:
@@ -17,8 +22,17 @@ on:
         default: morgen
         type: choice
         options: [morgen, mittag, abend]
+      erzwingen:
+        description: 'Auch verschicken, wenn diese Versandzeit in den letzten 12 Stunden schon verschickt wurde'
+        type: boolean
+        default: false
 
-permissions: {}
+permissions:
+  actions: read
+
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
 
 jobs:
   versand:
@@ -33,12 +47,33 @@ jobs:
         run: |
           case "$EINGABE|$ZEITPLAN" in
             morgen\|*|mittag\|*|abend\|*) zeit="${EINGABE}" ;;
-            *"|0 3 * * *") zeit=morgen ;;
-            *"|0 8 * * *") zeit=mittag ;;
+            *"|50 2 * * *") zeit=morgen ;;
+            *"|50 7 * * *") zeit=mittag ;;
             *) zeit=abend ;;
           esac
           echo "zeit=$zeit" >> "$GITHUB_OUTPUT"
+      - name: Schon verschickt?
+        id: doppelt
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERZWINGEN: ${{ github.event.inputs.erzwingen }}
+          ZEIT: ${{ steps.zeit.outputs.zeit }}
+        run: |
+          if [ "$ERZWINGEN" = "true" ]; then echo "doppelt=nein" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # gleiche Versandzeit liegt 24 h auseinander; 12 h fangen auch stark verspätete Reserve-Läufe ab
+          seit=$(date -u -d '12 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          anzahl=$(curl -sS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/newsletter.yml/runs?status=success&created=%3E%3D$seit&per_page=50" \
+            | jq --argjson ich "${{ github.run_id }}" --arg titel "Newsletter $ZEIT" \
+                '[.workflow_runs[] | select(.id != $ich and .display_title == $titel)] | length')
+          if [ "${anzahl:-0}" -gt 0 ]; then
+            echo "Newsletter „$ZEIT“ lief in den letzten 12 Stunden schon erfolgreich – kein zweiter Versand."
+            echo "doppelt=ja" >> "$GITHUB_OUTPUT"
+          else
+            echo "doppelt=nein" >> "$GITHUB_OUTPUT"
+          fi
       - name: Newsletter verschicken
+        if: steps.doppelt.outputs.doppelt != 'ja'
         env:
           GEHEIMNIS: ${{ secrets.NEWSLETTER_GEHEIMNIS }}
           ZEIT: ${{ steps.zeit.outputs.zeit }}
