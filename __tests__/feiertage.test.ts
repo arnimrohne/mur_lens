@@ -53,6 +53,8 @@ describe('Feiertags-Dossier', () => {
     for (const f of d?.feiertage ?? []) {
       expect(f.quelle).toMatch(/^https:\/\//);
       expect(f.hintergrund?.de.length).toBeGreaterThan(200);
+      expect(f.wo?.de.length).toBeGreaterThan(10);
+      for (const q of f.quellen ?? []) expect(q.url).toMatch(/^https:\/\//);
     }
   });
 });

@@ -489,3 +489,10 @@ html:has(.gazet) { background: #fdfaf5; }
 }
 .gz-feiertag-vortag { background: var(--bg); border-left-style: dashed; }
 .gz-feiertag-vortag .gz-feiertag-name { font-size: 1.02rem; }
+.gz-feiertag-fakten { margin: 8px 0 6px; display: grid; gap: 6px; }
+.gz-feiertag-fakten div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 10px; font-size: .94rem; }
+.gz-feiertag-fakten dt { font-family: var(--f-display); font-weight: 600; }
+.gz-feiertag-fakten dd { margin: 0; }
+.gz-feiertag-quellen { font-family: var(--f-mono); font-size: .72rem; color: var(--muted); }
+.gz-feiertag-quellen a { color: var(--lagoon); }
+@media (max-width: 640px) { .gz-feiertag-fakten div { grid-template-columns: 1fr; gap: 0; } }
