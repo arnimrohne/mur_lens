@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest';
 
 import dossierDatei from '../data/zeitung/dossiers.json';
-import { feiertagAm, FEIERTAGE_DOSSIER, tagInMauritius } from '../lib/zeitung/feiertage';
+import { baueMail } from '../lib/newsletter/mail';
+import { feiertagAm, FEIERTAGE_DOSSIER, feiertagHeuteOderMorgen, tagInMauritius } from '../lib/zeitung/feiertage';
 import { parseDossiers } from '../lib/zeitung/parse-daten';
+import type { Thema } from '../lib/zeitung/types';
 
 const t = (s: string) => ({ de: s, fr: s, en: s });
 const basis = { id: FEIERTAGE_DOSSIER, rubrik: 'alltag', stand: '2026-11-29T00:00:00Z', titel: t('Feiertage'), kurz: t('Kurz') };
@@ -49,5 +51,30 @@ describe('Feiertags-Dossier', () => {
     expect(d?.feiertage?.length).toBeGreaterThanOrEqual(15);
     expect(d?.termine?.length).toBeGreaterThanOrEqual(16);
     for (const f of d?.feiertage ?? []) expect(f.quelle).toMatch(/^https:\/\//);
+  });
+});
+
+describe('Feiertag heute oder morgen', () => {
+  const dossiers = parseDossiers({
+    dossiers: [{ ...basis, feiertage: [divali], termine: [{ datum: '2027-10-29', feiertag: 'divali' }] }],
+  });
+
+  it('meldet am Vortag „morgen“ und am Feiertag „heute“', () => {
+    expect(feiertagHeuteOderMorgen(dossiers, Date.parse('2027-10-28T18:00:00+04:00'))?.wann).toBe('morgen');
+    expect(feiertagHeuteOderMorgen(dossiers, Date.parse('2027-10-29T07:00:00+04:00'))?.wann).toBe('heute');
+    expect(feiertagHeuteOderMorgen(dossiers, Date.parse('2027-10-30T07:00:00+04:00'))).toBeUndefined();
+  });
+
+  it('Newsletter am Vorabend nennt den Feiertag mit Link ins Dossier', () => {
+    const jetzt = Date.parse('2027-10-28T17:50:00+04:00');
+    const zeit = new Date(jetzt).toISOString();
+    const thema: Thema = {
+      id: 'a', rubrik: 'alltag', titel: 'T', status: 'aktiv', erstellt: zeit, aktualisiert: zeit, top: false, warTop: false,
+      updates: [{ zeit, nurDatum: false, titel: 'T', text: 'Text', quellen: [], i18n: {} }],
+    };
+    const html = baueMail({ stand: new Date(jetzt).toISOString(), themen: [thema], videos: [] }, undefined, 'abend', jetzt, dossiers)?.html ?? '';
+    expect(html).toContain('Morgen ist Feiertag auf Mauritius');
+    expect(html).toContain('Divali');
+    expect(html).toContain('/dossier/feiertage#feiertag-divali');
   });
 });

@@ -10,7 +10,8 @@ import { FENSTER_STUNDEN } from './konfiguration';
 import type { Versandzeit } from './konfiguration';
 import { inhaltFuer, mailHtml } from './mail-html';
 import { istAktiv, istImTopBereich } from '@/lib/zeitung/ausgabe';
-import type { Thema, ZeitungDaten } from '@/lib/zeitung/types';
+import { feiertagHeuteOderMorgen } from '@/lib/zeitung/feiertage';
+import type { Dossier, Thema, ZeitungDaten } from '@/lib/zeitung/types';
 import type { Wetter } from '@/lib/zeitung/wetter';
 
 const STUNDE_MS = 3_600_000;
@@ -38,7 +39,13 @@ const BETREFF_ZEIT: Record<Versandzeit, string> = { morgen: 'Morgen · Matin · 
  * Baut die Mail; gibt `undefined` zurück, wenn es mittags oder abends
  * nichts Neues gibt (dann wird nichts verschickt).
  */
-export function baueMail(daten: ZeitungDaten, wetter: Wetter | undefined, zeit: Versandzeit, jetzt: number): MailAusgabe | undefined {
+export function baueMail(
+  daten: ZeitungDaten,
+  wetter: Wetter | undefined,
+  zeit: Versandzeit,
+  jetzt: number,
+  dossiers: Dossier[] = [],
+): MailAusgabe | undefined {
   const { top, neu } = themenFuerMail(daten, zeit, jetzt);
   const ticker = Boolean(daten.ticker);
   if (zeit !== 'morgen' && top.length === 0 && neu.length === 0 && !ticker) return undefined;
@@ -47,10 +54,11 @@ export function baueMail(daten: ZeitungDaten, wetter: Wetter | undefined, zeit: 
     daten.einleitung && jetzt - Date.parse(daten.einleitung.zeit) < FENSTER_STUNDEN[zeit] * STUNDE_MS
       ? daten.einleitung
       : undefined;
+  const feiertag = feiertagHeuteOderMorgen(dossiers, jetzt);
   const html = mailHtml({
-    de: inhaltFuer('de', { top, neu, wetter, einleitung, ticker: daten.ticker, jetzt }),
-    fr: inhaltFuer('fr', { top, neu, wetter, einleitung, ticker: daten.ticker, jetzt }),
-    en: inhaltFuer('en', { top, neu, wetter, einleitung, ticker: daten.ticker, jetzt }),
+    de: inhaltFuer('de', { top, neu, wetter, einleitung, ticker: daten.ticker, feiertag, jetzt }),
+    fr: inhaltFuer('fr', { top, neu, wetter, einleitung, ticker: daten.ticker, feiertag, jetzt }),
+    en: inhaltFuer('en', { top, neu, wetter, einleitung, ticker: daten.ticker, feiertag, jetzt }),
   });
   return {
     betreff: `Gazet Morisyen · ${BETREFF_DATUM.format(new Date(jetzt))} · ${BETREFF_ZEIT[zeit]}`,

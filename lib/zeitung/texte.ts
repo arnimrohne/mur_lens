@@ -52,6 +52,8 @@ export interface OberflaechenTexte {
   tickerAeltere: (anzahl: number) => string;
   feiertagHeute: string;
   feiertagGeschlossen: string;
+  feiertagMorgen: string;
+  feiertagGeschlossenMorgen: string;
   feiertagMehr: string;
   feiertagVorlaeufig: string;
   feiertageAbschnitt: string;
@@ -148,6 +150,8 @@ const de: OberflaechenTexte = {
   tickerAeltere: (n) => (n === 1 ? '1 ältere Meldung' : `${n} ältere Meldungen`),
   feiertagHeute: 'Heute ist Feiertag auf Mauritius',
   feiertagGeschlossen: 'Behörden, Schulen und Banken sind geschlossen; viele Geschäfte bleiben zu oder öffnen kürzer.',
+  feiertagMorgen: 'Morgen ist Feiertag auf Mauritius',
+  feiertagGeschlossenMorgen: 'Behörden, Schulen und Banken bleiben morgen geschlossen; viele Geschäfte bleiben zu oder öffnen kürzer.',
   feiertagMehr: 'Mehr zu den Feiertagen',
   feiertagVorlaeufig: 'vorläufig',
   feiertageAbschnitt: 'Die Feiertage',
@@ -244,6 +248,8 @@ const fr: OberflaechenTexte = {
   tickerAeltere: (n) => (n === 1 ? '1 message précédent' : `${n} messages précédents`),
   feiertagHeute: 'Jour férié à Maurice aujourd\'hui',
   feiertagGeschlossen: 'Administrations, écoles et banques sont fermées ; beaucoup de commerces restent fermés ou ouvrent moins longtemps.',
+  feiertagMorgen: 'Demain, jour férié à Maurice',
+  feiertagGeschlossenMorgen: 'Administrations, écoles et banques seront fermées demain ; beaucoup de commerces resteront fermés ou ouvriront moins longtemps.',
   feiertagMehr: 'En savoir plus sur les jours fériés',
   feiertagVorlaeufig: 'provisoire',
   feiertageAbschnitt: 'Les jours fériés',
@@ -340,6 +346,8 @@ const en: OberflaechenTexte = {
   tickerAeltere: (n) => (n === 1 ? '1 earlier update' : `${n} earlier updates`),
   feiertagHeute: 'Public holiday in Mauritius today',
   feiertagGeschlossen: 'Government offices, schools and banks are closed; many shops stay shut or open for shorter hours.',
+  feiertagMorgen: 'Public holiday in Mauritius tomorrow',
+  feiertagGeschlossenMorgen: 'Government offices, schools and banks will be closed tomorrow; many shops will stay shut or open for shorter hours.',
   feiertagMehr: 'More about public holidays',
   feiertagVorlaeufig: 'provisional',
   feiertageAbschnitt: 'The public holidays',

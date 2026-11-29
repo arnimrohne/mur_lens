@@ -1,5 +1,5 @@
 import { dossierPfad } from '@/lib/zeitung/dossiers';
-import { feiertagAm, feiertagAnker, FEIERTAGE_DOSSIER, tagInMauritius } from '@/lib/zeitung/feiertage';
+import { feiertagAnker, FEIERTAGE_DOSSIER, feiertagHeuteOderMorgen } from '@/lib/zeitung/feiertage';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Dossier, Sprache } from '@/lib/zeitung/types';
 
@@ -10,20 +10,21 @@ interface FeiertagHinweisProps {
   texte: OberflaechenTexte;
 }
 
-/** Hinweis oben in der Ausgabe, wenn in Mauritius gerade Feiertag ist. */
+/** Hinweis oben in der Ausgabe, wenn in Mauritius heute oder morgen Feiertag ist. */
 export function FeiertagHinweis({ dossiers, jetzt, sprache, texte }: FeiertagHinweisProps) {
-  const treffer = feiertagAm(dossiers, tagInMauritius(jetzt));
-  if (!treffer) return null;
-  const { feiertag, termin } = treffer;
+  const hinweis = feiertagHeuteOderMorgen(dossiers, jetzt);
+  if (!hinweis) return null;
+  const { feiertag, termin, wann } = hinweis;
+  const marke = wann === 'heute' ? texte.feiertagHeute : texte.feiertagMorgen;
   return (
-    <aside className="gz-feiertag" aria-label={texte.feiertagHeute}>
-      <span className="gz-feiertag-marke">{texte.feiertagHeute}</span>
+    <aside className={wann === 'heute' ? 'gz-feiertag' : 'gz-feiertag gz-feiertag-vortag'} aria-label={marke}>
+      <span className="gz-feiertag-marke">{marke}</span>
       <strong className="gz-feiertag-name">
         {feiertag.name[sprache]}
         {termin.hinweis && <span className="gz-feiertag-zusatz"> · {termin.hinweis[sprache]}</span>}
       </strong>
       <p>{feiertag.text[sprache]}</p>
-      <p className="gz-feiertag-geschlossen">{texte.feiertagGeschlossen}</p>
+      <p className="gz-feiertag-geschlossen">{wann === 'heute' ? texte.feiertagGeschlossen : texte.feiertagGeschlossenMorgen}</p>
       <a href={`${dossierPfad(FEIERTAGE_DOSSIER)}#${feiertagAnker(feiertag.id)}`}>{texte.feiertagMehr} →</a>
     </aside>
   );

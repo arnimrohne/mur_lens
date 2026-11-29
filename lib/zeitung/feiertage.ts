@@ -32,3 +32,17 @@ export function feiertagAm(dossiers: Dossier[], datum: string): FeiertagTreffer 
 export function feiertagAnker(id: string): string {
   return `feiertag-${id}`;
 }
+
+const TAG_MS = 86_400_000;
+
+export interface FeiertagHinweisDaten extends FeiertagTreffer {
+  wann: 'heute' | 'morgen';
+}
+
+/** Feiertag heute oder, falls heute keiner ist, morgen (jeweils Kalendertag in Mauritius). */
+export function feiertagHeuteOderMorgen(dossiers: Dossier[], jetzt: number): FeiertagHinweisDaten | undefined {
+  const heute = feiertagAm(dossiers, tagInMauritius(jetzt));
+  if (heute) return { ...heute, wann: 'heute' };
+  const morgen = feiertagAm(dossiers, tagInMauritius(jetzt + TAG_MS));
+  return morgen ? { ...morgen, wann: 'morgen' } : undefined;
+}

@@ -5,7 +5,7 @@ import { versendeKampagne, versendeTestmail } from '@/lib/newsletter/brevo';
 import { brevoVerbunden, istVersandzeit, newsletterBereit, newsletterGeheimnis } from '@/lib/newsletter/konfiguration';
 import { baueMail } from '@/lib/newsletter/mail';
 import { istEmail } from '@/lib/newsletter/token';
-import { ladeZeitung } from '@/lib/zeitung/lade-daten';
+import { ladeDossiers, ladeZeitung } from '@/lib/zeitung/lade-daten';
 import { ladeWetter } from '@/lib/zeitung/lade-wetter';
 
 export const dynamic = 'force-dynamic';
@@ -30,8 +30,8 @@ export async function POST(anfrage: Request): Promise<NextResponse> {
   }
 
   const jetzt = Date.now();
-  const [daten, wetter] = await Promise.all([ladeZeitung(), ladeWetter()]);
-  const mail = baueMail(daten, wetter, test ? 'morgen' : zeit, jetzt);
+  const [daten, wetter, dossiers] = await Promise.all([ladeZeitung(), ladeWetter(), ladeDossiers()]);
+  const mail = baueMail(daten, wetter, test ? 'morgen' : zeit, jetzt, dossiers);
   if (!mail) return NextResponse.json({ verschickt: false, grund: 'keine neuen Meldungen' });
 
   try {
