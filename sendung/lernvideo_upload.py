@@ -77,7 +77,8 @@ def lade_hoch(yt, ordner: Path, sprache: str, vorhanden: dict[str, str], sichtba
         video_id = vorhanden[m['titel']]
         print(f'  {sprache}: schon hochgeladen → https://youtu.be/{video_id}')
         setze_sichtbarkeit(yt, video_id, sichtbarkeit, sprache)
-        if nur_sichtbarkeit:
+        if nur_sichtbarkeit:  # Vorschaubild trotzdem setzen (z. B. nachreichen, wenn YouTube es abgelehnt hatte)
+            setze_vorschau(yt, video_id, ordner / f'vorschau-{sprache}.png', sprache)
             return video_id
     elif nur_sichtbarkeit:
         raise RuntimeError(f'kein Video mit dem Titel „{m["titel"]}“ im Kanal gefunden')

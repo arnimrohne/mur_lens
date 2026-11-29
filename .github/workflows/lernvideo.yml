@@ -23,7 +23,7 @@ on:
         options: [private, unlisted, public]
         default: private
       nur_sichtbarkeit:
-        description: 'Nichts erzeugen oder hochladen, nur die Sichtbarkeit der vorhandenen Videos setzen'
+        description: 'Nichts rendern oder hochladen, nur Sichtbarkeit und Vorschaubild der vorhandenen Videos setzen'
         type: boolean
         default: false
 
@@ -76,6 +76,18 @@ jobs:
           cd sendung
           for s in ${SPRACHEN//,/ }; do
             python lernvideo.py --video "$VIDEO" --sprache "$s" --stimmen ../stimmen --ausgabe ../ausgabe
+            python lernvideo_vorschau.py --video "$VIDEO" --sprache "$s" --ziel "../ausgabe/vorschau-$s.png"
+          done
+
+      - name: Nur Vorschaubilder erzeugen
+        if: ${{ inputs.nur_sichtbarkeit }}
+        env:
+          VIDEO: ${{ inputs.video }}
+          SPRACHEN: ${{ inputs.sprachen }}
+        run: |
+          mkdir -p ausgabe
+          cd sendung
+          for s in ${SPRACHEN//,/ }; do
             python lernvideo_vorschau.py --video "$VIDEO" --sprache "$s" --ziel "../ausgabe/vorschau-$s.png"
           done
 
