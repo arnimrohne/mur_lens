@@ -228,7 +228,13 @@ export interface DossierFeiertag {
   text: Mehrsprachig;
   /** Ausführlich: Ursprung, Bedeutung, Geschichte auf Mauritius, Brauch (Absätze mit Leerzeile). */
   hintergrund?: Mehrsprachig;
+  /** Wo und wie gefeiert wird: Orte, Veranstaltungen. */
+  wo?: Mehrsprachig;
+  /** Wer organisiert: Verbände, Kirchen, Moscheen, Behörden. */
+  traeger?: Mehrsprachig;
   quelle?: string;
+  /** Weitere Belege zu wer/wo/traeger. */
+  quellen?: Quelle[];
 }
 
 /** Ein Feiertagstermin (Kalendertag in Mauritius). */

@@ -56,16 +56,35 @@ export function FeiertageAbschnitt({ dossier, sprache, texte }: FeiertageAbschni
               ) : (
                 <p>{f.text[sprache]}</p>
               )}
-              {f.wer && (
-                <p className="gz-feiertag-wer">
-                  <strong>{texte.feiertagWer}:</strong> {f.wer[sprache]}
-                </p>
-              )}
-              {f.quelle && (
-                <a className="gz-dossier-quelle" href={f.quelle} target="_blank" rel="noopener noreferrer">
-                  {texte.quelleLink}
-                </a>
-              )}
+              <dl className="gz-feiertag-fakten">
+                {f.wer && (
+                  <div>
+                    <dt>{texte.feiertagWer}</dt>
+                    <dd>{f.wer[sprache]}</dd>
+                  </div>
+                )}
+                {f.wo && (
+                  <div>
+                    <dt>{texte.feiertagWo}</dt>
+                    <dd>{f.wo[sprache]}</dd>
+                  </div>
+                )}
+                {f.traeger && (
+                  <div>
+                    <dt>{texte.feiertagTraeger}</dt>
+                    <dd>{f.traeger[sprache]}</dd>
+                  </div>
+                )}
+              </dl>
+              <p className="gz-feiertag-quellen">
+                {texte.feiertagQuellen}:{' '}
+                {[...(f.quelle ? [{ name: new URL(f.quelle).hostname.replace(/^www\./, ''), url: f.quelle }] : []), ...(f.quellen ?? [])].map((q, i) => (
+                  <span key={q.url}>
+                    {i > 0 && ' · '}
+                    <a href={q.url} target="_blank" rel="noopener noreferrer">{q.name}</a>
+                  </span>
+                ))}
+              </p>
             </article>
           ))}
         </div>
