@@ -11,6 +11,7 @@ import { TopKacheln } from './top-kacheln';
 import { WetterLeiste } from './wetter-leiste';
 import { VideoAbschnitt } from './video-abschnitt';
 import { DossierKontext } from './dossier-kontext';
+import { FeiertagHinweis } from './feiertag-hinweis';
 import { FussLinks } from './fuss-links';
 import { LOGO_PFAD, ZeitungKopf } from './zeitung-kopf';
 import { ZugeklapptesThema } from './zugeklapptes-thema';
@@ -74,6 +75,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
       </nav>
 
       <main className="gz-rahmen">
+        <FeiertagHinweis dossiers={dossiers} jetzt={jetzt} sprache={sprache} texte={texte} />
         {daten.ticker && <TickerBand ticker={daten.ticker} sprache={sprache} texte={texte} />}
         {topThemen.length === 0 && ausgabe.archiv.length === 0 && <p className="gz-notiz">{texte.leer}</p>}
         {topThemen.length > 0 && <TopKacheln themen={topThemen} sprache={sprache} texte={texte} />}

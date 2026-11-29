@@ -3,6 +3,7 @@
 import Image from 'next/image';
 
 import { DossierVideoBlock } from './dossier-video';
+import { FeiertageAbschnitt } from './feiertage-abschnitt';
 import { FussLinks } from './fuss-links';
 import { GrafikBalken } from './grafik-balken';
 import { RegionalKarte } from './regional-karte';
@@ -142,6 +143,8 @@ export function DossierAnsicht({ dossier, themen, stand }: { dossier: Dossier; t
             </section>
 
             {dossier.video && <DossierVideoBlock video={dossier.video} sprache={sprache} texte={texte} />}
+
+            {dossier.feiertage && <FeiertageAbschnitt dossier={dossier} sprache={sprache} texte={texte} />}
 
             {dossier.zahlen.length > 0 && (
               <section className="gz-dossier-abschnitt">

@@ -11,8 +11,10 @@ import type {
   DossierAkteur,
   DossierBild,
   DossierEreignis,
+  DossierFeiertag,
   DossierKarte,
   DossierKartenOrt,
+  DossierTermin,
   DossierVideo,
   DossierZahl,
   Einleitung,
@@ -331,6 +333,32 @@ export function parseDossierVideo(wert: unknown): DossierVideo | undefined {
   return Object.keys(youtube).length > 0 ? { youtube, vorschau } : undefined;
 }
 
+const FEIERTAG_GRUPPEN = ['national', 'hinduistisch', 'christlich', 'muslimisch', 'chinesisch'] as const;
+const DATUM = /^\d{4}-\d{2}-\d{2}$/;
+
+export function parseFeiertage(wert: unknown): DossierFeiertag[] {
+  const gesehen = new Set<string>();
+  return liste(wert, (roh): DossierFeiertag | undefined => {
+    if (!istObjekt(roh) || typeof roh.id !== 'string' || !DOSSIER_ID.test(roh.id) || gesehen.has(roh.id)) return undefined;
+    const name = mehrsprachig(roh.name);
+    const t = mehrsprachig(roh.text);
+    const gruppe = FEIERTAG_GRUPPEN.find((g) => g === roh.gruppe);
+    if (!name || !t || !gruppe) return undefined;
+    gesehen.add(roh.id);
+    return { id: roh.id, name, gruppe, kalender: mehrsprachig(roh.kalender), wer: mehrsprachig(roh.wer), text: t, quelle: sichereUrl(roh.quelle) };
+  });
+}
+
+/** Termine nur mit gültigem Datum und bekanntem Feiertag, nach Datum sortiert. */
+export function parseTermine(wert: unknown, feiertage: DossierFeiertag[]): DossierTermin[] {
+  const ids = new Set(feiertage.map((f) => f.id));
+  return liste(wert, (roh): DossierTermin | undefined => {
+    if (!istObjekt(roh) || typeof roh.datum !== 'string' || !DATUM.test(roh.datum)) return undefined;
+    if (Number.isNaN(Date.parse(`${roh.datum}T12:00:00Z`)) || typeof roh.feiertag !== 'string' || !ids.has(roh.feiertag)) return undefined;
+    return { datum: roh.datum, feiertag: roh.feiertag, hinweis: mehrsprachig(roh.hinweis), vorlaeufig: roh.vorlaeufig === true || undefined };
+  }).sort((a, b) => a.datum.localeCompare(b.datum));
+}
+
 function parseDossier(wert: unknown): Dossier | undefined {
   if (!istObjekt(wert) || typeof wert.id !== 'string' || !DOSSIER_ID.test(wert.id) || !istRubrik(wert.rubrik)) return undefined;
   const titel = mehrsprachig(wert.titel);
@@ -365,6 +393,7 @@ function parseDossier(wert: unknown): Dossier | undefined {
     bild: parseDossierBild(wert.bild),
     karte: parseDossierKarte(wert.karte),
     video: parseDossierVideo(wert.video),
+    ...feiertagsFelder(wert),
     warum: mehrsprachig(wert.warum),
     entwicklung: mehrsprachig(wert.entwicklung),
     chronik,
@@ -375,6 +404,12 @@ function parseDossier(wert: unknown): Dossier | undefined {
     themen: Array.isArray(wert.themen) ? wert.themen.filter((x): x is string => typeof x === 'string') : [],
     quellen: parseQuellen(wert.quellen),
   };
+}
+
+function feiertagsFelder(wert: Roh): Pick<Dossier, 'feiertage' | 'termine'> {
+  const feiertage = parseFeiertage(wert.feiertage);
+  if (feiertage.length === 0) return {};
+  return { feiertage, termine: parseTermine(wert.termine, feiertage) };
 }
 
 export function parseDossiers(roh: unknown): Dossier[] {

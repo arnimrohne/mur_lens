@@ -2,7 +2,7 @@
  * Feste Texte der Oberfläche in Deutsch, Französisch und Englisch.
  */
 
-import type { InselId, RubrikId, Sprache } from './types';
+import type { FeiertagGruppe, InselId, RubrikId, Sprache } from './types';
 import type { WetterArt } from './wetter';
 
 export interface OberflaechenTexte {
@@ -50,6 +50,15 @@ export interface OberflaechenTexte {
   ticker: string;
   tickerOrtszeit: string;
   tickerAeltere: (anzahl: number) => string;
+  feiertagHeute: string;
+  feiertagGeschlossen: string;
+  feiertagMehr: string;
+  feiertagVorlaeufig: string;
+  feiertageAbschnitt: string;
+  feiertageTermine: string;
+  feiertageAlle: string;
+  feiertagWer: string;
+  feiertagGruppen: Record<FeiertagGruppe, string>;
   hintergrund: string;
   dossierAbschnitte: { kurz: string; warum: string; chronik: string; entwicklung: string; akteure: string; zahlen: string; offen: string; aktuell: string; quellen: string };
   dossierStand: (datum: string) => string;
@@ -137,6 +146,15 @@ const de: OberflaechenTexte = {
   ticker: 'Live-Ticker',
   tickerOrtszeit: 'Ortszeit Mauritius',
   tickerAeltere: (n) => (n === 1 ? '1 ältere Meldung' : `${n} ältere Meldungen`),
+  feiertagHeute: 'Heute ist Feiertag auf Mauritius',
+  feiertagGeschlossen: 'Behörden, Schulen und Banken sind geschlossen; viele Geschäfte bleiben zu oder öffnen kürzer.',
+  feiertagMehr: 'Mehr zu den Feiertagen',
+  feiertagVorlaeufig: 'vorläufig',
+  feiertageAbschnitt: 'Die Feiertage',
+  feiertageTermine: 'Die nächsten Feiertage',
+  feiertageAlle: 'Alle Feiertage im Überblick',
+  feiertagWer: 'Wer feiert',
+  feiertagGruppen: { national: 'National', hinduistisch: 'Hinduistisch', christlich: 'Christlich', muslimisch: 'Muslimisch', chinesisch: 'Chinesisch' },
   hintergrund: 'Hintergrund',
   dossierAbschnitte: { kurz: 'Kurz erklärt', warum: 'Warum es wichtig ist', chronik: 'Chronik', entwicklung: 'Entwicklung und Ursachen', akteure: 'Wer will was', zahlen: 'Zahlen und Fakten', offen: 'Offene Fragen', aktuell: 'Aktuelle Meldungen', quellen: 'Quellen' },
   dossierStand: (datum) => `Stand: ${datum}`,
@@ -224,6 +242,15 @@ const fr: OberflaechenTexte = {
   ticker: 'En direct',
   tickerOrtszeit: 'heure de Maurice',
   tickerAeltere: (n) => (n === 1 ? '1 message précédent' : `${n} messages précédents`),
+  feiertagHeute: 'Jour férié à Maurice aujourd\'hui',
+  feiertagGeschlossen: 'Administrations, écoles et banques sont fermées ; beaucoup de commerces restent fermés ou ouvrent moins longtemps.',
+  feiertagMehr: 'En savoir plus sur les jours fériés',
+  feiertagVorlaeufig: 'provisoire',
+  feiertageAbschnitt: 'Les jours fériés',
+  feiertageTermine: 'Les prochains jours fériés',
+  feiertageAlle: 'Tous les jours fériés',
+  feiertagWer: 'Qui fête',
+  feiertagGruppen: { national: 'National', hinduistisch: 'Hindou', christlich: 'Chrétien', muslimisch: 'Musulman', chinesisch: 'Chinois' },
   hintergrund: 'Contexte',
   dossierAbschnitte: { kurz: 'En bref', warum: 'Pourquoi c\'est important', chronik: 'Chronologie', entwicklung: 'Évolution et causes', akteure: 'Qui veut quoi', zahlen: 'Chiffres clés', offen: 'Questions ouvertes', aktuell: 'Actualités', quellen: 'Sources' },
   dossierStand: (datum) => `Mis à jour : ${datum}`,
@@ -311,6 +338,15 @@ const en: OberflaechenTexte = {
   ticker: 'Live updates',
   tickerOrtszeit: 'Mauritius time',
   tickerAeltere: (n) => (n === 1 ? '1 earlier update' : `${n} earlier updates`),
+  feiertagHeute: 'Public holiday in Mauritius today',
+  feiertagGeschlossen: 'Government offices, schools and banks are closed; many shops stay shut or open for shorter hours.',
+  feiertagMehr: 'More about public holidays',
+  feiertagVorlaeufig: 'provisional',
+  feiertageAbschnitt: 'The public holidays',
+  feiertageTermine: 'Upcoming public holidays',
+  feiertageAlle: 'All public holidays at a glance',
+  feiertagWer: 'Who celebrates',
+  feiertagGruppen: { national: 'National', hinduistisch: 'Hindu', christlich: 'Christian', muslimisch: 'Muslim', chinesisch: 'Chinese' },
   hintergrund: 'Background',
   dossierAbschnitte: { kurz: 'In short', warum: 'Why it matters', chronik: 'Timeline', entwicklung: 'Trends and causes', akteure: 'Who wants what', zahlen: 'Facts and figures', offen: 'Open questions', aktuell: 'Latest news', quellen: 'Sources' },
   dossierStand: (datum) => `Updated: ${datum}`,
