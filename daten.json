@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-11-29T09:45:00+04:00",
- "laeufe": 13,
+ "stand": "2026-11-29T11:50:00+04:00",
+ "laeufe": 14,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -1787,12 +1787,60 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-11-26T12:00:00+04:00",
+   "aktualisiert": "2026-11-29T12:00:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Wasserreserven nur noch zu 44 Prozent gefüllt",
+   "titel": "Wasserkrise: fünf Reservoirs könnten bis 20. Januar nicht mehr nutzbar sein",
    "updates": [
+    {
+     "zeit": "2026-11-29T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Wasserkrise: fünf Reservoirs könnten bis 20. Januar nicht mehr nutzbar sein",
+     "text": "Fünf Reservoirs könnten bis zum 20. Januar nicht mehr nutzbar sein. Die Meldung nennt dazu keine weiteren Einzelheiten.\n\nDie Angaben stammen aus der Berichterstattung von Défi Media.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Crise de l’eau : cinq réservoirs pourraient être inutilisables d’ici au 20 janvier",
+       "text": "Cinq réservoirs pourraient ne plus être exploitables d’ici au 20 janvier. La publication ne donne pas d’autres détails.\n\nLes informations proviennent de la couverture de Défi Media."
+      },
+      "en": {
+       "titel": "Water crisis: five reservoirs could be unusable by 20 January",
+       "text": "Five reservoirs could no longer be usable by 20 January. The report gives no further details.\n\nThe information comes from Défi Media coverage."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei der Wasserkrise könnten fünf Reservoirs bis zum 20. Januar nicht mehr nutzbar sein. Die Meldung nennt dafür keine weiteren Einzelheiten. Bereits am 26. November waren die Reservoirs nur zu 44 Prozent gefüllt.",
+       "stichpunkte": [
+        "Fünf Reservoirs bis 20. Januar betroffen",
+        "Keine weiteren Einzelheiten in der Meldung",
+        "Füllstand am 26.11. bei 44 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans la crise de l’eau, cinq réservoirs pourraient ne plus être exploitables d’ici au 20 janvier. La publication ne donne pas d’autres détails. Déjà le 26 novembre, les réservoirs n’étaient remplis qu’à 44 pour cent.",
+       "stichpunkte": [
+        "Cinq réservoirs touchés d’ici au 20 janvier",
+        "Pas d’autres détails dans la publication",
+        "Remplissage à 44 % le 26 novembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the water crisis, five reservoirs could no longer be usable by 20 January. The report gives no further details. Already on 26 November, the reservoirs were only 44 per cent full.",
+       "stichpunkte": [
+        "Five reservoirs affected by 20 January",
+        "No further details in the report",
+        "Reservoirs 44% full on 26 November"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-26T12:00:00+04:00",
      "nurDatum": true,
@@ -2954,9 +3002,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-11-29T09:45:00+04:00",
-  "de": "Auf Mauritius sind die Wasserreserven am 26. November nur noch zu 44 Prozent gefüllt. Zum Welt-Aids-Tag 2026 ist eine nationale Mobilisierung mit Testkampagne vorgesehen.",
-  "fr": "Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %. Pour la Journée mondiale de lutte contre le sida 2026, une mobilisation nationale est prévue.",
-  "en": "On 26 November the island’s reservoirs were only 44% full. A national mobilisation with a testing drive is planned for World AIDS Day 2026."
+  "zeit": "2026-11-29T11:50:00+04:00",
+  "de": "Die Wasserreserven der Insel sind am 26. November nur noch zu 44 Prozent gefüllt. Nach einer Meldung könnten fünf Reservoirs bis zum 20. Januar nicht mehr nutzbar sein.",
+  "fr": "Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %. Selon une publication, cinq réservoirs pourraient ne plus être exploitables d’ici au 20 janvier.",
+  "en": "On 26 November the island’s reservoirs were only 44% full. According to one report, five reservoirs could no longer be usable by 20 January."
  }
 }
