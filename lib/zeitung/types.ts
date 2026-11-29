@@ -224,7 +224,10 @@ export interface DossierFeiertag {
   /** Wann er im Jahr liegt, z. B. „Oktober/November, nach Hindu-Kalender“. */
   kalender?: Mehrsprachig;
   wer?: Mehrsprachig;
+  /** Kurz, für den Hinweis in Ausgabe und Newsletter. */
   text: Mehrsprachig;
+  /** Ausführlich: Ursprung, Bedeutung, Geschichte auf Mauritius, Brauch (Absätze mit Leerzeile). */
+  hintergrund?: Mehrsprachig;
   quelle?: string;
 }
 

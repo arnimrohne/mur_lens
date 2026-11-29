@@ -50,7 +50,10 @@ describe('Feiertags-Dossier', () => {
     const d = parseDossiers(dossierDatei).find((x) => x.id === FEIERTAGE_DOSSIER);
     expect(d?.feiertage?.length).toBeGreaterThanOrEqual(15);
     expect(d?.termine?.length).toBeGreaterThanOrEqual(16);
-    for (const f of d?.feiertage ?? []) expect(f.quelle).toMatch(/^https:\/\//);
+    for (const f of d?.feiertage ?? []) {
+      expect(f.quelle).toMatch(/^https:\/\//);
+      expect(f.hintergrund?.de.length).toBeGreaterThan(200);
+    }
   });
 });
 
