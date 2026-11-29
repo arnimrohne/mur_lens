@@ -214,6 +214,32 @@ export interface DossierVideo {
   vorschau: Partial<Record<Sprache, string>>;
 }
 
+export type FeiertagGruppe = 'national' | 'hinduistisch' | 'christlich' | 'muslimisch' | 'chinesisch';
+
+/** Ein gesetzlicher Feiertag (Dossier „feiertage“): Hintergrund und wer ihn feiert. */
+export interface DossierFeiertag {
+  id: string;
+  name: Mehrsprachig;
+  gruppe: FeiertagGruppe;
+  /** Wann er im Jahr liegt, z. B. „Oktober/November, nach Hindu-Kalender“. */
+  kalender?: Mehrsprachig;
+  wer?: Mehrsprachig;
+  text: Mehrsprachig;
+  quelle?: string;
+}
+
+/** Ein Feiertagstermin (Kalendertag in Mauritius). */
+export interface DossierTermin {
+  /** JJJJ-MM-TT */
+  datum: string;
+  /** ID aus Dossier.feiertage */
+  feiertag: string;
+  /** z. B. „Ersatztag nach der Sonntagsregel“ */
+  hinweis?: Mehrsprachig;
+  /** Datum noch nicht endgültig (Mondsichtung). */
+  vorlaeufig?: boolean;
+}
+
 export interface Dossier {
   id: string;
   rubrik: RubrikId;
@@ -223,6 +249,9 @@ export interface Dossier {
   bild?: DossierBild;
   karte?: DossierKarte;
   video?: DossierVideo;
+  /** Nur im Feiertags-Dossier: die Feiertage und ihre Termine. */
+  feiertage?: DossierFeiertag[];
+  termine?: DossierTermin[];
   warum?: Mehrsprachig;
   entwicklung?: Mehrsprachig;
   chronik: DossierEreignis[];
