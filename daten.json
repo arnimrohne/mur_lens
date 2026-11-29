@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-11-30T01:10:00+04:00",
- "laeufe": 16,
+ "stand": "2026-11-30T01:20:00+04:00",
+ "laeufe": 17,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -2455,6 +2455,54 @@
        ]
       }
      }
+    },
+    {
+     "zeit": "2026-11-27T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Fieber aphteuse: Virus bestätigt, Impfung wird vorbereitet",
+     "text": "Die Lebensmittel- und Umweltsicherheitsbehörde ANSSA hat am 26. November das Maul- und Klauenseuche-Virus bestätigt. Die Ergebnisse zum Serotyp werden bis zum 28. November erwartet. Parallel wurden Proben nach Botswana geschickt.\n\nDie Regierung bereitet eine Impfung vor, unterstützt von der Indian Ocean Commission und der FAO.\n\nDie Angaben stammen aus den Kabinettsbeschlüssen vom 27. November 2026.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3145"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Fièvre aphteuse : virus confirmé, vaccination en préparation",
+       "text": "L’ANSSA a confirmé le 26 novembre la présence du virus de la fièvre aphteuse. Les résultats sur le sérotype sont attendus d’ici le 28 novembre ; des échantillons ont aussi été envoyés au Botswana.\n\nLe gouvernement prépare une vaccination, avec l’appui de la Commission de l’océan Indien et de la FAO.\n\nLes informations proviennent des décisions du Conseil des ministres du 27 novembre 2026."
+      },
+      "en": {
+       "titel": "Foot-and-mouth disease: virus confirmed, vaccination being prepared",
+       "text": "ANSSA confirmed the presence of the foot-and-mouth disease virus on 26 November. Serotype results are expected by 28 November; samples have also been sent to Botswana.\n\nThe government is preparing a vaccination programme, with support from the Indian Ocean Commission and the FAO.\n\nThe information comes from Cabinet decisions of 27 November 2026."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius ist die Maul- und Klauenseuche bestätigt worden. Die Ergebnisse zur Virusvariante werden bis zum 28. November erwartet. Die Regierung bereitet eine Impfung vor, unterstützt von der Indian Ocean Commission und der FAO. Bereits am 26. November waren Blutproben von 30 Rindern in Quarantäne negativ getestet worden.",
+       "stichpunkte": [
+        "Maul- und Klauenseuche bestätigt",
+        "Serotyp-Ergebnis bis 28. November erwartet",
+        "Impfung wird vorbereitet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La fièvre aphteuse est confirmée à Maurice. Les résultats sur le sérotype sont attendus d’ici le 28 novembre. Le gouvernement prépare une vaccination, avec l’appui de la Commission de l’océan Indien et de la FAO. Déjà le 26 novembre, les tests sur 30 bovins en quarantaine étaient négatifs.",
+       "stichpunkte": [
+        "Fièvre aphteuse confirmée à Maurice",
+        "Résultats du sérotype attendus d’ici le 28 novembre",
+        "Vaccination en préparation"
+       ]
+      },
+      "en": {
+       "sprechtext": "Foot-and-mouth disease has been confirmed in Mauritius. Results on the serotype are expected by 28 November. The government is preparing a vaccination programme with support from the Indian Ocean Commission and the FAO. Already on 26 November, tests on 30 cattle in quarantine were negative.",
+       "stichpunkte": [
+        "Foot-and-mouth disease confirmed in Mauritius",
+        "Serotype results expected by 28 November",
+        "Vaccination programme being prepared"
+       ]
+      }
+     }
     }
    ]
   },
@@ -2518,6 +2566,54 @@
        ]
       }
      }
+    },
+    {
+     "zeit": "2026-11-27T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Firmenliquidation: Lohnforderungen sollen besser abgesichert werden",
+     "text": "Laut Regierung werden Beschäftigte bei Firmenliquidationen oft nicht vollständig bezahlt, weil ihre Forderungen hinter gesicherten Gläubigern wie Banken stehen. Der Arbeitsminister soll deshalb Gespräche mit den Banken führen.\n\nDie Angaben stammen aus den Kabinettsbeschlüssen vom 27. November 2026.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3145"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Liquidation d’entreprises : mieux protéger les salaires dus",
+       "text": "Selon le gouvernement, les salariés ne sont souvent pas payés intégralement en cas de liquidation, car leurs créances passent après celles des créanciers garantis, dont les banques. Le ministre du Travail doit consulter les banques.\n\nLes informations proviennent des décisions du Conseil des ministres du 27 novembre 2026."
+      },
+      "en": {
+       "titel": "Company liquidations: better protection for wages owed",
+       "text": "According to the government, workers are often not paid in full when a company is liquidated, because their claims rank behind secured creditors, including banks. The Labour Minister is to consult the banks.\n\nThe information comes from Cabinet decisions of 27 November 2026."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei Firmenliquidationen bekommen Beschäftigte laut Regierung oft nicht ihr volles Geld. Ihre Forderungen stehen meist hinter gesicherten Gläubigern wie Banken. Der Arbeitsminister soll deshalb mit den Banken sprechen. Zuvor hatte die Redaktion bereits über dieses Thema berichtet.",
+       "stichpunkte": [
+        "Löhne oft nicht vollständig bezahlt",
+        "Vorrang gesicherter Gläubiger wie Banken",
+        "Arbeitsminister spricht mit Banken"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Lors de la liquidation d’une entreprise, les salariés ne sont souvent pas payés intégralement, selon le gouvernement. Leurs créances passent après celles des créanciers garantis, dont les banques. Le ministre du Travail doit donc consulter les banques. Auparavant, la rédaction avait déjà traité ce sujet.",
+       "stichpunkte": [
+        "Salaires souvent non payés intégralement",
+        "Créanciers garantis, dont les banques, d’abord",
+        "Le ministre du Travail consulte les banques"
+       ]
+      },
+      "en": {
+       "sprechtext": "When a company is liquidated, workers are often not paid in full, according to the government. Their claims rank behind secured creditors, including banks. The Labour Minister is therefore to consult the banks. Earlier, the newsroom had already covered this topic.",
+       "stichpunkte": [
+        "Wages often not paid in full",
+        "Secured creditors such as banks rank first",
+        "Labour Minister to consult banks"
+       ]
+      }
+     }
     }
    ]
   },
@@ -2575,6 +2671,54 @@
        "stichpunkte": [
         "Cabinet approves central pensions bureau",
         "Expert commission presents final report"
+       ]
+      }
+     }
+    },
+    {
+     "zeit": "2026-11-27T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Rentenreform: Expertenbericht vorgelegt, Kabinett billigt Verwaltungsbehörde",
+     "text": "Die Expertenkommission hat ihren Abschlussbericht vorgelegt. Das Kabinett hat die Empfehlungen für das Central Pensions Administration Bureau gebilligt; der Bericht soll auf der Website des Finanzministeriums veröffentlicht werden.\n\nLaut Regierung soll die staatliche Altersrente ab dem 1. Januar 2027 gelten, der National Pensions and Provident Fund ab dem 1. Juli 2027.\n\nDie Angaben stammen aus den Kabinettsbeschlüssen vom 27. November 2026.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3145"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Réforme des pensions : rapport d’experts remis, administration centrale approuvée",
+       "text": "La commission d’experts a remis son rapport final. Le Conseil des ministres a approuvé les recommandations pour le Central Pensions Administration Bureau ; le rapport doit être publié sur le site du ministère des Finances.\n\nSelon le gouvernement, la pension de vieillesse de l’État s’appliquera dès le 1er janvier 2027, et le National Pensions and Provident Fund dès le 1er juillet 2027.\n\nLes informations proviennent des décisions du Conseil des ministres du 27 novembre 2026."
+      },
+      "en": {
+       "titel": "Pension reform: expert report submitted, central administration approved",
+       "text": "The expert commission has submitted its final report. Cabinet approved the recommendations for the Central Pensions Administration Bureau; the report is to be published on the Ministry of Finance website.\n\nAccording to the government, the State Age Pension applies from 1 January 2027 and the National Pensions and Provident Fund from 1 July 2027.\n\nThe information comes from Cabinet decisions of 27 November 2026."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei der Rentenreform hat der Ministerrat am Freitag den Abschlussbericht der Expertenkommission zur Kenntnis genommen. Außerdem billigte er die Empfehlungen für eine zentrale Rentenverwaltung. Laut Regierung gilt die staatliche Altersrente ab dem 1. Januar 2027. Zuvor hatte die Redaktion bereits über die zentrale Rentenverwaltung berichtet.",
+       "stichpunkte": [
+        "Expertenbericht zur Rentenreform liegt vor",
+        "Zentrale Rentenverwaltung gebilligt",
+        "Altersrente ab 1. Januar 2027"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans la réforme des pensions, le Conseil des ministres a pris note vendredi du rapport final de la commission d’experts. Il a aussi approuvé les recommandations pour une administration centrale des pensions. Selon le gouvernement, la pension de vieillesse de l’État s’appliquera dès le 1er janvier 2027. Auparavant, la rédaction avait déjà évoqué cette administration centrale.",
+       "stichpunkte": [
+        "Rapport final de la commission d’experts",
+        "Administration centrale des pensions approuvée",
+        "Pension de vieillesse dès le 1er janvier 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the pension reform, the Council of Ministers took note on Friday of the expert commission’s final report. It also approved the recommendations for a central pensions administration. According to the government, the State Age Pension applies from 1 January 2027. Earlier, the newsroom had already covered this administration.",
+       "stichpunkte": [
+        "Expert commission’s final report received",
+        "Central pensions administration approved",
+        "State Age Pension from 1 January 2027"
        ]
       }
      }
@@ -2817,6 +2961,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "schulkalender-2027",
+   "rubrik": "alltag",
+   "titel": "Schulkalender 2027: Unterricht beginnt am 12. Januar",
+   "status": "aktiv",
+   "erstellt": "2026-11-27T12:00:00+04:00",
+   "aktualisiert": "2026-11-27T12:00:00+04:00",
+   "warTop": false,
+   "updates": [
+    {
+     "zeit": "2026-11-27T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Schulkalender 2027: Unterricht beginnt am 12. Januar",
+     "text": "Das Bildungsministerium hat den Schulkalender 2027 für Grund- und weiterführende Schulen veröffentlicht. Das erste Trimester läuft vom 11. Januar bis 26. März, das zweite vom 12. April bis 9. Juli, das dritte vom 9. August bis 28. Oktober 2027.\n\nDer Unterricht aller Klassen beginnt am 12. Januar.\n\nDie Angaben stammen aus der Mitteilung des Bildungsministeriums vom 27. November 2026.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3143"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Calendrier scolaire 2027 : rentrée des classes le 12 janvier",
+       "text": "Le ministère de l’Éducation a publié le calendrier scolaire 2027 pour les écoles primaires et secondaires. Le premier trimestre va du 11 janvier au 26 mars, le deuxième du 12 avril au 9 juillet, le troisième du 9 août au 28 octobre 2027.\n\nToutes les classes reprennent le 12 janvier.\n\nLes informations proviennent du communiqué du ministère de l’Éducation du 27 novembre 2026."
+      },
+      "en": {
+       "titel": "School calendar 2027: classes resume on 12 January",
+       "text": "The Ministry of Education has published the school calendar for 2027 for primary and secondary schools. The first term runs from 11 January to 26 March, the second from 12 April to 9 July, and the third from 9 August to 28 October 2027.\n\nAll classes resume on 12 January.\n\nThe information comes from the Ministry of Education communiqué of 27 November 2026."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Schulkalender 2027 steht fest. Das erste Trimester beginnt am 11. Januar und endet am 26. März. Das zweite läuft vom 12. April bis 9. Juli, das dritte vom 9. August bis 28. Oktober. Alle Klassen fangen am 12. Januar wieder an.",
+       "stichpunkte": [
+        "Trimester 1: 11. Januar bis 26. März",
+        "Trimester 2: 12. April bis 9. Juli",
+        "Trimester 3: 9. August bis 28. Oktober"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le calendrier scolaire 2027 est publié. Le premier trimestre va du 11 janvier au 26 mars. Le deuxième court du 12 avril au 9 juillet, le troisième du 9 août au 28 octobre. Toutes les classes reprennent le 12 janvier.",
+       "stichpunkte": [
+        "Trimestre 1 : 11 janvier au 26 mars",
+        "Trimestre 2 : 12 avril au 9 juillet",
+        "Trimestre 3 : 9 août au 28 octobre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The school calendar for 2027 has been published. The first term runs from 11 January to 26 March. The second runs from 12 April to 9 July, and the third from 9 August to 28 October. All classes resume on 12 January.",
+       "stichpunkte": [
+        "Term 1: 11 January to 26 March",
+        "Term 2: 12 April to 9 July",
+        "Term 3: 9 August to 28 October"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -3002,9 +3205,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-11-30T01:10:00+04:00",
-  "de": "Auf Mauritius sind die Wasserreserven am 26. November nur noch zu 44 Prozent gefüllt. Nach einer Meldung könnten fünf Reservoirs bis zum 20. Januar nicht mehr nutzbar sein.",
-  "fr": "Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %. Selon une publication, cinq réservoirs pourraient ne plus être exploitables d’ici au 20 janvier.",
-  "en": "On 26 November the island’s reservoirs were only 44% full. According to one report, five reservoirs could no longer be usable by 20 January."
+  "zeit": "2026-11-30T01:20:00+04:00",
+  "de": "Am Freitag hat das Kabinett die Empfehlungen für eine zentrale Rentenverwaltung gebilligt und den Expertenbericht zur Kenntnis genommen. Die Maul- und Klauenseuche ist bestätigt, eine Impfung wird vorbereitet.",
+  "fr": "Vendredi, le Conseil des ministres a approuvé une administration centrale des pensions et pris note du rapport d’experts. La fièvre aphteuse est confirmée, une vaccination est en préparation.",
+  "en": "On Friday Cabinet approved a central pensions administration and took note of the expert report. Foot-and-mouth disease is confirmed and a vaccination is being prepared."
  }
 }
