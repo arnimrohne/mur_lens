@@ -12,6 +12,11 @@
       "Mauritiern": "[[ maʊrˈiːtsiɐn ]]",
       "Black River": "Bläck Riwer",
       "Chagos": "Tschagos",
+      "nordöstlich": "[[ nˈɔrtœstlɪç ]]",
+      "April": "[[ aprˈɪl ]]",
+      "Hintergrund": "[[ hˈɪntɜɡrʊnt ]]",
+      "Hintergründe": "[[ hˈɪntɜɡrʏndə ]]",
+      "Hintergründen": "[[ hˈɪntɜɡrʏndən ]]",
       "London": "[[ lˈɔndɔn ]]",
       "Londons": "[[ lˈɔndɔns ]]",
       "Londoner": "[[ lˈɔndɔnɜ ]]",
@@ -135,8 +140,7 @@
       "Freitag",
       "Samstag",
       "Sonntag",
-      "Inselrat"
-    ]
+      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen"]
   },
   "fr": {
     "woerter": {
