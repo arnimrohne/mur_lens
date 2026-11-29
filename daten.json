@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "stand": "2026-11-29T11:50:00+04:00",
- "laeufe": 14,
+ "stand": "2026-11-29T21:40:00+04:00",
+ "laeufe": 15,
  "topics": [
   {
    "id": "3g-abschaltung",
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Das 3G-Mobilfunknetz verschwindet bis spätestens 2028",
    "updates": [
     {
@@ -140,7 +140,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "MMM erinnert an Azor Adélaïde – 55 Jahre nach seinem Tod",
    "updates": [
     {
@@ -202,7 +202,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "umwelt",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Bebaute Flächen sollen nicht über 24 % wachsen",
    "updates": [
     {
@@ -503,7 +503,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Wettbewerbsbehörde verlängert Amnestie um drei Monate",
    "updates": [
     {
@@ -596,7 +596,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "justiz",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Quatre-Bornes: Drogen für Rs 400.000 sichergestellt",
    "updates": [
     {
@@ -687,7 +687,7 @@
    "erstellt": "2026-11-26T12:00:00+04:00",
    "ort": "Rodrigues",
    "rubrik": "alltag",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Rodrigues feiert zehn Tage lang Festival Kréol",
    "updates": [
     {
@@ -748,7 +748,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "alltag",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Digitaler Führerschein: Gewerkschaft meldet Bedenken an",
    "updates": [
     {
@@ -784,7 +784,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-23T12:00:00+04:00",
    "rubrik": "soziales",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "16 Tage gegen Gewalt: Domestic Abuse Act im Mittelpunkt",
    "updates": [
     {
@@ -860,7 +860,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-25T12:00:00+04:00",
    "rubrik": "sport",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Handball-Clubpokal: Nur noch USBBRH im Halbfinale",
    "updates": [
     {
@@ -1152,7 +1152,7 @@
    "erstellt": "2026-11-26T12:00:00+04:00",
    "ort": "Port-Louis",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Jugendkriminalität: Streit um Sonderausschuss und Strafmündigkeit",
    "updates": [
     {
@@ -1220,7 +1220,7 @@
    "erstellt": "2026-11-26T12:00:00+04:00",
    "ort": "Le Morne",
    "rubrik": "alltag",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Le Morne: Rs 124 Millionen für Schutz von Berg und Besuchern",
    "updates": [
     {
@@ -1256,7 +1256,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-18T12:00:00+04:00",
    "rubrik": "umwelt",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Maul- und Klauenseuche im Parlament",
    "updates": [
     {
@@ -1318,7 +1318,7 @@
    "erstellt": "2026-11-26T12:00:00+04:00",
    "ort": "Port-Louis",
    "rubrik": "justiz",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Mordprozess: Verteidigung zweifelt an Erstickungsbefund",
    "updates": [
     {
@@ -1386,7 +1386,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Oppositionsführer fordert „echten Dialog“",
    "updates": [
     {
@@ -1419,7 +1419,7 @@
    "erstellt": "2026-11-26T12:00:00+04:00",
    "ort": "Roche-Bois",
    "rubrik": "umwelt",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Müll-Umladestation Roche-Bois: Verlegung kommt nicht voran",
    "updates": [
     {
@@ -1651,7 +1651,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Tourismus: Über 1,26 Millionen Besucher bis Mitte November",
    "updates": [
     {
@@ -1758,7 +1758,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "„Mauritius Vision 2050“: Entwicklungsplan soll 2027 fertig sein",
    "updates": [
     {
@@ -1974,7 +1974,7 @@
    "aktualisiert": "2026-11-26T12:00:00+04:00",
    "erstellt": "2026-11-25T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Jeetun: Mauritius kann „das Singapur Afrikas“ werden",
    "updates": [
     {
@@ -3002,8 +3002,8 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-11-29T11:50:00+04:00",
-  "de": "Die Wasserreserven der Insel sind am 26. November nur noch zu 44 Prozent gefüllt. Nach einer Meldung könnten fünf Reservoirs bis zum 20. Januar nicht mehr nutzbar sein.",
+  "zeit": "2026-11-29T21:40:00+04:00",
+  "de": "Auf Mauritius sind die Wasserreserven am 26. November nur noch zu 44 Prozent gefüllt. Nach einer Meldung könnten fünf Reservoirs bis zum 20. Januar nicht mehr nutzbar sein.",
   "fr": "Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %. Selon une publication, cinq réservoirs pourraient ne plus être exploitables d’ici au 20 janvier.",
   "en": "On 26 November the island’s reservoirs were only 44% full. According to one report, five reservoirs could no longer be usable by 20 January."
  }
