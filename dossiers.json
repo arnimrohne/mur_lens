@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-11-29T18:00:00+04:00",
+ "stand": "2026-11-29T19:00:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -1134,7 +1134,7 @@
   {
    "id": "feiertage",
    "rubrik": "alltag",
-   "stand": "2026-11-29T18:00:00+04:00",
+   "stand": "2026-11-29T19:00:00+04:00",
    "titel": {
     "de": "Feiertage auf Mauritius",
     "fr": "Les jours fériés à Maurice",
@@ -1220,6 +1220,19 @@
       "en": "1 February and 2 November become public holidays. To keep the number of days off from rising, the Assumption and All Saints’ Day have alternated ever since."
      },
      "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "datum": "2001",
+     "datumI18n": {
+      "fr": "2001",
+      "en": "2001"
+     },
+     "text": {
+      "de": "Der 2. November, Tag der Ankunft der Vertragsarbeiter, ist ab 2001 gesetzlicher Feiertag.",
+      "fr": "Le 2 novembre, jour de l'arrivée des travailleurs engagés, est férié à partir de 2001.",
+      "en": "2 November, the day of the Arrival of Indentured Labourers, becomes a public holiday from 2001."
+     },
+     "quelle": "https://culture.govmu.org/mach/?p=7296"
     },
     {
      "datum": "2019",
@@ -1405,9 +1418,9 @@
       "en": "1 and 2 January"
      },
      "wer": {
-      "de": "Alle",
-      "fr": "Tout le monde",
-      "en": "Everyone"
+      "de": "Alle Gemeinschaften.",
+      "fr": "Toutes les communautés.",
+      "en": "All communities."
      },
      "text": {
       "de": "Mauritius feiert den Jahreswechsel an zwei Feiertagen. Viele Familien feiern in der Silvesternacht, um Mitternacht gibt es Feuerwerk.",
@@ -1419,7 +1432,22 @@
       "de": "Neujahr folgt dem gregorianischen Kalender und ist eines der wenigen Feste, die alle Gemeinschaften der Insel gemeinsam feiern. Mauritius gönnt sich dafür zwei Feiertage, den 1. und den 2. Januar.\n\nDer Jahreswechsel fällt in den Südsommer. Viele Familien verbringen die Silvesternacht zusammen, um Mitternacht gibt es überall auf der Insel Feuerwerk.",
       "fr": "Le Nouvel An suit le calendrier grégorien et fait partie des rares fêtes célébrées ensemble par toutes les communautés de l'île. Maurice s'accorde pour cela deux jours fériés, le 1er et le 2 janvier.\n\nLe passage à la nouvelle année tombe en plein été austral. Beaucoup de familles passent la nuit du réveillon ensemble, et des feux d'artifice éclatent partout sur l'île à minuit.",
       "en": "New Year follows the Gregorian calendar and is one of the few festivals celebrated together by all the island’s communities. Mauritius allows itself two public holidays for it, 1 and 2 January.\n\nThe new year falls in the southern summer. Many families spend New Year’s Eve together, and fireworks go off all over the island at midnight."
-     }
+     },
+     "wo": {
+      "de": "In der Silvesternacht gibt es überall auf der Insel Feuerwerk, viele Hotels veranstalten eigene. Die Polizei ist in dieser Nacht verstärkt unterwegs.",
+      "fr": "La nuit du réveillon, des feux d'artifice éclatent partout sur l'île, et beaucoup d'hôtels organisent les leurs. La police renforce sa présence cette nuit-là.",
+      "en": "On New Year’s Eve there are fireworks all over the island, and many hotels hold their own. The police step up their presence that night."
+     },
+     "quellen": [
+      {
+       "name": "allAfrica / L'Express – Feuerwerk",
+       "url": "https://fr.allafrica.com/stories/202512310305.html"
+      },
+      {
+       "name": "allAfrica – Sicherheit",
+       "url": "https://fr.allafrica.com/stories/202512290350.html"
+      }
+     ]
     },
     {
      "id": "thaipoosam-cavadee",
@@ -1435,9 +1463,9 @@
       "en": "January/February, by the Tamil calendar"
      },
      "wer": {
-      "de": "Tamilische Hindus",
-      "fr": "Hindous tamouls",
-      "en": "Tamil Hindus"
+      "de": "Tamilische Hindus: 2022 gaben rund 64.000 Menschen „Tamil“ oder „Tamil Hindu“ als Religion an.",
+      "fr": "Les hindous tamouls : en 2022, environ 64 000 personnes ont déclaré « tamoul » ou « hindou tamoul » comme religion.",
+      "en": "Tamil Hindus: in 2022 around 64,000 people gave “Tamil” or “Tamil Hindu” as their religion."
      },
      "text": {
       "de": "Fest zu Ehren des Gottes Murugan. Gläubige tragen den Cavadee, einen mit Blumen geschmückten Holzbogen, in einer Prozession zum Tempel; manche durchstechen dabei Wangen und Zunge mit Nadeln.",
@@ -1449,7 +1477,31 @@
       "de": "Thaipoosam erinnert an den Sieg des Gottes Murugan über den Dämon Surapadman. Murugan kämpfte dabei mit einer göttlichen Lanze, dem Vel, die ihm seine Mutter Parvati gegeben hatte. Gefeiert wird am Vollmond des tamilischen Monats Thai.\n\nDer Cavadee (Kavadi) ist eine Last, die Gläubige auf sich nehmen, um Murugan um Hilfe zu bitten, oft für einen kranken Angehörigen, oder um eine geistige Schuld auszugleichen. Vorher fasten sie, essen vegetarisch und beten regelmäßig. Manche durchstechen Haut, Zunge oder Wangen mit kleinen Lanzen.\n\nNach Mauritius kamen Tamilen schon ab 1727 als Handwerker, die meisten aber nach 1835 als Vertragsarbeiter für die Zuckerrohrfelder: Rund ein Viertel aller indischen Vertragsarbeiter stammte aus der Region Madras. Thaipoosam ist ihr wichtigstes Fest, mit großen Prozessionen zu den Murugan-Tempeln der Insel.",
       "fr": "Thaipoosam rappelle la victoire du dieu Murugan sur le démon Surapadman. Murugan combattit avec une lance divine, le vel, que lui avait donnée sa mère Parvati. La fête a lieu à la pleine lune du mois tamoul de Thai.\n\nLe cavadee (kavadi) est un fardeau que les fidèles prennent sur eux pour implorer l'aide de Murugan, souvent pour un proche malade, ou pour s'acquitter d'une dette spirituelle. Avant, ils jeûnent, mangent végétarien et prient régulièrement. Certains se percent la peau, la langue ou les joues de petites lances.\n\nLes Tamouls sont arrivés à Maurice dès 1727 comme artisans, mais surtout après 1835 comme travailleurs engagés dans les champs de canne : environ un quart de tous les engagés indiens venaient de la région de Madras. Thaipoosam est leur principale fête, avec de grandes processions vers les temples de Murugan de l'île.",
       "en": "Thaipoosam marks the victory of the god Murugan over the demon Surapadman. Murugan fought with a divine spear, the vel, given to him by his mother Parvati. It is celebrated at the full moon of the Tamil month of Thai.\n\nThe cavadee (kavadi) is a burden that devotees take on to ask Murugan for help, often for a sick relative, or to settle a spiritual debt. Beforehand they fast, eat vegetarian food and pray regularly. Some pierce their skin, tongue or cheeks with small spears.\n\nTamils first came to Mauritius as craftsmen from 1727, but most arrived after 1835 as indentured labourers for the sugar cane fields: around a quarter of all Indian indentured labourers came from the Madras region. Thaipoosam is their most important festival, with large processions to the island’s Murugan temples."
-     }
+     },
+     "wo": {
+      "de": "Prozessionen mit dem Cavadee vom Fluss zu den Murugan-Tempeln (Kovil) im ganzen Land. Die größte führt zum Tempel Kovil Montagne; jeder Tempel hat sein eigenes Programm.",
+      "fr": "Processions avec le cavadee de la rivière jusqu'aux temples de Murugan (kovil) dans tout le pays. La plus grande mène au Kovil Montagne ; chaque temple a son propre programme.",
+      "en": "Processions with the cavadee from the river to the Murugan temples (kovil) across the country. The largest goes to the Kovil Montagne temple; each temple has its own programme."
+     },
+     "traeger": {
+      "de": "Die Mauritius Tamil Temples Federation koordiniert die Feiern landesweit, auch mit den Behörden für die Sicherheit. Der Mauritius Tamil Cultural Centre Trust veranstaltet begleitende Kulturprogramme.",
+      "fr": "La Mauritius Tamil Temples Federation coordonne les célébrations dans tout le pays, notamment avec les autorités pour la sécurité. Le Mauritius Tamil Cultural Centre Trust organise des programmes culturels.",
+      "en": "The Mauritius Tamil Temples Federation coordinates the celebrations nationwide, including with the authorities on security. The Mauritius Tamil Cultural Centre Trust organises accompanying cultural programmes."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Le Mauricien – Thaipoosam Cavadee",
+       "url": "https://lemauricien.com/article/thaipoosam-cavadee-f%C3%AAte-reconnaissance-et-d%C3%A9votion"
+      },
+      {
+       "name": "Regierung – Thaipoosam Cavadee 2024",
+       "url": "https://govmu.org/EN/newsgov/SitePages/Thaipoosam-Cavadee-2024--Musical-artists-from-Chennai-to-perform-from-18-to-22-January-in-Mauritius.aspx"
+      }
+     ]
     },
     {
      "id": "abschaffung-sklaverei",
@@ -1465,9 +1517,9 @@
       "en": "1 February"
      },
      "wer": {
-      "de": "Alle, besonders die kreolische Bevölkerung",
-      "fr": "Tout le monde, en particulier la population créole",
-      "en": "Everyone, especially the Creole population"
+      "de": "Landesweites Gedenken, besonders der kreolischen Bevölkerung (rund 27 Prozent).",
+      "fr": "Commémoration nationale, en particulier pour la population créole (environ 27 %).",
+      "en": "A national commemoration, especially for the Creole population (around 27%)."
      },
      "text": {
       "de": "Erinnert an das Ende der Sklaverei auf Mauritius 1835. Viele Kreolen stammen von Menschen ab, die aus Afrika und Madagaskar als Sklaven auf die Insel gebracht wurden.",
@@ -1479,7 +1531,31 @@
       "de": "Unter niederländischer und vor allem französischer Herrschaft wurden Menschen aus Afrika, vor allem aus dem Gebiet des heutigen Mosambik, und aus Madagaskar als Sklaven nach Mauritius gebracht, um auf den Plantagen zu arbeiten. Am 1. Februar 1835 wurde die Sklaverei in der britischen Kolonie abgeschafft.\n\nEng mit dem Tag verbunden ist der Berg Le Morne Brabant im Südwesten der Insel. Dorthin flohen entlaufene Sklaven, die Marrons. Der Überlieferung nach stürzten sich Geflüchtete in den Tod, als nach der Befreiung Polizisten anrückten, weil sie fürchteten, wieder versklavt zu werden. Le Morne ist heute UNESCO-Welterbe.\n\nDie Nachfahren der Versklavten bilden einen großen Teil der kreolischen Bevölkerung, rund ein Viertel der Einwohner. Der 1. Februar ist für sie ein Tag der Erinnerung.",
       "fr": "Sous la domination néerlandaise puis surtout française, des personnes venues d'Afrique, principalement de l'actuel Mozambique, et de Madagascar furent amenées à Maurice comme esclaves pour travailler dans les plantations. Le 1er février 1835, l'esclavage fut aboli dans la colonie britannique.\n\nLa montagne du Morne Brabant, dans le sud-ouest de l'île, est étroitement liée à cette date. Des esclaves en fuite, les marrons, s'y réfugiaient. Selon la tradition, des fugitifs se jetèrent dans le vide à l'arrivée de policiers après l'abolition, craignant d'être de nouveau asservis. Le Morne est aujourd'hui inscrit au patrimoine mondial de l'UNESCO.\n\nLes descendants des esclaves forment une grande partie de la population créole, environ un quart des habitants. Le 1er février est pour eux un jour de mémoire.",
       "en": "Under Dutch and above all French rule, people from Africa, mainly from what is now Mozambique, and from Madagascar were brought to Mauritius as slaves to work on the plantations. On 1 February 1835 slavery was abolished in the British colony.\n\nThe mountain of Le Morne Brabant in the south-west of the island is closely linked to the date. Runaway slaves, the maroons, fled there. According to tradition, fugitives leapt to their deaths when police arrived after emancipation, fearing they would be enslaved again. Le Morne is now a UNESCO World Heritage Site.\n\nThe descendants of enslaved people make up a large part of the Creole population, around a quarter of the inhabitants. For them, 1 February is a day of remembrance."
-     }
+     },
+     "wo": {
+      "de": "Am Vortag Kranzniederlegungen am Bassin des Esclaves in Pamplemousses, an der historischen Stätte Frederik Hendrik in Vieux Grand Port und am Sklavendenkmal in Pointe Canon (Mahébourg). Am 1. Februar eine Zeremonie am Internationalen Denkmal der Sklavenroute in Le Morne und die offizielle Feier am öffentlichen Strand von Le Morne, mit dem Premierminister.",
+      "fr": "La veille, dépôts de gerbes au Bassin des Esclaves à Pamplemousses, au site historique Frederik Hendrik à Vieux Grand Port et au monument aux esclaves de Pointe Canon (Mahébourg). Le 1er février, cérémonie au Monument international de la route de l'esclave au Morne et célébration officielle à la plage publique du Morne, en présence du Premier ministre.",
+      "en": "The day before, wreaths are laid at the Bassin des Esclaves in Pamplemousses, at the Frederik Hendrik historic site in Vieux Grand Port and at the slave monument at Pointe Canon (Mahébourg). On 1 February there is a ceremony at the International Slave Route Monument at Le Morne and the official celebration on Le Morne public beach, attended by the Prime Minister."
+     },
+     "traeger": {
+      "de": "Kulturministerium mit dem Le Morne Heritage Trust Fund, dem Nelson Mandela Centre for African Culture und dem National Heritage Fund.",
+      "fr": "Le ministère des Arts et de la Culture avec le Le Morne Heritage Trust Fund, le Nelson Mandela Centre for African Culture et le National Heritage Fund.",
+      "en": "The Ministry of Arts and Culture with the Le Morne Heritage Trust Fund, the Nelson Mandela Centre for African Culture and the National Heritage Fund."
+     },
+     "quellen": [
+      {
+       "name": "Top FM – 191. Jahrestag",
+       "url": "https://topfm.mu/maurice-commemore-le-191e-anniversaire-de-labolition-de-lesclavage-avec-des-ceremonies-et-un"
+      },
+      {
+       "name": "Maurice Info – 1. Februar 2026",
+       "url": "https://www.maurice-info.mu/2026/02/02/le-devoir-de-memoire-au-coeur-de-lunite-nationale-mauricienne.html"
+      },
+      {
+       "name": "Wikipedia – Mauritian Creoles",
+       "url": "https://en.wikipedia.org/wiki/Mauritian_Creoles"
+      }
+     ]
     },
     {
      "id": "fruehlingsfest",
@@ -1495,9 +1571,9 @@
       "en": "January/February, by the Chinese calendar"
      },
      "wer": {
-      "de": "Sino-Mauritier",
-      "fr": "Sino-Mauriciens",
-      "en": "Sino-Mauritians"
+      "de": "Sino-Mauritier, nach Schätzungen rund 3 Prozent der Bevölkerung. Als Religion gaben 2022 nur rund 5.000 Menschen „buddhistisch“ oder „chinesisch“ an.",
+      "fr": "Les Sino-Mauriciens, environ 3 % de la population selon les estimations. En 2022, seules quelque 5 000 personnes ont déclaré « bouddhiste » ou « chinois » comme religion.",
+      "en": "Sino-Mauritians, an estimated 3% of the population. In 2022 only around 5,000 people gave “Buddhist” or “Chinese” as their religion."
      },
      "text": {
       "de": "Das chinesische Neujahr. Rot steht für Glück, Speisen werden reichlich aufgetischt, Verwandte und Freunde bekommen den traditionellen Wachskuchen. Knallkörper sollen böse Geister vertreiben.",
@@ -1509,7 +1585,31 @@
       "de": "Das Frühlingsfest ist das chinesische Neujahr nach dem Mondkalender. Es fällt auf einen Neumond zwischen dem 21. Januar und dem 20. Februar und markiert das Ende des Winters. Traditionell ehrt man dabei Gottheiten und Ahnen.\n\nChinesen kamen in mehreren Wellen nach Mauritius: in den 1780er-Jahren mehr als 3.000 Auswanderer aus Kanton, die in Port-Louis das „Camp des Chinois“ gründeten, im 19. Jahrhundert Händler aus Fujian und Kanton. Ihre Läden fand man bald auf der ganzen Insel. Mauritius ist das einzige Land Afrikas, in dem das Frühlingsfest gesetzlicher Feiertag ist.\n\nIn der Woche davor wird das Haus geputzt. Am Vorabend trifft sich die Familie zum großen Essen, Knallkörper vertreiben böse Geister. Am Neujahrstag verschenkt man den Wachskuchen (Niangao) und rote Umschläge mit Geld; in Chinatown in Port-Louis gibt es Drachen- und Löwentänze.",
       "fr": "La fête du Printemps est le Nouvel An chinois selon le calendrier lunaire. Elle tombe à une nouvelle lune entre le 21 janvier et le 20 février et marque la fin de l'hiver. Traditionnellement, on y honore les divinités et les ancêtres.\n\nLes Chinois sont arrivés à Maurice par vagues : dans les années 1780, plus de 3 000 émigrants venus de Canton, qui fondèrent le « camp des Chinois » à Port-Louis, puis au XIXe siècle des commerçants du Fujian et de Canton. Leurs boutiques se répandirent bientôt dans toute l'île. Maurice est le seul pays d'Afrique où la fête du Printemps est un jour férié légal.\n\nLa semaine précédente, on fait le grand ménage. La veille, la famille se réunit pour un grand repas, et les pétards chassent les mauvais esprits. Le jour de l'An, on offre le gâteau cire (niangao) et des enveloppes rouges ; à Chinatown, à Port-Louis, ont lieu les danses du dragon et du lion.",
       "en": "The Spring Festival is Chinese New Year by the lunar calendar. It falls on a new moon between 21 January and 20 February and marks the end of winter. Traditionally, deities and ancestors are honoured.\n\nThe Chinese came to Mauritius in several waves: in the 1780s more than 3,000 emigrants from Canton, who founded the “Camp des Chinois” in Port Louis, and in the 19th century traders from Fujian and Canton. Their shops soon spread across the island. Mauritius is the only country in Africa where the Spring Festival is a statutory public holiday.\n\nIn the week before, the house is cleaned. On New Year’s Eve the family gathers for a big dinner, and firecrackers ward off evil spirits. On New Year’s Day people give wax cake (niangao) and red envelopes with money; in Chinatown in Port Louis there are dragon and lion dances."
-     }
+     },
+     "wo": {
+      "de": "Hauptschauplatz ist Chinatown in Port-Louis: am Vorabend eine große Parade, am Neujahrstag Drachen- und Löwentänze. Familien besuchen die Pagoden. Im September folgt das Chinatown Food & Cultural Festival.",
+      "fr": "Le cœur de la fête est Chinatown à Port-Louis : la veille, un grand défilé ; le jour de l'An, danses du dragon et du lion. Les familles se rendent aux pagodes. En septembre a lieu le Chinatown Food & Cultural Festival.",
+      "en": "The main stage is Chinatown in Port Louis: a big parade on the eve, dragon and lion dances on New Year’s Day. Families visit the pagodas. The Chinatown Food & Cultural Festival follows in September."
+     },
+     "traeger": {
+      "de": "Die Parade am Vorabend richtet seit 2018 das Chinesische Kulturzentrum aus, gemeinsam mit der Botschaft der Volksrepublik China, der chinesischen Gemeinschaft und der Stadt Port-Louis. Das Festival im September veranstaltet die Chinese Chamber of Commerce.",
+      "fr": "Depuis 2018, le défilé de la veille est organisé par le Centre culturel chinois avec l'ambassade de Chine, la communauté chinoise et la mairie de Port-Louis. Le festival de septembre est organisé par la Chinese Chamber of Commerce.",
+      "en": "Since 2018 the eve-of-festival parade has been organised by the China Cultural Centre with the Chinese Embassy, the Chinese community and Port Louis City Council. The September festival is organised by the Chinese Chamber of Commerce."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Chinesische Botschaft – Frühlingsfest auf Mauritius",
+       "url": "https://mu.china-embassy.gov.cn/eng/sgxw/201902/t20190225_6578107.htm"
+      },
+      {
+       "name": "ilemaurice.im – Chinatown Festival",
+       "url": "https://www.ilemaurice.im/en/the-chinatown-festival/"
+      }
+     ]
     },
     {
      "id": "maha-shivaratree",
@@ -1525,9 +1625,9 @@
       "en": "February/March, by the Hindu calendar"
      },
      "wer": {
-      "de": "Hindus",
-      "fr": "Hindous",
-      "en": "Hindus"
+      "de": "Hindus: 2022 rund 590.000 Menschen, 47,9 Prozent der Bevölkerung.",
+      "fr": "Les hindous : environ 590 000 personnes en 2022, soit 47,9 % de la population.",
+      "en": "Hindus: around 590,000 people in 2022, 47.9% of the population."
      },
      "text": {
       "de": "Fest zu Ehren des Gottes Shiva. Pilger in Weiß tragen geschmückte Holzbögen (Kanwar) zum See Ganga Talao, um dort heiliges Wasser zu schöpfen.",
@@ -1539,7 +1639,31 @@
       "de": "Maha Shivaratree, die „große Nacht Shivas“, ehrt einen der drei Hauptgötter des Hinduismus. Das Fest erinnert an die Hochzeit von Shiva und Parvati und an Shivas kosmischen Tanz. Es steht für die Überwindung von Dunkelheit und Unwissenheit; Gläubige fasten, beten und meditieren.\n\nAuf Mauritius ist es das wichtigste hinduistische Fest. Ziel ist der Kratersee Ganga Talao (Grand Bassin) im Süden. Der Überlieferung nach träumte um 1887 ein Priester aus Triolet, dass das Wasser des Sees aus dem Ganges stamme; 1898 zog die erste Pilgergruppe dorthin. Für die Nachfahren der Vertragsarbeiter wurde der See so zur Verbindung mit dem heiligen Fluss in Indien.\n\nBis zu einer halben Million Pilger gehen heute zum See, viele zu Fuß von zu Hause, mit selbst gebauten Kanwar, kleinen Schreinen für Shiva. Am Eingang steht seit 2007 die Shiva-Statue Mangal Mahadev, die höchste Statue der Insel.",
       "fr": "Maha Shivaratree, la « grande nuit de Shiva », honore l'un des trois grands dieux de l'hindouisme. La fête rappelle le mariage de Shiva et Parvati et la danse cosmique de Shiva. Elle symbolise la victoire sur les ténèbres et l'ignorance ; les fidèles jeûnent, prient et méditent.\n\nÀ Maurice, c'est la fête hindoue la plus importante. Le but est le lac de cratère de Ganga Talao (Grand Bassin), dans le sud. Selon la tradition, vers 1887, un prêtre de Triolet rêva que l'eau du lac venait du Gange ; en 1898, le premier groupe de pèlerins s'y rendit. Pour les descendants des travailleurs engagés, le lac devint ainsi un lien avec le fleuve sacré de l'Inde.\n\nJusqu'à un demi-million de pèlerins se rendent aujourd'hui au lac, beaucoup à pied depuis chez eux, avec des kanwar faits main, de petits autels dédiés à Shiva. À l'entrée se dresse depuis 2007 la statue de Shiva Mangal Mahadev, la plus haute de l'île.",
       "en": "Maha Shivaratree, the “great night of Shiva”, honours one of the three main gods of Hinduism. The festival recalls the marriage of Shiva and Parvati and Shiva’s cosmic dance. It stands for overcoming darkness and ignorance; devotees fast, pray and meditate.\n\nIn Mauritius it is the most important Hindu festival. The destination is the crater lake of Ganga Talao (Grand Bassin) in the south. According to tradition, around 1887 a priest from Triolet dreamt that the lake’s water came from the Ganges; in 1898 the first group of pilgrims made the journey. For the descendants of the indentured labourers, the lake became a link to the sacred river in India.\n\nUp to half a million pilgrims now go to the lake, many on foot from home, carrying hand-made kanwar, small shrines to Shiva. Since 2007 the Shiva statue Mangal Mahadev, the tallest statue on the island, has stood at the entrance."
-     }
+     },
+     "wo": {
+      "de": "Wallfahrt zum Kratersee Ganga Talao (Grand Bassin), oft tagelang zu Fuß mit selbst gebauten Kanwar. Am See werden Opfergaben gebracht und Gebete mit dem Seewasser gesprochen.",
+      "fr": "Pèlerinage au lac de cratère de Ganga Talao (Grand Bassin), souvent à pied pendant plusieurs jours avec des kanwar faits main. Au lac, on dépose des offrandes et l'on prie avec l'eau du lac.",
+      "en": "Pilgrimage to the crater lake of Ganga Talao (Grand Bassin), often on foot for days with hand-made kanwar. At the lake, offerings are made and prayers are said with the lake water."
+     },
+     "traeger": {
+      "de": "Die Wallfahrt organisieren die Hindu Maha Sabha und die Sanatan Dharma Temples Federation. Eine nationale Task Force unter Vorsitz des Premierministers, mit Ministerien und soziokulturellen Verbänden, kümmert sich um Infrastruktur, Sicherheit, Verkehr und Gesundheitsversorgung.",
+      "fr": "Le pèlerinage est organisé par la Hindu Maha Sabha et la Sanatan Dharma Temples Federation. Une task force nationale présidée par le Premier ministre, avec des ministères et des associations socioculturelles, gère infrastructures, sécurité, circulation et services de santé.",
+      "en": "The pilgrimage is organised by the Hindu Maha Sabha and the Sanatan Dharma Temples Federation. A national task force chaired by the Prime Minister, with ministries and socio-cultural associations, handles infrastructure, security, traffic and health services."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Mauritius Times – Grand Bassin",
+       "url": "https://www.mauritiustimes.com/mt/grand-bassin-the-untold-story-of-its-transformation-into-a-national-pilgrimage-site/"
+      },
+      {
+       "name": "allAfrica – National Task Force",
+       "url": "https://allafrica.com/stories/202111260112.html"
+      }
+     ]
     },
     {
      "id": "eid-ul-fitr",
@@ -1555,9 +1679,9 @@
       "en": "moves through the year, by the Islamic lunar calendar"
      },
      "wer": {
-      "de": "Muslime",
-      "fr": "Musulmans",
-      "en": "Muslims"
+      "de": "Muslime: 2022 rund 225.000 Menschen, 18,2 Prozent der Bevölkerung.",
+      "fr": "Les musulmans : environ 225 000 personnes en 2022, soit 18,2 % de la population.",
+      "en": "Muslims: around 225,000 people in 2022, 18.2% of the population."
      },
      "text": {
       "de": "Ende des Fastenmonats Ramadan, ein Tag des Danks und der Freude mit besonderen Gebeten in den Moscheen. Der genaue Tag steht erst fest, wenn der Neumond gesichtet ist.",
@@ -1569,7 +1693,31 @@
       "de": "Eid-ul-Fitr ist eines der beiden großen Feste des Islam. Es fällt auf den ersten Tag des Monats Schawwal und beendet den Ramadan, in dem Gläubige von der Morgendämmerung bis Sonnenuntergang fasten. Weil der islamische Kalender ein reiner Mondkalender ist, wandert das Fest jedes Jahr um etwa elf Tage nach vorn.\n\nDie meisten Muslime auf Mauritius stammen von indischen Vertragsarbeitern ab, die ab 1834 vor allem aus Bihar kamen; dazu kamen Händler aus Gujarat. Heute sind rund 18 Prozent der Bevölkerung Muslime.\n\nDer Tag beginnt mit einem gemeinsamen Gebet in der Moschee. Danach besucht man Verwandte, beschenkt sich und isst zusammen.",
       "fr": "L'Eid-ul-Fitr est l'une des deux grandes fêtes de l'islam. Elle tombe le premier jour du mois de chawwal et clôt le ramadan, pendant lequel les fidèles jeûnent de l'aube au coucher du soleil. Le calendrier musulman étant purement lunaire, la fête avance chaque année d'environ onze jours.\n\nLa plupart des musulmans de Maurice descendent de travailleurs engagés indiens arrivés à partir de 1834, surtout du Bihar ; s'y ajoutent des commerçants du Gujarat. Aujourd'hui, environ 18 % de la population est musulmane.\n\nLa journée commence par une prière commune à la mosquée. On rend ensuite visite à la famille, on échange des cadeaux et on partage des repas.",
       "en": "Eid-ul-Fitr is one of the two major festivals of Islam. It falls on the first day of the month of Shawwal and ends Ramadan, during which believers fast from dawn to sunset. Because the Islamic calendar is purely lunar, the festival moves forward by about eleven days each year.\n\nMost Muslims in Mauritius are descended from Indian indentured labourers who arrived from 1834, mainly from Bihar; they were joined by traders from Gujarat. Today around 18% of the population is Muslim.\n\nThe day begins with a communal prayer at the mosque. Afterwards people visit relatives, exchange gifts and share meals."
-     }
+     },
+     "wo": {
+      "de": "Morgens Gebete in den Moscheen; die größte Versammlung ist an der Jummah-Moschee in Port-Louis. Danach Familienbesuche und Geschenke.",
+      "fr": "Le matin, prières dans les mosquées ; le plus grand rassemblement a lieu à la mosquée Jummah de Port-Louis. Ensuite, visites en famille et cadeaux.",
+      "en": "Morning prayers in the mosques; the largest gathering is at the Jummah Mosque in Port Louis. Then family visits and presents."
+     },
+     "traeger": {
+      "de": "Die Hilal-Kommission der Jummah-Moschee beobachtet den Neumond und verkündet, wann das Fest beginnt. Wird der Mond nicht gesehen, dauert der Ramadan 30 Tage.",
+      "fr": "Le comité Hilal de la mosquée Jummah observe la nouvelle lune et annonce le début de la fête. Si la lune n'est pas observée, le ramadan dure 30 jours.",
+      "en": "The Hilal committee of the Jummah Mosque watches for the new moon and announces when the festival begins. If the moon is not sighted, Ramadan lasts 30 days."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "allAfrica – Eid 2025",
+       "url": "https://fr.allafrica.com/stories/202503300028.html"
+      },
+      {
+       "name": "Jummah Masjid Mauritius",
+       "url": "https://jummahmasjid.org/"
+      }
+     ]
     },
     {
      "id": "unabhaengigkeit",
@@ -1585,9 +1733,9 @@
       "en": "12 March"
      },
      "wer": {
-      "de": "Alle",
-      "fr": "Tout le monde",
-      "en": "Everyone"
+      "de": "Alle.",
+      "fr": "Tout le monde.",
+      "en": "Everyone."
      },
      "text": {
       "de": "Nationalfeiertag: Am 12. März 1968 wurde Mauritius von Großbritannien unabhängig, am 12. März 1992 wurde es Republik.",
@@ -1599,7 +1747,27 @@
       "de": "Am 12. März 1968 wurde Mauritius von Großbritannien unabhängig. Vorausgegangen war ein jahrzehntelanger Kampf vor allem der Labour Party (MLP), die 1948 die ersten Wahlen gewann. Auf der Konferenz im Londoner Lancaster House im September 1965 wurde die Unabhängigkeit grundsätzlich vereinbart; erster Premierminister wurde Seewoosagur Ramgoolam.\n\nKurz vor der Unabhängigkeit trennte Großbritannien das Chagos-Archipel ab, ein Streit, der bis heute andauert (siehe Dossier Chagos).\n\nAm 12. März 1992 wurde Mauritius Republik; seitdem ist ein Präsident statt der britischen Königin Staatsoberhaupt. Der Nationalfeiertag erinnert an beide Ereignisse.",
       "fr": "Le 12 mars 1968, Maurice est devenue indépendante du Royaume-Uni, au terme d'une lutte de plusieurs décennies menée surtout par le Parti travailliste (MLP), vainqueur des premières élections en 1948. L'indépendance fut acquise sur le principe lors de la conférence de Lancaster House à Londres en septembre 1965 ; Seewoosagur Ramgoolam devint le premier Premier ministre.\n\nPeu avant l'indépendance, le Royaume-Uni détacha l'archipel des Chagos, un différend qui dure encore (voir le dossier Chagos).\n\nLe 12 mars 1992, Maurice est devenue une république ; depuis, un président et non plus la reine britannique est chef de l'État. La fête nationale rappelle ces deux événements.",
       "en": "On 12 March 1968 Mauritius became independent from Britain, after a struggle of several decades led above all by the Labour Party (MLP), which won the first elections in 1948. Independence was agreed in principle at the Lancaster House conference in London in September 1965; Seewoosagur Ramgoolam became the first Prime Minister.\n\nShortly before independence, Britain detached the Chagos Archipelago, a dispute that continues to this day (see the Chagos explainer).\n\nOn 12 March 1992 Mauritius became a republic; since then a president rather than the British queen has been head of state. The national day commemorates both events."
-     }
+     },
+     "wo": {
+      "de": "Fahnenzeremonie und Parade auf dem Champ de Mars in Port-Louis, wo die Flagge 1968 zum ersten Mal gehisst wurde, danach Reden und ein Kulturprogramm. Oft ist ein ausländischer Gast dabei, 2025 etwa Indiens Premierminister.",
+      "fr": "Cérémonie du drapeau et défilé au Champ de Mars à Port-Louis, où le drapeau fut hissé pour la première fois en 1968, suivis de discours et d'un spectacle culturel. Un invité étranger est souvent présent, en 2025 par exemple le Premier ministre indien.",
+      "en": "A flag ceremony and parade at the Champ de Mars in Port Louis, where the flag was first raised in 1968, followed by speeches and a cultural programme. There is often a foreign guest of honour, in 2025 for example India’s Prime Minister."
+     },
+     "traeger": {
+      "de": "Die Regierung.",
+      "fr": "Le gouvernement.",
+      "en": "The government."
+     },
+     "quellen": [
+      {
+       "name": "Wikipedia – Champ de Mars Racecourse",
+       "url": "https://en.wikipedia.org/wiki/Champ_de_Mars_Racecourse"
+      },
+      {
+       "name": "Mega Business – 12. März 2025",
+       "url": "https://business.mega.mu/2025/03/10/national-celebrations-of-march-12-narendra-modi-chief-guest-in-mauritius-early-on-the-morning-of-the-11th/"
+      }
+     ]
     },
     {
      "id": "ougadi",
@@ -1615,9 +1783,9 @@
       "en": "March/April, by the Hindu calendar"
      },
      "wer": {
-      "de": "Telugu- und Marathi-Gemeinschaft",
-      "fr": "Communautés télougou et marathi",
-      "en": "Telugu and Marathi communities"
+      "de": "Die Telugu-Gemeinschaft (2022 rund 25.000 Menschen mit „Telugu“ als Religionsangabe); am selben Tag die Marathi-Gemeinschaft (rund 19.000) mit Gudi Padwa.",
+      "fr": "La communauté télougou (environ 25 000 personnes ont déclaré « télougou » comme religion en 2022) ; le même jour, la communauté marathi (environ 19 000) avec Gudi Padwa.",
+      "en": "The Telugu community (around 25,000 people gave “Telugu” as their religion in 2022); on the same day the Marathi community (around 19,000) with Gudi Padwa."
      },
      "text": {
       "de": "Neujahrsfest der Telugu-Gemeinschaft; die Marathi-Gemeinschaft feiert zur gleichen Zeit ihr Neujahr Gudi Padwa.",
@@ -1629,7 +1797,35 @@
       "de": "Ougadi (Ugadi) ist der erste Tag des Jahres im Hindu-Kalender, am ersten Tag des zunehmenden Mondes im Monat Chaitra. Nach alter Überlieferung gilt er als Jahrestag der Erschaffung der Welt. Jedes Jahr trägt einen eigenen Namen in einem Zyklus von 60 Jahren.\n\nGefeiert wird Ougadi vor allem von der Telugu-Gemeinschaft, deren Vorfahren aus Südindien kamen. Die Marathi-Gemeinschaft feiert am selben Tag ihr Neujahr Gudi Padwa: mit einer geschmückten Fahne (Gudi) vor dem Haus und bunten Bodenbildern (Rangoli).\n\nAuf Mauritius ist der Tag ein landesweiter Feiertag.",
       "fr": "Ougadi (Ugadi) est le premier jour de l'année du calendrier hindou, le premier jour de la lune croissante du mois de Chaitra. Selon la tradition, c'est l'anniversaire de la création du monde. Chaque année porte un nom propre dans un cycle de 60 ans.\n\nOugadi est surtout fêté par la communauté télougou, dont les ancêtres venaient du sud de l'Inde. La communauté marathi fête le même jour son Nouvel An, Gudi Padwa : avec un étendard décoré (gudi) devant la maison et des dessins colorés au sol (rangoli).\n\nÀ Maurice, c'est un jour férié national.",
       "en": "Ougadi (Ugadi) is the first day of the year in the Hindu calendar, on the first day of the waxing moon in the month of Chaitra. According to old tradition it is the anniversary of the creation of the world. Each year has its own name in a 60-year cycle.\n\nOugadi is celebrated mainly by the Telugu community, whose ancestors came from southern India. The Marathi community celebrates its New Year, Gudi Padwa, on the same day, with a decorated flag (gudi) in front of the house and colourful floor patterns (rangoli).\n\nIn Mauritius it is a nationwide public holiday."
-     }
+     },
+     "wo": {
+      "de": "Vor allem zu Hause: Das Haus wird geputzt und mit Mangoblättern geschmückt, die Familie nimmt ein rituelles Ölbad und trägt neue Kleider. Dazu Feiern der Telugu-Vereine im ganzen Land.",
+      "fr": "Surtout à la maison : on nettoie la maison et on la décore de feuilles de manguier, la famille prend un bain d'huile rituel et porte des vêtements neufs. S'y ajoutent des fêtes des associations télougou dans tout le pays.",
+      "en": "Mainly at home: the house is cleaned and decorated with mango leaves, the family takes a ritual oil bath and wears new clothes. Telugu associations also hold celebrations across the country."
+     },
+     "traeger": {
+      "de": "Die Mauritius Telugu Maha Sabha mit 98 Zweigvereinen vertritt die Telugu-Gemeinschaft und bestätigt der Regierung jedes Jahr das Datum.",
+      "fr": "La Mauritius Telugu Maha Sabha, avec 98 branches, représente la communauté télougou et confirme chaque année la date au gouvernement.",
+      "en": "The Mauritius Telugu Maha Sabha, with 98 branches, represents the Telugu community and confirms the date to the government each year."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Mauritius Telugu Maha Sabha",
+       "url": "https://mauritiustelugumahasabha.com/index-html/"
+      },
+      {
+       "name": "Unwind Mauritius – Ougadi",
+       "url": "https://unwindmauritius.com/the-island/culture-and-traditions/hindu-traditions-and-celebrations/ougadi/"
+      },
+      {
+       "name": "Metro India – Ugadi in Mauritius",
+       "url": "https://www.metroindia.net/news/articlenews/ugadi-celebrated-in-mauritius-reflects-telugu-roots-33859"
+      }
+     ]
     },
     {
      "id": "tag-der-arbeit",
@@ -1645,9 +1841,9 @@
       "en": "1 May"
      },
      "wer": {
-      "de": "Alle",
-      "fr": "Tout le monde",
-      "en": "Everyone"
+      "de": "Gewerkschaften, Parteien und Beschäftigte.",
+      "fr": "Syndicats, partis et travailleurs.",
+      "en": "Trade unions, parties and workers."
      },
      "text": {
       "de": "Wie in vielen Ländern ein Tag der Solidarität mit den Arbeitnehmerinnen und Arbeitnehmern.",
@@ -1659,7 +1855,31 @@
       "de": "Der 1. Mai erinnert weltweit an den Kampf der Arbeiterbewegung für bessere Arbeitsbedingungen.\n\nAuf Mauritius wurde er am 1. Mai 1938 zum ersten Mal begangen, in einer Zeit, in der Arbeiter auf den Zuckerrohrplantagen um ihre sozialen, politischen und wirtschaftlichen Rechte kämpften. Seit 1950 ist er gesetzlicher Feiertag. Durchgesetzt haben das vor allem Guy Rozemont, Maurice Curé, Pandit Sahadeo und Emmanuel Anquetil, Gründerfiguren der Labour Party und der Gewerkschaften.",
       "fr": "Le 1er mai rappelle partout dans le monde la lutte du mouvement ouvrier pour de meilleures conditions de travail.\n\nÀ Maurice, il fut célébré pour la première fois le 1er mai 1938, à une époque où les travailleurs des plantations de canne luttaient pour leurs droits sociaux, politiques et économiques. Il est férié depuis 1950. On le doit surtout à Guy Rozemont, Maurice Curé, Pandit Sahadeo et Emmanuel Anquetil, figures fondatrices du Parti travailliste et des syndicats.",
       "en": "1 May commemorates the labour movement’s struggle for better working conditions around the world.\n\nIn Mauritius it was first marked on 1 May 1938, at a time when workers on the sugar plantations were fighting for their social, political and economic rights. It has been a public holiday since 1950, thanks above all to Guy Rozemont, Maurice Curé, Pandit Sahadeo and Emmanuel Anquetil, founding figures of the Labour Party and the trade unions."
-     }
+     },
+     "wo": {
+      "de": "Traditionell große Kundgebungen der Parteien in Port-Louis, Rose-Hill und Vacoas, seit die MMM 1975 nach dem Ende eines Versammlungsverbots ihre erste Kundgebung abhielt; dazu Veranstaltungen der Gewerkschaften. 2026 blieben die großen Parteikundgebungen aus, es gab Gewerkschaftstreffen, Kranzniederlegungen und ein Konzert in Port-Louis.",
+      "fr": "Traditionnellement, grands meetings des partis à Port-Louis, Rose-Hill et Vacoas, depuis que le MMM tint son premier rassemblement en 1975 après la levée d'une interdiction ; s'y ajoutent les manifestations syndicales. En 2026, pas de grands meetings : rassemblements syndicaux, dépôts de gerbes et un concert à Port-Louis.",
+      "en": "Traditionally big party rallies in Port Louis, Rose-Hill and Vacoas, ever since the MMM held its first rally in 1975 after a ban on gatherings was lifted, plus trade union events. In 2026 there were no big party rallies, but union gatherings, wreath-layings and a concert in Port Louis."
+     },
+     "traeger": {
+      "de": "Parteien und Gewerkschaften.",
+      "fr": "Partis et syndicats.",
+      "en": "Parties and trade unions."
+     },
+     "quellen": [
+      {
+       "name": "MBC – Kundgebungen zum 1. Mai",
+       "url": "https://www.mbcradio.tv/article/comme-le-veut-la-tradition-les-partis-politiques-organisent-des-meetings-pour-marquer-le-1er"
+      },
+      {
+       "name": "Défi Media – 1. Mai der Gewerkschaften",
+       "url": "https://defimedia.info/1er-mai-les-syndicats-reprennent-la-parole-loin-des-tribunes-politiques"
+      },
+      {
+       "name": "Le Mauricien – Le 1er mai à Maurice",
+       "url": "https://www.lemauricien.com/actualites/societe/le-1er-mai-a-maurice-ce-quon-a-oublie/706017/"
+      }
+     ]
     },
     {
      "id": "mariae-himmelfahrt",
@@ -1675,9 +1895,9 @@
       "en": "15 August, in even years only"
      },
      "wer": {
-      "de": "Katholiken",
-      "fr": "Catholiques",
-      "en": "Catholics"
+      "de": "Katholiken: 2022 rund 308.000 Menschen, 24,9 Prozent der Bevölkerung.",
+      "fr": "Les catholiques : environ 308 000 personnes en 2022, soit 24,9 % de la population.",
+      "en": "Catholics: around 308,000 people in 2022, 24.9% of the population."
      },
      "text": {
       "de": "Katholischer Feiertag. Er ist nur jedes zweite Jahr arbeitsfrei; in den ungeraden Jahren ist stattdessen Allerheiligen Feiertag.",
@@ -1689,7 +1909,35 @@
       "de": "Nach katholischer Lehre wurde Maria, die Mutter Jesu, am Ende ihres Lebens mit Leib und Seele in den Himmel aufgenommen. Papst Pius XII. erklärte das 1950 zum Dogma, gefeiert wird es aber schon seit dem 6. Jahrhundert. Der 15. August ist das älteste Marienfest.\n\nAuf Mauritius ist der Tag nur in geraden Jahren arbeitsfrei. Als Anfang der 2000er-Jahre der 1. Februar und der 2. November neue Feiertage wurden, beschloss die Regierung, Mariä Himmelfahrt und Allerheiligen abwechseln zu lassen, damit die Zahl der freien Tage nicht weiter steigt.\n\nRund ein Viertel der Bevölkerung ist katholisch.",
       "fr": "Selon la doctrine catholique, Marie, mère de Jésus, fut élevée au ciel avec son corps et son âme à la fin de sa vie. Le pape Pie XII en fit un dogme en 1950, mais la fête est célébrée depuis le VIe siècle. Le 15 août est la plus ancienne fête mariale.\n\nÀ Maurice, ce jour n'est chômé que les années paires. Lorsque le 1er février et le 2 novembre devinrent fériés au début des années 2000, le gouvernement décida de faire alterner l'Assomption et la Toussaint pour ne pas augmenter davantage le nombre de jours chômés.\n\nEnviron un quart de la population est catholique.",
       "en": "According to Catholic teaching, Mary, the mother of Jesus, was taken up body and soul into heaven at the end of her life. Pope Pius XII declared this a dogma in 1950, but the feast has been celebrated since the 6th century. 15 August is the oldest Marian feast.\n\nIn Mauritius the day is a holiday only in even years. When 1 February and 2 November became new public holidays in the early 2000s, the government decided to alternate the Assumption and All Saints’ Day so that the number of days off would not rise any further.\n\nAround a quarter of the population is Catholic."
-     }
+     },
+     "wo": {
+      "de": "Messen in den Kirchen, eine wird im Fernsehen übertragen; in den Familien gibt es traditionell den „gâteau Marie“. Bis 1972 zog am 15. August eine große Wallfahrt mit bis zu 10.000 Pilgern zum Monument Marie Reine de la Paix in Port-Louis.",
+      "fr": "Messes dans les églises, dont une retransmise à la télévision ; dans les familles, on prépare traditionnellement le « gâteau Marie ». Jusqu'en 1972, un grand pèlerinage réunissait le 15 août jusqu'à 10 000 fidèles au monument Marie Reine de la Paix à Port-Louis.",
+      "en": "Masses in the churches, one of them broadcast on television; families traditionally make “gâteau Marie”. Until 1972 a large pilgrimage with up to 10,000 people went to the Marie Reine de la Paix monument in Port Louis on 15 August."
+     },
+     "traeger": {
+      "de": "Die katholische Diözese Port-Louis.",
+      "fr": "Le diocèse catholique de Port-Louis.",
+      "en": "The Catholic Diocese of Port Louis."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "allAfrica – Assomption 2026",
+       "url": "https://fr.allafrica.com/stories/202608150022.html"
+      },
+      {
+       "name": "Le Mauricien – 15 août à Marie Reine de la Paix",
+       "url": "https://www.lemauricien.com/article/les-15-aou%CC%82t-a-marie-reine-de-la-paix-de-1943-a-1955/"
+      },
+      {
+       "name": "Le Mauricien – Assomption",
+       "url": "https://www.lemauricien.com/actualites/societe/ce-lundi-15-aout-les-catholiques-celebrent-lassomption-de-marie/508160/"
+      }
+     ]
     },
     {
      "id": "ganesh-chaturthi",
@@ -1705,9 +1953,9 @@
       "en": "August/September, by the Hindu calendar"
      },
      "wer": {
-      "de": "Marathi-Gemeinschaft und weitere Hindus",
-      "fr": "Communauté marathi et autres hindous",
-      "en": "The Marathi community and other Hindus"
+      "de": "Die Marathi-Gemeinschaft (2022 rund 19.000 Menschen mit „Marathi“ als Religionsangabe) und viele weitere Hindus.",
+      "fr": "La communauté marathi (environ 19 000 personnes ont déclaré « marathi » comme religion en 2022) et beaucoup d'autres hindous.",
+      "en": "The Marathi community (around 19,000 people gave “Marathi” as their religion in 2022) and many other Hindus."
      },
      "text": {
       "de": "Geburtstag des Gottes Ganesha, der für Weisheit steht und Hindernisse aus dem Weg räumt. Gefeiert am vierten Tag des Mondmonats.",
@@ -1719,7 +1967,35 @@
       "de": "Ganesh Chaturthi feiert den elefantenköpfigen Gott Ganesha: den Gott der Neuanfänge, der Weisheit und des Glücks, der Hindernisse aus dem Weg räumt. Deshalb wird er zu Beginn neuer Vorhaben angerufen.\n\nZum Fest werden Ganesha-Figuren zu Hause und auf geschmückten Bühnen aufgestellt. Gläubige beten, fasten und teilen Süßigkeiten, besonders Modak, die Lieblingsspeise Ganeshas. Zum Abschluss werden die Figuren mit Musik und Gesang in einer Prozession zum Wasser gebracht und in einem Fluss oder im Meer versenkt.\n\nDas Fest kam mit der Marathi-Gemeinschaft aus dem heutigen Maharashtra. Auf Mauritius wird es seit 1896 gefeiert und ist heute gesetzlicher Feiertag.",
       "fr": "Ganesh Chaturthi célèbre le dieu à tête d'éléphant Ganesh : dieu des nouveaux départs, de la sagesse et de la chance, qui écarte les obstacles. On l'invoque donc au début de toute entreprise nouvelle.\n\nPour la fête, des statues de Ganesh sont installées à la maison et sur des estrades décorées. Les fidèles prient, jeûnent et partagent des douceurs, notamment le modak, mets préféré de Ganesh. À la fin, les statues sont portées en procession, avec musique et chants, puis immergées dans une rivière ou dans la mer.\n\nLa fête est arrivée avec la communauté marathi, originaire de l'actuel Maharashtra. Elle est célébrée à Maurice depuis 1896 et est aujourd'hui fériée.",
       "en": "Ganesh Chaturthi celebrates the elephant-headed god Ganesha: the god of new beginnings, wisdom and fortune, who removes obstacles. That is why he is invoked at the start of new undertakings.\n\nFor the festival, Ganesha figures are set up at home and on decorated stages. Devotees pray, fast and share sweets, especially modak, Ganesha’s favourite food. At the end, the figures are carried in procession with music and chanting and immersed in a river or the sea.\n\nThe festival came with the Marathi community from what is now Maharashtra. It has been celebrated in Mauritius since 1896 and is now a public holiday."
-     }
+     },
+     "wo": {
+      "de": "Ganesha-Figuren zu Hause und in den Tempeln, eine nationale Feier an wechselnden Orten (etwa Mont-Roches oder La Vanille, Vacoas). Zum Abschluss werden die Figuren an Stränden wie Pierrefonds und Bain-des-Dames oder an Flüssen versenkt.",
+      "fr": "Statues de Ganesh à la maison et dans les temples, célébration nationale dans des lieux changeants (par exemple Mont-Roches ou La Vanille, Vacoas). À la fin, les statues sont immergées sur des plages comme Pierrefonds et Bain-des-Dames ou dans des rivières.",
+      "en": "Ganesha figures at home and in temples, and a national celebration at changing venues (for example Mont-Roches or La Vanille, Vacoas). At the end the figures are immersed at beaches such as Pierrefonds and Bain-des-Dames or in rivers."
+     },
+     "traeger": {
+      "de": "Die Mauritius Marathi Mandali Federation mit dem Marathi Cultural Centre Trust und der Marathi Speaking Union, zwei Einrichtungen unter dem Kulturministerium.",
+      "fr": "La Mauritius Marathi Mandali Federation avec le Marathi Cultural Centre Trust et la Marathi Speaking Union, deux organismes sous l'égide du ministère des Arts et de la Culture.",
+      "en": "The Mauritius Marathi Mandali Federation with the Marathi Cultural Centre Trust and the Marathi Speaking Union, two bodies under the Ministry of Arts and Culture."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Le Mauricien – Immersion",
+       "url": "https://www.lemauricien.com/actualites/societe/ganesh-chaturthi-ceremonie-dimmersion-a-travers-le-pays/511063/"
+      },
+      {
+       "name": "Kulturministerium – Ganesh Chaturthi",
+       "url": "https://culture.govmu.org/mach/?p=6916"
+      },
+      {
+       "name": "Le Mauricien – Mont-Roches",
+       "url": "https://www.lemauricien.com/actualites/societe/ganesh-chaturthi-des-celebrations-nationales-au-mont-roches-marathi-mitra-mandali-mardi/600127/"
+      }
+     ]
     },
     {
      "id": "divali",
@@ -1735,9 +2011,9 @@
       "en": "October/November, by the Hindu calendar"
      },
      "wer": {
-      "de": "Hindus",
-      "fr": "Hindous",
-      "en": "Hindus"
+      "de": "Hindus: 2022 rund 590.000 Menschen, 47,9 Prozent der Bevölkerung.",
+      "fr": "Les hindous : environ 590 000 personnes en 2022, soit 47,9 % de la population.",
+      "en": "Hindus: around 590,000 people in 2022, 47.9% of the population."
      },
      "text": {
       "de": "Das Lichterfest steht für den Sieg des Guten über das Böse. Früher stellten die Familien Öllämpchen aus Ton vor die Häuser, heute leuchten meist elektrische Lichterketten.",
@@ -1749,7 +2025,31 @@
       "de": "Divali (Diwali), das Lichterfest, steht für den Sieg des Lichts über die Dunkelheit, des Guten über das Böse und des Wissens über die Unwissenheit. Nach einer der bekanntesten Überlieferungen kehrte an diesem Tag der Gott Rama mit seiner Frau Sita nach Ayodhya zurück, und die Menschen erleuchteten den Weg mit Lampen. Verehrt wird auch Lakshmi, die Göttin des Wohlstands.\n\nDas Fest dauert mehrere Tage im Oktober oder November; der Hauptfeiertag ist auf Mauritius arbeitsfrei. Früher stellten die Familien Öllämpchen aus Ton (Diyas) vor ihre Häuser, heute verwandeln vor allem Lichterketten ganze Straßen in ein Lichtermeer.\n\nFamilien kommen zu einem Festessen zusammen, zünden Feuerwerk und teilen Süßigkeiten und Geschenke.",
       "fr": "Divali (Diwali), la fête des lumières, célèbre la victoire de la lumière sur les ténèbres, du bien sur le mal et de la connaissance sur l'ignorance. Selon l'une des traditions les plus connues, le dieu Rama revint ce jour-là à Ayodhya avec son épouse Sita, et les habitants éclairèrent son chemin avec des lampes. On honore aussi Lakshmi, déesse de la prospérité.\n\nLa fête dure plusieurs jours en octobre ou novembre ; le jour principal est férié à Maurice. Autrefois, les familles plaçaient des lampes à huile en terre (diyas) devant leur maison ; aujourd'hui, ce sont surtout des guirlandes électriques qui transforment des rues entières en mer de lumières.\n\nLes familles se réunissent autour d'un repas de fête, tirent des feux d'artifice et partagent douceurs et cadeaux.",
       "en": "Divali (Diwali), the festival of lights, celebrates the victory of light over darkness, good over evil and knowledge over ignorance. According to one of the best-known traditions, the god Rama returned to Ayodhya with his wife Sita on this day, and people lit the way with lamps. Lakshmi, the goddess of prosperity, is also worshipped.\n\nThe festival lasts several days in October or November; the main day is a public holiday in Mauritius. Families used to place clay oil lamps (diyas) in front of their homes; today strings of lights turn whole streets into a sea of light.\n\nFamilies gather for a festive meal, set off fireworks and share sweets and presents."
-     }
+     },
+     "wo": {
+      "de": "Lichter an Häusern und Straßen im ganzen Land. Das Kulturministerium veranstaltet in der Woche davor nationale und regionale Divali-Feiern mit Konzerten, zuletzt etwa in Triolet und Souillac.",
+      "fr": "Des lumières sur les maisons et dans les rues de tout le pays. La semaine précédente, le ministère des Arts et de la Culture organise des célébrations nationales et régionales avec des concerts, récemment à Triolet et Souillac.",
+      "en": "Lights on houses and streets across the country. In the week before, the Ministry of Arts and Culture holds national and regional Divali celebrations with concerts, recently in Triolet and Souillac."
+     },
+     "traeger": {
+      "de": "Das Kulturministerium, zum Teil mit der Tourismusbehörde (MTPA).",
+      "fr": "Le ministère des Arts et de la Culture, en partie avec l'office du tourisme (MTPA).",
+      "en": "The Ministry of Arts and Culture, partly with the tourism authority (MTPA)."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Events Mauritius – Divali Celebration",
+       "url": "https://eventsmauritius.travel/en-uk/divali-celebration"
+      },
+      {
+       "name": "Frolic – Divali in Mauritius",
+       "url": "https://frolic.mu/divali-is-around-the-corner-experience-the-indian-festival-of-lights-in-mauritius/"
+      }
+     ]
     },
     {
      "id": "allerheiligen",
@@ -1765,9 +2065,9 @@
       "en": "1 November, in odd years only"
      },
      "wer": {
-      "de": "Katholiken",
-      "fr": "Catholiques",
-      "en": "Catholics"
+      "de": "Katholiken: 2022 rund 308.000 Menschen.",
+      "fr": "Les catholiques : environ 308 000 personnes en 2022.",
+      "en": "Catholics: around 308,000 people in 2022."
      },
      "text": {
       "de": "Katholischer Feiertag im Wechsel mit Mariä Himmelfahrt: Allerheiligen ist in ungeraden Jahren arbeitsfrei, 2027 also direkt vor dem 2. November.",
@@ -1779,7 +2079,23 @@
       "de": "An Allerheiligen ehrt die katholische Kirche alle Heiligen, auch die, die keinen eigenen Gedenktag haben. Den 1. November legte die Kirche im 9. Jahrhundert fest. Am Tag danach, Allerseelen, wird traditionell der Verstorbenen gedacht.\n\nAuf Mauritius ist Allerheiligen nur in ungeraden Jahren arbeitsfrei, im Wechsel mit Mariä Himmelfahrt. In diesen Jahren folgen zwei Feiertage aufeinander: Allerheiligen am 1. und die Ankunft der Vertragsarbeiter am 2. November.",
       "fr": "À la Toussaint, l'Église catholique honore tous les saints, y compris ceux qui n'ont pas de fête propre. Elle a fixé la date du 1er novembre au IXe siècle. Le lendemain, jour des morts, on se souvient traditionnellement des défunts.\n\nÀ Maurice, la Toussaint n'est chômée que les années impaires, en alternance avec l'Assomption. Ces années-là, deux jours fériés se suivent : la Toussaint le 1er et l'arrivée des travailleurs engagés le 2 novembre.",
       "en": "On All Saints’ Day the Catholic Church honours all the saints, including those without a feast day of their own. The Church fixed 1 November in the 9th century. The following day, All Souls’ Day, is traditionally devoted to the dead.\n\nIn Mauritius All Saints’ Day is a holiday only in odd years, alternating with the Assumption. In those years two public holidays follow each other: All Saints’ Day on 1 November and the Arrival of Indentured Labourers on 2 November."
-     }
+     },
+     "wo": {
+      "de": "Messen in den katholischen Kirchen.",
+      "fr": "Messes dans les églises catholiques.",
+      "en": "Masses in the Catholic churches."
+     },
+     "traeger": {
+      "de": "Die katholische Diözese Port-Louis.",
+      "fr": "Le diocèse catholique de Port-Louis.",
+      "en": "The Catholic Diocese of Port Louis."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      }
+     ]
     },
     {
      "id": "ankunft-vertragsarbeiter",
@@ -1795,9 +2111,9 @@
       "en": "2 November"
      },
      "wer": {
-      "de": "Alle, besonders Nachfahren der indischen Vertragsarbeiter",
-      "fr": "Tout le monde, en particulier les descendants des travailleurs engagés indiens",
-      "en": "Everyone, especially descendants of the Indian indentured labourers"
+      "de": "Landesweites Gedenken, besonders der Nachfahren der Vertragsarbeiter, rund zwei Drittel der Bevölkerung. Feiertag ist der 2. November seit 2001.",
+      "fr": "Commémoration nationale, en particulier pour les descendants des travailleurs engagés, environ deux tiers de la population. Le 2 novembre est férié depuis 2001.",
+      "en": "A national commemoration, especially for the descendants of the indentured labourers, around two thirds of the population. 2 November has been a public holiday since 2001."
      },
      "text": {
       "de": "Am 2. November 1834 kamen die ersten 36 Vertragsarbeiter aus Kalkutta mit dem Schiff Atlas an. Bis 1920 landeten rund 700.000 indische Vertragsarbeiter im Aapravasi Ghat in Port-Louis; ihre Nachfahren stellen heute die Mehrheit der Bevölkerung.",
@@ -1809,7 +2125,23 @@
       "de": "Mit dem Ende der Sklaverei, auf Mauritius am 1. Februar 1835, brauchten die Zuckerrohrplantagen neue Arbeitskräfte. Die britische Kolonialverwaltung holte sie aus Indien: als Vertragsarbeiter (Indentured Labourers), die sich für meist fünf Jahre verpflichteten. Die ersten 36 kamen schon wenige Monate vorher, am 2. November 1834, mit dem Schiff Atlas an.\n\nMauritius war die erste britische Kolonie, die dieses System im großen Stil nutzte. Allein von 1849 bis 1923 kam rund eine halbe Million Menschen durch das Einwanderungsdepot Aapravasi Ghat in Port-Louis. Die Plantagenbesitzer suchten billigere Arbeitskräfte, weil die befreiten Sklaven höhere Löhne und bessere Lebensbedingungen forderten. Nach Ablauf ihres Vertrags konnten die Arbeiter zurückkehren, die meisten blieben aber: Bis 1922 waren nur rund 160.000 nach Indien zurückgegangen.\n\nHeute haben rund zwei Drittel der Mauritier indische Vorfahren. Das Aapravasi Ghat ist seit 2006 UNESCO-Welterbe; am 2. November finden dort Gedenkfeiern statt.",
       "fr": "Avec la fin de l'esclavage, à Maurice le 1er février 1835, les plantations de canne avaient besoin de nouveaux bras. L'administration coloniale britannique les fit venir d'Inde : des travailleurs engagés, sous contrat généralement pour cinq ans. Les 36 premiers arrivèrent quelques mois plus tôt déjà, le 2 novembre 1834, à bord de l'Atlas.\n\nMaurice fut la première colonie britannique à recourir à ce système à grande échelle. Rien qu'entre 1849 et 1923, environ un demi-million de personnes passèrent par le dépôt d'immigration de l'Aapravasi Ghat à Port-Louis. Les planteurs cherchaient une main-d'œuvre moins chère, car les anciens esclaves libérés réclamaient de meilleurs salaires et conditions de vie. À la fin de leur contrat, les engagés pouvaient repartir, mais la plupart restèrent : en 1922, seuls quelque 160 000 étaient retournés en Inde.\n\nAujourd'hui, environ deux tiers des Mauriciens ont des ancêtres indiens. L'Aapravasi Ghat est inscrit au patrimoine mondial de l'UNESCO depuis 2006 ; des commémorations s'y tiennent le 2 novembre.",
       "en": "With the end of slavery, in Mauritius on 1 February 1835, the sugar plantations needed new workers. The British colonial administration brought them from India as indentured labourers, usually bound for five years. The first 36 had already arrived a few months earlier, on 2 November 1834, on the ship Atlas.\n\nMauritius was the first British colony to use this system on a large scale. Between 1849 and 1923 alone, around half a million people passed through the Aapravasi Ghat immigration depot in Port Louis. Planters wanted cheaper labour because the freed slaves were demanding higher wages and better living conditions. At the end of their contracts the labourers could go back, but most stayed: by 1922 only around 160,000 had returned to India.\n\nToday around two thirds of Mauritians have Indian ancestors. The Aapravasi Ghat has been a UNESCO World Heritage Site since 2006; commemorations are held there on 2 November."
-     }
+     },
+     "wo": {
+      "de": "Gedenkfeier am Aapravasi Ghat in Port-Louis: Kranzniederlegungen von Präsident, Premierminister, Oppositionsführer, Bürgermeister und Diplomaten, unter anderem Indiens und Südafrikas, dazu Reden und Kulturprogramm.",
+      "fr": "Commémoration à l'Aapravasi Ghat de Port-Louis : dépôts de gerbes par le président, le Premier ministre, le leader de l'opposition, le lord-maire et des diplomates, notamment de l'Inde et de l'Afrique du Sud, suivis de discours et d'un programme culturel.",
+      "en": "A commemoration at the Aapravasi Ghat in Port Louis: wreaths are laid by the President, Prime Minister, Leader of the Opposition, Lord Mayor and diplomats, including those of India and South Africa, followed by speeches and a cultural programme."
+     },
+     "traeger": {
+      "de": "Kulturministerium und Aapravasi Ghat Trust Fund.",
+      "fr": "Le ministère des Arts et de la Culture et l'Aapravasi Ghat Trust Fund.",
+      "en": "The Ministry of Arts and Culture and the Aapravasi Ghat Trust Fund."
+     },
+     "quellen": [
+      {
+       "name": "Kulturministerium – 191. Jahrestag",
+       "url": "https://culture.govmu.org/mach/?p=7296"
+      }
+     ]
     },
     {
      "id": "weihnachten",
@@ -1825,9 +2157,9 @@
       "en": "25 December"
      },
      "wer": {
-      "de": "Christen und viele andere",
-      "fr": "Chrétiens et bien d’autres",
-      "en": "Christians and many others"
+      "de": "Christen: 2022 rund 398.000 Menschen (32,3 Prozent), davon rund 308.000 Katholiken.",
+      "fr": "Les chrétiens : environ 398 000 personnes en 2022 (32,3 %), dont quelque 308 000 catholiques.",
+      "en": "Christians: around 398,000 people in 2022 (32.3%), around 308,000 of them Catholic."
      },
      "text": {
       "de": "Christliches Fest der Geburt Jesu, auf Mauritius mitten im Südsommer. Gefeiert wird weit über die christliche Gemeinschaft hinaus.",
@@ -1839,7 +2171,31 @@
       "de": "Weihnachten feiert die Geburt Jesu Christi und ist eines der wichtigsten christlichen Feste. Die Vorbereitung beginnt mit dem Advent, gefeiert wird am 25. Dezember.\n\nAuf Mauritius fällt Weihnachten in den Hochsommer. Rund ein Drittel der Bevölkerung ist christlich, die meisten katholisch. Kulturell feiern auch viele mit, die nicht christlich sind.",
       "fr": "Noël célèbre la naissance de Jésus-Christ et compte parmi les plus grandes fêtes chrétiennes. La préparation commence avec l'Avent ; la fête a lieu le 25 décembre.\n\nÀ Maurice, Noël tombe en plein été. Environ un tiers de la population est chrétienne, majoritairement catholique. Mais beaucoup de non-chrétiens la fêtent aussi.",
       "en": "Christmas celebrates the birth of Jesus Christ and is one of the most important Christian festivals. Preparation begins with Advent, and it is celebrated on 25 December.\n\nIn Mauritius Christmas falls in high summer. Around a third of the population is Christian, most of them Catholic. But many non-Christians celebrate it too."
-     }
+     },
+     "wo": {
+      "de": "Weihnachtsmessen in den Kirchen; die Hauptkirche der Katholiken ist die Kathedrale Saint-Louis in Port-Louis, Bischofssitz seit 1847. Im Dezember gibt es große Märkte, etwa am Caudan Waterfront.",
+      "fr": "Messes de Noël dans les églises ; l'église principale des catholiques est la cathédrale Saint-Louis à Port-Louis, siège épiscopal depuis 1847. En décembre ont lieu de grands marchés, par exemple au Caudan Waterfront.",
+      "en": "Christmas masses in the churches; the main Catholic church is Saint-Louis Cathedral in Port Louis, a bishop’s seat since 1847. In December there are big markets, for example at Caudan Waterfront."
+     },
+     "traeger": {
+      "de": "Die katholische Diözese Port-Louis und die anderen Kirchen.",
+      "fr": "Le diocèse catholique de Port-Louis et les autres Églises.",
+      "en": "The Catholic Diocese of Port Louis and the other churches."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "allAfrica – Kathedrale Saint-Louis",
+       "url": "https://fr.allafrica.com/stories/202508270483.html"
+      },
+      {
+       "name": "Expat.com – Réveillon à Maurice",
+       "url": "https://www.expat.com/fr/expat-mag/12252-votre-premier-reveillon-a-maurice-idees-et-bons-plans-pour-les-fetes.html"
+      }
+     ]
     }
    ],
    "termine": [
@@ -2051,6 +2407,134 @@
     {
      "name": "Wikipedia – Gudi Padwa",
      "url": "https://en.wikipedia.org/wiki/Gudi_Padwa"
+    },
+    {
+     "name": "allAfrica / L'Express – Feuerwerk",
+     "url": "https://fr.allafrica.com/stories/202512310305.html"
+    },
+    {
+     "name": "allAfrica – Sicherheit",
+     "url": "https://fr.allafrica.com/stories/202512290350.html"
+    },
+    {
+     "name": "Le Mauricien – Thaipoosam Cavadee",
+     "url": "https://lemauricien.com/article/thaipoosam-cavadee-f%C3%AAte-reconnaissance-et-d%C3%A9votion"
+    },
+    {
+     "name": "Regierung – Thaipoosam Cavadee 2024",
+     "url": "https://govmu.org/EN/newsgov/SitePages/Thaipoosam-Cavadee-2024--Musical-artists-from-Chennai-to-perform-from-18-to-22-January-in-Mauritius.aspx"
+    },
+    {
+     "name": "Top FM – 191. Jahrestag",
+     "url": "https://topfm.mu/maurice-commemore-le-191e-anniversaire-de-labolition-de-lesclavage-avec-des-ceremonies-et-un"
+    },
+    {
+     "name": "Maurice Info – 1. Februar 2026",
+     "url": "https://www.maurice-info.mu/2026/02/02/le-devoir-de-memoire-au-coeur-de-lunite-nationale-mauricienne.html"
+    },
+    {
+     "name": "Wikipedia – Mauritian Creoles",
+     "url": "https://en.wikipedia.org/wiki/Mauritian_Creoles"
+    },
+    {
+     "name": "Chinesische Botschaft – Frühlingsfest auf Mauritius",
+     "url": "https://mu.china-embassy.gov.cn/eng/sgxw/201902/t20190225_6578107.htm"
+    },
+    {
+     "name": "ilemaurice.im – Chinatown Festival",
+     "url": "https://www.ilemaurice.im/en/the-chinatown-festival/"
+    },
+    {
+     "name": "Mauritius Times – Grand Bassin",
+     "url": "https://www.mauritiustimes.com/mt/grand-bassin-the-untold-story-of-its-transformation-into-a-national-pilgrimage-site/"
+    },
+    {
+     "name": "allAfrica – National Task Force",
+     "url": "https://allafrica.com/stories/202111260112.html"
+    },
+    {
+     "name": "allAfrica – Eid 2025",
+     "url": "https://fr.allafrica.com/stories/202503300028.html"
+    },
+    {
+     "name": "Jummah Masjid Mauritius",
+     "url": "https://jummahmasjid.org/"
+    },
+    {
+     "name": "Wikipedia – Champ de Mars Racecourse",
+     "url": "https://en.wikipedia.org/wiki/Champ_de_Mars_Racecourse"
+    },
+    {
+     "name": "Mega Business – 12. März 2025",
+     "url": "https://business.mega.mu/2025/03/10/national-celebrations-of-march-12-narendra-modi-chief-guest-in-mauritius-early-on-the-morning-of-the-11th/"
+    },
+    {
+     "name": "Mauritius Telugu Maha Sabha",
+     "url": "https://mauritiustelugumahasabha.com/index-html/"
+    },
+    {
+     "name": "Unwind Mauritius – Ougadi",
+     "url": "https://unwindmauritius.com/the-island/culture-and-traditions/hindu-traditions-and-celebrations/ougadi/"
+    },
+    {
+     "name": "Metro India – Ugadi in Mauritius",
+     "url": "https://www.metroindia.net/news/articlenews/ugadi-celebrated-in-mauritius-reflects-telugu-roots-33859"
+    },
+    {
+     "name": "MBC – Kundgebungen zum 1. Mai",
+     "url": "https://www.mbcradio.tv/article/comme-le-veut-la-tradition-les-partis-politiques-organisent-des-meetings-pour-marquer-le-1er"
+    },
+    {
+     "name": "Défi Media – 1. Mai der Gewerkschaften",
+     "url": "https://defimedia.info/1er-mai-les-syndicats-reprennent-la-parole-loin-des-tribunes-politiques"
+    },
+    {
+     "name": "Le Mauricien – Le 1er mai à Maurice",
+     "url": "https://www.lemauricien.com/actualites/societe/le-1er-mai-a-maurice-ce-quon-a-oublie/706017/"
+    },
+    {
+     "name": "allAfrica – Assomption 2026",
+     "url": "https://fr.allafrica.com/stories/202608150022.html"
+    },
+    {
+     "name": "Le Mauricien – 15 août à Marie Reine de la Paix",
+     "url": "https://www.lemauricien.com/article/les-15-aou%CC%82t-a-marie-reine-de-la-paix-de-1943-a-1955/"
+    },
+    {
+     "name": "Le Mauricien – Assomption",
+     "url": "https://www.lemauricien.com/actualites/societe/ce-lundi-15-aout-les-catholiques-celebrent-lassomption-de-marie/508160/"
+    },
+    {
+     "name": "Le Mauricien – Immersion",
+     "url": "https://www.lemauricien.com/actualites/societe/ganesh-chaturthi-ceremonie-dimmersion-a-travers-le-pays/511063/"
+    },
+    {
+     "name": "Kulturministerium – Ganesh Chaturthi",
+     "url": "https://culture.govmu.org/mach/?p=6916"
+    },
+    {
+     "name": "Le Mauricien – Mont-Roches",
+     "url": "https://www.lemauricien.com/actualites/societe/ganesh-chaturthi-des-celebrations-nationales-au-mont-roches-marathi-mitra-mandali-mardi/600127/"
+    },
+    {
+     "name": "Events Mauritius – Divali Celebration",
+     "url": "https://eventsmauritius.travel/en-uk/divali-celebration"
+    },
+    {
+     "name": "Frolic – Divali in Mauritius",
+     "url": "https://frolic.mu/divali-is-around-the-corner-experience-the-indian-festival-of-lights-in-mauritius/"
+    },
+    {
+     "name": "Kulturministerium – 191. Jahrestag",
+     "url": "https://culture.govmu.org/mach/?p=7296"
+    },
+    {
+     "name": "allAfrica – Kathedrale Saint-Louis",
+     "url": "https://fr.allafrica.com/stories/202508270483.html"
+    },
+    {
+     "name": "Expat.com – Réveillon à Maurice",
+     "url": "https://www.expat.com/fr/expat-mag/12252-votre-premier-reveillon-a-maurice-idees-et-bons-plans-pour-les-fetes.html"
     }
    ]
   }
