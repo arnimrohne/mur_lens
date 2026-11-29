@@ -1117,7 +1117,19 @@
      "name": "Human Rights Watch: „That's When the Nightmare Started“ (2023)",
      "url": "https://www.hrw.org/report/2023/02/15/thats-when-nightmare-started/uk-and-us-forced-displacement-chagossians-and"
     }
-   ]
+   ],
+   "video": {
+    "youtube": {
+     "de": "3SqoGX7-2x4",
+     "en": "FI0PJYwzKe8",
+     "fr": "yGBMnBbjX_4"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-chagos-de.jpg",
+     "en": "/bilder/lernvideo-chagos-en.jpg",
+     "fr": "/bilder/lernvideo-chagos-fr.jpg"
+    }
+   }
   }
  ],
  "vorschlaege": []
