@@ -1565,6 +1565,12 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     runde_box(c, dx - 48, dy - 48, 96, 96, 16)
     c.stroke()
     c.set_dash([])
+    # Landebahn wie in Szene 3, dezent über dem Rahmen: Zeichen für den Stützpunkt
+    c.save()
+    c.translate(dx - 63, dy - 85)
+    c.scale(0.35, 0.35)
+    pista(c, 0, 0, 0.85)
+    c.restore()
     for r, a in ((40, 0.2), (28, 0.32)):
         c.set_source_rgba(*ROT, a)
         c.arc(dx, dy, r, 0, 2 * math.pi)
