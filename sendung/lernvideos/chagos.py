@@ -1412,7 +1412,7 @@ SZENEN = [
           'AsiaNews, MauritiusNews', szene_stockt),
     Szene(17, 'Im Februar 2026 kündigte der Präsident der Malediven an, die Souveränität von Mauritius über das '
               'Archipel nicht mehr anzuerkennen. Mauritius setzte daraufhin die diplomatischen Beziehungen aus.',
-          'ORF', szene_malediven),
+          'Observer Research Foundation', szene_malediven),
     Szene(18, 'Auch in Mauritius ist der Vertrag umstritten. Laut Regierung kostete die Beratung durch ausländische '
               'Anwälte seit November 2024 rund 408.000 Pfund, etwa 25 Millionen Rupien.', "allAfrica / L'Express",
           szene_kosten),
@@ -1519,12 +1519,32 @@ TEXT_FR: dict[int, str] = {
 TEXTE = {'en': TEXT_EN, 'fr': TEXT_FR}
 
 QUELLEN = [
-    ('International Court of Justice – Advisory Opinion 2019 (worldcourts.com)',
+    ('Internationaler Gerichtshof – Gutachten 2019 (worldcourts.com)',
      'https://www.worldcourts.com/icj/eng/decisions/2019.02.25_Mauritius.htm'),
-    ('House of Lords Library – UK–Mauritius treaty',
-     'https://lordslibrary.parliament.uk/uk-mauritius-treaty-on-the-chagos-archipelago/'),
-    ('Human Rights Watch – "That\'s When the Nightmare Started" (2023)',
+    ('Internationaler Gerichtshof – Zusammenfassung 2019',
+     'https://www.icj-cij.org/public/files/case-related/169/169-20190225-SUM-01-00-EN.pdf'),
+    ('UN – Generalversammlung 2019', 'https://press.un.org/en/2019/ga12146.doc.htm'),
+    ('ASIL Insights – The Chagos Advisory Opinion',
+     'https://www.asil.org/insights/volume/23/issue/2/chagos-advisory-opinion-and-decolonization-mauritius'),
+    ('Human Rights Watch (2023)',
      'https://www.hrw.org/report/2023/02/15/thats-when-nightmare-started/uk-and-us-forced-displacement-chagossians-and'),
+    ('House of Lords Library', 'https://lordslibrary.parliament.uk/uk-mauritius-treaty-on-the-chagos-archipelago/'),
+    ('House of Lords International Agreements Committee',
+     'https://publications.parliament.uk/pa/ld5901/ldselect/ldintagr/146/14603.htm'),
+    ('Maldives Independent',
+     'https://maldivesindependent.com/explainer/the-chagos-dispute-explained-colonial-borders-displaced-people-and-a-small-nation-defying-international-law-0755'),
+    ('Chatham House',
+     'https://www.chathamhouse.org/2026/01/uk-ratification-chagos-archipelago-treaty-will-not-violate-international-law'),
+    ('AsiaNews',
+     'https://www.asianews.it/en/articles/trump-opposes-chagos-islands-agreement-diego-garcia-base-at-the-centre-of-tensions'),
+    ('Observer Research Foundation (ORF)',
+     'https://www.orfonline.org/expert-speak/the-maldives-chagos-claim-implications-for-india'),
+    ('MauritiusNews', 'https://mauritius-news.com/article/chagos-deal-mauritius-and-uk-set-december-2026-deadline'),
+    ("allAfrica / L'Express (PNQ)", 'https://fr.allafrica.com/stories/202604220722.html'),
+    ('Défi Media',
+     'https://defimedia.info/chagos-pravind-jugnauth-questionne-le-role-de-sir-geoffrey-cox-et-evoque-plus-de-rs-25-m-versees-un'),
+    ('Wikipedia – Chagossians', 'https://en.wikipedia.org/wiki/Chagossians'),
+    ('Karte: Natural Earth (gemeinfrei)', 'https://www.naturalearthdata.com'),
 ]
 
 
@@ -1614,4 +1634,55 @@ VORSCHAU = {
     'fr': {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['À qui appartient', "l'archipel", 'des Chagos ?'],
            'zahl': '99 ans', 'zahl_text': 'bail de Diego Garcia', 'stand': 'SITUATION : NOV. 2026',
            'foto': 'Carte : Natural Earth'},
+}
+
+FOTO_SEITE = ''  # kein Foto
+
+YOUTUBE = {
+    'de': {
+        'datei': 'lernvideo-chagos',
+        'titel': 'Wem gehört das Chagos-Archipel? (Stand Nov. 2026) | Gazet Morisyen erklärt',
+        'text': ('Mauritius und Großbritannien haben 2025 einen Vertrag über das Chagos-Archipel unterzeichnet, doch er '
+                 'ist nicht in Kraft. Wir erklären die Abtrennung 1965, die Vertreibung der Chagossen, das Gutachten '
+                 'des Internationalen Gerichtshofs, den Vertrag mit der Pacht für Diego Garcia und warum die '
+                 'Umsetzung stockt.\n\n'
+                 'Stand: 28. November 2026. Neuere Entwicklungen, alle Zahlen und Hintergründe im Dossier:\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Quellen',
+        'ki': ('Hinweis: Die Sprecherstimme ist synthetisch (Piper, Stimme „Thorsten“). Grafiken und Animationen: '
+               'Gazet Morisyen.'),
+        'tags': ['Mauritius', 'Chagos', 'Chagos-Archipel', 'Diego Garcia', 'Chagossen', 'Internationaler Gerichtshof',
+                 'Erklärvideo', 'Gazet Morisyen'],
+        'untertitel': 'Deutsch',
+    },
+    'en': {
+        'datei': 'lernvideo-chagos-en',
+        'titel': 'Who owns the Chagos Archipelago? (as of Nov 2026) | Gazet Morisyen explains',
+        'text': ('Mauritius and the United Kingdom signed a treaty on the Chagos Archipelago in 2025, but it has not '
+                 'come into force. We explain the 1965 separation, the expulsion of the Chagossians, the International '
+                 'Court of Justice opinion, the treaty with the Diego Garcia lease and why implementation has '
+                 'stalled.\n\n'
+                 'As of 28 November 2026. Later developments, all figures and background in our explainer:\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'ki': 'Note: the narration uses a synthetic voice (Piper, voice "Cori"). Graphics and animation: Gazet Morisyen.',
+        'tags': ['Mauritius', 'Chagos', 'Chagos Archipelago', 'Diego Garcia', 'Chagossians',
+                 'International Court of Justice', 'explainer', 'Gazet Morisyen'],
+        'untertitel': 'English',
+    },
+    'fr': {
+        'datei': 'lernvideo-chagos-fr',
+        'titel': "À qui appartient l'archipel des Chagos ? (situation nov. 2026) | Gazet Morisyen explique",
+        'text': ("Maurice et le Royaume-Uni ont signé en 2025 un traité sur l'archipel des Chagos, mais il n'est pas "
+                 "entré en vigueur. Nous expliquons la séparation de 1965, l'expulsion des Chagossiens, l'avis de la "
+                 'Cour internationale de justice, le traité avec le bail de Diego Garcia et pourquoi sa mise en '
+                 'œuvre est bloquée.\n\n'
+                 'Situation au 28 novembre 2026. Évolutions récentes, chiffres et contexte dans notre dossier :\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'ki': 'Remarque : la voix est synthétique (Piper, voix « SIWIS »). Graphiques et animations : Gazet Morisyen.',
+        'tags': ['Maurice', 'Chagos', 'archipel des Chagos', 'Diego Garcia', 'Chagossiens',
+                 'Cour internationale de justice', 'explication', 'Gazet Morisyen'],
+        'untertitel': 'Français',
+    },
 }
