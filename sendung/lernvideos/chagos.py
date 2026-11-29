@@ -1373,7 +1373,7 @@ SZENEN = [
           szene_vertrag),
     Szene(2, 'Wem gehört das Chagos-Archipel, und warum ist das so umstritten? Stand: Ende November 2026.', '',
           szene_titel),
-    Szene(3, 'Das Archipel liegt mitten im Indischen Ozean, rund 2.150 Kilometer von Mauritius entfernt. Seine '
+    Szene(3, 'Das Archipel liegt mitten im Indischen Ozean, rund 2.150 Kilometer nordöstlich von Mauritius. Seine '
              'bekannteste Insel ist Diego Garcia: Dort steht eine Militärbasis, die Großbritannien und die USA '
              'gemeinsam nutzen.', 'Natural Earth, Dossier', szene_karte),
     Szene(4, 'Im September 1965, noch vor der Unabhängigkeit, stimmten Vertreter der Kolonie Mauritius in London zu, '

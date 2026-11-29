@@ -515,7 +515,22 @@ def aussprache(text: str, sprache: str) -> str:
         w = m.group(0)
         return w if w in wortweise else ' '.join(w)
 
-    return re.sub(r'(?<![\w\[])[A-Z]{2,5}(?![a-zäöüéèàç])', buchstabiere, text)
+    text = re.sub(r'(?<![\w\[])[A-Z]{2,5}(?![a-zäöüéèàç])', buchstabiere, text)
+    return lautschrift_bereinigen(text)
+
+
+def lautschrift_bereinigen(text: str) -> str:
+    """Lautschrift-Blöcke so aufbereiten, wie die Stimmen trainiert wurden.
+
+    - Zeichen wie „ç“ zerlegt (NFD: c + Cedille), wie espeak sie liefert; das zusammengesetzte Zeichen hat die
+      Stimme nie gelernt, das klingt abgehackt („östlich“).
+    - Ein Komma direkt nach dem Block wandert in den Block: Piper verwirft sonst Komma und Pause, und das Wortende
+      verschmilzt mit dem nächsten Wort („Hintergründe, alle“ → „Hintergründalle“).
+    """
+    import unicodedata
+
+    text = re.sub(r'\[\[(.*?)\]\]', lambda m: '[[' + unicodedata.normalize('NFD', m.group(1)) + ']]', text)
+    return re.sub(r'\s*\]\],\s*', ', ]] ', text)
 
 
 def sprechtext(text: str, sprache: str = 'de') -> str:
