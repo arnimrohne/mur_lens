@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-11-28T21:08:50+04:00",
+ "stand": "2026-11-29T16:00:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -1130,6 +1130,770 @@
      "fr": "/bilder/lernvideo-chagos-fr.jpg"
     }
    }
+  },
+  {
+   "id": "feiertage",
+   "rubrik": "alltag",
+   "stand": "2026-11-29T16:00:00+04:00",
+   "titel": {
+    "de": "Feiertage auf Mauritius",
+    "fr": "Les jours fériés à Maurice",
+    "en": "Public holidays in Mauritius"
+   },
+   "kurz": {
+    "de": "Mauritius hat 15 bis 16 gesetzliche Feiertage im Jahr: Feste der Hindus, Christen, Muslime und der chinesischstämmigen Gemeinschaft sowie nationale Gedenktage. Viele Termine richten sich nach dem Mondkalender; das Büro des Premierministers legt sie jedes Jahr neu fest.",
+    "fr": "Maurice compte 15 à 16 jours fériés par an : fêtes hindoues, chrétiennes, musulmanes et chinoises, ainsi que des journées nationales de commémoration. Beaucoup de dates suivent le calendrier lunaire ; le bureau du Premier ministre les fixe chaque année.",
+    "en": "Mauritius has 15 to 16 public holidays a year: Hindu, Christian, Muslim and Chinese festivals as well as national days of remembrance. Many dates follow the lunar calendar; the Prime Minister’s Office sets them anew each year."
+   },
+   "warum": {
+    "de": "Der Feiertagskalender ist ein Spiegel der Geschichte der Insel. Die Feste stammen aus den Gemeinschaften, die nach Mauritius gekommen sind: aus Europa die christlichen Feiertage, aus Afrika und Madagaskar die Nachfahren der Versklavten, aus Indien die Vertragsarbeiter und ihre hinduistischen und muslimischen Feste, aus China das Frühlingsfest.\n\nJede große Religionsgemeinschaft hat ihre Feiertage, und gefeiert wird oft über die Gemeinschaften hinweg. Laut Volkszählung 2022 sind rund 48 Prozent der Bevölkerung Hindus, 32 Prozent Christen und 18 Prozent Muslime. Deshalb sind besonders viele Feiertage hinduistisch: Thaipoosam Cavadee, Maha Shivaratree, Ougadi, Ganesh Chaturthi und Divali.\n\nZwei nationale Gedenktage erinnern an die Wurzeln der heutigen Bevölkerung: der 1. Februar an das Ende der Sklaverei 1835, der 2. November an die Ankunft der ersten indischen Vertragsarbeiter 1834. Dazu kommen der Unabhängigkeits- und Republiktag am 12. März, Neujahr und der Tag der Arbeit.",
+    "fr": "Le calendrier des jours fériés reflète l'histoire de l'île. Les fêtes viennent des communautés arrivées à Maurice : d'Europe les fêtes chrétiennes, d'Afrique et de Madagascar les descendants des esclaves, d'Inde les travailleurs engagés et leurs fêtes hindoues et musulmanes, de Chine la fête du Printemps.\n\nChaque grande communauté religieuse a ses jours fériés, et l'on fête souvent au-delà de sa propre communauté. Selon le recensement de 2022, environ 48 % de la population est hindoue, 32 % chrétienne et 18 % musulmane. C'est pourquoi les fêtes hindoues sont particulièrement nombreuses : Thaipoosam Cavadee, Maha Shivaratree, Ougadi, Ganesh Chaturthi et Divali.\n\nDeux journées nationales rappellent les racines de la population actuelle : le 1er février, la fin de l'esclavage en 1835 ; le 2 novembre, l'arrivée des premiers travailleurs engagés indiens en 1834. S'y ajoutent la fête de l'Indépendance et de la République le 12 mars, le Nouvel An et la fête du Travail.",
+    "en": "The holiday calendar mirrors the island’s history. The festivals come from the communities that came to Mauritius: the Christian holidays from Europe, the descendants of enslaved people from Africa and Madagascar, the indentured labourers with their Hindu and Muslim festivals from India, and the Spring Festival from China.\n\nEvery major religious community has its holidays, and people often celebrate across communities. According to the 2022 census, around 48% of the population is Hindu, 32% Christian and 18% Muslim. That is why there are so many Hindu holidays: Thaipoosam Cavadee, Maha Shivaratree, Ougadi, Ganesh Chaturthi and Divali.\n\nTwo national days recall the roots of today’s population: 1 February marks the end of slavery in 1835, and 2 November the arrival of the first Indian indentured labourers in 1834. They are joined by Independence and Republic Day on 12 March, New Year and Labour Day."
+   },
+   "entwicklung": {
+    "de": "Welche Tage Feiertage sind, legt das Feiertagsgesetz (Public Holidays Act) fest. Die genauen Termine veröffentlicht das Büro des Premierministers jedes Jahr als Bekanntmachung, die Liste für 2027 am 31. August 2026. Feste nach dem Mondkalender wandern von Jahr zu Jahr; bei Eid-ul-Fitr steht der Tag sogar erst kurz vorher fest, weil er von der Sichtung des Mondes abhängt.\n\nSeit 2026 gilt eine neue Sonntagsregel: Fällt ein Feiertag auf einen Sonntag, ist der folgende Montag frei. 2027 betrifft das Ganesh Chaturthi (Sonntag, 5. September); frei ist deshalb auch Montag, der 6. September. Mariä Himmelfahrt und Allerheiligen wechseln sich ab, damit die Zahl der freien Tage nicht weiter steigt.\n\nWas bleibt geschlossen? Behörden und Gerichte arbeiten nicht, die Schulen haben frei, Banken schließen ihre Filialen. Für private Geschäfte schreibt das Gesetz keine Schließung vor: Große Supermärkte und Einkaufszentren öffnen oft verkürzt, kleinere Läden haben häufig zu, an großen hinduistischen Festen eher als an anderen Tagen. Hotels, viele Restaurants und Tankstellen haben geöffnet.\n\nFeiertage sind bezahlt. Wer an einem Feiertag arbeiten muss, bekommt laut Arbeitnehmerrechtegesetz während der normalen Arbeitszeit mindestens den doppelten, danach den dreifachen Satz. Auf den Feiertag zu verzichten, ist unwirksam.",
+    "fr": "Les jours fériés sont fixés par la loi sur les jours fériés (Public Holidays Act). Le bureau du Premier ministre publie chaque année les dates exactes, la liste pour 2027 le 31 août 2026. Les fêtes lunaires changent de date d'une année à l'autre ; pour l'Eid-ul-Fitr, le jour n'est connu que peu avant, car il dépend de l'observation de la lune.\n\nUne nouvelle règle s'applique depuis 2026 : lorsqu'un jour férié tombe un dimanche, le lundi suivant est chômé. En 2027, cela concerne Ganesh Chaturthi (dimanche 5 septembre) ; le lundi 6 septembre est donc aussi férié. L'Assomption et la Toussaint alternent, afin que le nombre de jours chômés n'augmente pas davantage.\n\nQu'est-ce qui reste fermé ? Les administrations et les tribunaux ne travaillent pas, les écoles sont fermées et les banques ferment leurs agences. La loi n'impose pas la fermeture des commerces privés : les grands supermarchés et centres commerciaux ouvrent souvent avec des horaires réduits, les petits commerces sont souvent fermés, davantage lors des grandes fêtes hindoues. Les hôtels, beaucoup de restaurants et les stations-service restent ouverts.\n\nLes jours fériés sont payés. Selon la loi sur les droits des travailleurs, quiconque doit travailler un jour férié touche au moins le double du taux normal pendant les heures normales, puis le triple. Renoncer à un jour férié est nul.",
+    "en": "Which days are public holidays is set by the Public Holidays Act. The Prime Minister’s Office publishes the exact dates each year in a notice; the list for 2027 came out on 31 August 2026. Lunar festivals move from year to year; for Eid-ul-Fitr the day is only fixed shortly beforehand, because it depends on the sighting of the moon.\n\nA new Sunday rule has applied since 2026: if a public holiday falls on a Sunday, the following Monday is a day off. In 2027 this affects Ganesh Chaturthi (Sunday 5 September), so Monday 6 September is also a holiday. The Assumption and All Saints’ Day alternate, so that the number of days off does not rise any further.\n\nWhat stays closed? Government offices and courts do not work, schools are closed and banks shut their branches. The law does not require private businesses to close: large supermarkets and shopping centres often open with shorter hours, smaller shops are frequently closed, more so on the major Hindu festivals. Hotels, many restaurants and petrol stations stay open.\n\nPublic holidays are paid. Under the Workers’ Rights Act, anyone who has to work on a public holiday earns at least twice the normal rate during normal hours and three times the rate after that. Any agreement to give up a public holiday is void."
+   },
+   "chronik": [
+    {
+     "datum": "2. Nov. 1834",
+     "datumI18n": {
+      "fr": "2 nov. 1834",
+      "en": "2 Nov 1834"
+     },
+     "text": {
+      "de": "Die ersten 36 indischen Vertragsarbeiter kommen mit der Atlas aus Kalkutta an. Bis 1920 folgen rund 700.000.",
+      "fr": "Les 36 premiers travailleurs engagés indiens arrivent de Calcutta à bord de l'Atlas. Quelque 700 000 suivront jusqu'en 1920.",
+      "en": "The first 36 Indian indentured labourers arrive from Calcutta on the Atlas. Some 700,000 follow by 1920."
+     },
+     "quelle": "https://www.channelafrica.co.za/channelafrica/news/mauritius-commemorates-first-indentured-labourers/"
+    },
+    {
+     "datum": "1835",
+     "datumI18n": {
+      "fr": "1835",
+      "en": "1835"
+     },
+     "text": {
+      "de": "Die Sklaverei auf Mauritius wird abgeschafft; daran erinnert heute der 1. Februar.",
+      "fr": "L'esclavage est aboli à Maurice ; le 1er février le rappelle aujourd'hui.",
+      "en": "Slavery is abolished in Mauritius; 1 February commemorates it today."
+     },
+     "quelle": "https://www.officeholidays.com/holidays/mauritius/mauritius-abolition-of-slavery"
+    },
+    {
+     "datum": "12. März 1968",
+     "datumI18n": {
+      "fr": "12 mars 1968",
+      "en": "12 March 1968"
+     },
+     "text": {
+      "de": "Mauritius wird unabhängig von Großbritannien.",
+      "fr": "Maurice devient indépendante du Royaume-Uni.",
+      "en": "Mauritius becomes independent from Britain."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+     "datum": "12. März 1992",
+     "datumI18n": {
+      "fr": "12 mars 1992",
+      "en": "12 March 1992"
+     },
+     "text": {
+      "de": "Mauritius wird Republik; der 12. März ist seither Unabhängigkeits- und Republiktag.",
+      "fr": "Maurice devient une république ; le 12 mars est depuis la fête de l'Indépendance et de la République.",
+      "en": "Mauritius becomes a republic; 12 March has since been Independence and Republic Day."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+     "datum": "Anfang 2000er",
+     "datumI18n": {
+      "fr": "début des années 2000",
+      "en": "early 2000s"
+     },
+     "text": {
+      "de": "Der 1. Februar und der 2. November werden Feiertage. Damit die Zahl der freien Tage nicht steigt, wechseln sich Mariä Himmelfahrt und Allerheiligen seitdem ab.",
+      "fr": "Le 1er février et le 2 novembre deviennent fériés. Pour ne pas augmenter le nombre de jours chômés, l'Assomption et la Toussaint alternent depuis.",
+      "en": "1 February and 2 November become public holidays. To keep the number of days off from rising, the Assumption and All Saints’ Day have alternated ever since."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "datum": "2019",
+     "datumI18n": {
+      "fr": "2019",
+      "en": "2019"
+     },
+     "text": {
+      "de": "Das Arbeitnehmerrechtegesetz legt fest: Arbeit an Feiertagen wird mindestens doppelt bezahlt.",
+      "fr": "La loi sur les droits des travailleurs fixe que le travail un jour férié est payé au moins le double.",
+      "en": "The Workers’ Rights Act sets that work on a public holiday is paid at least double."
+     },
+     "quelle": "https://labour.govmu.org/Documents/Legislations/THE%20WORKERS%20RIGHTS%20Act%202019/A%20Consolidated%20Version%20of%20the%20Workers'%20Rights%20Act%202019%20as%20at%209%20August%202025.pdf"
+    },
+    {
+     "datum": "Juli/Aug. 2026",
+     "datumI18n": {
+      "fr": "juil./août 2026",
+      "en": "Jul/Aug 2026"
+     },
+     "text": {
+      "de": "Ein Gesetz zu Wirtschafts- und Finanzmaßnahmen führt die Sonntagsregel ein: Fällt ein Feiertag auf einen Sonntag, ist der Montag frei.",
+      "fr": "Une loi sur des mesures économiques et financières introduit la règle du dimanche : si un jour férié tombe un dimanche, le lundi est chômé.",
+      "en": "A law on economic and financial measures introduces the Sunday rule: if a public holiday falls on a Sunday, the Monday is a day off."
+     },
+     "quelle": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/07/bill1326.pdf"
+    },
+    {
+     "datum": "31. Aug. 2026",
+     "datumI18n": {
+      "fr": "31 août 2026",
+      "en": "31 Aug 2026"
+     },
+     "text": {
+      "de": "Das Büro des Premierministers veröffentlicht die 16 Feiertage für 2027.",
+      "fr": "Le bureau du Premier ministre publie les 16 jours fériés de 2027.",
+      "en": "The Prime Minister’s Office publishes the 16 public holidays for 2027."
+     },
+     "quelle": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+    }
+   ],
+   "akteure": [],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "16",
+      "fr": "16",
+      "en": "16"
+     },
+     "text": {
+      "de": "Feiertage 2027, einschließlich des Ersatz-Montags nach Ganesh Chaturthi.",
+      "fr": "jours fériés en 2027, lundi de remplacement après Ganesh Chaturthi compris.",
+      "en": "public holidays in 2027, including the substitute Monday after Ganesh Chaturthi."
+     },
+     "quelle": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+    },
+    {
+     "wert": {
+      "de": "47,9 %",
+      "fr": "47,9 %",
+      "en": "47.9%"
+     },
+     "text": {
+      "de": "der Bevölkerung sind Hindus (Volkszählung 2022, eigene Zusammenfassung der Angaben).",
+      "fr": "de la population est hindoue (recensement 2022, regroupement des réponses par nos soins).",
+      "en": "of the population is Hindu (2022 census, answers grouped by us)."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+    },
+    {
+     "wert": {
+      "de": "2×",
+      "fr": "2×",
+      "en": "2×"
+     },
+     "text": {
+      "de": "der normale Lohn mindestens für Arbeit an einem Feiertag, nach Feierabend 3×.",
+      "fr": "le salaire normal au minimum pour le travail un jour férié, 3× après les heures normales.",
+      "en": "the normal pay at least for work on a public holiday, 3× after normal hours."
+     },
+     "quelle": "https://labour.govmu.org/Documents/Legislations/THE%20WORKERS%20RIGHTS%20Act%202019/A%20Consolidated%20Version%20of%20the%20Workers'%20Rights%20Act%202019%20as%20at%209%20August%202025.pdf"
+    },
+    {
+     "wert": {
+      "de": "36",
+      "fr": "36",
+      "en": "36"
+     },
+     "text": {
+      "de": "indische Vertragsarbeiter kamen am 2. November 1834 als erste an.",
+      "fr": "travailleurs engagés indiens sont arrivés les premiers, le 2 novembre 1834.",
+      "en": "Indian indentured labourers were the first to arrive, on 2 November 1834."
+     },
+     "quelle": "https://www.channelafrica.co.za/channelafrica/news/mauritius-commemorates-first-indentured-labourers/"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": "%",
+     "titel": {
+      "de": "Religionszugehörigkeit 2022",
+      "fr": "Appartenance religieuse en 2022",
+      "en": "Religious affiliation in 2022"
+     },
+     "werte": [
+      {
+       "wert": 47.9,
+       "hervor": true,
+       "label": {
+        "de": "Hindus",
+        "fr": "Hindous",
+        "en": "Hindus"
+       }
+      },
+      {
+       "wert": 32.3,
+       "label": {
+        "de": "Christen",
+        "fr": "Chrétiens",
+        "en": "Christians"
+       }
+      },
+      {
+       "wert": 18.2,
+       "label": {
+        "de": "Muslime",
+        "fr": "Musulmans",
+        "en": "Muslims"
+       }
+      },
+      {
+       "wert": 0.4,
+       "label": {
+        "de": "Buddh./chines.",
+        "fr": "Boudd./chinois",
+        "en": "Buddh./Chinese"
+       }
+      }
+     ],
+     "max": 100,
+     "quelle": "Statistics Mauritius"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Fällt Eid-ul-Fitr 2027 wirklich auf den 10. März? Das hängt von der Mondsichtung ab.",
+     "fr": "L'Eid-ul-Fitr 2027 tombera-t-il bien le 10 mars ? Cela dépend de l'observation de la lune.",
+     "en": "Will Eid-ul-Fitr 2027 really fall on 10 March? That depends on the moon sighting."
+    },
+    {
+     "de": "Wann erscheint die Feiertagsliste für 2028? Die Liste für 2027 kam Ende August 2026.",
+     "fr": "Quand paraîtra la liste des jours fériés 2028 ? Celle de 2027 est parue fin août 2026.",
+     "en": "When will the 2028 holiday list be published? The 2027 list came out at the end of August 2026."
+    },
+    {
+     "de": "Wie oft greift die neue Sonntagsregel, und was kostet sie die Wirtschaft?",
+     "fr": "À quelle fréquence la nouvelle règle du dimanche s'appliquera-t-elle, et que coûtera-t-elle à l'économie ?",
+     "en": "How often will the new Sunday rule apply, and what will it cost the economy?"
+    }
+   ],
+   "themen": [],
+   "stichworte": [
+    "Feiertage",
+    "Divali",
+    "Cavadee",
+    "Eid",
+    "Weihnachten",
+    "Unabhängigkeit"
+   ],
+   "feiertage": [
+    {
+     "id": "neujahr",
+     "gruppe": "national",
+     "name": {
+      "de": "Neujahr",
+      "fr": "Nouvel An",
+      "en": "New Year"
+     },
+     "kalender": {
+      "de": "1. und 2. Januar",
+      "fr": "1er et 2 janvier",
+      "en": "1 and 2 January"
+     },
+     "wer": {
+      "de": "Alle",
+      "fr": "Tout le monde",
+      "en": "Everyone"
+     },
+     "text": {
+      "de": "Mauritius feiert den Jahreswechsel an zwei Feiertagen. Viele Familien feiern in der Silvesternacht, um Mitternacht gibt es Feuerwerk.",
+      "fr": "Maurice fête le passage à la nouvelle année sur deux jours fériés. Beaucoup de familles veillent le soir du réveillon, avec des feux d'artifice à minuit.",
+      "en": "Mauritius marks the new year with two public holidays. Many families stay up on New Year’s Eve, with fireworks at midnight."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "thaipoosam-cavadee",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Thaipoosam Cavadee",
+      "fr": "Thaipoosam Cavadee",
+      "en": "Thaipoosam Cavadee"
+     },
+     "kalender": {
+      "de": "Januar/Februar, nach tamilischem Kalender",
+      "fr": "janvier/février, selon le calendrier tamoul",
+      "en": "January/February, by the Tamil calendar"
+     },
+     "wer": {
+      "de": "Tamilische Hindus",
+      "fr": "Hindous tamouls",
+      "en": "Tamil Hindus"
+     },
+     "text": {
+      "de": "Fest zu Ehren des Gottes Murugan. Gläubige tragen den Cavadee, einen mit Blumen geschmückten Holzbogen, in einer Prozession zum Tempel; manche durchstechen dabei Wangen und Zunge mit Nadeln.",
+      "fr": "Fête en l'honneur du dieu Murugan. Les fidèles portent le cavadee, un arc en bois couvert de fleurs, en procession jusqu'au temple ; certains se percent les joues et la langue avec des aiguilles.",
+      "en": "A festival in honour of the god Murugan. Devotees carry the cavadee, a wooden arch decorated with flowers, in procession to the temple; some pierce their cheeks and tongue with needles."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "abschaffung-sklaverei",
+     "gruppe": "national",
+     "name": {
+      "de": "Abschaffung der Sklaverei",
+      "fr": "Abolition de l'esclavage",
+      "en": "Abolition of Slavery"
+     },
+     "kalender": {
+      "de": "1. Februar",
+      "fr": "1er février",
+      "en": "1 February"
+     },
+     "wer": {
+      "de": "Alle, besonders die kreolische Bevölkerung",
+      "fr": "Tout le monde, en particulier la population créole",
+      "en": "Everyone, especially the Creole population"
+     },
+     "text": {
+      "de": "Erinnert an das Ende der Sklaverei auf Mauritius 1835. Viele Kreolen stammen von Menschen ab, die aus Afrika und Madagaskar als Sklaven auf die Insel gebracht wurden.",
+      "fr": "Rappelle la fin de l'esclavage à Maurice en 1835. Beaucoup de Créoles descendent de personnes amenées d'Afrique et de Madagascar comme esclaves.",
+      "en": "Marks the end of slavery in Mauritius in 1835. Many Creoles are descended from people brought to the island as slaves from Africa and Madagascar."
+     },
+     "quelle": "https://www.officeholidays.com/holidays/mauritius/mauritius-abolition-of-slavery"
+    },
+    {
+     "id": "fruehlingsfest",
+     "gruppe": "chinesisch",
+     "name": {
+      "de": "Chinesisches Frühlingsfest",
+      "fr": "Fête du Printemps",
+      "en": "Chinese Spring Festival"
+     },
+     "kalender": {
+      "de": "Januar/Februar, nach chinesischem Kalender",
+      "fr": "janvier/février, selon le calendrier chinois",
+      "en": "January/February, by the Chinese calendar"
+     },
+     "wer": {
+      "de": "Sino-Mauritier",
+      "fr": "Sino-Mauriciens",
+      "en": "Sino-Mauritians"
+     },
+     "text": {
+      "de": "Das chinesische Neujahr. Rot steht für Glück, Speisen werden reichlich aufgetischt, Verwandte und Freunde bekommen den traditionellen Wachskuchen. Knallkörper sollen böse Geister vertreiben.",
+      "fr": "Le Nouvel An chinois. Le rouge porte bonheur, la table est bien garnie et l'on offre le gâteau cire à la famille et aux amis. Les pétards chassent les mauvais esprits.",
+      "en": "Chinese New Year. Red stands for good fortune, food is piled high and relatives and friends receive the traditional wax cake. Firecrackers are set off to ward off evil spirits."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "maha-shivaratree",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Maha Shivaratree",
+      "fr": "Maha Shivaratree",
+      "en": "Maha Shivaratree"
+     },
+     "kalender": {
+      "de": "Februar/März, nach Hindu-Kalender",
+      "fr": "février/mars, selon le calendrier hindou",
+      "en": "February/March, by the Hindu calendar"
+     },
+     "wer": {
+      "de": "Hindus",
+      "fr": "Hindous",
+      "en": "Hindus"
+     },
+     "text": {
+      "de": "Fest zu Ehren des Gottes Shiva. Pilger in Weiß tragen geschmückte Holzbögen (Kanwar) zum See Ganga Talao, um dort heiliges Wasser zu schöpfen.",
+      "fr": "Fête en l'honneur du dieu Shiva. Vêtus de blanc, les pèlerins portent des arcs décorés (kanwar) jusqu'au lac de Ganga Talao pour y puiser l'eau sacrée.",
+      "en": "A festival in honour of the god Shiva. Pilgrims dressed in white carry decorated arches (kanwar) to the lake of Ganga Talao to fetch holy water."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "eid-ul-fitr",
+     "gruppe": "muslimisch",
+     "name": {
+      "de": "Eid-ul-Fitr",
+      "fr": "Eid-ul-Fitr",
+      "en": "Eid-ul-Fitr"
+     },
+     "kalender": {
+      "de": "wandert durch das Jahr, nach islamischem Mondkalender",
+      "fr": "variable, selon le calendrier lunaire musulman",
+      "en": "moves through the year, by the Islamic lunar calendar"
+     },
+     "wer": {
+      "de": "Muslime",
+      "fr": "Musulmans",
+      "en": "Muslims"
+     },
+     "text": {
+      "de": "Ende des Fastenmonats Ramadan, ein Tag des Danks und der Freude mit besonderen Gebeten in den Moscheen. Der genaue Tag steht erst fest, wenn der Neumond gesichtet ist.",
+      "fr": "Fin du mois de jeûne du ramadan, jour d'action de grâce et de joie avec des prières spéciales dans les mosquées. La date exacte n'est fixée qu'après l'observation de la lune.",
+      "en": "The end of the fasting month of Ramadan, a day of thanksgiving and celebration with special prayers in the mosques. The exact day is only fixed once the new moon has been sighted."
+     },
+     "quelle": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+    },
+    {
+     "id": "unabhaengigkeit",
+     "gruppe": "national",
+     "name": {
+      "de": "Unabhängigkeits- und Republiktag",
+      "fr": "Fête de l'Indépendance et de la République",
+      "en": "Independence and Republic Day"
+     },
+     "kalender": {
+      "de": "12. März",
+      "fr": "12 mars",
+      "en": "12 March"
+     },
+     "wer": {
+      "de": "Alle",
+      "fr": "Tout le monde",
+      "en": "Everyone"
+     },
+     "text": {
+      "de": "Nationalfeiertag: Am 12. März 1968 wurde Mauritius von Großbritannien unabhängig, am 12. März 1992 wurde es Republik.",
+      "fr": "Fête nationale : le 12 mars 1968, Maurice est devenue indépendante du Royaume-Uni ; le 12 mars 1992, elle est devenue une république.",
+      "en": "National Day: Mauritius became independent from Britain on 12 March 1968 and a republic on 12 March 1992."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+     "id": "ougadi",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Ougadi",
+      "fr": "Ougadi",
+      "en": "Ougadi"
+     },
+     "kalender": {
+      "de": "März/April, nach Hindu-Kalender",
+      "fr": "mars/avril, selon le calendrier hindou",
+      "en": "March/April, by the Hindu calendar"
+     },
+     "wer": {
+      "de": "Telugu- und Marathi-Gemeinschaft",
+      "fr": "Communautés télougou et marathi",
+      "en": "Telugu and Marathi communities"
+     },
+     "text": {
+      "de": "Neujahrsfest der Telugu-Gemeinschaft; die Marathi-Gemeinschaft feiert zur gleichen Zeit ihr Neujahr Gudi Padwa.",
+      "fr": "Nouvel An de la communauté télougou ; la communauté marathi fête au même moment son Nouvel An, Gudi Padwa.",
+      "en": "New Year of the Telugu community; the Marathi community celebrates its own New Year, Gudi Padwa, at the same time."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "tag-der-arbeit",
+     "gruppe": "national",
+     "name": {
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "en": "Labour Day"
+     },
+     "kalender": {
+      "de": "1. Mai",
+      "fr": "1er mai",
+      "en": "1 May"
+     },
+     "wer": {
+      "de": "Alle",
+      "fr": "Tout le monde",
+      "en": "Everyone"
+     },
+     "text": {
+      "de": "Wie in vielen Ländern ein Tag der Solidarität mit den Arbeitnehmerinnen und Arbeitnehmern.",
+      "fr": "Comme dans de nombreux pays, une journée de solidarité avec les travailleurs.",
+      "en": "As in many countries, a day of solidarity with workers."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "mariae-himmelfahrt",
+     "gruppe": "christlich",
+     "name": {
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "en": "Assumption"
+     },
+     "kalender": {
+      "de": "15. August, nur in geraden Jahren",
+      "fr": "15 août, les années paires seulement",
+      "en": "15 August, in even years only"
+     },
+     "wer": {
+      "de": "Katholiken",
+      "fr": "Catholiques",
+      "en": "Catholics"
+     },
+     "text": {
+      "de": "Katholischer Feiertag. Er ist nur jedes zweite Jahr arbeitsfrei; in den ungeraden Jahren ist stattdessen Allerheiligen Feiertag.",
+      "fr": "Fête catholique. Elle n'est fériée qu'une année sur deux ; les années impaires, c'est la Toussaint qui est fériée.",
+      "en": "A Catholic holiday. It is a day off only every other year; in odd years All Saints’ Day is the holiday instead."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "ganesh-chaturthi",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Ganesh Chaturthi",
+      "fr": "Ganesh Chaturthi",
+      "en": "Ganesh Chaturthi"
+     },
+     "kalender": {
+      "de": "August/September, nach Hindu-Kalender",
+      "fr": "août/septembre, selon le calendrier hindou",
+      "en": "August/September, by the Hindu calendar"
+     },
+     "wer": {
+      "de": "Marathi-Gemeinschaft und weitere Hindus",
+      "fr": "Communauté marathi et autres hindous",
+      "en": "The Marathi community and other Hindus"
+     },
+     "text": {
+      "de": "Geburtstag des Gottes Ganesha, der für Weisheit steht und Hindernisse aus dem Weg räumt. Gefeiert am vierten Tag des Mondmonats.",
+      "fr": "Anniversaire du dieu Ganesh, symbole de sagesse, qui écarte les obstacles. Célébré le quatrième jour du mois lunaire.",
+      "en": "The birthday of the god Ganesha, who stands for wisdom and removes obstacles. Celebrated on the fourth day of the lunar month."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "divali",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Divali",
+      "fr": "Divali",
+      "en": "Divali"
+     },
+     "kalender": {
+      "de": "Oktober/November, nach Hindu-Kalender",
+      "fr": "octobre/novembre, selon le calendrier hindou",
+      "en": "October/November, by the Hindu calendar"
+     },
+     "wer": {
+      "de": "Hindus",
+      "fr": "Hindous",
+      "en": "Hindus"
+     },
+     "text": {
+      "de": "Das Lichterfest steht für den Sieg des Guten über das Böse. Früher stellten die Familien Öllämpchen aus Ton vor die Häuser, heute leuchten meist elektrische Lichterketten.",
+      "fr": "La fête des lumières célèbre la victoire du bien sur le mal. Autrefois, les familles plaçaient des lampes à huile en terre devant les maisons ; aujourd'hui, ce sont surtout des guirlandes électriques.",
+      "en": "The festival of lights stands for the victory of good over evil. Families used to place clay oil lamps in front of their homes; today they mostly use electric lights."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "id": "allerheiligen",
+     "gruppe": "christlich",
+     "name": {
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "en": "All Saints’ Day"
+     },
+     "kalender": {
+      "de": "1. November, nur in ungeraden Jahren",
+      "fr": "1er novembre, les années impaires seulement",
+      "en": "1 November, in odd years only"
+     },
+     "wer": {
+      "de": "Katholiken",
+      "fr": "Catholiques",
+      "en": "Catholics"
+     },
+     "text": {
+      "de": "Katholischer Feiertag im Wechsel mit Mariä Himmelfahrt: Allerheiligen ist in ungeraden Jahren arbeitsfrei, 2027 also direkt vor dem 2. November.",
+      "fr": "Fête catholique en alternance avec l'Assomption : la Toussaint est fériée les années impaires, en 2027 donc juste avant le 2 novembre.",
+      "en": "A Catholic holiday that alternates with the Assumption: All Saints’ Day is a day off in odd years, so in 2027 it falls just before 2 November."
+     },
+     "quelle": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+    },
+    {
+     "id": "ankunft-vertragsarbeiter",
+     "gruppe": "national",
+     "name": {
+      "de": "Ankunft der Vertragsarbeiter",
+      "fr": "Arrivée des travailleurs engagés",
+      "en": "Arrival of Indentured Labourers"
+     },
+     "kalender": {
+      "de": "2. November",
+      "fr": "2 novembre",
+      "en": "2 November"
+     },
+     "wer": {
+      "de": "Alle, besonders Nachfahren der indischen Vertragsarbeiter",
+      "fr": "Tout le monde, en particulier les descendants des travailleurs engagés indiens",
+      "en": "Everyone, especially descendants of the Indian indentured labourers"
+     },
+     "text": {
+      "de": "Am 2. November 1834 kamen die ersten 36 Vertragsarbeiter aus Kalkutta mit dem Schiff Atlas an. Bis 1920 landeten rund 700.000 indische Vertragsarbeiter im Aapravasi Ghat in Port-Louis; ihre Nachfahren stellen heute die Mehrheit der Bevölkerung.",
+      "fr": "Le 2 novembre 1834, les 36 premiers travailleurs engagés venus de Calcutta arrivent à bord de l'Atlas. Jusqu'en 1920, quelque 700 000 travailleurs engagés indiens débarquent à l'Aapravasi Ghat de Port-Louis ; leurs descendants forment aujourd'hui la majorité de la population.",
+      "en": "On 2 November 1834 the first 36 indentured labourers from Calcutta arrived on the ship Atlas. By 1920 some 700,000 Indian indentured labourers had landed at the Aapravasi Ghat in Port Louis; their descendants now make up the majority of the population."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Mauritians_of_Indian_origin"
+    },
+    {
+     "id": "weihnachten",
+     "gruppe": "christlich",
+     "name": {
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "en": "Christmas"
+     },
+     "kalender": {
+      "de": "25. Dezember",
+      "fr": "25 décembre",
+      "en": "25 December"
+     },
+     "wer": {
+      "de": "Christen und viele andere",
+      "fr": "Chrétiens et bien d’autres",
+      "en": "Christians and many others"
+     },
+     "text": {
+      "de": "Christliches Fest der Geburt Jesu, auf Mauritius mitten im Südsommer. Gefeiert wird weit über die christliche Gemeinschaft hinaus.",
+      "fr": "Fête chrétienne de la naissance de Jésus, à Maurice en plein été austral. Elle est célébrée bien au-delà de la communauté chrétienne.",
+      "en": "The Christian feast of the birth of Jesus, in Mauritius at the height of the southern summer. It is celebrated well beyond the Christian community."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    }
+   ],
+   "termine": [
+    {
+     "datum": "2026-12-25",
+     "feiertag": "weihnachten"
+    },
+    {
+     "datum": "2027-01-01",
+     "feiertag": "neujahr"
+    },
+    {
+     "datum": "2027-01-02",
+     "feiertag": "neujahr"
+    },
+    {
+     "datum": "2027-01-22",
+     "feiertag": "thaipoosam-cavadee"
+    },
+    {
+     "datum": "2027-02-01",
+     "feiertag": "abschaffung-sklaverei"
+    },
+    {
+     "datum": "2027-02-06",
+     "feiertag": "fruehlingsfest"
+    },
+    {
+     "datum": "2027-03-06",
+     "feiertag": "maha-shivaratree"
+    },
+    {
+     "datum": "2027-03-10",
+     "feiertag": "eid-ul-fitr",
+     "hinweis": {
+      "de": "Datum hängt von der Mondsichtung ab",
+      "fr": "Date selon l'observation de la lune",
+      "en": "Date depends on the moon sighting"
+     },
+     "vorlaeufig": true
+    },
+    {
+     "datum": "2027-03-12",
+     "feiertag": "unabhaengigkeit"
+    },
+    {
+     "datum": "2027-04-07",
+     "feiertag": "ougadi"
+    },
+    {
+     "datum": "2027-05-01",
+     "feiertag": "tag-der-arbeit"
+    },
+    {
+     "datum": "2027-09-05",
+     "feiertag": "ganesh-chaturthi"
+    },
+    {
+     "datum": "2027-09-06",
+     "feiertag": "ganesh-chaturthi",
+     "hinweis": {
+      "de": "Ersatztag nach der Sonntagsregel",
+      "fr": "Jour de remplacement (règle du dimanche)",
+      "en": "Substitute day under the Sunday rule"
+     }
+    },
+    {
+     "datum": "2027-10-29",
+     "feiertag": "divali"
+    },
+    {
+     "datum": "2027-11-01",
+     "feiertag": "allerheiligen"
+    },
+    {
+     "datum": "2027-11-02",
+     "feiertag": "ankunft-vertragsarbeiter"
+    },
+    {
+     "datum": "2027-12-25",
+     "feiertag": "weihnachten"
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Prime Minister’s Office – Public Holidays 2027 (General Notice No. 1088 of 2026)",
+     "url": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+    },
+    {
+     "name": "Statistics Mauritius – 2022 Housing and Population Census, Vol. II (Tabelle D5)",
+     "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+    },
+    {
+     "name": "Workers' Rights Act 2019 (konsolidiert, Stand 9. August 2025)",
+     "url": "https://labour.govmu.org/Documents/Legislations/THE%20WORKERS%20RIGHTS%20Act%202019/A%20Consolidated%20Version%20of%20the%20Workers'%20Rights%20Act%202019%20as%20at%209%20August%202025.pdf"
+    },
+    {
+     "name": "Economic and Financial Measures (Miscellaneous Provisions) Bill 2026",
+     "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/07/bill1326.pdf"
+    },
+    {
+     "name": "Wikipedia – Culture of Mauritius (Feiertage und Feste)",
+     "url": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "name": "Wikipedia – Mauritius",
+     "url": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+     "name": "Wikipedia – Mauritians of Indian origin",
+     "url": "https://en.wikipedia.org/wiki/Mauritians_of_Indian_origin"
+    },
+    {
+     "name": "Channel Africa – Ankunft der ersten Vertragsarbeiter",
+     "url": "https://www.channelafrica.co.za/channelafrica/news/mauritius-commemorates-first-indentured-labourers/"
+    },
+    {
+     "name": "Office Holidays – Abolition of Slavery",
+     "url": "https://www.officeholidays.com/holidays/mauritius/mauritius-abolition-of-slavery"
+    },
+    {
+     "name": "Westimmo – Feiertage und Rechtslage",
+     "url": "https://real-estate-mauritius.mu/en/mauritius-public-holidays/"
+    },
+    {
+     "name": "Guide Île Maurice – Fêtes et jours fériés",
+     "url": "https://guideilemaurice.fr/fetes-jours-feries-ile-maurice/"
+    }
+   ]
   }
  ],
  "vorschlaege": []
