@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-11-30T06:10:00+04:00",
- "laeufe": 18,
+ "stand": "2026-11-30T09:40:00+04:00",
+ "laeufe": 19,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -3205,7 +3205,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-11-30T06:10:00+04:00",
+  "zeit": "2026-11-30T09:40:00+04:00",
   "de": "Am Freitag hat das Kabinett die Empfehlungen für eine zentrale Rentenverwaltung gebilligt und den Expertenbericht zur Kenntnis genommen. Die Maul- und Klauenseuche ist bestätigt, eine Impfung wird vorbereitet.",
   "fr": "Vendredi, le Conseil des ministres a approuvé une administration centrale des pensions et pris note du rapport d’experts. La fièvre aphteuse est confirmée, une vaccination est en préparation.",
   "en": "On Friday Cabinet approved a central pensions administration and took note of the expert report. Foot-and-mouth disease is confirmed and a vaccination is being prepared."
