@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-11-30T11:40:00+04:00",
- "laeufe": 20,
+ "stand": "2026-11-30T15:50:00+04:00",
+ "laeufe": 21,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -2436,7 +2436,7 @@
    "id": "my-t-tempo",
    "rubrik": "wirtschaft",
    "titel": "my.t: Tempo-Versprechen sorgt für Verwirrung bei Kunden",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-25T18:00:00+04:00",
    "aktualisiert": "2026-11-27T12:00:00+04:00",
    "warTop": false,
@@ -3062,7 +3062,7 @@
    "id": "schulkalender-2027",
    "rubrik": "alltag",
    "titel": "Schulkalender 2027: Unterricht beginnt am 12. Januar",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
    "aktualisiert": "2026-11-27T12:00:00+04:00",
    "warTop": false,
@@ -3170,6 +3170,65 @@
         "Price cap for bottled water in restaurants",
         "Rs 25 to Rs 40 per bottle",
         "Hotels and duty-free exempt"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai4ai-lernportal",
+   "rubrik": "wirtschaft",
+   "titel": "Nationales KI-Lernportal AI4AI gestartet",
+   "status": "aktiv",
+   "erstellt": "2026-11-30T12:00:00+04:00",
+   "aktualisiert": "2026-11-30T12:00:00+04:00",
+   "warTop": false,
+   "updates": [
+    {
+     "zeit": "2026-11-30T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Nationales KI-Lernportal AI4AI gestartet",
+     "text": "Die Regierung hat am 30. November das nationale KI-Lernportal AI4AI gestartet. Es wird von der KI-Einheit des Ministeriums für Informationstechnologie betrieben und bündelt verschiedene Lernplattformen unter einem Dach, mit Kursen zu digitalen und KI-Kompetenzen.\n\nDie Angaben stammen aus einer Mitteilung der Regierung.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3160"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Lancement du portail national d’apprentissage de l’IA, AI4AI",
+       "text": "Le gouvernement a lancé le 30 novembre le portail national d’apprentissage de l’IA, AI4AI. Géré par l’unité IA du ministère des Technologies de l’information, il regroupe plusieurs plateformes avec des cours et formations en littératie numérique et compétences en IA.\n\nLes informations proviennent d’un communiqué du gouvernement."
+      },
+      "en": {
+       "titel": "National AI learning portal AI4AI launched",
+       "text": "The government launched the national AI learning portal AI4AI on 30 November. Run by the AI Unit of the Ministry of Information Technology, it brings several learning platforms together, with courses in digital literacy and AI skills.\n\nThe information comes from a government communiqué."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung hat ein nationales Lernportal für künstliche Intelligenz gestartet. Das Portal AI4AI bündelt Kurse verschiedener Plattformen an einer Stelle. Ziel ist, dass die Menschen auf Mauritius KI verstehen und nutzen können.",
+       "stichpunkte": [
+        "Nationales KI-Lernportal AI4AI gestartet",
+        "Kurse für digitale und KI-Kompetenzen",
+        "Betrieben vom KI-Büro im IT-Ministerium"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement a lancé un portail national d’apprentissage de l’intelligence artificielle. AI4AI regroupe des cours et formations de plusieurs plateformes en un seul endroit. Il vise à donner aux Mauriciens les connaissances nécessaires pour comprendre et utiliser l’IA.",
+       "stichpunkte": [
+        "Portail national d’apprentissage de l’IA lancé",
+        "Cours en littératie numérique et IA",
+        "Géré par l’unité IA du ministère des TIC"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government has launched a national learning portal for artificial intelligence. AI4AI brings courses and training from several platforms together in one place. It aims to give Mauritians the knowledge to understand and use AI.",
+       "stichpunkte": [
+        "National AI learning portal launched",
+        "Courses in digital literacy and AI",
+        "Run by the AI Unit of the ICT ministry"
        ]
       }
      }
@@ -3360,9 +3419,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-11-30T11:40:00+04:00",
-  "de": "Die Regierung will die Preise für Flaschenwasser in Restaurants begrenzen. Bei der Lohnkompensation 2027 haben Gewerkschaften und Arbeitgeber bis 4. Dezember Zeit für ihre Vorschläge.",
-  "fr": "Le gouvernement veut plafonner le prix de l’eau minérale en bouteille dans la restauration. Pour la compensation salariale 2027, syndicats et patronat ont jusqu’au 4 décembre pour leurs propositions.",
-  "en": "The government wants to cap the price of bottled water in restaurants. For the 2027 wage compensation, unions and employers have until 4 December to submit proposals."
+  "zeit": "2026-11-30T15:50:00+04:00",
+  "de": "Die Regierung hat ein nationales KI-Lernportal gestartet. Die Wasserreserven der Insel sind am 26. November nur noch zu 44 Prozent gefüllt.",
+  "fr": "Le gouvernement a lancé un portail national d’apprentissage de l’IA. Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %.",
+  "en": "The government has launched a national AI learning portal. On 26 November the island’s reservoirs were only 44% full."
  }
 }
