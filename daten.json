@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-11-30T09:40:00+04:00",
- "laeufe": 19,
+ "stand": "2026-11-30T11:40:00+04:00",
+ "laeufe": 20,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -550,6 +550,54 @@
         "Amnesty for trade associations extended",
         "New deadline: 25 February 2027",
         "2026 conditions still apply"
+       ]
+      }
+     }
+    },
+    {
+     "zeit": "2026-11-25T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Kartell-Amnestie: Frist bis 25. Februar 2027 verlängert",
+     "text": "Die Wettbewerbskommission hat das Amnestieprogramm TACAP um drei Monate verlängert, bis zum 25. Februar 2027. Es richtet sich an Branchenverbände, Berufsverbände und Genossenschaften, die wettbewerbswidrige Absprachen freiwillig melden und so Geldstrafen vermeiden können.\n\nDie Angaben stammen aus einer Pressemitteilung der Wettbewerbskommission vom 25. November 2026.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3151"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Programme d’amnistie : prolongé jusqu’au 25 février 2027",
+       "text": "La Commission de la concurrence prolonge de trois mois le programme d’amnistie TACAP, jusqu’au 25 février 2027. Il s’adresse aux associations professionnelles, ordres et coopératives qui signalent volontairement des ententes et peuvent éviter des sanctions financières.\n\nLes informations proviennent d’un communiqué de la Commission du 25 novembre 2026."
+      },
+      "en": {
+       "titel": "Cartel amnesty extended to 25 February 2027",
+       "text": "The Competition Commission has extended the TACAP amnesty programme by three months, until 25 February 2027. It is open to trade associations, professional bodies and cooperatives that voluntarily disclose collusive conduct and can avoid financial penalties.\n\nThe information comes from a Competition Commission media release of 25 November 2026."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Wettbewerbskommission verlängert das Kartell-Amnestieprogramm um drei Monate. Bis zum 25. Februar 2027 können Verbände und Genossenschaften Absprachen freiwillig melden. Zuvor hatte die Redaktion bereits über dieses Programm berichtet.",
+       "stichpunkte": [
+        "Amnestie für Kartelle bis 25. Februar 2027",
+        "Gilt für Verbände und Genossenschaften",
+        "Freiwillige Meldung vermeidet Geldstrafen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Commission de la concurrence prolonge de trois mois le programme d’amnistie TACAP. Jusqu’au 25 février 2027, associations et coopératives peuvent signaler volontairement des ententes. Auparavant, la rédaction avait déjà couvert ce programme.",
+       "stichpunkte": [
+        "Amnistie prolongée jusqu’au 25 février 2027",
+        "Associations et coopératives concernées",
+        "Signalement volontaire, sans sanctions financières"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Competition Commission has extended its cartel amnesty programme by three months. Until 25 February 2027, trade associations and cooperatives can voluntarily report collusion. Earlier, the newsroom had already covered this programme.",
+       "stichpunkte": [
+        "Amnesty extended to 25 February 2027",
+        "Trade associations and cooperatives eligible",
+        "Voluntary disclosure avoids financial penalties"
        ]
       }
      }
@@ -2080,12 +2128,60 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Lohnkompensation 2027: geschätzte Inflation von 4,7 Prozent sorgt für Streit",
+   "titel": "Lohnkompensation 2027: Vorschläge bis 4. Dezember, Inflation auf 4,7 Prozent geschätzt",
    "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-11-29T12:00:00+04:00",
+   "aktualisiert": "2026-11-30T12:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-11-30T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Lohnkompensation 2027: Vorschläge bis 4. Dezember, Inflation auf 4,7 Prozent geschätzt",
+     "text": "Laut Arbeitsministerium hat das erste Tripartite-Treffen am 27. November stattgefunden. Gewerkschaften und Arbeitgeber haben bis zum 4. Dezember Zeit, ihre Vorschläge schriftlich einzureichen.\n\nDie Inflation für 2027 wird auf 4,7 Prozent geschätzt. Einige Gewerkschaften hinterfragen die Zahl, weil zuvor 5 Prozent genannt worden waren.\n\nDie Angaben stammen aus einer Mitteilung der Regierung.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3146"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Compensation salariale 2027 : propositions attendues avant le 4 décembre",
+       "text": "Selon le ministère du Travail, la première réunion tripartite s’est tenue le 27 novembre. Syndicats et patronat ont jusqu’au 4 décembre pour soumettre leurs propositions par écrit. L’inflation pour 2027 est estimée à 4,7 %; certains syndicats contestent ce chiffre, une projection antérieure ayant été de 5 %.\n\nLes informations proviennent d’un communiqué du gouvernement."
+      },
+      "en": {
+       "titel": "2027 wage compensation: proposals due by 4 December, inflation 4.7%",
+       "text": "According to the Ministry of Labour, the first tripartite meeting took place on 27 November. Unions and employers have until 4 December to submit written proposals. Inflation for 2027 is estimated at 4.7%; some unions question the figure, as an earlier projection of 5% had been announced.\n\nThe information comes from a government communiqué."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei der Lohnkompensation 2027 haben Gewerkschaften und Arbeitgeber bis 4. Dezember Zeit für ihre schriftlichen Vorschläge. Das Statistikamt schätzt die Inflation für 2027 auf 4,7 Prozent. Die Gewerkschaften bezweifeln diese Zahl, weil zuvor 5 Prozent genannt worden waren. Bereits am 27. November hat das erste Tripartite-Treffen stattgefunden.",
+       "stichpunkte": [
+        "Vorschläge bis 4. Dezember einreichen",
+        "Inflation 2027 geschätzt bei 4,7 %",
+        "Gewerkschaften zweifeln an der Zahl"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour la compensation salariale 2027, syndicats et patronat ont jusqu’au 4 décembre pour envoyer leurs propositions par écrit. L’inflation pour 2027 est estimée à 4,7 pour cent. Certains syndicats contestent ce chiffre, car 5 pour cent avait été annoncé auparavant. La première réunion tripartite avait déjà eu lieu le 27 novembre.",
+       "stichpunkte": [
+        "Propositions attendues avant le 4 décembre",
+        "Inflation 2027 estimée à 4,7 %",
+        "Syndicats contestent le chiffre"
+       ]
+      },
+      "en": {
+       "sprechtext": "For the 2027 wage compensation, unions and employers have until 4 December to send in their proposals in writing. Inflation for 2027 is estimated at 4.7 per cent. Some unions question this figure, since 5 per cent had been announced earlier. The first tripartite meeting had already taken place on 27 November.",
+       "stichpunkte": [
+        "Proposals due by 4 December",
+        "Inflation for 2027 estimated at 4.7%",
+        "Unions question the figure"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-29T12:00:00+04:00",
      "nurDatum": true,
@@ -3020,6 +3116,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "mineralwasser-hoechstpreis",
+   "rubrik": "wirtschaft",
+   "titel": "Mineralwasser: Höchstpreise für Restaurants und Imbisse",
+   "status": "aktiv",
+   "erstellt": "2026-11-28T12:00:00+04:00",
+   "aktualisiert": "2026-11-28T12:00:00+04:00",
+   "warTop": false,
+   "updates": [
+    {
+     "zeit": "2026-11-28T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Mineralwasser: Höchstpreise für Restaurants und Imbisse",
+     "text": "Die Regierung will die Preise für Mineralwasser in Flaschen in Restaurants und Imbissen begrenzen. Die Obergrenzen inklusive Steuer liegen bei Rs 25 für 500 Milliliter, Rs 35 für einen Liter und Rs 40 für 1,5 Liter. Hotels, Gästehäuser und Duty-free-Shops sind ausgenommen.\n\nDie Angaben stammen aus einer Mitteilung des Handelsministeriums vom 28. November 2026.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3148"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Eau minérale en bouteille : prix maximaux pour la restauration",
+       "text": "Selon le ministère du Commerce, le gouvernement veut plafonner le prix de l’eau minérale en bouteille dans la restauration. Les plafonds, TVA incluse, sont de Rs 25 pour 500 ml, Rs 35 pour un litre et Rs 40 pour 1,5 litre. Hôtels, guest houses et duty-free sont exemptés.\n\nLes informations proviennent d’un communiqué du ministère du 28 novembre 2026."
+      },
+      "en": {
+       "titel": "Bottled mineral water: maximum prices for restaurants",
+       "text": "According to the Ministry of Commerce, the government wants to cap the price of bottled mineral water in restaurants and snack bars. The caps, VAT included, are Rs 25 for 500 ml, Rs 35 for one litre and Rs 40 for 1.5 litres. Hotels, guest houses and duty-free shops are exempt.\n\nThe information comes from a ministry communiqué of 28 November 2026."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung will die Preise für Mineralwasser in Flaschen in Restaurants und Imbissen begrenzen. Die Obergrenzen liegen bei Rs 25 für 500 Milliliter, Rs 35 für einen Liter und Rs 40 für 1,5 Liter. Hotels, Gästehäuser und Duty-free-Shops sind ausgenommen. Das Ministerium begründet das mit überhöhten Gewinnspannen.",
+       "stichpunkte": [
+        "Preisdeckel für Flaschenwasser in Gastronomie",
+        "Rs 25 bis Rs 40 je Flasche",
+        "Hotels und Duty-free ausgenommen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement veut plafonner le prix de l’eau minérale en bouteille dans les restaurants et snacks. Les plafonds sont de 25 roupies pour 500 millilitres, 35 roupies pour un litre et 40 roupies pour 1,5 litre. Hôtels, guest houses et duty-free sont exemptés. Le ministère invoque des marges excessives.",
+       "stichpunkte": [
+        "Plafond pour l’eau en bouteille en restauration",
+        "Rs 25 à Rs 40 la bouteille",
+        "Hôtels et duty-free exemptés"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government wants to cap the price of bottled mineral water in restaurants and snack bars. The caps are 25 rupees for 500 millilitres, 35 rupees for one litre and 40 rupees for one and a half litres. Hotels, guest houses and duty-free shops are exempt. The ministry cites excessive profit margins.",
+       "stichpunkte": [
+        "Price cap for bottled water in restaurants",
+        "Rs 25 to Rs 40 per bottle",
+        "Hotels and duty-free exempt"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -3205,9 +3360,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-11-30T09:40:00+04:00",
-  "de": "Am Freitag hat das Kabinett die Empfehlungen für eine zentrale Rentenverwaltung gebilligt und den Expertenbericht zur Kenntnis genommen. Die Maul- und Klauenseuche ist bestätigt, eine Impfung wird vorbereitet.",
-  "fr": "Vendredi, le Conseil des ministres a approuvé une administration centrale des pensions et pris note du rapport d’experts. La fièvre aphteuse est confirmée, une vaccination est en préparation.",
-  "en": "On Friday Cabinet approved a central pensions administration and took note of the expert report. Foot-and-mouth disease is confirmed and a vaccination is being prepared."
+  "zeit": "2026-11-30T11:40:00+04:00",
+  "de": "Die Regierung will die Preise für Flaschenwasser in Restaurants begrenzen. Bei der Lohnkompensation 2027 haben Gewerkschaften und Arbeitgeber bis 4. Dezember Zeit für ihre Vorschläge.",
+  "fr": "Le gouvernement veut plafonner le prix de l’eau minérale en bouteille dans la restauration. Pour la compensation salariale 2027, syndicats et patronat ont jusqu’au 4 décembre pour leurs propositions.",
+  "en": "The government wants to cap the price of bottled water in restaurants. For the 2027 wage compensation, unions and employers have until 4 December to submit proposals."
  }
 }
