@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-01T17:25:00+04:00",
- "laeufe": 28,
+ "stand": "2026-12-01T21:40:00+04:00",
+ "laeufe": 29,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -3585,7 +3585,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-01T17:25:00+04:00",
+  "zeit": "2026-12-01T21:40:00+04:00",
   "de": "Die Regierung will die Airport Holdings in zwei Betriebsgruppen aufteilen. Die Wasserreserven der Insel sind am 26. November nur noch zu 44 Prozent gefüllt.",
   "fr": "Le gouvernement veut scinder Airport Holdings en deux groupes d’exploitation. Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %.",
   "en": "The government plans to split Airport Holdings into two operating groups. On 26 November the island’s reservoirs were only 44% full."
