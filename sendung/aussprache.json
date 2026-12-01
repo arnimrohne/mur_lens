@@ -63,7 +63,9 @@
       "Reservoirs": "[[ rezɛrvoˈaːrs ]]",
       "Reservoire": "[[ rezɛrvoˈaːrə ]]",
       "Reservoiren": "[[ rezɛrvoˈaːrən ]]",
-      "Erdbeben": "Erd Beben"
+      "Erdbeben": "Erd Beben",
+      "Advent": "[[ ˈatvɛnt ]]",
+      "Waterfront": "[[ vˈɔːtɜfrant ]]"
     },
     "muster": [
       [
@@ -140,7 +142,8 @@
       "Freitag",
       "Samstag",
       "Sonntag",
-      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen"]
+      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen",
+      "Hochsommer", "Feiertag", "Feiertage", "Hauptkirche", "Bischofssitz"]
   },
   "fr": {
     "woerter": {
@@ -311,6 +314,8 @@
     "Morisien",
     "Assemblée nationale",
     "Port-Mathurin",
-    "morisyen"
+    "morisyen",
+    "Saint-Louis",
+    "Caudan"
   ]
 }
