@@ -256,11 +256,11 @@ def figur(c: cairo.Context, x: float, y: float, gr: float, farbe, a: float) -> N
 RASTER_X0, RASTER_Y0, RASTER_ZELLE = MITTE - 5 * 84, 560, 84
 
 
-def raster(c: cairo.Context, t: float, s: Szene, alle_an: float = 0.0) -> tuple[float, float]:
+def raster(c: cairo.Context, t: float, s: Szene, alle_an: float = 0.0, fertig: bool = False) -> tuple[float, float]:
     """100 Figuren; 32 werden christlich (Akzent), davon 25 katholisch (dunkler). Gibt (Christen, Katholiken)
     als Fortschritt 0–1 zurück. alle_an: die übrigen Figuren leuchten nacheinander mit auf (Szene 6)."""
-    christen = phase(t, s.satz_start(0) + 0.4, 2.0)
-    kath = phase(t, s.satz_start(1) + 0.3, 1.2) if len(s.saetze) > 1 else 0.0
+    christen = 1.0 if fertig else phase(t, s.satz_start(0) + 0.4, 2.0)
+    kath = phase(t, s.satz_start(1) + 0.3, 1.2) if len(s.saetze) > 1 and not fertig else 0.0
     n_christ = round(ANTEIL)  # 32 von 100
     n_kath = round(ANTEIL * KATHOLIKEN / CHRISTEN)  # 25 von 100
     for i in range(100):
@@ -302,10 +302,304 @@ def szene_christen(t: float, s: Szene) -> Image.Image:
     return bild
 
 
-def platzhalter(t: float, s: Szene) -> Image.Image:
-    """Vorläufig, bis der Pilot (Szenen 1–5) freigegeben ist."""
-    fl, _ = leinwand()
-    return zu_pil(fl)
+def szene_alle(t: float, s: Szene) -> Image.Image:
+    """Das Raster aus Szene 5 bleibt; die übrigen Figuren leuchten nacheinander mit auf."""
+    fl, c = leinwand()
+    raster(c, t, s, alle_an=phase(t, 0.6, 2.6), fertig=True)
+    bild = zu_pil(fl)
+    weg = 1 - phase(t, 0.0, 0.5)
+    text(bild, (MITTE, 250), lv.prozent(ANTEIL, 1), es.titel_schrift(120), AKZENT_PIL, 'ma', weg)
+    a = phase(t, 0.4, 0.6)
+    text(bild, (MITTE, 290), L('Ein Fest für viele'), es.titel_schrift(84), anker='ma', deckkraft=a)
+    zentriert(bild, 420, L('Gefeiert wird weit über die christliche Gemeinschaft hinaus'), es.text_schrift(40),
+              es.HELLBLAU, phase(t, 0.9, 0.6), breite=820)
+    return bild
+
+
+PORT_LOUIS = (57.5012, -20.1609)  # lon, lat (lib/zeitung/orte.json)
+KARTE_X0, KARTE_Y0, KARTE_H = MITTE - 215, 330, 540
+
+
+def insel(c: cairo.Context, a: float):
+    """Umriss von Mauritius (inseln.json); gibt die Umrechnung lon/lat → Bildpunkt zurück."""
+    punkt = lv.insel_pfad(c, KARTE_X0, KARTE_Y0, KARTE_H)
+    c.set_source_rgba(1, 1, 1, 0.12 * a)
+    c.fill_preserve()
+    c.set_source_rgba(*HELL, 0.7 * a)
+    c.set_line_width(3)
+    c.stroke()
+    return punkt
+
+
+def ort(c: cairo.Context, punkt, lonlat: tuple[float, float], t: float, start: float) -> tuple[float, float]:
+    x, y = punkt(*lonlat)
+    p = phase(t, start, 0.5)
+    if p > 0:
+        c.set_source_rgba(*ROT, 0.35 * p * (1 - (t * 0.8) % 1))  # Puls
+        c.arc(x, y, 18 + 26 * ((t * 0.8) % 1), 0, 2 * math.pi)
+        c.fill()
+        c.set_source_rgba(*ROT, p)
+        c.arc(x, y, 14, 0, 2 * math.pi)
+        c.fill()
+    return x, y
+
+
+def kathedrale(c: cairo.Context, x: float, y: float, a: float) -> None:
+    """Schlichte Fassade mit zwei Türmen, Giebel mit Kreuz und Portal; Grundlinie bei y."""
+    if a <= 0:
+        return
+    c.set_source_rgba(*WEISS, a)
+    c.set_line_width(7)
+    c.set_line_join(cairo.LINE_JOIN_ROUND)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for dx in (-150, 150):  # Türme
+        c.rectangle(x + dx - 45, y - 260, 90, 260)
+        c.stroke()
+        c.move_to(x + dx - 55, y - 260)
+        c.line_to(x + dx, y - 340)
+        c.line_to(x + dx + 55, y - 260)
+        c.stroke()
+    c.move_to(x - 105, y - 200)  # Mittelschiff mit Giebel
+    c.line_to(x, y - 280)
+    c.line_to(x + 105, y - 200)
+    c.stroke()
+    c.move_to(x - 105, y - 200)
+    c.line_to(x - 105, y)
+    c.move_to(x + 105, y - 200)
+    c.line_to(x + 105, y)
+    c.stroke()
+    c.move_to(x, y - 280)  # Kreuz
+    c.line_to(x, y - 340)
+    c.move_to(x - 20, y - 322)
+    c.line_to(x + 20, y - 322)
+    c.stroke()
+    c.move_to(x - 40, y)  # Portal
+    c.line_to(x - 40, y - 80)
+    c.arc(x, y - 80, 40, math.pi, 2 * math.pi)
+    c.line_to(x + 40, y)
+    c.stroke()
+    c.move_to(x - 240, y)
+    c.line_to(x + 240, y)
+    c.stroke()
+
+
+def szene_kathedrale(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    punkt = insel(c, phase(t, 0.0, 0.5))
+    px, py = ort(c, punkt, PORT_LOUIS, t, 0.5)
+    k = phase(t, 0.9, 0.8)
+    kathedrale(c, MITTE, 1260, k)
+    m = phase(t, s.satz_start(1) - 0.1, 0.6)
+    for i, (dx, dy) in enumerate(((-300, -330), (300, -380), (-260, -40), (280, -60))):  # Lichter der Messe
+        stern(c, MITTE + dx, 1260 + dy, 22, m * phase(t, s.satz_start(1) + i * 0.25, 0.4))
+    bild = zu_pil(fl)
+    text(bild, (px + 30, py - 22), 'Port-Louis', es.titel_schrift(40), anker='la', deckkraft=phase(t, 0.5, 0.5))
+    text(bild, (MITTE, 1290), L('Kathedrale Saint-Louis'), es.titel_schrift(56), anker='ma', deckkraft=k)
+    text(bild, (MITTE, 1370), L('Bischofssitz seit 1847').upper(), es.mono(30, True), AKZENT_PIL, 'ma',
+         phase(t, 2.6, 0.6))
+    zentriert(bild, 1430, L('Weihnachtsmessen in allen Kirchen'), es.text_schrift(40), es.HELLBLAU, m, breite=820)
+    return bild
+
+
+def marktstand(c: cairo.Context, x: float, y: float, a: float, farbe) -> None:
+    """Stand mit gestreiftem Dach, Grundlinie bei y."""
+    if a <= 0:
+        return
+    c.set_line_width(6)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.set_source_rgba(*WEISS, a)
+    for dx in (-80, 80):
+        c.move_to(x + dx, y - 150)
+        c.line_to(x + dx, y)
+        c.stroke()
+    c.rectangle(x - 90, y - 70, 180, 14)
+    c.fill()
+    for k in range(4):  # Dach in Streifen
+        c.set_source_rgba(*(farbe if k % 2 == 0 else WEISS), a)
+        c.move_to(x - 100 + k * 50, y - 150)
+        c.line_to(x - 100 + (k + 1) * 50, y - 150)
+        c.line_to(x - 100 + (k + 1) * 50, y - 190)
+        c.line_to(x - 100 + k * 50, y - 190)
+        c.close_path()
+        c.fill()
+
+
+def szene_maerkte(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    punkt = insel(c, 1.0)
+    px, py = ort(c, punkt, PORT_LOUIS, t, 0.0)
+    farben = (AKZENT, ROT, GOLD)
+    y = 1300
+    for i, dx in enumerate((-250, 0, 250)):
+        marktstand(c, MITTE + dx, y - 20 * (1 - phase(t, 0.4 + i * 0.3, 0.5)), phase(t, 0.4 + i * 0.3, 0.5),
+                   farben[i])
+    lk = phase(t, 1.4, 1.0)  # Lichterkette
+    if lk > 0:
+        c.set_source_rgba(*HELL, 0.6 * lk)
+        c.set_line_width(2)
+        x0, x1 = MITTE - 360, MITTE + 360
+        c.move_to(x0, y - 300)
+        c.curve_to(MITTE - 120, y - 230, MITTE + 120, y - 230, x1, y - 300)
+        c.stroke()
+        for k in range(13):
+            u = k / 12
+            if u > lk:
+                break
+            bx = (1 - u) ** 3 * x0 + 3 * (1 - u) ** 2 * u * (MITTE - 120) + 3 * (1 - u) * u ** 2 * (MITTE + 120) + u ** 3 * x1
+            by = (1 - u) ** 3 * (y - 300) + 3 * (1 - u) ** 2 * u * (y - 230) + 3 * (1 - u) * u ** 2 * (y - 230) + u ** 3 * (y - 300)
+            c.set_source_rgba(*(GOLD if k % 2 else (1, 0.95, 0.75)), lk)
+            c.arc(bx, by + 10, 9, 0, 2 * math.pi)
+            c.fill()
+    bild = zu_pil(fl)
+    text(bild, (px + 30, py - 22), 'Port-Louis', es.titel_schrift(40), anker='la')
+    text(bild, (MITTE, 1340), L('Weihnachtsmärkte im Dezember'), es.titel_schrift(52), anker='ma',
+         deckkraft=phase(t, 0.3, 0.5))
+    text(bild, (MITTE, 1420), L('z. B. Caudan Waterfront, Port-Louis').upper(), es.mono(28, True), AKZENT_PIL, 'ma',
+         phase(t, 1.6, 0.6))
+    return bild
+
+
+def gebaeude(c: cairo.Context, art: str, x: float, y: float, a: float) -> None:
+    """Amt (Säulen), Schule (Glocke), Bank (Münze); Grundlinie bei y, etwa 200 breit."""
+    c.set_source_rgba(*WEISS, a)
+    c.set_line_width(7)
+    c.set_line_join(cairo.LINE_JOIN_ROUND)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    if art == 'amt':
+        c.move_to(x - 95, y - 140)
+        c.line_to(x, y - 195)
+        c.line_to(x + 95, y - 140)
+        c.close_path()
+        c.stroke()
+        for dx in (-60, -20, 20, 60):
+            c.move_to(x + dx, y - 125)
+            c.line_to(x + dx, y - 15)
+            c.stroke()
+        c.move_to(x - 100, y)
+        c.line_to(x + 100, y)
+        c.stroke()
+    elif art == 'schule':
+        c.rectangle(x - 85, y - 120, 170, 120)
+        c.stroke()
+        c.move_to(x - 100, y - 115)
+        c.line_to(x, y - 180)
+        c.line_to(x + 100, y - 115)
+        c.stroke()
+        c.arc(x, y - 135, 14, 0, 2 * math.pi)  # Glocke/Uhr im Giebel
+        c.stroke()
+        c.rectangle(x - 22, y - 60, 44, 60)
+        c.stroke()
+    else:  # bank
+        c.rectangle(x - 85, y - 140, 170, 140)
+        c.stroke()
+        c.arc(x, y - 70, 38, 0, 2 * math.pi)
+        c.stroke()
+        c.move_to(x, y - 92)
+        c.line_to(x, y - 48)
+        c.stroke()
+
+
+def schloss(c: cairo.Context, x: float, y: float, a: float) -> None:
+    if a <= 0:
+        return
+    c.set_source_rgba(*ROT, a)
+    runde_box(c, x - 32, y - 10, 64, 52, 8)
+    c.fill()
+    c.set_line_width(9)
+    c.arc(x, y - 12, 20, math.pi, 2 * math.pi)
+    c.stroke()
+
+
+def szene_geschlossen(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    arten = (('amt', 'Behörden'), ('schule', 'Schulen'), ('bank', 'Bankfilialen'))
+    xs = (MITTE - 290, MITTE, MITTE + 290)
+    for i, (art, _) in enumerate(arten):
+        a = phase(t, 0.3 + i * 0.35, 0.5)
+        gebaeude(c, art, xs[i], 680, a)
+        schloss(c, xs[i] + 80, 500, phase(t, 1.6 + i * 0.35, 0.4))
+    zwei = phase(t, s.satz_start(1), 0.6)
+    for k in range(6):  # zwei Münzstapel
+        for j, x in enumerate((MITTE - 90, MITTE + 90)):
+            h = phase(t, s.satz_start(1) + 0.2 + j * 0.5 + k * 0.06, 0.25)
+            if h > 0:
+                c.set_source_rgba(*GOLD, h * zwei)
+                c.save()
+                c.translate(x, 1220 - k * 34)
+                c.scale(1, 0.32)
+                c.arc(0, 0, 72, 0, 2 * math.pi)
+                c.restore()
+                c.fill()
+                c.set_source_rgba(0.55, 0.4, 0.1, h * zwei)
+                c.set_line_width(2)
+                c.save()
+                c.translate(x, 1220 - k * 34)
+                c.scale(1, 0.32)
+                c.arc(0, 0, 72, 0, 2 * math.pi)
+                c.restore()
+                c.stroke()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 330), L('Am Feiertag geschlossen'), es.titel_schrift(64), anker='ma', deckkraft=phase(t, 0, 0.5))
+    for i, (_, name) in enumerate(arten):
+        text(bild, (xs[i], 720), L(name), es.mono(28, True), es.HELLBLAU, 'ma', phase(t, 0.3 + i * 0.35, 0.5))
+    text(bild, (MITTE, 860), L('Arbeit am Feiertag'), es.titel_schrift(56), anker='ma', deckkraft=zwei)
+    text(bild, (MITTE + 210, 1040), '2×', es.titel_schrift(110), GOLD_PIL, 'la',
+         phase(t, s.satz_start(1) + 1.3, 0.5))
+    text(bild, (MITTE, 1290), L('mindestens doppelter Lohn'), es.text_schrift(48), es.WEISS, 'ma',
+         phase(t, s.satz_start(1) + 1.3, 0.5))
+    return bild
+
+
+def datum_kurz(tag: dt.date) -> str:
+    if lv.SPRACHE == 'en':
+        return tag.strftime('%d %b %Y').lstrip('0')
+    return tag.strftime('%d.%m.%Y') if lv.SPRACHE == 'de' else tag.strftime('%d/%m/%Y')
+
+
+TERMINE = (dt.date(2026, 12, 25), dt.date(2027, 12, 25))  # Dossier Feiertage, Termine
+WOCHENTAG_LANG = ('Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag')
+
+
+def kalenderblatt(c: cairo.Context, x: float, y: float, a: float) -> None:
+    c.set_source_rgba(1, 1, 1, 0.95 * a)
+    runde_box(c, x - 170, y, 340, 300, 22)
+    c.fill()
+    c.set_source_rgba(*ROT, a)
+    runde_box(c, x - 170, y, 340, 70, 22)
+    c.fill()
+    c.rectangle(x - 170, y + 40, 340, 30)
+    c.fill()
+
+
+def szene_termin(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    ende = s.satz_start(1) - 0.3  # Kalender weichen der Schlusskarte
+    weg = 1 - phase(t, ende, 0.6)
+    xs = (MITTE - 195, MITTE + 195)
+    for i, x in enumerate(xs):
+        kalenderblatt(c, x, 520 + 30 * (1 - phase(t, 0.3 + i * 0.4, 0.5)), phase(t, 0.3 + i * 0.4, 0.5) * weg)
+    schluss = phase(t, s.satz_start(1), 0.7)
+    if schluss > 0:
+        c.set_source_rgba(*AKZENT, schluss)
+        runde_box(c, MITTE - 60, 1180, 120, 10, 5)
+        c.fill()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 330), L('Jedes Jahr am 25. Dezember'), es.titel_schrift(60), anker='ma',
+         deckkraft=phase(t, 0, 0.5) * weg)
+    for i, (x, tag) in enumerate(zip(xs, TERMINE)):
+        a = phase(t, 0.3 + i * 0.4, 0.5) * weg
+        dy = 30 * (1 - phase(t, 0.3 + i * 0.4, 0.5))
+        text(bild, (x, 538 + dy), str(tag.year), es.mono(34, True), es.WEISS, 'ma', a)
+        text(bild, (x, 630 + dy), L(WOCHENTAG_LANG[tag.weekday()]), es.text_schrift(42), es.NAVY, 'ma', a)
+        text(bild, (x, 690 + dy), datum_kurz(tag), es.titel_schrift(52), es.NAVY, 'ma', a)
+    if schluss > 0:  # Schlusskarte: Logo, Adresse, Dossier mit Stand
+        logo = es.logo_weiss(220, round(schluss, 2))
+        bild.paste(logo, (MITTE - 110, 560), logo)
+        text(bild, (MITTE, 860), 'gazet.morisyen.de', es.titel_schrift(76), anker='ma', deckkraft=schluss)
+        text(bild, (MITTE, 980), L('Dossier Feiertage auf Mauritius'), es.text_schrift(44), es.HELLBLAU, 'ma',
+             schluss)
+        text(bild, (MITTE, 1060), L('Stand: 29.11.2026').upper(), es.mono(28, True), AKZENT_PIL, 'ma', schluss)
+    return bild
 
 
 SZENEN = [
@@ -317,16 +611,16 @@ SZENEN = [
           szene_suedhalbkugel, pause_nach=1.2),
     Szene(5, 'Rund 398.000 Menschen im Land sind Christen, das sind 32,3 Prozent. Die meisten, rund 308.000, '
              'sind katholisch.', 'Statistics Mauritius, Volkszählung 2022', szene_christen),
-    Szene(6, 'Gefeiert wird aber weit über die christliche Gemeinschaft hinaus.', 'Dossier Feiertage', platzhalter,
+    Szene(6, 'Gefeiert wird aber weit über die christliche Gemeinschaft hinaus.', 'Dossier Feiertage', szene_alle,
           pause_nach=1.2),
     Szene(7, 'Die Hauptkirche der Katholiken ist die Kathedrale Saint-Louis in Port-Louis, Bischofssitz seit 1847. '
-             'Dort und in den anderen Kirchen gibt es Weihnachtsmessen.', 'allAfrica', platzhalter),
-    Szene(8, 'Im Dezember gibt es große Märkte, etwa am Caudan Waterfront.', 'Expat.com', platzhalter,
+             'Dort und in den anderen Kirchen gibt es Weihnachtsmessen.', 'allAfrica', szene_kathedrale),
+    Szene(8, 'Im Dezember gibt es große Märkte, etwa am Caudan Waterfront.', 'Expat.com', szene_maerkte,
           pause_nach=1.2),
     Szene(9, 'Am Feiertag haben Behörden, Schulen und Bankfilialen geschlossen. Wer arbeiten muss, bekommt '
-             'mindestens den doppelten Lohn.', "Workers' Rights Act 2019", platzhalter, pause_nach=1.2),
+             'mindestens den doppelten Lohn.', "Workers' Rights Act 2019", szene_geschlossen, pause_nach=1.2),
     Szene(10, 'Weihnachten ist jedes Jahr am 25. Dezember. Alle Feiertage finden Sie im Dossier auf '
-              'gazet.morisyen.de.', 'Büro des Premierministers', platzhalter, pause_nach=1.4),
+              'gazet.morisyen.de.', 'Büro des Premierministers', szene_termin, pause_nach=1.4),
 ]
 
 TEXTE = {
