@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-01T15:55:00+04:00",
+ "stand": "2026-12-01T16:00:00+04:00",
  "laeufe": 27,
  "topics": [
   {
@@ -3005,12 +3005,60 @@
   {
    "id": "welt-aids-tag",
    "rubrik": "soziales",
-   "titel": "Welt-Aids-Tag 2026: nationale Mobilisierung und Testkampagne",
+   "titel": "Welt-Aids-Tag: Minister kündigt verstärkte Maßnahmen an",
    "status": "aktiv",
    "erstellt": "2026-11-29T12:00:00+04:00",
-   "aktualisiert": "2026-11-29T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T12:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Welt-Aids-Tag: Minister kündigt verstärkte Maßnahmen an",
+     "text": "Gesundheitsminister Anil Kumar Bachoo hat bei der Feier zum Welt-Aids-Tag 2026 in Ebène angekündigt, die Prävention, Tests, Behandlung und Betreuung von HIV zu verstärken. Zudem soll Stigmatisierung von Menschen mit HIV bekämpft werden. Das Motto lautet „Ending AIDS starts with access“.\n\nDie Angaben stammen aus einer Mitteilung der Regierung.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3172"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Journée mondiale du sida : le ministre annonce des mesures renforcées",
+       "text": "Le ministre de la Santé, Anil Kumar Bachoo, a annoncé lors de la cérémonie de la Journée mondiale de lutte contre le sida 2026 à Ebène un renforcement de la prévention, du dépistage, du traitement et des soins liés au VIH. La lutte contre la stigmatisation doit aussi être intensifiée.\n\nLes informations proviennent d’un communiqué du gouvernement."
+      },
+      "en": {
+       "titel": "World AIDS Day: minister announces stronger measures",
+       "text": "At the World AIDS Day 2026 ceremony in Ebène, Health Minister Anil Kumar Bachoo announced stronger efforts on HIV prevention, testing, treatment and care. Stigma against people living with HIV is also to be tackled.\n\nThe information comes from a government communiqué."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei der Feier zum Welt-Aids-Tag in Ebène hat Gesundheitsminister Bachoo verstärkte Maßnahmen angekündigt. Es geht um Prävention, Tests, Behandlung und Betreuung. Außerdem soll Stigmatisierung bekämpft werden. Zuvor hatte die Redaktion bereits über die Pläne zum Welt-Aids-Tag berichtet.",
+       "stichpunkte": [
+        "Gesundheitsminister kündigt Maßnahmen an",
+        "Prävention, Tests, Behandlung, Betreuung",
+        "Kampf gegen Stigmatisierung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Lors de la cérémonie de la Journée mondiale du sida à Ebène, le ministre de la Santé a annoncé des mesures renforcées. Elles portent sur la prévention, le dépistage, le traitement et les soins. La stigmatisation doit aussi être combattue. Auparavant, la rédaction avait déjà évoqué ces projets.",
+       "stichpunkte": [
+        "Le ministre annonce des mesures renforcées",
+        "Prévention, dépistage, traitement, soins",
+        "Lutte contre la stigmatisation"
+       ]
+      },
+      "en": {
+       "sprechtext": "At the World AIDS Day ceremony in Ebène, Health Minister Bachoo announced stronger measures. They cover prevention, testing, treatment and care. Stigma is also to be tackled. Earlier, the newsroom had already reported on these plans.",
+       "stichpunkte": [
+        "Health minister announces stronger measures",
+        "Prevention, testing, treatment and care",
+        "Fight against stigma"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-29T12:00:00+04:00",
      "nurDatum": true,
@@ -3229,6 +3277,65 @@
         "National AI learning portal launched",
         "Courses in digital literacy and AI",
         "Run by the AI Unit of the ICT ministry"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "devisen-zufluesse",
+   "rubrik": "wirtschaft",
+   "titel": "Devisenknappheit: Regierung und Notenbank verschärfen Maßnahmen",
+   "status": "aktiv",
+   "erstellt": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "warTop": false,
+   "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Devisenknappheit: Regierung und Notenbank verschärfen Maßnahmen",
+     "text": "Laut Premierminister Ramgoolam wollen Regierung und Bank of Mauritius die Devisenzuflüsse in den Inlandsmarkt verbessern, Horten von Devisen bekämpfen und die Aufsicht stärken. Trotz hoher Deviseneinnahmen, vor allem aus dem Tourismus, blieb der Devisenmarkt angespannt.\n\nDie Angaben stammen aus einer Mitteilung der Regierung zur Antwort im Parlament.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3176"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Devises : le gouvernement et la Banque de Maurice renforcent leurs mesures",
+       "text": "Selon le Premier ministre Ramgoolam, le gouvernement et la Banque de Maurice veulent améliorer les entrées de devises sur le marché intérieur, lutter contre leur thésaurisation et renforcer la surveillance. Malgré des recettes en devises élevées, notamment du tourisme, le marché des changes est resté tendu.\n\nLes informations proviennent d’un communiqué du gouvernement, donné en réponse au Parlement."
+      },
+      "en": {
+       "titel": "Foreign currency: government and central bank tighten measures",
+       "text": "According to Prime Minister Ramgoolam, the government and the Bank of Mauritius want to improve foreign currency inflows into the domestic market, tackle hoarding and strengthen oversight. Despite high foreign currency earnings, notably from tourism, the market remained tight.\n\nThe information comes from a government communiqué on a parliamentary reply."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung und die Bank of Mauritius wollen mehr Devisen ins Land holen. Außerdem sollen das Horten von Devisen bekämpft und die Aufsicht verstärkt werden. Laut Premierminister Ramgoolam blieb der Devisenmarkt trotz hoher Einnahmen aus dem Tourismus angespannt.",
+       "stichpunkte": [
+        "Mehr Devisen in den Inlandsmarkt bringen",
+        "Horten von Devisen bekämpfen",
+        "Devisenmarkt bleibt angespannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement et la Banque de Maurice veulent faire entrer davantage de devises. Ils veulent aussi lutter contre leur thésaurisation et renforcer la surveillance. Selon le Premier ministre Ramgoolam, le marché des changes est resté tendu malgré les recettes touristiques.",
+       "stichpunkte": [
+        "Plus de devises sur le marché intérieur",
+        "Lutte contre la thésaurisation",
+        "Marché des changes toujours tendu"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government and the Bank of Mauritius want to bring more foreign currency into the country. They also want to tackle hoarding and strengthen oversight. According to Prime Minister Ramgoolam, the market remained tight despite high tourism earnings.",
+       "stichpunkte": [
+        "More foreign currency into the domestic market",
+        "Tackling hoarding of foreign currency",
+        "Foreign exchange market remains tight"
        ]
       }
      }
