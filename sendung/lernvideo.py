@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import importlib
+import json
 import math
 import subprocess
 import tempfile
@@ -48,8 +49,9 @@ def prozent(wert: float, stellen: int = 0) -> str:
     return f'{zahl_de(wert, stellen)}{"%" if SPRACHE == "en" else " %"}'
 
 
-VOR = 0.5  # Sekunden Bild vor dem ersten Wort
-NACH = 0.7  # Sekunden Bild nach dem letzten Wort
+VOR = 0.5  # Sekunden Bild vor dem ersten Wort einer Szene
+NACH = 0.7  # Sekunden nach dem letzten Wort einer Szene (Standard; je Szene über Szene.pause_nach änderbar)
+UEBERGANG = 0.6  # Sekunden Überblendung zwischen zwei Szenen, mittig in der Sprechpause
 
 NAVY = (13 / 255, 32 / 255, 62 / 255)
 WASSER = (53 / 255, 201 / 255, 165 / 255)  # Mint der Sendung, auf Navy gut sichtbar
@@ -163,6 +165,8 @@ class Szene:
     zeichne: Callable[[float, 'Szene'], Image.Image]
     saetze: list[tuple[float, float, str]] = field(default_factory=list)  # (von, bis, Satz) in Szenen-Sekunden
     dauer: float = 0.0
+    pause_nach: float | None = None  # Stille nach dem letzten Wort; None = NACH (länger z. B. vor einem neuen Kapitel)
+    start: float = 0.0  # Beginn der Szene in der Tonspur (Sekunden ab Ende des Vorspanns)
 
     def satz_start(self, i: int) -> float:
         return self.saetze[i][0] if i < len(self.saetze) else self.dauer
@@ -443,52 +447,100 @@ def saetze_trennen(inhalt: str) -> list[str]:
     return teile
 
 
-def sprich(sprecher: es.Sprecher, szene: Szene, arbeit: Path) -> Path:
-    """Spricht Satz für Satz, merkt sich die Zeiten für Untertitel und Animation, legt VOR/NACH Stille an."""
-    import re
+def sprich_szene(sprecher: es.Sprecher, szene: Szene, arbeit: Path) -> bytes:
+    """Spricht eine Szene Satz für Satz und merkt sich die Satzzeiten (in Szenen-Sekunden).
 
+    Ergebnis: Ton der Szene als PCM, mit VOR Stille davor und pause_nach (bzw. NACH) Stille danach."""
     rate = sprecher.rate
-    teile = saetze_trennen(szene.text)
     pcm = bytearray(b'\x00\x00' * int(rate * VOR))
-    for i, satz in enumerate(teile):
+    szene.saetze = []
+    for i, satz in enumerate(saetze_trennen(szene.text)):
         datei = arbeit / f's{szene.nr}-{i}.wav'
         sprecher.sprich(satz.replace('gazet.morisyen.de', URL_SPRECHEN[SPRACHE]), datei)
         with wave.open(str(datei)) as w:
             daten = w.readframes(w.getnframes())
-        # Sprich() hängt PAUSE_S Stille an; die bleibt als Satzpause
+        # sprich() hängt PAUSE_S Stille an; die bleibt als Satzpause
         von = len(pcm) / 2 / rate
         pcm += daten
         szene.saetze.append((von, len(pcm) / 2 / rate - es.PAUSE_S, satz))
-    pcm += b'\x00\x00' * int(rate * max(0.0, NACH - es.PAUSE_S))
+    nach = NACH if szene.pause_nach is None else szene.pause_nach
+    pcm += b'\x00\x00' * int(rate * max(0.0, nach - es.PAUSE_S))
     szene.dauer = len(pcm) / 2 / rate
-    ziel = arbeit / f'szene{szene.nr}.wav'
+    return bytes(pcm)
+
+
+def tonspur(sprecher: es.Sprecher, szenen: list[Szene], arbeit: Path, ziel: Path) -> None:
+    """Schritt 1: die ganze Sprecher-Tonspur am Stück. Legt Szene.start, .dauer und .saetze fest (der Zeitplan),
+    nach dem danach animiert wird."""
+    pcm = bytearray()
+    for szene in szenen:
+        szene.start = len(pcm) / 2 / sprecher.rate
+        pcm += sprich_szene(sprecher, szene, arbeit)
+        print(f'Ton Szene {szene.nr}: {szene.dauer:.1f} s')
     with wave.open(str(ziel), 'wb') as w:
         w.setnchannels(1)
         w.setsampwidth(2)
-        w.setframerate(rate)
+        w.setframerate(sprecher.rate)
         w.writeframes(bytes(pcm))
-    return ziel
 
 
-def rendere(szene: Szene, ton: Path, ziel: Path) -> None:
+def zeitplan_speichern(szenen: list[Szene], ziel: Path) -> None:
+    ziel.write_text(json.dumps([{'nr': s.nr, 'start': s.start, 'dauer': s.dauer, 'saetze': s.saetze}
+                                for s in szenen], ensure_ascii=False, indent=1), encoding='utf-8')
+
+
+def zeitplan_laden(szenen: list[Szene], quelle: Path) -> None:
+    """Zeitplan einer früheren Tonspur übernehmen (gleiche Szenen, gleicher Text), damit nur das Bild neu entsteht."""
+    plan = {e['nr']: e for e in json.loads(quelle.read_text(encoding='utf-8'))}
+    for s in szenen:
+        e = plan[s.nr]
+        s.start, s.dauer, s.saetze = e['start'], e['dauer'], [tuple(x) for x in e['saetze']]
+        if [x[2] for x in s.saetze] != saetze_trennen(s.text):
+            raise SystemExit(f'Szene {s.nr}: Text weicht von der Tonspur ab – Tonspur neu erzeugen.')
+
+
+def bild_zu(szene: Szene, t: float) -> Image.Image:
+    bild = szene.zeichne(min(max(t, 0.0), szene.dauer + UEBERGANG), szene)
+    rahmen(bild, szene.quelle, '')  # Untertitel kommen als SRT-Datei zu YouTube
+    return bild
+
+
+def animation(szenen: list[Szene], ton: Path, ziel: Path) -> None:
+    """Schritt 2: alle Szenen in einem Durchgang entlang des Zeitplans; an jeder Szenengrenze eine Überblendung
+    (UEBERGANG Sekunden, mittig in der Sprechpause). Am Anfang und Ende weiche Blende aus/in Navy."""
+    gesamt = szenen[-1].start + szenen[-1].dauer
     proc = subprocess.Popen(
         ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{B}x{H}',
          '-r', str(FPS), '-i', '-', '-i', str(ton), '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
          '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2',
          '-shortest', '-movflags', '+faststart', str(ziel)], stdin=subprocess.PIPE)
     assert proc.stdin
-    for n in range(math.ceil(szene.dauer * FPS)):
+    navy = Image.new('RGB', (B, H), es.NAVY_TIEF)
+    k = 0
+    halb = UEBERGANG / 2
+    for n in range(math.ceil(gesamt * FPS)):
         t = n / FPS
-        bild = szene.zeichne(t, szene)
-        rahmen(bild, szene.quelle, '')  # Untertitel kommen als SRT-Datei zu YouTube
-        # weiche Blende am Anfang und Ende jeder Szene
-        blende = min(1.0, t / 0.3, (szene.dauer - t) / 0.3)
+        while k + 1 < len(szenen) and t >= szenen[k + 1].start:
+            k += 1
+        # Liegt t in einer Überblendung? Dann die vorige bzw. nächste Szene mit hineinmischen.
+        if k + 1 < len(szenen) and t >= szenen[k + 1].start - halb:
+            a, b, g = szenen[k], szenen[k + 1], szenen[k + 1].start
+        elif k > 0 and t < szenen[k].start + halb:
+            a, b, g = szenen[k - 1], szenen[k], szenen[k].start
+        else:
+            a = b = None
+        if a is not None:
+            w = glatt((t - (g - halb)) / UEBERGANG)
+            bild = Image.blend(bild_zu(a, t - a.start), bild_zu(b, t - b.start), w)
+        else:
+            bild = bild_zu(szenen[k], t - szenen[k].start)
+        blende = min(1.0, t / 0.4, (gesamt - t) / 0.4)
         if blende < 1:
-            bild = Image.blend(Image.new('RGB', bild.size, es.NAVY_TIEF), bild, max(0.0, blende))
+            bild = Image.blend(navy, bild, max(0.0, blende))
         proc.stdin.write(bild.tobytes())
     proc.stdin.close()
     if proc.wait() != 0:
-        raise RuntimeError(f'ffmpeg für Szene {szene.nr} fehlgeschlagen')
+        raise RuntimeError('ffmpeg (Animation) fehlgeschlagen')
 
 
 def musik_teppich(dauer: float, ziel: Path, arbeit: Path) -> None:
@@ -569,6 +621,10 @@ def main() -> None:
     p.add_argument('--video', default='wasser', help='Modul in lernvideos/, z. B. wasser')
     p.add_argument('--nur', type=int, nargs='*', help='nur diese Szenen (Nummern)')
     p.add_argument('--sprache', choices=['de', 'en', 'fr'], default='de')
+    p.add_argument('--nur-ton', action='store_true',
+                   help='nur die Sprecher-Tonspur (MP3) mit Untertiteln und Zeitplan erzeugen, zum Probehören')
+    p.add_argument('--zeitplan', type=Path,
+                   help='<stamm>-zeitplan.json eines früheren Laufs: Tonspur übernehmen, nur das Bild neu rechnen')
     a = p.parse_args()
     global SPRACHE, VIDEO
     SPRACHE = a.sprache
@@ -588,18 +644,29 @@ def main() -> None:
         start = es.vorspann_video(SPRACHE, vorspann)
         teile.append(vorspann)
     musik_von = start
-    untertitel = []
-    for szene in SZENEN:
-        if a.nur and szene.nr not in a.nur:
-            continue
-        ton = sprich(sprecher, szene, arbeit)
-        ziel = arbeit / f'szene{szene.nr}.mp4'
-        rendere(szene, ton, ziel)
-        teile.append(ziel)
-        echte_dauer = es.dauer_von(ziel)
-        untertitel += [(start + von, start + bis, satz) for von, bis, satz in szene.saetze]
-        start += echte_dauer
-        print(f'Szene {szene.nr}: {echte_dauer:.1f} s')
+    szenen = [sz for sz in SZENEN if not a.nur or sz.nr in a.nur]
+    ton = arbeit / 'sprecher.wav'
+    if a.zeitplan:  # Tonspur und Zeitplan aus einem früheren Lauf: nur das Bild neu
+        zeitplan_laden(szenen, a.zeitplan)
+        es.ffmpeg('-i', str(a.zeitplan.with_name(a.zeitplan.name.replace('-zeitplan.json', '-sprecher.wav'))),
+                  str(ton))
+    else:
+        tonspur(sprecher, szenen, arbeit, ton)
+    stamm = (VIDEO.STAMM if not a.nur else f'{VIDEO.STAMM}-teil') + ('' if SPRACHE == 'de' else f'-{SPRACHE}')
+    zeitplan_speichern(szenen, a.ausgabe / f'{stamm}-zeitplan.json')
+    es.ffmpeg('-i', str(ton), str(a.ausgabe / f'{stamm}-sprecher.wav'))
+    untertitel = [(start + sz.start + von, start + sz.start + bis, satz) for sz in szenen for von, bis, satz in sz.saetze]
+    if a.nur_ton:  # zum Probehören (Aussprache, Rhythmus), bevor gerechnet wird
+        srt = a.ausgabe / f'{stamm}.{SPRACHE}.srt'
+        srt.write_text(''.join(f'{i}\n{srt_zeit(von - start)} --> {srt_zeit(bis - start)}\n{satz}\n\n'
+                               for i, (von, bis, satz) in enumerate(untertitel, 1)), encoding='utf-8')
+        es.ffmpeg('-i', str(ton), '-b:a', '128k', str(a.ausgabe / f'{stamm}-sprecher.mp3'))
+        print(a.ausgabe / f'{stamm}-sprecher.mp3', srt)
+        return
+    szenen_video = arbeit / 'szenen.mp4'
+    animation(szenen, ton, szenen_video)
+    teile.append(szenen_video)
+    start += es.dauer_von(szenen_video)
     musik_bis = start
     if not a.nur or SZENEN[-1].nr in a.nur:  # Abspann-Folie der Sendung mit Erkennungsmelodie
         abspann = arbeit / 'abspann.mp4'
@@ -607,7 +674,6 @@ def main() -> None:
         teile.append(abspann)
     liste = arbeit / 'liste.txt'
     liste.write_text(''.join(f"file '{t}'\n" for t in teile))
-    stamm = (VIDEO.STAMM if not a.nur else f'{VIDEO.STAMM}-teil') + ('' if SPRACHE == 'de' else f'-{SPRACHE}')
     ohne_musik = arbeit / 'ohne-musik.mp4'
     es.ffmpeg('-f', 'concat', '-safe', '0', '-i', str(liste), '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
               '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2',
