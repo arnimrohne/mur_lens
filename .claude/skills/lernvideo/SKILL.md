@@ -86,6 +86,12 @@ python3 lernvideo.py … --zeitplan <ordner>/<stamm>-zeitplan.json              
 `--nur 3 4` rechnet nur diese Szenen. Mit `--zeitplan` bleiben Tonspur und Untertitel exakt gleich; der Text der
 Szenen darf sich dann nicht geändert haben (sonst bricht das Programm ab: Ton neu erzeugen).
 
+**Freigegebene Tonspur ablegen:** Hat der Mensch den Ton einer Sprache freigegeben, mit `--ton-ablegen` (zusammen mit
+`--nur-ton` oder `--zeitplan`, ohne `--nur`) nach `sendung/lernvideos/ton/<STAMM>-<sprache>-sprecher.opus` und
+`…-zeitplan.json` legen und committen. Mit `--freigegebener-ton` (Standard im Workflow) rechnen Sitzung und Workflow
+genau diese Aufnahme; fehlt sie oder weicht der Text ab, bricht der Lauf ab. Ältere Videos ohne abgelegten Ton:
+Workflow mit `freigegebener_ton=false`. Nach jeder Textänderung: Ton neu erzeugen, freigeben lassen, neu ablegen.
+
 **Rhythmus** wird im Ton festgelegt, bevor animiert wird: Pause nach jeder Szene über `Szene(…, pause_nach=1.4)`
 (Standard `NACH` = 0,7 s; länger z. B. vor einem neuen Abschnitt oder nach einer wichtigen Zahl), Satzpausen kommen
 aus der Sprachausgabe. Die MP3 dem Menschen zum Anhören schicken und erst nach Freigabe von Aussprache und Rhythmus
@@ -117,13 +123,14 @@ die Animation rechnen.
 3. **Vollständigkeits-Abgleich** (unten), dem Menschen nennen, was ergänzt wurde; Freigabe einholen.
 4. **Ton zuerst**: Sprechertexte schreiben, mit `--nur-ton` die ganze DE-Tonspur erzeugen, Transkript prüfen,
    MP3 schicken. Aussprache und Rhythmus (`pause_nach`) korrigieren, bis der Mensch den Ton freigibt.
+   Freigegebenen Ton mit `--ton-ablegen` ins Repository legen.
 5. **Pilot**: Vorspann und Szenen 1–5 entlang des freigegebenen Zeitplans animieren (`--zeitplan`), prüfen,
    schicken, Rückmeldung einarbeiten.
 6. **Alle Szenen** animieren, Kontaktbogen prüfen, volles DE-Video schicken.
 7. **Korrekturen** (Timing, Darstellung; Bild neu mit `--zeitplan`), erneut prüfen und schicken.
 8. **EN, dann FR**: je zuerst Ton (`--nur-ton`, Transkript), dann Bild; Texte und `UI`, Prüfungen, schicken.
 9. **Vorschaubilder** DE/EN/FR schicken.
-10. **Merge und Upload** über den Workflow (nach Freigabe), Videos zunächst **privat**. SRT-Dateien aus dem Artefakt
+10. **Merge und Upload** über den Workflow (nach Freigabe; abgelegte Tonspuren mit committen), Videos zunächst **privat**. SRT-Dateien aus dem Artefakt
    desselben Laufs holen und dem Menschen geben (er lädt sie in YouTube Studio hoch).
 11. **Veröffentlichen** nur auf ausdrücklichen Wunsch (`nur_sichtbarkeit=true`, `sichtbarkeit=public`).
 12. **Ins Dossier einbinden** (nach Freigabe): Vorschaubilder als JPEG nach `public/bilder/lernvideo-<name>-<sprache>.jpg`
@@ -209,8 +216,9 @@ python3 lernvideo_pruefen.py transkript --mp4 <video> --sprache de --whisper /tm
 
 - Workflow „Lernvideo“: `video=<name>`, `sprachen=de,en,fr`, `hochladen=true`. Videos privat, Kategorie Bildung,
   synthetische Inhalte markiert, keine Playlist; vorhandene Titel werden übersprungen.
-- **SRT aus demselben Lauf** wie die Videos (die Stimme spricht bei jedem Lauf minimal anders): Artefakt
-  `lernvideo-<name>` herunterladen. Untertitel-Upload per API braucht `youtube.force-ssl` (fehlt) → der Mensch lädt
+- **Untertitel:** Mit abgelegter Tonspur sind die SRT-Dateien aus der Sitzung und aus dem Workflow identisch.
+  Ohne (`freigegebener_ton=false`) spricht die Stimme bei jedem Lauf minimal anders: dann die SRT aus dem Artefakt
+  `lernvideo-<name>` desselben Laufs nehmen. Untertitel-Upload per API braucht `youtube.force-ssl` (fehlt) → der Mensch lädt
   die SRT in YouTube Studio hoch (Untertitel → Datei hochladen → „Mit Zeitangaben“).
 - Veröffentlichen: `nur_sichtbarkeit=true`, `sichtbarkeit=public` (rendert nicht, lädt nichts neu, setzt
   Sichtbarkeit und Vorschaubild).

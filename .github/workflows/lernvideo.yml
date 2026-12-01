@@ -26,6 +26,10 @@ on:
         description: 'Nichts rendern oder hochladen, nur Sichtbarkeit und Vorschaubild der vorhandenen Videos setzen'
         type: boolean
         default: false
+      freigegebener_ton:
+        description: 'Freigegebene Tonspur aus sendung/lernvideos/ton/ verwenden (aus = Stimme neu erzeugen, z. B. für ältere Videos)'
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -72,10 +76,11 @@ jobs:
         env:
           VIDEO: ${{ inputs.video }}
           SPRACHEN: ${{ inputs.sprachen }}
+          TON: ${{ inputs.freigegebener_ton && '--freigegebener-ton' || '' }}
         run: |
           cd sendung
           for s in ${SPRACHEN//,/ }; do
-            python lernvideo.py --video "$VIDEO" --sprache "$s" --stimmen ../stimmen --ausgabe ../ausgabe
+            python lernvideo.py --video "$VIDEO" --sprache "$s" --stimmen ../stimmen --ausgabe ../ausgabe $TON
             python lernvideo_vorschau.py --video "$VIDEO" --sprache "$s" --ziel "../ausgabe/vorschau-$s.png"
           done
 
