@@ -1,14 +1,14 @@
-# Produziert täglich die Nachrichtensendung von Gazet Morisyen als Video
-# (Deutsch, Französisch, Englisch) und legt sie als Artefakt zum Herunterladen ab.
-# 02:20 UTC = 06:20 Uhr Mauritius, nach dem Redaktionslauf um 02:05 UTC.
-# Pünktlich gestartet wird sie von einer geplanten Claude-Aufgabe (workflow_dispatch); der GitHub-Zeitplan
+# Produziert wöchentlich den Wochenrückblick von Gazet Morisyen als Video
+# (Deutsch, Französisch, Englisch) und legt ihn als Artefakt zum Herunterladen ab.
+# Freitag 18:15 UTC = 22:15 Uhr Mauritius, nach dem letzten Redaktionslauf des Tages (17:35 UTC).
+# Pünktlich gestartet wird er von cron-job.org (workflow_dispatch); der GitHub-Zeitplan
 # ist nur die Reserve, weil GitHub geplante Läufe oft stundenlang verspätet startet. Doppelte Läufe laden
 # nichts doppelt hoch (vorhandene Titel werden übersprungen) und laufen nacheinander (concurrency).
 name: Nachrichtensendung
 
 on:
   schedule:
-    - cron: '20 2 * * *'
+    - cron: '15 18 * * 5'
   workflow_dispatch:
     inputs:
       sprachen:
@@ -19,6 +19,11 @@ on:
         description: 'Auf YouTube hochladen (aus = nur Test, Video als Artefakt)'
         type: boolean
         default: true
+      format:
+        description: 'woche = Wochenrückblick (7 Tage), tag = Tagesnachrichten (24 Stunden)'
+        type: choice
+        options: [woche, tag]
+        default: woche
 
 permissions:
   contents: read
@@ -71,7 +76,8 @@ jobs:
       - name: Sendung produzieren
         env:
           SPRACHEN: ${{ inputs.sprachen || 'de,fr,en' }}
-        run: python sendung/erzeuge_sendung.py --daten daten.json --stimmen stimmen --ausgabe ausgabe --sprachen "$SPRACHEN"
+          FORMAT: ${{ inputs.format || 'woche' }}
+        run: python sendung/erzeuge_sendung.py --daten daten.json --stimmen stimmen --ausgabe ausgabe --sprachen "$SPRACHEN" --format "$FORMAT"
 
       - name: Auf YouTube hochladen
         if: github.event_name == 'schedule' || inputs.hochladen

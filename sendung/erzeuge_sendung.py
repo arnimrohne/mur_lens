@@ -148,6 +148,57 @@ T = {
     },
 }
 
+# Wochenrückblick: abweichende Texte (überschreiben T); FORMAT wird in main() gesetzt.
+FORMAT = 'tag'
+WOCHE = {
+    'de': {
+        'sendung': 'Wochenrückblick aus Mauritius',
+        'titel': 'Wochenrückblick Mauritius · KW {kw} · {datum_kurz} | Gazet Morisyen',
+        'heute_themen': 'Die Themen der Woche',
+        'kurz': 'Kurz notiert',
+        'kurz_einleitung': 'Und kurz notiert:',
+        'kw': 'KW {kw}',
+    },
+    'fr': {
+        'sendung': 'La semaine à Maurice',
+        'titel': 'La semaine à Maurice · S{kw} · {datum_kurz} | Gazet Morisyen',
+        'heute_themen': 'Au sommaire de la semaine',
+        'kurz': 'En bref',
+        'kurz_einleitung': 'Et en bref :',
+        'kw': 'Semaine {kw}',
+    },
+    'en': {
+        'sendung': 'Mauritius week in review',
+        'titel': 'Mauritius week in review · Week {kw} · {datum_kurz} | Gazet Morisyen',
+        'heute_themen': "This week's stories",
+        'kurz': 'In brief',
+        'kurz_einleitung': 'And in brief:',
+        'kw': 'Week {kw}',
+    },
+}
+GRUSS_WOCHE = {
+    'de': ('Guten Abend und herzlich willkommen zum Wochenrückblick aus Mauritius. Das waren die wichtigsten Themen der Woche.',
+           'Das war unser Wochenrückblick. Alle Meldungen mit Quellen finden Sie täglich auf gazet punkt morisyen punkt D E. '
+           'Ich wünsche Ihnen ein schönes Wochenende. Bis nächste Woche.'),
+    'fr': ('Bonsoir et bienvenue dans la semaine à Maurice. Voici les sujets qui ont marqué la semaine.',
+           "C'était notre résumé de la semaine. Retrouvez chaque jour toutes les informations et leurs sources sur "
+           'gazet point morisyen point D E. Bon week-end, et à la semaine prochaine.'),
+    'en': ('Good evening and welcome to the Mauritius week in review. Here are the stories that mattered this week.',
+           "That was our week in review. You'll find every story and its sources each day at gazet dot morisyen dot D E. "
+           'Have a good weekend, and see you next week.'),
+}
+
+WOCHE_MIN = 8  # mindestens so viele Hauptthemen (wenn die Woche so viele hergibt)
+WOCHE_MAX = 12  # Obergrenze, auch wenn viele Themen hohes Gewicht haben
+WOCHE_KURZ = 6  # Themen in „Kurz notiert“
+RUBRIK_MAX = 3  # höchstens so viele Hauptthemen je Rubrik (Gewicht 5 zählt nicht mit)
+
+
+def tx(sprache: str) -> dict:
+    """Texte der Sendung; im Wochenformat mit den Wochen-Texten überschrieben."""
+    return {**T[sprache], **WOCHE[sprache]} if FORMAT == 'woche' else T[sprache]
+
+
 # Wechselnde Begrüßungen und Verabschiedungen: Gruß × Beiwort × Wort, je Tag eine andere Kombination.
 GRUSS = {
     'de': {
@@ -187,6 +238,8 @@ GRUSS = {
 
 
 def gruss_und_abschied(sprache: str, tag: dt.date) -> tuple[str, str]:
+    if FORMAT == 'woche':
+        return GRUSS_WOCHE[sprache]
     k = GRUSS[sprache]
     n = tag.toordinal()
     wort = k['wort'][n % len(k['wort'])]
@@ -239,6 +292,7 @@ class Beitrag:
     thema: dict
     update: dict
     top: bool
+    woche: dict | None = None  # Texte der Redaktion für den Wochenrückblick: {sprache: {sprechtext, stichpunkte}}
 
     @property
     def vorher(self) -> dict | None:
@@ -268,20 +322,21 @@ def sendetext(b: Beitrag, name: str, sprache: str) -> str:
 
 def sprech_beitrag(b: Beitrag, sprache: str) -> str:
     """Was der Sprecher liest: ohne Schlagzeile; mit kurzem Rückblick, wenn es vorher schon Meldungen gab."""
-    eigen = sendetext(b, 'sprechtext', sprache)
+    eigen = ((b.woche or {}).get(sprache) or {}).get('sprechtext', '').strip() or sendetext(b, 'sprechtext', sprache)
     if eigen:
         return eigen
     text = feld(b.update, 'text', sprache)
     if b.vorher:
         rueck = kuerze(feld(b.vorher, 'text', sprache), 160)
         if rueck:
-            text += f' {T[sprache]["zuvor"]}: {rueck}'
+            text += f' {tx(sprache)["zuvor"]}: {rueck}'
     return text
 
 
 def stichpunkte(b: Beitrag, sprache: str) -> list[str]:
     """Stichpunkte (gekürzte Fassung) für die Folie, geschrieben vom Redaktions-Agenten (sendung.<sprache>.stichpunkte)."""
-    eigen = ((b.update.get('sendung') or {}).get(sprache) or {}).get('stichpunkte')
+    eigen = ((b.woche or {}).get(sprache) or {}).get('stichpunkte') \
+        or ((b.update.get('sendung') or {}).get(sprache) or {}).get('stichpunkte')
     if isinstance(eigen, list) and eigen:
         return [str(x).strip() for x in eigen if str(x).strip()][:5]
     return []  # ohne Kurzfassung der Redaktion: nur Schlagzeile und Rückblick
@@ -305,6 +360,91 @@ def waehle_themen(daten: dict, jetzt: dt.datetime) -> list[Beitrag]:
 
     frisch.sort(key=lambda t: (not t.get('top'), not top_aktuell(t), -iso(t['aktualisiert']).timestamp()))
     return [Beitrag(t, t['updates'][0], top_aktuell(t)) for t in frisch[:MAX_THEMEN]]
+
+
+def gewicht(t: dict) -> int:
+    """Bedeutung 1–5, von der Redaktion je Thema gesetzt; ohne Angabe 3."""
+    try:
+        return min(5, max(1, int(t.get('gewicht', 3))))
+    except (TypeError, ValueError):
+        return 3
+
+
+@dataclass
+class Kurzmeldung:
+    thema: dict
+    update: dict
+    text: dict | None = None  # {sprache: ein Satz}, von der Redaktion
+
+
+def waehle_woche(daten: dict, jetzt: dt.datetime) -> tuple[list[Beitrag], list[Kurzmeldung]]:
+    """Themen der letzten 7 Tage (auch archivierte), nach Bedeutung.
+
+    Hat die Redaktion am Sendetag eine Auswahl geschrieben (daten.wochenrueckblick), gilt diese.
+    Sonst: Gewicht 5 und 4 kommen immer (bis WOCHE_MAX), aufgefüllt auf mindestens WOCHE_MIN;
+    Gewicht 1–2 nie im Hauptteil, höchstens in „Kurz notiert“.
+    """
+    grenze = jetzt - dt.timedelta(days=7)
+    nach_id = {t.get('id'): t for t in daten.get('topics', []) if t.get('updates')}
+
+    def letzte(t: dict) -> dict:
+        return t['updates'][0]
+
+    def top_woche(t: dict) -> bool:
+        seit = t.get('topSeit')
+        return bool(t.get('top')) or (bool(seit) and iso(seit) >= grenze)
+
+    wahl = daten.get('wochenrueckblick') or {}
+    if wahl.get('zeit') and abs(jetzt - iso(wahl['zeit'])) <= dt.timedelta(hours=30) and wahl.get('themen'):
+        haupt = [Beitrag(nach_id[e['id']], letzte(nach_id[e['id']]), top_woche(nach_id[e['id']]), e.get('sendung'))
+                 for e in wahl['themen'] if e.get('id') in nach_id]
+        kurz = [Kurzmeldung(nach_id[e['id']], letzte(nach_id[e['id']]), e.get('text'))
+                for e in wahl.get('kurz', []) if e.get('id') in nach_id]
+        if haupt:
+            return haupt[:WOCHE_MAX + 4], kurz[:WOCHE_KURZ + 2]
+
+    def neu_in_woche(t: dict) -> int:
+        return sum(1 for u in t['updates'] if iso(u['zeit']) >= grenze)
+
+    themen = [t for t in nach_id.values() if neu_in_woche(t)]
+    themen.sort(key=lambda t: (-gewicht(t), not top_woche(t), -neu_in_woche(t), -iso(t['aktualisiert']).timestamp()))
+
+    haupt: list[dict] = []
+    je_rubrik: dict[str, int] = {}
+
+    def nimm(t: dict, rubrik_grenze: bool) -> bool:
+        r = t.get('rubrik', '')
+        if rubrik_grenze and gewicht(t) < 5 and je_rubrik.get(r, 0) >= RUBRIK_MAX:
+            return False
+        haupt.append(t)
+        je_rubrik[r] = je_rubrik.get(r, 0) + 1
+        return True
+
+    for t in themen:  # 1) alles Wichtige (Gewicht 4–5)
+        if gewicht(t) >= 4 and len(haupt) < WOCHE_MAX:
+            nimm(t, True)
+    for t in themen:  # 2) auf das Minimum auffüllen, nur Gewicht 3
+        if len(haupt) >= WOCHE_MIN:
+            break
+        if t not in haupt and gewicht(t) == 3:
+            nimm(t, True)
+    for t in themen:  # 3) falls die Rubrik-Grenze zu viel ausschließt: ohne Grenze auffüllen
+        if len(haupt) >= WOCHE_MIN:
+            break
+        if t not in haupt and gewicht(t) >= 3:
+            nimm(t, False)
+    rest = [t for t in themen if t not in haupt and gewicht(t) >= 2]
+    haupt.sort(key=lambda t: (-gewicht(t), not top_woche(t), -neu_in_woche(t)))
+    return ([Beitrag(t, letzte(t), top_woche(t)) for t in haupt],
+            [Kurzmeldung(t, letzte(t)) for t in rest[:WOCHE_KURZ]])
+
+
+def kurz_satz(k: Kurzmeldung, sprache: str) -> str:
+    """Ein Satz zur Kurzmeldung: von der Redaktion, sonst der erste Satz der Meldung."""
+    eigen = ((k.text or {}).get(sprache) or '').strip()
+    if eigen:
+        return eigen
+    return kuerze(feld(k.update, 'text', sprache), 170) or feld(k.update, 'titel', sprache)
 
 
 # ----------------------------------------------------------------- Sprache
@@ -703,7 +843,7 @@ def marke(z: ImageDraw.ImageDraw, xy: tuple[int, int], text: str, hinter, vorder
 def senderkopf(bild: Image.Image, z: ImageDraw.ImageDraw, sprache: str, tag: dt.date, seite: str | None) -> None:
     bild.paste(logo_weiss(92), (70, 50), logo_weiss(92))
     z.text((180, 60), 'Gazet Morisyen', font=titel_schrift(34), fill=WEISS)
-    gesperrt(z, (182, 106), T[sprache]['sendung'], mono(18, True), HELLBLAU, 0.1)
+    gesperrt(z, (182, 106), tx(sprache)['sendung'], mono(18, True), HELLBLAU, 0.1)
     gesperrt(z, (BREITE - 70, 64), datum_anzeige(tag, sprache), mono(22, True), HELLBLAU, 0.06, rechts=True)
     if seite:
         gesperrt(z, (BREITE - 70, 100), seite, mono(22, True), HELLBLAU, 0.06, rechts=True)
@@ -719,7 +859,7 @@ def bild_intro(sprache: str, tag: dt.date, ziel: Path) -> None:
     f = titel_schrift(72)
     text = 'Gazet Morisyen'
     z.text(((BREITE - z.textlength(text, font=f)) / 2, 612), text, font=f, fill=WEISS)
-    unter = f'{T[sprache]["sendung"]}  ·  {datum_kurz(tag, sprache)}'
+    unter = f'{tx(sprache)["sendung"]}  ·  {datum_kurz(tag, sprache)}'
     f2 = mono(28, True)
     abstand = 28 * 0.1
     breite = sum(z.textlength(c, font=f2) + abstand for c in unter.upper()) - abstand
@@ -912,7 +1052,7 @@ def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: in
         y += zh
     x = 70
     if b.top:
-        x = marke(z, (x, binde_y - 44), T[sprache]['top'].upper(), ROT_TV, WEISS)
+        x = marke(z, (x, binde_y - 44), tx(sprache)['top'].upper(), ROT_TV, WEISS)
     rubrik = RUBRIKEN[sprache].get(b.thema.get('rubrik', ''), '')
     if b.thema.get('ort'):
         rubrik += f' · {b.thema["ort"]}'
@@ -950,7 +1090,7 @@ def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: in
         zuvor_y = unten - zuvor_h
     if b.vorher:
         tag_vorher = iso(b.vorher['zeit']).astimezone(MU).date()
-        kopf = f'{T[sprache]["zuvor"]} {tag_vorher.day:02d}.{tag_vorher.month:02d}.'.upper() + '  '
+        kopf = f'{tx(sprache)["zuvor"]} {tag_vorher.day:02d}.{tag_vorher.month:02d}.'.upper() + '  '
         fk, fv = mono(22, True), text_schrift(30)
         x0 = 160 if punkte else 110
         z.text((x0, zuvor_y + 6), kopf, font=fk, fill=MINT)
@@ -965,8 +1105,41 @@ def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: in
     flaggenlinie(z, HOEHE - 80, 4)
     quellen = [q.get('name', '') for q in b.update.get('quellen', []) if q.get('name')]
     if quellen:
-        wort = T[sprache]['quellen' if len(quellen) > 1 else 'quelle']
+        wort = tx(sprache)['quellen' if len(quellen) > 1 else 'quelle']
         z.text((70, HOEHE - 56), f'{wort}: ' + ' · '.join(dict.fromkeys(quellen)), font=mono(24), fill=HELLBLAU)
+    f = mono(24, True)
+    z.text((BREITE - 70 - z.textlength('gazet.morisyen.de', font=f), HOEHE - 56), 'gazet.morisyen.de', font=f, fill=MINT)
+    bild.save(ziel)
+
+
+def bild_kurz(sprache: str, tag: dt.date, meldungen: list[Kurzmeldung], ziel: Path) -> None:
+    """Folie „Kurz notiert“: weitere Themen der Woche als Schlagzeilen mit Rubrik."""
+    bild = verlauf(NAVY_HELL, NAVY)
+    bild.paste(logo_weiss(900, 0.06), (BREITE - 760, 40), logo_weiss(900, 0.06))
+    z = ImageDraw.Draw(bild)
+    senderkopf(bild, z, sprache, tag, None)
+    ft = titel_schrift(64)
+    z.text((70, 170), tx(sprache)['kurz'], font=ft, fill=WEISS)
+    z.rectangle([70, 262, 70 + 120, 270], fill=ROT_TV)
+    oben, unten = 310, HOEHE - 80 - 40
+    zeilen = [(RUBRIKEN[sprache].get(k.thema.get('rubrik', ''), '').upper(), feld(k.update, 'titel', sprache))
+              for k in meldungen]
+    for g in (42, 38, 34, 30):
+        fr, fz = mono(round(g * 0.52), True), text_schrift(g)
+        zh = round(g * 1.25)
+        bloecke = [umbrechen(z, titel, fz, BREITE - 140 - 330)[:2] for _, titel in zeilen]
+        hoehe = sum(len(bl) * zh for bl in bloecke) + round(g * 0.7) * (len(bloecke) - 1)
+        if hoehe <= unten - oben:
+            break
+    y = oben
+    for (rubrik, _), bl in zip(zeilen, bloecke):
+        gesperrt(z, (70, y + round(g * 0.3)), rubrik, fr, MINT, 0.08)
+        for zeile in bl:
+            z.text((400, y), zeile, font=fz, fill=WEISS)
+            y += zh
+        y += round(g * 0.7)
+    z.rectangle([0, HOEHE - 80, BREITE, HOEHE], fill=LEISTE)
+    flaggenlinie(z, HOEHE - 80, 4)
     f = mono(24, True)
     z.text((BREITE - 70 - z.textlength('gazet.morisyen.de', font=f), HOEHE - 56), 'gazet.morisyen.de', font=f, fill=MINT)
     bild.save(ziel)
@@ -1019,7 +1192,7 @@ def bild_wetter(sprache: str, tag: dt.date, wetter: list, morgen: bool, ziel: Pa
     bild.paste(logo_weiss(900, 0.06), (BREITE - 760, 40), logo_weiss(900, 0.06))
     z = ImageDraw.Draw(bild)
     senderkopf(bild, z, sprache, tag, None)
-    t = T[sprache]
+    t = tx(sprache)
     marke(z, (70, 190), t['wetter'][1 if morgen else 0].upper(), ROT_TV, WEISS)
     spalten, abstand = 3, 40
     breite = (BREITE - 140 - abstand * (spalten - 1)) // spalten
@@ -1061,7 +1234,7 @@ def bild_outro(sprache: str, tag: dt.date, ziel: Path) -> None:
     text = 'gazet.morisyen.de'
     z.text(((BREITE - z.textlength(text, font=f)) / 2, 520), text, font=f, fill=WEISS)
     f2 = mono(30, True)
-    for i, zeile in enumerate([T[sprache]['mehr'], T[sprache]['newsletter']]):
+    for i, zeile in enumerate([tx(sprache)['mehr'], tx(sprache)['newsletter']]):
         z.text(((BREITE - z.textlength(zeile, font=f2)) / 2, 680 + i * 58), zeile, font=f2, fill=HELLBLAU if i else MINT)
     bild.save(ziel)
 
@@ -1091,7 +1264,7 @@ def bild_vorschau(sprache: str, tag: dt.date, ziel: Path, topthema: str = '') ->
     bild.paste(logo_weiss(84), (links, 58), logo_weiss(84))
     z.text((links + 100, 78), 'Gazet Morisyen', font=titel_schrift(40), fill=WEISS)
     # Topthema groß (Schrift schrumpft, bis es in höchstens vier Zeilen passt), darunter kleiner der Sendungstitel
-    titel = (topthema or T[sprache]['sendung']).strip()
+    titel = (topthema or tx(sprache)['sendung']).strip()
     for groesse in (88, 80, 72, 66, 60, 54):
         f = titel_schrift(groesse)
         zeilen, zeile = [], ''
@@ -1111,7 +1284,7 @@ def bild_vorschau(sprache: str, tag: dt.date, ziel: Path, topthema: str = '') ->
             zeilen[3] = zeilen[3].rsplit(' ', 1)[0]
         zeilen[3] = zeilen[3].rstrip(',;:–-') + ' …'
     abstand = round(groesse * 1.1)
-    unter = T[sprache]['sendung'] if topthema else ''
+    unter = tx(sprache)['sendung'] if topthema else ''
     hoehe = len(zeilen) * abstand + (70 if unter else 0) + 60
     y = max(170, 170 + (h - 70 - 170 - hoehe) // 2)
     z.rectangle([links, y + 8, links + 12, y + len(zeilen) * abstand - 14], fill=ROT_TV)
@@ -1122,7 +1295,10 @@ def bild_vorschau(sprache: str, tag: dt.date, ziel: Path, topthema: str = '') ->
         z.text((links + 38, y), unter, font=titel_schrift(46), fill=HELLBLAU)
         y += 70
     # Datum dezent darunter
-    gesperrt(z, (links + 38, y + 8), datum_kurz(tag, sprache), mono(28, True), HELLBLAU, 0.12)
+    datum = datum_kurz(tag, sprache)
+    if FORMAT == 'woche':
+        datum = f"{tx(sprache)['kw'].format(kw=tag.isocalendar().week)} · {datum}"
+    gesperrt(z, (links + 38, y + 8), datum, mono(28, True), HELLBLAU, 0.12)
     # Flaggenlinie unten
     for i, farbe in enumerate(FLAGGE):
         z.rectangle([round(i * w / 4), h - 14, round((i + 1) * w / 4), h], fill=farbe)
@@ -1173,9 +1349,9 @@ def bild_bauchbinde(sprache: str, tag: dt.date, art: str, ziel: Path) -> None:
     bild = Image.new('RGBA', (BREITE, HOEHE), (0, 0, 0, 0))
     z = ImageDraw.Draw(bild)
     if art == 'begruessung':
-        oben, unten = 'Gazet Morisyen', f'{T[sprache]["sendung"]}  ·  {datum_kurz(tag, sprache)}'
+        oben, unten = 'Gazet Morisyen', f'{tx(sprache)["sendung"]}  ·  {datum_kurz(tag, sprache)}'
     else:
-        oben, unten = 'gazet.morisyen.de', T[sprache]['newsletter']
+        oben, unten = 'gazet.morisyen.de', tx(sprache)['newsletter']
     f1, f2 = titel_schrift(46), mono(24, True)
     breite = max(z.textlength(oben, font=f1), z.textlength(unten.upper(), font=f2) + len(unten) * 24 * 0.1) + 90
     x, y = 80, HOEHE - 230
@@ -1183,7 +1359,7 @@ def bild_bauchbinde(sprache: str, tag: dt.date, art: str, ziel: Path) -> None:
     z.rectangle((x, y, x + 10, y + 140), fill=ROT_TV + (255,))
     z.text((x + 40, y + 22), oben, font=f1, fill=WEISS)
     gesperrt(z, (x + 40, y + 90), unten, f2, HELLBLAU, 0.1)
-    marke = T[sprache]['ki_marke'].upper()
+    marke = tx(sprache)['ki_marke'].upper()
     f3 = mono(20, True)
     b = z.textlength(marke, font=f3) * 1.12 + 36
     z.rounded_rectangle((BREITE - 60 - b, 50, BREITE - 60, 92), radius=8, fill=(0, 0, 0, 150))
@@ -1234,7 +1410,7 @@ def vorspann_video(sprache: str, ziel: Path) -> float:
     grund.paste(logo_weiss(1100, 0.05), (BREITE - 900, -60), logo_weiss(1100, 0.05))
     f_titel = titel_schrift(72)
     f_unter = mono(28, True)
-    unter = T[sprache]['sendung']
+    unter = tx(sprache)['sendung']
     proc = subprocess.Popen(
         ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
          '-s', f'{BREITE}x{HOEHE}', '-r', str(fps), '-i', '-', '-i', str(ton),
@@ -1364,11 +1540,18 @@ class Abschnitt:
 
 
 def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.datetime) -> dict:
-    t = T[sprache]
+    t = tx(sprache)
     tag = jetzt.astimezone(MU).date()
-    beitraege = waehle_themen(daten, jetzt)
+    woche = FORMAT == 'woche'
+    if woche:
+        beitraege, kurzmeldungen = waehle_woche(daten, jetzt)
+    else:
+        beitraege, kurzmeldungen = waehle_themen(daten, jetzt), []
     einleitung = ''
-    if daten.get('einleitung'):
+    if woche:  # Einleitung der Redaktion zur Woche, sonst die ersten Themen
+        wahl = (daten.get('wochenrueckblick') or {}).get('einleitung') or {}
+        einleitung = wahl.get(sprache) or ' · '.join(feld(b.update, 'titel', sprache) for b in beitraege[:3])
+    elif daten.get('einleitung'):
         einleitung = daten['einleitung'].get(sprache) or daten['einleitung'].get('de', '')
     gruss, abschied = gruss_und_abschied(sprache, tag)
 
@@ -1385,6 +1568,13 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
         abschnitte.append(Abschnitt(feld(b.update, 'titel', sprache), sprech_beitrag(b, sprache), pfad,
                                     quellen=b.update.get('quellen', [])))
 
+    if kurzmeldungen:
+        pfad = arbeit / '90-kurz.png'
+        bild_kurz(sprache, tag, kurzmeldungen, pfad)
+        sprechen = ' '.join([t['kurz_einleitung'], *(kurz_satz(k, sprache) for k in kurzmeldungen)])
+        abschnitte.append(Abschnitt(t['kurz'], sprechen, pfad,
+                                    quellen=[q for k in kurzmeldungen for q in k.update.get('quellen', [])]))
+
     vorhersage = wetterdienst.hole_wetter(jetzt if abs((jetzt - dt.datetime.now(dt.timezone.utc)).days) < 1
                                           else dt.datetime.now(dt.timezone.utc))
     if vorhersage:
@@ -1395,7 +1585,8 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
 
     outro = arbeit / '99-outro.png'
     bild_outro(sprache, tag, outro)
-    abschnitte.append(Abschnitt(t['kapitel_ende'], abschied, outro, clip='abschied'))
+    # Die Abschieds-Clips sagen „für heute … bis morgen“; im Wochenrückblick spricht die Stimme über der Folie.
+    abschnitte.append(Abschnitt(t['kapitel_ende'], abschied, outro, clip='' if woche else 'abschied'))
 
     modell, stimme_name = STIMMEN[sprache]
     lade_franzoesische_namen(stimmen)
@@ -1442,11 +1633,11 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
         # YouTube verlangt das erste Kapitel bei 00:00; der Vorspann gehört zur Begrüßung.
         kapitel.append(f'{zeitmarke(start if kapitel else 0)} {a.kapitel}')
         start += a.dauer
-    for b in beitraege:
+    for b in [*beitraege, *kurzmeldungen]:
         quellen_zeilen.append(f'• {feld(b.update, "titel", sprache)}')
         for q in b.update.get('quellen', []):
             quellen_zeilen.append(f'  {q.get("name", "")}: {q.get("url", "")}')
-    titel = t['titel'].format(datum_kurz=datum_kurz(tag, sprache))[:100]
+    titel = t['titel'].format(datum_kurz=datum_kurz(tag, sprache), kw=tag.isocalendar().week)[:100]
     beschreibung = '\n'.join([
         einleitung or t['sendung'],
         '',
@@ -1491,7 +1682,11 @@ def main() -> int:
     p.add_argument('--ausgabe', required=True, type=Path)
     p.add_argument('--sprachen', default='de,fr,en')
     p.add_argument('--jetzt', help='ISO-Zeit, Standard: jetzt')
+    p.add_argument('--format', choices=['tag', 'woche'], default='tag',
+                   help='tag = Tagesnachrichten (24 Stunden), woche = Wochenrückblick (7 Tage)')
     a = p.parse_args()
+    global FORMAT
+    FORMAT = a.format
 
     daten = json.loads(a.daten.read_text(encoding='utf-8'))
     jetzt = iso(a.jetzt) if a.jetzt else dt.datetime.now(dt.timezone.utc)
