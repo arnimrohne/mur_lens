@@ -895,8 +895,11 @@ def szene_einheiten(t: float, s: Szene) -> Image.Image:
     text(bild, (x0[0] + br / 2, basis - h1 - 70), L('über 4.000'), es.titel_schrift(54), es.WEISS, 'ma', phase(t, T(s, 2.6), 0.5))
     text(bild, (x0[1] + br / 2, basis - h2 - 70), L('rund 19.000'), es.titel_schrift(54), es.WEISS, 'ma', phase(t, T(s, 6.3), 0.5))
     if teil > 0:
-        text(bild, (x0[0] + br + 25, basis - h1 * 0.2 - 14), L('Wohnungen'), es.mono(26, True), (140, 235, 190), 'la', teil)
-        text(bild, (x0[0] + br + 25, basis - h1 * 0.8 - 14), L('meist Hotels'), es.mono(26, True), ROT_PIL, 'la', phase(t, T(s, 10.5), 0.6))
+        d = ImageDraw.Draw(bild)
+        for inhalt, yy, farbe, aa in ((L('Wohnungen'), basis - h1 * 0.2 - 14, (140, 235, 190), teil),
+                                      (L('meist Hotels'), basis - h1 * 0.8 - 14, ROT_PIL, phase(t, T(s, 10.5), 0.6))):
+            for k, zl in enumerate(es.umbrechen(d, inhalt, es.mono(24, True), 220)):
+                text(bild, (x0[0] + br + 25, yy + k * 30), zl, es.mono(24, True), farbe, 'la', aa)
     text(bild, (B / 2, 930), L('Eine Einheit ist nicht dasselbe wie ein Gebäude'), es.mono(30, True), es.HELLBLAU, 'ma',
          phase(t, T(s, 12.8), 0.7))
     return bild
@@ -1388,7 +1391,7 @@ ANKER: dict[int, list[tuple[str, str, str]]] = {
     3: [('sondern', 'but', ''), ('ständig', 'constantly', '')],
     4: [('Dünung', 'Swell', ''), ('Gezeiten', 'tides', ''), ('Zyklone', 'cyclones', ''), ('Strömungen', 'currents', ''),
         ('Gleichgewicht', 'balance', '')],
-    5: [('Meer', 'sea', ''), ('etwa', 'about', ''), ('4', '4', ''), ('Schnitt', 'averaged', '')],
+    5: [('Dazu', 'top', ''), ('etwa', 'about', ''), ('4', '4', ''), ('Schnitt', 'averaged', '')],
     6: [('verstärken', 'worse', ''), ('Januar', 'January', ''), ('zeigten', 'showed', ''), ('Abbruchkanten', 'scarps', '')],
     7: [('Wellenbrecher', 'breakwaters', ''), ('bremsen', 'slow', '')],
     8: [('Korallenbleiche', 'bleaching', ''), ('Energie', 'energy', ''), ('degradiert', 'degraded', '')],
@@ -1403,7 +1406,7 @@ ANKER: dict[int, list[tuple[str, str, str]]] = {
          ('verlagern', 'shift', '')],
     15: [('Tamarin', 'Tamarin', ''), ('ohne', 'without', ''), ('Genehmigung', 'permission', ''), ('Umweltminister', 'Minister', ''),
          ('Strömung', 'current', ''), ('Strand', 'beach', '')],
-    16: [('Risiko', 'risk', ''), ('Studie', 'study', ''), ('BRGM', 'BRGM', ''), ('Mauritius', 'Mauritius', ''),
+    16: [('Risiko', 'risk', ''), ('Studie', 'study', ''), ('Institut', 'Survey', ''), ('Mauritius', 'Mauritius', ''),
          ('AFD', 'AFD', ''), ('Million', 'million', '')],
     17: [('heute', 'today', ''), ('2050', '2050', ''), ('und', 'and', ''), ('Bericht', 'report', ''),
          ('November', 'November', '')],
@@ -1423,9 +1426,9 @@ ANKER: dict[int, list[tuple[str, str, str]]] = {
     25: [('tun', 'done', ''), ('Steinschüttungen', 'revetments', ''),
          ('Gabionen', 'gabions', ''), ('Mauern', 'walls', ''), ('Sandaufspülung', 'replenishment', ''),
          ('Dünen', 'dunes', '')],
-    26: [('Bilanz', 'record', ''), ('2009', '2009', ''), ('2018', '2018', ''), ('Aufspülung', 'replenishment', ''),
+    26: [('Bilanz', 'record', ''), ('2009', '', ''), ('2018', '2018', ''), ('Aufspülung', 'replenishment', ''),
          ('6571', '6', ''), ('Quadratmeter', 'square', '')],
-    27: [('33', '33', ''), ('31', '31', ''), ('5', '5', ''), ('Haushalt', 'budget', ''), ('4', '4', ''),
+    27: [('33', '33', ''), ('31', '31', ''), ('5', '5', ''), ('Haushalt', 'budget', ''), ('Milliarden', 'billion', ''),
          ('11', '11.5', ''), ('17', '17', '')],
     28: [('Pufferzone', 'buffer', ''), ('30', '30', ''), ('100', '100', ''), ('Heute', 'Today', '')],
     29: [('32', '32', ''), ('37', '37', ''), ('Wie', 'How', ''), ('Schutzprogramm', 'programme', '')],
@@ -1437,21 +1440,21 @@ ANKER: dict[int, list[tuple[str, str, str]]] = {
 _ANKER_FR = {
     1: ['fin', 'perdu', '30', '150', 'pas'], 2: ['Selon', '32', '37', 'érosion', 'Situation'],
     3: ['mais', 'perpétuel'], 4: ['houle', 'marées', 'cyclones', 'courants', 'équilibre'],
-    5: ['mer', 'environ', 'quatre', 'moyenne'], 6: ['aggravent', 'janvier', 'présentaient', 'falaises'],
+    5: ['plus', 'environ', 'quatre', 'moyenne'], 6: ['aggravent', 'janvier', 'présentaient', 'falaises'],
     7: ['brise-lames', 'freinent'], 8: ['blanchissement', 'énergie', 'dégradés'], 9: ['végétation', 'sable'],
     10: ['mangroves', 'protection', 'destruction', 'dunes', 'causes'], 11: ['peu', 'sable', 'limitant'],
     12: ['juillet', 'trois', 'organisation', 'Union', 'hôteliers', 'mois', 'encourageants'],
     13: ['bâtiments', 'retirée', 'véhicules'], 14: ['murs', 'transport', 'protection', 'déplacer'],
     15: ['Tamarin', 'sans', 'autorisation', 'ministre', 'courant', 'plage'],
-    16: ['risque', 'étude', 'BRGM', 'Maurice', 'AFD', 'million'],
+    16: ['risque', 'étude', 'géologique', 'Maurice', 'développement', 'million'],
     17: ["aujourd'hui", '2050', 'et', 'rapport', 'novembre'],
-    18: ['2050', '4000', '19000', 'moitié', 'hôtels', 'unité'], 19: ['2100', '75', '120'],
+    18: ['2050', '4000', '19000', 'moitié', 'hôtels', 'unité'], 19: ['2100', 'reculer', '120'],
     20: ['concerné', 'ministère', 'hôtels', 'collectifs', 'riverains', 'scientifiques', 'intérêts'],
     21: ['ministre', 'plus', 'central', 'national'], 22: ['hôtels', 'bâtiments', 'ouvrages', 'nouvelles', 'reculer'],
     23: ['AKNL', 'recul', '15', '67', 'terres'], 24: ['riverains', 'Tamarin', 'police', 'autorisés'],
     25: ['faire', 'enrochements', 'gabions', 'murs', 'rechargement', 'dunes'],
     26: ['bilan', '2009', '2018', 'rechargement', '6', 'mètres'],
-    27: ['33', '31', 'cinq', 'budget', 'quatre', '11', '17'], 28: ['zone', '30', '100', "Aujourd'hui"],
+    27: ['33', '31', 'cinq', 'budget', 'milliards', '11', '17'], 28: ['zone', '30', '100', "Aujourd'hui"],
     29: ['32', '37', 'Jusqu', 'programme'], 30: ['ou', 'plus'],
 }
 for _nr, _fr in _ANKER_FR.items():

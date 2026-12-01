@@ -179,7 +179,8 @@ def wortsync(a) -> int:
         bericht: list[str] = []
         lv.zeitabbildung(sz, bericht)
         for b in bericht:
-            anker_fehler += 1
+            if b.startswith('Anker'):  # echte Lücke; verworfene Stützpunkte sind nur Hinweise
+                anker_fehler += 1
             print(f'Szene {sz.nr:2}: {b}')
     starts: dict[int, set[float]] = {}
     ak = {'nr': 0}
@@ -219,8 +220,8 @@ def wortsync(a) -> int:
             if hinweis:
                 probleme += 1
             print(f'Szene {sz.nr:2} {st:6.2f} s  {wd[1] if wd else "-":>18} | {wn[1] if wn else "-":<18}{hinweis}')
-    print(f'{probleme} Hinweise zur Prüfung (Einsätze oder Anker).' if probleme or anker_fehler else 'Alle Einsätze liegen an einem Wort.')
     probleme += anker_fehler
+    print(f'{probleme} Hinweise zur Prüfung (Einsätze oder Anker).' if probleme else 'Alle Einsätze liegen an einem Wort.')
     return 1 if probleme else 0
 
 
