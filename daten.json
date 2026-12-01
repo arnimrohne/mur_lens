@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-01T16:00:00+04:00",
- "laeufe": 27,
+ "stand": "2026-12-01T17:25:00+04:00",
+ "laeufe": 28,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -3341,6 +3341,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "flughafen-umstrukturierung",
+   "rubrik": "wirtschaft",
+   "titel": "Airport Holdings: Umbau in zwei Betriebsgruppen bis März 2027",
+   "status": "aktiv",
+   "erstellt": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "warTop": false,
+   "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Airport Holdings: Umbau in zwei Betriebsgruppen bis März 2027",
+     "text": "Laut Premierminister Ramgoolam soll die Airport Holdings Ltd in zwei Betriebsgruppen aufgeteilt werden. Eine Luftfahrtgruppe soll unter Air Mauritius laufen, die andere unter den Airports of Mauritius Company. Die Umstrukturierung betrifft vor allem die Beteiligungsstruktur der Tochtergesellschaften und soll bis März 2027 abgeschlossen sein.\n\nDie Angaben stammen aus einer Mitteilung der Regierung zur Antwort im Parlament.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3178"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Airport Holdings : restructuration en deux groupes d’exploitation d’ici mars 2027",
+       "text": "Selon le Premier ministre Ramgoolam, Airport Holdings Ltd sera scindée en deux groupes d’exploitation : l’aviation sous Air Mauritius et les opérations aéroportuaires sous Airports of Mauritius Company. La réorganisation porte surtout sur la structure de détention des filiales et doit être achevée d’ici mars 2027.\n\nLes informations proviennent d’un communiqué du gouvernement, donné en réponse au Parlement."
+      },
+      "en": {
+       "titel": "Airport Holdings to split into two operating groups by March 2027",
+       "text": "According to Prime Minister Ramgoolam, Airport Holdings Ltd will be split into two operating groups: aviation under Air Mauritius and airport operations under Airports of Mauritius Company. The restructuring mainly concerns the shareholding of subsidiaries and is to be completed by March 2027.\n\nThe information comes from a government communiqué on a parliamentary reply."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Airport Holdings auf Mauritius sollen in zwei Betriebsgruppen aufgeteilt werden. Eine Gruppe umfasst die Luftfahrt unter Air Mauritius, die andere den Flughafenbetrieb. Laut Premierminister Ramgoolam soll der Umbau bis März 2027 abgeschlossen sein.",
+       "stichpunkte": [
+        "Airport Holdings wird in zwei Gruppen geteilt",
+        "Luftfahrt unter Air Mauritius",
+        "Abschluss bis März 2027 geplant"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Airport Holdings va être scindée à Maurice en deux groupes d’exploitation. L’un regroupe l’aviation sous Air Mauritius, l’autre les opérations aéroportuaires. Selon le Premier ministre Ramgoolam, la réorganisation doit être achevée d’ici mars 2027.",
+       "stichpunkte": [
+        "Airport Holdings scindée en deux groupes",
+        "Aviation sous Air Mauritius",
+        "Achèvement prévu d’ici mars 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "Airport Holdings in Mauritius is to be split into two operating groups. One covers aviation under Air Mauritius, the other airport operations. According to Prime Minister Ramgoolam, the restructuring is to be completed by March 2027.",
+       "stichpunkte": [
+        "Airport Holdings split into two groups",
+        "Aviation under Air Mauritius",
+        "Completion planned by March 2027"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -3526,9 +3585,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-01T15:55:00+04:00",
-  "de": "Die Regierung hat ein nationales KI-Lernportal gestartet. Die Wasserreserven der Insel sind am 26. November nur noch zu 44 Prozent gefüllt.",
-  "fr": "Le gouvernement a lancé un portail national d’apprentissage de l’IA. Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %.",
-  "en": "The government has launched a national AI learning portal. On 26 November the island’s reservoirs were only 44% full."
+  "zeit": "2026-12-01T17:25:00+04:00",
+  "de": "Die Regierung will die Airport Holdings in zwei Betriebsgruppen aufteilen. Die Wasserreserven der Insel sind am 26. November nur noch zu 44 Prozent gefüllt.",
+  "fr": "Le gouvernement veut scinder Airport Holdings en deux groupes d’exploitation. Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %.",
+  "en": "The government plans to split Airport Holdings into two operating groups. On 26 November the island’s reservoirs were only 44% full."
  }
 }
