@@ -1645,4 +1645,57 @@ VORSCHAU = {
            'foto': 'Photo : Benoît Prieur, CC0'},
 }
 FOTO_SEITE = 'https://commons.wikimedia.org/wiki/File:Flic-en-Flac_beach,_March_2020_(4).jpg'
-YOUTUBE: dict = {}  # folgt mit dem Upload
+YOUTUBE = {
+    'de': {
+        'datei': 'lernvideo-kuestenerosion',
+        'titel': "Verschwindet Mauritius' Traumküste? Erosion der Strände (Dez. 2026) | Gazet Morisyen erklärt",
+        'text': ('Je nach Bericht sind mehr als 32 bis mehr als 37 Kilometer der Küste von Mauritius von Erosion '
+                 'betroffen. Wir erklären, warum Strände verschwinden, welche Rolle Korallenriffe, Mangroven und '
+                 'Seegras spielen, wie Bebauung und Schutzmauern die Küste verändern, was die Studie MauRisCot '
+                 'für 2050 und 2100 berechnet, wer beteiligt ist und welche Interessen im Spiel sind, und ob sich '
+                 'Strände künstlich retten lassen.\n\n'
+                 'Stand: Anfang Dezember 2026. Alle Zahlen, Quellen und neue Meldungen im Dossier:\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Quellen',
+        'foto': 'Foto Vorschaubild: Benoît Prieur, CC0 (Wikimedia Commons)',
+        'ki': ('Hinweis: Die Sprecherstimme ist synthetisch (Piper, Stimme „Thorsten“). Grafiken und Animationen: '
+               'Gazet Morisyen.'),
+        'tags': ['Mauritius', 'Küstenerosion', 'Strände', 'Korallenriffe', 'Mangroven', 'Meeresspiegel',
+                 'Klimawandel', 'Tourismus', 'Erklärvideo', 'Gazet Morisyen'],
+        'untertitel': 'Deutsch',
+    },
+    'en': {
+        'datei': 'lernvideo-kuestenerosion-en',
+        'titel': "Is Mauritius's dream coast disappearing? Beach erosion (Dec 2026) | Gazet Morisyen explains",
+        'text': ('Depending on the report, more than 32 to more than 37 kilometres of the Mauritian coast are '
+                 'affected by erosion. We explain why beaches disappear, the role of coral reefs, mangroves and '
+                 'seagrass, how buildings and sea walls change the coast, what the MauRisCot study calculates for '
+                 '2050 and 2100, who is involved and which interests are at stake, and whether beaches can be '
+                 'saved artificially.\n\n'
+                 'As of early December 2026. All figures, sources and latest news in our explainer:\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': 'Thumbnail photo: Benoît Prieur, CC0 (Wikimedia Commons)',
+        'ki': 'Note: the narration uses a synthetic voice (Piper, voice "Cori"). Graphics and animation: Gazet Morisyen.',
+        'tags': ['Mauritius', 'coastal erosion', 'beaches', 'coral reefs', 'mangroves', 'sea level rise',
+                 'climate change', 'tourism', 'explainer', 'Gazet Morisyen'],
+        'untertitel': 'English',
+    },
+    'fr': {
+        'datei': 'lernvideo-kuestenerosion-fr',
+        'titel': "La côte de Maurice disparaît-elle ? L'érosion des plages (déc. 2026) | Gazet Morisyen explique",
+        'text': ("Selon les rapports, plus de 32 à plus de 37 kilomètres du littoral mauricien sont touchés par "
+                 "l'érosion. Nous expliquons pourquoi les plages disparaissent, le rôle des récifs coralliens, des "
+                 "mangroves et des herbiers marins, comment les constructions et les murs de protection modifient "
+                 "la côte, ce que l'étude MauRisCot calcule pour 2050 et 2100, qui est concerné et quels intérêts "
+                 "s'opposent, et si l'on peut sauver les plages artificiellement.\n\n"
+                 'Situation début décembre 2026. Chiffres, sources et dernières informations dans notre dossier :\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': 'Photo de la vignette : Benoît Prieur, CC0 (Wikimedia Commons)',
+        'ki': 'Remarque : la voix est synthétique (Piper, voix « SIWIS »). Graphiques et animations : Gazet Morisyen.',
+        'tags': ['Maurice', 'érosion côtière', 'plages', 'récifs coralliens', 'mangroves', 'montée du niveau de la mer',
+                 'changement climatique', 'tourisme', 'explication', 'Gazet Morisyen'],
+        'untertitel': 'Français',
+    },
+}
