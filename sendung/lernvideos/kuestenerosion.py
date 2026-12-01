@@ -493,6 +493,15 @@ def pfeil(c: cairo.Context, x0: float, y0: float, x1: float, y1: float, a: float
     c.restore()
 
 
+def passend(bild: Image.Image, xy, inhalt: str, max_breite: float, groesse: int, farbe=es.WEISS, anker: str = 'ma',
+            deckkraft: float = 1.0) -> None:
+    """Titelschrift; wird verkleinert, bis der Text in max_breite passt (verhindert Überlaufen, vor allem EN/FR)."""
+    d = ImageDraw.Draw(bild)
+    while groesse > 24 and d.textlength(inhalt, font=es.titel_schrift(groesse)) > max_breite:
+        groesse -= 2
+    text(bild, xy, inhalt, es.titel_schrift(groesse), farbe, anker, deckkraft)
+
+
 def titel_oben(bild: Image.Image, inhalt: str, t: float, start: float = 0.2, y: float = 150, groesse: int = 66) -> None:
     text(bild, (B / 2, y), inhalt, es.titel_schrift(groesse), es.WEISS, 'ma', phase(t, start, 0.7))
 
@@ -1016,7 +1025,9 @@ def szene_initiativen(t: float, s: Szene) -> Image.Image:
         d.arc(box, -90, -90 + 360 * 0.15 * phase(t, 5.6, 1.2), fill=(53, 201, 165, round(255 * a)), width=26)
         bild.paste(ring, (0, 0), ring)
         text(bild, (1500, 520), '15 %', es.titel_schrift(52), es.WEISS, 'mm', a)
-        text(bild, (1500, 660), L('der Küste: offiziell öffentliche Strände'), es.mono(22, True), es.HELLBLAU, 'ma', a)
+        zl = es.umbrechen(ImageDraw.Draw(bild), L('der Küste: offiziell öffentliche Strände'), es.mono(24, True), 380)
+        for k, z_ in enumerate(zl):
+            text(bild, (1500, 660 + k * 34), z_, es.mono(24, True), es.HELLBLAU, 'ma', a)
     return bild
 
 
@@ -1188,11 +1199,11 @@ def szene_ende30(t: float, s: Szene) -> Image.Image:
         ueber = Image.new('RGBA', bild.size, (0, 0, 0, 0))
         d = ImageDraw.Draw(ueber)
         for x, zeit in ((560, 5.7), (1360, 6.1)):
-            d.rounded_rectangle([x - 300, 400, x + 300, 700], radius=24,
+            d.rounded_rectangle([x - 380, 400, x + 380, 700], radius=24,
                                 fill=(255, 255, 255, round(26 * phase(t, zeit, 0.6) * vorn)))
         bild.paste(ueber, (0, 0), ueber)
-        text(bild, (560, 530), L('schützen'), es.titel_schrift(88), (140, 235, 190), 'ma', phase(t, 5.7, 0.6) * vorn)
-        text(bild, (1360, 530), L('zurückweichen'), es.titel_schrift(88), ROT_PIL, 'ma', phase(t, 6.1, 0.6) * vorn)
+        passend(bild, (560, 530), L('schützen'), 680, 88, (140, 235, 190), 'ma', phase(t, 5.7, 0.6) * vorn)
+        passend(bild, (1360, 530), L('zurückweichen'), 680, 88, ROT_PIL, 'ma', phase(t, 6.1, 0.6) * vorn)
     a = phase(t, 7.9, 0.6)
     if a > 0:
         logo = es.logo_weiss(150)
