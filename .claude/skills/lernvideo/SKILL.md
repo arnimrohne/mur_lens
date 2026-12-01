@@ -71,8 +71,25 @@ git fetch origin zeitung-daten && git show FETCH_HEAD:dossiers.json > /tmp/dossi
 Für die Transkript-Prüfung faster-whisper in einer eigenen venv (`python3 -m venv /tmp/fw && /tmp/fw/bin/pip install
 faster-whisper "av>=14"`); Audio notfalls per ffmpeg als 16-kHz-Array übergeben.
 
-**Rechnen:** `cd sendung && python3 lernvideo.py --video <name> --sprache de --stimmen /tmp/stimmen --ausgabe <ordner>
-[--nur 3 4]` (`--nur` = nur diese Szenen, für schnelle Runden).
+**Erst der Ton, dann das Bild.** `lernvideo.py` arbeitet in zwei Schritten:
+1. **Tonspur:** alle Szenen am Stück sprechen (`tonspur()`). Daraus entsteht der **Zeitplan**: Beginn und Dauer jeder
+   Szene, Beginn jedes Satzes. Gespeichert als `<stamm>-zeitplan.json` und `<stamm>-sprecher.wav`.
+2. **Animation:** alle Szenen in einem Durchgang entlang des Zeitplans (`animation()`), mit **Überblendung**
+   (`UEBERGANG`, 0,6 s) mitten in der Sprechpause zwischen zwei Szenen statt Abblende auf Schwarz.
+
+```
+cd sendung
+python3 lernvideo.py --video <name> --sprache de --stimmen /tmp/stimmen --ausgabe <ordner> --nur-ton   # 1) nur Ton (MP3 + SRT) zum Probehören
+python3 lernvideo.py --video <name> --sprache de --stimmen /tmp/stimmen --ausgabe <ordner>             # Ton + Bild
+python3 lernvideo.py … --zeitplan <ordner>/<stamm>-zeitplan.json                                       # 2) nur Bild neu, Ton bleibt
+```
+`--nur 3 4` rechnet nur diese Szenen. Mit `--zeitplan` bleiben Tonspur und Untertitel exakt gleich; der Text der
+Szenen darf sich dann nicht geändert haben (sonst bricht das Programm ab: Ton neu erzeugen).
+
+**Rhythmus** wird im Ton festgelegt, bevor animiert wird: Pause nach jeder Szene über `Szene(…, pause_nach=1.4)`
+(Standard `NACH` = 0,7 s; länger z. B. vor einem neuen Abschnitt oder nach einer wichtigen Zahl), Satzpausen kommen
+aus der Sprachausgabe. Die MP3 dem Menschen zum Anhören schicken und erst nach Freigabe von Aussprache und Rhythmus
+die Animation rechnen.
 
 ## Aufbau eines Video-Moduls
 
@@ -98,15 +115,18 @@ faster-whisper "av>=14"`); Audio notfalls per ffmpeg als 16-kHz-Array übergeben
    „Datierung und neue Fassungen“, Tabelle `Nr. | Zeit | Sprechertext | Grafik-Animation | Quelle`, Quellen,
    nächste Schritte.
 3. **Vollständigkeits-Abgleich** (unten), dem Menschen nennen, was ergänzt wurde; Freigabe einholen.
-4. **Pilot**: Vorspann und Szenen 1–5 bauen, prüfen, schicken, Rückmeldung einarbeiten.
-5. **Alle Szenen** bauen, Kontaktbogen und Transkript prüfen, volles DE-Video schicken.
-6. **Korrekturen** (Aussprache, Timing, Darstellung), erneut prüfen und schicken.
-7. **EN, dann FR**: Texte und `UI`, Prüfungen, schicken.
-8. **Vorschaubilder** DE/EN/FR schicken.
-9. **Merge und Upload** über den Workflow (nach Freigabe), Videos zunächst **privat**. SRT-Dateien aus dem Artefakt
+4. **Ton zuerst**: Sprechertexte schreiben, mit `--nur-ton` die ganze DE-Tonspur erzeugen, Transkript prüfen,
+   MP3 schicken. Aussprache und Rhythmus (`pause_nach`) korrigieren, bis der Mensch den Ton freigibt.
+5. **Pilot**: Vorspann und Szenen 1–5 entlang des freigegebenen Zeitplans animieren (`--zeitplan`), prüfen,
+   schicken, Rückmeldung einarbeiten.
+6. **Alle Szenen** animieren, Kontaktbogen prüfen, volles DE-Video schicken.
+7. **Korrekturen** (Timing, Darstellung; Bild neu mit `--zeitplan`), erneut prüfen und schicken.
+8. **EN, dann FR**: je zuerst Ton (`--nur-ton`, Transkript), dann Bild; Texte und `UI`, Prüfungen, schicken.
+9. **Vorschaubilder** DE/EN/FR schicken.
+10. **Merge und Upload** über den Workflow (nach Freigabe), Videos zunächst **privat**. SRT-Dateien aus dem Artefakt
    desselben Laufs holen und dem Menschen geben (er lädt sie in YouTube Studio hoch).
-10. **Veröffentlichen** nur auf ausdrücklichen Wunsch (`nur_sichtbarkeit=true`, `sichtbarkeit=public`).
-11. **Ins Dossier einbinden** (nach Freigabe): Vorschaubilder als JPEG nach `public/bilder/lernvideo-<name>-<sprache>.jpg`
+11. **Veröffentlichen** nur auf ausdrücklichen Wunsch (`nur_sichtbarkeit=true`, `sichtbarkeit=public`).
+12. **Ins Dossier einbinden** (nach Freigabe): Vorschaubilder als JPEG nach `public/bilder/lernvideo-<name>-<sprache>.jpg`
     (PR auf main), dann im Dossier auf `zeitung-daten`:
     `"video": {"youtube": {"de": "<id>", "en": "<id>", "fr": "<id>"}, "vorschau": {"de": "/bilder/…", …}}`
     (Datei mit Python bearbeiten, `json.dump(..., ensure_ascii=False, indent=1)`, nichts sonst ändern).
@@ -135,7 +155,11 @@ die alte bleibt online und verweist auf die neue.
 - Navy-Verlauf der Sendung, Mint für Wasser/Positives, Rot für Warnung/Hervorhebung, Schriften der Sendung,
   Kopfzeile „GAZET MORISYEN ERKLÄRT“ links, „Quelle: …“ rechts, Flaggenlinie unten.
 - **Eine Aussage = eine Grafik.** Elemente bauen sich in 0,4–1,5 s auf und hängen am **Satzanfang**
-  (`s.satz_start(i)`), nicht an festen Sekunden.
+  (`s.satz_start(i)`), nicht an festen Sekunden. Die Animation folgt dem Ton, nie umgekehrt.
+- **Übergänge:** Szenen überblenden ineinander (in der Sprechpause). Damit das ruhig wirkt, steht die Grafik am
+  Szenenende fertig da; wiederkehrende Elemente (z. B. Karte) möglichst an derselben Stelle wie in der nächsten Szene
+  zeichnen, dann wirkt der Wechsel wie eine Fortsetzung. `zeichne(t)` muss auch für t etwas über `s.dauer` hinaus
+  ein sinnvolles Bild liefern (Überblendung).
 - Zustände nicht nur über Farbe zeigen (z. B. Schieber mit Handrad).
 - Kästen und Beschriftungen dürfen nicht überlaufen oder auf Pfeilen/Linien sitzen: lange Texte (vor allem FR)
   umbrechen oder Schrift verkleinern; im Kontaktbogen jeder Sprache prüfen.
