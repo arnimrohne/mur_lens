@@ -895,11 +895,9 @@ def szene_einheiten(t: float, s: Szene) -> Image.Image:
     text(bild, (x0[0] + br / 2, basis - h1 - 70), L('über 4.000'), es.titel_schrift(54), es.WEISS, 'ma', phase(t, T(s, 2.6), 0.5))
     text(bild, (x0[1] + br / 2, basis - h2 - 70), L('rund 19.000'), es.titel_schrift(54), es.WEISS, 'ma', phase(t, T(s, 6.3), 0.5))
     if teil > 0:
-        d = ImageDraw.Draw(bild)
-        for inhalt, yy, farbe, aa in ((L('Wohnungen'), basis - h1 * 0.2 - 14, (140, 235, 190), teil),
-                                      (L('meist Hotels'), basis - h1 * 0.8 - 14, ROT_PIL, phase(t, T(s, 10.5), 0.6))):
-            for k, zl in enumerate(es.umbrechen(d, inhalt, es.mono(24, True), 220)):
-                text(bild, (x0[0] + br + 25, yy + k * 30), zl, es.mono(24, True), farbe, 'la', aa)
+        text(bild, (x0[0] + br + 20, basis - 34), L('Wohnungen'), es.mono(20, True), (140, 235, 190), 'la', teil)
+        text(bild, (x0[0] + br + 20, basis - h1 + 4), L('meist Hotels'), es.mono(20, True), ROT_PIL, 'la',
+             phase(t, T(s, 10.5), 0.6))
     text(bild, (B / 2, 930), L('Eine Einheit ist nicht dasselbe wie ein Gebäude'), es.mono(30, True), es.HELLBLAU, 'ma',
          phase(t, T(s, 12.8), 0.7))
     return bild
@@ -984,8 +982,9 @@ def akteur_karte(t: float, s: Szene, kopf: str, idx: int, eintraege: list[tuple[
         a = phase(t, T(s, zeit), 0.5)
         farbe = {'zitat': es.WEISS, 'punkt': es.WEISS, 'label': es.HELLBLAU, 'zahl': (140, 235, 190)}[art]
         for k, zl in enumerate(zeilen):
-            pre = '„' if art == 'zitat' and k == 0 else ''
-            post = '“' if art == 'zitat' and k == len(zeilen) - 1 else ''
+            auf, zu = {'de': ('„', '“'), 'en': ('“', '”'), 'fr': ('« ', ' »')}[lv.SPRACHE]
+            pre = auf if art == 'zitat' and k == 0 else ''
+            post = zu if art == 'zitat' and k == len(zeilen) - 1 else ''
             text(bild, (300 + (34 if art == 'punkt' else 0), y + k * (groesse + 12)), pre + zl + post, f, farbe, 'la', a)
         if art == 'punkt' and a > 0:
             ImageDraw.Draw(bild).ellipse([300, y + 14, 316, y + 30], fill=es.WEISS if a >= 1 else (180, 190, 200))
