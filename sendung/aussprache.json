@@ -170,7 +170,11 @@
       "Trump": "[[ tʁˈœmp ]]",
       "Supreme Court": "Suprime Corte",
       "Bail Act": "Bèil Act",
-      "Kréol": "Kréol"
+      "Kréol": "Kréol",
+      "MauRisCot": "[[ mɔʁiskˈo ]]",
+      "Bhagwan": "Bagouane",
+      "Reef Conservation": "Rif Konsèrvéchone",
+      "Belal": "Bélal"
     },
     "muster": [
       [
@@ -238,6 +242,10 @@
       "Reef Conservation": "Reef Conservation"
     },
     "muster": [
+      [
+        "\\b2100\\b",
+        "twenty-one hundred"
+      ],
       [
         "\\bRs\\.?\\s?1(?!\\d|[.,]\\d)",
         "one rupee"
