@@ -26,9 +26,21 @@ from PIL import Image, ImageDraw
 
 import erzeuge_sendung as es
 
-B, H, FPS = 1920, 1080, 25
+B, H, FPS = 1920, 1080, 25  # Querformat; Shorts (HOCHFORMAT = True im Modul) 1080 × 1920, siehe format_setzen()
 SPRACHE = 'de'  # wird in main() gesetzt
 VIDEO = None  # das Video-Modul aus lernvideos/, wird in main() gesetzt
+
+
+def hochformat() -> bool:
+    return H > B
+
+
+def format_setzen(video) -> None:
+    """Bildgröße nach dem Video-Modul: HOCHFORMAT = True ergibt ein Short (1080 × 1920). Gilt auch für die Helfer der
+    Sendung (Flaggenlinie, Verlauf), die mit es.BREITE/es.HOEHE rechnen. Module lesen die Größe als lv.B / lv.H."""
+    global B, H
+    B, H = (1080, 1920) if getattr(video, 'HOCHFORMAT', False) else (1920, 1080)
+    es.BREITE, es.HOEHE = B, H
 
 # Texte des Rahmens, die jedes Video braucht; das Video ergänzt seine eigenen in VIDEO.UI
 BASIS_UI = {
@@ -140,7 +152,10 @@ def rahmen(bild: Image.Image, quelle: str, untertitel: str) -> None:
     logo = es.logo_weiss(54)
     bild.paste(logo, (64, 44), logo)
     es.gesperrt(z, (132, 62), L('GAZET MORISYEN ERKLÄRT'), es.mono(22, True), es.HELLBLAU, 0.12)
-    if quelle:
+    if quelle and hochformat():  # schmal: Quelle unter die Kopfzeile, links bündig
+        z.text((132, 100), f'{L("Quelle")}{" :" if SPRACHE == "fr" else ":"} {L(quelle)}', font=es.mono(20),
+               fill=es.HELLBLAU)
+    elif quelle:
         f = es.mono(20)
         z.text((B - 64, 62), f'{L("Quelle")}{" :" if SPRACHE == "fr" else ":"} {L(quelle)}', font=f, fill=es.HELLBLAU, anchor='ra')
     if untertitel:
@@ -643,6 +658,7 @@ def main() -> None:
     global SPRACHE, VIDEO
     SPRACHE = a.sprache
     VIDEO = importlib.import_module(f'lernvideos.{a.video}')
+    format_setzen(VIDEO)
     SZENEN = VIDEO.SZENEN
     if SPRACHE != 'de':
         for szene in SZENEN:
@@ -653,7 +669,7 @@ def main() -> None:
     sprecher = es.Sprecher(a.stimmen / f'{es.STIMMEN[SPRACHE][0]}.onnx', SPRACHE)
     teile = []
     start = 0.0  # Startzeit der aktuellen Szene im fertigen Video
-    if not a.nur or 0 in a.nur:
+    if (not a.nur or 0 in a.nur) and not hochformat():  # Shorts ohne Vorspann: das Titelbild ist die erste Szene
         vorspann = arbeit / 'vorspann.mp4'
         start = es.vorspann_video(SPRACHE, vorspann)
         teile.append(vorspann)
@@ -705,7 +721,7 @@ def main() -> None:
     teile.append(szenen_video)
     start += es.dauer_von(szenen_video)
     musik_bis = start
-    if not a.nur or SZENEN[-1].nr in a.nur:  # Abspann-Folie der Sendung mit Erkennungsmelodie
+    if (not a.nur or SZENEN[-1].nr in a.nur) and not hochformat():  # Abspann-Folie der Sendung mit Erkennungsmelodie
         abspann = arbeit / 'abspann.mp4'
         es.abspann_video(SPRACHE, VIDEO.STAND_DATUM, abspann)
         teile.append(abspann)
