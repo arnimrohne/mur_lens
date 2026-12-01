@@ -77,7 +77,7 @@ SZENEN = [
     Szene(18, 'Schon 2050 könnten über 4.000 bebaute Einheiten betroffen sein, 2100 rund 19.000. Etwa die Hälfte '
               'sind Wohnungen, der Rest meist Hotels. Eine Einheit ist nicht dasselbe wie ein Gebäude.',
           'Defimedia (MauRisCot)', szene_platzhalter),
-    Szene(19, 'In Flic-en-Flac könnte sich die Küste bis 2100 um 75 bis 120 Meter zurückziehen.',
+    Szene(19, 'Bis 2100 könnte sich die Küste in Flic-en-Flac um 75 bis 120 Meter zurückziehen.',
           'Defimedia (MauRisCot)', szene_platzhalter, pause_nach=1.4),
     # --- Beteiligte und Interessen
     Szene(20, 'Wer ist beteiligt? Das Ministerium, Hotels und Eigentümer, Bürgerinitiativen, Anwohner und die '
