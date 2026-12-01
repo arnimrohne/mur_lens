@@ -9,6 +9,7 @@ bis dahin zeigt jede Szene eine Platzhalter-Grafik.
 from __future__ import annotations
 
 import datetime as dt
+from pathlib import Path
 
 from PIL import Image, ImageDraw
 
@@ -1416,7 +1417,17 @@ QUELLEN = [
      'https://commons.wikimedia.org/wiki/File:Flic-en-Flac_beach,_March_2020_(4).jpg'),
 ]
 
-VORSCHAU_FOTO = None  # folgt mit den Vorschaubildern
-VORSCHAU: dict = {}
+VORSCHAU_FOTO = Path(__file__).resolve().parent / 'kuestenerosion-foto.jpg'  # Flic-en-Flac, Benoît Prieur, CC0
+VORSCHAU = {
+    'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Verschwindet', "Mauritius'", 'Traumküste?'],
+           'zahl': '32–37 km', 'zahl_text': 'Küste betroffen', 'stand': 'STAND: DEZ. 2026',
+           'foto': 'Foto: Benoît Prieur, CC0'},
+    'en': {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ["Is Mauritius's", 'dream coast', 'disappearing?'],
+           'zahl': '32–37 km', 'zahl_text': 'coast affected', 'stand': 'AS OF DEC 2026',
+           'foto': 'Photo: Benoît Prieur, CC0'},
+    'fr': {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Maurice', 'perd-elle ses', 'plages ?'],
+           'zahl': '32–37 km', 'zahl_text': 'de côte touchés', 'stand': 'SITUATION : DÉC. 2026',
+           'foto': 'Photo : Benoît Prieur, CC0'},
+}
 FOTO_SEITE = 'https://commons.wikimedia.org/wiki/File:Flic-en-Flac_beach,_March_2020_(4).jpg'
 YOUTUBE: dict = {}  # folgt mit dem Upload
