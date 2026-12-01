@@ -52,6 +52,7 @@ def prozent(wert: float, stellen: int = 0) -> str:
 VOR = 0.5  # Sekunden Bild vor dem ersten Wort einer Szene
 NACH = 0.7  # Sekunden nach dem letzten Wort einer Szene (Standard; je Szene über Szene.pause_nach änderbar)
 UEBERGANG = 0.6  # Sekunden Überblendung zwischen zwei Szenen, mittig in der Sprechpause
+TON_ORDNER = es.HIER / 'lernvideos' / 'ton'  # freigegebene Tonspuren: <STAMM>-<sprache>-sprecher.opus + -zeitplan.json
 
 NAVY = (13 / 255, 32 / 255, 62 / 255)
 WASSER = (53 / 255, 201 / 255, 165 / 255)  # Mint der Sendung, auf Navy gut sichtbar
@@ -489,14 +490,23 @@ def zeitplan_speichern(szenen: list[Szene], ziel: Path) -> None:
                                 for s in szenen], ensure_ascii=False, indent=1), encoding='utf-8')
 
 
-def zeitplan_laden(szenen: list[Szene], quelle: Path) -> None:
-    """Zeitplan einer früheren Tonspur übernehmen (gleiche Szenen, gleicher Text), damit nur das Bild neu entsteht."""
+def zeitplan_laden(szenen: list[Szene], quelle: Path) -> Path:
+    """Zeitplan einer früheren Tonspur übernehmen (gleiche Szenen, gleicher Text), damit nur das Bild neu entsteht.
+    Gibt die zugehörige Tonspur zurück (<…>-sprecher.wav/.opus/.flac neben dem Zeitplan)."""
     plan = {e['nr']: e for e in json.loads(quelle.read_text(encoding='utf-8'))}
     for s in szenen:
+        if s.nr not in plan:
+            raise SystemExit(f'Szene {s.nr} fehlt in der Tonspur {quelle.name} – Tonspur neu erzeugen.')
         e = plan[s.nr]
         s.start, s.dauer, s.saetze = e['start'], e['dauer'], [tuple(x) for x in e['saetze']]
         if [x[2] for x in s.saetze] != saetze_trennen(s.text):
-            raise SystemExit(f'Szene {s.nr}: Text weicht von der Tonspur ab – Tonspur neu erzeugen.')
+            raise SystemExit(f'Szene {s.nr}: Text weicht von der Tonspur ab – Tonspur neu erzeugen und freigeben.')
+    # Teilauswahl (--nur): Szenen lückenlos hintereinander, Ton passend ausschneiden
+    basis = quelle.name.replace('-zeitplan.json', '-sprecher')
+    for endung in ('.wav', '.opus', '.flac'):
+        if (quelle.parent / (basis + endung)).exists():
+            return quelle.parent / (basis + endung)
+    raise SystemExit(f'Tonspur zu {quelle.name} nicht gefunden.')
 
 
 def bild_zu(szene: Szene, t: float) -> Image.Image:
@@ -625,6 +635,10 @@ def main() -> None:
                    help='nur die Sprecher-Tonspur (MP3) mit Untertiteln und Zeitplan erzeugen, zum Probehören')
     p.add_argument('--zeitplan', type=Path,
                    help='<stamm>-zeitplan.json eines früheren Laufs: Tonspur übernehmen, nur das Bild neu rechnen')
+    p.add_argument('--ton-ablegen', action='store_true',
+                   help='die (freigegebene) Tonspur nach lernvideos/ton/ legen, damit der Workflow genau sie verwendet')
+    p.add_argument('--freigegebener-ton', action='store_true',
+                   help='die abgelegte Tonspur aus lernvideos/ton/ verwenden (Fehler, wenn sie fehlt oder der Text abweicht)')
     a = p.parse_args()
     global SPRACHE, VIDEO
     SPRACHE = a.sprache
@@ -646,12 +660,35 @@ def main() -> None:
     musik_von = start
     szenen = [sz for sz in SZENEN if not a.nur or sz.nr in a.nur]
     ton = arbeit / 'sprecher.wav'
+    abgelegt = TON_ORDNER / f'{VIDEO.STAMM}-{SPRACHE}-zeitplan.json'
+    if a.freigegebener_ton:  # z. B. im Workflow: genau die freigegebene Aufnahme verwenden
+        if not abgelegt.exists():
+            raise SystemExit(f'Keine freigegebene Tonspur: {abgelegt.relative_to(es.HIER)} fehlt '
+                             '(mit --ton-ablegen erzeugen und committen, oder Workflow ohne freigegebenen Ton starten).')
+        a.zeitplan = abgelegt
     if a.zeitplan:  # Tonspur und Zeitplan aus einem früheren Lauf: nur das Bild neu
-        zeitplan_laden(szenen, a.zeitplan)
-        es.ffmpeg('-i', str(a.zeitplan.with_name(a.zeitplan.name.replace('-zeitplan.json', '-sprecher.wav'))),
-                  str(ton))
+        quelle_ton = zeitplan_laden(szenen, a.zeitplan)
+        if a.nur:  # Teilauswahl: die Stücke der gewählten Szenen aus der Tonspur schneiden und aneinanderhängen
+            stuecke, versatz = [], 0.0
+            for k, sz in enumerate(szenen):
+                stuecke.append(f'[0:a]atrim={sz.start:.4f}:{sz.start + sz.dauer:.4f},asetpts=PTS-STARTPTS[a{k}]')
+                sz.start = versatz
+                versatz += sz.dauer
+            es.ffmpeg('-i', str(quelle_ton), '-filter_complex',
+                      ';'.join(stuecke) + ';' + ''.join(f'[a{k}]' for k in range(len(szenen)))
+                      + f'concat=n={len(szenen)}:v=0:a=1[o]', '-map', '[o]', str(ton))
+        else:
+            es.ffmpeg('-i', str(quelle_ton), str(ton))
     else:
         tonspur(sprecher, szenen, arbeit, ton)
+    if a.ton_ablegen:  # freigegebene Tonspur für den Workflow ins Repository legen (danach committen)
+        if a.nur:
+            raise SystemExit('--ton-ablegen nur für das ganze Video (ohne --nur).')
+        TON_ORDNER.mkdir(exist_ok=True)
+        zeitplan_speichern(szenen, abgelegt)
+        es.ffmpeg('-i', str(ton), '-c:a', 'libopus', '-b:a', '96k', '-application', 'voip',
+                  str(abgelegt.with_name(abgelegt.name.replace('-zeitplan.json', '-sprecher.opus'))))
+        print('Tonspur abgelegt:', abgelegt.relative_to(es.HIER.parent))
     stamm = (VIDEO.STAMM if not a.nur else f'{VIDEO.STAMM}-teil') + ('' if SPRACHE == 'de' else f'-{SPRACHE}')
     zeitplan_speichern(szenen, a.ausgabe / f'{stamm}-zeitplan.json')
     es.ffmpeg('-i', str(ton), str(a.ausgabe / f'{stamm}-sprecher.wav'))
