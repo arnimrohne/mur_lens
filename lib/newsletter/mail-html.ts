@@ -3,15 +3,18 @@
  * in gängigen Mailprogrammen gleich aussieht. Farben aus der Kreol-Farbwelt.
  */
 
-import { IMPRESSUM, SEITEN_NAME, SEITEN_URL } from '@/lib/zeitung/seite';
-import { meldungText } from '@/lib/zeitung/sprache';
+import { IMPRESSUM, SEITEN_NAME, SEITEN_URL, YOUTUBE_PLAYLISTS } from '@/lib/zeitung/seite';
+import { meldungText, uhrzeit } from '@/lib/zeitung/sprache';
 import { themaUrl } from '@/lib/zeitung/teilen';
 import { TEXTE } from '@/lib/zeitung/texte';
-import type { Einleitung, Sprache, Thema } from '@/lib/zeitung/types';
+import { dossierPfad } from '@/lib/zeitung/dossiers';
+import { feiertagAnker, FEIERTAGE_DOSSIER } from '@/lib/zeitung/feiertage';
+import type { FeiertagHinweisDaten } from '@/lib/zeitung/feiertage';
+import type { Einleitung, Sprache, Thema, Ticker } from '@/lib/zeitung/types';
 import type { Wetter } from '@/lib/zeitung/wetter';
 import { MAIL_TEXTE } from './texte';
 
-const FARBE = { bg: '#fdfaf5', papier: '#fffdf9', text: '#14181f', leise: '#6b6357', linie: '#ece3d7', gruen: '#0f6e5c', rot: '#c8323c' };
+const FARBE = { bg: '#fdfaf5', papier: '#fffdf9', text: '#14181f', leise: '#6b6357', linie: '#ece3d7', gruen: '#0f6e5c', rot: '#c8323c', gelb: '#a87c08' };
 const SCHRIFT = "font-family:Georgia,'Times New Roman',serif;";
 const SANS = "font-family:'Segoe UI',Helvetica,Arial,sans-serif;";
 const SHOP_URL = 'https://shop.morisyen.de/en-eur';
@@ -33,7 +36,47 @@ interface InhaltDaten {
   neu: Thema[];
   wetter?: Wetter;
   einleitung?: Einleitung;
+  ticker?: Ticker;
+  feiertag?: FeiertagHinweisDaten;
   jetzt: number;
+}
+
+/** Live-Ticker (z. B. Zyklonwarnung): die neuesten Einträge ganz oben. */
+function tickerBlock(ticker: Ticker, sprache: Sprache): string {
+  const t = TEXTE[sprache];
+  const stufe = ticker.warnstufe
+    ? ` · <span style="color:${FARBE.rot};font-weight:700;">${maskiere(ticker.warnstufe[sprache])}</span>`
+    : '';
+  const zeilen = ticker.eintraege
+    .slice(0, 5)
+    .map(
+      (e) => `<tr><td style="padding:4px 10px 4px 0;vertical-align:top;${SANS}font-size:13px;font-weight:700;color:${FARBE.rot};white-space:nowrap;">${maskiere(uhrzeit(e.zeit, sprache))}</td>
+<td style="padding:4px 0;${SCHRIFT}font-size:15px;line-height:1.45;color:${FARBE.text};">${maskiere(e.text[sprache])}</td></tr>`,
+    )
+    .join('');
+  return `<tr><td style="padding:12px 14px;background:${FARBE.papier};border:1px solid ${FARBE.linie};border-left:4px solid ${FARBE.rot};border-radius:10px;">
+<div style="${SANS}font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:${FARBE.rot};font-weight:700;">● ${maskiere(t.ticker)} · ${maskiere(t.tickerOrtszeit)}</div>
+<div style="${SANS}font-size:17px;font-weight:700;color:${FARBE.text};margin:4px 0 6px;">${maskiere(ticker.anlass[sprache])}${stufe}</div>
+<table role="presentation" cellpadding="0" cellspacing="0">${zeilen}</table>
+<a href="${SEITEN_URL}" style="${SANS}font-size:13px;font-weight:700;color:${FARBE.gruen};text-decoration:none;">${maskiere(t.weiterlesen)}</a>
+</td></tr><tr><td style="height:12px;"></td></tr>`;
+}
+
+
+/** Feiertag heute oder morgen in Mauritius: Name, Hintergrund, was geschlossen ist, Link ins Dossier. */
+function feiertagBlock(f: FeiertagHinweisDaten, sprache: Sprache): string {
+  const t = TEXTE[sprache];
+  const marke = f.wann === 'heute' ? t.feiertagHeute : t.feiertagMorgen;
+  const geschlossen = f.wann === 'heute' ? t.feiertagGeschlossen : t.feiertagGeschlossenMorgen;
+  const zusatz = f.termin.hinweis ? ` <span style="font-weight:400;color:${FARBE.leise};">· ${maskiere(f.termin.hinweis[sprache])}</span>` : '';
+  const url = maskiere(`${SEITEN_URL}${dossierPfad(FEIERTAGE_DOSSIER)}#${feiertagAnker(f.feiertag.id)}`);
+  return `<tr><td style="padding:12px 14px;background:${FARBE.papier};border:1px solid ${FARBE.linie};border-left:4px solid ${FARBE.gelb};border-radius:10px;">
+<div style="${SANS}font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:${FARBE.gelb};font-weight:700;">${maskiere(marke)}</div>
+<div style="${SANS}font-size:17px;font-weight:700;color:${FARBE.text};margin:4px 0 6px;">${maskiere(f.feiertag.name[sprache])}${zusatz}</div>
+<div style="${SCHRIFT}font-size:15px;line-height:1.5;color:${FARBE.text};margin-bottom:6px;">${maskiere(f.feiertag.text[sprache])}</div>
+<div style="${SCHRIFT}font-size:14px;line-height:1.45;color:${FARBE.leise};margin-bottom:6px;">${maskiere(geschlossen)}</div>
+<a href="${url}" style="${SANS}font-size:13px;font-weight:700;color:${FARBE.gruen};text-decoration:none;">${maskiere(t.feiertagMehr)} →</a>
+</td></tr><tr><td style="height:12px;"></td></tr>`;
 }
 
 function themaBlock(thema: Thema, sprache: Sprache, istTop: boolean): string {
@@ -61,10 +104,22 @@ function wetterZeile(wetter: Wetter, sprache: Sprache): string {
 </td></tr><tr><td style="height:8px;"></td></tr>`;
 }
 
+/** Ganz oben: Knöpfe zur Zeitung und zur Playlist der Video-Sendung in der Sprache des Empfängers. */
+function linkLeiste(sprache: Sprache): string {
+  const m = MAIL_TEXTE[sprache];
+  const knopf = (url: string, text: string, voll: boolean) =>
+    `<a href="${maskiere(url)}" style="display:inline-block;margin:0 8px 8px 0;padding:9px 16px;border-radius:999px;${SANS}font-size:14px;font-weight:700;text-decoration:none;${
+      voll ? `background:${FARBE.gruen};color:#ffffff;` : `background:${FARBE.papier};color:${FARBE.rot};border:1px solid ${FARBE.linie};`
+    }">${maskiere(text)}</a>`;
+  return `<tr><td style="padding:0 0 10px;">${knopf(SEITEN_URL, m.zurZeitung + ' →', true)}${knopf(YOUTUBE_PLAYLISTS[sprache], '▶ ' + m.zurSendung, false)}</td></tr>`;
+}
+
 /** Inhalt einer Sprache (ohne Rahmen, Kopf und Fuß). */
 export function inhaltFuer(sprache: Sprache, d: InhaltDaten): string {
   const m = MAIL_TEXTE[sprache];
-  const teile: string[] = [];
+  const teile: string[] = [linkLeiste(sprache)];
+  if (d.ticker) teile.push(tickerBlock(d.ticker, sprache));
+  if (d.feiertag) teile.push(feiertagBlock(d.feiertag, sprache));
   if (d.einleitung) {
     teile.push(`<tr><td style="padding:4px 0 14px;${SCHRIFT}font-size:16px;line-height:1.55;color:${FARBE.text};">
 <div style="${SANS}font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:${FARBE.gruen};margin-bottom:4px;">${maskiere(m.kurz)}</div>

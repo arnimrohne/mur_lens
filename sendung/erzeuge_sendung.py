@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -100,6 +101,8 @@ T = {
         'ki': 'Sprecherstimme synthetisch erzeugt (Piper TTS, Stimme: {stimme}). Texte: eigene Zusammenfassungen der Redaktion Gazet Morisyen.',
         'impressum': 'Impressum: https://gazet.morisyen.de/impressum',
         'heute_themen': 'Die Themen',
+        'ki_sprecher': 'Moderation zu Beginn und Ende: KI-generierte Person (Bild: RealVisXL, Animation: Kling AI); keine reale Person.',
+        'ki_marke': 'KI-Moderation',
     },
     'fr': {
         'untertitel': 'Le quotidien de Maurice',
@@ -119,6 +122,8 @@ T = {
         'ki': 'Voix de synthèse (Piper TTS, voix : {stimme}). Textes : résumés rédigés par Gazet Morisyen.',
         'impressum': 'Mentions légales : https://gazet.morisyen.de/impressum',
         'heute_themen': 'Au sommaire',
+        'ki_sprecher': 'Présentation au début et à la fin : personne générée par IA (image : RealVisXL, animation : Kling AI) ; pas une personne réelle.',
+        'ki_marke': 'Présentation IA',
     },
     'en': {
         'untertitel': 'The daily paper for Mauritius',
@@ -138,6 +143,8 @@ T = {
         'ki': 'Synthetic narrator voice (Piper TTS, voice: {stimme}). Texts: original summaries by Gazet Morisyen.',
         'impressum': 'Legal notice: https://gazet.morisyen.de/impressum',
         'heute_themen': 'In this edition',
+        'ki_sprecher': 'Opening and closing presenter: AI-generated person (image: RealVisXL, animation: Kling AI); not a real person.',
+        'ki_marke': 'AI presenter',
     },
 }
 
@@ -508,7 +515,22 @@ def aussprache(text: str, sprache: str) -> str:
         w = m.group(0)
         return w if w in wortweise else ' '.join(w)
 
-    return re.sub(r'(?<![\w\[])[A-Z]{2,5}(?![a-zäöüéèàç])', buchstabiere, text)
+    text = re.sub(r'(?<![\w\[])[A-Z]{2,5}(?![a-zäöüéèàç])', buchstabiere, text)
+    return lautschrift_bereinigen(text)
+
+
+def lautschrift_bereinigen(text: str) -> str:
+    """Lautschrift-Blöcke so aufbereiten, wie die Stimmen trainiert wurden.
+
+    - Zeichen wie „ç“ zerlegt (NFD: c + Cedille), wie espeak sie liefert; das zusammengesetzte Zeichen hat die
+      Stimme nie gelernt, das klingt abgehackt („östlich“).
+    - Ein Komma direkt nach dem Block wandert in den Block: Piper verwirft sonst Komma und Pause, und das Wortende
+      verschmilzt mit dem nächsten Wort („Hintergründe, alle“ → „Hintergründalle“).
+    """
+    import unicodedata
+
+    text = re.sub(r'\[\[(.*?)\]\]', lambda m: '[[' + unicodedata.normalize('NFD', m.group(1)) + ']]', text)
+    return re.sub(r'\s*\]\],\s*', ', ]] ', text)
 
 
 def sprechtext(text: str, sprache: str = 'de') -> str:
@@ -705,11 +727,170 @@ def bild_intro(sprache: str, tag: dt.date, ziel: Path) -> None:
     bild.save(ziel)
 
 
+# ----------------------------------------------------------------- Insel-Piktogramm
+
+ZEITUNG_DATEN = HIER.parent / 'lib' / 'zeitung'
+_INSELN = json.loads((ZEITUNG_DATEN / 'inseln.json').read_text(encoding='utf-8'))['inseln']
+_ORTE = json.loads((ZEITUNG_DATEN / 'orte.json').read_text(encoding='utf-8'))
+INSEL_NAME = {
+    'de': {'mauritius': 'Mauritius', 'rodrigues': 'Rodrigues', 'reunion': 'La Réunion'},
+    'fr': {'mauritius': 'Maurice', 'rodrigues': 'Rodrigues', 'reunion': 'La Réunion'},
+    'en': {'mauritius': 'Mauritius', 'rodrigues': 'Rodrigues', 'reunion': 'Réunion'},
+}
+
+
+@dataclass
+class Kartenort:
+    insel: str
+    lat: float | None
+    lon: float | None
+    name: str | None
+
+
+def kartenort(b: Beitrag) -> Kartenort | None:
+    """Ort des Themas für die Karte: aus thema.ort (Ortsliste) oder thema.koordinaten {insel, lat, lon}."""
+    k = b.thema.get('koordinaten')
+    if isinstance(k, dict) and k.get('insel') in _INSELN and k.get('lat') is not None:
+        return Kartenort(k['insel'], float(k['lat']), float(k['lon']), b.thema.get('ort'))
+    ort = (b.thema.get('ort') or '').strip()
+    if not ort:
+        return None
+    if ort in _ORTE['orte']:
+        insel, lat, lon = _ORTE['orte'][ort]
+        return Kartenort(insel, lat, lon, ort)
+    if ort in _ORTE['inseln']:
+        return Kartenort(_ORTE['inseln'][ort], None, None, None)
+    return None
+
+
+def _chaikin(pts: list[tuple[float, float]], runden: int) -> list[tuple[float, float]]:
+    for _ in range(runden):
+        neu = []
+        for i, a in enumerate(pts):
+            b = pts[(i + 1) % len(pts)]
+            neu += [(0.75 * a[0] + 0.25 * b[0], 0.75 * a[1] + 0.25 * b[1]),
+                    (0.25 * a[0] + 0.75 * b[0], 0.25 * a[1] + 0.75 * b[1])]
+        pts = neu
+    return pts
+
+
+def piktogramm(ort: Kartenort, sprache: str, breite: int = 460, hoehe: int = 400) -> Image.Image:
+    """Insel-Umriss (hell, geglättet) mit roter Nadel am Ort und Ortsname darunter."""
+    ring = [tuple(c) for c in _INSELN[ort.insel]['umriss']]
+    xs, ys = [c[0] for c in ring], [c[1] for c in ring]
+    k = math.cos(math.radians(sum(ys) / len(ys)))
+    minx, maxx, miny, maxy = min(xs), max(xs), min(ys), max(ys)
+    rand = 40
+    m = min((breite - 2 * rand) / ((maxx - minx) * k), (hoehe - 2 * rand - 50) / (maxy - miny))
+    ox = (breite - (maxx - minx) * k * m) / 2
+    oy = (hoehe - 50 - (maxy - miny) * m) / 2
+
+    def punkt(x: float, y: float) -> tuple[float, float]:
+        return ox + (x - minx) * k * m, oy + (maxy - y) * m
+
+    f = 3  # dreifach zeichnen, dann verkleinern (glatte Kanten)
+    gross = Image.new('RGBA', (breite * f, hoehe * f), (0, 0, 0, 0))
+    z = ImageDraw.Draw(gross)
+    pts = [(x * f, y * f) for x, y in _chaikin([punkt(x, y) for x, y in ring], 3)]
+    z.polygon(pts, fill=(255, 255, 255, 40))
+    z.line(pts + [pts[0]], fill=(255, 255, 255, 235), width=3 * f, joint='curve')
+    if ort.lat is not None:
+        px, py = (v * f for v in punkt(ort.lon, ort.lat))
+        r = 18 * f
+        z.ellipse([px - 7 * f, py - 3 * f, px + 7 * f, py + 3 * f], fill=(0, 0, 0, 90))
+        z.polygon([(px, py), (px - r * 0.75, py - r * 1.6), (px + r * 0.75, py - r * 1.6)], fill=ROT_TV)
+        z.ellipse([px - r, py - r * 2.6, px + r, py - r * 0.6], fill=ROT_TV)
+        z.ellipse([px - 7 * f, py - r * 1.6 - 7 * f, px + 7 * f, py - r * 1.6 + 7 * f], fill=WEISS)
+    bild = gross.resize((breite, hoehe), Image.LANCZOS)
+    z = ImageDraw.Draw(bild)
+    insel = INSEL_NAME[sprache][ort.insel]
+    text = f'{ort.name} · {insel}' if ort.name and ort.name != insel else insel
+    fm = mono(22, True)
+    abstand = 22 * 0.08
+    tb = sum(z.textlength(c, font=fm) + abstand for c in text.upper()) - abstand
+    gesperrt(z, (round((breite - tb) / 2), hoehe - 36), text, fm, HELLBLAU, 0.08)
+    return bild
+
+
+# ----------------------------------------------------------------- Diagramm (Balken)
+
+def _text_i18n(wert, sprache: str) -> str:
+    if isinstance(wert, dict):
+        return str(wert.get(sprache) or wert.get('de') or '')
+    return str(wert or '')
+
+
+def zahl_text(wert: float, einheit: str, sprache: str) -> str:
+    """55.2 → de „55,2 %“, fr « 55,2 % », en "55.2%"; Tausender: de 1.200, fr 1 200, en 1,200."""
+    stellen = 1 if wert % 1 else 0
+    text = f'{wert:,.{stellen}f}'
+    if sprache == 'de':
+        text = text.replace(',', '§').replace('.', ',').replace('§', '.')
+    elif sprache == 'fr':
+        text = text.replace(',', '\u202f').replace('.', ',')
+    if not einheit:
+        return text
+    return f'{text}{einheit}' if (sprache == 'en' and einheit == '%') else f'{text}\u00a0{einheit}'
+
+
+def grafik_daten(b: Beitrag) -> dict | None:
+    """Gültiges Balkendiagramm aus update.grafik (geschrieben vom Redaktions-Agenten), sonst None."""
+    g = b.update.get('grafik')
+    if not isinstance(g, dict) or g.get('art', 'balken') != 'balken':
+        return None
+    werte = [w for w in g.get('werte', []) if isinstance(w, dict) and isinstance(w.get('wert'), (int, float))
+             and w['wert'] >= 0]
+    return g if 2 <= len(werte) <= 5 and len(werte) == len(g.get('werte', [])) else None
+
+
+def diagramm(g: dict, sprache: str, breite: int = 520, hoehe: int = 450) -> Image.Image:
+    img = Image.new('RGBA', (breite, hoehe), (0, 0, 0, 0))
+    z = ImageDraw.Draw(img)
+    einheit = _text_i18n(g.get('einheit', ''), sprache)
+    werte = g['werte']
+    groesst = max(w['wert'] for w in werte)
+    skala = float(g.get('max') or (100 if einheit == '%' and groesst <= 100 else groesst))
+    y = 0
+    titel = _text_i18n(g.get('titel'), sprache)
+    if titel:
+        gesperrt(z, (0, y), titel, mono(22, True), HELLBLAU, 0.08)
+        y += 34
+    kz = g.get('kennzahl')
+    if isinstance(kz, dict) and kz.get('wert'):
+        z.text((0, y), _text_i18n(kz['wert'], sprache), font=titel_schrift(100), fill=WEISS)
+        y += 124
+        unter = _text_i18n(kz.get('text'), sprache)
+        if unter:
+            z.text((0, y), unter, font=text_schrift(30), fill=HELLBLAU)
+            y += 60
+    platz = hoehe - y
+    zeile = min(78, platz // len(werte))
+    bh = max(14, min(26, zeile - 52))
+    spur = breite - 120
+    for w in werte:
+        hervor = bool(w.get('hervor'))
+        z.text((0, y), _text_i18n(w.get('label'), sprache).upper(), font=mono(21, True), fill=WEISS if hervor else HELLBLAU)
+        yb = y + 30
+        z.rounded_rectangle([0, yb, spur, yb + bh], radius=4, fill=(255, 255, 255, 22))
+        laenge = max(8, round(spur * min(w['wert'], skala) / skala))
+        z.rounded_rectangle([0, yb, laenge, yb + bh], radius=4, fill=MINT if hervor else (150, 170, 200, 255))
+        z.text((spur + 14, yb + bh / 2 - 20), zahl_text(w['wert'], einheit, sprache), font=titel_schrift(30),
+               fill=WEISS if hervor else HELLBLAU)
+        y += zeile
+    return img
+
+
 def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: int, ziel: Path) -> None:
     bild = verlauf(NAVY_HELL, NAVY)
     bild.paste(logo_weiss(900, 0.06), (BREITE - 760, 40), logo_weiss(900, 0.06))
+    grafik = grafik_daten(b)
+    ort = None if grafik else kartenort(b)  # Diagramm hat Vorrang vor der Karte
+    rechts = diagramm(grafik, sprache) if grafik else piktogramm(ort, sprache) if ort else None
+    if rechts:
+        bild.paste(rechts, (BREITE - 70 - rechts.width, 200 if ort else 195), rechts)
     z = ImageDraw.Draw(bild)
     senderkopf(bild, z, sprache, tag, f'{nummer} / {anzahl}')
+    textbreite = 1180 if ort else 1080 if grafik else 1250
 
     # Bauchbinde mit Schlagzeile (unten)
     titel = feld(b.update, 'titel', sprache)
@@ -749,7 +930,7 @@ def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: in
             fp = text_schrift(g)
             pzh = round(g * 1.3)
             luecke = round(g * 0.5)
-            bloecke = [umbrechen(z, p, fp, 1250) for p in punkte]
+            bloecke = [umbrechen(z, p, fp, textbreite) for p in punkte]
             hoehe = sum(len(bl) * pzh for bl in bloecke) + luecke * (len(bloecke) - 1)
             if hoehe <= platz:
                 break
@@ -774,7 +955,7 @@ def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: in
         x0 = 160 if punkte else 110
         z.text((x0, zuvor_y + 6), kopf, font=fk, fill=MINT)
         rest = feld(b.vorher, 'titel', sprache)
-        breite = BREITE - 140 - x0 - z.textlength(kopf, font=fk)
+        breite = textbreite + 160 - x0 - z.textlength(kopf, font=fk)
         while z.textlength(rest, font=fv) > breite and ' ' in rest:
             rest = rest.rsplit(' ', 1)[0].rstrip(' ,:;–-') + ' …'
         z.text((x0 + z.textlength(kopf, font=fk), zuvor_y), rest, font=fv, fill=HELLBLAU)
@@ -798,7 +979,6 @@ def wettersymbol(z: ImageDraw.ImageDraw, mx: int, my: int, art: str, g: int = 15
 
     def sonne(cx, cy, rr):
         for i in range(8):
-            import math
             w = i * math.pi / 4
             z.line([cx + math.cos(w) * rr * 1.35, cy + math.sin(w) * rr * 1.35,
                     cx + math.cos(w) * rr * 1.75, cy + math.sin(w) * rr * 1.75], fill=gelb, width=max(4, rr // 6))
@@ -886,21 +1066,66 @@ def bild_outro(sprache: str, tag: dt.date, ziel: Path) -> None:
     bild.save(ziel)
 
 
-def bild_vorschau(sprache: str, tag: dt.date, ziel: Path) -> None:
-    """YouTube-Vorschaubild 1280×720: Logo und Datum."""
+def bild_vorschau(sprache: str, tag: dt.date, ziel: Path, topthema: str = '') -> None:
+    """YouTube-Vorschaubild 1280×720 im Sendungsstil: Navy, Topthema groß links, darunter der Sendungstitel, Sprecher rechts."""
     w, h = 1280, 720
-    bild = Image.new('RGB', (w, h), BG)
+    bild = verlauf(NAVY, NAVY_TIEF).resize((w, h))
+    sprecher = CLIPS / f'{sprache}-sprecher.jpg'
+    if sprecher.exists():
+        foto = Image.open(sprecher).convert('RGB')
+        fh = h
+        fw = round(foto.width * fh / foto.height)
+        foto = foto.resize((fw, fh), Image.LANCZOS)
+        # rechte Hälfte des Fotos (Person steht mittig) an den rechten Rand, nach links weich in Navy übergehen
+        ausschnitt = foto.crop(((fw - 760) // 2, 0, (fw - 760) // 2 + 760, fh))
+        maske = Image.new('L', (760, fh), 255)
+        mz = ImageDraw.Draw(maske)
+        for x in range(260):
+            mz.line([x, 0, x, fh], fill=round(255 * (x / 260) ** 1.6))
+        bild.paste(ausschnitt, (w - 760, 0), maske)
+    else:
+        bild.paste(logo_weiss(700, 0.08), (w - 600, -40), logo_weiss(700, 0.08))
     z = ImageDraw.Draw(bild)
+    links = 64
+    # Absender: kleines Logo + Name
+    bild.paste(logo_weiss(84), (links, 58), logo_weiss(84))
+    z.text((links + 100, 78), 'Gazet Morisyen', font=titel_schrift(40), fill=WEISS)
+    # Topthema groß (Schrift schrumpft, bis es in höchstens vier Zeilen passt), darunter kleiner der Sendungstitel
+    titel = (topthema or T[sprache]['sendung']).strip()
+    for groesse in (88, 80, 72, 66, 60, 54):
+        f = titel_schrift(groesse)
+        zeilen, zeile = [], ''
+        for wort in titel.split():
+            probe = f'{zeile} {wort}'.strip()
+            if z.textlength(probe, font=f) > 640 and zeile:
+                zeilen.append(zeile)
+                zeile = wort
+            else:
+                zeile = probe
+        zeilen.append(zeile)
+        if len(zeilen) <= 4 and all(z.textlength(zl, font=f) <= 660 for zl in zeilen):
+            break
+    if len(zeilen) > 4:  # auch in kleinster Schrift zu lang: nach vier Zeilen mit Auslassungszeichen kürzen
+        zeilen = zeilen[:4]
+        while z.textlength(zeilen[3] + ' …', font=f) > 640 and ' ' in zeilen[3]:
+            zeilen[3] = zeilen[3].rsplit(' ', 1)[0]
+        zeilen[3] = zeilen[3].rstrip(',;:–-') + ' …'
+    abstand = round(groesse * 1.1)
+    unter = T[sprache]['sendung'] if topthema else ''
+    hoehe = len(zeilen) * abstand + (70 if unter else 0) + 60
+    y = max(170, 170 + (h - 70 - 170 - hoehe) // 2)
+    z.rectangle([links, y + 8, links + 12, y + len(zeilen) * abstand - 14], fill=ROT_TV)
+    for i, zl in enumerate(zeilen):
+        z.text((links + 36, y + i * abstand), zl, font=f, fill=WEISS)
+    y += len(zeilen) * abstand + 14
+    if unter:
+        z.text((links + 38, y), unter, font=titel_schrift(46), fill=HELLBLAU)
+        y += 70
+    # Datum dezent darunter
+    gesperrt(z, (links + 38, y + 8), datum_kurz(tag, sprache), mono(28, True), HELLBLAU, 0.12)
+    # Flaggenlinie unten
     for i, farbe in enumerate(FLAGGE):
-        z.rectangle([round(i * w / 4), 0, round((i + 1) * w / 4), 22], fill=farbe)
-        z.rectangle([round(i * w / 4), h - 22, round((i + 1) * w / 4), h], fill=farbe)
-    g = 430
-    bild.paste(logo(g), ((w - g) // 2, 70), logo(g))
-    f = mono(46, True)
-    text = datum_kurz(tag, sprache)
-    abstand = 46 * 0.14
-    breite = sum(z.textlength(c, font=f) + abstand for c in text) - abstand
-    gesperrt(z, (round((w - breite) / 2), 560), text, f, LAGOON, 0.14)
+        z.rectangle([round(i * w / 4), h - 14, round((i + 1) * w / 4), h], fill=farbe)
     bild.save(ziel)
 
 
@@ -917,6 +1142,211 @@ def abschnitt_video(bild: Path, ton: Path, ziel: Path) -> None:
            str(ziel))
 
 
+# ----------------------------------------------------------------- Moderations-Clips (Begrüßung/Abschied)
+
+CLIPS = HIER / 'clips'
+
+
+def clip_fuer(sprache: str, art: str) -> Path | None:
+    """Wiederverwendbarer Moderations-Clip, z. B. clips/de-begruessung.mp4; fehlt er, bleibt es bei der Folie."""
+    for endung in ('mp4', 'mov', 'webm'):
+        pfad = CLIPS / f'{sprache}-{art}.{endung}'
+        if pfad.exists():
+            return pfad
+    return None
+
+
+def hat_ton(pfad: Path) -> bool:
+    aus = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index',
+                          '-of', 'csv=p=0', str(pfad)], capture_output=True, text=True, check=True)
+    return bool(aus.stdout.strip())
+
+
+def dauer_von(pfad: Path) -> float:
+    aus = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(pfad)],
+                         capture_output=True, text=True, check=True)
+    return float(aus.stdout.strip())
+
+
+def bild_bauchbinde(sprache: str, tag: dt.date, art: str, ziel: Path) -> None:
+    """Transparente Einblendung über dem Clip: Sendung/Datum bzw. Adresse unten links, KI-Hinweis oben rechts."""
+    bild = Image.new('RGBA', (BREITE, HOEHE), (0, 0, 0, 0))
+    z = ImageDraw.Draw(bild)
+    if art == 'begruessung':
+        oben, unten = 'Gazet Morisyen', f'{T[sprache]["sendung"]}  ·  {datum_kurz(tag, sprache)}'
+    else:
+        oben, unten = 'gazet.morisyen.de', T[sprache]['newsletter']
+    f1, f2 = titel_schrift(46), mono(24, True)
+    breite = max(z.textlength(oben, font=f1), z.textlength(unten.upper(), font=f2) + len(unten) * 24 * 0.1) + 90
+    x, y = 80, HOEHE - 230
+    z.rectangle((x, y, x + breite, y + 140), fill=NAVY + (235,))
+    z.rectangle((x, y, x + 10, y + 140), fill=ROT_TV + (255,))
+    z.text((x + 40, y + 22), oben, font=f1, fill=WEISS)
+    gesperrt(z, (x + 40, y + 90), unten, f2, HELLBLAU, 0.1)
+    marke = T[sprache]['ki_marke'].upper()
+    f3 = mono(20, True)
+    b = z.textlength(marke, font=f3) * 1.12 + 36
+    z.rounded_rectangle((BREITE - 60 - b, 50, BREITE - 60, 92), radius=8, fill=(0, 0, 0, 150))
+    gesperrt(z, (round(BREITE - 60 - b + 18), 60), marke, f3, WEISS, 0.12)
+    bild.save(ziel)
+
+
+def clip_video(clip: Path, einblendung: Path, ton: Path | None, ziel: Path) -> float:
+    """Clip auf 1920×1080/25 fps/AAC 48 kHz bringen (wie die Folien), Einblendung darüberlegen."""
+    eingaben = ['-i', str(clip), '-loop', '1', '-i', str(einblendung)]
+    ton_spur = '0:a:0'
+    if ton is not None:
+        eingaben += ['-i', str(ton)]
+        ton_spur = '2:a:0'
+    ffmpeg(*eingaben, '-filter_complex',
+           f'[0:v]scale={BREITE}:{HOEHE}:force_original_aspect_ratio=increase,crop={BREITE}:{HOEHE},'
+           'fps=25,format=yuv420p[v];[v][1:v]overlay=0:0:shortest=1,format=yuv420p[o]',
+           '-map', '[o]', '-map', ton_spur,
+           '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '25',
+           '-video_track_timescale', '12800',
+           '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2', '-shortest', '-movflags', '+faststart', str(ziel))
+    return dauer_von(ziel)
+
+
+# ----------------------------------------------------------------- Vorspann (Logo-Animation + Erkennungsmelodie)
+
+def _weich(x: float) -> float:
+    """Ease-out (kubisch), x in [0, 1]."""
+    x = min(1.0, max(0.0, x))
+    return 1 - (1 - x) ** 3
+
+
+def vorspann_video(sprache: str, ziel: Path) -> float:
+    """Ca. 3,5 s: Flaggenstreifen fliegen ein, werden zum Logo; Name und Sendung blenden ein. Ton: jingle.py."""
+    import jingle
+
+    arbeit = ziel.parent
+    fertig = HIER / 'vorspann.wav'  # mit aufgenommenen Instrumenten, erzeugt von vorspann_musik.py
+    if fertig.exists():
+        ton = fertig
+        dauer = dauer_von(ton)
+    else:
+        ton = arbeit / 'vorspann.wav'
+        dauer = jingle.erzeuge_jingle(ton)
+    fps = 25
+    n = round(dauer * fps)
+    grund = verlauf(NAVY, NAVY_TIEF)
+    grund.paste(logo_weiss(1100, 0.05), (BREITE - 900, -60), logo_weiss(1100, 0.05))
+    f_titel = titel_schrift(72)
+    f_unter = mono(28, True)
+    unter = T[sprache]['sendung']
+    proc = subprocess.Popen(
+        ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
+         '-s', f'{BREITE}x{HOEHE}', '-r', str(fps), '-i', '-', '-i', str(ton),
+         '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(fps),
+         '-video_track_timescale', '12800', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2',
+         '-shortest', '-movflags', '+faststart', str(ziel)], stdin=subprocess.PIPE)
+    logo_g = 380
+    logo_y = 200
+    mitte_y = logo_y + logo_g // 2
+    for i in range(n):
+        t = i / fps
+        bild = grund.copy()
+        z = ImageDraw.Draw(bild, 'RGBA')
+        # 1) Flaggenstreifen fliegen von links ein (0–0,7 s) und ziehen sich zur Mitte zusammen (0,7–1,3 s)
+        einflug = [_weich((t - 0.08 * k) / 0.55) for k in range(4)]
+        zusammen = _weich((t - 0.75) / 0.55)
+        if zusammen < 1:
+            hoehe_streifen = 22
+            gesamt = 4 * hoehe_streifen
+            for k, farbe in enumerate(FLAGGE):
+                if zusammen == 0:
+                    x1 = -BREITE + einflug[k] * BREITE  # Streifen schiebt sich von links herein
+                    x2 = x1 + BREITE
+                else:
+                    breite = BREITE * (1 - zusammen) + 40 * zusammen  # zieht sich zur Mitte zusammen
+                    x1 = (BREITE - breite) / 2
+                    x2 = x1 + breite
+                y = mitte_y - gesamt / 2 + k * hoehe_streifen
+                deck = round(255 * (1 - zusammen))
+                rgb = tuple(int(farbe[j:j + 2], 16) for j in (1, 3, 5))
+                z.rectangle([round(x1), round(y), round(x2), round(y + hoehe_streifen - 2)], fill=rgb + (deck,))
+        # 2) Logo wächst aus der Mitte (0,9–1,6 s)
+        a = _weich((t - 0.9) / 0.7)
+        if a > 0:
+            g = max(8, round(logo_g * (0.82 + 0.18 * a) * (1 + 0.02 * max(0.0, t - 1.6))))
+            logo = logo_weiss(g, round(a, 2))
+            bild.paste(logo, ((BREITE - g) // 2, mitte_y - g // 2), logo)
+        # 3) Name und Sendungstitel (ab 1,5 s, mit dem Akkordschlag)
+        b = _weich((t - 1.45) / 0.5)
+        if b > 0:
+            text = 'Gazet Morisyen'
+            schicht = Image.new('RGBA', (BREITE, HOEHE), (0, 0, 0, 0))
+            zs = ImageDraw.Draw(schicht)
+            zs.text(((BREITE - zs.textlength(text, font=f_titel)) / 2, 612 + 20 * (1 - b)), text, font=f_titel,
+                    fill=(255, 255, 255, round(255 * b)))
+            c = _weich((t - 1.75) / 0.5)
+            if c > 0:
+                abstand = 28 * 0.1
+                breite = sum(zs.textlength(ch, font=f_unter) + abstand for ch in unter.upper()) - abstand
+                gesperrt(zs, (round((BREITE - breite) / 2), 714), unter, f_unter, HELLBLAU + (round(255 * c),), 0.1)
+            bild.paste(schicht, (0, 0), schicht)
+        # Flaggenlinie unten, sobald das Logo steht
+        if t >= 1.3:
+            flaggenlinie(ImageDraw.Draw(bild), HOEHE - 10, 10)
+        proc.stdin.write(bild.convert('RGB').tobytes())
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError('ffmpeg (Vorspann) fehlgeschlagen')
+    return dauer_von(ziel)
+
+
+def abspann_video(sprache: str, tag: dt.date, ziel: Path) -> float:
+    """Ca. 3,5 s Schlussfolie mit Erkennungsmelodie: einblenden, Flaggenlinie wischt herein, sanfter Zoom, ausblenden."""
+    import jingle
+
+    arbeit = ziel.parent
+    folie_pfad = arbeit / 'abspann.png'
+    bild_outro(sprache, tag, folie_pfad)
+    folie = Image.open(folie_pfad).convert('RGB')
+    fertig = HIER / 'vorspann.wav'
+    if fertig.exists():
+        ton = fertig
+        dauer = dauer_von(ton)
+    else:
+        ton = arbeit / 'abspann.wav'
+        dauer = jingle.erzeuge_jingle(ton)
+    fps = 25
+    n = round(dauer * fps)
+    schwarz = Image.new('RGB', (BREITE, HOEHE), NAVY_TIEF)
+    proc = subprocess.Popen(
+        ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
+         '-s', f'{BREITE}x{HOEHE}', '-r', str(fps), '-i', '-', '-i', str(ton),
+         '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(fps),
+         '-video_track_timescale', '12800', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2',
+         '-shortest', '-movflags', '+faststart', str(ziel)], stdin=subprocess.PIPE)
+    for i in range(n):
+        t = i / fps
+        zoom = 1.0 + 0.035 * _weich(t / dauer)
+        b, h = round(BREITE / zoom), round(HOEHE / zoom)
+        x, y = (BREITE - b) // 2, (HOEHE - h) // 2
+        bild = folie.crop((x, y, x + b, y + h)).resize((BREITE, HOEHE), Image.BICUBIC)
+        # Flaggenlinie (nach dem Zoom gezeichnet, damit sie nicht abgeschnitten wird) wischt von links herein
+        w = _weich((t - 0.2) / 0.7)
+        if w > 0:
+            z = ImageDraw.Draw(bild)
+            viertel = BREITE / 4
+            for k, farbe in enumerate(FLAGGE):
+                x1, x2 = k * viertel, min((k + 1) * viertel, BREITE * w)
+                if x2 > x1:
+                    z.rectangle([round(x1), HOEHE - 10, round(x2), HOEHE], fill=farbe)
+        ein = _weich(t / 0.4)
+        aus = min(1.0, max(0.0, (dauer - t) / 0.45))
+        deck = min(ein, aus)
+        if deck < 1:
+            bild = Image.blend(schwarz, bild, deck)
+        proc.stdin.write(bild.tobytes())
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError('ffmpeg (Abspann) fehlgeschlagen')
+    return dauer_von(ziel)
+
+
 def zeitmarke(sekunden: float) -> str:
     s = int(sekunden)
     return f'{s // 60:02d}:{s % 60:02d}'
@@ -930,6 +1360,7 @@ class Abschnitt:
     dauer: float = 0.0
     quellen: list[dict] = field(default_factory=list)
     mindestens: float = 0.0
+    clip: str = ''
 
 
 def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.datetime) -> dict:
@@ -946,7 +1377,7 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
 
     intro = arbeit / '00-intro.png'
     bild_intro(sprache, tag, intro)
-    abschnitte.append(Abschnitt(t['kapitel_start'], gruss, intro, mindestens=5.0))
+    abschnitte.append(Abschnitt(t['kapitel_start'], gruss, intro, mindestens=5.0, clip='begruessung'))
 
     for i, b in enumerate(beitraege, 1):
         pfad = arbeit / f'{i:02d}-thema.png'
@@ -964,18 +1395,37 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
 
     outro = arbeit / '99-outro.png'
     bild_outro(sprache, tag, outro)
-    abschnitte.append(Abschnitt(t['kapitel_ende'], abschied, outro))
+    abschnitte.append(Abschnitt(t['kapitel_ende'], abschied, outro, clip='abschied'))
 
     modell, stimme_name = STIMMEN[sprache]
     lade_franzoesische_namen(stimmen)
     sprecher = Sprecher(stimmen / f'{modell}.onnx', sprache)
-    teile = []
+    vorspann = arbeit / 'vorspann.mp4'
+    vorspann_dauer = vorspann_video(sprache, vorspann)
+    teile = [vorspann]
+    mit_clip = False
     for i, a in enumerate(abschnitte):
-        ton = arbeit / f'{i:02d}.wav'
-        a.dauer = sprecher.sprich(a.sprechen, ton, a.mindestens)
         teil = arbeit / f'{i:02d}.mp4'
-        abschnitt_video(a.bild, ton, teil)
+        clip = clip_fuer(sprache, a.clip) if a.clip else None
+        if clip is not None:
+            einblendung = arbeit / f'{i:02d}-einblendung.png'
+            bild_bauchbinde(sprache, tag, a.clip, einblendung)
+            ton = None
+            if not hat_ton(clip):
+                ton = arbeit / f'{i:02d}.wav'
+                sprecher.sprich(a.sprechen, ton, a.mindestens)
+            a.dauer = clip_video(clip, einblendung, ton, teil)
+            mit_clip = True
+        else:
+            ton = arbeit / f'{i:02d}.wav'
+            a.dauer = sprecher.sprich(a.sprechen, ton, a.mindestens)
+            abschnitt_video(a.bild, ton, teil)
         teile.append(teil)
+
+    abspann = arbeit / 'abspann.mp4'
+    abspann_dauer = abspann_video(sprache, tag, abspann)
+    teile.append(abspann)
+    abschnitte[-1].dauer += abspann_dauer  # Abspann gehört zum Kapitel „Verabschiedung“
 
     liste = arbeit / 'liste.txt'
     liste.write_text(''.join(f"file '{p}'\n" for p in teile))
@@ -983,12 +1433,14 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
     stamm = f'gazet-morisyen-{tag.isoformat()}-{sprache}'
     video = ausgabe / f'{stamm}.mp4'
     ffmpeg('-f', 'concat', '-safe', '0', '-i', str(liste), '-c', 'copy', '-movflags', '+faststart', str(video))
-    bild_vorschau(sprache, tag, ausgabe / f'{stamm}-vorschau.png')
+    topthema = feld(beitraege[0].update, 'titel', sprache) if beitraege else ''
+    bild_vorschau(sprache, tag, ausgabe / f'{stamm}-vorschau.png', topthema)
 
     # YouTube-Texte
-    kapitel, quellen_zeilen, start = [], [], 0.0
+    kapitel, quellen_zeilen, start = [], [], vorspann_dauer
     for a in abschnitte:
-        kapitel.append(f'{zeitmarke(start)} {a.kapitel}')
+        # YouTube verlangt das erste Kapitel bei 00:00; der Vorspann gehört zur Begrüßung.
+        kapitel.append(f'{zeitmarke(start if kapitel else 0)} {a.kapitel}')
         start += a.dauer
     for b in beitraege:
         quellen_zeilen.append(f'• {feld(b.update, "titel", sprache)}')
@@ -1008,6 +1460,7 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
         '✉️ https://gazet.morisyen.de/newsletter',
         '',
         t['ki'].format(stimme=stimme_name),
+        *([t['ki_sprecher']] if mit_clip else []),
         *([t['wetterquelle']] if vorhersage else []),
         t['impressum'],
     ])

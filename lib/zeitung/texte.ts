@@ -2,7 +2,7 @@
  * Feste Texte der Oberfläche in Deutsch, Französisch und Englisch.
  */
 
-import type { RubrikId, Sprache } from './types';
+import type { FeiertagGruppe, InselId, RubrikId, Sprache } from './types';
 import type { WetterArt } from './wetter';
 
 export interface OberflaechenTexte {
@@ -13,6 +13,7 @@ export interface OberflaechenTexte {
   neu: string;
   aktualisiert: string;
   aelterStand: string;
+  bisherigeMeldungen: (anzahl: number) => string;
   quellen: string;
   nurDeutsch: string;
   stapelLabel: (titel: string) => string;
@@ -25,7 +26,9 @@ export interface OberflaechenTexte {
   vortage: string;
   videos: string;
   videosHinweis: string;
-  kanalAbo: string;
+  sendungAbo: string;
+  inseln: Record<InselId, string>;
+  sendungAboHinweis: string;
   datumUnbekannt: string;
   archiv: string;
   archivHinweis: (anzahl: number) => string;
@@ -37,10 +40,42 @@ export interface OberflaechenTexte {
   datenschutz: string;
   nutzungsbedingungen: string;
   youtube: string;
+  analyseEinstellungen: string;
   teilen: string;
   linkKopiert: string;
   linkFehler: string;
   zurAusgabe: string;
+  dossiers: string;
+  dossiersUntertitel: string;
+  ticker: string;
+  tickerOrtszeit: string;
+  tickerAeltere: (anzahl: number) => string;
+  feiertagHeute: string;
+  feiertagGeschlossen: string;
+  feiertagMorgen: string;
+  feiertagGeschlossenMorgen: string;
+  feiertagMehr: string;
+  feiertagVorlaeufig: string;
+  feiertageAbschnitt: string;
+  feiertageTermine: string;
+  feiertageAlle: string;
+  feiertagWer: string;
+  feiertagWo: string;
+  feiertagTraeger: string;
+  feiertagQuellen: string;
+  feiertagGruppen: Record<FeiertagGruppe, string>;
+  hintergrund: string;
+  dossierAbschnitte: { kurz: string; warum: string; chronik: string; entwicklung: string; akteure: string; zahlen: string; offen: string; aktuell: string; quellen: string };
+  dossierStand: (datum: string) => string;
+  dossierVideo: string;
+  hintergrundVideo: string;
+  dossierVideoStart: string;
+  dossierVideoHinweis: string;
+  dossierVideoDatenschutz: string;
+  dossierVideoAndereSprache: string;
+  alleDossiers: string;
+  quelleLink: string;
+  keineDossiers: string;
   wetter: {
     titel: string;
     gefuehlt: (grad: number) => string;
@@ -76,6 +111,7 @@ const de: OberflaechenTexte = {
   neu: 'Neu',
   aktualisiert: 'Aktualisiert',
   aelterStand: 'Älterer Stand',
+  bisherigeMeldungen: (n) => (n === 1 ? 'Vorherige Meldung' : `Bisherige Meldungen (${n})`),
   quellen: 'Quellen:',
   nurDeutsch: 'nur auf Deutsch',
   stapelLabel: (titel) => `Meldungen zu ${titel}, ältere links, neueste rechts`,
@@ -88,7 +124,9 @@ const de: OberflaechenTexte = {
   vortage: 'Ältere Meldungen · zum Aufklappen antippen',
   videos: 'Videos',
   videosHinweis: 'Öffnen im neuen Tab',
-  kanalAbo: 'Abonniere unseren News-Kanal auf YouTube',
+  inseln: { mauritius: 'Mauritius', rodrigues: 'Rodrigues', reunion: 'La Réunion' },
+  sendungAbo: 'Abonnieren Sie unsere tägliche Nachrichtensendung auf YouTube',
+  sendungAboHinweis: 'Jeden Morgen die wichtigsten Meldungen auf Deutsch',
   datumUnbekannt: 'Datum unbekannt',
   archiv: 'Archiv',
   archivHinweis: (n) => `${n} ältere Themen · seit 3 Tagen ohne neue Meldung`,
@@ -103,10 +141,42 @@ const de: OberflaechenTexte = {
   datenschutz: 'Datenschutz',
   nutzungsbedingungen: 'Nutzungsbedingungen',
   youtube: 'Gazet Morisyen auf YouTube',
+  analyseEinstellungen: 'Cookie-Einstellungen',
   teilen: 'Teilen',
   linkKopiert: 'Link kopiert',
   linkFehler: 'Kopieren nicht möglich',
   zurAusgabe: '← Zur aktuellen Ausgabe',
+  dossiers: 'Dossiers',
+  dossiersUntertitel: 'Hintergründe zu Themen, die Mauritius immer wieder beschäftigen',
+  ticker: 'Live-Ticker',
+  tickerOrtszeit: 'Ortszeit Mauritius',
+  tickerAeltere: (n) => (n === 1 ? '1 ältere Meldung' : `${n} ältere Meldungen`),
+  feiertagHeute: 'Heute ist Feiertag auf Mauritius',
+  feiertagGeschlossen: 'Behörden, Schulen und Banken sind geschlossen; viele Geschäfte bleiben zu oder öffnen kürzer.',
+  feiertagMorgen: 'Morgen ist Feiertag auf Mauritius',
+  feiertagGeschlossenMorgen: 'Behörden, Schulen und Banken bleiben morgen geschlossen; viele Geschäfte bleiben zu oder öffnen kürzer.',
+  feiertagMehr: 'Mehr zu den Feiertagen',
+  feiertagVorlaeufig: 'vorläufig',
+  feiertageAbschnitt: 'Die Feiertage',
+  feiertageTermine: 'Die nächsten Feiertage',
+  feiertageAlle: 'Alle Feiertage im Überblick',
+  feiertagWer: 'Wer feiert',
+  feiertagWo: 'Wo und wie',
+  feiertagTraeger: 'Organisiert von',
+  feiertagQuellen: 'Quellen',
+  feiertagGruppen: { national: 'National', hinduistisch: 'Hinduistisch', christlich: 'Christlich', muslimisch: 'Muslimisch', chinesisch: 'Chinesisch' },
+  hintergrund: 'Hintergrund',
+  dossierAbschnitte: { kurz: 'Kurz erklärt', warum: 'Warum es wichtig ist', chronik: 'Chronik', entwicklung: 'Entwicklung und Ursachen', akteure: 'Wer will was', zahlen: 'Zahlen und Fakten', offen: 'Offene Fragen', aktuell: 'Aktuelle Meldungen', quellen: 'Quellen' },
+  dossierStand: (datum) => `Stand: ${datum}`,
+  dossierVideo: 'Im Video erklärt',
+  hintergrundVideo: 'Video & Hintergrund',
+  dossierVideoStart: 'Video abspielen',
+  dossierVideoHinweis: 'Beim Abspielen wird das Video von YouTube geladen. Dabei werden Daten an YouTube übertragen.',
+  dossierVideoDatenschutz: 'Datenschutz',
+  dossierVideoAndereSprache: 'Video auf Deutsch',
+  alleDossiers: '← Alle Dossiers',
+  quelleLink: 'Quelle',
+  keineDossiers: 'Noch keine Dossiers.',
   wetter: {
     titel: 'Wetter in Port-Louis',
     gefuehlt: (g) => `gefühlt ${g}°`,
@@ -142,6 +212,7 @@ const fr: OberflaechenTexte = {
   neu: 'Nouveau',
   aktualisiert: 'Mis à jour',
   aelterStand: 'Version précédente',
+  bisherigeMeldungen: (n) => (n === 1 ? 'Article précédent' : `Articles précédents (${n})`),
   quellen: 'Sources :',
   nurDeutsch: 'en allemand uniquement',
   stapelLabel: (titel) => `Articles sur ${titel}, anciens à gauche, le plus récent à droite`,
@@ -154,7 +225,9 @@ const fr: OberflaechenTexte = {
   vortage: 'Plus anciennes · touchez pour déplier',
   videos: 'Vidéos',
   videosHinweis: "S'ouvre dans un nouvel onglet",
-  kanalAbo: "Abonnez-vous à notre chaîne d’actualités sur YouTube",
+  inseln: { mauritius: 'Maurice', rodrigues: 'Rodrigues', reunion: 'La Réunion' },
+  sendungAbo: 'Abonnez-vous à notre journal quotidien sur YouTube',
+  sendungAboHinweis: "L'essentiel de l'actualité chaque matin, en français",
   datumUnbekannt: 'date inconnue',
   archiv: 'Archives',
   archivHinweis: (n) => `${n} sujets plus anciens · sans nouvelle depuis 3 jours`,
@@ -169,10 +242,42 @@ const fr: OberflaechenTexte = {
   datenschutz: 'Confidentialité',
   nutzungsbedingungen: "Conditions d'utilisation",
   youtube: 'Gazet Morisyen sur YouTube',
+  analyseEinstellungen: 'Paramètres des cookies',
   teilen: 'Partager',
   linkKopiert: 'Lien copié',
   linkFehler: 'Copie impossible',
   zurAusgabe: "← Vers l'édition du jour",
+  dossiers: 'Dossiers',
+  dossiersUntertitel: 'Le contexte des sujets qui reviennent sans cesse à Maurice',
+  ticker: 'En direct',
+  tickerOrtszeit: 'heure de Maurice',
+  tickerAeltere: (n) => (n === 1 ? '1 message précédent' : `${n} messages précédents`),
+  feiertagHeute: 'Jour férié à Maurice aujourd\'hui',
+  feiertagGeschlossen: 'Administrations, écoles et banques sont fermées ; beaucoup de commerces restent fermés ou ouvrent moins longtemps.',
+  feiertagMorgen: 'Demain, jour férié à Maurice',
+  feiertagGeschlossenMorgen: 'Administrations, écoles et banques seront fermées demain ; beaucoup de commerces resteront fermés ou ouvriront moins longtemps.',
+  feiertagMehr: 'En savoir plus sur les jours fériés',
+  feiertagVorlaeufig: 'provisoire',
+  feiertageAbschnitt: 'Les jours fériés',
+  feiertageTermine: 'Les prochains jours fériés',
+  feiertageAlle: 'Tous les jours fériés',
+  feiertagWer: 'Qui fête',
+  feiertagWo: 'Où et comment',
+  feiertagTraeger: 'Organisé par',
+  feiertagQuellen: 'Sources',
+  feiertagGruppen: { national: 'National', hinduistisch: 'Hindou', christlich: 'Chrétien', muslimisch: 'Musulman', chinesisch: 'Chinois' },
+  hintergrund: 'Contexte',
+  dossierAbschnitte: { kurz: 'En bref', warum: 'Pourquoi c\'est important', chronik: 'Chronologie', entwicklung: 'Évolution et causes', akteure: 'Qui veut quoi', zahlen: 'Chiffres clés', offen: 'Questions ouvertes', aktuell: 'Actualités', quellen: 'Sources' },
+  dossierStand: (datum) => `Mis à jour : ${datum}`,
+  dossierVideo: 'En vidéo',
+  hintergrundVideo: 'Vidéo et contexte',
+  dossierVideoStart: 'Lire la vidéo',
+  dossierVideoHinweis: 'En lançant la lecture, la vidéo est chargée depuis YouTube. Des données sont alors transmises à YouTube.',
+  dossierVideoDatenschutz: 'Confidentialité',
+  dossierVideoAndereSprache: 'Vidéo en allemand',
+  alleDossiers: '← Tous les dossiers',
+  quelleLink: 'Source',
+  keineDossiers: 'Pas encore de dossiers.',
   wetter: {
     titel: 'Météo à Port-Louis',
     gefuehlt: (g) => `ressenti ${g}°`,
@@ -208,6 +313,7 @@ const en: OberflaechenTexte = {
   neu: 'New',
   aktualisiert: 'Updated',
   aelterStand: 'Earlier update',
+  bisherigeMeldungen: (n) => (n === 1 ? 'Previous update' : `Earlier updates (${n})`),
   quellen: 'Sources:',
   nurDeutsch: 'German only',
   stapelLabel: (titel) => `Reports on ${titel}, older on the left, newest on the right`,
@@ -220,7 +326,9 @@ const en: OberflaechenTexte = {
   vortage: 'Older stories · tap to expand',
   videos: 'Videos',
   videosHinweis: 'Opens in a new tab',
-  kanalAbo: 'Subscribe to our news channel on YouTube',
+  inseln: { mauritius: 'Mauritius', rodrigues: 'Rodrigues', reunion: 'Réunion' },
+  sendungAbo: 'Subscribe to our daily news bulletin on YouTube',
+  sendungAboHinweis: 'The main stories every morning, in English',
   datumUnbekannt: 'date unknown',
   archiv: 'Archive',
   archivHinweis: (n) => `${n} older stories · no news for 3 days`,
@@ -235,10 +343,42 @@ const en: OberflaechenTexte = {
   datenschutz: 'Privacy',
   nutzungsbedingungen: 'Terms of use',
   youtube: 'Gazet Morisyen on YouTube',
+  analyseEinstellungen: 'Cookie settings',
   teilen: 'Share',
   linkKopiert: 'Link copied',
   linkFehler: 'Could not copy',
   zurAusgabe: '← To the current edition',
+  dossiers: 'Explainers',
+  dossiersUntertitel: 'Background on the issues that keep coming back in Mauritius',
+  ticker: 'Live updates',
+  tickerOrtszeit: 'Mauritius time',
+  tickerAeltere: (n) => (n === 1 ? '1 earlier update' : `${n} earlier updates`),
+  feiertagHeute: 'Public holiday in Mauritius today',
+  feiertagGeschlossen: 'Government offices, schools and banks are closed; many shops stay shut or open for shorter hours.',
+  feiertagMorgen: 'Public holiday in Mauritius tomorrow',
+  feiertagGeschlossenMorgen: 'Government offices, schools and banks will be closed tomorrow; many shops will stay shut or open for shorter hours.',
+  feiertagMehr: 'More about public holidays',
+  feiertagVorlaeufig: 'provisional',
+  feiertageAbschnitt: 'The public holidays',
+  feiertageTermine: 'Upcoming public holidays',
+  feiertageAlle: 'All public holidays at a glance',
+  feiertagWer: 'Who celebrates',
+  feiertagWo: 'Where and how',
+  feiertagTraeger: 'Organised by',
+  feiertagQuellen: 'Sources',
+  feiertagGruppen: { national: 'National', hinduistisch: 'Hindu', christlich: 'Christian', muslimisch: 'Muslim', chinesisch: 'Chinese' },
+  hintergrund: 'Background',
+  dossierAbschnitte: { kurz: 'In short', warum: 'Why it matters', chronik: 'Timeline', entwicklung: 'Trends and causes', akteure: 'Who wants what', zahlen: 'Facts and figures', offen: 'Open questions', aktuell: 'Latest news', quellen: 'Sources' },
+  dossierStand: (datum) => `Updated: ${datum}`,
+  dossierVideo: 'Explained in a video',
+  hintergrundVideo: 'Video & background',
+  dossierVideoStart: 'Play video',
+  dossierVideoHinweis: 'When you press play, the video is loaded from YouTube and data is sent to YouTube.',
+  dossierVideoDatenschutz: 'Privacy',
+  dossierVideoAndereSprache: 'Video in German',
+  alleDossiers: '← All explainers',
+  quelleLink: 'Source',
+  keineDossiers: 'No explainers yet.',
   wetter: {
     titel: 'Weather in Port Louis',
     gefuehlt: (g) => `feels like ${g}°`,

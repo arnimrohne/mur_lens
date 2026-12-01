@@ -1,3 +1,4 @@
+import { ZustimmungLink } from './analyse';
 import { YOUTUBE_KANAL } from '@/lib/zeitung/seite';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 
@@ -7,7 +8,7 @@ interface FussLinksProps {
 }
 
 /** YouTube-Symbol (rotes Abspielfeld) nach den Markenrichtlinien, nur als Link zum eigenen Kanal. */
-function YouTubeSymbol() {
+export function YouTubeSymbol() {
   return (
     <svg className="gz-yt-symbol" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true">
       <rect width="28" height="20" rx="5" fill="#FF0000" />
@@ -23,6 +24,7 @@ export function FussLinks({ texte, newsletter = false }: FussLinksProps) {
       <a href="/zeitung/impressum">{texte.impressum}</a>
       <a href="/zeitung/datenschutz">{texte.datenschutz}</a>
       <a href="/zeitung/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
+      <ZustimmungLink text={texte.analyseEinstellungen} />
       {newsletter && <a href="/zeitung/newsletter">Newsletter</a>}
       {YOUTUBE_KANAL && (
         <a className="gz-yt-link" href={YOUTUBE_KANAL} rel="noopener">

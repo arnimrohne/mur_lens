@@ -6,18 +6,23 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { RubrikAbschnitt } from './rubrik-abschnitt';
 import { AnmeldeFormular } from '@/components/newsletter/anmelde-formular';
 import { ShopBanner } from './shop-banner';
+import { TickerBand } from './ticker-band';
 import { TopKacheln } from './top-kacheln';
 import { WetterLeiste } from './wetter-leiste';
 import { VideoAbschnitt } from './video-abschnitt';
+import { DossierKontext } from './dossier-kontext';
+import { FeiertagHinweis } from './feiertag-hinweis';
 import { FussLinks } from './fuss-links';
 import { LOGO_PFAD, ZeitungKopf } from './zeitung-kopf';
 import { ZugeklapptesThema } from './zugeklapptes-thema';
+import { useAktiverAbschnitt } from '@/hooks/use-aktiver-abschnitt';
 import { useJetzt } from '@/hooks/use-jetzt';
 import { useZeitungSprache } from '@/hooks/use-zeitung-sprache';
 import { baueAusgabe } from '@/lib/zeitung/ausgabe';
+import { DOSSIERS_PFAD } from '@/lib/zeitung/dossiers';
 import { SEITEN_NAME } from '@/lib/zeitung/seite';
 import { TEXTE } from '@/lib/zeitung/texte';
-import type { ZeitungDaten } from '@/lib/zeitung/types';
+import type { Dossier, ZeitungDaten } from '@/lib/zeitung/types';
 import type { Wetter } from '@/lib/zeitung/wetter';
 
 interface ZeitungAnsichtProps {
@@ -26,9 +31,10 @@ interface ZeitungAnsichtProps {
   wetter?: Wetter;
   /** Newsletter-Anmeldung freigeschaltet (Brevo und Impressum eingerichtet). */
   newsletterBereit?: boolean;
+  dossiers?: Dossier[];
 }
 
-export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false }: ZeitungAnsichtProps) {
+export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossiers = [] }: ZeitungAnsichtProps) {
   const [sprache, waehleSprache] = useZeitungSprache();
   const { jetzt, zeitzone } = useJetzt(Date.parse(daten.stand) || 0);
   const ausgabe = useMemo(() => baueAusgabe(daten, jetzt, zeitzone), [daten, jetzt, zeitzone]);
@@ -46,8 +52,36 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false }: Zeit
     return () => beobachter.disconnect();
   }, []);
 
+  // Rubrik-Knopf markieren, sobald der Leser die Rubrik per Scrollen erreicht.
+  const abschnitte = useMemo(
+    () => [
+      ...ausgabe.rubriken.map((block) => block.rubrik as string),
+      ...(daten.videos.length > 0 ? ['videos'] : []),
+      ...(ausgabe.archiv.length > 0 ? ['archiv'] : []),
+    ],
+    [ausgabe.rubriken, ausgabe.archiv.length, daten.videos.length],
+  );
+  const aktiv = useAktiverAbschnitt(abschnitte);
+  const navListeRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    // Auf schmalen Bildschirmen die Leiste so verschieben, dass der markierte Knopf sichtbar ist.
+    const liste = navListeRef.current;
+    const knopf = aktiv ? liste?.querySelector<HTMLElement>(`a[href="#${aktiv}"]`) : null;
+    if (!liste || !knopf) return;
+    const links = knopf.offsetLeft - liste.offsetLeft;
+    const rechts = links + knopf.offsetWidth;
+    if (links < liste.scrollLeft + 8 || rechts > liste.scrollLeft + liste.clientWidth - 8) {
+      liste.scrollTo({ left: Math.max(0, links - 24), behavior: 'smooth' });
+    }
+  }, [aktiv]);
+  const navLink = (id: string, text: string) => (
+    <a key={id} href={`#${id}`} className={aktiv === id ? 'gz-nav-aktiv' : undefined} aria-current={aktiv === id ? 'location' : undefined}>
+      {text}
+    </a>
+  );
+
   return (
-    <>
+    <DossierKontext.Provider value={dossiers}>
       <div className="gz-flagge" aria-hidden="true">
         <span /><span /><span /><span />
       </div>
@@ -56,19 +90,20 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false }: Zeit
       </div>
 
       <nav className={kopfWeg ? 'gz-nav gz-nav-mit-logo' : 'gz-nav'} aria-label={texte.rubrikenLabel}>
-        <div className="gz-rahmen gz-nav-liste">
+        <div className="gz-rahmen gz-nav-liste" ref={navListeRef}>
           <a className="gz-nav-logo" href="#" aria-label={SEITEN_NAME} tabIndex={kopfWeg ? 0 : -1} aria-hidden={!kopfWeg}>
             <Image className="gz-logo" src={LOGO_PFAD} alt="" width={64} height={64} />
           </a>
-          {ausgabe.rubriken.map((block) => (
-            <a key={block.rubrik} href={`#${block.rubrik}`}>{texte.rubriken[block.rubrik].kurz}</a>
-          ))}
-          {daten.videos.length > 0 && <a href="#videos">{texte.videos}</a>}
-          {ausgabe.archiv.length > 0 && <a href="#archiv">{texte.archiv}</a>}
+          {ausgabe.rubriken.map((block) => navLink(block.rubrik, texte.rubriken[block.rubrik].kurz))}
+          {daten.videos.length > 0 && navLink('videos', texte.videos)}
+          {ausgabe.archiv.length > 0 && navLink('archiv', texte.archiv)}
+          {dossiers.length > 0 && <a className="gz-nav-dossiers" href={DOSSIERS_PFAD}>{texte.dossiers}</a>}
         </div>
       </nav>
 
       <main className="gz-rahmen">
+        <FeiertagHinweis dossiers={dossiers} jetzt={jetzt} sprache={sprache} texte={texte} />
+        {daten.ticker && <TickerBand ticker={daten.ticker} sprache={sprache} texte={texte} />}
         {topThemen.length === 0 && ausgabe.archiv.length === 0 && <p className="gz-notiz">{texte.leer}</p>}
         {topThemen.length > 0 && <TopKacheln themen={topThemen} sprache={sprache} texte={texte} />}
         {wetter && <WetterLeiste wetter={wetter} sprache={sprache} texte={texte} jetzt={jetzt} />}
@@ -107,6 +142,6 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false }: Zeit
         ))}
         <FussLinks texte={texte} newsletter={newsletterBereit} />
       </footer>
-    </>
+    </DossierKontext.Provider>
   );
 }

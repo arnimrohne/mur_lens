@@ -1,0 +1,2482 @@
+{
+ "schema": 1,
+ "stand": "2026-11-27T23:30:00+04:00",
+ "dossiers": [
+  {
+   "id": "wasserversorgung",
+   "rubrik": "umwelt",
+   "stand": "2026-11-27T23:30:00+04:00",
+   "titel": {
+    "de": "Wasserversorgung auf Mauritius",
+    "fr": "L'approvisionnement en eau à Maurice",
+    "en": "Water supply in Mauritius"
+   },
+   "kurz": {
+    "de": "Mauritius speichert sein Wasser vor allem in sieben großen Reservoirs mit zusammen rund 92,2 Millionen Kubikmetern. In trockenen Monaten sinken die Füllstände stark, dann wird das Wasser in vielen Regionen nur noch stundenweise geliefert. Zugleich bringt ein großer Teil des aufbereiteten Wassers keine Einnahmen, weil es durch Lecks, illegale Anschlüsse oder Abrechnungsfehler verloren geht.",
+    "fr": "Maurice stocke son eau principalement dans sept grands réservoirs d'une capacité totale d'environ 92,2 millions de mètres cubes. Pendant les mois secs, leur niveau baisse fortement et l'eau n'est alors distribuée que quelques heures par jour dans de nombreuses régions. Par ailleurs, une grande partie de l'eau traitée ne rapporte rien, perdue à cause de fuites, de branchements illégaux ou d'erreurs de facturation.",
+    "en": "Mauritius stores most of its water in seven large reservoirs holding about 92.2 million cubic metres in total. In dry months, levels fall sharply and many areas then receive water only for a few hours a day. At the same time, much of the treated water earns no revenue because it is lost through leaks, illegal connections or billing errors."
+   },
+   "bild": {
+    "src": "/bilder/wasserversorgung.jpg",
+    "breite": 1920,
+    "hoehe": 625,
+    "alt": {
+     "de": "Der Stausee Mare aux Vacoas mit breitem, trockenem Uferstreifen, im Vordergrund Kiefern und ein Zaun",
+     "fr": "Le réservoir de Mare-aux-Vacoas avec une large bande de rive asséchée, au premier plan des pins et une clôture",
+     "en": "Mare aux Vacoas reservoir with a wide strip of dry shoreline, pine trees and a fence in the foreground"
+    },
+    "urheber": "Diego Delso",
+    "seite": "https://commons.wikimedia.org/wiki/File:Mare_aux_Vacoas,_Mauricio,_2025-09-25,_DD_77-82_PAN.jpg",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "warum": {
+    "de": "Wasser ist für Haushalte, Landwirtschaft, Industrie und Tourismus unverzichtbar. Wenn die Reservoirs sinken, schränkt die Central Water Authority (CWA) die Versorgung ein: Im November 2026 floss in Vacoas, Phoenix, Curepipe und Floréal nur jeden zweiten Tag Wasser, und zwar von 3 bis 8 Uhr.\n\nDie Verluste im Netz belasten außerdem die Finanzen der CWA und damit den Staatshaushalt. Laut Medienberichten verliert sie dadurch monatlich rund 540 Millionen Rupien.",
+    "fr": "L'eau est indispensable aux ménages, à l'agriculture, à l'industrie et au tourisme. Quand les réservoirs baissent, la Central Water Authority (CWA) restreint la distribution : en novembre 2026, l'eau ne coulait à Vacoas, Phoenix, Curepipe et Floréal qu'un jour sur deux, de 3 h à 8 h.\n\nLes pertes sur le réseau pèsent aussi sur les finances de la CWA, et donc sur le budget de l'État. Selon la presse, elles lui coûtent environ 540 millions de roupies par mois.",
+    "en": "Water is essential for households, farming, industry and tourism. When the reservoirs run low, the Central Water Authority (CWA) restricts supply: in November 2026, Vacoas, Phoenix, Curepipe and Floréal received water only every other day, from 3 am to 8 am.\n\nNetwork losses also weigh on the CWA's finances and thus on the state budget. According to media reports, they cost it around 540 million rupees a month."
+   },
+   "entwicklung": {
+    "de": "Die Füllstände hängen stark vom Regen ab. In der Trockenzeit 2026 fielen sie deutlich unter das Niveau des Vorjahres: Mare-aux-Vacoas, das größte Reservoir, lag Mitte November bei rund 33 Prozent, ein Jahr zuvor bei 74 Prozent.\n\nHinzu kommen strukturelle Probleme. Ein großer Teil des Leitungsnetzes ist alt und undicht. Der Rechnungshof stellt fest, dass der Anteil des Wassers ohne Einnahmen über zehn Jahre gestiegen ist und heute bei etwa 60 Prozent liegt. Die Tarife wurden seit 2012 nicht mehr angepasst. Neue Speicher kommen nur langsam voran: Der Damm von Rivière-des-Anguilles wurde 2009 angekündigt und ist bis heute nicht gebaut.",
+    "fr": "Le niveau des réservoirs dépend fortement de la pluie. Pendant la saison sèche 2026, il est tombé nettement sous celui de l'année précédente : Mare-aux-Vacoas, le plus grand réservoir, était à environ 33 % à la mi-novembre, contre 74 % un an plus tôt.\n\nS'y ajoutent des problèmes structurels. Une grande partie du réseau est vétuste et fuit. Le Bureau de l'audit constate que la part de l'eau non facturée a augmenté en dix ans et atteint aujourd'hui environ 60 %. Les tarifs n'ont pas été révisés depuis 2012. Les nouvelles capacités de stockage avancent lentement : le barrage de Rivière-des-Anguilles, annoncé en 2009, n'est toujours pas construit.",
+    "en": "Reservoir levels depend heavily on rainfall. During the 2026 dry season they fell well below the previous year's levels: Mare-aux-Vacoas, the largest reservoir, stood at around 33 per cent in mid-November, against 74 per cent a year earlier.\n\nThere are structural problems too. Much of the pipe network is old and leaking. The National Audit Office finds that the share of water earning no revenue has risen over ten years and now stands at about 60 per cent. Tariffs have not been revised since 2012. New storage is slow to arrive: the Rivière-des-Anguilles dam was announced in 2009 and has still not been built."
+   },
+   "chronik": [
+    {
+     "datum": "2009",
+     "text": {
+      "de": "Der Damm von Rivière-des-Anguilles im Süden wird erstmals angekündigt. Geschätzte Kosten: 2,6 Milliarden Rupien.",
+      "fr": "Le barrage de Rivière-des-Anguilles, dans le Sud, est annoncé pour la première fois. Coût estimé : 2,6 milliards de roupies.",
+      "en": "The Rivière-des-Anguilles dam in the south is first announced, at an estimated cost of 2.6 billion rupees."
+     },
+     "quelle": "https://nao.govmu.org/nao/wp-content/uploads/2026/02/water_report.pdf"
+    },
+    {
+     "datum": "2012",
+     "text": {
+      "de": "Letzte Anpassung der Wassertarife durch die CWA.",
+      "fr": "Dernière révision des tarifs de l'eau par la CWA.",
+      "en": "Last revision of water tariffs by the CWA."
+     },
+     "quelle": "https://cwa.govmu.org/cwa/wp-content/uploads/2026/09/CWA_Annual-Report-2024-2025.pdf"
+    },
+    {
+     "datum": "2024",
+     "text": {
+      "de": "Die geschätzten Kosten des Damms von Rivière-des-Anguilles liegen bei rund 9,4 Milliarden Rupien, mehr als das Dreifache der ersten Schätzung.",
+      "fr": "Le coût estimé du barrage de Rivière-des-Anguilles atteint environ 9,4 milliards de roupies, plus du triple de l'estimation initiale.",
+      "en": "The estimated cost of the Rivière-des-Anguilles dam reaches about 9.4 billion rupees, more than three times the first estimate."
+     },
+     "quelle": "https://nao.govmu.org/nao/wp-content/uploads/2026/02/water_report.pdf"
+    },
+    {
+     "datum": "Dez. 2025",
+     "datumI18n": {
+      "fr": "déc. 2025",
+      "en": "Dec 2025"
+     },
+     "text": {
+      "de": "Ein Bericht des Rechnungshofs kritisiert die hohen Wasserverluste und das wiederholte Aufschieben von Lösungen.",
+      "fr": "Un rapport du Bureau de l'audit critique les fortes pertes d'eau et le report répété des solutions.",
+      "en": "A National Audit Office report criticises the high water losses and the repeated postponement of solutions."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611160631.html"
+    },
+    {
+     "datum": "März 2026",
+     "datumI18n": {
+      "fr": "mars 2026",
+      "en": "Mar 2026"
+     },
+     "text": {
+      "de": "Der Energieminister kündigt den Baubeginn des Damms von Rivière-des-Anguilles für November 2026 an, Fertigstellung für November 2029.",
+      "fr": "Le ministre de l'Énergie annonce le début des travaux du barrage de Rivière-des-Anguilles pour novembre 2026 et leur fin pour novembre 2029.",
+      "en": "The energy minister announces that construction of the Rivière-des-Anguilles dam will start in November 2026 and finish in November 2029."
+     },
+     "quelle": "https://maurice-info.mu/2026/03/04/le-barrage-de-riviere-des-anguilles-est-un-projet-phare-pour-le-sud.html"
+    },
+    {
+     "datum": "Nov. 2026",
+     "datumI18n": {
+      "fr": "nov. 2026",
+      "en": "Nov 2026"
+     },
+     "text": {
+      "de": "Mare-aux-Vacoas fällt auf rund 33 Prozent. In mehreren Orten wird das Wasser rationiert.",
+      "fr": "Mare-aux-Vacoas tombe à environ 33 %. L'eau est rationnée dans plusieurs localités.",
+      "en": "Mare-aux-Vacoas drops to around 33 per cent. Water is rationed in several towns."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611180579.html"
+    },
+    {
+     "datum": "26.11.2026",
+     "datumI18n": {
+      "fr": "26/11/2026",
+      "en": "26 Nov 2026"
+     },
+     "text": {
+      "de": "Die sieben wichtigsten Reservoirs sind zu 44 Prozent gefüllt, ein Jahr zuvor waren es 69,7 Prozent.",
+      "fr": "Les sept principaux réservoirs sont remplis à 44 %, contre 69,7 % un an plus tôt.",
+      "en": "The seven main reservoirs are 44 per cent full, compared with 69.7 per cent a year earlier."
+     },
+     "quelle": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-44-au-26-novembre-2026/"
+    }
+   ],
+   "akteure": [
+    {
+     "name": {
+      "de": "Central Water Authority (CWA)",
+      "fr": "Central Water Authority (CWA)",
+      "en": "Central Water Authority (CWA)"
+     },
+     "position": {
+      "de": "Betreibt Aufbereitung und Verteilung. Verweist darauf, dass die Tarife seit 2012 unverändert sind und neue Anschlüsse ein Vielfaches dessen kosten, was dafür berechnet wird.",
+      "fr": "Assure le traitement et la distribution. Souligne que les tarifs sont inchangés depuis 2012 et que les nouveaux raccordements coûtent bien plus que ce qui est facturé.",
+      "en": "Runs treatment and distribution. Points out that tariffs have not changed since 2012 and that new connections cost several times what is charged for them."
+     },
+     "quelle": "https://cwa.govmu.org/cwa/wp-content/uploads/2026/09/CWA_Annual-Report-2024-2025.pdf"
+    },
+    {
+     "name": {
+      "de": "Ministerium für Energie und öffentliche Versorgung",
+      "fr": "Ministère de l'Énergie et des Services publics",
+      "en": "Ministry of Energy and Public Utilities"
+     },
+     "position": {
+      "de": "Setzt vor allem auf neue Speicher, insbesondere den Damm von Rivière-des-Anguilles für die Versorgung des Südens.",
+      "fr": "Mise surtout sur de nouvelles capacités de stockage, en particulier le barrage de Rivière-des-Anguilles pour approvisionner le Sud.",
+      "en": "Relies mainly on new storage, especially the Rivière-des-Anguilles dam to supply the south."
+     },
+     "quelle": "https://maurice-info.mu/2026/03/04/le-barrage-de-riviere-des-anguilles-est-un-projet-phare-pour-le-sud.html"
+    },
+    {
+     "name": {
+      "de": "Rechnungshof (National Audit Office)",
+      "fr": "Bureau de l'audit (National Audit Office)",
+      "en": "National Audit Office"
+     },
+     "position": {
+      "de": "Kritisiert die hohen Verluste und dass Ministerium und CWA Lösungen durch immer neue Studien aufschieben.",
+      "fr": "Critique les fortes pertes et le fait que le ministère et la CWA repoussent les solutions en commandant toujours de nouvelles études.",
+      "en": "Criticises the high losses and that the ministry and the CWA keep postponing solutions by commissioning more studies."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611160631.html"
+    },
+    {
+     "name": {
+      "de": "Fachleute (Artikelserie von L'Express)",
+      "fr": "Spécialistes (série d'articles de L'Express)",
+      "en": "Experts (L'Express article series)"
+     },
+     "position": {
+      "de": "Halten die Tarife für zu niedrig, verlangen aber zuerst einen besseren Service und weniger Verluste.",
+      "fr": "Jugent les tarifs trop bas, mais réclament d'abord un meilleur service et moins de pertes.",
+      "en": "Consider tariffs too low but want better service and fewer losses first."
+     },
+     "quelle": "https://lexpress.mu/s/eau-60-de-pertes-des-tarifs-trop-bas-le-verdict-des-specialistes-565115"
+    },
+    {
+     "name": {
+      "de": "Haushalte",
+      "fr": "Ménages",
+      "en": "Households"
+     },
+     "position": {
+      "de": "Tragen die Folgen der Rationierung. Haushalte, die monatlich höchstens 6 Kubikmeter verbrauchen, erhalten ihr Wasser kostenlos.",
+      "fr": "Subissent le rationnement. Les ménages consommant au plus 6 mètres cubes par mois reçoivent l'eau gratuitement.",
+      "en": "Bear the brunt of rationing. Households using at most 6 cubic metres a month receive their water free of charge."
+     },
+     "quelle": "https://www.mauritiustimes.com/mt/water-bills-should-match-electricity-and-telecom-costs-to-reflect-the-vital-importance-of-the-resource/"
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "92,2 Mio. m³",
+      "fr": "92,2 millions de m³",
+      "en": "92.2 million m³"
+     },
+     "text": {
+      "de": "Speichervermögen der sieben wichtigsten Reservoirs",
+      "fr": "Capacité des sept principaux réservoirs",
+      "en": "Capacity of the seven main reservoirs"
+     },
+     "quelle": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx"
+    },
+    {
+     "wert": {
+      "de": "25,89 Mio. m³",
+      "fr": "25,89 millions de m³",
+      "en": "25.89 million m³"
+     },
+     "text": {
+      "de": "Mare-aux-Vacoas, das größte Reservoir",
+      "fr": "Mare-aux-Vacoas, le plus grand réservoir",
+      "en": "Mare-aux-Vacoas, the largest reservoir"
+     },
+     "quelle": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx"
+    },
+    {
+     "wert": {
+      "de": "≈ 60 %",
+      "fr": "≈ 60 %",
+      "en": "≈ 60%"
+     },
+     "text": {
+      "de": "Anteil des aufbereiteten Wassers ohne Einnahmen",
+      "fr": "Part de l'eau traitée non facturée",
+      "en": "Share of treated water earning no revenue"
+     },
+     "quelle": "https://lexpress.mu/s/eau-60-de-pertes-des-tarifs-trop-bas-le-verdict-des-specialistes-565115"
+    },
+    {
+     "wert": {
+      "de": "Rs 540 Mio.",
+      "fr": "Rs 540 millions",
+      "en": "Rs 540 million"
+     },
+     "text": {
+      "de": "monatliche Verluste der CWA laut Medienbericht",
+      "fr": "pertes mensuelles de la CWA selon la presse",
+      "en": "monthly CWA losses according to media reports"
+     },
+     "quelle": "https://newsmoris.com/cwa-loses-60-of-supply-amid-mounting-financial-deficits/"
+    },
+    {
+     "wert": {
+      "de": "2012",
+      "fr": "2012",
+      "en": "2012"
+     },
+     "text": {
+      "de": "Jahr der letzten Tarifanpassung",
+      "fr": "année de la dernière révision tarifaire",
+      "en": "year of the last tariff revision"
+     },
+     "quelle": "https://cwa.govmu.org/cwa/wp-content/uploads/2026/09/CWA_Annual-Report-2024-2025.pdf"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": "%",
+     "titel": {
+      "de": "Füllstand der Reservoirs",
+      "fr": "Taux de remplissage des réservoirs",
+      "en": "Reservoir levels"
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "44 %",
+       "fr": "44 %",
+       "en": "44%"
+      },
+      "text": {
+       "de": "am 26. November 2026",
+       "fr": "au 26 novembre 2026",
+       "en": "on 26 November 2026"
+      }
+     },
+     "werte": [
+      {
+       "wert": 44,
+       "hervor": true,
+       "label": {
+        "de": "26.11.2026",
+        "fr": "26/11/2026",
+        "en": "26 Nov 2026"
+       }
+      },
+      {
+       "wert": 55.2,
+       "label": {
+        "de": "Saisonaler Schnitt",
+        "fr": "Moyenne saisonnière",
+        "en": "Seasonal average"
+       }
+      },
+      {
+       "wert": 69.7,
+       "label": {
+        "de": "Vor einem Jahr",
+        "fr": "Il y a un an",
+        "en": "A year ago"
+       }
+      }
+     ],
+     "quelle": "Water Resources Commission"
+    },
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Mio. m³",
+      "fr": "millions de m³",
+      "en": "million m³"
+     },
+     "titel": {
+      "de": "Produziert und verkauft (2024)",
+      "fr": "Produite et vendue (2024)",
+      "en": "Produced and sold (2024)"
+     },
+     "werte": [
+      {
+       "wert": 332,
+       "label": {
+        "de": "Von der CWA produziert",
+        "fr": "Produite par la CWA",
+        "en": "Produced by the CWA"
+       }
+      },
+      {
+       "wert": 115,
+       "hervor": true,
+       "label": {
+        "de": "Davon verkauft",
+        "fr": "Dont vendue",
+        "en": "Of which sold"
+       }
+      }
+     ],
+     "quelle": "Statistics Mauritius"
+    },
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Mrd. Rs",
+      "fr": "milliards de Rs",
+      "en": "billion Rs"
+     },
+     "titel": {
+      "de": "Damm Rivière-des-Anguilles: geschätzte Kosten",
+      "fr": "Barrage de Rivière-des-Anguilles : coût estimé",
+      "en": "Rivière-des-Anguilles dam: estimated cost"
+     },
+     "werte": [
+      {
+       "wert": 2.6,
+       "label": {
+        "de": "Schätzung 2009",
+        "fr": "Estimation 2009",
+        "en": "2009 estimate"
+       }
+      },
+      {
+       "wert": 9.4,
+       "hervor": true,
+       "label": {
+        "de": "Schätzung 2024",
+        "fr": "Estimation 2024",
+        "en": "2024 estimate"
+       }
+      }
+     ],
+     "quelle": "National Audit Office"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Beginnt der Bau des Damms von Rivière-des-Anguilles wirklich im November 2026? Ein unterzeichneter Bauvertrag ist bisher nicht bekannt.",
+     "fr": "Les travaux du barrage de Rivière-des-Anguilles commenceront-ils vraiment en novembre 2026 ? Aucun contrat signé n'a été rendu public à ce jour.",
+     "en": "Will construction of the Rivière-des-Anguilles dam really start in November 2026? No signed construction contract has been made public so far."
+    },
+    {
+     "de": "Werden die Tarife angepasst, und wie werden Haushalte mit geringem Einkommen dabei geschützt?",
+     "fr": "Les tarifs seront-ils révisés, et comment les ménages modestes seront-ils protégés ?",
+     "en": "Will tariffs be revised, and how will low-income households be protected?"
+    },
+    {
+     "de": "Wie schnell lassen sich die Verluste im Leitungsnetz senken?",
+     "fr": "À quelle vitesse les pertes du réseau peuvent-elles être réduites ?",
+     "en": "How quickly can network losses be reduced?"
+    },
+    {
+     "de": "Wie viel Regen bringt die Regenzeit, und reicht er, um die Reservoirs wieder zu füllen?",
+     "fr": "Quelle quantité de pluie apportera la saison des pluies, et suffira-t-elle à remplir les réservoirs ?",
+     "en": "How much rain will the rainy season bring, and will it be enough to refill the reservoirs?"
+    }
+   ],
+   "themen": [
+    "wasserkrise"
+   ],
+   "stichworte": [
+    "Wasser",
+    "Reservoir",
+    "CWA",
+    "Mare-aux-Vacoas",
+    "Rationierung",
+    "Dürre",
+    "eau",
+    "réservoir",
+    "sécheresse"
+   ],
+   "quellen": [
+    {
+     "name": "Ministry of Energy and Public Utilities – Water Resources Unit",
+     "url": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx"
+    },
+    {
+     "name": "National Audit Office – Water Report (Dez. 2025)",
+     "url": "https://nao.govmu.org/nao/wp-content/uploads/2026/02/water_report.pdf"
+    },
+    {
+     "name": "CWA – Annual Report 2024–2025",
+     "url": "https://cwa.govmu.org/cwa/wp-content/uploads/2026/09/CWA_Annual-Report-2024-2025.pdf"
+    },
+    {
+     "name": "ION News",
+     "url": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-44-au-26-novembre-2026/"
+    },
+    {
+     "name": "L'Express",
+     "url": "https://lexpress.mu/s/eau-60-de-pertes-des-tarifs-trop-bas-le-verdict-des-specialistes-565115"
+    },
+    {
+     "name": "allAfrica / L'Express",
+     "url": "https://fr.allafrica.com/stories/202611180579.html"
+    },
+    {
+     "name": "allAfrica",
+     "url": "https://fr.allafrica.com/stories/202611160631.html"
+    },
+    {
+     "name": "Maurice Info",
+     "url": "https://maurice-info.mu/2026/03/04/le-barrage-de-riviere-des-anguilles-est-un-projet-phare-pour-le-sud.html"
+    },
+    {
+     "name": "Mauritius Times",
+     "url": "https://www.mauritiustimes.com/mt/water-bills-should-match-electricity-and-telecom-costs-to-reflect-the-vital-importance-of-the-resource/"
+    },
+    {
+     "name": "newsmoris",
+     "url": "https://newsmoris.com/cwa-loses-60-of-supply-amid-mounting-financial-deficits/"
+    }
+   ],
+   "video": {
+    "youtube": {
+     "de": "4UtA-XNTAlg",
+     "en": "-Qen4qRrVa8",
+     "fr": "5VevmSjwUPg"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-wasser-de.jpg",
+     "en": "/bilder/lernvideo-wasser-en.jpg",
+     "fr": "/bilder/lernvideo-wasser-fr.jpg"
+    }
+   }
+  },
+  {
+   "id": "chagos",
+   "rubrik": "politik",
+   "stand": "2026-11-28T01:35:00+04:00",
+   "titel": {
+    "de": "Das Chagos-Archipel",
+    "fr": "L'archipel des Chagos",
+    "en": "The Chagos Archipelago"
+   },
+   "kurz": {
+    "de": "Mauritius und Großbritannien haben im Mai 2025 einen Vertrag unterzeichnet, der die Souveränität über das Chagos-Archipel an Mauritius übertragen soll; die Militärbasis Diego Garcia bleibt für mindestens 99 Jahre an Großbritannien verpachtet. Der Vertrag ist bis heute nicht ratifiziert, weil die USA ihn nicht mittragen. Mauritius verlangt von London bis Dezember 2026 einen Fahrplan und droht sonst mit rechtlichen Schritten.",
+    "fr": "Maurice et le Royaume-Uni ont signé en mai 2025 un traité qui doit transférer la souveraineté sur l'archipel des Chagos à Maurice ; la base militaire de Diego Garcia reste louée au Royaume-Uni pour au moins 99 ans. Le traité n'est toujours pas ratifié, car les États-Unis ne le soutiennent pas. Maurice exige de Londres une feuille de route d'ici décembre 2026 et menace sinon d'engager des poursuites.",
+    "en": "Mauritius and the United Kingdom signed a treaty in May 2025 that is meant to transfer sovereignty over the Chagos Archipelago to Mauritius, while the Diego Garcia military base stays leased to the UK for at least 99 years. The treaty has still not been ratified because the US does not back it. Mauritius is demanding a roadmap from London by December 2026 and otherwise threatens legal action."
+   },
+   "karte": {
+    "titel": {
+     "de": "Lage der Chagos-Inseln",
+     "fr": "Situation des Chagos",
+     "en": "Where the Chagos Islands are"
+    },
+    "ausschnitt": [
+     42,
+     -25,
+     80,
+     7
+    ],
+    "orte": [
+     {
+      "name": {
+       "de": "Mauritius",
+       "fr": "Maurice",
+       "en": "Mauritius"
+      },
+      "lat": -20.2,
+      "lon": 57.55,
+      "seite": "oben"
+     },
+     {
+      "name": {
+       "de": "Diego Garcia",
+       "fr": "Diego Garcia",
+       "en": "Diego Garcia"
+      },
+      "lat": -7.31,
+      "lon": 72.41,
+      "hervor": true,
+      "seite": "rechts"
+     },
+     {
+      "name": {
+       "de": "Chagos-Archipel",
+       "fr": "Archipel des Chagos",
+       "en": "Chagos Archipelago"
+      },
+      "lat": -5.6,
+      "lon": 72.0,
+      "seite": "oben"
+     },
+     {
+      "name": {
+       "de": "Malediven",
+       "fr": "Maldives",
+       "en": "Maldives"
+      },
+      "lat": 4.18,
+      "lon": 73.51,
+      "seite": "links"
+     },
+     {
+      "name": {
+       "de": "Seychellen",
+       "fr": "Seychelles",
+       "en": "Seychelles"
+      },
+      "lat": -4.68,
+      "lon": 55.48,
+      "seite": "rechts"
+     },
+     {
+      "name": {
+       "de": "Rodrigues",
+       "fr": "Rodrigues",
+       "en": "Rodrigues"
+      },
+      "lat": -19.72,
+      "lon": 63.42,
+      "seite": "rechts"
+     },
+     {
+      "name": {
+       "de": "La Réunion",
+       "fr": "La Réunion",
+       "en": "Réunion"
+      },
+      "lat": -21.11,
+      "lon": 55.53,
+      "seite": "unten"
+     },
+     {
+      "name": {
+       "de": "Madagaskar",
+       "fr": "Madagascar",
+       "en": "Madagascar"
+      },
+      "lat": -18.9,
+      "lon": 47.5,
+      "seite": "oben"
+     }
+    ],
+    "linien": [
+     {
+      "von": 0,
+      "nach": 1
+     }
+    ]
+   },
+   "warum": {
+    "de": "Das Chagos-Archipel im Indischen Ozean wurde 1965 vor der Unabhängigkeit von Mauritius abgetrennt. Mauritius sieht darin einen Verstoß gegen das Recht auf Entkolonialisierung und verlangt seit Jahrzehnten die Rückgabe. Für Großbritannien und die USA ist vor allem die gemeinsam genutzte Militärbasis auf Diego Garcia wichtig.\n\nFür Mauritius geht es um Staatsgebiet, um Meeresflächen und um eine politische Frage, die das Land seit seiner Unabhängigkeit begleitet. Für die vertriebenen Chagossen geht es außerdem um die Rückkehr auf die Inseln. Das Thema steht deshalb auch in der mauritischen Innenpolitik regelmäßig im Mittelpunkt.",
+    "fr": "L'archipel des Chagos, dans l'océan Indien, a été détaché de Maurice en 1965, avant l'indépendance. Maurice y voit une violation du droit à la décolonisation et en réclame la restitution depuis des décennies. Pour le Royaume-Uni et les États-Unis, c'est surtout la base militaire commune de Diego Garcia qui compte.\n\nPour Maurice, il s'agit d'un territoire, d'espaces maritimes et d'une question politique qui accompagne le pays depuis son indépendance. Pour les Chagossiens déplacés, il s'agit aussi du retour sur les îles. Le sujet revient donc régulièrement au cœur de la politique intérieure mauricienne.",
+    "en": "The Chagos Archipelago in the Indian Ocean was separated from Mauritius in 1965, before independence. Mauritius sees this as a breach of the right to decolonisation and has demanded its return for decades. For the UK and the US, what matters most is the jointly used military base on Diego Garcia.\n\nFor Mauritius, the issue involves territory, maritime zones and a political question that has accompanied the country since independence. For the displaced Chagossians, it also concerns returning to the islands. The topic therefore regularly features in Mauritian domestic politics."
+   },
+   "entwicklung": {
+    "de": "Den rechtlichen Rahmen setzte der Internationale Gerichtshof 2019: Er stellte fest, dass die Entkolonialisierung von Mauritius 1968 nicht rechtmäßig abgeschlossen wurde. Die UN-Generalversammlung forderte Großbritannien daraufhin auf, seine Verwaltung zurückzuziehen. Die Souveränitätsfrage selbst blieb nach Darstellung von Fachleuten ein bilateraler Streit, den das Gutachten nicht entschied.\n\nIm Mai 2025 unterzeichneten beide Regierungen den Vertrag: Mauritius erhält die Souveränität über das gesamte Archipel, Großbritannien pachtet Diego Garcia zunächst für 99 Jahre, mit Option auf Verlängerung. Seit Anfang 2026 stockt die Umsetzung. Nach Berichten lehnt US-Präsident Trump den Vertrag aus Sicherheitsgründen ab, London ließ sein Ratifizierungsgesetz im April ruhen. Dazu kommt ein zweiter Streit: Die Malediven stellten im Februar 2026 die Souveränität von Mauritius infrage.\n\nIn Mauritius selbst ist der Vertrag Gegenstand des Parteienstreits. Die Opposition kritisiert die Kosten der Rechtsberatung und die Rolle des britischen Juristen Sir Geoffrey Cox; die Regierung verweist auf ihre Frist an London.",
+    "fr": "Le cadre juridique a été posé en 2019 par la Cour internationale de justice : elle a jugé que la décolonisation de Maurice n'avait pas été menée à bien légalement en 1968. L'Assemblée générale de l'ONU a ensuite demandé au Royaume-Uni de retirer son administration. La question de la souveraineté est restée, selon les spécialistes, un différend bilatéral que l'avis n'a pas tranché.\n\nEn mai 2025, les deux gouvernements ont signé le traité : Maurice obtient la souveraineté sur tout l'archipel, le Royaume-Uni loue Diego Garcia pour 99 ans dans un premier temps, avec une option de prolongation. Depuis début 2026, la mise en œuvre est bloquée. Selon des informations de presse, le président américain Trump rejette le traité pour des raisons de sécurité ; Londres a laissé son projet de loi de ratification en suspens en avril. S'y ajoute un second différend : les Maldives ont remis en cause en février 2026 la souveraineté de Maurice.\n\nÀ Maurice même, le traité alimente le débat partisan. L'opposition critique le coût des conseils juridiques et le rôle du juriste britannique Sir Geoffrey Cox ; le gouvernement met en avant son délai fixé à Londres.",
+    "en": "The legal framework was set by the International Court of Justice in 2019: it found that Mauritius's decolonisation had not been lawfully completed in 1968. The UN General Assembly then called on the UK to withdraw its administration. According to legal commentators, the sovereignty question itself remained a bilateral dispute that the opinion did not settle.\n\nIn May 2025 the two governments signed the treaty: Mauritius gains sovereignty over the whole archipelago, and the UK leases Diego Garcia for an initial 99 years, with an option to extend. Implementation has stalled since early 2026. According to reports, US President Trump rejects the treaty on security grounds, and London let its ratification bill lapse in April. A second dispute has been added: the Maldives called Mauritius's sovereignty into question in February 2026.\n\nIn Mauritius itself, the treaty is a subject of party-political dispute. The opposition criticises the cost of legal advice and the role of the British lawyer Sir Geoffrey Cox; the government points to its deadline for London."
+   },
+   "chronik": [
+    {
+     "datum": "23. Sept. 1965",
+     "datumI18n": {
+      "fr": "23 sept. 1965",
+      "en": "23 Sep 1965"
+     },
+     "text": {
+      "de": "Bei Gesprächen im Londoner Lancaster House stimmen Vertreter der damaligen Kolonie Mauritius zu, das Chagos-Archipel für eine Militäranlage abzutrennen. Der Internationale Gerichtshof stellte 2019 fest, dass sie dazu nach der Verfassung von 1964 nicht befugt waren.",
+      "fr": "Lors de discussions à Lancaster House, à Londres, les représentants de la colonie de Maurice acceptent le détachement de l'archipel des Chagos pour une installation militaire. La Cour internationale de justice a estimé en 2019 qu'ils n'en avaient pas le pouvoir selon la Constitution de 1964.",
+      "en": "At talks at Lancaster House in London, representatives of the then colony of Mauritius agree to the detachment of the Chagos Archipelago for a military facility. The International Court of Justice found in 2019 that they had no authority to do so under the 1964 constitution."
+     },
+     "quelle": "https://www.icj-cij.org/public/files/case-related/169/169-20190225-SUM-01-00-EN.pdf"
+    },
+    {
+     "datum": "8. Nov. 1965",
+     "datumI18n": {
+      "fr": "8 nov. 1965",
+      "en": "8 Nov 1965"
+     },
+     "text": {
+      "de": "Großbritannien gründet per Order in Council das „Britische Territorium im Indischen Ozean“ aus dem Chagos-Archipel und einigen Inseln, die bis dahin zu den Seychellen gehörten.",
+      "fr": "Le Royaume-Uni crée par Order in Council le « Territoire britannique de l'océan Indien » à partir de l'archipel des Chagos et de quelques îles rattachées jusque-là aux Seychelles.",
+      "en": "Britain creates the British Indian Ocean Territory by Order in Council from the Chagos Archipelago and some islands previously part of Seychelles."
+     },
+     "quelle": "https://publications.parliament.uk/pa/ld5901/ldselect/ldintagr/146/14605.htm"
+    },
+    {
+     "datum": "16. Dez. 1965",
+     "datumI18n": {
+      "fr": "16 déc. 1965",
+      "en": "16 Dec 1965"
+     },
+     "text": {
+      "de": "Die UN-Generalversammlung fordert Großbritannien mit Resolution 2066 auf, nichts zu unternehmen, was das Gebiet von Mauritius zerstückelt und seine territoriale Unversehrtheit verletzt.",
+      "fr": "L'Assemblée générale de l'ONU demande au Royaume-Uni, par la résolution 2066, de ne prendre aucune mesure qui démembrerait le territoire de Maurice et porterait atteinte à son intégrité territoriale.",
+      "en": "In Resolution 2066 the UN General Assembly calls on Britain to take no action that would dismember the territory of Mauritius and violate its territorial integrity."
+     },
+     "quelle": "https://publications.parliament.uk/pa/ld5901/ldselect/ldintagr/146/14605.htm"
+    },
+    {
+     "datum": "1966",
+     "datumI18n": {
+      "fr": "1966",
+      "en": "1966"
+     },
+     "text": {
+      "de": "Großbritannien und die USA schließen einen Vertrag über die Nutzung von Diego Garcia, wo später ein US-Stützpunkt entsteht.",
+      "fr": "Le Royaume-Uni et les États-Unis concluent un traité sur l'utilisation de Diego Garcia, où une base américaine sera construite.",
+      "en": "Britain and the United States conclude a treaty on the use of Diego Garcia, where a US base is later built."
+     },
+     "quelle": "https://www.asil.org/insights/volume/23/issue/2/chagos-advisory-opinion-and-decolonization-mauritius"
+    },
+    {
+     "datum": "12. März 1968",
+     "datumI18n": {
+      "fr": "12 mars 1968",
+      "en": "12 Mar 1968"
+     },
+     "text": {
+      "de": "Mauritius wird unabhängig, ohne das Chagos-Archipel.",
+      "fr": "Maurice accède à l'indépendance, sans l'archipel des Chagos.",
+      "en": "Mauritius becomes independent without the Chagos Archipelago."
+     },
+     "quelle": "https://publications.parliament.uk/pa/ld5901/ldselect/ldintagr/146/14605.htm"
+    },
+    {
+     "datum": "bis 1973",
+     "datumI18n": {
+      "fr": "jusqu'en 1973",
+      "en": "by 1973"
+     },
+     "text": {
+      "de": "Für den Bau des US-Stützpunkts wird die gesamte Bevölkerung des Archipels, die Chagossen, zwangsweise umgesiedelt, die meisten nach Mauritius und auf die Seychellen. Eine Rückkehr wird ihnen verwehrt.",
+      "fr": "Pour la construction de la base américaine, toute la population de l'archipel, les Chagossiens, est déplacée de force, la plupart vers Maurice et les Seychelles. Le retour leur est interdit.",
+      "en": "To make way for the US base, the archipelago's entire population, the Chagossians, is forcibly removed, most of them to Mauritius and Seychelles. They are barred from returning."
+     },
+     "quelle": "https://www.asil.org/insights/volume/23/issue/2/chagos-advisory-opinion-and-decolonization-mauritius"
+    },
+    {
+     "datum": "Feb. 2019",
+     "datumI18n": {
+      "fr": "févr. 2019",
+      "en": "Feb 2019"
+     },
+     "text": {
+      "de": "Der Internationale Gerichtshof stellt in einem Gutachten fest, dass die Entkolonialisierung von Mauritius 1968 nicht rechtmäßig abgeschlossen wurde. Die Abtrennung des Archipels vor der Unabhängigkeit war demnach unrechtmäßig. Die Souveränität im engeren Sinn entscheidet das Gericht nicht.",
+      "fr": "La Cour internationale de justice estime dans un avis que la décolonisation de Maurice n'a pas été menée à bien légalement en 1968. Le détachement de l'archipel avant l'indépendance était donc illicite. La Cour ne tranche pas la question de la souveraineté au sens strict.",
+      "en": "The International Court of Justice finds in an advisory opinion that Mauritius's decolonisation was not lawfully completed in 1968. The detachment of the archipelago before independence was therefore wrongful. The Court does not decide sovereignty in the narrow sense."
+     },
+     "quelle": "https://www.worldcourts.com/icj/eng/decisions/2019.02.25_Mauritius.htm"
+    },
+    {
+     "datum": "2019",
+     "datumI18n": {
+      "fr": "2019",
+      "en": "2019"
+     },
+     "text": {
+      "de": "Die UN-Generalversammlung begrüßt das Gutachten und fordert Großbritannien auf, seine Kolonialverwaltung bedingungslos aus dem Gebiet abzuziehen. Sie ruft London außerdem zur Zusammenarbeit bei der Umsiedlung mauritischer Staatsangehöriger auf, darunter Chagossen.",
+      "fr": "L'Assemblée générale de l'ONU salue l'avis et demande au Royaume-Uni de retirer sans condition son administration coloniale de la zone. Elle appelle aussi Londres à coopérer pour la réinstallation de ressortissants mauriciens, dont des Chagossiens.",
+      "en": "The UN General Assembly welcomes the opinion and calls on the UK to withdraw its colonial administration from the area unconditionally. It also urges London to cooperate on the resettlement of Mauritian nationals, including Chagossians."
+     },
+     "quelle": "https://press.un.org/en/2019/ga12146.doc.htm"
+    },
+    {
+     "datum": "Apr. 2023",
+     "datumI18n": {
+      "fr": "avr. 2023",
+      "en": "Apr 2023"
+     },
+     "text": {
+      "de": "Im Streit mit den Malediven um überlappende Meeresgebiete teilt der Internationale Seegerichtshof die Zonen zwischen beiden Staaten auf. Das Urteil ist später Anlass für neuen Streit mit den Malediven.",
+      "fr": "Dans le différend avec les Maldives sur des zones maritimes qui se chevauchent, le Tribunal international du droit de la mer partage les espaces entre les deux États. Ce jugement devient plus tard l'objet d'un nouveau différend avec les Maldives.",
+      "en": "In the dispute with the Maldives over overlapping maritime areas, the International Tribunal for the Law of the Sea divides the zones between the two states. The judgment later becomes the subject of a fresh dispute with the Maldives."
+     },
+     "quelle": "https://maldivesindependent.com/explainer/the-chagos-dispute-explained-colonial-borders-displaced-people-and-a-small-nation-defying-international-law-0755"
+    },
+    {
+     "datum": "22. Mai 2025",
+     "datumI18n": {
+      "fr": "22 mai 2025",
+      "en": "22 May 2025"
+     },
+     "text": {
+      "de": "Mauritius und Großbritannien unterzeichnen den Vertrag über das Chagos-Archipel einschließlich Diego Garcia. Mauritius soll die Souveränität erhalten, Großbritannien behält Diego Garcia unter einem Pachtvertrag mit anfänglich 99 Jahren Laufzeit.",
+      "fr": "Maurice et le Royaume-Uni signent le traité sur l'archipel des Chagos, Diego Garcia compris. Maurice doit obtenir la souveraineté, le Royaume-Uni conserve Diego Garcia dans le cadre d'un bail d'une durée initiale de 99 ans.",
+      "en": "Mauritius and the UK sign the treaty on the Chagos Archipelago including Diego Garcia. Mauritius is to receive sovereignty, while the UK keeps Diego Garcia under a lease with an initial term of 99 years."
+     },
+     "quelle": "https://lordslibrary.parliament.uk/uk-mauritius-treaty-on-the-chagos-archipelago/"
+    },
+    {
+     "datum": "Jan. 2026",
+     "datumI18n": {
+      "fr": "janv. 2026",
+      "en": "Jan 2026"
+     },
+     "text": {
+      "de": "Das Londoner Institut Chatham House argumentiert, dass eine britische Ratifizierung des Vertrags nicht gegen Völkerrecht verstoßen würde.",
+      "fr": "Le centre de réflexion londonien Chatham House soutient qu'une ratification britannique du traité ne violerait pas le droit international.",
+      "en": "The London think tank Chatham House argues that UK ratification of the treaty would not breach international law."
+     },
+     "quelle": "https://www.chathamhouse.org/2026/01/uk-ratification-chagos-archipelago-treaty-will-not-violate-international-law"
+    },
+    {
+     "datum": "Feb. 2026",
+     "datumI18n": {
+      "fr": "févr. 2026",
+      "en": "Feb 2026"
+     },
+     "text": {
+      "de": "Der maledivische Präsident Muizzu kündigt im Parlament an, die Souveränität von Mauritius über das Chagos-Archipel nicht mehr anzuerkennen. Mauritius setzt daraufhin die diplomatischen Beziehungen zu den Malediven aus.",
+      "fr": "Le président maldivien Muizzu annonce devant le Parlement qu'il ne reconnaît plus la souveraineté de Maurice sur l'archipel des Chagos. Maurice suspend alors ses relations diplomatiques avec les Maldives.",
+      "en": "Maldivian President Muizzu tells parliament that his country will no longer recognise Mauritius's sovereignty over the Chagos Archipelago. Mauritius then suspends diplomatic relations with the Maldives."
+     },
+     "quelle": "https://www.orfonline.org/expert-speak/the-maldives-chagos-claim-implications-for-india"
+    },
+    {
+     "datum": "Apr. 2026",
+     "datumI18n": {
+      "fr": "avr. 2026",
+      "en": "Apr 2026"
+     },
+     "text": {
+      "de": "London legt das Ratifizierungsgesetz auf Eis, weil die USA bei einem aktualisierten Verteidigungsabkommen zu Diego Garcia nicht mitziehen. Der Vertrag bleibt damit ohne Rechtskraft.",
+      "fr": "Londres met son projet de loi de ratification en suspens, car les États-Unis ne suivent pas pour un accord de défense actualisé sur Diego Garcia. Le traité reste donc sans force juridique.",
+      "en": "London puts its ratification bill on hold because the US is not joining an updated defence agreement on Diego Garcia. The treaty therefore remains without legal force."
+     },
+     "quelle": "https://mauritius-news.com/article/chagos-deal-mauritius-and-uk-set-december-2026-deadline"
+    },
+    {
+     "datum": "Apr. 2026",
+     "datumI18n": {
+      "fr": "avr. 2026",
+      "en": "Apr 2026"
+     },
+     "text": {
+      "de": "Bei einer parlamentarischen Anfrage (PNQ) nennt die Regierung die Kosten für ausländische Anwälte: Seit November 2024 arbeitet Mauritius mit der Londoner Kanzlei Withers LLP, die Honorare belaufen sich auf 408.028,40 Pfund, etwa 25 Millionen Rupien.",
+      "fr": "Lors d'une question parlementaire (PNQ), le gouvernement chiffre le coût des avocats étrangers : depuis novembre 2024, Maurice travaille avec le cabinet londonien Withers LLP ; les honoraires s'élèvent à 408 028,40 livres, soit environ 25 millions de roupies.",
+      "en": "In a parliamentary question (PNQ), the government states the cost of foreign lawyers: since November 2024 Mauritius has worked with the London firm Withers LLP, with fees of £408,028.40, about 25 million rupees."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202604220722.html"
+    },
+    {
+     "datum": "17. Nov. 2026",
+     "datumI18n": {
+      "fr": "17 nov. 2026",
+      "en": "17 Nov 2026"
+     },
+     "text": {
+      "de": "Premierminister Navin Ramgoolam verlangt von London bis Dezember einen klaren Fahrplan zur Ratifizierung. Andernfalls will Mauritius im neuen Jahr rechtlich vorgehen.",
+      "fr": "Le Premier ministre Navin Ramgoolam exige de Londres, d'ici décembre, une feuille de route claire pour la ratification. Sinon, Maurice compte engager des poursuites au cours de la nouvelle année.",
+      "en": "Prime Minister Navin Ramgoolam demands a clear roadmap for ratification from London by December. Otherwise Mauritius intends to take legal action in the new year."
+     },
+     "quelle": "https://mauritius-news.com/article/chagos-deal-mauritius-and-uk-set-december-2026-deadline"
+    },
+    {
+     "datum": "27. Nov. 2026",
+     "datumI18n": {
+      "fr": "27 nov. 2026",
+      "en": "27 Nov 2026"
+     },
+     "text": {
+      "de": "Oppositionsführer Pravind Jugnauth (MSM) fragt bei einer Versammlung in Triolet nach der Rolle von Sir Geoffrey Cox und spricht von mehr als 25 Millionen Rupien, die in diesem Zusammenhang gezahlt worden sein sollen. Das ist seine Behauptung; belegt hat er sie in dem Bericht nicht.",
+      "fr": "Pravind Jugnauth (MSM) interroge, lors d'un meeting à Triolet, le rôle de Sir Geoffrey Cox et évoque plus de 25 millions de roupies qui auraient été versées dans ce contexte. Il s'agit de son affirmation ; le compte rendu ne la documente pas.",
+      "en": "Pravind Jugnauth (MSM) asks about the role of Sir Geoffrey Cox at a rally in Triolet and speaks of more than 25 million rupees allegedly paid in this context. This is his claim; the report does not substantiate it."
+     },
+     "quelle": "https://defimedia.info/chagos-pravind-jugnauth-questionne-le-role-de-sir-geoffrey-cox-et-evoque-plus-de-rs-25-m-versees-un"
+    }
+   ],
+   "akteure": [
+    {
+     "name": {
+      "de": "Regierung Mauritius (Premier Navin Ramgoolam)",
+      "fr": "Gouvernement mauricien (Premier ministre Navin Ramgoolam)",
+      "en": "Government of Mauritius (Prime Minister Navin Ramgoolam)"
+     },
+     "position": {
+      "de": "Will den Vertrag vom Mai 2025 ratifiziert sehen und verlangt von London bis Dezember 2026 einen Fahrplan. Sonst droht sie mit rechtlichen Schritten im neuen Jahr.",
+      "fr": "Veut voir le traité de mai 2025 ratifié et exige de Londres une feuille de route d'ici décembre 2026. Sinon, elle menace d'engager des poursuites dans la nouvelle année.",
+      "en": "Wants the May 2025 treaty ratified and demands a roadmap from London by December 2026. Otherwise it threatens legal action in the new year."
+     },
+     "quelle": "https://mauritius-news.com/article/chagos-deal-mauritius-and-uk-set-december-2026-deadline"
+    },
+    {
+     "name": {
+      "de": "Opposition (MSM, Pravind Jugnauth)",
+      "fr": "Opposition (MSM, Pravind Jugnauth)",
+      "en": "Opposition (MSM, Pravind Jugnauth)"
+     },
+     "position": {
+      "de": "Stellt die Rolle von Sir Geoffrey Cox und die Kosten der Rechtsberatung infrage und fordert Erklärungen von der Regierung.",
+      "fr": "Remet en question le rôle de Sir Geoffrey Cox et le coût des conseils juridiques et réclame des explications au gouvernement.",
+      "en": "Questions the role of Sir Geoffrey Cox and the cost of legal advice and demands explanations from the government."
+     },
+     "quelle": "https://defimedia.info/chagos-pravind-jugnauth-questionne-le-role-de-sir-geoffrey-cox-et-evoque-plus-de-rs-25-m-versees-un"
+    },
+    {
+     "name": {
+      "de": "Regierung des Vereinigten Königreichs",
+      "fr": "Gouvernement du Royaume-Uni",
+      "en": "UK government"
+     },
+     "position": {
+      "de": "Hat den Vertrag unterzeichnet, sein Ratifizierungsgesetz aber im April 2026 ruhen lassen, weil die USA bei der Verteidigungsfrage zu Diego Garcia nicht mitziehen.",
+      "fr": "A signé le traité, mais a laissé en suspens son projet de loi de ratification en avril 2026, car les États-Unis ne suivent pas sur la question de défense liée à Diego Garcia.",
+      "en": "Signed the treaty but let its ratification bill lapse in April 2026 because the US is not joining on the Diego Garcia defence question."
+     },
+     "quelle": "https://mauritius-news.com/article/chagos-deal-mauritius-and-uk-set-december-2026-deadline"
+    },
+    {
+     "name": {
+      "de": "USA (Präsident Donald Trump)",
+      "fr": "États-Unis (président Donald Trump)",
+      "en": "United States (President Donald Trump)"
+     },
+     "position": {
+      "de": "Trump kritisiert die Vereinbarung laut Berichten scharf („act of great stupidity“) und stellt infrage, ob sie die Basis auf Diego Garcia ausreichend schützt.",
+      "fr": "Selon des informations de presse, Trump critique vivement l'accord (« act of great stupidity ») et doute qu'il protège suffisamment la base de Diego Garcia.",
+      "en": "According to reports, Trump sharply criticises the agreement (\"act of great stupidity\") and questions whether it adequately protects the Diego Garcia base."
+     },
+     "quelle": "https://www.asianews.it/en/articles/trump-opposes-chagos-islands-agreement-diego-garcia-base-at-the-centre-of-tensions"
+    },
+    {
+     "name": {
+      "de": "Malediven (Präsident Muizzu)",
+      "fr": "Maldives (président Muizzu)",
+      "en": "Maldives (President Muizzu)"
+     },
+     "position": {
+      "de": "Erkennt die Souveränität von Mauritius über das Archipel seit Februar 2026 nicht mehr an und stellt die Meeresgrenze von 2023 infrage.",
+      "fr": "Ne reconnaît plus, depuis février 2026, la souveraineté de Maurice sur l'archipel et remet en cause la délimitation maritime de 2023.",
+      "en": "Since February 2026 no longer recognises Mauritius's sovereignty over the archipelago and challenges the 2023 maritime boundary."
+     },
+     "quelle": "https://www.orfonline.org/expert-speak/the-maldives-chagos-claim-implications-for-india"
+    },
+    {
+     "name": {
+      "de": "Chagossische Gruppen",
+      "fr": "Groupes chagossiens",
+      "en": "Chagossian groups"
+     },
+     "position": {
+      "de": "Gespalten: Die Chagos Refugees Group unterstützt den Vertrag im Großen und Ganzen, in Großbritannien ansässige Gruppen wie Chagossian Voices und BIOT Citizens lehnen ihn ab.",
+      "fr": "Divisés : le Chagos Refugees Group soutient globalement le traité, tandis que des groupes basés au Royaume-Uni comme Chagossian Voices et BIOT Citizens le rejettent.",
+      "en": "Divided: the Chagos Refugees Group broadly supports the treaty, while UK-based groups such as Chagossian Voices and BIOT Citizens oppose it."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Chagossians"
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "99 Jahre",
+      "fr": "99 ans",
+      "en": "99 years"
+     },
+     "text": {
+      "de": "Anfangslaufzeit der Pacht für Diego Garcia; eine Verlängerung ist möglich.",
+      "fr": "Durée initiale du bail de Diego Garcia ; une prolongation est possible.",
+      "en": "Initial term of the Diego Garcia lease; an extension is possible."
+     },
+     "quelle": "https://lordslibrary.parliament.uk/uk-mauritius-treaty-on-the-chagos-archipelago/"
+    },
+    {
+     "wert": {
+      "de": "13 zu 1",
+      "fr": "13 contre 1",
+      "en": "13 to 1"
+     },
+     "text": {
+      "de": "Stimmenverhältnis im Internationalen Gerichtshof beim Gutachten von 2019.",
+      "fr": "Répartition des voix à la Cour internationale de justice pour l'avis de 2019.",
+      "en": "Vote split at the International Court of Justice on the 2019 opinion."
+     },
+     "quelle": "https://www.worldcourts.com/icj/eng/decisions/2019.02.25_Mauritius.htm"
+    },
+    {
+     "wert": {
+      "de": "408.028,40 Pfund",
+      "fr": "408 028,40 livres",
+      "en": "£408,028.40"
+     },
+     "text": {
+      "de": "Honorare der Kanzlei Withers LLP und weiterer ausländischer Anwälte laut Regierungsantwort im April 2026, etwa 25 Millionen Rupien.",
+      "fr": "Honoraires du cabinet Withers LLP et d'autres avocats étrangers selon la réponse du gouvernement en avril 2026, soit environ 25 millions de roupies.",
+      "en": "Fees of the firm Withers LLP and other foreign lawyers according to the government's April 2026 answer, about 25 million rupees."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202604220722.html"
+    },
+    {
+     "wert": {
+      "de": "40 Jahre",
+      "fr": "40 ans",
+      "en": "40 years"
+     },
+     "text": {
+      "de": "Mögliche Verlängerung des Abkommens nach Ablauf der Anfangslaufzeit, laut Ausschuss des House of Lords.",
+      "fr": "Prolongation possible de l'accord après la durée initiale, selon une commission de la Chambre des lords.",
+      "en": "Possible extension of the agreement after the initial term, according to a House of Lords committee."
+     },
+     "quelle": "https://publications.parliament.uk/pa/ld5901/ldselect/ldintagr/146/14603.htm"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Richter",
+      "fr": "juges",
+      "en": "judges"
+     },
+     "titel": {
+      "de": "Abstimmung im Internationalen Gerichtshof 2019",
+      "fr": "Vote à la Cour internationale de justice, 2019",
+      "en": "Vote at the International Court of Justice, 2019"
+     },
+     "werte": [
+      {
+       "wert": 13,
+       "hervor": true,
+       "label": {
+        "de": "Für das Gutachten",
+        "fr": "Pour l'avis",
+        "en": "For the opinion"
+       }
+      },
+      {
+       "wert": 1,
+       "label": {
+        "de": "Dagegen",
+        "fr": "Contre",
+        "en": "Against"
+       }
+      }
+     ],
+     "quelle": "Internationaler Gerichtshof (worldcourts.com)"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Legt Großbritannien bis Dezember 2026 einen Fahrplan zur Ratifizierung vor, und wie stellen sich die USA dazu?",
+     "fr": "Le Royaume-Uni présentera-t-il d'ici décembre 2026 une feuille de route de ratification, et quelle sera la position des États-Unis ?",
+     "en": "Will the UK present a ratification roadmap by December 2026, and what will the US position be?"
+    },
+    {
+     "de": "Welche rechtlichen Schritte will Mauritius einleiten, wenn die Frist ungenutzt verstreicht?",
+     "fr": "Quelles démarches juridiques Maurice engagera-t-elle si le délai expire sans suite ?",
+     "en": "What legal steps would Mauritius take if the deadline passes without action?"
+    },
+    {
+     "de": "Wie wird der Streit mit den Malediven um die Meeresgebiete weitergehen?",
+     "fr": "Comment le différend avec les Maldives sur les espaces maritimes évoluera-t-il ?",
+     "en": "How will the dispute with the Maldives over the maritime areas develop?"
+    },
+    {
+     "de": "Welche Rechte erhalten die Chagossen auf Rückkehr und Umsiedlung, und wann?",
+     "fr": "Quels droits de retour et de réinstallation les Chagossiens obtiendront-ils, et quand ?",
+     "en": "What rights to return and resettle will the Chagossians get, and when?"
+    }
+   ],
+   "themen": [
+    "chagos"
+   ],
+   "stichworte": [
+    "Chagos",
+    "Diego Garcia",
+    "Souveränität",
+    "Vertrag",
+    "Malediven"
+   ],
+   "quellen": [
+    {
+     "name": "ICJ-Gutachten 2019 (worldcourts.com)",
+     "url": "https://www.worldcourts.com/icj/eng/decisions/2019.02.25_Mauritius.htm"
+    },
+    {
+     "name": "UN-Pressemitteilung zur Generalversammlung",
+     "url": "https://press.un.org/en/2019/ga12146.doc.htm"
+    },
+    {
+     "name": "Maldives Independent (Erklärstück)",
+     "url": "https://maldivesindependent.com/explainer/the-chagos-dispute-explained-colonial-borders-displaced-people-and-a-small-nation-defying-international-law-0755"
+    },
+    {
+     "name": "House of Lords Library",
+     "url": "https://lordslibrary.parliament.uk/uk-mauritius-treaty-on-the-chagos-archipelago/"
+    },
+    {
+     "name": "House of Lords International Agreements Committee",
+     "url": "https://publications.parliament.uk/pa/ld5901/ldselect/ldintagr/146/14603.htm"
+    },
+    {
+     "name": "Chatham House",
+     "url": "https://www.chathamhouse.org/2026/01/uk-ratification-chagos-archipelago-treaty-will-not-violate-international-law"
+    },
+    {
+     "name": "ORF",
+     "url": "https://www.orfonline.org/expert-speak/the-maldives-chagos-claim-implications-for-india"
+    },
+    {
+     "name": "The Diplomat",
+     "url": "https://thediplomat.com/2026/09/why-has-the-maldives-inserted-itself-into-the-chagos-sovereignty-dispute/"
+    },
+    {
+     "name": "MauritiusNews",
+     "url": "https://mauritius-news.com/article/chagos-deal-mauritius-and-uk-set-december-2026-deadline"
+    },
+    {
+     "name": "allAfrica / L'Express (PNQ)",
+     "url": "https://fr.allafrica.com/stories/202604220722.html"
+    },
+    {
+     "name": "allAfrica / L'Express (Kommentar)",
+     "url": "https://fr.allafrica.com/stories/202611230622.html"
+    },
+    {
+     "name": "Défi Media",
+     "url": "https://defimedia.info/chagos-pravind-jugnauth-questionne-le-role-de-sir-geoffrey-cox-et-evoque-plus-de-rs-25-m-versees-un"
+    },
+    {
+     "name": "AsiaNews",
+     "url": "https://www.asianews.it/en/articles/trump-opposes-chagos-islands-agreement-diego-garcia-base-at-the-centre-of-tensions"
+    },
+    {
+     "name": "Wikipedia (Chagossians)",
+     "url": "https://en.wikipedia.org/wiki/Chagossians"
+    },
+    {
+     "name": "IGH – Zusammenfassung des Gutachtens 2019",
+     "url": "https://www.icj-cij.org/public/files/case-related/169/169-20190225-SUM-01-00-EN.pdf"
+    },
+    {
+     "name": "House of Lords International Agreements Committee (Hintergrund)",
+     "url": "https://publications.parliament.uk/pa/ld5901/ldselect/ldintagr/146/14605.htm"
+    },
+    {
+     "name": "ASIL Insights: The Chagos Advisory Opinion",
+     "url": "https://www.asil.org/insights/volume/23/issue/2/chagos-advisory-opinion-and-decolonization-mauritius"
+    }
+   ]
+  },
+  {
+   "id": "feiertage",
+   "rubrik": "alltag",
+   "stand": "2026-11-29T19:00:00+04:00",
+   "titel": {
+    "de": "Feiertage auf Mauritius",
+    "fr": "Les jours fériés à Maurice",
+    "en": "Public holidays in Mauritius"
+   },
+   "kurz": {
+    "de": "Mauritius hat 15 bis 16 gesetzliche Feiertage im Jahr: Feste der Hindus, Christen, Muslime und der chinesischstämmigen Gemeinschaft sowie nationale Gedenktage. Viele Termine richten sich nach dem Mondkalender; das Büro des Premierministers legt sie jedes Jahr neu fest.",
+    "fr": "Maurice compte 15 à 16 jours fériés par an : fêtes hindoues, chrétiennes, musulmanes et chinoises, ainsi que des journées nationales de commémoration. Beaucoup de dates suivent le calendrier lunaire ; le bureau du Premier ministre les fixe chaque année.",
+    "en": "Mauritius has 15 to 16 public holidays a year: Hindu, Christian, Muslim and Chinese festivals as well as national days of remembrance. Many dates follow the lunar calendar; the Prime Minister’s Office sets them anew each year."
+   },
+   "warum": {
+    "de": "Der Feiertagskalender ist ein Spiegel der Geschichte der Insel. Die Feste stammen aus den Gemeinschaften, die nach Mauritius gekommen sind: aus Europa die christlichen Feiertage, aus Afrika und Madagaskar die Nachfahren der Versklavten, aus Indien die Vertragsarbeiter und ihre hinduistischen und muslimischen Feste, aus China das Frühlingsfest.\n\nJede große Religionsgemeinschaft hat ihre Feiertage, und gefeiert wird oft über die Gemeinschaften hinweg. Laut Volkszählung 2022 sind rund 48 Prozent der Bevölkerung Hindus, 32 Prozent Christen und 18 Prozent Muslime. Deshalb sind besonders viele Feiertage hinduistisch: Thaipoosam Cavadee, Maha Shivaratree, Ougadi, Ganesh Chaturthi und Divali.\n\nZwei nationale Gedenktage erinnern an die Wurzeln der heutigen Bevölkerung: der 1. Februar an das Ende der Sklaverei 1835, der 2. November an die Ankunft der ersten indischen Vertragsarbeiter 1834. Dazu kommen der Unabhängigkeits- und Republiktag am 12. März, Neujahr und der Tag der Arbeit.",
+    "fr": "Le calendrier des jours fériés reflète l'histoire de l'île. Les fêtes viennent des communautés arrivées à Maurice : d'Europe les fêtes chrétiennes, d'Afrique et de Madagascar les descendants des esclaves, d'Inde les travailleurs engagés et leurs fêtes hindoues et musulmanes, de Chine la fête du Printemps.\n\nChaque grande communauté religieuse a ses jours fériés, et l'on fête souvent au-delà de sa propre communauté. Selon le recensement de 2022, environ 48 % de la population est hindoue, 32 % chrétienne et 18 % musulmane. C'est pourquoi les fêtes hindoues sont particulièrement nombreuses : Thaipoosam Cavadee, Maha Shivaratree, Ougadi, Ganesh Chaturthi et Divali.\n\nDeux journées nationales rappellent les racines de la population actuelle : le 1er février, la fin de l'esclavage en 1835 ; le 2 novembre, l'arrivée des premiers travailleurs engagés indiens en 1834. S'y ajoutent la fête de l'Indépendance et de la République le 12 mars, le Nouvel An et la fête du Travail.",
+    "en": "The holiday calendar mirrors the island’s history. The festivals come from the communities that came to Mauritius: the Christian holidays from Europe, the descendants of enslaved people from Africa and Madagascar, the indentured labourers with their Hindu and Muslim festivals from India, and the Spring Festival from China.\n\nEvery major religious community has its holidays, and people often celebrate across communities. According to the 2022 census, around 48% of the population is Hindu, 32% Christian and 18% Muslim. That is why there are so many Hindu holidays: Thaipoosam Cavadee, Maha Shivaratree, Ougadi, Ganesh Chaturthi and Divali.\n\nTwo national days recall the roots of today’s population: 1 February marks the end of slavery in 1835, and 2 November the arrival of the first Indian indentured labourers in 1834. They are joined by Independence and Republic Day on 12 March, New Year and Labour Day."
+   },
+   "entwicklung": {
+    "de": "Welche Tage Feiertage sind, legt das Feiertagsgesetz (Public Holidays Act) fest. Die genauen Termine veröffentlicht das Büro des Premierministers jedes Jahr als Bekanntmachung, die Liste für 2027 am 31. August 2026. Feste nach dem Mondkalender wandern von Jahr zu Jahr; bei Eid-ul-Fitr steht der Tag sogar erst kurz vorher fest, weil er von der Sichtung des Mondes abhängt.\n\nSeit 2026 gilt eine neue Sonntagsregel: Fällt ein Feiertag auf einen Sonntag, ist der folgende Montag frei. 2027 betrifft das Ganesh Chaturthi (Sonntag, 5. September); frei ist deshalb auch Montag, der 6. September. Mariä Himmelfahrt und Allerheiligen wechseln sich ab, damit die Zahl der freien Tage nicht weiter steigt.\n\nWas bleibt geschlossen? Behörden und Gerichte arbeiten nicht, die Schulen haben frei, Banken schließen ihre Filialen. Für private Geschäfte schreibt das Gesetz keine Schließung vor: Große Supermärkte und Einkaufszentren öffnen oft verkürzt, kleinere Läden haben häufig zu, an großen hinduistischen Festen eher als an anderen Tagen. Hotels, viele Restaurants und Tankstellen haben geöffnet.\n\nFeiertage sind bezahlt. Wer an einem Feiertag arbeiten muss, bekommt laut Arbeitnehmerrechtegesetz während der normalen Arbeitszeit mindestens den doppelten, danach den dreifachen Satz. Auf den Feiertag zu verzichten, ist unwirksam.",
+    "fr": "Les jours fériés sont fixés par la loi sur les jours fériés (Public Holidays Act). Le bureau du Premier ministre publie chaque année les dates exactes, la liste pour 2027 le 31 août 2026. Les fêtes lunaires changent de date d'une année à l'autre ; pour l'Eid-ul-Fitr, le jour n'est connu que peu avant, car il dépend de l'observation de la lune.\n\nUne nouvelle règle s'applique depuis 2026 : lorsqu'un jour férié tombe un dimanche, le lundi suivant est chômé. En 2027, cela concerne Ganesh Chaturthi (dimanche 5 septembre) ; le lundi 6 septembre est donc aussi férié. L'Assomption et la Toussaint alternent, afin que le nombre de jours chômés n'augmente pas davantage.\n\nQu'est-ce qui reste fermé ? Les administrations et les tribunaux ne travaillent pas, les écoles sont fermées et les banques ferment leurs agences. La loi n'impose pas la fermeture des commerces privés : les grands supermarchés et centres commerciaux ouvrent souvent avec des horaires réduits, les petits commerces sont souvent fermés, davantage lors des grandes fêtes hindoues. Les hôtels, beaucoup de restaurants et les stations-service restent ouverts.\n\nLes jours fériés sont payés. Selon la loi sur les droits des travailleurs, quiconque doit travailler un jour férié touche au moins le double du taux normal pendant les heures normales, puis le triple. Renoncer à un jour férié est nul.",
+    "en": "Which days are public holidays is set by the Public Holidays Act. The Prime Minister’s Office publishes the exact dates each year in a notice; the list for 2027 came out on 31 August 2026. Lunar festivals move from year to year; for Eid-ul-Fitr the day is only fixed shortly beforehand, because it depends on the sighting of the moon.\n\nA new Sunday rule has applied since 2026: if a public holiday falls on a Sunday, the following Monday is a day off. In 2027 this affects Ganesh Chaturthi (Sunday 5 September), so Monday 6 September is also a holiday. The Assumption and All Saints’ Day alternate, so that the number of days off does not rise any further.\n\nWhat stays closed? Government offices and courts do not work, schools are closed and banks shut their branches. The law does not require private businesses to close: large supermarkets and shopping centres often open with shorter hours, smaller shops are frequently closed, more so on the major Hindu festivals. Hotels, many restaurants and petrol stations stay open.\n\nPublic holidays are paid. Under the Workers’ Rights Act, anyone who has to work on a public holiday earns at least twice the normal rate during normal hours and three times the rate after that. Any agreement to give up a public holiday is void."
+   },
+   "chronik": [
+    {
+     "datum": "2. Nov. 1834",
+     "datumI18n": {
+      "fr": "2 nov. 1834",
+      "en": "2 Nov 1834"
+     },
+     "text": {
+      "de": "Die ersten 36 indischen Vertragsarbeiter kommen mit der Atlas aus Kalkutta an. Bis 1920 folgen rund 700.000.",
+      "fr": "Les 36 premiers travailleurs engagés indiens arrivent de Calcutta à bord de l'Atlas. Quelque 700 000 suivront jusqu'en 1920.",
+      "en": "The first 36 Indian indentured labourers arrive from Calcutta on the Atlas. Some 700,000 follow by 1920."
+     },
+     "quelle": "https://www.channelafrica.co.za/channelafrica/news/mauritius-commemorates-first-indentured-labourers/"
+    },
+    {
+     "datum": "1835",
+     "datumI18n": {
+      "fr": "1835",
+      "en": "1835"
+     },
+     "text": {
+      "de": "Die Sklaverei auf Mauritius wird abgeschafft; daran erinnert heute der 1. Februar.",
+      "fr": "L'esclavage est aboli à Maurice ; le 1er février le rappelle aujourd'hui.",
+      "en": "Slavery is abolished in Mauritius; 1 February commemorates it today."
+     },
+     "quelle": "https://www.officeholidays.com/holidays/mauritius/mauritius-abolition-of-slavery"
+    },
+    {
+     "datum": "12. März 1968",
+     "datumI18n": {
+      "fr": "12 mars 1968",
+      "en": "12 March 1968"
+     },
+     "text": {
+      "de": "Mauritius wird unabhängig von Großbritannien.",
+      "fr": "Maurice devient indépendante du Royaume-Uni.",
+      "en": "Mauritius becomes independent from Britain."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+     "datum": "12. März 1992",
+     "datumI18n": {
+      "fr": "12 mars 1992",
+      "en": "12 March 1992"
+     },
+     "text": {
+      "de": "Mauritius wird Republik; der 12. März ist seither Unabhängigkeits- und Republiktag.",
+      "fr": "Maurice devient une république ; le 12 mars est depuis la fête de l'Indépendance et de la République.",
+      "en": "Mauritius becomes a republic; 12 March has since been Independence and Republic Day."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+     "datum": "Anfang 2000er",
+     "datumI18n": {
+      "fr": "début des années 2000",
+      "en": "early 2000s"
+     },
+     "text": {
+      "de": "Der 1. Februar und der 2. November werden Feiertage. Damit die Zahl der freien Tage nicht steigt, wechseln sich Mariä Himmelfahrt und Allerheiligen seitdem ab.",
+      "fr": "Le 1er février et le 2 novembre deviennent fériés. Pour ne pas augmenter le nombre de jours chômés, l'Assomption et la Toussaint alternent depuis.",
+      "en": "1 February and 2 November become public holidays. To keep the number of days off from rising, the Assumption and All Saints’ Day have alternated ever since."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "datum": "2001",
+     "datumI18n": {
+      "fr": "2001",
+      "en": "2001"
+     },
+     "text": {
+      "de": "Der 2. November, Tag der Ankunft der Vertragsarbeiter, ist ab 2001 gesetzlicher Feiertag.",
+      "fr": "Le 2 novembre, jour de l'arrivée des travailleurs engagés, est férié à partir de 2001.",
+      "en": "2 November, the day of the Arrival of Indentured Labourers, becomes a public holiday from 2001."
+     },
+     "quelle": "https://culture.govmu.org/mach/?p=7296"
+    },
+    {
+     "datum": "2019",
+     "datumI18n": {
+      "fr": "2019",
+      "en": "2019"
+     },
+     "text": {
+      "de": "Das Arbeitnehmerrechtegesetz legt fest: Arbeit an Feiertagen wird mindestens doppelt bezahlt.",
+      "fr": "La loi sur les droits des travailleurs fixe que le travail un jour férié est payé au moins le double.",
+      "en": "The Workers’ Rights Act sets that work on a public holiday is paid at least double."
+     },
+     "quelle": "https://labour.govmu.org/Documents/Legislations/THE%20WORKERS%20RIGHTS%20Act%202019/A%20Consolidated%20Version%20of%20the%20Workers'%20Rights%20Act%202019%20as%20at%209%20August%202025.pdf"
+    },
+    {
+     "datum": "Juli/Aug. 2026",
+     "datumI18n": {
+      "fr": "juil./août 2026",
+      "en": "Jul/Aug 2026"
+     },
+     "text": {
+      "de": "Ein Gesetz zu Wirtschafts- und Finanzmaßnahmen führt die Sonntagsregel ein: Fällt ein Feiertag auf einen Sonntag, ist der Montag frei.",
+      "fr": "Une loi sur des mesures économiques et financières introduit la règle du dimanche : si un jour férié tombe un dimanche, le lundi est chômé.",
+      "en": "A law on economic and financial measures introduces the Sunday rule: if a public holiday falls on a Sunday, the Monday is a day off."
+     },
+     "quelle": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/07/bill1326.pdf"
+    },
+    {
+     "datum": "31. Aug. 2026",
+     "datumI18n": {
+      "fr": "31 août 2026",
+      "en": "31 Aug 2026"
+     },
+     "text": {
+      "de": "Das Büro des Premierministers veröffentlicht die 16 Feiertage für 2027.",
+      "fr": "Le bureau du Premier ministre publie les 16 jours fériés de 2027.",
+      "en": "The Prime Minister’s Office publishes the 16 public holidays for 2027."
+     },
+     "quelle": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+    }
+   ],
+   "akteure": [],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "16",
+      "fr": "16",
+      "en": "16"
+     },
+     "text": {
+      "de": "Feiertage 2027, einschließlich des Ersatz-Montags nach Ganesh Chaturthi.",
+      "fr": "jours fériés en 2027, lundi de remplacement après Ganesh Chaturthi compris.",
+      "en": "public holidays in 2027, including the substitute Monday after Ganesh Chaturthi."
+     },
+     "quelle": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+    },
+    {
+     "wert": {
+      "de": "47,9 %",
+      "fr": "47,9 %",
+      "en": "47.9%"
+     },
+     "text": {
+      "de": "der Bevölkerung sind Hindus (Volkszählung 2022, eigene Zusammenfassung der Angaben).",
+      "fr": "de la population est hindoue (recensement 2022, regroupement des réponses par nos soins).",
+      "en": "of the population is Hindu (2022 census, answers grouped by us)."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+    },
+    {
+     "wert": {
+      "de": "2×",
+      "fr": "2×",
+      "en": "2×"
+     },
+     "text": {
+      "de": "der normale Lohn mindestens für Arbeit an einem Feiertag, nach Feierabend 3×.",
+      "fr": "le salaire normal au minimum pour le travail un jour férié, 3× après les heures normales.",
+      "en": "the normal pay at least for work on a public holiday, 3× after normal hours."
+     },
+     "quelle": "https://labour.govmu.org/Documents/Legislations/THE%20WORKERS%20RIGHTS%20Act%202019/A%20Consolidated%20Version%20of%20the%20Workers'%20Rights%20Act%202019%20as%20at%209%20August%202025.pdf"
+    },
+    {
+     "wert": {
+      "de": "36",
+      "fr": "36",
+      "en": "36"
+     },
+     "text": {
+      "de": "indische Vertragsarbeiter kamen am 2. November 1834 als erste an.",
+      "fr": "travailleurs engagés indiens sont arrivés les premiers, le 2 novembre 1834.",
+      "en": "Indian indentured labourers were the first to arrive, on 2 November 1834."
+     },
+     "quelle": "https://www.channelafrica.co.za/channelafrica/news/mauritius-commemorates-first-indentured-labourers/"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": "%",
+     "titel": {
+      "de": "Religionszugehörigkeit 2022",
+      "fr": "Appartenance religieuse en 2022",
+      "en": "Religious affiliation in 2022"
+     },
+     "werte": [
+      {
+       "wert": 47.9,
+       "hervor": true,
+       "label": {
+        "de": "Hindus",
+        "fr": "Hindous",
+        "en": "Hindus"
+       }
+      },
+      {
+       "wert": 32.3,
+       "label": {
+        "de": "Christen",
+        "fr": "Chrétiens",
+        "en": "Christians"
+       }
+      },
+      {
+       "wert": 18.2,
+       "label": {
+        "de": "Muslime",
+        "fr": "Musulmans",
+        "en": "Muslims"
+       }
+      },
+      {
+       "wert": 0.4,
+       "label": {
+        "de": "Buddh./chines.",
+        "fr": "Boudd./chinois",
+        "en": "Buddh./Chinese"
+       }
+      }
+     ],
+     "max": 100,
+     "quelle": "Statistics Mauritius"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Fällt Eid-ul-Fitr 2027 wirklich auf den 10. März? Das hängt von der Mondsichtung ab.",
+     "fr": "L'Eid-ul-Fitr 2027 tombera-t-il bien le 10 mars ? Cela dépend de l'observation de la lune.",
+     "en": "Will Eid-ul-Fitr 2027 really fall on 10 March? That depends on the moon sighting."
+    },
+    {
+     "de": "Wann erscheint die Feiertagsliste für 2028? Die Liste für 2027 kam Ende August 2026.",
+     "fr": "Quand paraîtra la liste des jours fériés 2028 ? Celle de 2027 est parue fin août 2026.",
+     "en": "When will the 2028 holiday list be published? The 2027 list came out at the end of August 2026."
+    },
+    {
+     "de": "Wie oft greift die neue Sonntagsregel, und was kostet sie die Wirtschaft?",
+     "fr": "À quelle fréquence la nouvelle règle du dimanche s'appliquera-t-elle, et que coûtera-t-elle à l'économie ?",
+     "en": "How often will the new Sunday rule apply, and what will it cost the economy?"
+    }
+   ],
+   "themen": [],
+   "stichworte": [
+    "Feiertage",
+    "Divali",
+    "Cavadee",
+    "Eid",
+    "Weihnachten",
+    "Unabhängigkeit"
+   ],
+   "feiertage": [
+    {
+     "id": "neujahr",
+     "gruppe": "national",
+     "name": {
+      "de": "Neujahr",
+      "fr": "Nouvel An",
+      "en": "New Year"
+     },
+     "kalender": {
+      "de": "1. und 2. Januar",
+      "fr": "1er et 2 janvier",
+      "en": "1 and 2 January"
+     },
+     "wer": {
+      "de": "Alle Gemeinschaften.",
+      "fr": "Toutes les communautés.",
+      "en": "All communities."
+     },
+     "text": {
+      "de": "Mauritius feiert den Jahreswechsel an zwei Feiertagen. Viele Familien feiern in der Silvesternacht, um Mitternacht gibt es Feuerwerk.",
+      "fr": "Maurice fête le passage à la nouvelle année sur deux jours fériés. Beaucoup de familles veillent le soir du réveillon, avec des feux d'artifice à minuit.",
+      "en": "Mauritius marks the new year with two public holidays. Many families stay up on New Year’s Eve, with fireworks at midnight."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius",
+     "hintergrund": {
+      "de": "Neujahr folgt dem gregorianischen Kalender und ist eines der wenigen Feste, die alle Gemeinschaften der Insel gemeinsam feiern. Mauritius gönnt sich dafür zwei Feiertage, den 1. und den 2. Januar.\n\nDer Jahreswechsel fällt in den Südsommer. Viele Familien verbringen die Silvesternacht zusammen, um Mitternacht gibt es überall auf der Insel Feuerwerk.",
+      "fr": "Le Nouvel An suit le calendrier grégorien et fait partie des rares fêtes célébrées ensemble par toutes les communautés de l'île. Maurice s'accorde pour cela deux jours fériés, le 1er et le 2 janvier.\n\nLe passage à la nouvelle année tombe en plein été austral. Beaucoup de familles passent la nuit du réveillon ensemble, et des feux d'artifice éclatent partout sur l'île à minuit.",
+      "en": "New Year follows the Gregorian calendar and is one of the few festivals celebrated together by all the island’s communities. Mauritius allows itself two public holidays for it, 1 and 2 January.\n\nThe new year falls in the southern summer. Many families spend New Year’s Eve together, and fireworks go off all over the island at midnight."
+     },
+     "wo": {
+      "de": "In der Silvesternacht gibt es überall auf der Insel Feuerwerk, viele Hotels veranstalten eigene. Die Polizei ist in dieser Nacht verstärkt unterwegs.",
+      "fr": "La nuit du réveillon, des feux d'artifice éclatent partout sur l'île, et beaucoup d'hôtels organisent les leurs. La police renforce sa présence cette nuit-là.",
+      "en": "On New Year’s Eve there are fireworks all over the island, and many hotels hold their own. The police step up their presence that night."
+     },
+     "quellen": [
+      {
+       "name": "allAfrica / L'Express – Feuerwerk",
+       "url": "https://fr.allafrica.com/stories/202512310305.html"
+      },
+      {
+       "name": "allAfrica – Sicherheit",
+       "url": "https://fr.allafrica.com/stories/202512290350.html"
+      }
+     ]
+    },
+    {
+     "id": "thaipoosam-cavadee",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Thaipoosam Cavadee",
+      "fr": "Thaipoosam Cavadee",
+      "en": "Thaipoosam Cavadee"
+     },
+     "kalender": {
+      "de": "Januar/Februar, nach tamilischem Kalender",
+      "fr": "janvier/février, selon le calendrier tamoul",
+      "en": "January/February, by the Tamil calendar"
+     },
+     "wer": {
+      "de": "Tamilische Hindus: 2022 gaben rund 64.000 Menschen „Tamil“ oder „Tamil Hindu“ als Religion an.",
+      "fr": "Les hindous tamouls : en 2022, environ 64 000 personnes ont déclaré « tamoul » ou « hindou tamoul » comme religion.",
+      "en": "Tamil Hindus: in 2022 around 64,000 people gave “Tamil” or “Tamil Hindu” as their religion."
+     },
+     "text": {
+      "de": "Fest zu Ehren des Gottes Murugan. Gläubige tragen den Cavadee, einen mit Blumen geschmückten Holzbogen, in einer Prozession zum Tempel; manche durchstechen dabei Wangen und Zunge mit Nadeln.",
+      "fr": "Fête en l'honneur du dieu Murugan. Les fidèles portent le cavadee, un arc en bois couvert de fleurs, en procession jusqu'au temple ; certains se percent les joues et la langue avec des aiguilles.",
+      "en": "A festival in honour of the god Murugan. Devotees carry the cavadee, a wooden arch decorated with flowers, in procession to the temple; some pierce their cheeks and tongue with needles."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Thaipusam",
+     "hintergrund": {
+      "de": "Thaipoosam erinnert an den Sieg des Gottes Murugan über den Dämon Surapadman. Murugan kämpfte dabei mit einer göttlichen Lanze, dem Vel, die ihm seine Mutter Parvati gegeben hatte. Gefeiert wird am Vollmond des tamilischen Monats Thai.\n\nDer Cavadee (Kavadi) ist eine Last, die Gläubige auf sich nehmen, um Murugan um Hilfe zu bitten, oft für einen kranken Angehörigen, oder um eine geistige Schuld auszugleichen. Vorher fasten sie, essen vegetarisch und beten regelmäßig. Manche durchstechen Haut, Zunge oder Wangen mit kleinen Lanzen.\n\nNach Mauritius kamen Tamilen schon ab 1727 als Handwerker, die meisten aber nach 1835 als Vertragsarbeiter für die Zuckerrohrfelder: Rund ein Viertel aller indischen Vertragsarbeiter stammte aus der Region Madras. Thaipoosam ist ihr wichtigstes Fest, mit großen Prozessionen zu den Murugan-Tempeln der Insel.",
+      "fr": "Thaipoosam rappelle la victoire du dieu Murugan sur le démon Surapadman. Murugan combattit avec une lance divine, le vel, que lui avait donnée sa mère Parvati. La fête a lieu à la pleine lune du mois tamoul de Thai.\n\nLe cavadee (kavadi) est un fardeau que les fidèles prennent sur eux pour implorer l'aide de Murugan, souvent pour un proche malade, ou pour s'acquitter d'une dette spirituelle. Avant, ils jeûnent, mangent végétarien et prient régulièrement. Certains se percent la peau, la langue ou les joues de petites lances.\n\nLes Tamouls sont arrivés à Maurice dès 1727 comme artisans, mais surtout après 1835 comme travailleurs engagés dans les champs de canne : environ un quart de tous les engagés indiens venaient de la région de Madras. Thaipoosam est leur principale fête, avec de grandes processions vers les temples de Murugan de l'île.",
+      "en": "Thaipoosam marks the victory of the god Murugan over the demon Surapadman. Murugan fought with a divine spear, the vel, given to him by his mother Parvati. It is celebrated at the full moon of the Tamil month of Thai.\n\nThe cavadee (kavadi) is a burden that devotees take on to ask Murugan for help, often for a sick relative, or to settle a spiritual debt. Beforehand they fast, eat vegetarian food and pray regularly. Some pierce their skin, tongue or cheeks with small spears.\n\nTamils first came to Mauritius as craftsmen from 1727, but most arrived after 1835 as indentured labourers for the sugar cane fields: around a quarter of all Indian indentured labourers came from the Madras region. Thaipoosam is their most important festival, with large processions to the island’s Murugan temples."
+     },
+     "wo": {
+      "de": "Prozessionen mit dem Cavadee vom Fluss zu den Murugan-Tempeln (Kovil) im ganzen Land. Die größte führt zum Tempel Kovil Montagne; jeder Tempel hat sein eigenes Programm.",
+      "fr": "Processions avec le cavadee de la rivière jusqu'aux temples de Murugan (kovil) dans tout le pays. La plus grande mène au Kovil Montagne ; chaque temple a son propre programme.",
+      "en": "Processions with the cavadee from the river to the Murugan temples (kovil) across the country. The largest goes to the Kovil Montagne temple; each temple has its own programme."
+     },
+     "traeger": {
+      "de": "Die Mauritius Tamil Temples Federation koordiniert die Feiern landesweit, auch mit den Behörden für die Sicherheit. Der Mauritius Tamil Cultural Centre Trust veranstaltet begleitende Kulturprogramme.",
+      "fr": "La Mauritius Tamil Temples Federation coordonne les célébrations dans tout le pays, notamment avec les autorités pour la sécurité. Le Mauritius Tamil Cultural Centre Trust organise des programmes culturels.",
+      "en": "The Mauritius Tamil Temples Federation coordinates the celebrations nationwide, including with the authorities on security. The Mauritius Tamil Cultural Centre Trust organises accompanying cultural programmes."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Le Mauricien – Thaipoosam Cavadee",
+       "url": "https://lemauricien.com/article/thaipoosam-cavadee-f%C3%AAte-reconnaissance-et-d%C3%A9votion"
+      },
+      {
+       "name": "Regierung – Thaipoosam Cavadee 2024",
+       "url": "https://govmu.org/EN/newsgov/SitePages/Thaipoosam-Cavadee-2024--Musical-artists-from-Chennai-to-perform-from-18-to-22-January-in-Mauritius.aspx"
+      }
+     ]
+    },
+    {
+     "id": "abschaffung-sklaverei",
+     "gruppe": "national",
+     "name": {
+      "de": "Abschaffung der Sklaverei",
+      "fr": "Abolition de l'esclavage",
+      "en": "Abolition of Slavery"
+     },
+     "kalender": {
+      "de": "1. Februar",
+      "fr": "1er février",
+      "en": "1 February"
+     },
+     "wer": {
+      "de": "Landesweites Gedenken, besonders der kreolischen Bevölkerung (rund 27 Prozent).",
+      "fr": "Commémoration nationale, en particulier pour la population créole (environ 27 %).",
+      "en": "A national commemoration, especially for the Creole population (around 27%)."
+     },
+     "text": {
+      "de": "Erinnert an das Ende der Sklaverei auf Mauritius 1835. Viele Kreolen stammen von Menschen ab, die aus Afrika und Madagaskar als Sklaven auf die Insel gebracht wurden.",
+      "fr": "Rappelle la fin de l'esclavage à Maurice en 1835. Beaucoup de Créoles descendent de personnes amenées d'Afrique et de Madagascar comme esclaves.",
+      "en": "Marks the end of slavery in Mauritius in 1835. Many Creoles are descended from people brought to the island as slaves from Africa and Madagascar."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Le_Morne_Brabant",
+     "hintergrund": {
+      "de": "Unter niederländischer und vor allem französischer Herrschaft wurden Menschen aus Afrika, vor allem aus dem Gebiet des heutigen Mosambik, und aus Madagaskar als Sklaven nach Mauritius gebracht, um auf den Plantagen zu arbeiten. Am 1. Februar 1835 wurde die Sklaverei in der britischen Kolonie abgeschafft.\n\nEng mit dem Tag verbunden ist der Berg Le Morne Brabant im Südwesten der Insel. Dorthin flohen entlaufene Sklaven, die Marrons. Der Überlieferung nach stürzten sich Geflüchtete in den Tod, als nach der Befreiung Polizisten anrückten, weil sie fürchteten, wieder versklavt zu werden. Le Morne ist heute UNESCO-Welterbe.\n\nDie Nachfahren der Versklavten bilden einen großen Teil der kreolischen Bevölkerung, rund ein Viertel der Einwohner. Der 1. Februar ist für sie ein Tag der Erinnerung.",
+      "fr": "Sous la domination néerlandaise puis surtout française, des personnes venues d'Afrique, principalement de l'actuel Mozambique, et de Madagascar furent amenées à Maurice comme esclaves pour travailler dans les plantations. Le 1er février 1835, l'esclavage fut aboli dans la colonie britannique.\n\nLa montagne du Morne Brabant, dans le sud-ouest de l'île, est étroitement liée à cette date. Des esclaves en fuite, les marrons, s'y réfugiaient. Selon la tradition, des fugitifs se jetèrent dans le vide à l'arrivée de policiers après l'abolition, craignant d'être de nouveau asservis. Le Morne est aujourd'hui inscrit au patrimoine mondial de l'UNESCO.\n\nLes descendants des esclaves forment une grande partie de la population créole, environ un quart des habitants. Le 1er février est pour eux un jour de mémoire.",
+      "en": "Under Dutch and above all French rule, people from Africa, mainly from what is now Mozambique, and from Madagascar were brought to Mauritius as slaves to work on the plantations. On 1 February 1835 slavery was abolished in the British colony.\n\nThe mountain of Le Morne Brabant in the south-west of the island is closely linked to the date. Runaway slaves, the maroons, fled there. According to tradition, fugitives leapt to their deaths when police arrived after emancipation, fearing they would be enslaved again. Le Morne is now a UNESCO World Heritage Site.\n\nThe descendants of enslaved people make up a large part of the Creole population, around a quarter of the inhabitants. For them, 1 February is a day of remembrance."
+     },
+     "wo": {
+      "de": "Am Vortag Kranzniederlegungen am Bassin des Esclaves in Pamplemousses, an der historischen Stätte Frederik Hendrik in Vieux Grand Port und am Sklavendenkmal in Pointe Canon (Mahébourg). Am 1. Februar eine Zeremonie am Internationalen Denkmal der Sklavenroute in Le Morne und die offizielle Feier am öffentlichen Strand von Le Morne, mit dem Premierminister.",
+      "fr": "La veille, dépôts de gerbes au Bassin des Esclaves à Pamplemousses, au site historique Frederik Hendrik à Vieux Grand Port et au monument aux esclaves de Pointe Canon (Mahébourg). Le 1er février, cérémonie au Monument international de la route de l'esclave au Morne et célébration officielle à la plage publique du Morne, en présence du Premier ministre.",
+      "en": "The day before, wreaths are laid at the Bassin des Esclaves in Pamplemousses, at the Frederik Hendrik historic site in Vieux Grand Port and at the slave monument at Pointe Canon (Mahébourg). On 1 February there is a ceremony at the International Slave Route Monument at Le Morne and the official celebration on Le Morne public beach, attended by the Prime Minister."
+     },
+     "traeger": {
+      "de": "Kulturministerium mit dem Le Morne Heritage Trust Fund, dem Nelson Mandela Centre for African Culture und dem National Heritage Fund.",
+      "fr": "Le ministère des Arts et de la Culture avec le Le Morne Heritage Trust Fund, le Nelson Mandela Centre for African Culture et le National Heritage Fund.",
+      "en": "The Ministry of Arts and Culture with the Le Morne Heritage Trust Fund, the Nelson Mandela Centre for African Culture and the National Heritage Fund."
+     },
+     "quellen": [
+      {
+       "name": "Top FM – 191. Jahrestag",
+       "url": "https://topfm.mu/maurice-commemore-le-191e-anniversaire-de-labolition-de-lesclavage-avec-des-ceremonies-et-un"
+      },
+      {
+       "name": "Maurice Info – 1. Februar 2026",
+       "url": "https://www.maurice-info.mu/2026/02/02/le-devoir-de-memoire-au-coeur-de-lunite-nationale-mauricienne.html"
+      },
+      {
+       "name": "Wikipedia – Mauritian Creoles",
+       "url": "https://en.wikipedia.org/wiki/Mauritian_Creoles"
+      }
+     ]
+    },
+    {
+     "id": "fruehlingsfest",
+     "gruppe": "chinesisch",
+     "name": {
+      "de": "Chinesisches Frühlingsfest",
+      "fr": "Fête du Printemps",
+      "en": "Chinese Spring Festival"
+     },
+     "kalender": {
+      "de": "Januar/Februar, nach chinesischem Kalender",
+      "fr": "janvier/février, selon le calendrier chinois",
+      "en": "January/February, by the Chinese calendar"
+     },
+     "wer": {
+      "de": "Sino-Mauritier, nach Schätzungen rund 3 Prozent der Bevölkerung. Als Religion gaben 2022 nur rund 5.000 Menschen „buddhistisch“ oder „chinesisch“ an.",
+      "fr": "Les Sino-Mauriciens, environ 3 % de la population selon les estimations. En 2022, seules quelque 5 000 personnes ont déclaré « bouddhiste » ou « chinois » comme religion.",
+      "en": "Sino-Mauritians, an estimated 3% of the population. In 2022 only around 5,000 people gave “Buddhist” or “Chinese” as their religion."
+     },
+     "text": {
+      "de": "Das chinesische Neujahr. Rot steht für Glück, Speisen werden reichlich aufgetischt, Verwandte und Freunde bekommen den traditionellen Wachskuchen. Knallkörper sollen böse Geister vertreiben.",
+      "fr": "Le Nouvel An chinois. Le rouge porte bonheur, la table est bien garnie et l'on offre le gâteau cire à la famille et aux amis. Les pétards chassent les mauvais esprits.",
+      "en": "Chinese New Year. Red stands for good fortune, food is piled high and relatives and friends receive the traditional wax cake. Firecrackers are set off to ward off evil spirits."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Chinese_New_Year",
+     "hintergrund": {
+      "de": "Das Frühlingsfest ist das chinesische Neujahr nach dem Mondkalender. Es fällt auf einen Neumond zwischen dem 21. Januar und dem 20. Februar und markiert das Ende des Winters. Traditionell ehrt man dabei Gottheiten und Ahnen.\n\nChinesen kamen in mehreren Wellen nach Mauritius: in den 1780er-Jahren mehr als 3.000 Auswanderer aus Kanton, die in Port-Louis das „Camp des Chinois“ gründeten, im 19. Jahrhundert Händler aus Fujian und Kanton. Ihre Läden fand man bald auf der ganzen Insel. Mauritius ist das einzige Land Afrikas, in dem das Frühlingsfest gesetzlicher Feiertag ist.\n\nIn der Woche davor wird das Haus geputzt. Am Vorabend trifft sich die Familie zum großen Essen, Knallkörper vertreiben böse Geister. Am Neujahrstag verschenkt man den Wachskuchen (Niangao) und rote Umschläge mit Geld; in Chinatown in Port-Louis gibt es Drachen- und Löwentänze.",
+      "fr": "La fête du Printemps est le Nouvel An chinois selon le calendrier lunaire. Elle tombe à une nouvelle lune entre le 21 janvier et le 20 février et marque la fin de l'hiver. Traditionnellement, on y honore les divinités et les ancêtres.\n\nLes Chinois sont arrivés à Maurice par vagues : dans les années 1780, plus de 3 000 émigrants venus de Canton, qui fondèrent le « camp des Chinois » à Port-Louis, puis au XIXe siècle des commerçants du Fujian et de Canton. Leurs boutiques se répandirent bientôt dans toute l'île. Maurice est le seul pays d'Afrique où la fête du Printemps est un jour férié légal.\n\nLa semaine précédente, on fait le grand ménage. La veille, la famille se réunit pour un grand repas, et les pétards chassent les mauvais esprits. Le jour de l'An, on offre le gâteau cire (niangao) et des enveloppes rouges ; à Chinatown, à Port-Louis, ont lieu les danses du dragon et du lion.",
+      "en": "The Spring Festival is Chinese New Year by the lunar calendar. It falls on a new moon between 21 January and 20 February and marks the end of winter. Traditionally, deities and ancestors are honoured.\n\nThe Chinese came to Mauritius in several waves: in the 1780s more than 3,000 emigrants from Canton, who founded the “Camp des Chinois” in Port Louis, and in the 19th century traders from Fujian and Canton. Their shops soon spread across the island. Mauritius is the only country in Africa where the Spring Festival is a statutory public holiday.\n\nIn the week before, the house is cleaned. On New Year’s Eve the family gathers for a big dinner, and firecrackers ward off evil spirits. On New Year’s Day people give wax cake (niangao) and red envelopes with money; in Chinatown in Port Louis there are dragon and lion dances."
+     },
+     "wo": {
+      "de": "Hauptschauplatz ist Chinatown in Port-Louis: am Vorabend eine große Parade, am Neujahrstag Drachen- und Löwentänze. Familien besuchen die Pagoden. Im September folgt das Chinatown Food & Cultural Festival.",
+      "fr": "Le cœur de la fête est Chinatown à Port-Louis : la veille, un grand défilé ; le jour de l'An, danses du dragon et du lion. Les familles se rendent aux pagodes. En septembre a lieu le Chinatown Food & Cultural Festival.",
+      "en": "The main stage is Chinatown in Port Louis: a big parade on the eve, dragon and lion dances on New Year’s Day. Families visit the pagodas. The Chinatown Food & Cultural Festival follows in September."
+     },
+     "traeger": {
+      "de": "Die Parade am Vorabend richtet seit 2018 das Chinesische Kulturzentrum aus, gemeinsam mit der Botschaft der Volksrepublik China, der chinesischen Gemeinschaft und der Stadt Port-Louis. Das Festival im September veranstaltet die Chinese Chamber of Commerce.",
+      "fr": "Depuis 2018, le défilé de la veille est organisé par le Centre culturel chinois avec l'ambassade de Chine, la communauté chinoise et la mairie de Port-Louis. Le festival de septembre est organisé par la Chinese Chamber of Commerce.",
+      "en": "Since 2018 the eve-of-festival parade has been organised by the China Cultural Centre with the Chinese Embassy, the Chinese community and Port Louis City Council. The September festival is organised by the Chinese Chamber of Commerce."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Chinesische Botschaft – Frühlingsfest auf Mauritius",
+       "url": "https://mu.china-embassy.gov.cn/eng/sgxw/201902/t20190225_6578107.htm"
+      },
+      {
+       "name": "ilemaurice.im – Chinatown Festival",
+       "url": "https://www.ilemaurice.im/en/the-chinatown-festival/"
+      }
+     ]
+    },
+    {
+     "id": "maha-shivaratree",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Maha Shivaratree",
+      "fr": "Maha Shivaratree",
+      "en": "Maha Shivaratree"
+     },
+     "kalender": {
+      "de": "Februar/März, nach Hindu-Kalender",
+      "fr": "février/mars, selon le calendrier hindou",
+      "en": "February/March, by the Hindu calendar"
+     },
+     "wer": {
+      "de": "Hindus: 2022 rund 590.000 Menschen, 47,9 Prozent der Bevölkerung.",
+      "fr": "Les hindous : environ 590 000 personnes en 2022, soit 47,9 % de la population.",
+      "en": "Hindus: around 590,000 people in 2022, 47.9% of the population."
+     },
+     "text": {
+      "de": "Fest zu Ehren des Gottes Shiva. Pilger in Weiß tragen geschmückte Holzbögen (Kanwar) zum See Ganga Talao, um dort heiliges Wasser zu schöpfen.",
+      "fr": "Fête en l'honneur du dieu Shiva. Vêtus de blanc, les pèlerins portent des arcs décorés (kanwar) jusqu'au lac de Ganga Talao pour y puiser l'eau sacrée.",
+      "en": "A festival in honour of the god Shiva. Pilgrims dressed in white carry decorated arches (kanwar) to the lake of Ganga Talao to fetch holy water."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Ganga_Talao",
+     "hintergrund": {
+      "de": "Maha Shivaratree, die „große Nacht Shivas“, ehrt einen der drei Hauptgötter des Hinduismus. Das Fest erinnert an die Hochzeit von Shiva und Parvati und an Shivas kosmischen Tanz. Es steht für die Überwindung von Dunkelheit und Unwissenheit; Gläubige fasten, beten und meditieren.\n\nAuf Mauritius ist es das wichtigste hinduistische Fest. Ziel ist der Kratersee Ganga Talao (Grand Bassin) im Süden. Der Überlieferung nach träumte um 1887 ein Priester aus Triolet, dass das Wasser des Sees aus dem Ganges stamme; 1898 zog die erste Pilgergruppe dorthin. Für die Nachfahren der Vertragsarbeiter wurde der See so zur Verbindung mit dem heiligen Fluss in Indien.\n\nBis zu einer halben Million Pilger gehen heute zum See, viele zu Fuß von zu Hause, mit selbst gebauten Kanwar, kleinen Schreinen für Shiva. Am Eingang steht seit 2007 die Shiva-Statue Mangal Mahadev, die höchste Statue der Insel.",
+      "fr": "Maha Shivaratree, la « grande nuit de Shiva », honore l'un des trois grands dieux de l'hindouisme. La fête rappelle le mariage de Shiva et Parvati et la danse cosmique de Shiva. Elle symbolise la victoire sur les ténèbres et l'ignorance ; les fidèles jeûnent, prient et méditent.\n\nÀ Maurice, c'est la fête hindoue la plus importante. Le but est le lac de cratère de Ganga Talao (Grand Bassin), dans le sud. Selon la tradition, vers 1887, un prêtre de Triolet rêva que l'eau du lac venait du Gange ; en 1898, le premier groupe de pèlerins s'y rendit. Pour les descendants des travailleurs engagés, le lac devint ainsi un lien avec le fleuve sacré de l'Inde.\n\nJusqu'à un demi-million de pèlerins se rendent aujourd'hui au lac, beaucoup à pied depuis chez eux, avec des kanwar faits main, de petits autels dédiés à Shiva. À l'entrée se dresse depuis 2007 la statue de Shiva Mangal Mahadev, la plus haute de l'île.",
+      "en": "Maha Shivaratree, the “great night of Shiva”, honours one of the three main gods of Hinduism. The festival recalls the marriage of Shiva and Parvati and Shiva’s cosmic dance. It stands for overcoming darkness and ignorance; devotees fast, pray and meditate.\n\nIn Mauritius it is the most important Hindu festival. The destination is the crater lake of Ganga Talao (Grand Bassin) in the south. According to tradition, around 1887 a priest from Triolet dreamt that the lake’s water came from the Ganges; in 1898 the first group of pilgrims made the journey. For the descendants of the indentured labourers, the lake became a link to the sacred river in India.\n\nUp to half a million pilgrims now go to the lake, many on foot from home, carrying hand-made kanwar, small shrines to Shiva. Since 2007 the Shiva statue Mangal Mahadev, the tallest statue on the island, has stood at the entrance."
+     },
+     "wo": {
+      "de": "Wallfahrt zum Kratersee Ganga Talao (Grand Bassin), oft tagelang zu Fuß mit selbst gebauten Kanwar. Am See werden Opfergaben gebracht und Gebete mit dem Seewasser gesprochen.",
+      "fr": "Pèlerinage au lac de cratère de Ganga Talao (Grand Bassin), souvent à pied pendant plusieurs jours avec des kanwar faits main. Au lac, on dépose des offrandes et l'on prie avec l'eau du lac.",
+      "en": "Pilgrimage to the crater lake of Ganga Talao (Grand Bassin), often on foot for days with hand-made kanwar. At the lake, offerings are made and prayers are said with the lake water."
+     },
+     "traeger": {
+      "de": "Die Wallfahrt organisieren die Hindu Maha Sabha und die Sanatan Dharma Temples Federation. Eine nationale Task Force unter Vorsitz des Premierministers, mit Ministerien und soziokulturellen Verbänden, kümmert sich um Infrastruktur, Sicherheit, Verkehr und Gesundheitsversorgung.",
+      "fr": "Le pèlerinage est organisé par la Hindu Maha Sabha et la Sanatan Dharma Temples Federation. Une task force nationale présidée par le Premier ministre, avec des ministères et des associations socioculturelles, gère infrastructures, sécurité, circulation et services de santé.",
+      "en": "The pilgrimage is organised by the Hindu Maha Sabha and the Sanatan Dharma Temples Federation. A national task force chaired by the Prime Minister, with ministries and socio-cultural associations, handles infrastructure, security, traffic and health services."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Mauritius Times – Grand Bassin",
+       "url": "https://www.mauritiustimes.com/mt/grand-bassin-the-untold-story-of-its-transformation-into-a-national-pilgrimage-site/"
+      },
+      {
+       "name": "allAfrica – National Task Force",
+       "url": "https://allafrica.com/stories/202111260112.html"
+      }
+     ]
+    },
+    {
+     "id": "eid-ul-fitr",
+     "gruppe": "muslimisch",
+     "name": {
+      "de": "Eid-ul-Fitr",
+      "fr": "Eid-ul-Fitr",
+      "en": "Eid-ul-Fitr"
+     },
+     "kalender": {
+      "de": "wandert durch das Jahr, nach islamischem Mondkalender",
+      "fr": "variable, selon le calendrier lunaire musulman",
+      "en": "moves through the year, by the Islamic lunar calendar"
+     },
+     "wer": {
+      "de": "Muslime: 2022 rund 225.000 Menschen, 18,2 Prozent der Bevölkerung.",
+      "fr": "Les musulmans : environ 225 000 personnes en 2022, soit 18,2 % de la population.",
+      "en": "Muslims: around 225,000 people in 2022, 18.2% of the population."
+     },
+     "text": {
+      "de": "Ende des Fastenmonats Ramadan, ein Tag des Danks und der Freude mit besonderen Gebeten in den Moscheen. Der genaue Tag steht erst fest, wenn der Neumond gesichtet ist.",
+      "fr": "Fin du mois de jeûne du ramadan, jour d'action de grâce et de joie avec des prières spéciales dans les mosquées. La date exacte n'est fixée qu'après l'observation de la lune.",
+      "en": "The end of the fasting month of Ramadan, a day of thanksgiving and celebration with special prayers in the mosques. The exact day is only fixed once the new moon has been sighted."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Islam_in_Mauritius",
+     "hintergrund": {
+      "de": "Eid-ul-Fitr ist eines der beiden großen Feste des Islam. Es fällt auf den ersten Tag des Monats Schawwal und beendet den Ramadan, in dem Gläubige von der Morgendämmerung bis Sonnenuntergang fasten. Weil der islamische Kalender ein reiner Mondkalender ist, wandert das Fest jedes Jahr um etwa elf Tage nach vorn.\n\nDie meisten Muslime auf Mauritius stammen von indischen Vertragsarbeitern ab, die ab 1834 vor allem aus Bihar kamen; dazu kamen Händler aus Gujarat. Heute sind rund 18 Prozent der Bevölkerung Muslime.\n\nDer Tag beginnt mit einem gemeinsamen Gebet in der Moschee. Danach besucht man Verwandte, beschenkt sich und isst zusammen.",
+      "fr": "L'Eid-ul-Fitr est l'une des deux grandes fêtes de l'islam. Elle tombe le premier jour du mois de chawwal et clôt le ramadan, pendant lequel les fidèles jeûnent de l'aube au coucher du soleil. Le calendrier musulman étant purement lunaire, la fête avance chaque année d'environ onze jours.\n\nLa plupart des musulmans de Maurice descendent de travailleurs engagés indiens arrivés à partir de 1834, surtout du Bihar ; s'y ajoutent des commerçants du Gujarat. Aujourd'hui, environ 18 % de la population est musulmane.\n\nLa journée commence par une prière commune à la mosquée. On rend ensuite visite à la famille, on échange des cadeaux et on partage des repas.",
+      "en": "Eid-ul-Fitr is one of the two major festivals of Islam. It falls on the first day of the month of Shawwal and ends Ramadan, during which believers fast from dawn to sunset. Because the Islamic calendar is purely lunar, the festival moves forward by about eleven days each year.\n\nMost Muslims in Mauritius are descended from Indian indentured labourers who arrived from 1834, mainly from Bihar; they were joined by traders from Gujarat. Today around 18% of the population is Muslim.\n\nThe day begins with a communal prayer at the mosque. Afterwards people visit relatives, exchange gifts and share meals."
+     },
+     "wo": {
+      "de": "Morgens Gebete in den Moscheen; die größte Versammlung ist an der Jummah-Moschee in Port-Louis. Danach Familienbesuche und Geschenke.",
+      "fr": "Le matin, prières dans les mosquées ; le plus grand rassemblement a lieu à la mosquée Jummah de Port-Louis. Ensuite, visites en famille et cadeaux.",
+      "en": "Morning prayers in the mosques; the largest gathering is at the Jummah Mosque in Port Louis. Then family visits and presents."
+     },
+     "traeger": {
+      "de": "Die Hilal-Kommission der Jummah-Moschee beobachtet den Neumond und verkündet, wann das Fest beginnt. Wird der Mond nicht gesehen, dauert der Ramadan 30 Tage.",
+      "fr": "Le comité Hilal de la mosquée Jummah observe la nouvelle lune et annonce le début de la fête. Si la lune n'est pas observée, le ramadan dure 30 jours.",
+      "en": "The Hilal committee of the Jummah Mosque watches for the new moon and announces when the festival begins. If the moon is not sighted, Ramadan lasts 30 days."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "allAfrica – Eid 2025",
+       "url": "https://fr.allafrica.com/stories/202503300028.html"
+      },
+      {
+       "name": "Jummah Masjid Mauritius",
+       "url": "https://jummahmasjid.org/"
+      }
+     ]
+    },
+    {
+     "id": "unabhaengigkeit",
+     "gruppe": "national",
+     "name": {
+      "de": "Unabhängigkeits- und Republiktag",
+      "fr": "Fête de l'Indépendance et de la République",
+      "en": "Independence and Republic Day"
+     },
+     "kalender": {
+      "de": "12. März",
+      "fr": "12 mars",
+      "en": "12 March"
+     },
+     "wer": {
+      "de": "Alle.",
+      "fr": "Tout le monde.",
+      "en": "Everyone."
+     },
+     "text": {
+      "de": "Nationalfeiertag: Am 12. März 1968 wurde Mauritius von Großbritannien unabhängig, am 12. März 1992 wurde es Republik.",
+      "fr": "Fête nationale : le 12 mars 1968, Maurice est devenue indépendante du Royaume-Uni ; le 12 mars 1992, elle est devenue une république.",
+      "en": "National Day: Mauritius became independent from Britain on 12 March 1968 and a republic on 12 March 1992."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Independence_of_Mauritius",
+     "hintergrund": {
+      "de": "Am 12. März 1968 wurde Mauritius von Großbritannien unabhängig. Vorausgegangen war ein jahrzehntelanger Kampf vor allem der Labour Party (MLP), die 1948 die ersten Wahlen gewann. Auf der Konferenz im Londoner Lancaster House im September 1965 wurde die Unabhängigkeit grundsätzlich vereinbart; erster Premierminister wurde Seewoosagur Ramgoolam.\n\nKurz vor der Unabhängigkeit trennte Großbritannien das Chagos-Archipel ab, ein Streit, der bis heute andauert (siehe Dossier Chagos).\n\nAm 12. März 1992 wurde Mauritius Republik; seitdem ist ein Präsident statt der britischen Königin Staatsoberhaupt. Der Nationalfeiertag erinnert an beide Ereignisse.",
+      "fr": "Le 12 mars 1968, Maurice est devenue indépendante du Royaume-Uni, au terme d'une lutte de plusieurs décennies menée surtout par le Parti travailliste (MLP), vainqueur des premières élections en 1948. L'indépendance fut acquise sur le principe lors de la conférence de Lancaster House à Londres en septembre 1965 ; Seewoosagur Ramgoolam devint le premier Premier ministre.\n\nPeu avant l'indépendance, le Royaume-Uni détacha l'archipel des Chagos, un différend qui dure encore (voir le dossier Chagos).\n\nLe 12 mars 1992, Maurice est devenue une république ; depuis, un président et non plus la reine britannique est chef de l'État. La fête nationale rappelle ces deux événements.",
+      "en": "On 12 March 1968 Mauritius became independent from Britain, after a struggle of several decades led above all by the Labour Party (MLP), which won the first elections in 1948. Independence was agreed in principle at the Lancaster House conference in London in September 1965; Seewoosagur Ramgoolam became the first Prime Minister.\n\nShortly before independence, Britain detached the Chagos Archipelago, a dispute that continues to this day (see the Chagos explainer).\n\nOn 12 March 1992 Mauritius became a republic; since then a president rather than the British queen has been head of state. The national day commemorates both events."
+     },
+     "wo": {
+      "de": "Fahnenzeremonie und Parade auf dem Champ de Mars in Port-Louis, wo die Flagge 1968 zum ersten Mal gehisst wurde, danach Reden und ein Kulturprogramm. Oft ist ein ausländischer Gast dabei, 2025 etwa Indiens Premierminister.",
+      "fr": "Cérémonie du drapeau et défilé au Champ de Mars à Port-Louis, où le drapeau fut hissé pour la première fois en 1968, suivis de discours et d'un spectacle culturel. Un invité étranger est souvent présent, en 2025 par exemple le Premier ministre indien.",
+      "en": "A flag ceremony and parade at the Champ de Mars in Port Louis, where the flag was first raised in 1968, followed by speeches and a cultural programme. There is often a foreign guest of honour, in 2025 for example India’s Prime Minister."
+     },
+     "traeger": {
+      "de": "Die Regierung.",
+      "fr": "Le gouvernement.",
+      "en": "The government."
+     },
+     "quellen": [
+      {
+       "name": "Wikipedia – Champ de Mars Racecourse",
+       "url": "https://en.wikipedia.org/wiki/Champ_de_Mars_Racecourse"
+      },
+      {
+       "name": "Mega Business – 12. März 2025",
+       "url": "https://business.mega.mu/2025/03/10/national-celebrations-of-march-12-narendra-modi-chief-guest-in-mauritius-early-on-the-morning-of-the-11th/"
+      }
+     ]
+    },
+    {
+     "id": "ougadi",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Ougadi",
+      "fr": "Ougadi",
+      "en": "Ougadi"
+     },
+     "kalender": {
+      "de": "März/April, nach Hindu-Kalender",
+      "fr": "mars/avril, selon le calendrier hindou",
+      "en": "March/April, by the Hindu calendar"
+     },
+     "wer": {
+      "de": "Die Telugu-Gemeinschaft (2022 rund 25.000 Menschen mit „Telugu“ als Religionsangabe); am selben Tag die Marathi-Gemeinschaft (rund 19.000) mit Gudi Padwa.",
+      "fr": "La communauté télougou (environ 25 000 personnes ont déclaré « télougou » comme religion en 2022) ; le même jour, la communauté marathi (environ 19 000) avec Gudi Padwa.",
+      "en": "The Telugu community (around 25,000 people gave “Telugu” as their religion in 2022); on the same day the Marathi community (around 19,000) with Gudi Padwa."
+     },
+     "text": {
+      "de": "Neujahrsfest der Telugu-Gemeinschaft; die Marathi-Gemeinschaft feiert zur gleichen Zeit ihr Neujahr Gudi Padwa.",
+      "fr": "Nouvel An de la communauté télougou ; la communauté marathi fête au même moment son Nouvel An, Gudi Padwa.",
+      "en": "New Year of the Telugu community; the Marathi community celebrates its own New Year, Gudi Padwa, at the same time."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Ugadi",
+     "hintergrund": {
+      "de": "Ougadi (Ugadi) ist der erste Tag des Jahres im Hindu-Kalender, am ersten Tag des zunehmenden Mondes im Monat Chaitra. Nach alter Überlieferung gilt er als Jahrestag der Erschaffung der Welt. Jedes Jahr trägt einen eigenen Namen in einem Zyklus von 60 Jahren.\n\nGefeiert wird Ougadi vor allem von der Telugu-Gemeinschaft, deren Vorfahren aus Südindien kamen. Die Marathi-Gemeinschaft feiert am selben Tag ihr Neujahr Gudi Padwa: mit einer geschmückten Fahne (Gudi) vor dem Haus und bunten Bodenbildern (Rangoli).\n\nAuf Mauritius ist der Tag ein landesweiter Feiertag.",
+      "fr": "Ougadi (Ugadi) est le premier jour de l'année du calendrier hindou, le premier jour de la lune croissante du mois de Chaitra. Selon la tradition, c'est l'anniversaire de la création du monde. Chaque année porte un nom propre dans un cycle de 60 ans.\n\nOugadi est surtout fêté par la communauté télougou, dont les ancêtres venaient du sud de l'Inde. La communauté marathi fête le même jour son Nouvel An, Gudi Padwa : avec un étendard décoré (gudi) devant la maison et des dessins colorés au sol (rangoli).\n\nÀ Maurice, c'est un jour férié national.",
+      "en": "Ougadi (Ugadi) is the first day of the year in the Hindu calendar, on the first day of the waxing moon in the month of Chaitra. According to old tradition it is the anniversary of the creation of the world. Each year has its own name in a 60-year cycle.\n\nOugadi is celebrated mainly by the Telugu community, whose ancestors came from southern India. The Marathi community celebrates its New Year, Gudi Padwa, on the same day, with a decorated flag (gudi) in front of the house and colourful floor patterns (rangoli).\n\nIn Mauritius it is a nationwide public holiday."
+     },
+     "wo": {
+      "de": "Vor allem zu Hause: Das Haus wird geputzt und mit Mangoblättern geschmückt, die Familie nimmt ein rituelles Ölbad und trägt neue Kleider. Dazu Feiern der Telugu-Vereine im ganzen Land.",
+      "fr": "Surtout à la maison : on nettoie la maison et on la décore de feuilles de manguier, la famille prend un bain d'huile rituel et porte des vêtements neufs. S'y ajoutent des fêtes des associations télougou dans tout le pays.",
+      "en": "Mainly at home: the house is cleaned and decorated with mango leaves, the family takes a ritual oil bath and wears new clothes. Telugu associations also hold celebrations across the country."
+     },
+     "traeger": {
+      "de": "Die Mauritius Telugu Maha Sabha mit 98 Zweigvereinen vertritt die Telugu-Gemeinschaft und bestätigt der Regierung jedes Jahr das Datum.",
+      "fr": "La Mauritius Telugu Maha Sabha, avec 98 branches, représente la communauté télougou et confirme chaque année la date au gouvernement.",
+      "en": "The Mauritius Telugu Maha Sabha, with 98 branches, represents the Telugu community and confirms the date to the government each year."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Mauritius Telugu Maha Sabha",
+       "url": "https://mauritiustelugumahasabha.com/index-html/"
+      },
+      {
+       "name": "Unwind Mauritius – Ougadi",
+       "url": "https://unwindmauritius.com/the-island/culture-and-traditions/hindu-traditions-and-celebrations/ougadi/"
+      },
+      {
+       "name": "Metro India – Ugadi in Mauritius",
+       "url": "https://www.metroindia.net/news/articlenews/ugadi-celebrated-in-mauritius-reflects-telugu-roots-33859"
+      }
+     ]
+    },
+    {
+     "id": "tag-der-arbeit",
+     "gruppe": "national",
+     "name": {
+      "de": "Tag der Arbeit",
+      "fr": "Fête du Travail",
+      "en": "Labour Day"
+     },
+     "kalender": {
+      "de": "1. Mai",
+      "fr": "1er mai",
+      "en": "1 May"
+     },
+     "wer": {
+      "de": "Gewerkschaften, Parteien und Beschäftigte.",
+      "fr": "Syndicats, partis et travailleurs.",
+      "en": "Trade unions, parties and workers."
+     },
+     "text": {
+      "de": "Wie in vielen Ländern ein Tag der Solidarität mit den Arbeitnehmerinnen und Arbeitnehmern.",
+      "fr": "Comme dans de nombreux pays, une journée de solidarité avec les travailleurs.",
+      "en": "As in many countries, a day of solidarity with workers."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Labour_Day",
+     "hintergrund": {
+      "de": "Der 1. Mai erinnert weltweit an den Kampf der Arbeiterbewegung für bessere Arbeitsbedingungen.\n\nAuf Mauritius wurde er am 1. Mai 1938 zum ersten Mal begangen, in einer Zeit, in der Arbeiter auf den Zuckerrohrplantagen um ihre sozialen, politischen und wirtschaftlichen Rechte kämpften. Seit 1950 ist er gesetzlicher Feiertag. Durchgesetzt haben das vor allem Guy Rozemont, Maurice Curé, Pandit Sahadeo und Emmanuel Anquetil, Gründerfiguren der Labour Party und der Gewerkschaften.",
+      "fr": "Le 1er mai rappelle partout dans le monde la lutte du mouvement ouvrier pour de meilleures conditions de travail.\n\nÀ Maurice, il fut célébré pour la première fois le 1er mai 1938, à une époque où les travailleurs des plantations de canne luttaient pour leurs droits sociaux, politiques et économiques. Il est férié depuis 1950. On le doit surtout à Guy Rozemont, Maurice Curé, Pandit Sahadeo et Emmanuel Anquetil, figures fondatrices du Parti travailliste et des syndicats.",
+      "en": "1 May commemorates the labour movement’s struggle for better working conditions around the world.\n\nIn Mauritius it was first marked on 1 May 1938, at a time when workers on the sugar plantations were fighting for their social, political and economic rights. It has been a public holiday since 1950, thanks above all to Guy Rozemont, Maurice Curé, Pandit Sahadeo and Emmanuel Anquetil, founding figures of the Labour Party and the trade unions."
+     },
+     "wo": {
+      "de": "Traditionell große Kundgebungen der Parteien in Port-Louis, Rose-Hill und Vacoas, seit die MMM 1975 nach dem Ende eines Versammlungsverbots ihre erste Kundgebung abhielt; dazu Veranstaltungen der Gewerkschaften. 2026 blieben die großen Parteikundgebungen aus, es gab Gewerkschaftstreffen, Kranzniederlegungen und ein Konzert in Port-Louis.",
+      "fr": "Traditionnellement, grands meetings des partis à Port-Louis, Rose-Hill et Vacoas, depuis que le MMM tint son premier rassemblement en 1975 après la levée d'une interdiction ; s'y ajoutent les manifestations syndicales. En 2026, pas de grands meetings : rassemblements syndicaux, dépôts de gerbes et un concert à Port-Louis.",
+      "en": "Traditionally big party rallies in Port Louis, Rose-Hill and Vacoas, ever since the MMM held its first rally in 1975 after a ban on gatherings was lifted, plus trade union events. In 2026 there were no big party rallies, but union gatherings, wreath-layings and a concert in Port Louis."
+     },
+     "traeger": {
+      "de": "Parteien und Gewerkschaften.",
+      "fr": "Partis et syndicats.",
+      "en": "Parties and trade unions."
+     },
+     "quellen": [
+      {
+       "name": "MBC – Kundgebungen zum 1. Mai",
+       "url": "https://www.mbcradio.tv/article/comme-le-veut-la-tradition-les-partis-politiques-organisent-des-meetings-pour-marquer-le-1er"
+      },
+      {
+       "name": "Défi Media – 1. Mai der Gewerkschaften",
+       "url": "https://defimedia.info/1er-mai-les-syndicats-reprennent-la-parole-loin-des-tribunes-politiques"
+      },
+      {
+       "name": "Le Mauricien – Le 1er mai à Maurice",
+       "url": "https://www.lemauricien.com/actualites/societe/le-1er-mai-a-maurice-ce-quon-a-oublie/706017/"
+      }
+     ]
+    },
+    {
+     "id": "mariae-himmelfahrt",
+     "gruppe": "christlich",
+     "name": {
+      "de": "Mariä Himmelfahrt",
+      "fr": "Assomption",
+      "en": "Assumption"
+     },
+     "kalender": {
+      "de": "15. August, nur in geraden Jahren",
+      "fr": "15 août, les années paires seulement",
+      "en": "15 August, in even years only"
+     },
+     "wer": {
+      "de": "Katholiken: 2022 rund 308.000 Menschen, 24,9 Prozent der Bevölkerung.",
+      "fr": "Les catholiques : environ 308 000 personnes en 2022, soit 24,9 % de la population.",
+      "en": "Catholics: around 308,000 people in 2022, 24.9% of the population."
+     },
+     "text": {
+      "de": "Katholischer Feiertag. Er ist nur jedes zweite Jahr arbeitsfrei; in den ungeraden Jahren ist stattdessen Allerheiligen Feiertag.",
+      "fr": "Fête catholique. Elle n'est fériée qu'une année sur deux ; les années impaires, c'est la Toussaint qui est fériée.",
+      "en": "A Catholic holiday. It is a day off only every other year; in odd years All Saints’ Day is the holiday instead."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Assumption_of_Mary",
+     "hintergrund": {
+      "de": "Nach katholischer Lehre wurde Maria, die Mutter Jesu, am Ende ihres Lebens mit Leib und Seele in den Himmel aufgenommen. Papst Pius XII. erklärte das 1950 zum Dogma, gefeiert wird es aber schon seit dem 6. Jahrhundert. Der 15. August ist das älteste Marienfest.\n\nAuf Mauritius ist der Tag nur in geraden Jahren arbeitsfrei. Als Anfang der 2000er-Jahre der 1. Februar und der 2. November neue Feiertage wurden, beschloss die Regierung, Mariä Himmelfahrt und Allerheiligen abwechseln zu lassen, damit die Zahl der freien Tage nicht weiter steigt.\n\nRund ein Viertel der Bevölkerung ist katholisch.",
+      "fr": "Selon la doctrine catholique, Marie, mère de Jésus, fut élevée au ciel avec son corps et son âme à la fin de sa vie. Le pape Pie XII en fit un dogme en 1950, mais la fête est célébrée depuis le VIe siècle. Le 15 août est la plus ancienne fête mariale.\n\nÀ Maurice, ce jour n'est chômé que les années paires. Lorsque le 1er février et le 2 novembre devinrent fériés au début des années 2000, le gouvernement décida de faire alterner l'Assomption et la Toussaint pour ne pas augmenter davantage le nombre de jours chômés.\n\nEnviron un quart de la population est catholique.",
+      "en": "According to Catholic teaching, Mary, the mother of Jesus, was taken up body and soul into heaven at the end of her life. Pope Pius XII declared this a dogma in 1950, but the feast has been celebrated since the 6th century. 15 August is the oldest Marian feast.\n\nIn Mauritius the day is a holiday only in even years. When 1 February and 2 November became new public holidays in the early 2000s, the government decided to alternate the Assumption and All Saints’ Day so that the number of days off would not rise any further.\n\nAround a quarter of the population is Catholic."
+     },
+     "wo": {
+      "de": "Messen in den Kirchen, eine wird im Fernsehen übertragen; in den Familien gibt es traditionell den „gâteau Marie“. Bis 1972 zog am 15. August eine große Wallfahrt mit bis zu 10.000 Pilgern zum Monument Marie Reine de la Paix in Port-Louis.",
+      "fr": "Messes dans les églises, dont une retransmise à la télévision ; dans les familles, on prépare traditionnellement le « gâteau Marie ». Jusqu'en 1972, un grand pèlerinage réunissait le 15 août jusqu'à 10 000 fidèles au monument Marie Reine de la Paix à Port-Louis.",
+      "en": "Masses in the churches, one of them broadcast on television; families traditionally make “gâteau Marie”. Until 1972 a large pilgrimage with up to 10,000 people went to the Marie Reine de la Paix monument in Port Louis on 15 August."
+     },
+     "traeger": {
+      "de": "Die katholische Diözese Port-Louis.",
+      "fr": "Le diocèse catholique de Port-Louis.",
+      "en": "The Catholic Diocese of Port Louis."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "allAfrica – Assomption 2026",
+       "url": "https://fr.allafrica.com/stories/202608150022.html"
+      },
+      {
+       "name": "Le Mauricien – 15 août à Marie Reine de la Paix",
+       "url": "https://www.lemauricien.com/article/les-15-aou%CC%82t-a-marie-reine-de-la-paix-de-1943-a-1955/"
+      },
+      {
+       "name": "Le Mauricien – Assomption",
+       "url": "https://www.lemauricien.com/actualites/societe/ce-lundi-15-aout-les-catholiques-celebrent-lassomption-de-marie/508160/"
+      }
+     ]
+    },
+    {
+     "id": "ganesh-chaturthi",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Ganesh Chaturthi",
+      "fr": "Ganesh Chaturthi",
+      "en": "Ganesh Chaturthi"
+     },
+     "kalender": {
+      "de": "August/September, nach Hindu-Kalender",
+      "fr": "août/septembre, selon le calendrier hindou",
+      "en": "August/September, by the Hindu calendar"
+     },
+     "wer": {
+      "de": "Die Marathi-Gemeinschaft (2022 rund 19.000 Menschen mit „Marathi“ als Religionsangabe) und viele weitere Hindus.",
+      "fr": "La communauté marathi (environ 19 000 personnes ont déclaré « marathi » comme religion en 2022) et beaucoup d'autres hindous.",
+      "en": "The Marathi community (around 19,000 people gave “Marathi” as their religion in 2022) and many other Hindus."
+     },
+     "text": {
+      "de": "Geburtstag des Gottes Ganesha, der für Weisheit steht und Hindernisse aus dem Weg räumt. Gefeiert am vierten Tag des Mondmonats.",
+      "fr": "Anniversaire du dieu Ganesh, symbole de sagesse, qui écarte les obstacles. Célébré le quatrième jour du mois lunaire.",
+      "en": "The birthday of the god Ganesha, who stands for wisdom and removes obstacles. Celebrated on the fourth day of the lunar month."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi",
+     "hintergrund": {
+      "de": "Ganesh Chaturthi feiert den elefantenköpfigen Gott Ganesha: den Gott der Neuanfänge, der Weisheit und des Glücks, der Hindernisse aus dem Weg räumt. Deshalb wird er zu Beginn neuer Vorhaben angerufen.\n\nZum Fest werden Ganesha-Figuren zu Hause und auf geschmückten Bühnen aufgestellt. Gläubige beten, fasten und teilen Süßigkeiten, besonders Modak, die Lieblingsspeise Ganeshas. Zum Abschluss werden die Figuren mit Musik und Gesang in einer Prozession zum Wasser gebracht und in einem Fluss oder im Meer versenkt.\n\nDas Fest kam mit der Marathi-Gemeinschaft aus dem heutigen Maharashtra. Auf Mauritius wird es seit 1896 gefeiert und ist heute gesetzlicher Feiertag.",
+      "fr": "Ganesh Chaturthi célèbre le dieu à tête d'éléphant Ganesh : dieu des nouveaux départs, de la sagesse et de la chance, qui écarte les obstacles. On l'invoque donc au début de toute entreprise nouvelle.\n\nPour la fête, des statues de Ganesh sont installées à la maison et sur des estrades décorées. Les fidèles prient, jeûnent et partagent des douceurs, notamment le modak, mets préféré de Ganesh. À la fin, les statues sont portées en procession, avec musique et chants, puis immergées dans une rivière ou dans la mer.\n\nLa fête est arrivée avec la communauté marathi, originaire de l'actuel Maharashtra. Elle est célébrée à Maurice depuis 1896 et est aujourd'hui fériée.",
+      "en": "Ganesh Chaturthi celebrates the elephant-headed god Ganesha: the god of new beginnings, wisdom and fortune, who removes obstacles. That is why he is invoked at the start of new undertakings.\n\nFor the festival, Ganesha figures are set up at home and on decorated stages. Devotees pray, fast and share sweets, especially modak, Ganesha’s favourite food. At the end, the figures are carried in procession with music and chanting and immersed in a river or the sea.\n\nThe festival came with the Marathi community from what is now Maharashtra. It has been celebrated in Mauritius since 1896 and is now a public holiday."
+     },
+     "wo": {
+      "de": "Ganesha-Figuren zu Hause und in den Tempeln, eine nationale Feier an wechselnden Orten (etwa Mont-Roches oder La Vanille, Vacoas). Zum Abschluss werden die Figuren an Stränden wie Pierrefonds und Bain-des-Dames oder an Flüssen versenkt.",
+      "fr": "Statues de Ganesh à la maison et dans les temples, célébration nationale dans des lieux changeants (par exemple Mont-Roches ou La Vanille, Vacoas). À la fin, les statues sont immergées sur des plages comme Pierrefonds et Bain-des-Dames ou dans des rivières.",
+      "en": "Ganesha figures at home and in temples, and a national celebration at changing venues (for example Mont-Roches or La Vanille, Vacoas). At the end the figures are immersed at beaches such as Pierrefonds and Bain-des-Dames or in rivers."
+     },
+     "traeger": {
+      "de": "Die Mauritius Marathi Mandali Federation mit dem Marathi Cultural Centre Trust und der Marathi Speaking Union, zwei Einrichtungen unter dem Kulturministerium.",
+      "fr": "La Mauritius Marathi Mandali Federation avec le Marathi Cultural Centre Trust et la Marathi Speaking Union, deux organismes sous l'égide du ministère des Arts et de la Culture.",
+      "en": "The Mauritius Marathi Mandali Federation with the Marathi Cultural Centre Trust and the Marathi Speaking Union, two bodies under the Ministry of Arts and Culture."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Le Mauricien – Immersion",
+       "url": "https://www.lemauricien.com/actualites/societe/ganesh-chaturthi-ceremonie-dimmersion-a-travers-le-pays/511063/"
+      },
+      {
+       "name": "Kulturministerium – Ganesh Chaturthi",
+       "url": "https://culture.govmu.org/mach/?p=6916"
+      },
+      {
+       "name": "Le Mauricien – Mont-Roches",
+       "url": "https://www.lemauricien.com/actualites/societe/ganesh-chaturthi-des-celebrations-nationales-au-mont-roches-marathi-mitra-mandali-mardi/600127/"
+      }
+     ]
+    },
+    {
+     "id": "divali",
+     "gruppe": "hinduistisch",
+     "name": {
+      "de": "Divali",
+      "fr": "Divali",
+      "en": "Divali"
+     },
+     "kalender": {
+      "de": "Oktober/November, nach Hindu-Kalender",
+      "fr": "octobre/novembre, selon le calendrier hindou",
+      "en": "October/November, by the Hindu calendar"
+     },
+     "wer": {
+      "de": "Hindus: 2022 rund 590.000 Menschen, 47,9 Prozent der Bevölkerung.",
+      "fr": "Les hindous : environ 590 000 personnes en 2022, soit 47,9 % de la population.",
+      "en": "Hindus: around 590,000 people in 2022, 47.9% of the population."
+     },
+     "text": {
+      "de": "Das Lichterfest steht für den Sieg des Guten über das Böse. Früher stellten die Familien Öllämpchen aus Ton vor die Häuser, heute leuchten meist elektrische Lichterketten.",
+      "fr": "La fête des lumières célèbre la victoire du bien sur le mal. Autrefois, les familles plaçaient des lampes à huile en terre devant les maisons ; aujourd'hui, ce sont surtout des guirlandes électriques.",
+      "en": "The festival of lights stands for the victory of good over evil. Families used to place clay oil lamps in front of their homes; today they mostly use electric lights."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Diwali",
+     "hintergrund": {
+      "de": "Divali (Diwali), das Lichterfest, steht für den Sieg des Lichts über die Dunkelheit, des Guten über das Böse und des Wissens über die Unwissenheit. Nach einer der bekanntesten Überlieferungen kehrte an diesem Tag der Gott Rama mit seiner Frau Sita nach Ayodhya zurück, und die Menschen erleuchteten den Weg mit Lampen. Verehrt wird auch Lakshmi, die Göttin des Wohlstands.\n\nDas Fest dauert mehrere Tage im Oktober oder November; der Hauptfeiertag ist auf Mauritius arbeitsfrei. Früher stellten die Familien Öllämpchen aus Ton (Diyas) vor ihre Häuser, heute verwandeln vor allem Lichterketten ganze Straßen in ein Lichtermeer.\n\nFamilien kommen zu einem Festessen zusammen, zünden Feuerwerk und teilen Süßigkeiten und Geschenke.",
+      "fr": "Divali (Diwali), la fête des lumières, célèbre la victoire de la lumière sur les ténèbres, du bien sur le mal et de la connaissance sur l'ignorance. Selon l'une des traditions les plus connues, le dieu Rama revint ce jour-là à Ayodhya avec son épouse Sita, et les habitants éclairèrent son chemin avec des lampes. On honore aussi Lakshmi, déesse de la prospérité.\n\nLa fête dure plusieurs jours en octobre ou novembre ; le jour principal est férié à Maurice. Autrefois, les familles plaçaient des lampes à huile en terre (diyas) devant leur maison ; aujourd'hui, ce sont surtout des guirlandes électriques qui transforment des rues entières en mer de lumières.\n\nLes familles se réunissent autour d'un repas de fête, tirent des feux d'artifice et partagent douceurs et cadeaux.",
+      "en": "Divali (Diwali), the festival of lights, celebrates the victory of light over darkness, good over evil and knowledge over ignorance. According to one of the best-known traditions, the god Rama returned to Ayodhya with his wife Sita on this day, and people lit the way with lamps. Lakshmi, the goddess of prosperity, is also worshipped.\n\nThe festival lasts several days in October or November; the main day is a public holiday in Mauritius. Families used to place clay oil lamps (diyas) in front of their homes; today strings of lights turn whole streets into a sea of light.\n\nFamilies gather for a festive meal, set off fireworks and share sweets and presents."
+     },
+     "wo": {
+      "de": "Lichter an Häusern und Straßen im ganzen Land. Das Kulturministerium veranstaltet in der Woche davor nationale und regionale Divali-Feiern mit Konzerten, zuletzt etwa in Triolet und Souillac.",
+      "fr": "Des lumières sur les maisons et dans les rues de tout le pays. La semaine précédente, le ministère des Arts et de la Culture organise des célébrations nationales et régionales avec des concerts, récemment à Triolet et Souillac.",
+      "en": "Lights on houses and streets across the country. In the week before, the Ministry of Arts and Culture holds national and regional Divali celebrations with concerts, recently in Triolet and Souillac."
+     },
+     "traeger": {
+      "de": "Das Kulturministerium, zum Teil mit der Tourismusbehörde (MTPA).",
+      "fr": "Le ministère des Arts et de la Culture, en partie avec l'office du tourisme (MTPA).",
+      "en": "The Ministry of Arts and Culture, partly with the tourism authority (MTPA)."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "Events Mauritius – Divali Celebration",
+       "url": "https://eventsmauritius.travel/en-uk/divali-celebration"
+      },
+      {
+       "name": "Frolic – Divali in Mauritius",
+       "url": "https://frolic.mu/divali-is-around-the-corner-experience-the-indian-festival-of-lights-in-mauritius/"
+      }
+     ]
+    },
+    {
+     "id": "allerheiligen",
+     "gruppe": "christlich",
+     "name": {
+      "de": "Allerheiligen",
+      "fr": "Toussaint",
+      "en": "All Saints’ Day"
+     },
+     "kalender": {
+      "de": "1. November, nur in ungeraden Jahren",
+      "fr": "1er novembre, les années impaires seulement",
+      "en": "1 November, in odd years only"
+     },
+     "wer": {
+      "de": "Katholiken: 2022 rund 308.000 Menschen.",
+      "fr": "Les catholiques : environ 308 000 personnes en 2022.",
+      "en": "Catholics: around 308,000 people in 2022."
+     },
+     "text": {
+      "de": "Katholischer Feiertag im Wechsel mit Mariä Himmelfahrt: Allerheiligen ist in ungeraden Jahren arbeitsfrei, 2027 also direkt vor dem 2. November.",
+      "fr": "Fête catholique en alternance avec l'Assomption : la Toussaint est fériée les années impaires, en 2027 donc juste avant le 2 novembre.",
+      "en": "A Catholic holiday that alternates with the Assumption: All Saints’ Day is a day off in odd years, so in 2027 it falls just before 2 November."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/All_Saints%27_Day",
+     "hintergrund": {
+      "de": "An Allerheiligen ehrt die katholische Kirche alle Heiligen, auch die, die keinen eigenen Gedenktag haben. Den 1. November legte die Kirche im 9. Jahrhundert fest. Am Tag danach, Allerseelen, wird traditionell der Verstorbenen gedacht.\n\nAuf Mauritius ist Allerheiligen nur in ungeraden Jahren arbeitsfrei, im Wechsel mit Mariä Himmelfahrt. In diesen Jahren folgen zwei Feiertage aufeinander: Allerheiligen am 1. und die Ankunft der Vertragsarbeiter am 2. November.",
+      "fr": "À la Toussaint, l'Église catholique honore tous les saints, y compris ceux qui n'ont pas de fête propre. Elle a fixé la date du 1er novembre au IXe siècle. Le lendemain, jour des morts, on se souvient traditionnellement des défunts.\n\nÀ Maurice, la Toussaint n'est chômée que les années impaires, en alternance avec l'Assomption. Ces années-là, deux jours fériés se suivent : la Toussaint le 1er et l'arrivée des travailleurs engagés le 2 novembre.",
+      "en": "On All Saints’ Day the Catholic Church honours all the saints, including those without a feast day of their own. The Church fixed 1 November in the 9th century. The following day, All Souls’ Day, is traditionally devoted to the dead.\n\nIn Mauritius All Saints’ Day is a holiday only in odd years, alternating with the Assumption. In those years two public holidays follow each other: All Saints’ Day on 1 November and the Arrival of Indentured Labourers on 2 November."
+     },
+     "wo": {
+      "de": "Messen in den katholischen Kirchen.",
+      "fr": "Messes dans les églises catholiques.",
+      "en": "Masses in the Catholic churches."
+     },
+     "traeger": {
+      "de": "Die katholische Diözese Port-Louis.",
+      "fr": "Le diocèse catholique de Port-Louis.",
+      "en": "The Catholic Diocese of Port Louis."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      }
+     ]
+    },
+    {
+     "id": "ankunft-vertragsarbeiter",
+     "gruppe": "national",
+     "name": {
+      "de": "Ankunft der Vertragsarbeiter",
+      "fr": "Arrivée des travailleurs engagés",
+      "en": "Arrival of Indentured Labourers"
+     },
+     "kalender": {
+      "de": "2. November",
+      "fr": "2 novembre",
+      "en": "2 November"
+     },
+     "wer": {
+      "de": "Landesweites Gedenken, besonders der Nachfahren der Vertragsarbeiter, rund zwei Drittel der Bevölkerung. Feiertag ist der 2. November seit 2001.",
+      "fr": "Commémoration nationale, en particulier pour les descendants des travailleurs engagés, environ deux tiers de la population. Le 2 novembre est férié depuis 2001.",
+      "en": "A national commemoration, especially for the descendants of the indentured labourers, around two thirds of the population. 2 November has been a public holiday since 2001."
+     },
+     "text": {
+      "de": "Am 2. November 1834 kamen die ersten 36 Vertragsarbeiter aus Kalkutta mit dem Schiff Atlas an. Bis 1920 landeten rund 700.000 indische Vertragsarbeiter im Aapravasi Ghat in Port-Louis; ihre Nachfahren stellen heute die Mehrheit der Bevölkerung.",
+      "fr": "Le 2 novembre 1834, les 36 premiers travailleurs engagés venus de Calcutta arrivent à bord de l'Atlas. Jusqu'en 1920, quelque 700 000 travailleurs engagés indiens débarquent à l'Aapravasi Ghat de Port-Louis ; leurs descendants forment aujourd'hui la majorité de la population.",
+      "en": "On 2 November 1834 the first 36 indentured labourers from Calcutta arrived on the ship Atlas. By 1920 some 700,000 Indian indentured labourers had landed at the Aapravasi Ghat in Port Louis; their descendants now make up the majority of the population."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Aapravasi_Ghat",
+     "hintergrund": {
+      "de": "Mit dem Ende der Sklaverei, auf Mauritius am 1. Februar 1835, brauchten die Zuckerrohrplantagen neue Arbeitskräfte. Die britische Kolonialverwaltung holte sie aus Indien: als Vertragsarbeiter (Indentured Labourers), die sich für meist fünf Jahre verpflichteten. Die ersten 36 kamen schon wenige Monate vorher, am 2. November 1834, mit dem Schiff Atlas an.\n\nMauritius war die erste britische Kolonie, die dieses System im großen Stil nutzte. Allein von 1849 bis 1923 kam rund eine halbe Million Menschen durch das Einwanderungsdepot Aapravasi Ghat in Port-Louis. Die Plantagenbesitzer suchten billigere Arbeitskräfte, weil die befreiten Sklaven höhere Löhne und bessere Lebensbedingungen forderten. Nach Ablauf ihres Vertrags konnten die Arbeiter zurückkehren, die meisten blieben aber: Bis 1922 waren nur rund 160.000 nach Indien zurückgegangen.\n\nHeute haben rund zwei Drittel der Mauritier indische Vorfahren. Das Aapravasi Ghat ist seit 2006 UNESCO-Welterbe; am 2. November finden dort Gedenkfeiern statt.",
+      "fr": "Avec la fin de l'esclavage, à Maurice le 1er février 1835, les plantations de canne avaient besoin de nouveaux bras. L'administration coloniale britannique les fit venir d'Inde : des travailleurs engagés, sous contrat généralement pour cinq ans. Les 36 premiers arrivèrent quelques mois plus tôt déjà, le 2 novembre 1834, à bord de l'Atlas.\n\nMaurice fut la première colonie britannique à recourir à ce système à grande échelle. Rien qu'entre 1849 et 1923, environ un demi-million de personnes passèrent par le dépôt d'immigration de l'Aapravasi Ghat à Port-Louis. Les planteurs cherchaient une main-d'œuvre moins chère, car les anciens esclaves libérés réclamaient de meilleurs salaires et conditions de vie. À la fin de leur contrat, les engagés pouvaient repartir, mais la plupart restèrent : en 1922, seuls quelque 160 000 étaient retournés en Inde.\n\nAujourd'hui, environ deux tiers des Mauriciens ont des ancêtres indiens. L'Aapravasi Ghat est inscrit au patrimoine mondial de l'UNESCO depuis 2006 ; des commémorations s'y tiennent le 2 novembre.",
+      "en": "With the end of slavery, in Mauritius on 1 February 1835, the sugar plantations needed new workers. The British colonial administration brought them from India as indentured labourers, usually bound for five years. The first 36 had already arrived a few months earlier, on 2 November 1834, on the ship Atlas.\n\nMauritius was the first British colony to use this system on a large scale. Between 1849 and 1923 alone, around half a million people passed through the Aapravasi Ghat immigration depot in Port Louis. Planters wanted cheaper labour because the freed slaves were demanding higher wages and better living conditions. At the end of their contracts the labourers could go back, but most stayed: by 1922 only around 160,000 had returned to India.\n\nToday around two thirds of Mauritians have Indian ancestors. The Aapravasi Ghat has been a UNESCO World Heritage Site since 2006; commemorations are held there on 2 November."
+     },
+     "wo": {
+      "de": "Gedenkfeier am Aapravasi Ghat in Port-Louis: Kranzniederlegungen von Präsident, Premierminister, Oppositionsführer, Bürgermeister und Diplomaten, unter anderem Indiens und Südafrikas, dazu Reden und Kulturprogramm.",
+      "fr": "Commémoration à l'Aapravasi Ghat de Port-Louis : dépôts de gerbes par le président, le Premier ministre, le leader de l'opposition, le lord-maire et des diplomates, notamment de l'Inde et de l'Afrique du Sud, suivis de discours et d'un programme culturel.",
+      "en": "A commemoration at the Aapravasi Ghat in Port Louis: wreaths are laid by the President, Prime Minister, Leader of the Opposition, Lord Mayor and diplomats, including those of India and South Africa, followed by speeches and a cultural programme."
+     },
+     "traeger": {
+      "de": "Kulturministerium und Aapravasi Ghat Trust Fund.",
+      "fr": "Le ministère des Arts et de la Culture et l'Aapravasi Ghat Trust Fund.",
+      "en": "The Ministry of Arts and Culture and the Aapravasi Ghat Trust Fund."
+     },
+     "quellen": [
+      {
+       "name": "Kulturministerium – 191. Jahrestag",
+       "url": "https://culture.govmu.org/mach/?p=7296"
+      }
+     ]
+    },
+    {
+     "id": "weihnachten",
+     "gruppe": "christlich",
+     "name": {
+      "de": "Weihnachten",
+      "fr": "Noël",
+      "en": "Christmas"
+     },
+     "kalender": {
+      "de": "25. Dezember",
+      "fr": "25 décembre",
+      "en": "25 December"
+     },
+     "wer": {
+      "de": "Christen: 2022 rund 398.000 Menschen (32,3 Prozent), davon rund 308.000 Katholiken.",
+      "fr": "Les chrétiens : environ 398 000 personnes en 2022 (32,3 %), dont quelque 308 000 catholiques.",
+      "en": "Christians: around 398,000 people in 2022 (32.3%), around 308,000 of them Catholic."
+     },
+     "text": {
+      "de": "Christliches Fest der Geburt Jesu, auf Mauritius mitten im Südsommer. Gefeiert wird weit über die christliche Gemeinschaft hinaus.",
+      "fr": "Fête chrétienne de la naissance de Jésus, à Maurice en plein été austral. Elle est célébrée bien au-delà de la communauté chrétienne.",
+      "en": "The Christian feast of the birth of Jesus, in Mauritius at the height of the southern summer. It is celebrated well beyond the Christian community."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Christmas",
+     "hintergrund": {
+      "de": "Weihnachten feiert die Geburt Jesu Christi und ist eines der wichtigsten christlichen Feste. Die Vorbereitung beginnt mit dem Advent, gefeiert wird am 25. Dezember.\n\nAuf Mauritius fällt Weihnachten in den Hochsommer. Rund ein Drittel der Bevölkerung ist christlich, die meisten katholisch. Kulturell feiern auch viele mit, die nicht christlich sind.",
+      "fr": "Noël célèbre la naissance de Jésus-Christ et compte parmi les plus grandes fêtes chrétiennes. La préparation commence avec l'Avent ; la fête a lieu le 25 décembre.\n\nÀ Maurice, Noël tombe en plein été. Environ un tiers de la population est chrétienne, majoritairement catholique. Mais beaucoup de non-chrétiens la fêtent aussi.",
+      "en": "Christmas celebrates the birth of Jesus Christ and is one of the most important Christian festivals. Preparation begins with Advent, and it is celebrated on 25 December.\n\nIn Mauritius Christmas falls in high summer. Around a third of the population is Christian, most of them Catholic. But many non-Christians celebrate it too."
+     },
+     "wo": {
+      "de": "Weihnachtsmessen in den Kirchen; die Hauptkirche der Katholiken ist die Kathedrale Saint-Louis in Port-Louis, Bischofssitz seit 1847. Im Dezember gibt es große Märkte, etwa am Caudan Waterfront.",
+      "fr": "Messes de Noël dans les églises ; l'église principale des catholiques est la cathédrale Saint-Louis à Port-Louis, siège épiscopal depuis 1847. En décembre ont lieu de grands marchés, par exemple au Caudan Waterfront.",
+      "en": "Christmas masses in the churches; the main Catholic church is Saint-Louis Cathedral in Port Louis, a bishop’s seat since 1847. In December there are big markets, for example at Caudan Waterfront."
+     },
+     "traeger": {
+      "de": "Die katholische Diözese Port-Louis und die anderen Kirchen.",
+      "fr": "Le diocèse catholique de Port-Louis et les autres Églises.",
+      "en": "The Catholic Diocese of Port Louis and the other churches."
+     },
+     "quellen": [
+      {
+       "name": "Statistics Mauritius – Volkszählung 2022",
+       "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+      },
+      {
+       "name": "allAfrica – Kathedrale Saint-Louis",
+       "url": "https://fr.allafrica.com/stories/202508270483.html"
+      },
+      {
+       "name": "Expat.com – Réveillon à Maurice",
+       "url": "https://www.expat.com/fr/expat-mag/12252-votre-premier-reveillon-a-maurice-idees-et-bons-plans-pour-les-fetes.html"
+      }
+     ]
+    }
+   ],
+   "termine": [
+    {
+     "datum": "2026-12-25",
+     "feiertag": "weihnachten"
+    },
+    {
+     "datum": "2027-01-01",
+     "feiertag": "neujahr"
+    },
+    {
+     "datum": "2027-01-02",
+     "feiertag": "neujahr"
+    },
+    {
+     "datum": "2027-01-22",
+     "feiertag": "thaipoosam-cavadee"
+    },
+    {
+     "datum": "2027-02-01",
+     "feiertag": "abschaffung-sklaverei"
+    },
+    {
+     "datum": "2027-02-06",
+     "feiertag": "fruehlingsfest"
+    },
+    {
+     "datum": "2027-03-06",
+     "feiertag": "maha-shivaratree"
+    },
+    {
+     "datum": "2027-03-10",
+     "feiertag": "eid-ul-fitr",
+     "hinweis": {
+      "de": "Datum hängt von der Mondsichtung ab",
+      "fr": "Date selon l'observation de la lune",
+      "en": "Date depends on the moon sighting"
+     },
+     "vorlaeufig": true
+    },
+    {
+     "datum": "2027-03-12",
+     "feiertag": "unabhaengigkeit"
+    },
+    {
+     "datum": "2027-04-07",
+     "feiertag": "ougadi"
+    },
+    {
+     "datum": "2027-05-01",
+     "feiertag": "tag-der-arbeit"
+    },
+    {
+     "datum": "2027-09-05",
+     "feiertag": "ganesh-chaturthi"
+    },
+    {
+     "datum": "2027-09-06",
+     "feiertag": "ganesh-chaturthi",
+     "hinweis": {
+      "de": "Ersatztag nach der Sonntagsregel",
+      "fr": "Jour de remplacement (règle du dimanche)",
+      "en": "Substitute day under the Sunday rule"
+     }
+    },
+    {
+     "datum": "2027-10-29",
+     "feiertag": "divali"
+    },
+    {
+     "datum": "2027-11-01",
+     "feiertag": "allerheiligen"
+    },
+    {
+     "datum": "2027-11-02",
+     "feiertag": "ankunft-vertragsarbeiter"
+    },
+    {
+     "datum": "2027-12-25",
+     "feiertag": "weihnachten"
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Prime Minister’s Office – Public Holidays 2027 (General Notice No. 1088 of 2026)",
+     "url": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
+    },
+    {
+     "name": "Statistics Mauritius – 2022 Housing and Population Census, Vol. II (Tabelle D5)",
+     "url": "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf"
+    },
+    {
+     "name": "Workers' Rights Act 2019 (konsolidiert, Stand 9. August 2025)",
+     "url": "https://labour.govmu.org/Documents/Legislations/THE%20WORKERS%20RIGHTS%20Act%202019/A%20Consolidated%20Version%20of%20the%20Workers'%20Rights%20Act%202019%20as%20at%209%20August%202025.pdf"
+    },
+    {
+     "name": "Economic and Financial Measures (Miscellaneous Provisions) Bill 2026",
+     "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/07/bill1326.pdf"
+    },
+    {
+     "name": "Wikipedia – Culture of Mauritius (Feiertage und Feste)",
+     "url": "https://en.wikipedia.org/wiki/Culture_of_Mauritius"
+    },
+    {
+     "name": "Wikipedia – Mauritius",
+     "url": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+     "name": "Wikipedia – Mauritians of Indian origin",
+     "url": "https://en.wikipedia.org/wiki/Mauritians_of_Indian_origin"
+    },
+    {
+     "name": "Channel Africa – Ankunft der ersten Vertragsarbeiter",
+     "url": "https://www.channelafrica.co.za/channelafrica/news/mauritius-commemorates-first-indentured-labourers/"
+    },
+    {
+     "name": "Office Holidays – Abolition of Slavery",
+     "url": "https://www.officeholidays.com/holidays/mauritius/mauritius-abolition-of-slavery"
+    },
+    {
+     "name": "Westimmo – Feiertage und Rechtslage",
+     "url": "https://real-estate-mauritius.mu/en/mauritius-public-holidays/"
+    },
+    {
+     "name": "Guide Île Maurice – Fêtes et jours fériés",
+     "url": "https://guideilemaurice.fr/fetes-jours-feries-ile-maurice/"
+    },
+    {
+     "name": "Wikipedia – Thaipusam",
+     "url": "https://en.wikipedia.org/wiki/Thaipusam"
+    },
+    {
+     "name": "Wikipedia – Le Morne Brabant",
+     "url": "https://en.wikipedia.org/wiki/Le_Morne_Brabant"
+    },
+    {
+     "name": "Wikipedia – Chinese New Year",
+     "url": "https://en.wikipedia.org/wiki/Chinese_New_Year"
+    },
+    {
+     "name": "Wikipedia – Ganga Talao",
+     "url": "https://en.wikipedia.org/wiki/Ganga_Talao"
+    },
+    {
+     "name": "Wikipedia – Islam in Mauritius",
+     "url": "https://en.wikipedia.org/wiki/Islam_in_Mauritius"
+    },
+    {
+     "name": "Wikipedia – Independence of Mauritius",
+     "url": "https://en.wikipedia.org/wiki/Independence_of_Mauritius"
+    },
+    {
+     "name": "Wikipedia – Ugadi",
+     "url": "https://en.wikipedia.org/wiki/Ugadi"
+    },
+    {
+     "name": "Wikipedia – Labour Day",
+     "url": "https://en.wikipedia.org/wiki/Labour_Day"
+    },
+    {
+     "name": "Wikipedia – Assumption of Mary",
+     "url": "https://en.wikipedia.org/wiki/Assumption_of_Mary"
+    },
+    {
+     "name": "Wikipedia – Ganesh Chaturthi",
+     "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+    },
+    {
+     "name": "Wikipedia – Diwali",
+     "url": "https://en.wikipedia.org/wiki/Diwali"
+    },
+    {
+     "name": "Wikipedia – All Saints' Day",
+     "url": "https://en.wikipedia.org/wiki/All_Saints%27_Day"
+    },
+    {
+     "name": "Wikipedia – Aapravasi Ghat",
+     "url": "https://en.wikipedia.org/wiki/Aapravasi_Ghat"
+    },
+    {
+     "name": "Wikipedia – Christmas",
+     "url": "https://en.wikipedia.org/wiki/Christmas"
+    },
+    {
+     "name": "Wikipedia – Mauritians of Chinese origin",
+     "url": "https://en.wikipedia.org/wiki/Mauritians_of_Chinese_origin"
+    },
+    {
+     "name": "Wikipedia – Tamil Mauritians",
+     "url": "https://en.wikipedia.org/wiki/Tamil_Mauritians"
+    },
+    {
+     "name": "Wikipedia – Mauritian Creoles",
+     "url": "https://en.wikipedia.org/wiki/Mauritian_Creoles"
+    },
+    {
+     "name": "Wikipedia – Maha Shivaratri",
+     "url": "https://en.wikipedia.org/wiki/Maha_Shivaratri"
+    },
+    {
+     "name": "Wikipedia – Eid al-Fitr",
+     "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr"
+    },
+    {
+     "name": "Wikipedia – Indian Arrival Day",
+     "url": "https://en.wikipedia.org/wiki/Indian_Arrival_Day"
+    },
+    {
+     "name": "Wikipedia – Gudi Padwa",
+     "url": "https://en.wikipedia.org/wiki/Gudi_Padwa"
+    },
+    {
+     "name": "allAfrica / L'Express – Feuerwerk",
+     "url": "https://fr.allafrica.com/stories/202512310305.html"
+    },
+    {
+     "name": "allAfrica – Sicherheit",
+     "url": "https://fr.allafrica.com/stories/202512290350.html"
+    },
+    {
+     "name": "Le Mauricien – Thaipoosam Cavadee",
+     "url": "https://lemauricien.com/article/thaipoosam-cavadee-f%C3%AAte-reconnaissance-et-d%C3%A9votion"
+    },
+    {
+     "name": "Regierung – Thaipoosam Cavadee 2024",
+     "url": "https://govmu.org/EN/newsgov/SitePages/Thaipoosam-Cavadee-2024--Musical-artists-from-Chennai-to-perform-from-18-to-22-January-in-Mauritius.aspx"
+    },
+    {
+     "name": "Top FM – 191. Jahrestag",
+     "url": "https://topfm.mu/maurice-commemore-le-191e-anniversaire-de-labolition-de-lesclavage-avec-des-ceremonies-et-un"
+    },
+    {
+     "name": "Maurice Info – 1. Februar 2026",
+     "url": "https://www.maurice-info.mu/2026/02/02/le-devoir-de-memoire-au-coeur-de-lunite-nationale-mauricienne.html"
+    },
+    {
+     "name": "Wikipedia – Mauritian Creoles",
+     "url": "https://en.wikipedia.org/wiki/Mauritian_Creoles"
+    },
+    {
+     "name": "Chinesische Botschaft – Frühlingsfest auf Mauritius",
+     "url": "https://mu.china-embassy.gov.cn/eng/sgxw/201902/t20190225_6578107.htm"
+    },
+    {
+     "name": "ilemaurice.im – Chinatown Festival",
+     "url": "https://www.ilemaurice.im/en/the-chinatown-festival/"
+    },
+    {
+     "name": "Mauritius Times – Grand Bassin",
+     "url": "https://www.mauritiustimes.com/mt/grand-bassin-the-untold-story-of-its-transformation-into-a-national-pilgrimage-site/"
+    },
+    {
+     "name": "allAfrica – National Task Force",
+     "url": "https://allafrica.com/stories/202111260112.html"
+    },
+    {
+     "name": "allAfrica – Eid 2025",
+     "url": "https://fr.allafrica.com/stories/202503300028.html"
+    },
+    {
+     "name": "Jummah Masjid Mauritius",
+     "url": "https://jummahmasjid.org/"
+    },
+    {
+     "name": "Wikipedia – Champ de Mars Racecourse",
+     "url": "https://en.wikipedia.org/wiki/Champ_de_Mars_Racecourse"
+    },
+    {
+     "name": "Mega Business – 12. März 2025",
+     "url": "https://business.mega.mu/2025/03/10/national-celebrations-of-march-12-narendra-modi-chief-guest-in-mauritius-early-on-the-morning-of-the-11th/"
+    },
+    {
+     "name": "Mauritius Telugu Maha Sabha",
+     "url": "https://mauritiustelugumahasabha.com/index-html/"
+    },
+    {
+     "name": "Unwind Mauritius – Ougadi",
+     "url": "https://unwindmauritius.com/the-island/culture-and-traditions/hindu-traditions-and-celebrations/ougadi/"
+    },
+    {
+     "name": "Metro India – Ugadi in Mauritius",
+     "url": "https://www.metroindia.net/news/articlenews/ugadi-celebrated-in-mauritius-reflects-telugu-roots-33859"
+    },
+    {
+     "name": "MBC – Kundgebungen zum 1. Mai",
+     "url": "https://www.mbcradio.tv/article/comme-le-veut-la-tradition-les-partis-politiques-organisent-des-meetings-pour-marquer-le-1er"
+    },
+    {
+     "name": "Défi Media – 1. Mai der Gewerkschaften",
+     "url": "https://defimedia.info/1er-mai-les-syndicats-reprennent-la-parole-loin-des-tribunes-politiques"
+    },
+    {
+     "name": "Le Mauricien – Le 1er mai à Maurice",
+     "url": "https://www.lemauricien.com/actualites/societe/le-1er-mai-a-maurice-ce-quon-a-oublie/706017/"
+    },
+    {
+     "name": "allAfrica – Assomption 2026",
+     "url": "https://fr.allafrica.com/stories/202608150022.html"
+    },
+    {
+     "name": "Le Mauricien – 15 août à Marie Reine de la Paix",
+     "url": "https://www.lemauricien.com/article/les-15-aou%CC%82t-a-marie-reine-de-la-paix-de-1943-a-1955/"
+    },
+    {
+     "name": "Le Mauricien – Assomption",
+     "url": "https://www.lemauricien.com/actualites/societe/ce-lundi-15-aout-les-catholiques-celebrent-lassomption-de-marie/508160/"
+    },
+    {
+     "name": "Le Mauricien – Immersion",
+     "url": "https://www.lemauricien.com/actualites/societe/ganesh-chaturthi-ceremonie-dimmersion-a-travers-le-pays/511063/"
+    },
+    {
+     "name": "Kulturministerium – Ganesh Chaturthi",
+     "url": "https://culture.govmu.org/mach/?p=6916"
+    },
+    {
+     "name": "Le Mauricien – Mont-Roches",
+     "url": "https://www.lemauricien.com/actualites/societe/ganesh-chaturthi-des-celebrations-nationales-au-mont-roches-marathi-mitra-mandali-mardi/600127/"
+    },
+    {
+     "name": "Events Mauritius – Divali Celebration",
+     "url": "https://eventsmauritius.travel/en-uk/divali-celebration"
+    },
+    {
+     "name": "Frolic – Divali in Mauritius",
+     "url": "https://frolic.mu/divali-is-around-the-corner-experience-the-indian-festival-of-lights-in-mauritius/"
+    },
+    {
+     "name": "Kulturministerium – 191. Jahrestag",
+     "url": "https://culture.govmu.org/mach/?p=7296"
+    },
+    {
+     "name": "allAfrica – Kathedrale Saint-Louis",
+     "url": "https://fr.allafrica.com/stories/202508270483.html"
+    },
+    {
+     "name": "Expat.com – Réveillon à Maurice",
+     "url": "https://www.expat.com/fr/expat-mag/12252-votre-premier-reveillon-a-maurice-idees-et-bons-plans-pour-les-fetes.html"
+    }
+   ]
+  }
+ ]
+}

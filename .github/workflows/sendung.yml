@@ -1,25 +1,36 @@
 # Produziert täglich die Nachrichtensendung von Gazet Morisyen als Video
 # (Deutsch, Französisch, Englisch) und legt sie als Artefakt zum Herunterladen ab.
-# 05:20 UTC = 09:20 Uhr Mauritius, nach dem Redaktionslauf um 04:59 UTC.
+# 02:20 UTC = 06:20 Uhr Mauritius, nach dem Redaktionslauf um 02:05 UTC.
+# Pünktlich gestartet wird sie von einer geplanten Claude-Aufgabe (workflow_dispatch); der GitHub-Zeitplan
+# ist nur die Reserve, weil GitHub geplante Läufe oft stundenlang verspätet startet. Doppelte Läufe laden
+# nichts doppelt hoch (vorhandene Titel werden übersprungen) und laufen nacheinander (concurrency).
 name: Nachrichtensendung
 
 on:
   schedule:
-    - cron: '20 5 * * *'
+    - cron: '20 2 * * *'
   workflow_dispatch:
     inputs:
       sprachen:
         description: 'Sprachen (kommagetrennt)'
         required: true
         default: de,fr,en
+      hochladen:
+        description: 'Auf YouTube hochladen (aus = nur Test, Video als Artefakt)'
+        type: boolean
+        default: true
 
 permissions:
   contents: read
 
+concurrency:
+  group: sendung
+  cancel-in-progress: false
+
 jobs:
   sendung:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
@@ -63,12 +74,13 @@ jobs:
         run: python sendung/erzeuge_sendung.py --daten daten.json --stimmen stimmen --ausgabe ausgabe --sprachen "$SPRACHEN"
 
       - name: Auf YouTube hochladen
+        if: github.event_name == 'schedule' || inputs.hochladen
         # Ohne die Secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN wird übersprungen.
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          YT_SICHTBARKEIT: ${{ vars.YT_SICHTBARKEIT || 'private' }}
+          YT_SICHTBARKEIT: ${{ vars.YT_SICHTBARKEIT || 'public' }}
         run: python sendung/youtube_upload.py --ausgabe ausgabe
 
       - name: Datum bestimmen
