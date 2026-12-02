@@ -2990,7 +2990,19 @@
      "name": "L'Express/allAfrica – Des solutions pour renforcer la résilience des zones côtières (5.7.2026)",
      "url": "https://fr.allafrica.com/stories/202607060577.html"
     }
-   ]
+   ],
+   "video": {
+    "youtube": {
+     "de": "GrQ4aJksLj8",
+     "en": "tWYhBEtUhV0",
+     "fr": "8dcvbpI_Ft0"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-kuestenerosion-de.jpg",
+     "en": "/bilder/lernvideo-kuestenerosion-en.jpg",
+     "fr": "/bilder/lernvideo-kuestenerosion-fr.jpg"
+    }
+   }
   }
  ],
  "vorschlaege": []
