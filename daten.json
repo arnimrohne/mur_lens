@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-02T15:50:00+04:00",
- "laeufe": 33,
+ "stand": "2026-12-02T17:25:00+04:00",
+ "laeufe": 34,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -3055,12 +3055,59 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Rentenreform: Expertenkommission fordert grundlegende Neuordnung",
+   "titel": "Gewerkschaft MLC warnt vor Gefahr für erworbene Rechte",
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-12-02T11:40:00+04:00",
+   "aktualisiert": "2026-12-02T16:30:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-02T16:30:00+04:00",
+     "titel": "Gewerkschaft MLC warnt vor Gefahr für erworbene Rechte",
+     "text": "Der Gewerkschaftsdachverband MLC lehnt den Rentenbericht ab. Er biete nicht, was Arbeitnehmer seit Langem fordern, und wiederhole im Wesentlichen bekannte Vorschläge. Die Gewerkschaft sieht zudem Ungleichbehandlungen zulasten von Beschäftigten der Privatwirtschaft und Selbstständigen.\n\nOffen seien außerdem die Folgen der Ablösung der Basisrente durch die Staatsrente und der Integration mehrerer Fonds in den neuen NPPF.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reforme-des-pensions-le-mlc-denonce-une-menace-pour-les-droits-acquis-des-travailleurs"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le MLC dénonce une menace pour les droits acquis",
+       "text": "Le Mauritius Labour Congress (MLC) rejette le rapport sur les pensions. Selon le syndicat, il ne répond pas aux revendications exprimées depuis longtemps et reprend pour l'essentiel des propositions connues.\n\nLe MLC juge aussi que certaines dispositions sont discriminatoires, notamment pour le secteur privé et les indépendants. Il s'interroge sur le remplacement de la BRP par la SAP et sur l'intégration de plusieurs régimes dans le NPPF."
+      },
+      "en": {
+       "titel": "Union MLC warns of threat to acquired rights",
+       "text": "The Mauritius Labour Congress (MLC) rejects the pension report. It says the report falls short of long-standing workers’ demands and mostly repeats known proposals.\n\nThe union also considers some provisions discriminatory, especially for private-sector employees and self-employed workers. It questions the replacement of the BRP by the SAP and the integration of several schemes into the NPPF."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Gewerkschaft MLC lehnt den Rentenbericht ab. Nach ihrer Darstellung bringt er nicht, was Arbeitnehmer seit langem fordern. Sie hält einige Regeln für ungleich, vor allem für Beschäftigte in der Privatwirtschaft und Selbstständige. Offen bleibt laut MLC, wie die Umstellung auf die neue Staatsrente und den neuen Fonds ablaufen soll.",
+       "stichpunkte": [
+        "Gewerkschaft MLC lehnt Rentenbericht ab",
+        "Vorwurf der Ungleichbehandlung",
+        "Umstellung auf neue Staatsrente offen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le syndicat MLC rejette le rapport sur les pensions. Selon lui, il ne répond pas aux revendications attendues depuis longtemps. Il juge certaines règles discriminatoires, surtout pour le privé et les indépendants. Les conditions de la transition vers la nouvelle pension d'État restent floues, selon le syndicat.",
+       "stichpunkte": [
+        "Le syndicat MLC rejette le rapport",
+        "Accusation de traitement inégal",
+        "Transition vers la pension d'État floue"
+       ]
+      },
+      "en": {
+       "sprechtext": "The MLC union rejects the pension report. In its view, it does not deliver what workers have long demanded. It considers some rules discriminatory, especially for private-sector staff and the self-employed. According to the union, the transition to the new State pension remains unclear.",
+       "stichpunkte": [
+        "MLC union rejects the pension report",
+        "Accusation of unequal treatment",
+        "Transition to State pension unclear"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-01T12:00:00+04:00",
      "nurDatum": true,
@@ -3886,11 +3933,58 @@
    "id": "stromreserve-ceb",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Stromnetz auf gelber Alarmstufe: CEB bittet um Stromsparen",
+   "titel": "Gelbe Alarmstufe bleibt: CEB setzt auf Reserve und Hotels",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-02T15:50:00+04:00",
+   "aktualisiert": "2026-12-02T16:35:00+04:00",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-02T16:35:00+04:00",
+     "titel": "Gelbe Alarmstufe bleibt: CEB setzt auf Reserve und Hotels",
+     "text": "Die CEB hält die gelbe Alarmstufe für den Abend aufrecht. Bei Bedarf kann der zusätzliche Motor im Kraftwerk Saint-Louis mit 16 Megawatt zugeschaltet werden.\n\nSiebzehn Hotels haben sich am Programm zur Laststeuerung der CEB beteiligt, um die verfügbare Reserve zu stärken. Die CEB bittet weiterhin, Strom zu sparen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reseau-electrique-le-ceb-maintient-lalerte-jaune-pour-ce-soir"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Alerte jaune maintenue : le CEB mise sur la réserve et les hôtels",
+       "text": "Le CEB maintient l'alerte jaune pour la soirée. Si nécessaire, le moteur supplémentaire de la centrale de Saint-Louis, d'une capacité de 16 mégawatts, pourra être mobilisé.\n\nDix-sept hôtels ont répondu à l'appel du CEB dans le cadre du programme de réponse à la demande, ce qui renforce la réserve. Le CEB appelle toujours à économiser l'électricité."
+      },
+      "en": {
+       "titel": "Yellow alert stays: CEB relies on reserves and hotels",
+       "text": "The CEB keeps the yellow alert in place for the evening. If needed, the additional 16 MW engine at the Saint-Louis station can be brought online.\n\nSeventeen hotels have joined the CEB’s demand response programme, strengthening the available reserve. The CEB continues to ask the public to save electricity."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die gelbe Alarmstufe im Stromnetz gilt auch am Abend weiter. Notfalls kann ein zusätzlicher Motor mit 16 Megawatt im Kraftwerk Saint-Louis zugeschaltet werden. Siebzehn Hotels machen beim Programm zur Laststeuerung mit und stärken so die Reserve. Die CEB bittet weiterhin, Strom zu sparen. Zuvor war die Lage am Mittwoch schon angespannt.",
+       "stichpunkte": [
+        "Gelbe Alarmstufe gilt auch am Abend",
+        "Zusätzlicher Motor mit 16 MW bei Bedarf",
+        "17 Hotels beteiligen sich an Laststeuerung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le réseau reste en alerte jaune pour la soirée. Si nécessaire, le moteur supplémentaire de 16 mégawatts de la centrale de Saint-Louis peut être mobilisé. Dix-sept hôtels participent au programme de réponse à la demande. Le CEB demande toujours d'économiser l'électricité. Auparavant, la situation était déjà tendue mercredi.",
+       "stichpunkte": [
+        "Alerte jaune maintenue pour la soirée",
+        "Moteur supplémentaire de 16 MW si besoin",
+        "17 hôtels dans le programme de réponse"
+       ]
+      },
+      "en": {
+       "sprechtext": "The yellow alert on the grid stays in place for the evening. If needed, an additional 16 MW engine at the Saint-Louis plant can be brought online. Seventeen hotels are taking part in the demand response programme. The CEB continues to ask the public to save electricity. Earlier, the situation had already been tight on Wednesday.",
+       "stichpunkte": [
+        "Yellow alert stays for the evening",
+        "Extra 16 MW engine if needed",
+        "17 hotels join demand response"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-02T12:00:00+04:00",
      "nurDatum": true,
@@ -4024,10 +4118,57 @@
    "rubrik": "umwelt",
    "status": "aktiv",
    "gewicht": 3,
-   "titel": "Streik auf Mülldeponie Mare-Chicose wegen Lohnverzug",
+   "titel": "Deponie Mare-Chicose erneut gestört",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T16:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-02T16:00:00+04:00",
+     "titel": "Deponie Mare-Chicose erneut gestört",
+     "text": "Auf der Abfalldeponie Mare-Chicose sind die Arbeiten erneut gestört. Das Umweltministerium nimmt die Lage nach eigenen Angaben sehr ernst, weil sie sich wiederholt. Die Behörde bleibt nach eigenen Angaben dran, damit der Betrieb schnell wieder normal läuft.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/mare-chicose-gestion-de-dechets-les-operations-de-nouveau-perturbees/724641/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mare-Chicose : les opérations de nouveau perturbées",
+       "text": "Les opérations sur le site de décharge de Mare-Chicose sont de nouveau perturbées. Le ministère de l'Environnement dit prendre très au sérieux une situation qui se répète et rester mobilisé pour un retour à la normale."
+      },
+      "en": {
+       "titel": "Mare-Chicose landfill disrupted again",
+       "text": "Operations at the Mare-Chicose waste site have been disrupted again. The Environment Ministry says it takes the repeated situation very seriously and remains engaged to restore normal operations."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf der Deponie Mare-Chicose ist der Betrieb erneut gestört. Das Umweltministerium sagt, die Lage wiederhole sich und werde sehr ernst genommen. Man bleibe dran, damit die Arbeiten bald wieder normal laufen. Zuvor hatten 95 Beschäftigte der Firma Sotravic wegen verspäteter Löhne gestreikt.",
+       "stichpunkte": [
+        "Deponie Mare-Chicose erneut gestört",
+        "Ministerium nimmt Wiederholung sehr ernst",
+        "Zuvor Streik wegen verspäteter Löhne"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le site de Mare-Chicose est de nouveau perturbé. Le ministère de l'Environnement dit prendre très au sérieux cette situation qui se répète et reste mobilisé. Il veut un retour rapide à la normale. Auparavant, 95 employés de Sotravic avaient cessé le travail faute de salaires.",
+       "stichpunkte": [
+        "Mare-Chicose de nouveau perturbé",
+        "Le ministère prend la répétition très au sérieux",
+        "Auparavant, grève faute de salaires"
+       ]
+      },
+      "en": {
+       "sprechtext": "Operations at Mare-Chicose are disrupted again. The Environment Ministry says it takes the repeated situation very seriously and is working for a swift return to normal. Earlier, 95 Sotravic employees had stopped work because their wages were late.",
+       "stichpunkte": [
+        "Mare-Chicose disrupted again",
+        "Ministry takes repetition very seriously",
+        "Earlier strike over late wages"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-01T12:00:00+04:00",
      "nurDatum": true,
@@ -4443,10 +4584,57 @@
    "rubrik": "politik",
    "status": "aktiv",
    "gewicht": 4,
-   "titel": "Acht Gesetzentwürfe für neue Ermittlungsbehörde National Crime Agency",
+   "titel": "Premier verteidigt NCA: unabhängig, aber vor Gerichten und DPP kontrolliert",
    "erstellt": "2026-12-02T12:00:00+04:00",
-   "aktualisiert": "2026-12-02T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T16:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-01T16:00:00+04:00",
+     "titel": "Premier verteidigt NCA: unabhängig, aber vor Gerichten und dem DPP kontrolliert",
+     "text": "Premierminister Navin Ramgoolam hat die NCA im Parlament rund 100 Minuten lang verteidigt. Er sagte, die Behörde sei unabhängig und solle weitreichende Ermittlungsbefugnisse haben, die aber von den Gerichten und dem Leiter der Staatsanwaltschaft (DPP) begrenzt werden.\n\nNach Ramgoolams Worten ist die NCA keine bloße Umbenennung der Financial Crimes Commission. Sie soll künftig für Finanzkriminalität, Cyberkriminalität und schwere organisierte Kriminalität zuständig sein.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/assemblee-nationale-debats-sur-les-huit-projets-de-loi-sur-la-national-crime-agency-le-pm-no-hidden-agenda-behind-but-a-genuine-attempt-to-combat-crimi/724632/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le PM défend la NCA : indépendante, mais encadrée par les tribunaux et le DPP",
+       "text": "Le Premier ministre Navin Ramgoolam a défendu la NCA pendant près de 100 minutes à l'Assemblée nationale. Il a promis une institution indépendante, dotée de pouvoirs d'enquête étendus, mais encadrés par les tribunaux et le DPP.\n\nSelon lui, la NCA ne se résume pas à un changement de nom de la Financial Crimes Commission. Elle serait compétente pour les crimes financiers, la cybercriminalité et la criminalité organisée grave."
+      },
+      "en": {
+       "titel": "PM defends NCA: independent, but checked by courts and the DPP",
+       "text": "Prime Minister Navin Ramgoolam defended the NCA for nearly 100 minutes in Parliament. He promised an independent institution with wide investigative powers, framed by the courts and the DPP.\n\nHe said the NCA is not merely a renaming of the Financial Crimes Commission. It would handle financial crime, cybercrime and serious organised crime."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Premierminister Navin Ramgoolam hat die NCA im Parlament fast 100 Minuten lang verteidigt. Die Behörde soll unabhängig sein und weitreichende Ermittlungsbefugnisse haben, die aber von Gerichten und dem Leiter der Staatsanwaltschaft begrenzt werden. Ramgoolam betonte, die NCA sei keine bloße Umbenennung der Financial Crimes Commission. Zuvor hatte die Opposition mehr Garantien verlangt.",
+       "stichpunkte": [
+        "Premier verteidigt NCA im Parlament",
+        "Unabhängig, aber durch Gerichte begrenzt",
+        "Keine bloße Umbenennung der FCC"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Premier ministre a défendu la NCA pendant près de 100 minutes à l'Assemblée. Elle doit être indépendante, avec des pouvoirs d'enquête étendus, mais encadrés par les tribunaux et le DPP. Selon lui, il ne s'agit pas d'un simple changement de nom de la FCC. Auparavant, l'opposition réclamait davantage de garanties.",
+       "stichpunkte": [
+        "Le PM défend la NCA à l'Assemblée",
+        "Indépendante, mais encadrée par les tribunaux",
+        "Pas un simple changement de nom de la FCC"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Prime Minister defended the NCA for nearly 100 minutes in Parliament. The agency should be independent with wide investigative powers, but checked by the courts and the DPP. He said it is not simply a renaming of the Financial Crimes Commission. Earlier, the opposition had demanded more guarantees.",
+       "stichpunkte": [
+        "PM defends NCA in Parliament",
+        "Independent, but checked by courts",
+        "Not a mere renaming of the FCC"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-02T12:00:00+04:00",
      "nurDatum": true,
@@ -4681,9 +4869,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-02T15:50:00+04:00",
-  "de": "Das Stromnetz ist am Mittwoch auf gelber Alarmstufe, die CEB bittet um Stromsparen. La Réunion verschärft die Grenzkontrollen wegen der Maul- und Klauenseuche auf Mauritius. Die Regierung will mit acht Gesetzentwürfen eine National Crime Agency schaffen.",
-  "fr": "Le réseau électrique est en alerte jaune ce mercredi, et le CEB appelle à économiser l'électricité. La Réunion renforce ses contrôles aux frontières à cause de la fièvre aphteuse à Maurice. Huit projets de loi visent à créer une National Crime Agency.",
-  "en": "The power grid is on yellow alert this Wednesday, and the CEB is asking the public to save electricity. La Réunion is tightening border checks because of foot-and-mouth disease in Mauritius. Eight bills aim to create a National Crime Agency."
+  "zeit": "2026-12-02T17:25:00+04:00",
+  "de": "Die gelbe Alarmstufe im Stromnetz gilt auch am Abend, die CEB bittet um Stromsparen. Die Deponie Mare-Chicose ist nach Lohnstreik erneut gestört. Die Gewerkschaft MLC lehnt den Rentenbericht ab.",
+  "fr": "L'alerte jaune sur le réseau électrique est maintenue pour la soirée, et le CEB demande toujours d'économiser l'électricité. La décharge de Mare-Chicose est de nouveau perturbée. Le syndicat MLC rejette le rapport sur les pensions.",
+  "en": "The yellow grid alert stays in place for the evening, and the CEB still asks the public to save electricity. Operations at Mare-Chicose are disrupted again. The MLC union rejects the pension report."
  }
 }
