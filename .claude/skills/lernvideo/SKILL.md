@@ -290,6 +290,11 @@ python3 lernvideo_pruefen.py wortsync --video <name> --sprache <de|en|fr> [--zei
   die SRT in YouTube Studio hoch (Untertitel → Datei hochladen → „Mit Zeitangaben“).
 - Sichtbarkeit nachträglich ändern: `nur_sichtbarkeit=true` mit `sichtbarkeit=…` (rendert nicht, lädt nichts neu, setzt
   Sichtbarkeit und Vorschaubild).
+- **YouTube-Upload-Limit** (HTTP 400 `uploadLimitExceeded`): Der Kanal darf nur etwa 10 Videos in 24 Stunden
+  hochladen (fortlaufend gerechnet; die Nachrichtensendung braucht mittwochs und freitags je 3). Deshalb **jede
+  Fassung nur einmal hochladen** – Probeläufe ohne Upload (`hochladen=false`). Bei diesem Fehler nicht wiederholen,
+  sondern im Bericht melden; der nächste Lauf startet den Workflow erneut (schon hochgeladene Titel werden
+  übersprungen) und bindet das Video danach ins Dossier ein.
 - **YouTube-Limit für Vorschaubilder** (HTTP 429 „uploaded too many thumbnails recently“): einige Stunden warten und
   mit `nur_sichtbarkeit=true` erneut setzen; ggf. eine Erinnerung für später anlegen.
 - Workflows über `gh api` starten: `gh api -X POST repos/arnimrohne/mur_lens/actions/workflows/lernvideo.yml/dispatches
