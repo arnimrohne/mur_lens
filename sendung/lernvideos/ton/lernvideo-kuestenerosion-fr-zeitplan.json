@@ -1,0 +1,532 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 11.527301587301586,
+  "saetze": [
+   [
+    0.5,
+    7.849115646258503,
+    "Fin avril 2026, la plage de Tamarin a perdu environ 30 mètres de largeur, sur 150 mètres de long."
+   ],
+   [
+    8.649115646258503,
+    10.727301587301586,
+    "Et Tamarin n'est pas un cas isolé."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 11.527301587301586,
+  "dauer": 14.622312925170068,
+  "saetze": [
+   [
+    0.5,
+    3.5069841269841273,
+    "La côte de rêve de Maurice est-elle en train de disparaître ?"
+   ],
+   [
+    4.306984126984127,
+    9.566303854875283,
+    "Selon les rapports, plus de 32 à plus de 37 kilomètres de côte sont touchés par l'érosion."
+   ],
+   [
+    10.366303854875284,
+    13.222358276643991,
+    "Situation début décembre 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 26.149614512471654,
+  "dauer": 6.907619047619048,
+  "saetze": [
+   [
+    0.5,
+    6.107619047619048,
+    "Une plage n'est pas une terre ferme, mais un stock de sable en perpétuel mouvement."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 33.0572335600907,
+  "dauer": 11.42281179138322,
+  "saetze": [
+   [
+    0.5,
+    6.212108843537415,
+    "La houle, les marées, les cyclones et les courants emportent du sable et le redéposent."
+   ],
+   [
+    7.012108843537415,
+    10.622811791383219,
+    "Tant que cet équilibre est préservé, la plage subsiste."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 44.480045351473926,
+  "dauer": 14.517233560090704,
+  "saetze": [
+   [
+    0.5,
+    6.06734693877551,
+    "En plus, la mer monte : depuis environ trente ans, de quatre à six millimètres par an."
+   ],
+   [
+    6.86734693877551,
+    13.717233560090703,
+    "À Port-Louis, entre 1987 et 2020, la hausse moyenne était de 4,7 millimètres."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 58.99727891156463,
+  "dauer": 10.61795918367347,
+  "saetze": [
+   [
+    0.5,
+    2.9032653061224494,
+    "Les cyclones aggravent la situation."
+   ],
+   [
+    3.703265306122449,
+    9.218004535147392,
+    "Après Belal, en janvier 2024, plusieurs plages présentaient des falaises d'érosion."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 69.6152380952381,
+  "dauer": 8.764126984126984,
+  "saetze": [
+   [
+    0.5,
+    3.8088435374149663,
+    "Les récifs coralliens sont les brise-lames naturels de l'île."
+   ],
+   [
+    4.608843537414966,
+    7.964126984126984,
+    "Ils freinent les vagues avant qu'elles n'atteignent la plage."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 78.37936507936507,
+  "dauer": 11.34154195011338,
+  "saetze": [
+   [
+    0.5,
+    6.38625850340136,
+    "Quand les récifs sont abîmés par le blanchissement des coraux, davantage d'énergie arrive sur la côte."
+   ],
+   [
+    7.18625850340136,
+    10.541541950113379,
+    "À Flic-en-Flac, les récifs sont jugés dégradés."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 89.72090702947845,
+  "dauer": 4.666893424036282,
+  "saetze": [
+   [
+    0.5,
+    3.866893424036282,
+    "Les dunes et la végétation littorale retiennent le sable."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 94.38780045351474,
+  "dauer": 12.316780045351473,
+  "saetze": [
+   [
+    0.5,
+    4.20358276643991,
+    "Les mangroves font aussi partie de la protection naturelle de la côte."
+   ],
+   [
+    5.0035827664399095,
+    11.516780045351473,
+    "L'article de L'Express cite expressément la destruction des mangroves et des dunes parmi les causes de l'érosion."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 106.7045804988662,
+  "dauer": 8.5043537414966,
+  "saetze": [
+   [
+    0.5,
+    7.7043537414965995,
+    "Les herbiers marins, en eau peu profonde, aident aussi : ils contribuent à protéger les plages de sable en limitant l'érosion côtière."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 115.20893424036281,
+  "dauer": 21.62312925170068,
+  "saetze": [
+   [
+    0.5,
+    7.210566893424036,
+    "À Roches-Noires, un essai avec des herbiers marins est en cours depuis juillet 2025, avec trois techniques testées."
+   ],
+   [
+    8.010566893424036,
+    15.638321995464853,
+    "La direction est assurée par l'organisation Reef Conservation, l'Union européenne finance, des groupes hôteliers sont partenaires."
+   ],
+   [
+    16.438321995464854,
+    20.223174603174602,
+    "Après environ dix mois, les premiers résultats sont jugés encourageants."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 136.8320634920635,
+  "dauer": 8.5043537414966,
+  "saetze": [
+   [
+    0.5,
+    7.7043537414965995,
+    "L'homme intervient aussi : bâtiments en bord de mer ou sur les dunes, végétation retirée, véhicules sur le sable."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 145.3364172335601,
+  "dauer": 10.726213151927437,
+  "saetze": [
+   [
+    0.5,
+    5.1439909297052155,
+    "Les murs et les enrochements perturbent le transport du sable le long de la côte."
+   ],
+   [
+    5.943990929705215,
+    9.926213151927437,
+    "La protection d'un endroit peut déplacer le problème vers le tronçon voisin."
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 156.06263038548752,
+  "dauer": 14.495691609977325,
+  "saetze": [
+   [
+    0.5,
+    9.079773242630385,
+    "À Tamarin, en décembre 2025, un canal a été creusé sans autorisation à l'embouchure de la rivière, selon le ministre de l'Environnement."
+   ],
+   [
+    9.879773242630385,
+    13.095736961451246,
+    "Le courant s'est déplacé et la plage s'est effondrée."
+   ]
+  ]
+ },
+ {
+  "nr": 16,
+  "start": 170.55832199546487,
+  "dauer": 14.521587301587301,
+  "saetze": [
+   [
+    0.5,
+    2.171836734693877,
+    "Quelle est l'ampleur du risque ?"
+   ],
+   [
+    2.9718367346938774,
+    4.957142857142857,
+    "C'est ce que montre l'étude MauRisCot."
+   ],
+   [
+    5.757142857142857,
+    13.7215873015873,
+    "Le bureau géologique français BRGM l'a réalisée avec Maurice, et l'agence de développement AFD a versé un million d'euros."
+   ]
+  ]
+ },
+ {
+  "nr": 17,
+  "start": 185.07990929705215,
+  "dauer": 10.435963718820862,
+  "saetze": [
+   [
+    0.5,
+    5.515510204081632,
+    "Elle calcule les risques pour aujourd'hui, pour 2050 et pour 2100."
+   ],
+   [
+    6.315510204081632,
+    9.635963718820861,
+    "Le rapport a été publié en novembre 2025."
+   ]
+  ]
+ },
+ {
+  "nr": 18,
+  "start": 195.515873015873,
+  "dauer": 16.530113378684806,
+  "saetze": [
+   [
+    0.5,
+    7.315056689342403,
+    "Dès 2050, plus de 4 000 unités bâties pourraient être touchées, environ 19 000 en 2100."
+   ],
+   [
+    8.115056689342403,
+    12.027619047619046,
+    "Environ la moitié sont des logements, le reste surtout des hôtels."
+   ],
+   [
+    12.827619047619047,
+    15.730113378684806,
+    "Une unité n'est pas la même chose qu'un bâtiment."
+   ]
+  ]
+ },
+ {
+  "nr": 19,
+  "start": 212.04598639455781,
+  "dauer": 7.542403628117913,
+  "saetze": [
+   [
+    0.5,
+    6.142448979591837,
+    "D'ici 2100, la côte de Flic-en-Flac pourrait reculer de 75 à 120 mètres."
+   ]
+  ]
+ },
+ {
+  "nr": 20,
+  "start": 219.58839002267572,
+  "dauer": 13.37219954648526,
+  "saetze": [
+   [
+    0.5,
+    1.6958276643990928,
+    "Qui est concerné ?"
+   ],
+   [
+    2.495827664399093,
+    9.566303854875283,
+    "Le ministère, les hôtels et les propriétaires, les collectifs citoyens, les riverains et les scientifiques."
+   ],
+   [
+    10.366303854875284,
+    12.57219954648526,
+    "Chaque partie a ses propres intérêts."
+   ]
+  ]
+ },
+ {
+  "nr": 21,
+  "start": 232.960589569161,
+  "dauer": 13.193696145124717,
+  "saetze": [
+   [
+    0.5,
+    6.404036281179138,
+    "Le ministre de l'Environnement, Rajesh Bhagwan, déclare : le laisser-faire n'est plus une option."
+   ],
+   [
+    7.204036281179138,
+    12.393696145124716,
+    "Il propose un organe central de coordination et un code de conduite national pour les plages."
+   ]
+  ]
+ },
+ {
+  "nr": 22,
+  "start": 246.15428571428572,
+  "dauer": 16.136462585034014,
+  "saetze": [
+   [
+    0.5,
+    7.767845804988663,
+    "Les hôtels et les propriétaires veulent préserver la plage et leurs bâtiments, et misent souvent sur des ouvrages de protection."
+   ],
+   [
+    8.567845804988663,
+    15.336462585034013,
+    "MauRisCot recommande de réexaminer ces ouvrages pour les nouvelles constructions et de reculer les installations lorsque c'est possible."
+   ]
+  ]
+ },
+ {
+  "nr": 23,
+  "start": 262.2907482993197,
+  "dauer": 16.715873015873015,
+  "saetze": [
+   [
+    0.5,
+    4.05265306122449,
+    "Des collectifs comme l'AKNL réclament un recul stratégique."
+   ],
+   [
+    4.85265306122449,
+    9.601133786848072,
+    "Seulement environ 15 pour cent du littoral sont des plages officiellement publiques."
+   ],
+   [
+    10.401133786848073,
+    15.915873015873014,
+    "À Bel Ombre, un collectif demande 67 000 mètres carrés de terres de l'État comme plage publique."
+   ]
+  ]
+ },
+ {
+  "nr": 24,
+  "start": 279.0066213151927,
+  "dauer": 11.558367346938775,
+  "saetze": [
+   [
+    0.5,
+    2.438866213151927,
+    "Les riverains veulent aussi agir vite."
+   ],
+   [
+    3.2388662131519275,
+    10.158412698412699,
+    "À Tamarin, en avril, la police a arrêté des travaux de protection menés par un militant, parce qu'ils n'étaient pas autorisés."
+   ]
+  ]
+ },
+ {
+  "nr": 25,
+  "start": 290.5649886621315,
+  "dauer": 9.73936507936508,
+  "saetze": [
+   [
+    0.5,
+    1.4055782312925171,
+    "Que faire ?"
+   ],
+   [
+    2.205578231292517,
+    8.939365079365079,
+    "Des enrochements, des sacs de sable, des gabions, des murs, du rechargement en sable et des dunes replantées."
+   ]
+  ]
+ },
+ {
+  "nr": 26,
+  "start": 300.3043537414966,
+  "dauer": 17.00176870748299,
+  "saetze": [
+   [
+    0.5,
+    11.558866213151926,
+    "Le bilan est mitigé : à Flic-en-Flac, la plage a gagné, de 2009 à 2018, grâce au rechargement, environ 6 571 mètres carrés."
+   ],
+   [
+    12.358866213151927,
+    16.20176870748299,
+    "À Mont-Choisy, elle a continué de reculer malgré les interventions."
+   ]
+  ]
+ },
+ {
+  "nr": 27,
+  "start": 317.3061224489796,
+  "dauer": 18.748707482993197,
+  "saetze": [
+   [
+    0.5,
+    7.849115646258503,
+    "Le programme de protection du gouvernement couvre 33 sites sur 31 kilomètres et doit coûter environ cinq milliards de roupies."
+   ],
+   [
+    8.649115646258503,
+    17.948707482993196,
+    "Pour l'exercice budgétaire 2026 à 2027, quatre milliards de roupies sont prévus pour 11,5 kilomètres sur 17 sites."
+   ]
+  ]
+ },
+ {
+  "nr": 28,
+  "start": 336.0548299319728,
+  "dauer": 10.877142857142857,
+  "saetze": [
+   [
+    0.5,
+    7.291836734693878,
+    "MauRisCot recommande d'élargir la zone tampon, aujourd'hui de 30 mètres, jusqu'à 100 mètres à partir de la ligne des hautes eaux."
+   ],
+   [
+    8.091836734693878,
+    10.077142857142857,
+    "Aujourd'hui, elle ne suffit pas."
+   ]
+  ]
+ },
+ {
+  "nr": 29,
+  "start": 346.93197278911566,
+  "dauer": 12.736054421768708,
+  "saetze": [
+   [
+    0.5,
+    5.254648526077098,
+    "Beaucoup de choses restent ouvertes : est-ce 32 ou 37 kilomètres ?"
+   ],
+   [
+    6.054648526077098,
+    8.063174603174602,
+    "Jusqu'où la côte reculera-t-elle ?"
+   ],
+   [
+    8.863174603174603,
+    11.33609977324263,
+    "Et le programme de protection est-il financé ?"
+   ]
+  ]
+ },
+ {
+  "nr": 30,
+  "start": 359.66802721088436,
+  "dauer": 21.666802721088434,
+  "saetze": [
+   [
+    0.5,
+    6.903265306122449,
+    "La question n'est donc pas seulement de savoir si les plages disparaissent, mais qui fait quoi : protéger ou reculer."
+   ],
+   [
+    7.703265306122449,
+    14.077142857142857,
+    "Pour plus de contexte, toutes les sources et les dernières informations, rendez-vous sur gazet.morisyen.de."
+   ],
+   [
+    14.877142857142857,
+    19.045124716553286,
+    "Et nos informations quotidiennes de Maurice sont ici, sur notre chaîne."
+   ],
+   [
+    19.845124716553286,
+    20.866802721088433,
+    "À bientôt !"
+   ]
+  ]
+ }
+]

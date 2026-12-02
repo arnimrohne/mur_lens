@@ -63,7 +63,22 @@
       "Reservoirs": "[[ rezɛrvoˈaːrs ]]",
       "Reservoire": "[[ rezɛrvoˈaːrə ]]",
       "Reservoiren": "[[ rezɛrvoˈaːrən ]]",
-      "Erdbeben": "Erd Beben"
+      "Erdbeben": "Erd Beben",
+      "MauRisCot": "Mau Ris Ko",
+      "Bhagwan": "Bagwan",
+      "Reef Conservation": "Riif Konsserwäischn",
+      "Eco-Sud": "Eko Süd",
+      "Einzelfall": "[[ ˈaɪntsəlfˈal ]]",
+      "Küste": "[[ kˈystə ]]",
+      "Küsten": "[[ kˈystən ]]",
+      "Zyklone": "[[ tsyːklˈoːnə ]]",
+      "Hotels": "[[ hotˈɛls ]]",
+      "Interesse": "[[ ɪntɜrˈɛsə ]]",
+      "Interessen": "[[ ɪntɜrˈɛsən ]]",
+      "Laisser-faire": "[[ lɛseːfˈɛːr ]]",
+      "Flic-en-Flac": "[[ flˈik ɑ̃ flˈak ]]",
+      "Advent": "[[ ˈatvɛnt ]]",
+      "Waterfront": "[[ vˈɔːtɜfrant ]]"
     },
     "muster": [
       [
@@ -140,7 +155,8 @@
       "Freitag",
       "Samstag",
       "Sonntag",
-      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen"]
+      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen",
+      "Hochsommer", "Feiertag", "Feiertage", "Hauptkirche", "Bischofssitz"]
   },
   "fr": {
     "woerter": {
@@ -157,7 +173,15 @@
       "Trump": "[[ tʁˈœmp ]]",
       "Supreme Court": "Suprime Corte",
       "Bail Act": "Bèil Act",
-      "Kréol": "Kréol"
+      "Kréol": "Kréol",
+      "MauRisCot": "[[ mɔʁiskˈo ]]",
+      "Bhagwan": "Bagouane",
+      "Reef Conservation": "Rif Konsèrvéchone",
+      "Belal": "Bélal",
+      "l'Avent": "[[ lavˈɑ̃ ]]",
+      "Jésus-Christ": "[[ ʒezˈy kʁˈi ]]",
+      "fête": "[[ fˈɛːt ]]",
+      "Waterfront": "[[ wɔtɛʁfʁɔnt ]]"
     },
     "muster": [
       [
@@ -216,9 +240,19 @@
       "Maldives": "[[ mˈɔːldiːvz ]]",
       "Jugnauth": "[[ dʒˈʌɡnɔːt ]]",
       "Ramgoolam": "[[ ɹamɡˈuːlam ]]",
-      "Kréol": "[[ kɹeɪ ˈɒl ]]"
+      "Kréol": "[[ kɹeɪ ˈɒl ]]",
+      "Laissez-faire": "less-ay fair",
+      "2100": "twenty-one hundred",
+      "Bhagwan": "Bahg-wahn",
+      "MauRisCot": "Maw-ris-koh",
+      "Belal": "Beh-lal",
+      "Reef Conservation": "Reef Conservation"
     },
     "muster": [
+      [
+        "\\b2100\\b",
+        "twenty-one hundred"
+      ],
       [
         "\\bRs\\.?\\s?1(?!\\d|[.,]\\d)",
         "one rupee"
@@ -303,6 +337,11 @@
     "La Marie",
     "Line Barracks",
     "Melrose",
+    "Roches-Noires",
+    "Mont-Choisy",
+    "Bel Ombre",
+    "Palmar",
+    "Anse-la-Raie",
     "L'Escalier",
     "Défi Media",
     "L'Express",
@@ -311,6 +350,8 @@
     "Morisien",
     "Assemblée nationale",
     "Port-Mathurin",
-    "morisyen"
+    "morisyen",
+    "Saint-Louis",
+    "Caudan"
   ]
 }

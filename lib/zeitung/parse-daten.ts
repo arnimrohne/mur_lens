@@ -349,6 +349,7 @@ export function parseFeiertage(wert: unknown): DossierFeiertag[] {
       id: roh.id, name, gruppe, kalender: mehrsprachig(roh.kalender), wer: mehrsprachig(roh.wer), text: t,
       hintergrund: mehrsprachig(roh.hintergrund), wo: mehrsprachig(roh.wo), traeger: mehrsprachig(roh.traeger),
       quelle: sichereUrl(roh.quelle), quellen: roh.quellen === undefined ? undefined : parseQuellen(roh.quellen),
+      video: parseDossierVideo(roh.video),
     };
   });
 }

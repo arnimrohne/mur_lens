@@ -128,7 +128,8 @@ die Animation rechnen.
    schicken, Rückmeldung einarbeiten.
 6. **Alle Szenen** animieren, Kontaktbogen prüfen, volles DE-Video schicken.
 7. **Korrekturen** (Timing, Darstellung; Bild neu mit `--zeitplan`), erneut prüfen und schicken.
-8. **EN, dann FR**: je zuerst Ton (`--nur-ton`, Transkript), dann Bild; Texte und `UI`, Prüfungen, schicken.
+8. **EN, dann FR**: je zuerst Ton (`--nur-ton`, Transkript), dann Bild; Texte und `UI`, `ANKER` (EN/FR-Spalte),
+   Wortzeiten (`worte`), Pflichtprüfung `layout` + `wortsync` (siehe Prüfungen), erst dann schicken.
 9. **Vorschaubilder** DE/EN/FR schicken.
 10. **Merge und Upload** über den Workflow (nach Freigabe; abgelegte Tonspuren mit committen), Videos zunächst **privat**. SRT-Dateien aus dem Artefakt
    desselben Laufs holen und dem Menschen geben (er lädt sie in YouTube Studio hoch).
@@ -195,6 +196,31 @@ python3 lernvideo_pruefen.py transkript --mp4 <video> --sprache de --whisper /tm
 - Timing: Element 0,3 s vor dem Satz noch nicht da, 1,2 s danach sichtbar.
 - Transkript: Namen, Zahlen, Daten, Fremdwörter. Whisper verhört sich bei Eigennamen; im Zweifel die Phoneme prüfen
   (`PiperVoice.phonemize`) und dem Menschen kurze Hörproben (einzelne Sätze als WAV/MP4) schicken.
+
+### Pflichtprüfung vor jedem Review, für jede Sprache (Wunsch des Menschen)
+
+Vor jedem Video, das dem Menschen zum Review geschickt wird, in **jeder** Sprache:
+```
+cd sendung
+python3 lernvideo_pruefen.py layout   --video <name> --sprache <de|en|fr> [--zeitplan <zeitplan.json>]
+python3 lernvideo_pruefen.py wortsync --video <name> --sprache <de|en|fr> [--zeitplan <zeitplan.json>]
+```
+- **layout** (Textüberstand): Text über dem Bildrand, über dem Rand seines Kastens (Karten, runde Boxen, PIL-Kästen),
+  sich überdeckende Texte. Muss „Kein Text steht über.“ melden. Lange Titel mit `passend(…)` (schrumpft die Schrift)
+  oder Umbruch (`es.umbrechen`) lösen, nie nur für Deutsch prüfen: EN/FR sind länger.
+- **wortsync** (Schnitt auf Wort): Jeder Einsatz einer Grafik wird mit dem gesprochenen Wort verglichen. Meldet
+  Einsätze in einer Sprechpause, Wort-Anker, die sich nicht finden lassen, und verworfene Stützpunkte. Ziel:
+  „0 Hinweise“. Danach die Liste (Wort vor/nach dem Einsatz) kurz durchsehen, ob Deutsch und Fassung dasselbe Wort
+  meinen.
+- **Einsatzzeiten** stehen im Modul nur einmal, an der deutschen Tonspur: immer `phase(t, T(s, <Sekunden>), …)`, nie
+  eine nackte Zahl. `lernvideo.T` bildet über Satzgrenzen und `ANKER` (deutsches, englisches, französisches Wort je
+  Szene) auf die Wörter der anderen Sprache ab. Reihenfolge der Wörter im EN/FR-Text wie im Deutschen halten (sonst
+  meldet wortsync „Anker nicht gefunden“) oder den Anker weglassen.
+- **Wortzeiten** je Sprache aus der freigegebenen Tonspur erzeugen und mit committen (danach ist alles ohne
+  Spracherkennung reproduzierbar, auch im Workflow):
+  `python3 lernvideo_pruefen.py worte --video <name> --sprache <s> --ton <sprecher.wav|opus> --zeitplan <zeitplan.json>
+  --whisper /tmp/fw/bin/python` → `lernvideos/ton/<STAMM>-<s>-worte.json`. Nach jeder Änderung am Ton neu.
+- Die Spracherkennung liefert je Lauf leicht andere Wörter; Anker nie auf Eigennamen setzen, die sie verhört.
 
 ## Aussprache (Stolperfallen)
 

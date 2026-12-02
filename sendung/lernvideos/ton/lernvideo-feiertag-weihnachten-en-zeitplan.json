@@ -1,0 +1,147 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.365034013605442,
+  "saetze": [
+   [
+    0.5,
+    3.565034013605442,
+    "Christmas in Mauritius, a midsummer feast."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.365034013605442,
+  "dauer": 7.521859410430839,
+  "saetze": [
+   [
+    0.5,
+    3.228344671201814,
+    "Christmas celebrates the birth of Jesus Christ."
+   ],
+   [
+    4.028344671201814,
+    6.721859410430839,
+    "It is one of the most important Christian festivals."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 11.88689342403628,
+  "dauer": 6.907619047619048,
+  "saetze": [
+   [
+    0.5,
+    6.107619047619048,
+    "Preparation begins with Advent, and Christmas is celebrated on 25 December."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 18.794512471655327,
+  "dauer": 5.9143764172335604,
+  "saetze": [
+   [
+    0.5,
+    4.714421768707483,
+    "Mauritius lies in the southern hemisphere, where December is high summer."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 24.70888888888889,
+  "dauer": 14.348526077097505,
+  "saetze": [
+   [
+    0.5,
+    7.930385487528345,
+    "Around 398,000 people in the country are Christians, or 32.3 percent."
+   ],
+   [
+    8.730385487528345,
+    13.548526077097504,
+    "Most of them, around 308,000, are Catholic."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 39.057414965986396,
+  "dauer": 4.823038548752835,
+  "saetze": [
+   [
+    0.5,
+    3.6230839002267574,
+    "But it is celebrated well beyond the Christian community."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 43.88045351473923,
+  "dauer": 10.981632653061224,
+  "saetze": [
+   [
+    0.5,
+    6.479138321995465,
+    "The main Catholic church is Saint-Louis Cathedral in Port Louis, a bishop's seat since 1847."
+   ],
+   [
+    7.279138321995465,
+    10.181632653061223,
+    "Christmas masses are held there and in the other churches."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 54.862086167800456,
+  "dauer": 5.984036281179138,
+  "saetze": [
+   [
+    0.5,
+    4.784081632653061,
+    "In December there are big markets, for example at Caudan Waterfront."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 60.84612244897959,
+  "dauer": 10.487619047619047,
+  "saetze": [
+   [
+    0.5,
+    5.608390022675737,
+    "On the public holiday, government offices, schools and bank branches are closed."
+   ],
+   [
+    6.408390022675737,
+    9.28766439909297,
+    "Anyone who has to work gets at least double pay."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 71.33374149659863,
+  "dauer": 10.327709750566893,
+  "saetze": [
+   [
+    0.5,
+    3.379274376417234,
+    "Christmas is on 25 December every year."
+   ],
+   [
+    4.179274376417234,
+    8.927755102040816,
+    "You can find all public holidays in the explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]
