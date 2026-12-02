@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "stand": "2026-12-02T06:06:00+04:00",
- "laeufe": 30,
+ "laeufe": 31,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -1931,8 +1931,55 @@
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Unerlaubte Wasserentnahme: Pflanzer im Süden erwischt",
+   "titel": "Wetterwarnung für starken Regen aufgehoben",
    "updates": [
+    {
+     "zeit": "2026-12-02T03:00:00+04:00",
+     "titel": "Wetterwarnung für starken Regen aufgehoben",
+     "text": "Der Wetterdienst hat die Warnung vor starken Regenfällen aufgehoben. Die Wolkenlinie westlich der Insel hat sich in der Nacht aufgelöst. Die Wetterlage wird aber weiter beobachtet.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-lavis-de-veille-de-fortes-pluies-maurice-leve"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Levée de l’avis de fortes pluies",
+       "text": "Le service météorologique a levé l’avis de fortes pluies. La ligne nuageuse à l’ouest de l’île s’est dissipée pendant la nuit. Les services continuent toutefois de suivre la situation."
+      },
+      "en": {
+       "titel": "Heavy-rain watch lifted",
+       "text": "The weather service has lifted the heavy-rain watch. The cloud line west of the island dissipated overnight, but conditions are still being monitored."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Wetterwarnung für starke Regenfälle ist aufgehoben. Die Wolkenlinie westlich der Insel hat sich über Nacht aufgelöst. Der Wetterdienst beobachtet die Lage aber weiter. Zuvor hatte eine Warnung vor Starkregen bis Mittwochmorgen gegolten.",
+       "stichpunkte": [
+        "Warnung vor starkem Regen aufgehoben",
+        "Wolkenlinie westlich der Insel aufgelöst",
+        "Wetterdienst beobachtet weiter"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L'avis de fortes pluies est levé à Maurice. La ligne nuageuse à l'ouest de l'île s'est dissipée pendant la nuit. Les services météorologiques continuent de suivre la situation. Auparavant, un avis de fortes pluies était en vigueur jusqu'à mercredi matin.",
+       "stichpunkte": [
+        "Avis de fortes pluies levé",
+        "Ligne nuageuse à l'ouest dissipée",
+        "Services météo suivent la situation"
+       ]
+      },
+      "en": {
+       "sprechtext": "The heavy-rain watch for Mauritius has been lifted. The cloud line west of the island dissipated overnight. Meteorological services are still monitoring conditions. Earlier, a heavy-rain watch had been in force until Wednesday morning.",
+       "stichpunkte": [
+        "Heavy-rain watch lifted",
+        "Cloud line west of the island dissipated",
+        "Weather services keep monitoring"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-01T12:00:00+04:00",
      "nurDatum": true,
@@ -2640,12 +2687,60 @@
   {
    "id": "fieber-aphteuse",
    "rubrik": "umwelt",
-   "titel": "Fieber aphteuse: Virus nachgewiesen, Tests bei 30 Rindern negativ",
-   "status": "archiv",
+   "titel": "Maul- und Klauenseuche: Serotyp SAT 1 vorläufig nachgewiesen",
+   "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-11-28T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T06:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-02T06:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Maul- und Klauenseuche: Serotyp SAT 1 vorläufig nachgewiesen",
+     "text": "Das Ministerium für Agrarindustrie hat ein erstes vorläufiges Ergebnis aus dem französischen Labor Anses erhalten. Die Probe stammt von Rindern einer Farm in Notre-Dame bei Khoyratty. Darin wurde der Serotyp SAT 1 nachgewiesen. Die genaue Stammbestimmung wird für Mitte nächster Woche erwartet.\n\nDie Weltorganisation für Tiergesundheit warnt, dass sich dieser Serotyp zuletzt über Afrika hinaus in Asien, Europa und im Nahen Osten ausgebreitet hat.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/secteur-de-lelevage-fievre-aphteuse-le-serotype-sat-1-identifie/724561/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Fièvre aphteuse : sérotype SAT 1 identifié à titre préliminaire",
+       "text": "Le ministère de l'Agro-industrie a reçu un premier résultat préliminaire de l'Anses, en France. L'échantillon provient de bovins d'une ferme de Notre-Dame, à Khoyratty. Le virus de sérotype SAT 1 y a été identifié. La souche précise est attendue vers le milieu de la semaine prochaine.\n\nSelon l'OMSA, ce sérotype s'est propagé au-delà de l'Afrique, notamment en Asie, en Europe et au Moyen-Orient."
+      },
+      "en": {
+       "titel": "Foot-and-mouth disease: SAT 1 serotype preliminarily identified",
+       "text": "The Agro-Industry Ministry has received a first preliminary result from the French lab Anses. The sample comes from cattle on a farm in Notre-Dame, Khoyratty, where the SAT 1 serotype was identified. The exact strain is expected around the middle of next week.\n\nAccording to the WOAH, this serotype has spread beyond Africa, including to Asia, Europe and the Middle East."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei Rindern auf einer Farm in Notre-Dame bei Khoyratty ist laut einem ersten Laborergebnis aus Frankreich der Serotyp SAT 1 der Maul- und Klauenseuche nachgewiesen worden. Das Ministerium für Agrarindustrie wartet auf die genaue Stammbestimmung, die Mitte nächster Woche erwartet wird. Zuvor war die Seuche auf der Insel bereits Thema.",
+       "stichpunkte": [
+        "Serotyp SAT 1 vorläufig nachgewiesen",
+        "Farm in Notre-Dame bei Khoyratty betroffen",
+        "Genaue Stammbestimmung Mitte nächster Woche"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un premier résultat préliminaire de l'Anses confirme la présence du virus de la fièvre aphteuse de sérotype SAT 1 chez des bovins d'une ferme de Notre-Dame, à Khoyratty. Le ministère attend désormais la souche précise, prévue vers le milieu de la semaine prochaine. Auparavant, la fièvre aphteuse était déjà un sujet d'actualité sur l'île.",
+       "stichpunkte": [
+        "Sérotype SAT 1 identifié à titre préliminaire",
+        "Ferme de Notre-Dame, à Khoyratty, touchée",
+        "Souche précise attendue mi-semaine prochaine"
+       ]
+      },
+      "en": {
+       "sprechtext": "A first preliminary result from the French lab Anses confirms the SAT 1 serotype of foot-and-mouth disease in cattle on a farm in Notre-Dame, Khoyratty. The Agro-Industry Ministry is now waiting for the exact strain, expected around the middle of next week. Earlier, foot-and-mouth disease was already in the news on the island.",
+       "stichpunkte": [
+        "SAT 1 serotype preliminarily identified",
+        "Farm in Notre-Dame, Khoyratty affected",
+        "Exact strain expected mid next week"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-28T12:00:00+04:00",
      "nurDatum": true,
@@ -2746,7 +2841,8 @@
       }
      }
     }
-   ]
+   ],
+   "gewicht": 3
   },
   {
    "id": "lohnschulden-liquidation",
@@ -3637,7 +3733,8 @@
       "quelle": "CEB (laut Generaldirektor)"
      }
     }
-   ]
+   ],
+   "dossier": "energie-ceb"
   },
   {
    "id": "muelldeponie-mare-chicose",
@@ -3879,6 +3976,184 @@
      }
     }
    ]
+  },
+  {
+   "id": "versorgung-nahost",
+   "rubrik": "wirtschaft",
+   "status": "aktiv",
+   "gewicht": 4,
+   "titel": "Versorgung: Drei Monate Vorrat an wichtigen Produkten laut Regierung",
+   "erstellt": "2026-12-02T06:00:00+04:00",
+   "aktualisiert": "2026-12-02T06:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-02T06:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Versorgung: Drei Monate Vorrat an wichtigen Produkten laut Regierung",
+     "text": "Laut Handelsministerium im Parlament reichen die Vorräte an wichtigen Produkten für drei Monate, bei Milch für zwei Monate. Für Treibstoff könne die Staatshandelsgesellschaft notfalls in Ägypten, Singapur oder Europa einkaufen. Gaslieferungen seien vertraglich bis Dezember 2027 gesichert.\n\nDas Gesundheitsministerium überwacht nach eigenen Angaben die Bestände kritischer Medikamente und kann bei Bedarf Notkäufe tätigen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/perturbations-au-moyen-orient-maurice-dispose-de-trois-mois-de-stocks-de-produits-essentiels-et-de"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Approvisionnement : trois mois de stocks de produits essentiels, selon le gouvernement",
+       "text": "Selon le ministre du Commerce au Parlement, les stocks de produits essentiels couvrent trois mois, ceux de lait deux mois. Pour le carburant, la State Trading Corporation peut s'approvisionner en Égypte, à Singapour ou en Europe. Le gaz de cuisson est livré par contrat jusqu'en décembre 2027.\n\nLe ministère de la Santé surveille les stocks de produits critiques et peut procéder à des achats d'urgence."
+      },
+      "en": {
+       "titel": "Supplies: three months of essential stocks, government says",
+       "text": "According to the trade minister in Parliament, stocks of essential products cover three months and milk two months. For fuel, the State Trading Corporation can buy from Egypt, Singapore or Europe if needed. Cooking gas is supplied under contract until December 2027.\n\nThe Health Ministry is monitoring stocks of critical medicines and can make emergency purchases if needed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung sieht die Versorgung des Landes trotz der Spannungen im Nahen Osten als gesichert. Nach Angaben im Parlament reichen die Vorräte an wichtigen Produkten für drei Monate, bei Milch für zwei Monate. Auch Treibstoff sei gesichert, notfalls könne die Staatshandelsgesellschaft in Ägypten, Singapur oder Europa einkaufen. Gaslieferungen seien bis Dezember 2027 vertraglich geregelt.",
+       "stichpunkte": [
+        "Vorrat an wichtigen Produkten: drei Monate",
+        "Milch: zwei Monate Vorrat",
+        "Treibstoff und Gas laut Regierung gesichert"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement assure que l'approvisionnement du pays reste garanti malgré les tensions au Moyen-Orient. Selon le ministre du Commerce, les stocks de produits essentiels couvrent trois mois, ceux de lait deux mois. Pour le carburant, la State Trading Corporation peut se tourner vers l'Égypte, Singapour ou l'Europe. Le gaz de cuisson est livré par contrat jusqu'en décembre 2027.",
+       "stichpunkte": [
+        "Trois mois de stocks pour les produits essentiels",
+        "Deux mois de stocks de lait",
+        "Carburant et gaz garantis selon le gouvernement"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government says the country's supplies remain assured despite tensions in the Middle East. According to the trade minister, stocks of essential products cover three months and milk two months. For fuel, the State Trading Corporation can turn to Egypt, Singapore or Europe. Cooking gas is delivered under contract until December 2027.",
+       "stichpunkte": [
+        "Three months of essential product stocks",
+        "Two months of milk stocks",
+        "Fuel and gas supply assured, government says"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "polizei-risikozulage",
+   "rubrik": "justiz",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Neue Risikozulage für Polizisten: bis 2.080 Rupien im Monat",
+   "erstellt": "2026-12-02T06:00:00+04:00",
+   "aktualisiert": "2026-12-02T06:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-02T06:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Neue Risikozulage für Polizisten: bis 2.080 Rupien im Monat",
+     "text": "Die Risikozulage für Polizisten soll nach Empfehlungen eines Berichts neu geregelt werden. Beamte in Spezialeinheiten könnten bis zu 2.080 Rupien im Monat erhalten, andere Gruppen weniger. In den letzten drei Haushaltsjahren wurden 292,2 Millionen Rupien für die Zulage gezahlt.\n\nPremierminister Navin Ramgoolam sagte im Parlament zudem, der Versicherungsvertrag für Polizisten sei seit dem Regierungswechsel im Jahr 2000 nicht erneuert worden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/police-lindemnite-de-risque-revue"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Prime de risque des policiers : jusqu’à Rs 2 080 par mois",
+       "text": "La prime de risque des policiers doit être revue selon les recommandations d'un rapport. Certains policiers d'unités spéciales pourraient toucher jusqu'à Rs 2 080 par mois, d'autres moins. Sur les trois derniers exercices, Rs 292,2 millions ont été versés.\n\nLe Premier ministre Navin Ramgoolam a indiqué au Parlement qu'un contrat d'assurance des policiers n'avait pas été renouvelé depuis 2000."
+      },
+      "en": {
+       "titel": "Police risk allowance: up to Rs 2,080 a month",
+       "text": "Police risk allowances are to be revised in line with a report’s recommendations. Officers in special units could receive up to Rs 2,080 a month, others less. Rs 292.2 million was paid out over the last three financial years.\n\nPrime Minister Navin Ramgoolam also told Parliament that a police insurance contract had not been renewed since 2000."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Risikozulage für Polizisten soll neu geregelt werden. Nach einem Bericht könnten Beamte in Spezialeinheiten bis zu 2.080 Rupien im Monat erhalten, andere Gruppen weniger. In den letzten drei Haushaltsjahren wurden 292,2 Millionen Rupien ausgezahlt. Premierminister Navin Ramgoolam sagte im Parlament außerdem, der Versicherungsvertrag für Polizisten sei seit dem Jahr 2000 nicht erneuert worden.",
+       "stichpunkte": [
+        "Neue Regeln für die Risikozulage der Polizei",
+        "Bis 2.080 Rupien im Monat für Spezialeinheiten",
+        "292,2 Millionen Rupien in drei Jahren gezahlt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La prime de risque des policiers doit être revue. Selon un rapport, des policiers d'unités spéciales pourraient toucher jusqu'à 2 080 roupies par mois, d'autres moins. Sur les trois derniers exercices, 292,2 millions de roupies ont été versés. Le Premier ministre a aussi indiqué au Parlement qu'un contrat d'assurance des policiers n'avait pas été renouvelé depuis 2000.",
+       "stichpunkte": [
+        "Prime de risque des policiers à revoir",
+        "Jusqu'à Rs 2 080 par mois pour certaines unités",
+        "Rs 292,2 millions versés en trois ans"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police risk allowances are to be revised. According to a report, officers in special units could receive up to 2,080 rupees a month, others less. Over the last three financial years, 292.2 million rupees were paid out. The Prime Minister also told Parliament that a police insurance contract had not been renewed since 2000.",
+       "stichpunkte": [
+        "Police risk allowance to be revised",
+        "Up to Rs 2,080 monthly for special units",
+        "Rs 292.2 million paid in three years"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "vermisstensuche-quatre-bornes",
+   "rubrik": "justiz",
+   "status": "aktiv",
+   "gewicht": 2,
+   "ort": "Quatre-Bornes",
+   "titel": "Vermisst seit 24. November: Kavita Bissessur",
+   "erstellt": "2026-12-02T06:00:00+04:00",
+   "aktualisiert": "2026-12-02T06:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-02T06:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Vermisst seit 24. November: Kavita Bissessur",
+     "text": "Die 43-jährige Kavita Bissessur wird seit dem 24. November vermisst. Ihre Familie bittet die Bevölkerung um Hinweise. Laut ihrer Tochter verließ sie das Haus am Vormittag in Richtung Jahrmarkt in Quatre-Bornes; seitdem ist ihr Handy ausgeschaltet. Die Polizeistation Quatre-Bornes hat am 27. November eine Aussage aufgenommen.",
+     "quellen": [
+      {
+       "name": "Ionnews",
+       "url": "https://ionnews.mu/kavita-bissessur-43-ans-a-disparu-depuis-le-24-novembre/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Disparue depuis le 24 novembre : Kavita Bissessur",
+       "text": "Kavita Bissessur, 43 ans, est portée disparue depuis le 24 novembre. Sa famille lance un appel à la population. Selon sa fille, elle a quitté son domicile vers 11 h 20 pour la foire de Quatre-Bornes ; son téléphone est éteint depuis. Une déposition a été enregistrée au poste de police de Quatre-Bornes le 27 novembre."
+      },
+      "en": {
+       "titel": "Missing since 24 November: Kavita Bissessur",
+       "text": "Kavita Bissessur, 43, has been missing since 24 November. Her family is appealing to the public for help. According to her daughter, she left home around 11.20 am for the fair in Quatre-Bornes, and her phone has been switched off since. A statement was recorded at Quatre-Bornes police station on 27 November."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Seit dem 24. November wird die 43-jährige Kavita Bissessur vermisst. Ihre Familie bittet alle, die sie gesehen haben oder Hinweise haben, sich zu melden. Laut ihrer Tochter ist sie am Vormittag zum Jahrmarkt in Quatre-Bornes aufgebrochen. Seitdem ist ihr Handy ausgeschaltet. Die Polizeistation Quatre-Bornes hat am 27. November eine Aussage aufgenommen.",
+       "stichpunkte": [
+        "Kavita Bissessur seit 24. November vermisst",
+        "Aufbruch Richtung Jahrmarkt in Quatre-Bornes",
+        "Familie bittet um Hinweise"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Kavita Bissessur, 43 ans, est portée disparue depuis le 24 novembre. Sa famille lance un appel à la population. Selon sa fille, elle a quitté son domicile en direction de la foire de Quatre-Bornes. Depuis, son téléphone est éteint. Toute personne qui l'a vue ou qui détient des informations est priée de contacter la famille.",
+       "stichpunkte": [
+        "Kavita Bissessur disparue depuis le 24 novembre",
+        "Départ vers la foire de Quatre-Bornes",
+        "La famille appelle à témoigner"
+       ]
+      },
+      "en": {
+       "sprechtext": "Kavita Bissessur, 43, has been missing since 24 November. Her family is appealing to the public for help. According to her daughter, she left home for the fair in Quatre-Bornes, and her phone has been switched off since. Anyone who has seen her or holds information is asked to contact the family.",
+       "stichpunkte": [
+        "Kavita Bissessur missing since 24 November",
+        "Left home for the fair in Quatre-Bornes",
+        "Family appeals for information"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -4065,8 +4340,8 @@
  ],
  "einleitung": {
   "zeit": "2026-12-02T06:06:00+04:00",
-  "de": "Im Süden der Insel wurde ein Pflanzer beim unerlaubten Abzweigen von Trinkwasser erwischt, während eine Regenwarnung gilt. Auf der Deponie Mare-Chicose ist nach einem Lohnstreik erneut der Betrieb gestört. Die Notenbank erwartet für 2027 eine Inflation von rund 5,5 Prozent.",
-  "fr": "Dans le Sud, un planteur a été surpris en train de puiser de l'eau potable du réseau, alors qu'une veille de fortes pluies est en vigueur. À Mare-Chicose, les opérations de la décharge sont de nouveau perturbées par une grève de salaires. La Banque de Maurice prévoit environ 5,5 % d'inflation en 2027.",
-  "en": "In the south, a planter was caught drawing drinking water from the network while a heavy-rain watch is in force. Operations at the Mare-Chicose landfill are disrupted again by a wage strike. The Bank of Mauritius expects inflation of around 5.5% in 2027."
+  "de": "Die Wetterwarnung für starke Regenfälle ist aufgehoben. Die Regierung sieht die Versorgung mit wichtigen Produkten trotz der Lage im Nahen Osten als gesichert. Bei Rindern bei Khoyratty wurde vorläufig der Serotyp SAT 1 der Maul- und Klauenseuche nachgewiesen.",
+  "fr": "L'avis de fortes pluies est levé à Maurice. Le gouvernement assure que l'approvisionnement reste garanti malgré les tensions au Moyen-Orient. Le sérotype SAT 1 de la fièvre aphteuse a été identifié à titre préliminaire chez des bovins près de Khoyratty.",
+  "en": "The heavy-rain watch for Mauritius has been lifted. The government says supplies remain assured despite tensions in the Middle East. The SAT 1 serotype of foot-and-mouth disease was preliminarily identified in cattle near Khoyratty."
  }
 }
