@@ -435,6 +435,120 @@ def regionalkarte(c: cairo.Context, ausschnitt: tuple[float, float, float, float
     return punkt
 
 
+# ----------------------------------------------------------------- Einsatzzeiten je Sprache
+
+_WORTE: dict[str, dict] = {}
+_DE_ZEITPLAN: dict[int, dict] = {}
+
+
+def _norm(w: str) -> str:
+    import re
+
+    return re.sub(r'[^\w]', '', w.lower())
+
+
+_EINER = {'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10,
+         'eleven': 11, 'twelve': 12, 'thirteen': 13, 'fourteen': 14, 'fifteen': 15, 'sixteen': 16, 'seventeen': 17,
+         'eighteen': 18, 'nineteen': 19}
+_ZEHNER = {'twenty': 20, 'thirty': 30, 'forty': 40, 'fifty': 50, 'sixty': 60, 'seventy': 70, 'eighty': 80, 'ninety': 90}
+
+
+def _zahl(w: str) -> str:
+    """Englische Zahlwörter („seventy-five“, „thirtytwo“) als Ziffern; alles andere unverändert."""
+    if w in _EINER:
+        return str(_EINER[w])
+    for z, wert in _ZEHNER.items():
+        if w == z:
+            return str(wert)
+        if w.startswith(z) and w[len(z):] in _EINER and _EINER[w[len(z):]] < 10:
+            return str(wert + _EINER[w[len(z):]])
+    return w
+
+
+def _wort_passt(gesucht: str, gehoert: str) -> bool:
+    """Ein Anker passt zu einem erkannten Wort, auch wenn die Spracherkennung es leicht verhört."""
+    import difflib
+
+    zahlwort = {'one': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8',
+                'nine': '9', 'ten': '10', 'un': '1', 'deux': '2', 'trois': '3', 'quatre': '4', 'cinq': '5', 'six': '6',
+                'sept': '7', 'huit': '8', 'neuf': '9', 'dix': '10'}
+    a, b = _norm(gesucht), _norm(gehoert)
+    a, b = zahlwort.get(a, a), zahlwort.get(b, b)
+    if not a or not b:
+        return False
+    a, b = _zahl(a), _zahl(b)
+    if a.isdigit() or b.isdigit():  # Zahlen: „4“ passt zu „4000“, „30“ zu „32“ (zweiteilig gesprochen)
+        return a.startswith(b) or b.startswith(a) or (
+            len(a) == len(b) == 2 and a[0] == b[0] and '0' in (a[1], b[1]))
+    return a == b or (len(a) >= 4 and (b.startswith(a[:4]) or a.startswith(b[:4]))) \
+        or difflib.SequenceMatcher(None, a, b).ratio() >= 0.72
+
+
+def worte_laden(sprache: str) -> dict[int, list[tuple[float, str]]]:
+    """Wortzeiten je Szene (Sekunden ab Szenenbeginn) aus lernvideos/ton/<STAMM>-<sprache>-worte.json."""
+    if sprache not in _WORTE:
+        datei = TON_ORDNER / f'{VIDEO.STAMM}-{sprache}-worte.json'
+        _WORTE[sprache] = ({int(k): [(float(t), w) for t, w in v] for k, v in
+                            json.loads(datei.read_text(encoding='utf-8')).items()} if datei.exists() else {})
+    return _WORTE[sprache]
+
+
+def zeitabbildung(szene: Szene, bericht: list[str] | None = None) -> list[tuple[float, float]]:
+    """Stützpunkte (Zeit in der deutschen Fassung, Zeit in dieser Sprache): Szenenanfang und -ende, Satzgrenzen und
+    Wort-Anker aus VIDEO.ANKER. Die Grafiken sind an der deutschen Tonspur entworfen und werden so auf die Wörter der
+    anderen Sprachen abgebildet."""
+    if not _DE_ZEITPLAN:
+        datei = TON_ORDNER / f'{VIDEO.STAMM}-de-zeitplan.json'
+        for z in json.loads(datei.read_text(encoding='utf-8')):
+            _DE_ZEITPLAN[z['nr']] = z
+    dz = _DE_ZEITPLAN[szene.nr]
+    paare = [(0.0, 0.0)]
+    for (von, bis, _), (von2, bis2, _) in zip(dz['saetze'], szene.saetze):
+        paare += [(von, von2), (bis, bis2)]
+    paare.append((dz['dauer'], szene.dauer))
+    spalte = {'de': 0, 'en': 1, 'fr': 2}[SPRACHE]
+    wd, wl = worte_laden('de').get(szene.nr, []), worte_laden(SPRACHE).get(szene.nr, [])
+    i_d = i_l = 0
+    for eintrag in getattr(VIDEO, 'ANKER', {}).get(szene.nr, []):
+        de_wort, l_wort = eintrag[0], (eintrag[spalte] if len(eintrag) > spalte else '')
+        if not l_wort:
+            continue
+        kd = next((k for k in range(i_d, len(wd)) if _wort_passt(de_wort, wd[k][1])), None)
+        kl = next((k for k in range(i_l, len(wl)) if _wort_passt(l_wort, wl[k][1])), None)
+        if kd is not None and kl is not None:
+            paare.append((wd[kd][0], wl[kl][0]))
+            i_d, i_l = kd + 1, kl + 1
+        elif bericht is not None:
+            bericht.append(f'Anker „{de_wort}“ → „{l_wort}“ nicht gefunden (Wortfolge anders als im Deutschen?)')
+    paare.sort()
+    rein = [paare[0]]
+    for d, l in paare[1:]:  # nur wachsende Stützpunkte behalten
+        if d > rein[-1][0] + 1e-6 and l > rein[-1][1] + 1e-6:
+            rein.append((d, l))
+        elif bericht is not None:
+            bericht.append(f'Stützpunkt {d:.2f} s → {l:.2f} s verworfen (Reihenfolge der Wörter weicht ab)')
+    return rein
+
+
+_ABB: dict[tuple[str, int], list[tuple[float, float]]] = {}
+
+
+def T(szene: Szene, x: float) -> float:
+    """Einsatzzeit x (Sekunden in der deutschen Fassung) → Zeit in der Sprache der aktuellen Fassung."""
+    if SPRACHE == 'de':
+        return x
+    schluessel = (SPRACHE, szene.nr)
+    if schluessel not in _ABB:
+        _ABB[schluessel] = zeitabbildung(szene)
+    paare = _ABB[schluessel]
+    if x <= paare[0][0]:
+        return x - paare[0][0] + paare[0][1]
+    for (d0, l0), (d1, l1) in zip(paare, paare[1:]):
+        if x <= d1:
+            return l0 + (l1 - l0) * (x - d0) / (d1 - d0)
+    return x - paare[-1][0] + paare[-1][1]
+
+
 def entfernung_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     r = math.pi / 180
     h = (math.sin((lat2 - lat1) * r / 2) ** 2
