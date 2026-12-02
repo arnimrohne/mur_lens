@@ -1163,7 +1163,7 @@ QUELLEN = [
 YOUTUBE = {
     'de': {
         'datei': 'lernvideo-strom',
-        'titel': 'Warum wird der Strom auf Mauritius knapp? Erzeugung, Reserve und Ausbau (Dez. 2026) | Gazet Morisyen erklärt',
+        'titel': 'Warum wird der Strom auf Mauritius knapp? (Dez. 2026) | Gazet Morisyen erklärt',
         'text': ('Am 2. Dezember 2026 stellt der CEB das Stromnetz von Mauritius erneut auf gelbe Alarmstufe. Wir '
                  'erklären, woher der Strom kommt (CEB und private Erzeuger, Schweröl, Kohle, Bagasse, Wasser, Solar '
                  'und Wind), warum die Reserve im Sommer nur rund 10 Megawatt beträgt, was Warnstufen bedeuten, '
@@ -1362,7 +1362,7 @@ VORSCHAU['fr'] = {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Pourquoi', "l'�
                   'zahl': '10 MW', 'zahl_text': "de réserve l'été", 'stand': 'SITUATION : DÉC. 2026', 'foto': ''}
 YOUTUBE['en'] = {
     'datei': 'lernvideo-strom-en',
-    'titel': 'Why is electricity running short in Mauritius? Generation, reserve and expansion (Dec 2026) | Gazet Morisyen explains',
+    'titel': 'Why is electricity running short in Mauritius? (Dec 2026) | Gazet Morisyen explains',
     'text': ('On 2 December 2026 the CEB put the Mauritian grid on yellow alert again. We explain where the '
              'electricity comes from (CEB and private producers, heavy fuel oil, coal, bagasse, hydropower, solar and '
              'wind), why the summer reserve is only around 10 megawatts, what the alert levels mean, which units '
@@ -1378,7 +1378,7 @@ YOUTUBE['en'] = {
 }
 YOUTUBE['fr'] = {
     'datei': 'lernvideo-strom-fr',
-    'titel': "Pourquoi l'électricité manque-t-elle à Maurice ? Production, réserve et développement (déc. 2026) | Gazet Morisyen explique",
+    'titel': "Pourquoi l'électricité manque-t-elle à Maurice ? (déc. 2026) | Gazet Morisyen explique",
     'text': ("Le 2 décembre 2026, le CEB a de nouveau placé le réseau mauricien en alerte jaune. Nous expliquons d'où "
              "vient l'électricité (CEB et producteurs privés, fioul lourd, charbon, bagasse, hydroélectricité, solaire "
              "et éolien), pourquoi la réserve estivale n'est que d'environ 10 mégawatts, ce que signifient les niveaux "
