@@ -1,20 +1,20 @@
 # Nachrichtensendung (MVP)
 
-`erzeuge_sendung.py` macht aus `daten.json` (Branch `zeitung-daten`) einmal pro Woche drei Videos:
+`erzeuge_sendung.py` macht aus `daten.json` (Branch `zeitung-daten`) zweimal pro Woche (Mittwoch und Freitag) drei Videos:
 Deutsch, Französisch, Englisch, je 1920×1080. Dazu gibt es pro Sprache ein Vorschaubild
 und eine Textdatei mit Titel, Beschreibung (Kapitel und Quellen) und Tags für YouTube.
 
-- **Inhalt (Wochenrückblick, `--format woche`, Standard im Workflow):** Themen mit Meldung in den letzten
-  7 Tagen, auch archivierte.
+- **Inhalt (`--format woche`, Standard im Workflow):** Themen mit Meldung seit der letzten Sendung
+  (`SENDETAGE`, ab 21:30 Uhr des letzten Sendetags), auch archivierte.
   - Hat die Redaktion am Freitag eine Auswahl in `daten.wochenrueckblick` geschrieben
     (`zeit`, `einleitung` {de,fr,en}, `themen` [{id, sendung: {de|fr|en: {sprechtext, stichpunkte}}}],
     `kurz` [{id, text: {de,fr,en}}]), gilt diese.
   - Sonst wählt das Programm nach `gewicht` (1–5, von der Redaktion je Thema gesetzt, ohne Angabe 3):
-    Gewicht 4–5 immer (bis 12 Themen), aufgefüllt auf mindestens 8 mit Gewicht 3, höchstens 3 Themen je
+    Gewicht 4–5 immer (bis 10 Themen), aufgefüllt auf mindestens 6 mit Gewicht 3, höchstens 3 Themen je
     Rubrik (Gewicht 5 ausgenommen); Reihenfolge nach Gewicht, Top-Thema der Woche, Zahl der Meldungen.
     Gewicht 1–2 nie im Hauptteil.
   - Danach „Kurz notiert“: bis zu 6 weitere Themen mit je einem Satz.
-  - Der Abschieds-Clip („bis morgen“) entfällt; die Stimme spricht einen Wochen-Abschied über der Schlussfolie.
+  - Der Abschieds-Clip („bis morgen“) entfällt; die Stimme verabschiedet sich mit dem Tag der nächsten Ausgabe.
 - **Inhalt (Tagesnachrichten, `--format tag`):** Themen mit Meldung in den letzten 24 Stunden, Top-Themen zuerst,
   höchstens 8.
 - **Bild:** Standbild-Folien in der Farbwelt der Website, mit GM-Logo und Flaggenstreifen.
@@ -30,7 +30,7 @@ und eine Textdatei mit Titel, Beschreibung (Kapitel und Quellen) und Tags für Y
 
 ## Ablauf
 
-Der Workflow `.github/workflows/sendung.yml` läuft freitags um 18:15 UTC (22:15 Uhr Mauritius), gestartet von
+Der Workflow `.github/workflows/sendung.yml` läuft mittwochs und freitags um 18:15 UTC (22:15 Uhr Mauritius), gestartet von
 cron-job.org; der GitHub-Zeitplan ist die Reserve. Man kann ihn auch von Hand starten:
 GitHub → Actions → „Nachrichtensendung“ → *Run workflow* (Format `woche` oder `tag`).
 Das Ergebnis liegt 14 Tage als Artefakt `sendung-JJJJ-MM-TT` (ZIP) am Lauf.
