@@ -25,7 +25,7 @@ Ausgangspunkt für neuen Code.
 
 - Sprache: **Deutsch**. Er arbeitet oft vom Handy mit Screenshots; Anleitungen für Web-Oberflächen Schritt für Schritt.
 - **Freigaben** vor jedem nächsten Schritt: Thema/Titel → Storyboard → Pilot → volle DE-Fassung → EN → FR →
-  Vorschaubilder → Upload → Veröffentlichen → Einbinden ins Dossier.
+  Vorschaubilder → Upload (öffentlich) → Einbinden ins Dossier.
 - Ergebnisse zum Ansehen schicken (Video, Kontaktbogen, Vorschaubild), nicht nur beschreiben.
 - Rückmeldungen genau umsetzen. Probleme an der Ursache beheben, nicht umgehen (Beispiel: ein Wort, das Piper
   schlecht spricht, nicht einfach aus dem Text streichen; erst die Ursache suchen und, wenn eine Umformulierung
@@ -131,9 +131,10 @@ die Animation rechnen.
 8. **EN, dann FR**: je zuerst Ton (`--nur-ton`, Transkript), dann Bild; Texte und `UI`, `ANKER` (EN/FR-Spalte),
    Wortzeiten (`worte`), Pflichtprüfung `layout` + `wortsync` (siehe Prüfungen), erst dann schicken.
 9. **Vorschaubilder** DE/EN/FR schicken.
-10. **Merge und Upload** über den Workflow (nach Freigabe; abgelegte Tonspuren mit committen), Videos zunächst **privat**. SRT-Dateien aus dem Artefakt
+10. **Merge und Upload** über den Workflow (nach Freigabe; abgelegte Tonspuren mit committen), Videos gehen direkt **öffentlich** online
+   (Google-Prüfung abgeschlossen; deshalb erst hochladen, wenn alle Sprachfassungen freigegeben sind). SRT-Dateien aus dem Artefakt
    desselben Laufs holen und dem Menschen geben (er lädt sie in YouTube Studio hoch).
-11. **Veröffentlichen** nur auf ausdrücklichen Wunsch (`nur_sichtbarkeit=true`, `sichtbarkeit=public`).
+11. **Sichtbarkeit nachträglich ändern** nur auf Wunsch (`nur_sichtbarkeit=true`, z. B. `sichtbarkeit=private`).
 12. **Ins Dossier einbinden** (nach Freigabe): Vorschaubilder als JPEG nach `public/bilder/lernvideo-<name>-<sprache>.jpg`
     (PR auf main), dann im Dossier auf `zeitung-daten`:
     `"video": {"youtube": {"de": "<id>", "en": "<id>", "fr": "<id>"}, "vorschau": {"de": "/bilder/…", …}}`
@@ -240,13 +241,13 @@ python3 lernvideo_pruefen.py wortsync --video <name> --sprache <de|en|fr> [--zei
 
 ## Upload und YouTube
 
-- Workflow „Lernvideo“: `video=<name>`, `sprachen=de,en,fr`, `hochladen=true`. Videos privat, Kategorie Bildung,
+- Workflow „Lernvideo“: `video=<name>`, `sprachen=de,en,fr`, `hochladen=true`. Videos öffentlich (Standard `sichtbarkeit=public`), Kategorie Bildung,
   synthetische Inhalte markiert, keine Playlist; vorhandene Titel werden übersprungen.
 - **Untertitel:** Mit abgelegter Tonspur sind die SRT-Dateien aus der Sitzung und aus dem Workflow identisch.
   Ohne (`freigegebener_ton=false`) spricht die Stimme bei jedem Lauf minimal anders: dann die SRT aus dem Artefakt
   `lernvideo-<name>` desselben Laufs nehmen. Untertitel-Upload per API braucht `youtube.force-ssl` (fehlt) → der Mensch lädt
   die SRT in YouTube Studio hoch (Untertitel → Datei hochladen → „Mit Zeitangaben“).
-- Veröffentlichen: `nur_sichtbarkeit=true`, `sichtbarkeit=public` (rendert nicht, lädt nichts neu, setzt
+- Sichtbarkeit nachträglich ändern: `nur_sichtbarkeit=true` mit `sichtbarkeit=…` (rendert nicht, lädt nichts neu, setzt
   Sichtbarkeit und Vorschaubild).
 - **YouTube-Limit für Vorschaubilder** (HTTP 429 „uploaded too many thumbnails recently“): einige Stunden warten und
   mit `nur_sichtbarkeit=true` erneut setzen; ggf. eine Erinnerung für später anlegen.
