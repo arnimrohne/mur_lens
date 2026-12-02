@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-11-29T19:00:00+04:00",
+ "stand": "2026-12-02T07:07:41+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3003,19 +3003,329 @@
      "fr": "/bilder/lernvideo-kuestenerosion-fr.jpg"
     }
    }
-  }
- ],
- "vorschlaege": [
+  },
   {
    "id": "energie-ceb",
-   "titel": "Strom und CEB",
    "rubrik": "wirtschaft",
-   "grund": "Stromreserve im Sommer nur 10 MW; Thema taucht in mehreren Meldungen auf und wiederholt sich saisonal (Sommer-Nachfrage).",
+   "stand": "2026-12-02T07:07:41+04:00",
+   "titel": {
+    "de": "Strom und CEB",
+    "fr": "Électricité et CEB",
+    "en": "Electricity and the CEB"
+   },
+   "kurz": {
+    "de": "Im Sommer 2026/27 ist die Stromreserve in Mauritius knapp: Der Bedarf wird auf 600 Megawatt geschätzt, die verfügbare Leistung auf 610 Megawatt. Der Stromversorger CEB hat bereits Warnstufen ausgelöst, bisher aber noch keine Stromabschaltungen wegen Mangel angeordnet. Das Thema kehrt jedes Jahr mit der Sommerhitze zurück.",
+    "fr": "Pour l'été 2026-2027, la réserve d'électricité est mince à Maurice : la demande est estimée à 600 mégawatts, la puissance disponible à 610 mégawatts. Le Central Electricity Board (CEB) a déjà déclenché des niveaux d'alerte, mais n'a pas encore ordonné de délestage faute de capacité. Le sujet revient chaque année avec la chaleur estivale.",
+    "en": "For summer 2026/27 the electricity reserve in Mauritius is thin: demand is estimated at 600 megawatts and available capacity at 610 megawatts. The Central Electricity Board (CEB) has already triggered alert levels but has not yet ordered load shedding because of a shortfall. The issue returns every year with the summer heat."
+   },
+   "warum": {
+    "de": "Strom ist die Grundlage für Haushalte, Industrie, Tourismus und Wasserversorgung. Weil Mauritius ein Inselnetz ohne Verbindung zu Nachbarländern betreibt, muss jede Lastspitze mit eigenen Kraftwerken gedeckt werden. Fällt dann eine große Einheit aus, bleibt wenig Spielraum.\n\nDer CEB teilt die Lage in Warnstufen ein: Bei „Gelb“ ist die Reserve knapp, bei „Rot“ drohen Abschaltungen einzelner Gebiete. Die Spitze kommt im Sommer am frühen Abend, wenn Klimaanlagen laufen.",
+    "fr": "L'électricité est indispensable aux ménages, à l'industrie, au tourisme et à l'approvisionnement en eau. Comme Maurice exploite un réseau insulaire sans connexion avec des pays voisins, chaque pointe de consommation doit être couverte par ses propres centrales. Si une grande unité tombe en panne, la marge est faible.\n\nLe CEB classe la situation en niveaux d'alerte : au niveau jaune, la réserve est serrée ; au niveau rouge, des coupures dans certaines zones menacent. La pointe survient en été en début de soirée, quand les climatiseurs fonctionnent.",
+    "en": "Electricity underpins households, industry, tourism and water supply. Because Mauritius runs an island grid with no link to neighbouring countries, every demand peak has to be met with its own power stations. When a large unit goes down, there is little room for manoeuvre.\n\nThe CEB grades the situation in alert levels: at yellow the reserve is tight; at red, outages in individual areas are a risk. The peak comes in summer in the early evening, when air conditioners are running."
+   },
+   "entwicklung": {
+    "de": "Der Bedarf wächst: Laut Presseberichten stieg er zuletzt um 40 bis 50 Megawatt gegenüber dem Vorjahr, während das übliche Jahreswachstum bei 15 bis 20 Megawatt liegt. Als Treiber gelten vor allem Klimaanlagen.\n\nAuf der Angebotsseite fehlten zuletzt mehrfach große Einheiten. Im Oktober 2025 fielen mehrere Motoren aus, das Netz verlor zeitweise 55 Megawatt. Am 19. November 2026 fiel ein Block im Kraftwerk Nicolay aus; der CEB löste am 20. November die gelbe Warnstufe aus, es gab keine Abschaltungen.\n\nDer CEB setzt auf zusätzliche Kapazität, kleine Solaranlagen, Batteriespeicher und Aufrufe zum Stromsparen zwischen 18 und 21 Uhr. Langfristig gilt das Ziel, bis 2030 einen Anteil von 60 Prozent erneuerbarer Energien zu erreichen und die Kohle abzulösen.",
+    "fr": "La demande augmente : selon la presse, elle a récemment progressé de 40 à 50 mégawatts par rapport à l'année précédente, alors que la croissance annuelle habituelle est de 15 à 20 mégawatts. Les climatiseurs sont considérés comme le principal moteur.\n\nCôté offre, de grandes unités ont fait défaut à plusieurs reprises. En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts. Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne ; le CEB a déclenché l'alerte jaune le 20 novembre, sans coupure.\n\nLe CEB mise sur des capacités supplémentaires, de petites installations solaires, des batteries de stockage et des appels à la sobriété entre 18 h et 21 h. À long terme, l'objectif est d'atteindre 60 % d'énergies renouvelables d'ici 2030 et de sortir du charbon.",
+    "en": "Demand is rising: according to press reports it recently grew by 40 to 50 megawatts compared with the previous year, whereas the usual annual growth is 15 to 20 megawatts. Air conditioners are seen as the main driver.\n\nOn the supply side, large units have failed several times. In October 2025 several engines broke down and the grid temporarily lost 55 megawatts. On 19 November 2026 a unit at the Nicolay power station failed; the CEB triggered the yellow alert on 20 November, with no power cuts.\n\nThe CEB is relying on extra capacity, small solar installations, battery storage and appeals to save electricity between 6 pm and 9 pm. In the long run the goal is a 60% share of renewable energy by 2030 and a coal phase-out."
+   },
+   "chronik": [
+    {
+     "datum": "2021–2022",
+     "datumI18n": {
+      "fr": "2021-2022",
+      "en": "2021–2022"
+     },
+     "text": {
+      "de": "Mauritius hebt sein Ziel für erneuerbare Energien im Strommix von 35 auf 60 Prozent bis 2030 an und plant den Ausstieg aus der Kohle.",
+      "fr": "Maurice relève son objectif d'énergies renouvelables dans le mix électrique de 35 % à 60 % d'ici 2030 et prévoit de sortir du charbon.",
+      "en": "Mauritius raises its renewable-energy target for the electricity mix from 35% to 60% by 2030 and plans to phase out coal."
+     },
+     "quelle": "https://edbmauritius.org/renewable-energy"
+    },
+    {
+     "datum": "Okt. 2025",
+     "datumI18n": {
+      "fr": "oct. 2025",
+      "en": "Oct 2025"
+     },
+     "text": {
+      "de": "Mehrere Motoren fallen in Kraftwerken aus, das Netz verliert zeitweise 55 Megawatt. Das Land schrammt nach Presseberichten knapp an einem großflächigen Stromausfall vorbei.",
+      "fr": "Plusieurs moteurs tombent en panne dans des centrales, le réseau perd temporairement 55 mégawatts. Selon la presse, le pays frôle une panne généralisée.",
+      "en": "Several engines fail at power plants and the grid temporarily loses 55 megawatts. According to press reports the country narrowly avoids a widespread blackout."
+     },
+     "quelle": "https://defimedia.info/deficit-de-55-megawatts-sur-le-reseau-electrique-risque-dune-situation-compliquee-pour-le-ceb-et-les-abonnes"
+    },
+    {
+     "datum": "Nov. 2026",
+     "datumI18n": {
+      "fr": "nov. 2026",
+      "en": "Nov 2026"
+     },
+     "text": {
+      "de": "Der CEB rechnet für den Sommer mit Spitzenbedarf von 600 bis 610 Megawatt und warnt vor einem Sommer unter hoher Spannung. Er ruft zum Stromsparen zwischen 18 und 21 Uhr auf.",
+      "fr": "Le CEB table sur une demande de pointe de 600 à 610 mégawatts pour l'été et met en garde contre un été sous haute tension. Il appelle à économiser l'électricité entre 18 h et 21 h.",
+      "en": "The CEB expects peak demand of 600 to 610 megawatts for the summer and warns of a summer under high tension. It appeals to the public to save electricity between 6 pm and 9 pm."
+     },
+     "quelle": "https://newsmoris.com/public-urged-to-cut-power-use-between-6pm-and-9pm-this-summer/"
+    },
+    {
+     "datum": "20. Nov. 2026",
+     "datumI18n": {
+      "fr": "20 nov. 2026",
+      "en": "20 Nov 2026"
+     },
+     "text": {
+      "de": "Nach dem Ausfall eines Blocks im Kraftwerk Nicolay löst der CEB die gelbe Warnstufe aus. Abschaltungen gibt es nicht, die rote Stufe wird knapp vermieden.",
+      "fr": "Après la panne d'un groupe à la centrale de Nicolay, le CEB déclenche l'alerte jaune. Il n'y a pas de coupures, le niveau rouge est évité de justesse.",
+      "en": "After a unit at the Nicolay power station fails, the CEB triggers the yellow alert. There are no power cuts; the red level is narrowly avoided."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611230395.html"
+    },
+    {
+     "datum": "Dez. 2026",
+     "datumI18n": {
+      "fr": "déc. 2026",
+      "en": "Dec 2026"
+     },
+     "text": {
+      "de": "Laut CEB-Generaldirektor beträgt die Reserve im Sommer nur noch 10 Megawatt (Bedarf 600, Leistung 610). Ein 20-Megawatt-Block in Nicolay ist ausgefallen, zwei Einheiten in Wartung (15 MW Saint-Louis, 20 MW Fort George) sollen bis 10. Dezember zurückkehren.",
+      "fr": "Selon le directeur général du CEB, la réserve estivale n'est plus que de 10 mégawatts (demande 600, puissance 610). Un groupe de 20 mégawatts à Nicolay est en panne ; deux unités en maintenance (15 MW Saint-Louis, 20 MW Fort George) doivent revenir d'ici le 10 décembre.",
+      "en": "According to the CEB general manager the summer reserve is down to just 10 megawatts (demand 600, capacity 610). A 20-megawatt unit at Nicolay has failed; two units under maintenance (15 MW Saint-Louis, 20 MW Fort George) are due back by 10 December."
+     },
+     "quelle": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+    }
+   ],
+   "akteure": [
+    {
+     "name": {
+      "de": "Stromversorger CEB",
+      "fr": "Central Electricity Board (CEB)",
+      "en": "Central Electricity Board (CEB)"
+     },
+     "position": {
+      "de": "Der Generaldirektor sieht ausreichend Kapazität; schwierig werde es nur bei einem großen Ausfall („sufficient capacity“, aber Risiko bei einem Ausfall). Der CEB plant für den Sommer 2027 eine Leistung von 675 Megawatt.",
+      "fr": "Le directeur général estime la capacité suffisante ; la difficulté n'apparaîtrait qu'en cas de grosse panne. Le CEB prévoit une puissance de 675 mégawatts pour l'été 2027.",
+      "en": "The general manager says capacity is sufficient; difficulty would only arise with a major breakdown. The CEB plans for 675 megawatts of capacity for summer 2027."
+     },
+     "quelle": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+    },
+    {
+     "name": {
+      "de": "Energieministerium",
+      "fr": "Ministère de l'Énergie",
+      "en": "Ministry of Energy"
+     },
+     "position": {
+      "de": "Ruft die Bevölkerung zum Stromsparen zwischen 18 und 21 Uhr auf, um die Abendspitze zu dämpfen.",
+      "fr": "Appelle la population à réduire sa consommation entre 18 h et 21 h pour atténuer la pointe du soir.",
+      "en": "Calls on the public to cut electricity use between 6 pm and 9 pm to dampen the evening peak."
+     },
+     "quelle": "https://newsmoris.com/public-urged-to-cut-power-use-between-6pm-and-9pm-this-summer/"
+    },
+    {
+     "name": {
+      "de": "Fachleute und Presse",
+      "fr": "Experts et presse",
+      "en": "Experts and press"
+     },
+     "position": {
+      "de": "Weisen darauf hin, dass die volle geplante Leistung bei Lastspitzen möglicherweise nicht in Betrieb ist; der CEB-Zeitplan für neue Kapazität sei knapp.",
+      "fr": "Soulignent que la pleine capacité prévue pourrait ne pas être opérationnelle lors des pointes ; le calendrier du CEB pour les nouvelles capacités serait serré.",
+      "en": "Point out that the full planned capacity may not be operational at demand peaks; the CEB's timetable for new capacity is described as tight."
+     },
+     "quelle": "https://newsmoris.com/ceb-targets-675-mw-capacity-to-avert-summer-grid-power-cuts/"
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "10 MW",
+      "fr": "10 MW",
+      "en": "10 MW"
+     },
+     "text": {
+      "de": "Reserve im Sommer: Bedarf rund 600 MW, verfügbare Leistung rund 610 MW (Presseberichte).",
+      "fr": "Réserve estivale : demande d'environ 600 MW, puissance disponible d'environ 610 MW (presse).",
+      "en": "Summer reserve: demand about 600 MW, available capacity about 610 MW (press reports)."
+     },
+     "quelle": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+    },
+    {
+     "wert": {
+      "de": "40–50 MW",
+      "fr": "40–50 MW",
+      "en": "40–50 MW"
+     },
+     "text": {
+      "de": "Zuletzt beobachteter Anstieg des Bedarfs gegenüber dem Vorjahr, üblich sind 15–20 MW pro Jahr.",
+      "fr": "Hausse récente de la demande par rapport à l'année précédente ; la croissance habituelle est de 15–20 MW par an.",
+      "en": "Recent rise in demand compared with the previous year; the usual growth is 15–20 MW a year."
+     },
+     "quelle": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+    },
+    {
+     "wert": {
+      "de": "675 MW",
+      "fr": "675 MW",
+      "en": "675 MW"
+     },
+     "text": {
+      "de": "Vom CEB für den Sommer 2027 angepeilte Gesamtleistung bei 600–610 MW Spitzenbedarf.",
+      "fr": "Puissance totale visée par le CEB pour l'été 2027, face à une pointe de 600–610 MW.",
+      "en": "Total capacity targeted by the CEB for summer 2027, against a peak of 600–610 MW."
+     },
+     "quelle": "https://newsmoris.com/ceb-targets-675-mw-capacity-to-avert-summer-grid-power-cuts/"
+    },
+    {
+     "wert": {
+      "de": "55 MW",
+      "fr": "55 MW",
+      "en": "55 MW"
+     },
+     "text": {
+      "de": "Vorübergehendes Defizit im Netz nach Motorausfällen im Oktober 2025.",
+      "fr": "Déficit temporaire sur le réseau après des pannes de moteurs en octobre 2025.",
+      "en": "Temporary shortfall on the grid after engine failures in October 2025."
+     },
+     "quelle": "https://defimedia.info/deficit-de-55-megawatts-sur-le-reseau-electrique-risque-dune-situation-compliquee-pour-le-ceb-et-les-abonnes"
+    },
+    {
+     "wert": {
+      "de": "60 %",
+      "fr": "60 %",
+      "en": "60%"
+     },
+     "text": {
+      "de": "Zielanteil erneuerbarer Energien im Strommix bis 2030.",
+      "fr": "Part cible des énergies renouvelables dans le mix électrique d'ici 2030.",
+      "en": "Target share of renewable energy in the electricity mix by 2030."
+     },
+     "quelle": "https://edbmauritius.org/renewable-energy"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": "MW",
+     "titel": {
+      "de": "Stromnetz im Sommer: Bedarf, Leistung, Reserve",
+      "fr": "Réseau électrique en été : demande, puissance, réserve",
+      "en": "Grid in summer: demand, capacity, reserve"
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "10 MW",
+       "fr": "10 MW",
+       "en": "10 MW"
+      },
+      "text": {
+       "de": "Reserve laut Presseberichten",
+       "fr": "Réserve selon la presse",
+       "en": "Reserve according to press reports"
+      }
+     },
+     "werte": [
+      {
+       "wert": 600,
+       "label": {
+        "de": "Geschätzter Bedarf",
+        "fr": "Demande estimée",
+        "en": "Estimated demand"
+       }
+      },
+      {
+       "wert": 610,
+       "label": {
+        "de": "Verfügbare Leistung",
+        "fr": "Puissance disponible",
+        "en": "Available capacity"
+       }
+      },
+      {
+       "wert": 10,
+       "hervor": true,
+       "label": {
+        "de": "Reserve",
+        "fr": "Réserve",
+        "en": "Reserve"
+       }
+      }
+     ],
+     "max": 650,
+     "quelle": "Newsmoris"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Kehren die Einheiten in Wartung wie angekündigt bis 10. Dezember ans Netz zurück?",
+     "fr": "Les unités en maintenance reviendront-elles sur le réseau comme annoncé d'ici le 10 décembre ?",
+     "en": "Will the units under maintenance be back on the grid by 10 December as announced?"
+    },
+    {
+     "de": "Reicht die Reserve, wenn bei der Abendspitze ein weiterer großer Block ausfällt, oder kommt die rote Stufe mit Abschaltungen?",
+     "fr": "La réserve suffira-t-elle si un autre grand groupe tombe en panne à la pointe du soir, ou le niveau rouge avec délestages sera-t-il atteint ?",
+     "en": "Will the reserve suffice if another large unit fails at the evening peak, or will the red level with outages be reached?"
+    },
+    {
+     "de": "Wird die für den Sommer 2027 angepeilte Gesamtleistung von 675 Megawatt rechtzeitig erreicht?",
+     "fr": "La puissance totale de 675 mégawatts visée pour l'été 2027 sera-t-elle atteinte à temps ?",
+     "en": "Will the total capacity of 675 megawatts targeted for summer 2027 be reached in time?"
+    },
+    {
+     "de": "Wie weit reichen Batteriespeicher, Solaranlagen und Stromsparen, um die Abendspitze zu senken?",
+     "fr": "Jusqu'où les batteries de stockage, le solaire et les économies d'énergie permettront-ils de réduire la pointe du soir ?",
+     "en": "How far can battery storage, solar and energy saving go in lowering the evening peak?"
+    }
+   ],
    "themen": [
     "stromreserve-ceb"
    ],
-   "rhythmus": "jaehrlich",
-   "vorgeschlagen": "2026-12-02T06:06:00+04:00"
+   "stichworte": [
+    "CEB",
+    "Stromreserve",
+    "Warnstufe",
+    "Klimaanlagen",
+    "Erneuerbare"
+   ],
+   "quellen": [
+    {
+     "name": "Newsmoris – 10 MW Reserve",
+     "url": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+    },
+    {
+     "name": "Newsmoris – 675 MW Ziel",
+     "url": "https://newsmoris.com/ceb-targets-675-mw-capacity-to-avert-summer-grid-power-cuts/"
+    },
+    {
+     "name": "Newsmoris – Stromsparen 18–21 Uhr",
+     "url": "https://newsmoris.com/public-urged-to-cut-power-use-between-6pm-and-9pm-this-summer/"
+    },
+    {
+     "name": "Défi Media – Sommerspitze",
+     "url": "https://defimedia.info/electricite-le-ceb-prepare-le-pic-estival-entre-nouvelles-capacites-et-maitrise-de-la-demande"
+    },
+    {
+     "name": "Défi Media – Defizit 55 MW",
+     "url": "https://defimedia.info/deficit-de-55-megawatts-sur-le-reseau-electrique-risque-dune-situation-compliquee-pour-le-ceb-et-les-abonnes"
+    },
+    {
+     "name": "Défi Media – gelbe Warnstufe",
+     "url": "https://defimedia.info/electricite-maurice-devrait-passer-en-alerte-jaune-ce-vendredi-soir"
+    },
+    {
+     "name": "allAfrica / L'Express – rote Stufe vermieden",
+     "url": "https://fr.allafrica.com/stories/202611230395.html"
+    },
+    {
+     "name": "allAfrica / L'Express – Sommer unter Hochspannung",
+     "url": "https://fr.allafrica.com/stories/202611180579.html"
+    },
+    {
+     "name": "EDB Mauritius – Erneuerbare",
+     "url": "https://edbmauritius.org/renewable-energy"
+    }
+   ]
   }
- ]
+ ],
+ "vorschlaege": []
 }
