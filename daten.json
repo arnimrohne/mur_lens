@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-02T06:06:00+04:00",
+ "stand": "2026-12-02T09:40:00+04:00",
  "laeufe": 31,
  "topics": [
   {
@@ -4339,7 +4339,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-02T06:06:00+04:00",
+  "zeit": "2026-12-02T09:40:00+04:00",
   "de": "Die Wetterwarnung für starke Regenfälle ist aufgehoben. Die Regierung sieht die Versorgung mit wichtigen Produkten trotz der Lage im Nahen Osten als gesichert. Bei Rindern bei Khoyratty wurde vorläufig der Serotyp SAT 1 der Maul- und Klauenseuche nachgewiesen.",
   "fr": "L'avis de fortes pluies est levé à Maurice. Le gouvernement assure que l'approvisionnement reste garanti malgré les tensions au Moyen-Orient. Le sérotype SAT 1 de la fièvre aphteuse a été identifié à titre préliminaire chez des bovins près de Khoyratty.",
   "en": "The heavy-rain watch for Mauritius has been lifted. The government says supplies remain assured despite tensions in the Middle East. The SAT 1 serotype of foot-and-mouth disease was preliminarily identified in cattle near Khoyratty."
