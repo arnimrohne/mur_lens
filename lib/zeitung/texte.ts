@@ -63,6 +63,7 @@ export interface OberflaechenTexte {
   feiertagWo: string;
   feiertagTraeger: string;
   feiertagQuellen: string;
+  feiertagVideo: string;
   feiertagGruppen: Record<FeiertagGruppe, string>;
   hintergrund: string;
   dossierAbschnitte: { kurz: string; warum: string; chronik: string; entwicklung: string; akteure: string; zahlen: string; offen: string; aktuell: string; quellen: string };
@@ -164,6 +165,7 @@ const de: OberflaechenTexte = {
   feiertagWo: 'Wo und wie',
   feiertagTraeger: 'Organisiert von',
   feiertagQuellen: 'Quellen',
+  feiertagVideo: 'Kurzvideo',
   feiertagGruppen: { national: 'National', hinduistisch: 'Hinduistisch', christlich: 'Christlich', muslimisch: 'Muslimisch', chinesisch: 'Chinesisch' },
   hintergrund: 'Hintergrund',
   dossierAbschnitte: { kurz: 'Kurz erklärt', warum: 'Warum es wichtig ist', chronik: 'Chronik', entwicklung: 'Entwicklung und Ursachen', akteure: 'Wer will was', zahlen: 'Zahlen und Fakten', offen: 'Offene Fragen', aktuell: 'Aktuelle Meldungen', quellen: 'Quellen' },
@@ -265,6 +267,7 @@ const fr: OberflaechenTexte = {
   feiertagWo: 'Où et comment',
   feiertagTraeger: 'Organisé par',
   feiertagQuellen: 'Sources',
+  feiertagVideo: 'Vidéo courte',
   feiertagGruppen: { national: 'National', hinduistisch: 'Hindou', christlich: 'Chrétien', muslimisch: 'Musulman', chinesisch: 'Chinois' },
   hintergrund: 'Contexte',
   dossierAbschnitte: { kurz: 'En bref', warum: 'Pourquoi c\'est important', chronik: 'Chronologie', entwicklung: 'Évolution et causes', akteure: 'Qui veut quoi', zahlen: 'Chiffres clés', offen: 'Questions ouvertes', aktuell: 'Actualités', quellen: 'Sources' },
@@ -366,6 +369,7 @@ const en: OberflaechenTexte = {
   feiertagWo: 'Where and how',
   feiertagTraeger: 'Organised by',
   feiertagQuellen: 'Sources',
+  feiertagVideo: 'Short video',
   feiertagGruppen: { national: 'National', hinduistisch: 'Hindu', christlich: 'Christian', muslimisch: 'Muslim', chinesisch: 'Chinese' },
   hintergrund: 'Background',
   dossierAbschnitte: { kurz: 'In short', warum: 'Why it matters', chronik: 'Timeline', entwicklung: 'Trends and causes', akteure: 'Who wants what', zahlen: 'Facts and figures', offen: 'Open questions', aktuell: 'Latest news', quellen: 'Sources' },

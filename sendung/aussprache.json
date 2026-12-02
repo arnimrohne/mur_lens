@@ -76,7 +76,9 @@
       "Interesse": "[[ ɪntɜrˈɛsə ]]",
       "Interessen": "[[ ɪntɜrˈɛsən ]]",
       "Laisser-faire": "[[ lɛseːfˈɛːr ]]",
-      "Flic-en-Flac": "[[ flˈik ɑ̃ flˈak ]]"
+      "Flic-en-Flac": "[[ flˈik ɑ̃ flˈak ]]",
+      "Advent": "[[ ˈatvɛnt ]]",
+      "Waterfront": "[[ vˈɔːtɜfrant ]]"
     },
     "muster": [
       [
@@ -153,7 +155,8 @@
       "Freitag",
       "Samstag",
       "Sonntag",
-      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen"]
+      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen",
+      "Hochsommer", "Feiertag", "Feiertage", "Hauptkirche", "Bischofssitz"]
   },
   "fr": {
     "woerter": {
@@ -174,7 +177,11 @@
       "MauRisCot": "[[ mɔʁiskˈo ]]",
       "Bhagwan": "Bagouane",
       "Reef Conservation": "Rif Konsèrvéchone",
-      "Belal": "Bélal"
+      "Belal": "Bélal",
+      "l'Avent": "[[ lavˈɑ̃ ]]",
+      "Jésus-Christ": "[[ ʒezˈy kʁˈi ]]",
+      "fête": "[[ fˈɛːt ]]",
+      "Waterfront": "[[ wɔtɛʁfʁɔnt ]]"
     },
     "muster": [
       [
@@ -343,6 +350,8 @@
     "Morisien",
     "Assemblée nationale",
     "Port-Mathurin",
-    "morisyen"
+    "morisyen",
+    "Saint-Louis",
+    "Caudan"
   ]
 }

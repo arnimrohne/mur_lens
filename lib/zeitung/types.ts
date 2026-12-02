@@ -235,6 +235,8 @@ export interface DossierFeiertag {
   quelle?: string;
   /** Weitere Belege zu wer/wo/traeger. */
   quellen?: Quelle[];
+  /** Short-Video zum Feiertag (Hochformat), YouTube-ID und Vorschaubild je Sprache. */
+  video?: DossierVideo;
 }
 
 /** Ein Feiertagstermin (Kalendertag in Mauritius). */

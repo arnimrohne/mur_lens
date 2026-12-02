@@ -38,6 +38,7 @@ import lernvideo as lv
 def video_modul(name: str):
     v = importlib.import_module(f'lernvideos.{name}')
     lv.VIDEO = v
+    lv.format_setzen(v)
     return v
 
 
@@ -64,11 +65,12 @@ def kontaktbogen(a) -> int:
         szene.dauer = 12
         bild = szene.zeichne(a.zeit, szene)
         lv.rahmen(bild, szene.quelle, '')
-        bilder.append(bild.resize((480, 270)))
-    spalten = 4
-    bogen = Image.new('RGB', (480 * spalten, 270 * ((len(bilder) + spalten - 1) // spalten)))
+        bilder.append(bild.resize((lv.B // 4, lv.H // 4)))
+    spalten = 4 if lv.B > lv.H else 5
+    b4, h4 = lv.B // 4, lv.H // 4
+    bogen = Image.new('RGB', (b4 * spalten, h4 * ((len(bilder) + spalten - 1) // spalten)))
     for i, b in enumerate(bilder):
-        bogen.paste(b, ((i % spalten) * 480, (i // spalten) * 270))
+        bogen.paste(b, ((i % spalten) * b4, (i // spalten) * h4))
     bogen.save(a.ziel)
     print(a.ziel)
     return 0
@@ -90,14 +92,15 @@ def timing(a) -> int:
     for t, satz in saetze:
         for versatz in (-0.3, 1.2):
             aus = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(max(0.0, t + versatz)), '-i', a.mp4,
-                                  '-frames:v', '1', '-vf', 'scale=480:-1', '-f', 'image2pipe', '-vcodec', 'png', '-'],
+                                  '-frames:v', '1', '-vf', 'scale=-2:270', '-f', 'image2pipe', '-vcodec', 'png', '-'],
                                  capture_output=True, check=True).stdout
             from io import BytesIO
             bilder.append(Image.open(BytesIO(aus)).convert('RGB'))
         print(f'{t:7.2f}  {satz[:70]}')
-    bogen = Image.new('RGB', (960, 270 * len(saetze)))
+    breite = bilder[0].width if bilder else 480
+    bogen = Image.new('RGB', (2 * breite, 270 * len(saetze)))
     for i, b in enumerate(bilder):
-        bogen.paste(b, ((i % 2) * 480, (i // 2) * 270))
+        bogen.paste(b, ((i % 2) * breite, (i // 2) * 270))
     bogen.save(a.ziel)
     print(a.ziel)
     return 0
@@ -231,7 +234,7 @@ def layout(a) -> int:
 
     v = fassung_einrichten(a)
     aktuell = {'text': [], 'kaesten': []}
-    t_orig, rb_orig, kb_orig = v.text, v.runde_box, v.karte_box
+    t_orig, rb_orig, kb_orig = v.text, v.runde_box, getattr(v, 'karte_box', None)  # karte_box nicht in jedem Modul
 
     def text_spion(bild, xy, inhalt, f, farbe=(255, 255, 255), anker='la', deckkraft=1.0):
         if deckkraft > 0.3 and inhalt:
@@ -260,7 +263,8 @@ def layout(a) -> int:
     ImageDraw.ImageDraw.rounded_rectangle = rr_spion
     v.text = lv.text = text_spion
     v.runde_box = box_spion
-    v.karte_box = karte_spion
+    if kb_orig:
+        v.karte_box = karte_spion
     fehler: dict[tuple, str] = {}
     try:
         for sz in v.SZENEN:
@@ -285,7 +289,9 @@ def layout(a) -> int:
     finally:
         ImageDraw.ImageDraw.rounded_rectangle = rr_orig
         v.text = lv.text = t_orig
-        v.runde_box, v.karte_box = rb_orig, kb_orig
+        v.runde_box = rb_orig
+        if kb_orig:
+            v.karte_box = kb_orig
     for (nr, inhalt, art), meldung in sorted(fehler.items()):
         print(f'Szene {nr:2}: „{inhalt}“ {meldung}')
     print(f'{len(fehler)} Textüberstände.' if fehler else 'Kein Text steht über.')
