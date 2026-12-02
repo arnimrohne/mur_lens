@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-02T11:40:00+04:00",
- "laeufe": 32,
+ "stand": "2026-12-02T15:50:00+04:00",
+ "laeufe": 33,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -545,7 +545,8 @@
      "zeit": "2026-11-06T12:00:00+04:00"
     }
    ],
-   "gewicht": 4
+   "gewicht": 4,
+   "dossier": "chagos"
   },
   {
    "id": "competition-amnestie",
@@ -2369,7 +2370,7 @@
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
    "titel": "Lohnkompensation 2027: Vorschläge bis 4. Dezember, Inflation auf 4,7 Prozent geschätzt",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
    "aktualisiert": "2026-11-30T12:00:00+04:00",
    "warTop": false,
@@ -2735,12 +2736,60 @@
   {
    "id": "fieber-aphteuse",
    "rubrik": "umwelt",
-   "titel": "Maul- und Klauenseuche: Serotyp SAT 1 vorläufig nachgewiesen",
+   "titel": "La Réunion verschärft Kontrollen wegen Seuche auf Mauritius",
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-12-02T06:00:00+04:00",
+   "aktualisiert": "2026-12-02T15:50:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-02T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "La Réunion verschärft Kontrollen wegen Seuche auf Mauritius",
+     "text": "Die französische Insel La Réunion verschärft ihre Grenzkontrollen, nachdem auf Mauritius Fälle der Maul- und Klauenseuche bestätigt wurden. Die Regeln gelten seit dieser Woche auch für Reisende aus Mauritius, die in La Réunion umsteigen.\n\nIn Häfen und Flughäfen gibt es Desinfektionsmatten. Die Einfuhr von Fleisch, Milchprodukten wie Käse und Essensresten tierischen Ursprungs ist verboten. Die Maßnahmen bleiben bis zur Wiederherstellung des Gesundheitsstatus von Mauritius in Kraft.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/fievre-aphteuse-la-reunion-renforce-les-controles-aux-frontieres-apres-la-detection-de-cas-maurice"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Réunion renforce les contrôles après la fièvre aphteuse à Maurice",
+       "text": "La Réunion renforce ses contrôles aux frontières après la confirmation de cas de fièvre aphteuse à Maurice. Les mesures concernent depuis cette semaine les voyageurs venant de Maurice, y compris en transit.\n\nDes tapis désinfectants sont installés dans les ports et aéroports. L'introduction de viande, de produits laitiers comme le fromage et de restes de repas d'origine animale est interdite. Ces mesures resteront en vigueur jusqu'au rétablissement du statut sanitaire de Maurice."
+      },
+      "en": {
+       "titel": "La Réunion tightens checks after foot-and-mouth case in Mauritius",
+       "text": "La Réunion is tightening border checks after foot-and-mouth disease cases were confirmed in Mauritius. Since this week the rules also apply to travellers from Mauritius, including those in transit.\n\nDisinfectant mats are being installed at ports and airports. Imports of meat, dairy products such as cheese and leftovers of animal origin are banned. The measures stay in force until Mauritius’s health status is restored."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "La Réunion verschärft die Grenzkontrollen, weil die Maul- und Klauenseuche auf Mauritius bestätigt wurde. Die Regeln gelten seit dieser Woche auch für Reisende aus Mauritius, die in La Réunion umsteigen. In Häfen und Flughäfen gibt es Desinfektionsmatten. Fleisch, Milchprodukte wie Käse und Essensreste tierischen Ursprungs dürfen nicht eingeführt werden. Zuvor war die Seuche auf einer Farm auf Mauritius nachgewiesen worden.",
+       "stichpunkte": [
+        "La Réunion verschärft die Grenzkontrollen",
+        "Einfuhr von Fleisch und Milchprodukten verboten",
+        "Maßnahmen bleiben bis zur Statusbesserung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Réunion renforce les contrôles aux frontières à cause de la fièvre aphteuse détectée à Maurice. Les voyageurs venant de Maurice, y compris en transit, sont concernés depuis cette semaine, et des tapis désinfectants sont installés. La viande, les produits laitiers comme le fromage et les restes de repas d'origine animale sont interdits. Ces mesures resteront en vigueur jusqu'au rétablissement du statut sanitaire de Maurice. Auparavant, la maladie avait été confirmée sur une ferme de l'île.",
+       "stichpunkte": [
+        "La Réunion renforce ses contrôles aux frontières",
+        "Viande et produits laitiers interdits à l'entrée",
+        "Mesures jusqu'au rétablissement du statut de Maurice"
+       ]
+      },
+      "en": {
+       "sprechtext": "La Réunion is tightening border checks because of foot-and-mouth disease detected in Mauritius. Travellers arriving from Mauritius, including those in transit, have been affected since this week, and disinfectant mats are being installed. Meat, dairy products such as cheese and leftovers of animal origin are banned. These measures stay in force until Mauritius’s health status is restored. Earlier, the disease had been confirmed on a farm on the island.",
+       "stichpunkte": [
+        "La Réunion tightens border controls",
+        "Meat and dairy products banned at entry",
+        "Measures last until Mauritius status restored"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-02T06:00:00+04:00",
      "nurDatum": true,
@@ -3568,7 +3617,7 @@
    "id": "ai4ai-lernportal",
    "rubrik": "wirtschaft",
    "titel": "Nationales KI-Lernportal AI4AI gestartet",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-30T12:00:00+04:00",
    "aktualisiert": "2026-11-30T12:00:00+04:00",
    "warTop": false,
@@ -3837,11 +3886,59 @@
    "id": "stromreserve-ceb",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Stromreserve im Sommer nur noch 10 Megawatt",
+   "titel": "Stromnetz auf gelber Alarmstufe: CEB bittet um Stromsparen",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T15:50:00+04:00",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-02T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Stromnetz auf gelber Alarmstufe: CEB bittet um Stromsparen",
+     "text": "Das Stromnetz steht an diesem Mittwoch auf gelber Alarmstufe. Der Versorger CEB rechnet mit einer Nachfrage von 520 bis 530 Megawatt am Nachmittag.\n\nWegen der knappen Reserven bittet die CEB die Bevölkerung, Strom zu sparen, besonders am Nachmittag und Abend. Gegen 15 Uhr wird die Lage für den nächsten Tag neu bewertet.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reseau-electrique-le-ceb-declenche-lalerte-jaune-ce-mercredi"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Réseau électrique en alerte jaune : le CEB appelle à économiser",
+       "text": "Le réseau électrique est en alerte jaune ce mercredi. Le CEB attend une demande de 520 à 530 mégawatts dans l'après-midi.\n\nCompte tenu des réserves, il demande à la population d'économiser l'électricité, surtout cet après-midi et ce soir. Une nouvelle évaluation est prévue vers 15 heures pour le lendemain."
+      },
+      "en": {
+       "titel": "Grid on yellow alert: CEB asks public to save power",
+       "text": "The power grid is on yellow alert this Wednesday. The CEB expects demand of 520 to 530 megawatts in the afternoon.\n\nBecause reserves are limited, it is asking the public to save electricity, especially this afternoon and evening. A new assessment for the next day is due around 3 pm."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Stromnetz steht seit diesem Mittwoch auf gelber Alarmstufe. Die CEB erwartet am Nachmittag eine Nachfrage zwischen 520 und 530 Megawatt. Wegen der knappen Reserven bittet der Versorger, Strom zu sparen, besonders am Nachmittag und Abend. Gegen 15 Uhr wird die Lage für den nächsten Tag neu bewertet. Zuvor war die Reserve bereits auf 10 Megawatt geschrumpft.",
+       "stichpunkte": [
+        "Gelbe Alarmstufe im Stromnetz",
+        "Nachfrage 520 bis 530 MW am Nachmittag",
+        "CEB bittet um Stromsparen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le réseau électrique est en alerte jaune ce mercredi. Le CEB attend une demande entre 520 et 530 mégawatts l'après-midi. Compte tenu des réserves, il demande à la population d'économiser l'électricité, surtout cet après-midi et ce soir. Une nouvelle évaluation est prévue vers 15 heures pour demain. Auparavant, la réserve n'était plus que de 10 mégawatts.",
+       "stichpunkte": [
+        "Alerte jaune sur le réseau électrique",
+        "Demande de 520 à 530 MW l'après-midi",
+        "Le CEB appelle à économiser l'électricité"
+       ]
+      },
+      "en": {
+       "sprechtext": "The power grid is on yellow alert this Wednesday. The CEB expects demand between 520 and 530 megawatts in the afternoon. Because reserves are limited, it is asking the public to save electricity, especially this afternoon and evening. A new assessment is due around 3 pm for tomorrow. Earlier, the reserve had shrunk to just 10 megawatts.",
+       "stichpunkte": [
+        "Grid on yellow alert",
+        "Demand 520 to 530 MW this afternoon",
+        "CEB asks public to save electricity"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-01T12:00:00+04:00",
      "nurDatum": true,
@@ -4340,6 +4437,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "national-crime-agency",
+   "rubrik": "politik",
+   "status": "aktiv",
+   "gewicht": 4,
+   "titel": "Acht Gesetzentwürfe für neue Ermittlungsbehörde National Crime Agency",
+   "erstellt": "2026-12-02T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-02T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Acht Gesetzentwürfe für neue Ermittlungsbehörde National Crime Agency",
+     "text": "Im Parlament wurden acht Gesetzentwürfe vorgelegt, mit denen eine National Crime Agency (NCA) geschaffen werden soll. Sie würde die wichtigste Ermittlungsbehörde für komplexe Fälle wie Finanzkriminalität, Cyberkriminalität und Drogenhandel.\n\nPremierminister Navin Ramgoolam sagt, die NCA solle Zuständigkeiten bündeln, die bisher auf mehrere Stellen verteilt sind. Die Opposition verlangt mehr Garantien und kritisiert das schnelle Verfahren.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/national-crime-agency-huit-projets-de-loi-pour-renforcer-la-lutte-contre-les-crimes-graves"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Huit projets de loi pour créer une National Crime Agency",
+       "text": "Huit projets de loi ont été présentés pour créer une National Crime Agency. Elle deviendrait l'instance d'enquête principale pour les affaires complexes, comme la criminalité financière, la cybercriminalité et le trafic de drogue.\n\nLe Premier ministre Navin Ramgoolam assure qu'elle regroupera des compétences réparties entre plusieurs services. L'opposition réclame davantage de garanties et un examen moins précipité."
+      },
+      "en": {
+       "titel": "Eight bills to create a National Crime Agency",
+       "text": "Eight bills have been presented in Parliament to create a National Crime Agency (NCA). It would become the main investigating body for complex cases such as financial crime, cybercrime and drug trafficking.\n\nPrime Minister Navin Ramgoolam says the NCA would bring together powers now spread across several bodies. The opposition demands more guarantees and criticises the hasty procedure."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Parlament wurden acht Gesetzentwürfe für eine National Crime Agency vorgelegt. Die neue Behörde soll die wichtigste Ermittlungsstelle für komplexe Fälle werden, etwa bei Finanzkriminalität, Cyberkriminalität und Drogenhandel. Premierminister Navin Ramgoolam sagt, sie soll Zuständigkeiten bündeln und Netzwerke bis zu den Hintermännern verfolgen. Die Opposition verlangt mehr Garantien und kritisiert das schnelle Verfahren.",
+       "stichpunkte": [
+        "Acht Gesetzentwürfe für neue Ermittlungsbehörde",
+        "Zuständig für Finanz- und Drogenkriminalität",
+        "Opposition fordert mehr Garantien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Huit projets de loi ont été présentés pour créer une National Crime Agency. Cette nouvelle agence deviendrait la principale instance d'enquête pour les affaires complexes, comme la criminalité financière, la cybercriminalité et le trafic de drogue. Le Premier ministre Navin Ramgoolam assure qu'elle regroupera des compétences réparties entre plusieurs services. L'opposition réclame davantage de garanties et un examen moins précipité.",
+       "stichpunkte": [
+        "Huit projets de loi pour une nouvelle agence",
+        "Crimes financiers, cybercriminalité et drogue",
+        "L'opposition réclame plus de garanties"
+       ]
+      },
+      "en": {
+       "sprechtext": "Eight bills have been presented to create a National Crime Agency. The new agency would become the main investigating body for complex cases, such as financial crime, cybercrime and drug trafficking. Prime Minister Navin Ramgoolam says it will bring together powers now spread across several bodies. The opposition is calling for more guarantees and a less hasty review.",
+       "stichpunkte": [
+        "Eight bills for a new investigation agency",
+        "Covers financial crime, cybercrime and drugs",
+        "Opposition calls for more guarantees"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -4525,9 +4681,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-02T11:40:00+04:00",
-  "de": "Die britische Oberhaus-Prüfung des Chagos-Gesetzes ist auf 2027 verschoben. Regierung und Notenbank prüfen weitere Maßnahmen gegen das Zurückhalten von Devisen. Eine Expertenkommission fordert eine grundlegende Reform der Renten.",
-  "fr": "L'examen du texte britannique sur les Chagos a été reporté à 2027. Le gouvernement et la Banque de Maurice envisagent de nouvelles mesures sur les devises. Une commission d'experts réclame une refonte globale des pensions.",
-  "en": "The British House of Lords has postponed its review of the Chagos bill to 2027. The government and the central bank are considering more measures on currency retention. An expert commission calls for a full overhaul of pensions."
+  "zeit": "2026-12-02T15:50:00+04:00",
+  "de": "Das Stromnetz ist am Mittwoch auf gelber Alarmstufe, die CEB bittet um Stromsparen. La Réunion verschärft die Grenzkontrollen wegen der Maul- und Klauenseuche auf Mauritius. Die Regierung will mit acht Gesetzentwürfen eine National Crime Agency schaffen.",
+  "fr": "Le réseau électrique est en alerte jaune ce mercredi, et le CEB appelle à économiser l'électricité. La Réunion renforce ses contrôles aux frontières à cause de la fièvre aphteuse à Maurice. Huit projets de loi visent à créer une National Crime Agency.",
+  "en": "The power grid is on yellow alert this Wednesday, and the CEB is asking the public to save electricity. La Réunion is tightening border checks because of foot-and-mouth disease in Mauritius. Eight bills aim to create a National Crime Agency."
  }
 }
