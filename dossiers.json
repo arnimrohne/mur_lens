@@ -3005,5 +3005,17 @@
    }
   }
  ],
- "vorschlaege": []
+ "vorschlaege": [
+  {
+   "id": "energie-ceb",
+   "titel": "Strom und CEB",
+   "rubrik": "wirtschaft",
+   "grund": "Stromreserve im Sommer nur 10 MW; Thema taucht in mehreren Meldungen auf und wiederholt sich saisonal (Sommer-Nachfrage).",
+   "themen": [
+    "stromreserve-ceb"
+   ],
+   "rhythmus": "jaehrlich",
+   "vorgeschlagen": "2026-12-02T06:06:00+04:00"
+  }
+ ]
 }

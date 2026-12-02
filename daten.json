@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-01T21:40:00+04:00",
- "laeufe": 29,
+ "stand": "2026-12-02T06:06:00+04:00",
+ "laeufe": 30,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -496,7 +496,8 @@
      "titel": "Chagos: Ramgoolam holt britische Rechtsberater",
      "zeit": "2026-11-06T12:00:00+04:00"
     }
-   ]
+   ],
+   "gewicht": 4
   },
   {
    "id": "competition-amnestie",
@@ -1029,12 +1030,102 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-11-29T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T06:06:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Notenbank: kein schnelles Mittel gegen Inflation",
+   "titel": "Notenbank erwartet rund 5,5 Prozent Inflation für 2027",
    "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Notenbank erwartet rund 5,5 Prozent Inflation für 2027",
+     "text": "Die Bank of Mauritius rechnet im neuen Geldpolitik-Bericht mit einer Gesamtinflation von 4,7 Prozent für 2026 und rund 5,5 Prozent für 2027. Das liegt über dem Zielkorridor von 2 bis 5 Prozent. Für das Wachstum erwartet sie 3 Prozent in diesem Jahr und 3,2 Prozent im nächsten. Als Hauptursachen nennt der Bericht die hohen Energie- und Frachtkosten durch die Spannungen im Nahen Osten. Den Leitzins hatte die Notenbank im November um 0,25 Punkte auf 5 Prozent angehoben.",
+     "quellen": [
+      {
+       "name": "Ionnews",
+       "url": "https://ionnews.mu/rapport-sur-la-politique-monetaire-la-bom-prevoit-une-inflation-globale-de-55-en-2027/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La BoM prévoit environ 5,5 % d'inflation en 2027",
+       "text": "La Banque de Maurice prévoit une inflation globale de 4,7 % en 2026, puis d'environ 5,5 % en 2027, au-dessus de sa fourchette cible de 2 à 5 %. Elle table sur une croissance de 3 % cette année et de 3,2 % l'an prochain. Le rapport cite surtout le coût élevé de l'énergie et du fret, lié aux tensions au Moyen-Orient. Le taux directeur a été relevé de 0,25 point, à 5 %, en novembre."
+      },
+      "en": {
+       "titel": "Central bank expects inflation near 5.5% in 2027",
+       "text": "The Bank of Mauritius forecasts overall inflation of 4.7% in 2026 and around 5.5% in 2027, above its 2 to 5 per cent target range. It expects growth of 3% this year and 3.2% next year. The report cites high energy and freight costs linked to Middle East tensions as the main drivers. The key rate was raised by a quarter point, to 5%, in November."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Bank of Mauritius erwartet, dass die Inflation im kommenden Jahr deutlich steigt. Für 2026 rechnet sie mit 4,7 Prozent, für 2027 mit rund 5,5 Prozent. Damit läge sie über dem Zielbereich von 2 bis 5 Prozent. Die Notenbank nennt hohe Energie- und Frachtkosten durch die Spannungen im Nahen Osten als Ursache. Zuvor hatte sie den Leitzins im November auf 5 Prozent angehoben.",
+       "stichpunkte": [
+        "Inflation 2026 laut Prognose bei 4,7 %",
+        "Für 2027 rund 5,5 % erwartet",
+        "Ursache: hohe Energie- und Frachtkosten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice s'attend à une nette hausse de l'inflation l'an prochain. Elle prévoit 4,7 pour cent en 2026, puis environ 5,5 pour cent en 2027, au-dessus de sa fourchette cible de 2 à 5 pour cent. Elle attribue cette hausse au coût élevé de l'énergie et du fret, lié aux tensions au Moyen-Orient. Auparavant, elle avait relevé son taux directeur de 0,25 point, à 5 pour cent, en novembre.",
+       "stichpunkte": [
+        "Inflation 2026 prévue à 4,7 %",
+        "Environ 5,5 % attendus en 2027",
+        "Énergie et fret parmi les causes"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Bank of Mauritius expects inflation to rise noticeably next year. It forecasts 4.7 per cent for 2026 and around 5.5 per cent for 2027, above its target range of 2 to 5 per cent. The bank points to high energy and freight costs linked to tensions in the Middle East. Earlier, in November, it raised its key rate by a quarter point to 5 per cent.",
+       "stichpunkte": [
+        "Inflation forecast 4.7% for 2026",
+        "Around 5.5% expected in 2027",
+        "Energy and freight costs key drivers"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Inflationsprognose der Notenbank",
+       "fr": "Prévision d'inflation de la BoM",
+       "en": "Central bank inflation forecast"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "5,5 %",
+        "fr": "5,5 %",
+        "en": "5.5%"
+       },
+       "text": {
+        "de": "Inflation 2027 laut Prognose",
+        "fr": "inflation prévue pour 2027",
+        "en": "forecast inflation for 2027"
+       }
+      },
+      "werte": [
+       {
+        "wert": 4.7,
+        "label": {
+         "de": "2026",
+         "fr": "2026",
+         "en": "2026"
+        }
+       },
+       {
+        "wert": 5.5,
+        "hervor": true,
+        "label": {
+         "de": "2027",
+         "fr": "2027",
+         "en": "2027"
+        }
+       }
+      ],
+      "max": 6,
+      "quelle": "Bank of Mauritius"
+     }
+    },
     {
      "zeit": "2026-11-29T12:00:00+04:00",
      "nurDatum": true,
@@ -1157,7 +1248,8 @@
      "titel": "Bank of Mauritius erhöht Leitzins auf 5,00 %",
      "zeit": "2026-11-11T12:00:00+04:00"
     }
-   ]
+   ],
+   "gewicht": 5
   },
   {
    "id": "itu-rat",
@@ -1835,12 +1927,64 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-11-29T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T06:06:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Wasserkrise: fünf Reservoirs könnten bis 20. Januar nicht mehr nutzbar sein",
+   "titel": "Unerlaubte Wasserentnahme: Pflanzer im Süden erwischt",
    "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Unerlaubte Wasserentnahme: Pflanzer im Süden erwischt",
+     "text": "Am Dienstag, 1. Dezember, haben Polizei und die Anti-Fraud Squad der CWA einen Pflanzer im Süden erwischt, der Trinkwasser aus dem Netz zum Bewässern entnahm. Tests bestätigten die Herkunft; eine Anzeige wurde aufgenommen. Das Energieministerium erinnert an die Regeln für die Trockenzeit und ruft zu sparsamem Umgang auf.\n\nLaut Medienberichten gilt bis Mittwoch, 10 Uhr, eine Wetterwarnung für starke Regenfälle mit möglichen Gewittern.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/utilisation-abusive-de-leau-potable-un-planteur-du-sud-epingle"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/meteo-une-veille-de-fortes-pluies-en-vigueur-jusqua-10h-mercredi-matin/724607/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Usage abusif de l'eau : un planteur du Sud épinglé",
+       "text": "Mardi 1er décembre, la police et l'Anti-Fraud Squad de la CWA ont surpris un planteur du Sud en train d'utiliser l'eau potable du réseau pour l'irrigation. Des tests ont confirmé l'origine de l'eau, et une plainte a été enregistrée. Le ministère de l'Énergie rappelle les règles de la saison sèche et appelle à la sobriété.\n\nSelon les médias, une veille de fortes pluies est en vigueur jusqu'à mercredi 10 h, avec un risque d'orages."
+      },
+      "en": {
+       "titel": "Illegal water use: planter caught in the south",
+       "text": "On Tuesday 1 December, police and the CWA's Anti-Fraud Squad caught a planter in the south using drinking water from the network for irrigation. Tests confirmed the source of the water, and a police entry was recorded. The energy ministry recalled the dry-season rules and urged careful use of water.\n\nAccording to media reports, a heavy-rain watch is in force until 10 am on Wednesday, with a risk of storms."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Süden der Insel hat die Polizei einen Pflanzer erwischt, der Trinkwasser aus dem Netz der Central Water Authority zum Bewässern abgezweigt hat. Tests bestätigten die Herkunft des Wassers, eine Anzeige wurde aufgenommen. Die Regeln für die Trockenzeit sehen Geldstrafen von bis zu 50.000 Rupien für Haushalte vor, für andere Kunden bis zu 200.000 Rupien, dazu bis zu zwei Jahre Haft. Zuvor hatte die Wasserkrise das Land schon länger beschäftigt.",
+       "stichpunkte": [
+        "Pflanzer im Süden: Wasser unerlaubt entnommen",
+        "Bis Rs 50.000 Strafe für Haushalte",
+        "Bis Rs 200.000 für andere Kunden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans le Sud du pays, la police a surpris un planteur en train de prélever de l'eau potable sur le réseau de la CWA pour irriguer. Des tests ont confirmé la provenance de l'eau, et une plainte a été enregistrée. Les règles de la saison sèche prévoient jusqu'à 50 000 roupies d'amende pour les ménages et 200 000 roupies pour les autres consommateurs, avec deux ans de prison au maximum. Auparavant, la crise de l'eau avait déjà marqué l'actualité.",
+       "stichpunkte": [
+        "Planteur du Sud pris en flagrant délit d'eau",
+        "Jusqu'à Rs 50 000 d'amende pour les ménages",
+        "Jusqu'à Rs 200 000 pour les autres consommateurs"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the south of the island, police caught a planter drawing drinking water from the CWA network to irrigate his land. Tests confirmed where the water came from, and a police entry was recorded. Under the dry-season rules, fines can reach 50,000 rupees for households and 200,000 rupees for other consumers, with up to two years in prison. Earlier, the water crisis had already dominated the news.",
+       "stichpunkte": [
+        "Planter in the south drew water illegally",
+        "Fines up to Rs 50,000 for households",
+        "Up to Rs 200,000 for other consumers"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-29T12:00:00+04:00",
      "nurDatum": true,
@@ -2015,7 +2159,8 @@
    "top": true,
    "warTop": true,
    "topSeit": "2026-11-27T13:50:00+04:00",
-   "dossier": "wasserversorgung"
+   "dossier": "wasserversorgung",
+   "gewicht": 5
   },
   {
    "id": "wirtschaftsstandort",
@@ -2430,7 +2575,8 @@
       }
      }
     }
-   ]
+   ],
+   "gewicht": 5
   },
   {
    "id": "my-t-tempo",
@@ -3104,7 +3250,8 @@
       }
      }
     }
-   ]
+   ],
+   "gewicht": 3
   },
   {
    "id": "schulkalender-2027",
@@ -3281,7 +3428,8 @@
       }
      }
     }
-   ]
+   ],
+   "gewicht": 3
   },
   {
    "id": "devisen-zufluesse",
@@ -3340,7 +3488,8 @@
       }
      }
     }
-   ]
+   ],
+   "gewicht": 4
   },
   {
    "id": "flughafen-umstrukturierung",
@@ -3395,6 +3544,336 @@
         "Airport Holdings split into two groups",
         "Aviation under Air Mauritius",
         "Completion planned by March 2027"
+       ]
+      }
+     }
+    }
+   ],
+   "gewicht": 3
+  },
+  {
+   "id": "stromreserve-ceb",
+   "rubrik": "wirtschaft",
+   "status": "aktiv",
+   "titel": "Stromreserve im Sommer nur noch 10 Megawatt",
+   "erstellt": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "gewicht": 5,
+   "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Stromreserve im Sommer nur noch 10 Megawatt",
+     "text": "Im Sommer bleibt im Stromnetz nur eine Reserve von 10 Megawatt: Der Bedarf wird auf 600 MW geschätzt, die verfügbare Leistung auf 610 MW. Der Generaldirektor des Stromversorgers CEB spricht in einer Fernsehsendung von einer angespannten Lage, aber nicht von einer alarmierenden.\n\nEin 20-MW-Block im Kraftwerk Nicolay ist ausgefallen. Zwei Einheiten in Wartung, 15 MW in Saint-Louis und 20 MW in Fort George, sollen bis zum 10. Dezember wieder ans Netz.",
+     "quellen": [
+      {
+       "name": "Newsmoris",
+       "url": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Réserve électrique réduite à 10 MW cet été",
+       "text": "Cet été, la réserve du réseau électrique ne serait que de 10 mégawatts : la demande est estimée à 600 MW pour une capacité disponible de 610 MW. Le directeur général de la CEB, interrogé à la télévision, parle d'une situation tendue mais pas alarmante.\n\nUne unité de 20 MW de la centrale de Nicolay est en panne. Deux autres unités en maintenance, de 15 MW à Saint-Louis et de 20 MW à Fort George, devraient revenir d'ici le 10 décembre."
+      },
+      "en": {
+       "titel": "Power reserve shrinks to 10 MW this summer",
+       "text": "This summer the grid's reserve margin is only 10 megawatts, with demand estimated at 600 MW against 610 MW of available capacity. The CEB's general manager, speaking on television, called the situation tight but not alarming.\n\nA 20 MW unit at the Nicolay plant has broken down. Two units under maintenance, 15 MW at Saint-Louis and 20 MW at Fort George, are expected back by 10 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Stromnetz wird es diesen Sommer eng. Der Bedarf liegt bei rund 600 Megawatt, verfügbar sind etwa 610 Megawatt. Der Chef der CEB spricht von einer angespannten Lage, nicht von einer Gefahr. Ausgefallen ist ein 20-Megawatt-Block im Kraftwerk Nicolay. Zwei weitere Einheiten sollen bis zum 10. Dezember wieder laufen.",
+       "stichpunkte": [
+        "Reserve nur 10 MW bei 600 MW Bedarf",
+        "Block im Kraftwerk Nicolay ausgefallen",
+        "Zwei Einheiten sollen bis 10. Dezember laufen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le réseau électrique sera serré cet été. La demande atteint environ 600 mégawatts, pour une capacité disponible d'environ 610 mégawatts. Le directeur général de la CEB parle d'une situation tendue, mais pas alarmante. Une unité de 20 mégawatts est en panne à la centrale de Nicolay ; deux autres doivent revenir d'ici le 10 décembre.",
+       "stichpunkte": [
+        "Réserve réseau de seulement 10 MW",
+        "Demande de 600 MW pour 610 MW disponibles",
+        "Unité de Nicolay en panne"
+       ]
+      },
+      "en": {
+       "sprechtext": "The power grid will be tight this summer. Demand is around 600 megawatts, against roughly 610 megawatts of available capacity. The CEB's general manager calls the situation tight, but not alarming. A 20-megawatt unit at the Nicolay plant has broken down, and two more units are due back by 10 December.",
+       "stichpunkte": [
+        "Grid reserve only 10 MW this summer",
+        "Demand 600 MW, capacity 610 MW",
+        "Nicolay unit down, two more due back"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "MW",
+      "titel": {
+       "de": "Strombedarf und verfügbare Leistung",
+       "fr": "Demande et puissance disponible",
+       "en": "Demand and available capacity"
+      },
+      "werte": [
+       {
+        "wert": 600,
+        "label": {
+         "de": "Bedarf",
+         "fr": "Demande",
+         "en": "Demand"
+        }
+       },
+       {
+        "wert": 610,
+        "hervor": true,
+        "label": {
+         "de": "Verfügbar",
+         "fr": "Disponible",
+         "en": "Available"
+        }
+       }
+      ],
+      "quelle": "CEB (laut Generaldirektor)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muelldeponie-mare-chicose",
+   "rubrik": "umwelt",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Streik auf Mülldeponie Mare-Chicose wegen Lohnverzug",
+   "erstellt": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Streik auf Mülldeponie Mare-Chicose wegen Lohnverzug",
+     "text": "Am 1. Dezember haben 95 Beschäftigte des Betreibers Sotravic auf der Deponie Mare-Chicose die Arbeit niedergelegt, weil ihre Löhne nicht pünktlich gezahlt werden. Nach ihren Angaben kommt das Geld seit drei Monaten erst um den 10. oder 15. des Folgemonats.\n\nDas Umweltministerium nimmt die Lage nach eigenen Angaben sehr ernst, da sie sich wiederholt. Es setzt sich für eine rasche Rückkehr zum Normalbetrieb ein.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3169"
+      },
+      {
+       "name": "Newsmoris",
+       "url": "https://newsmoris.com/wages-delayed-for-3-months-spark-mare-chicose-walkout-by-95-sotravic-workers/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Grève à Mare-Chicose : salaires impayés",
+       "text": "Le mardi 1er décembre, 95 employés de Sotravic ont cessé le travail sur le site de Mare-Chicose, faute de paiement de leurs salaires. Selon eux, les paies arrivent depuis trois mois autour du 10 ou du 15 du mois suivant.\n\nLe ministère de l'Environnement dit prendre la situation très au sérieux, car elle se répète, et reste mobilisé pour un retour rapide à la normale."
+      },
+      "en": {
+       "titel": "Strike at Mare-Chicose landfill over unpaid wages",
+       "text": "On Tuesday 1 December, 95 Sotravic employees stopped work at the Mare-Chicose site because their wages were not paid. They say for three months pay has arrived around the 10th or 15th of the following month.\n\nThe Ministry of Environment says it takes the repeated disruption very seriously and is working to restore normal operations quickly."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf der Mülldeponie Mare-Chicose ist am Dienstag wieder die Arbeit liegen geblieben. Rund 95 Beschäftigte der Firma Sotravic streiken, weil ihre Löhne zu spät kommen. Laut den Arbeitern kommt das Geld seit drei Monaten erst um den 10. oder 15. des Folgemonats. Das Umweltministerium nimmt die Lage ernst und will den Betrieb schnell wieder normalisieren.",
+       "stichpunkte": [
+        "95 Beschäftigte der Firma Sotravic im Streik",
+        "Löhne seit drei Monaten verspätet",
+        "Ministerium will rasch normalisieren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Au site de Mare-Chicose, le travail s'est de nouveau arrêté mardi. Environ 95 employés de Sotravic sont en grève, car leurs salaires sont payés en retard. Selon eux, depuis trois mois, la paie arrive autour du 10 ou du 15 du mois suivant. Le ministère de l'Environnement prend la situation au sérieux et veut rétablir rapidement le fonctionnement normal.",
+       "stichpunkte": [
+        "95 employés de Sotravic en grève",
+        "Salaires en retard depuis trois mois",
+        "Le ministère veut une reprise rapide"
+       ]
+      },
+      "en": {
+       "sprechtext": "At the Mare-Chicose site, work stopped again on Tuesday. Around 95 Sotravic employees are on strike because their wages are paid late. They say for three months pay has arrived around the 10th or 15th of the following month. The Environment Ministry takes the situation seriously and wants normal operations restored quickly.",
+       "stichpunkte": [
+        "95 Sotravic employees on strike",
+        "Wages late for three months",
+        "Ministry wants a quick return to normal"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "aerzte-unbezahlter-urlaub",
+   "rubrik": "soziales",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Über 150 Ärzte im unbezahlten Urlaub für Studium im Ausland",
+   "erstellt": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Über 150 Ärzte im unbezahlten Urlaub für Studium im Ausland",
+     "text": "Über 150 Ärzte des öffentlichen Dienstes sind derzeit ohne Bezüge beurlaubt, um im Ausland weiterzustudieren. Der Aufruf des Gesundheitsministeriums zur Einstellung von Vertragsärzten hat nur 12 Bewerbungen gebracht.\n\nGesundheitsminister Anil Bachoo sagt, die Regierung ergreife die nötigen Maßnahmen, damit Krankenhäuser und Gesundheitszentren weiter funktionieren.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/sante-publique-plus-de-150-medecins-en-conge-sans-solde-pour-poursuivre-leurs-etudes-letranger"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plus de 150 médecins en congé sans solde pour étudier à l'étranger",
+       "text": "Plus de 150 médecins du secteur public sont en congé sans solde pour poursuivre leurs études à l'étranger. L'appel du ministère pour recruter des médecins sous contrat n'a suscité que 12 candidatures.\n\nLe ministre de la Santé, Anil Bachoo, assure que le gouvernement prend les dispositions nécessaires pour garantir le fonctionnement des hôpitaux et des centres de santé."
+      },
+      "en": {
+       "titel": "Over 150 doctors on unpaid leave to study abroad",
+       "text": "More than 150 public-sector doctors are on unpaid leave to pursue studies abroad. The ministry's call for contract doctors drew only 12 applications.\n\nHealth Minister Anil Bachoo says the government is taking the necessary steps to keep hospitals and health centres running."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mehr als 150 Ärzte des öffentlichen Dienstes sind derzeit ohne Gehalt im Ausland, um dort zu studieren. Auf den Aufruf des Gesundheitsministeriums für Vertragsärzte haben sich nur 12 Personen gemeldet. Gesundheitsminister Anil Bachoo sagt, die Regierung sorge dafür, dass Krankenhäuser und Gesundheitszentren weiter arbeiten können.",
+       "stichpunkte": [
+        "Über 150 Ärzte im unbezahlten Urlaub",
+        "Nur 12 Bewerbungen für Vertragsstellen",
+        "Minister: Versorgung soll gesichert bleiben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Plus de 150 médecins du secteur public sont en congé sans solde à l'étranger pour y étudier. L'appel du ministère aux médecins sous contrat n'a reçu que 12 candidatures. Le ministre de la Santé, Anil Bachoo, assure que le gouvernement veille à ce que les hôpitaux et les centres de santé continuent de fonctionner.",
+       "stichpunkte": [
+        "Plus de 150 médecins en congé sans solde",
+        "Seulement 12 candidatures pour les contrats",
+        "Le ministre veut garantir les soins"
+       ]
+      },
+      "en": {
+       "sprechtext": "More than 150 public-sector doctors are on unpaid leave abroad to study. The ministry's call for contract doctors drew only 12 applications. Health Minister Anil Bachoo says the government is ensuring that hospitals and health centres keep working.",
+       "stichpunkte": [
+        "Over 150 doctors on unpaid leave",
+        "Only 12 applications for contract posts",
+        "Minister promises care stays available"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "drogen-untergeschoben-ipcc",
+   "rubrik": "justiz",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "IPCC übernimmt Vorwürfe zu untergeschobenen Drogen und sucht Zeugen",
+   "erstellt": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "IPCC übernimmt Vorwürfe zu untergeschobenen Drogen und sucht Zeugen",
+     "text": "Die Polizei-Beschwerdekommission IPCC hat mehrere Fälle übernommen, in denen Betroffene behaupten, ihnen seien bei Polizeieinsätzen 2022 und 2023 Drogen untergeschoben worden. Die Staatsanwaltschaft hatte im September 2025 einige Anklagen fallen lassen und die Polizei zu Ermittlungen aufgefordert.\n\nDie IPCC plant öffentliche Anhörungen im kommenden Jahr. Hinweise von Zeugen nimmt sie bis zum 31. Dezember entgegen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/allegations-de-drug-planting-lipcc-lance-un-vaste-chantier-dinvestigation-et-un-appel-a-temoins/724581/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "L'IPCC reprend les accusations de drogue placée et cherche des témoins",
+       "text": "La commission indépendante de plaintes contre la police (IPCC) reprend plusieurs dossiers : des personnes affirment qu'on leur a placé de la drogue lors d'opérations policières en 2022 et 2023. En septembre 2025, le Directeur des poursuites publiques avait retiré certaines accusations et demandé à la police d'enquêter.\n\nL'IPCC prévoit des audiences publiques l'an prochain et appelle les témoins à se manifester avant le 31 décembre."
+      },
+      "en": {
+       "titel": "IPCC takes up drug-planting claims and seeks witnesses",
+       "text": "The Independent Police Complaints Commission has taken up several cases in which people claim drugs were planted on them during police operations in 2022 and 2023. In September 2025 the Director of Public Prosecutions dropped some charges and asked police to investigate.\n\nThe commission plans public hearings next year and is asking witnesses to come forward by 31 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizeibeschwerdekommission IPCC hat mehrere Fälle übernommen, in denen Betroffene behaupten, ihnen seien bei Polizeieinsätzen in den Jahren 2022 und 2023 Drogen untergeschoben worden. Die Staatsanwaltschaft hatte im September 2025 einige Anklagen fallen lassen und die Polizei zu Ermittlungen aufgefordert. Die IPCC will im nächsten Jahr öffentliche Anhörungen abhalten. Wer Hinweise hat, kann sich bis zum 31. Dezember bei der Kommission melden.",
+       "stichpunkte": [
+        "Vorwürfe zu untergeschobenen Drogen 2022 und 2023",
+        "IPCC übernimmt Fälle und sucht Zeugen",
+        "Anhörungen sollen im nächsten Jahr folgen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La commission IPCC reprend plusieurs dossiers : des personnes affirment qu'on leur a placé de la drogue lors d'opérations policières en 2022 et 2023. En septembre 2025, le Directeur des poursuites publiques avait retiré certaines accusations et demandé à la police d'enquêter. Des audiences publiques sont prévues l'an prochain. Les témoins peuvent se manifester jusqu'au 31 décembre.",
+       "stichpunkte": [
+        "Accusations de drogue placée, 2022 et 2023",
+        "L'IPCC reprend les dossiers, témoins recherchés",
+        "Audiences publiques prévues l'an prochain"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Independent Police Complaints Commission has taken up several cases in which people claim drugs were planted on them during police operations in 2022 and 2023. In September 2025 the Director of Public Prosecutions dropped some charges and asked police to investigate. Public hearings are planned for next year, and witnesses can come forward until 31 December.",
+       "stichpunkte": [
+        "Drug-planting claims from 2022 and 2023",
+        "IPCC takes over cases, seeks witnesses",
+        "Public hearings planned for next year"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "rodrigues-budgetregel",
+   "rubrik": "politik",
+   "status": "aktiv",
+   "gewicht": 3,
+   "ort": "Rodrigues",
+   "titel": "Eigene Haushaltsregel für Rodrigues soll ins Kabinett",
+   "erstellt": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Eigene Haushaltsregel für Rodrigues soll ins Kabinett",
+     "text": "Premierminister Navin Ramgoolam hat im Parlament angekündigt, dass eine Haushaltsregel speziell für Rodrigues bald dem Ministerrat vorgelegt wird. Sie soll der Insel mehr Spielraum bei der Verwaltung ihrer Finanzen geben. Die 15 Änderungsvorschläge zum Gesetz über die Regionalversammlung werden derzeit nicht geprüft, bis die nächsten Wahlen auf Rodrigues stattfinden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rodrigues-une-regle-budgetaire-propre-lile-bientot-soumise-au-conseil-des-ministres"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Une règle budgétaire propre à Rodrigues bientôt en Conseil des ministres",
+       "text": "Le Premier ministre Navin Ramgoolam a annoncé au Parlement qu'une règle budgétaire propre à Rodrigues serait bientôt soumise au Conseil des ministres. Elle doit offrir davantage de souplesse dans la gestion des finances de l'île. Quinze propositions d'amendement à la loi sur l'Assemblée régionale sont suspendues, dans l'attente des prochaines élections à Rodrigues."
+      },
+      "en": {
+       "titel": "Rodrigues to get its own budget rule",
+       "text": "Prime Minister Navin Ramgoolam told Parliament that a Rodrigues-specific budget rule will soon go before Cabinet, to give the island more flexibility in managing its finances. Fifteen proposed amendments to the Regional Assembly Act are on hold until the next Rodrigues elections."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Rodrigues soll eine eigene Haushaltsregel eingeführt werden. Das hat Premierminister Navin Ramgoolam im Parlament angekündigt, auf eine Frage zur Autonomie der Insel hin. Die Regel soll der Insel mehr Spielraum bei den Finanzen geben und wird bald dem Ministerrat vorgelegt. Die Änderungen am Gesetz über die Regionalversammlung liegen dagegen auf Eis, bis auf Rodrigues gewählt wird.",
+       "stichpunkte": [
+        "Eigene Haushaltsregel für Rodrigues geplant",
+        "Vorlage bald im Ministerrat",
+        "Änderungen am Regionalgesetz ruhen bis zur Wahl"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Rodrigues doit recevoir sa propre règle budgétaire. Le Premier ministre Navin Ramgoolam l'a annoncé au Parlement, en réponse à une question sur l'autonomie de l'île. La règle doit donner davantage de souplesse dans la gestion des finances et sera bientôt soumise au Conseil des ministres. Les amendements à la loi sur l'Assemblée régionale restent en suspens jusqu'aux prochaines élections.",
+       "stichpunkte": [
+        "Règle budgétaire propre à Rodrigues",
+        "Bientôt soumise au Conseil des ministres",
+        "Réforme de la loi régionale suspendue"
+       ]
+      },
+      "en": {
+       "sprechtext": "Rodrigues is to get its own budget rule. Prime Minister Navin Ramgoolam announced this in Parliament, answering a question about the island's autonomy. The rule is meant to give the island more flexibility in managing its finances and will soon go before Cabinet. Changes to the Regional Assembly Act, however, are on hold until the next elections on Rodrigues.",
+       "stichpunkte": [
+        "Own budget rule planned for Rodrigues",
+        "Soon to go before Cabinet",
+        "Regional Assembly law changes on hold"
        ]
       }
      }
@@ -3585,9 +4064,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-01T21:40:00+04:00",
-  "de": "Die Regierung will die Airport Holdings in zwei Betriebsgruppen aufteilen. Die Wasserreserven der Insel sind am 26. November nur noch zu 44 Prozent gefüllt.",
-  "fr": "Le gouvernement veut scinder Airport Holdings en deux groupes d’exploitation. Au 26 novembre, les réservoirs de l’île ne sont remplis qu’à 44 %.",
-  "en": "The government plans to split Airport Holdings into two operating groups. On 26 November the island’s reservoirs were only 44% full."
+  "zeit": "2026-12-02T06:06:00+04:00",
+  "de": "Im Süden der Insel wurde ein Pflanzer beim unerlaubten Abzweigen von Trinkwasser erwischt, während eine Regenwarnung gilt. Auf der Deponie Mare-Chicose ist nach einem Lohnstreik erneut der Betrieb gestört. Die Notenbank erwartet für 2027 eine Inflation von rund 5,5 Prozent.",
+  "fr": "Dans le Sud, un planteur a été surpris en train de puiser de l'eau potable du réseau, alors qu'une veille de fortes pluies est en vigueur. À Mare-Chicose, les opérations de la décharge sont de nouveau perturbées par une grève de salaires. La Banque de Maurice prévoit environ 5,5 % d'inflation en 2027.",
+  "en": "In the south, a planter was caught drawing drinking water from the network while a heavy-rain watch is in force. Operations at the Mare-Chicose landfill are disrupted again by a wage strike. The Bank of Mauritius expects inflation of around 5.5% in 2027."
  }
 }
