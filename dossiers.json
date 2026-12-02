@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-02T16:22:31+04:00",
+ "stand": "2026-12-02T18:07:45+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3055,7 +3055,7 @@
   {
    "id": "energie-ceb",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-02T16:22:31+04:00",
+   "stand": "2026-12-02T18:07:45+04:00",
    "titel": {
     "de": "Strom und CEB",
     "fr": "Électricité et CEB",
@@ -3154,6 +3154,19 @@
       "en": "The CEB again puts the grid on yellow alert. It expects demand of 520 to 530 megawatts in the afternoon, similar to the previous day, and asks the public to save electricity in the afternoon and evening. Around 3 pm the level for the next day is reassessed."
      },
      "quelle": "https://defimedia.info/reseau-electrique-le-ceb-declenche-lalerte-jaune-ce-mercredi"
+    },
+    {
+     "datum": "2. Dez. 2026 (abends)",
+     "datumI18n": {
+      "fr": "2 déc. 2026 (soir)",
+      "en": "2 Dec 2026 (evening)"
+     },
+     "text": {
+      "de": "Der CEB hält die gelbe Alarmstufe für den Abend aufrecht, in dem zwischen 18 und 21 Uhr die Spitze erwartet wird. Bei Bedarf kann ein zusätzlicher Motor im Kraftwerk Saint-Louis mit 16 Megawatt zugeschaltet werden. 17 Hotels beteiligen sich am Programm zur Laststeuerung („Demand Response“) und stärken so die Reserve.",
+      "fr": "Le CEB maintient l'alerte jaune pour la soirée, où la pointe est attendue entre 18 h et 21 h. Au besoin, un moteur supplémentaire de 16 mégawatts à la centrale de Saint-Louis peut être mobilisé. 17 hôtels participent au Demand Response Programme et renforcent ainsi la réserve.",
+      "en": "The CEB keeps the yellow alert for the evening, when the peak is expected between 6 pm and 9 pm. If needed, an additional 16-megawatt engine at the Saint-Louis power station can be brought in. 17 hotels are taking part in the demand response programme and thereby strengthen the reserve."
+     },
+     "quelle": "https://defimedia.info/reseau-electrique-le-ceb-maintient-lalerte-jaune-pour-ce-soir"
     }
    ],
    "akteure": [
@@ -3388,6 +3401,10 @@
     {
      "name": "Défi Media – gelbe Warnstufe 2. Dezember",
      "url": "https://defimedia.info/reseau-electrique-le-ceb-declenche-lalerte-jaune-ce-mercredi"
+    },
+    {
+     "name": "Défi Media – gelbe Alarmstufe bleibt (Abend)",
+     "url": "https://defimedia.info/reseau-electrique-le-ceb-maintient-lalerte-jaune-pour-ce-soir"
     }
    ]
   }
