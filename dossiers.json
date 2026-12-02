@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-02T12:36:43+04:00",
+ "stand": "2026-12-02T16:22:31+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3055,7 +3055,7 @@
   {
    "id": "energie-ceb",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-02T07:07:41+04:00",
+   "stand": "2026-12-02T16:22:31+04:00",
    "titel": {
     "de": "Strom und CEB",
     "fr": "Électricité et CEB",
@@ -3141,6 +3141,19 @@
       "en": "According to the CEB general manager the summer reserve is down to just 10 megawatts (demand 600, capacity 610). A 20-megawatt unit at Nicolay has failed; two units under maintenance (15 MW Saint-Louis, 20 MW Fort George) are due back by 10 December."
      },
      "quelle": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+    },
+    {
+     "datum": "2. Dez. 2026",
+     "datumI18n": {
+      "fr": "2 déc. 2026",
+      "en": "2 Dec 2026"
+     },
+     "text": {
+      "de": "Der CEB stellt das Netz erneut auf gelbe Alarmstufe. Er erwartet am Nachmittag eine Nachfrage von 520 bis 530 Megawatt, ähnlich wie am Vortag, und bittet um Stromsparen am Nachmittag und Abend. Gegen 15 Uhr wird die Stufe für den Folgetag neu bewertet.",
+      "fr": "Le CEB place de nouveau le réseau en alerte jaune. Il attend une demande de 520 à 530 mégawatts dans l'après-midi, comme la veille, et appelle à économiser l'électricité cet après-midi et ce soir. Vers 15 h, le niveau d'alerte du lendemain est réévalué.",
+      "en": "The CEB again puts the grid on yellow alert. It expects demand of 520 to 530 megawatts in the afternoon, similar to the previous day, and asks the public to save electricity in the afternoon and evening. Around 3 pm the level for the next day is reassessed."
+     },
+     "quelle": "https://defimedia.info/reseau-electrique-le-ceb-declenche-lalerte-jaune-ce-mercredi"
     }
    ],
    "akteure": [
@@ -3371,6 +3384,10 @@
     {
      "name": "EDB Mauritius – Erneuerbare",
      "url": "https://edbmauritius.org/renewable-energy"
+    },
+    {
+     "name": "Défi Media – gelbe Warnstufe 2. Dezember",
+     "url": "https://defimedia.info/reseau-electrique-le-ceb-declenche-lalerte-jaune-ce-mercredi"
     }
    ]
   }
