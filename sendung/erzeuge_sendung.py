@@ -1038,6 +1038,22 @@ def diagramm(g: dict, sprache: str, breite: int = 520, hoehe: int = 450) -> Imag
     return img
 
 
+def kuerze_auf(z: ImageDraw.ImageDraw, text: str, f, breite: float) -> str:
+    """Text wortweise kürzen (mit „…“), bis er in die Breite passt; endet sicher auch bei einem einzelnen langen Wort."""
+    if z.textlength(text, font=f) <= breite:
+        return text
+    worte = text.split()
+    while len(worte) > 1:
+        worte.pop()
+        probe = ' '.join(worte).rstrip(' ,:;–-') + ' …'
+        if z.textlength(probe, font=f) <= breite:
+            return probe
+    wort = worte[0] if worte else ''
+    while wort and z.textlength(wort + '…', font=f) > breite:
+        wort = wort[:-1]
+    return wort + '…'
+
+
 def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: int, ziel: Path) -> None:
     bild = verlauf(NAVY_HELL, NAVY)
     bild.paste(logo_weiss(900, 0.06), (BREITE - 760, 40), logo_weiss(900, 0.06))
@@ -1114,8 +1130,7 @@ def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: in
         z.text((x0, zuvor_y + 6), kopf, font=fk, fill=MINT)
         rest = feld(b.vorher, 'titel', sprache)
         breite = textbreite + 160 - x0 - z.textlength(kopf, font=fk)
-        while z.textlength(rest, font=fv) > breite and ' ' in rest:
-            rest = rest.rsplit(' ', 1)[0].rstrip(' ,:;–-') + ' …'
+        rest = kuerze_auf(z, rest, fv, breite)
         z.text((x0 + z.textlength(kopf, font=fk), zuvor_y), rest, font=fv, fill=HELLBLAU)
 
     # Quellenleiste
