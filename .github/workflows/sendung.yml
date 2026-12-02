@@ -24,6 +24,10 @@ on:
         type: choice
         options: [woche, tag]
         default: woche
+      jetzt:
+        description: 'Sendezeitpunkt (ISO, z. B. 2026-12-02T18:15:00Z) zum Nachholen einer Ausgabe; leer = jetzt'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -35,7 +39,7 @@ concurrency:
 jobs:
   sendung:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -77,7 +81,17 @@ jobs:
         env:
           SPRACHEN: ${{ inputs.sprachen || 'de,fr,en' }}
           FORMAT: ${{ inputs.format || 'woche' }}
-        run: python sendung/erzeuge_sendung.py --daten daten.json --stimmen stimmen --ausgabe ausgabe --sprachen "$SPRACHEN" --format "$FORMAT"
+          JETZT: ${{ inputs.jetzt }}
+        # Sprachen gleichzeitig (je ein Prozess); -u: Fortschritt sofort im Protokoll
+        run: |
+          pids=()
+          for s in ${SPRACHEN//,/ }; do
+            python -u sendung/erzeuge_sendung.py --daten daten.json --stimmen stimmen --ausgabe ausgabe --sprachen "$s" --format "$FORMAT" ${JETZT:+--jetzt "$JETZT"} &
+            pids+=($!)
+          done
+          fehler=0
+          for p in "${pids[@]}"; do wait "$p" || fehler=1; done
+          exit $fehler
 
       - name: Auf YouTube hochladen
         if: github.event_name == 'schedule' || inputs.hochladen
