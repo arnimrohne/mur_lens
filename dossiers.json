@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-02T07:07:41+04:00",
+ "stand": "2026-12-02T12:36:43+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -497,7 +497,7 @@
   {
    "id": "chagos",
    "rubrik": "politik",
-   "stand": "2026-11-28T01:35:00+04:00",
+   "stand": "2026-12-02T12:36:43+04:00",
    "titel": {
     "de": "Das Chagos-Archipel",
     "fr": "L'archipel des Chagos",
@@ -804,6 +804,19 @@
      "quelle": "https://fr.allafrica.com/stories/202604220722.html"
     },
     {
+     "datum": "23. Okt. 2026",
+     "datumI18n": {
+      "fr": "23 oct. 2026",
+      "en": "23 Oct 2026"
+     },
+     "text": {
+      "de": "Im britischen Oberhaus besteht die zweite Lesung eines von Lord Weir (DUP) eingebrachten Gesetzentwurfs, der eine Übertragung der Souveränität über die Chagos-Inseln an Bedingungen knüpft, etwa ein Referendum der Chagossen. Die Regierung lehnt mehrere Punkte ab, darunter das Referendum.",
+      "fr": "À la Chambre des lords, le projet de loi de Lord Weir (DUP), qui subordonne tout transfert de souveraineté sur les Chagos à des conditions, dont un référendum des Chagossiens, passe la deuxième lecture. Le gouvernement s'oppose à plusieurs points, dont le référendum.",
+      "en": "In the House of Lords, a bill introduced by Lord Weir (DUP) that makes any transfer of sovereignty over the Chagos Islands subject to conditions, such as a referendum of Chagossians, passes its second reading. The government opposes several provisions, including the referendum."
+     },
+     "quelle": "https://defimedia.info/chagos-le-texte-britannique-hostile-la-retrocession-renvoye-2027"
+    },
+    {
      "datum": "17. Nov. 2026",
      "datumI18n": {
       "fr": "17 nov. 2026",
@@ -828,6 +841,19 @@
       "en": "Pravind Jugnauth (MSM) asks about the role of Sir Geoffrey Cox at a rally in Triolet and speaks of more than 25 million rupees allegedly paid in this context. This is his claim; the report does not substantiate it."
      },
      "quelle": "https://defimedia.info/chagos-pravind-jugnauth-questionne-le-role-de-sir-geoffrey-cox-et-evoque-plus-de-rs-25-m-versees-un"
+    },
+    {
+     "datum": "1. Dez. 2026",
+     "datumI18n": {
+      "fr": "1er déc. 2026",
+      "en": "1 Dec 2026"
+     },
+     "text": {
+      "de": "Die für diesen Tag geplante Ausschussberatung des Gesetzentwurfs im Oberhaus findet nicht statt und wird auf 2027 verschoben, ein neuer Termin steht nicht fest. Als Grund nennt der Bericht die überfüllte parlamentarische Tagesordnung.",
+      "fr": "L'examen en comité du projet de loi à la Chambre des lords, prévu ce jour-là, n'a pas lieu et est reporté à 2027, sans nouvelle date. Le compte rendu invoque l'encombrement de l'ordre du jour parlementaire.",
+      "en": "The committee stage of the bill in the House of Lords, scheduled for that day, does not take place and is postponed to 2027, with no new date set. The report cites a crowded parliamentary agenda."
+     },
+     "quelle": "https://defimedia.info/chagos-le-texte-britannique-hostile-la-retrocession-renvoye-2027"
     }
    ],
    "akteure": [
@@ -908,6 +934,19 @@
       "en": "Divided: the Chagos Refugees Group broadly supports the treaty, while UK-based groups such as Chagossian Voices and BIOT Citizens oppose it."
      },
      "quelle": "https://en.wikipedia.org/wiki/Chagossians"
+    },
+    {
+     "name": {
+      "de": "Lord Weir (DUP) im britischen Oberhaus",
+      "fr": "Lord Weir (DUP) à la Chambre des lords",
+      "en": "Lord Weir (DUP) in the House of Lords"
+     },
+     "position": {
+      "de": "Will mit einem Gesetzentwurf jede Souveränitätsübertragung an Bedingungen knüpfen, darunter ein Referendum der Chagossen und die ausdrückliche Zustimmung des Parlaments, und die britische Souveränität über Diego Garcia sichern.",
+      "fr": "Veut, par un projet de loi, subordonner tout transfert de souveraineté à des conditions, dont un référendum des Chagossiens et l'autorisation expresse du Parlement, et préserver la souveraineté britannique sur Diego Garcia.",
+      "en": "Wants a bill to make any transfer of sovereignty subject to conditions, including a referendum of Chagossians and express parliamentary approval, and to preserve British sovereignty over Diego Garcia."
+     },
+     "quelle": "https://defimedia.info/chagos-le-texte-britannique-hostile-la-retrocession-renvoye-2027"
     }
    ],
    "zahlen": [
@@ -1032,6 +1071,11 @@
      "de": "Welche Rechte erhalten die Chagossen auf Rückkehr und Umsiedlung, und wann?",
      "fr": "Quels droits de retour et de réinstallation les Chagossiens obtiendront-ils, et quand ?",
      "en": "What rights to return and resettle will the Chagossians get, and when?"
+    },
+    {
+     "de": "Wann nimmt das Oberhaus die Ausschussberatung des Gesetzentwurfs von Lord Weir im Jahr 2027 wieder auf, und wird der Entwurf angenommen?",
+     "fr": "Quand la Chambre des lords reprendra-t-elle en 2027 l'examen en comité du projet de loi de Lord Weir, et sera-t-il adopté ?",
+     "en": "When will the House of Lords resume committee stage of Lord Weir's bill in 2027, and will it pass?"
     }
    ],
    "themen": [
@@ -1116,6 +1160,10 @@
     {
      "name": "Human Rights Watch: „That's When the Nightmare Started“ (2023)",
      "url": "https://www.hrw.org/report/2023/02/15/thats-when-nightmare-started/uk-and-us-forced-displacement-chagossians-and"
+    },
+    {
+     "name": "Défi Media – Gesetzentwurf Oberhaus auf 2027 verschoben",
+     "url": "https://defimedia.info/chagos-le-texte-britannique-hostile-la-retrocession-renvoye-2027"
     }
    ],
    "video": {
