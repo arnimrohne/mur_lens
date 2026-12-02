@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-02T17:25:00+04:00",
- "laeufe": 34,
+ "stand": "2026-12-02T21:40:00+04:00",
+ "laeufe": 35,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -4869,9 +4869,322 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-02T17:25:00+04:00",
-  "de": "Die gelbe Alarmstufe im Stromnetz gilt auch am Abend, die CEB bittet um Stromsparen. Die Deponie Mare-Chicose ist nach Lohnstreik erneut gestört. Die Gewerkschaft MLC lehnt den Rentenbericht ab.",
-  "fr": "L'alerte jaune sur le réseau électrique est maintenue pour la soirée, et le CEB demande toujours d'économiser l'électricité. La décharge de Mare-Chicose est de nouveau perturbée. Le syndicat MLC rejette le rapport sur les pensions.",
-  "en": "The yellow grid alert stays in place for the evening, and the CEB still asks the public to save electricity. Operations at Mare-Chicose are disrupted again. The MLC union rejects the pension report."
+  "zeit": "2026-12-02T21:40:00+04:00",
+  "de": "Die gelbe Alarmstufe im Stromnetz bleibt am Abend bestehen, die CEB bittet weiter um Stromsparen. Die Gewerkschaft MLC lehnt den Rentenbericht ab. Die Deponie Mare-Chicose ist nach einem Lohnstreik erneut gestört.",
+  "fr": "L'alerte jaune sur le réseau électrique reste en vigueur pour la soirée, et le CEB demande toujours d'économiser l'électricité. Le syndicat MLC rejette le rapport sur les pensions. La décharge de Mare-Chicose est de nouveau perturbée.",
+  "en": "The yellow grid alert stays in place for the evening, and the CEB still asks the public to save electricity. The MLC union rejects the pension report. Operations at Mare-Chicose are disrupted again."
+ },
+ "wochenrueckblick": {
+  "zeit": "2026-12-02T21:40:00+04:00",
+  "einleitung": {
+   "de": "Seit der letzten Sendung standen die Wasserlage, die Renten- und Lohndebatte und die Inflationsprognose der Notenbank im Mittelpunkt. Auch das Stromnetz und die Versorgung mit wichtigen Produkten beschäftigten das Land. Im Parlament ging es um die Chagos-Inseln und eine neue Ermittlungsbehörde.",
+   "fr": "Depuis la dernière émission, l'eau, le débat sur les pensions et les salaires, ainsi que la prévision d'inflation de la banque centrale ont dominé l'actualité. Le réseau électrique et l'approvisionnement en produits essentiels ont aussi préoccupé le pays. Au Parlement, les débats ont porté sur les Chagos et une nouvelle agence d'enquête.",
+   "en": "Since the last broadcast, water supply, the pension and wage debates, and the central bank’s inflation forecast have dominated the news. The power grid and supplies of essential goods also concerned the country. In Parliament, debates covered the Chagos islands and a new investigation agency."
+  },
+  "themen": [
+   {
+    "id": "wasserkrise",
+    "sendung": {
+     "de": {
+      "sprechtext": "Bei der Wasserkrise steht diese Woche der Wassermangel im Mittelpunkt. Fünf Reservoirs könnten bis zum 20. Januar nicht mehr nutzbar sein, meldete Défi Media. Am Dienstag wurde ein Pflanzer im Süden erwischt, der Trinkwasser für die Bewässerung abgezweigt hatte. Am Mittwoch hob der Wetterdienst die Warnung vor starkem Regen auf. Die Lage bleibt angespannt.",
+      "stichpunkte": [
+       "Fünf Reservoirs bis 20. Januar womöglich unbrauchbar",
+       "Pflanzer im Süden beim Wasserentzug erwischt",
+       "Wetterwarnung für Regen aufgehoben"
+      ]
+     },
+     "fr": {
+      "sprechtext": "La crise de l'eau reste au centre de l'actualité cette semaine. Cinq réservoirs pourraient être inutilisables jusqu'au 20 janvier, selon Défi Media. Mardi, un planteur du Sud a été surpris en train de puiser de l'eau potable pour irriguer. Mercredi, le service météorologique a levé l'avis de fortes pluies. La situation reste tendue.",
+      "stichpunkte": [
+       "Cinq réservoirs possiblement inutilisables jusqu'au 20 janvier",
+       "Planteur du Sud surpris à puiser de l'eau potable",
+       "Avis de fortes pluies levé mercredi"
+      ]
+     },
+     "en": {
+      "sprechtext": "The water crisis remained the main story this week. Five reservoirs could be unusable until 20 January, Défi Media reported. On Tuesday, a planter in the south was caught drawing drinking water for irrigation. On Wednesday, the weather service lifted its heavy-rain watch. The situation remains tense.",
+      "stichpunkte": [
+       "Five reservoirs possibly unusable until 20 January",
+       "Planter in the south caught drawing drinking water",
+       "Heavy-rain watch lifted on Wednesday"
+      ]
+     }
+    }
+   },
+   {
+    "id": "rentenreform",
+    "sendung": {
+     "de": {
+      "sprechtext": "Die Rentenreform beschäftigt das Land diese Woche stark. Eine Expertenkommission fordert in ihrem Abschlussbericht eine grundlegende Neuordnung. Die Ausgaben für öffentliche Pensionen sind seit 1987 deutlich gestiegen. Das Kabinett hat zugleich ein zentrales Rentenverwaltungsbüro gebilligt. Die Gewerkschaft MLC lehnt den Bericht ab und warnt vor einer Gefahr für erworbene Rechte.",
+      "stichpunkte": [
+       "Kommission fordert grundlegende Neuordnung",
+       "Pensionsausgaben seit 1987 stark gestiegen",
+       "Gewerkschaft MLC warnt vor Verlust von Rechten"
+      ]
+     },
+     "fr": {
+      "sprechtext": "La réforme des pensions occupe fortement l'actualité cette semaine. Une commission d'experts réclame, dans son rapport final, une refonte globale. Les dépenses de pensions publiques ont fortement augmenté depuis 1987. Le Conseil des ministres a aussi approuvé la création d'un bureau central de gestion des pensions. Le syndicat MLC rejette le rapport et s'inquiète pour les droits acquis.",
+      "stichpunkte": [
+       "Commission réclame une refonte globale",
+       "Dépenses de pensions en forte hausse depuis 1987",
+       "Le MLC rejette le rapport"
+      ]
+     },
+     "en": {
+      "sprechtext": "Pension reform dominated the agenda this week. An expert commission's final report calls for a comprehensive overhaul. Public pension spending has risen sharply since 1987. Cabinet also approved a central pension administration office. The MLC union rejects the report and warns about acquired rights.",
+      "stichpunkte": [
+       "Commission calls for comprehensive overhaul",
+       "Pension spending up sharply since 1987",
+       "MLC union rejects the report"
+      ]
+     }
+    }
+   },
+   {
+    "id": "compensation-salariale-2027",
+    "sendung": {
+     "de": {
+      "sprechtext": "Bei der Lohnkompensation für 2027 ist der Verlauf diese Woche von Spannungen geprägt. Das Arbeitsministerium meldet, dass das erste Tripartite-Treffen am 27. November stattfand. Gewerkschaften und Arbeitgeber können ihre Vorschläge bis zum 4. Dezember schriftlich einreichen. Die geschätzte Inflation von 4,7 Prozent sorgt für Streit, und der Premierminister dämpft die Erwartungen.",
+      "stichpunkte": [
+       "Vorschläge bis 4. Dezember einzureichen",
+       "Geschätzte Inflation von 4,7 % sorgt für Streit",
+       "Regierung dämpft hohe Erwartungen"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Les discussions sur la compensation salariale de 2027 restent tendues. Le ministère du Travail indique que la première réunion tripartite a eu lieu le 27 novembre. Syndicats et patronat ont jusqu'au 4 décembre pour déposer leurs propositions par écrit. L'inflation estimée à 4,7 pour cent crée des tensions, et le Premier ministre tempère les attentes.",
+      "stichpunkte": [
+       "Propositions attendues avant le 4 décembre",
+       "Inflation estimée à 4,7 % source de tensions",
+       "Le PM tempère les attentes"
+      ]
+     },
+     "en": {
+      "sprechtext": "Wage compensation for 2027 remained tense this week. The labour ministry says the first tripartite meeting took place on 27 November. Unions and employers have until 4 December to submit their proposals in writing. The estimated inflation rate of 4.7 per cent is causing friction, and the Prime Minister is tempering expectations.",
+      "stichpunkte": [
+       "Proposals due by 4 December",
+       "Estimated 4.7% inflation causes tension",
+       "PM tempers expectations"
+      ]
+     }
+    }
+   },
+   {
+    "id": "inflation-zinsen",
+    "sendung": {
+     "de": {
+      "sprechtext": "Die Bank of Mauritius erwartet, dass die Inflation weiter steigt. Für 2026 rechnet sie mit 4,7 Prozent, für 2027 mit rund 5,5 Prozent. Damit läge sie über dem Zielbereich von 2 bis 5 Prozent. Als Hauptursache nennt die Notenbank hohe Energie- und Frachtkosten. Ein schnelles Mittel gegen die Inflation gibt es laut einer Notenbankerin nicht.",
+      "stichpunkte": [
+       "Inflation 2026 laut Prognose 4,7 %",
+       "Für 2027 rund 5,5 % erwartet",
+       "Kein schnelles Mittel gegen Inflation"
+      ]
+     },
+     "fr": {
+      "sprechtext": "La Banque de Maurice s'attend à une inflation en hausse. Elle prévoit 4,7 pour cent en 2026, puis environ 5,5 pour cent en 2027, au-dessus de sa fourchette cible de 2 à 5 pour cent. Elle cite le coût élevé de l'énergie et du fret. Selon une responsable de la banque, il n'existe pas de remède immédiat contre l'inflation.",
+      "stichpunkte": [
+       "Inflation 2026 prévue à 4,7 %",
+       "Environ 5,5 % attendus en 2027",
+       "Pas de remède immédiat contre l'inflation"
+      ]
+     },
+     "en": {
+      "sprechtext": "The Bank of Mauritius expects inflation to keep rising. It forecasts 4.7 per cent for 2026 and around 5.5 per cent for 2027, above its target range of 2 to 5 per cent. The main cause is high energy and freight costs. A bank official said there is no quick remedy against inflation.",
+      "stichpunkte": [
+       "Inflation forecast 4.7% for 2026",
+       "Around 5.5% expected for 2027",
+       "No quick remedy against inflation"
+      ]
+     }
+    }
+   },
+   {
+    "id": "stromreserve-ceb",
+    "sendung": {
+     "de": {
+      "sprechtext": "Im Stromnetz ist es diese Woche eng geworden. Die Reserve ist laut CEB auf 10 Megawatt gesunken, bei einem Bedarf von rund 600 Megawatt. Am Mittwoch hat der Versorger die gelbe Alarmstufe ausgerufen und die Bevölkerung zum Stromsparen aufgerufen. Für den Abend bleibt die Stufe bestehen. Inzwischen machen 17 Hotels beim Programm zur Laststeuerung mit.",
+      "stichpunkte": [
+       "Reserve nur noch 10 MW",
+       "Gelbe Alarmstufe am Mittwoch und am Abend",
+       "17 Hotels in der Laststeuerung"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Le réseau électrique a été tendu cette semaine. Selon le CEB, la réserve n'était plus que de 10 mégawatts pour une demande d'environ 600 mégawatts. Mercredi, l'alerte jaune a été déclenchée et la population appelée à économiser l'électricité ; elle reste en vigueur pour la soirée. Dix-sept hôtels participent désormais au programme de réponse à la demande.",
+      "stichpunkte": [
+       "Réserve réduite à 10 MW",
+       "Alerte jaune mercredi et pour la soirée",
+       "17 hôtels dans le programme de demande"
+      ]
+     },
+     "en": {
+      "sprechtext": "The power grid was under strain this week. According to the CEB, the reserve fell to just 10 megawatts against demand of around 600 megawatts. On Wednesday a yellow alert was declared and the public was asked to save electricity; it stays in place for the evening. Seventeen hotels now take part in the demand response programme.",
+      "stichpunkte": [
+       "Reserve down to just 10 MW",
+       "Yellow alert Wednesday and into evening",
+       "17 hotels in demand response"
+      ]
+     }
+    }
+   },
+   {
+    "id": "chagos",
+    "sendung": {
+     "de": {
+      "sprechtext": "Bei Chagos hat das britische Oberhaus diese Woche die Prüfung eines Gesetzes gegen die Rückgabe der Inseln an Mauritius verschoben. Der Ausschuss tagt nun erst im kommenden Jahr, ein neuer Termin steht nicht fest. Der Entwurf stammt von Lord Weir und würde jede Übertragung an ein Referendum der Chagossianer knüpfen. Zuvor hatte Pravind Jugnauth Sir Geoffrey Cox vorgeworfen, gegen die Souveränität Mauritius’ zu sein.",
+      "stichpunkte": [
+       "Oberhaus verschiebt Prüfung auf 2027",
+       "Gesetz verlangt Referendum der Chagossianer",
+       "Jugnauth warf Cox Haltung gegen Souveränität vor"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Dans le dossier des Chagos, la Chambre des lords britannique a reporté cette semaine l'examen d'un texte contre la rétrocession de l'archipel à Maurice. Le comité ne siégera qu'en 2027, sans nouvelle date. Le projet, porté par Lord Weir, conditionnerait tout transfert à un référendum des Chagossiens. Auparavant, Pravind Jugnauth avait accusé Sir Geoffrey Cox de s'opposer à la souveraineté mauricienne.",
+      "stichpunkte": [
+       "Examen du texte reporté à 2027",
+       "Texte exigeant un référendum des Chagossiens",
+       "Jugnauth accuse Cox de s'opposer"
+      ]
+     },
+     "en": {
+      "sprechtext": "On the Chagos issue, the British House of Lords postponed this week its review of a bill against handing the islands to Mauritius. The committee stage now takes place next year, with no date set. The bill, sponsored by Lord Weir, would require a referendum of Chagossians before any transfer. Earlier, Pravind Jugnauth had accused Sir Geoffrey Cox of opposing Mauritian sovereignty.",
+      "stichpunkte": [
+       "Lords review postponed to 2027",
+       "Bill requires referendum of Chagossians",
+       "Jugnauth accused Cox of opposing sovereignty"
+      ]
+     }
+    }
+   },
+   {
+    "id": "versorgung-nahost",
+    "sendung": {
+     "de": {
+      "sprechtext": "Zur Versorgung hat die Regierung diese Woche beruhigt. Laut Handelsministerium im Parlament reichen die Vorräte an wichtigen Produkten für drei Monate, bei Milch für zwei Monate. Gaslieferungen seien bis Dezember 2027 vertraglich gesichert. Auch der Treibstoff sei nach Angaben der Regierung gesichert.",
+      "stichpunkte": [
+       "Vorrat an wichtigen Produkten: drei Monate",
+       "Milch: zwei Monate Vorrat",
+       "Gas bis Dezember 2027 vertraglich gesichert"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Concernant les approvisionnements, le gouvernement se veut rassurant. Selon le ministre du Commerce au Parlement, les stocks de produits essentiels couvrent trois mois, ceux de lait deux mois. Le gaz de cuisson est livré par contrat jusqu'en décembre 2027. Le carburant serait également garanti.",
+      "stichpunkte": [
+       "Trois mois de stocks pour les produits essentiels",
+       "Deux mois de stocks de lait",
+       "Gaz garanti par contrat jusqu'en 2027"
+      ]
+     },
+     "en": {
+      "sprechtext": "On supplies, the government is reassuring the public. According to the trade minister in Parliament, stocks of essential products cover three months and milk two months. Cooking gas is delivered under contract until December 2027. Fuel supply is also said to be guaranteed.",
+      "stichpunkte": [
+       "Three months of essential product stocks",
+       "Two months of milk stocks",
+       "Gas secured by contract until 2027"
+      ]
+     }
+    }
+   },
+   {
+    "id": "devisen-zufluesse",
+    "sendung": {
+     "de": {
+      "sprechtext": "Bei den Devisen prüfen Regierung und Notenbank weitere Maßnahmen. Premierminister Ramgoolam sagte im Parlament, man wolle Devisenzuflüsse in den Inlandsmarkt lenken und das Horten bekämpfen. Villenverkäufe müssen bereits zu mindestens 85 Prozent in Rupien umgerechnet werden. Die Tourismusbetriebe haben bis zum 25. November Devisen im Wert von 523 Millionen US-Dollar verkauft.",
+      "stichpunkte": [
+       "Weitere Maßnahmen gegen Horten von Devisen",
+       "Mindestens 85 % der Villenerlöse in Rupien",
+       "Tourismus-Devisenverkäufe bis 25. November"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Sur le front des devises, le gouvernement et la Banque de Maurice envisagent d'autres mesures. Le Premier ministre a expliqué au Parlement qu'il faut mieux orienter les devises vers le marché local et lutter contre leur rétention. Au moins 85 pour cent des revenus de la vente de villas doivent déjà être convertis en roupies. Les ventes de devises des opérateurs touristiques atteignaient USD 523 millions au 25 novembre.",
+      "stichpunkte": [
+       "Autres mesures contre la rétention de devises",
+       "Au moins 85 % des villas converties en roupies",
+       "Ventes touristiques : USD 523 millions"
+      ]
+     },
+     "en": {
+      "sprechtext": "On currency, the government and the central bank are considering further measures. The Prime Minister told Parliament that more currency should flow into the domestic market and that hoarding must be stopped. At least 85 per cent of villa sale proceeds must already be converted into rupees. Tourism operators' currency sales reached USD 523 million up to 25 November.",
+      "stichpunkte": [
+       "More measures against currency hoarding",
+       "At least 85% of villa proceeds in rupees",
+       "Tourism currency sales USD 523m"
+      ]
+     }
+    }
+   },
+   {
+    "id": "national-crime-agency",
+    "sendung": {
+     "de": {
+      "sprechtext": "Die National Crime Agency war diese Woche das große Thema im Parlament. Acht Gesetzentwürfe sollen eine neue Ermittlungsbehörde schaffen, die für Finanzkriminalität, Cyberkriminalität und schwere organisierte Kriminalität zuständig wäre. Premierminister Ramgoolam verteidigte die Behörde fast 100 Minuten lang und betonte, dass Gerichte und der Leiter der Staatsanwaltschaft sie kontrollieren. Die Opposition verlangt mehr Garantien.",
+      "stichpunkte": [
+       "Acht Gesetzentwürfe für neue Ermittlungsbehörde",
+       "Zuständig für Finanz- und schwere Kriminalität",
+       "Opposition fordert mehr Garantien"
+      ]
+     },
+     "fr": {
+      "sprechtext": "La National Crime Agency a dominé les débats à l'Assemblée cette semaine. Huit projets de loi doivent créer une nouvelle agence d'enquête pour les crimes financiers, la cybercriminalité et la criminalité organisée grave. Le Premier ministre a défendu la réforme pendant près de 100 minutes, en soulignant qu'elle sera encadrée par les tribunaux et le DPP. L'opposition réclame davantage de garanties.",
+      "stichpunkte": [
+       "Huit projets de loi pour une nouvelle agence",
+       "Crimes financiers, cybercriminalité, crime organisé",
+       "L'opposition réclame plus de garanties"
+      ]
+     },
+     "en": {
+      "sprechtext": "The National Crime Agency dominated Parliament this week. Eight bills would create a new investigation agency for financial crime, cybercrime and serious organised crime. The Prime Minister defended the reform for nearly 100 minutes, stressing that courts and the DPP would oversee it. The opposition demands more guarantees.",
+      "stichpunkte": [
+       "Eight bills for a new investigation agency",
+       "Financial crime, cybercrime, organised crime",
+       "Opposition demands more guarantees"
+      ]
+     }
+    }
+   }
+  ],
+  "kurz": [
+   {
+    "id": "fieber-aphteuse",
+    "text": {
+     "de": "Bei der Maul- und Klauenseuche wurde der Serotyp SAT 1 vorläufig nachgewiesen; La Réunion verschärft die Einfuhrkontrollen.",
+     "fr": "Fièvre aphteuse : sérotype SAT 1 identifié à titre préliminaire, contrôles renforcés à La Réunion.",
+     "en": "Foot-and-mouth: SAT 1 serotype preliminarily identified; La Réunion tightens import checks."
+    }
+   },
+   {
+    "id": "muelldeponie-mare-chicose",
+    "text": {
+     "de": "Die Deponie Mare-Chicose ist nach einem Lohnstreik erneut gestört.",
+     "fr": "La décharge de Mare-Chicose est de nouveau perturbée après une grève pour salaires.",
+     "en": "The Mare-Chicose landfill is disrupted again after a wage strike."
+    }
+   },
+   {
+    "id": "aerzte-unbezahlter-urlaub",
+    "text": {
+     "de": "Über 150 Ärzte sind im unbezahlten Urlaub für Studien im Ausland.",
+     "fr": "Plus de 150 médecins sont en congé sans solde pour étudier à l'étranger.",
+     "en": "Over 150 doctors are on unpaid leave to study abroad."
+    }
+   },
+   {
+    "id": "polizei-risikozulage",
+    "text": {
+     "de": "Die Risikozulage für Polizisten soll neu geregelt werden.",
+     "fr": "La prime de risque des policiers doit être révisée.",
+     "en": "Police risk allowances are to be revised."
+    }
+   },
+   {
+    "id": "rodrigues-budgetregel",
+    "text": {
+     "de": "Für Rodrigues soll eine eigene Haushaltsregel ins Kabinett.",
+     "fr": "Une règle budgétaire propre à Rodrigues ira bientôt en Conseil des ministres.",
+     "en": "Rodrigues is to get its own budget rule, soon before Cabinet."
+    }
+   }
+  ]
  }
 }
