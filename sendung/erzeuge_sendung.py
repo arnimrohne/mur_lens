@@ -1614,6 +1614,7 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
     teile = [vorspann]
     mit_clip = False
     for i, a in enumerate(abschnitte):
+        print(f'{sprache}: Abschnitt {i + 1}/{len(abschnitte)} – {a.kapitel[:60]}', file=sys.stderr, flush=True)
         teil = arbeit / f'{i:02d}.mp4'
         clip = clip_fuer(sprache, a.clip) if a.clip else None
         if clip is not None:
