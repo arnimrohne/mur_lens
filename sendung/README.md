@@ -45,10 +45,10 @@ Lauf selbst an.
 - **Sichtbarkeit:** standardmäßig `private`. Über die Repository-Variable `YT_SICHTBARKEIT`
   (GitHub → Settings → Secrets and variables → Actions → Variables) lässt sie sich auf
   `unlisted` oder `public` stellen.
-- **Einschränkung von Google:** Neue, noch nicht geprüfte API-Projekte dürfen nur privat
-  hochladen. Bis Google das Projekt geprüft hat, schaltet man die Videos im YouTube Studio
-  von Hand auf öffentlich. Die Prüfung beantragt man über das Formular „YouTube API Services –
-  Audit and Quota Extension“.
+- **Prüfung durch Google:** Die Compliance-Prüfung der YouTube API Services ist abgeschlossen
+  (Dezember 2026, keine weiteren Auflagen). Per API hochgeladene Videos werden nicht automatisch privat;
+  die Sichtbarkeit setzt das Skript selbst. Mehr Kontingent beantragt man bei Bedarf über das
+  „YouTube API Quota Request Form“ (ein Upload kostet rund 100 Einheiten, das Tageskontingent liegt bei 10.000).
 
 ### Einmalige Einrichtung
 
