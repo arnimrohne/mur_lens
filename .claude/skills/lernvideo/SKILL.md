@@ -44,6 +44,11 @@ etwas hochgeladen wird. Es geht nie Ungeprüftes online.
 1. **Auswahl:** in `dossiers.json` (Branch `zeitung-daten`) das älteste Dossier ohne `video` mit genug Inhalt
    (Zahlen, Chronik, Quellen). Kein passendes → Lauf endet („Kein Dossier ohne Video“). Liegt für ein Dossier schon ein
    Branch `lernvideo/<id>` ohne Merge vor, dort weitermachen statt neu anzufangen.
+   **Nicht doppelt produzieren:** Zeigt ein Modul in `sendung/lernvideos/` (auf `main` oder einem anderen Branch,
+   `git grep DOSSIER_URL $(git for-each-ref --format='%(refname)' refs/remotes/origin)`) per `DOSSIER_URL` auf dieses
+   Dossier (auch mit `#Anker`), arbeitet schon jemand daran (z. B. der Lernvideo-Chat) → Dossier überspringen.
+   Ausnahme: eigene Arbeit (Branch `lernvideo/<id>`, gemergt, aber Upload/Einbinden noch offen) → nur diese Schritte
+   nachholen.
 2. **Branch** `lernvideo/<dossier-id>` von `main`. Modul `sendung/lernvideos/<id>.py` nach dem Muster von `chagos.py`.
 3. **Inhalt:** Storyboard (als Datei `sendung/lernvideos/<id>-storyboard.md` mit Quellen je Szene),
    Vollständigkeits-Abgleich. Zusätzlich recherchierte, belegte Inhalte zuerst ins Dossier auf `zeitung-daten`
