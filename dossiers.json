@@ -2243,7 +2243,19 @@
        "name": "Expat.com – Réveillon à Maurice",
        "url": "https://www.expat.com/fr/expat-mag/12252-votre-premier-reveillon-a-maurice-idees-et-bons-plans-pour-les-fetes.html"
       }
-     ]
+     ],
+     "video": {
+      "youtube": {
+       "de": "ekD3aqsRDGk",
+       "en": "gpIsEpmtDkg",
+       "fr": "PWpXEKhD8gg"
+      },
+      "vorschau": {
+       "de": "/bilder/lernvideo-feiertag-weihnachten-de.jpg",
+       "en": "/bilder/lernvideo-feiertag-weihnachten-en.jpg",
+       "fr": "/bilder/lernvideo-feiertag-weihnachten-fr.jpg"
+      }
+     }
     }
    ],
    "termine": [
