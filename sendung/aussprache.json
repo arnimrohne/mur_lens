@@ -78,7 +78,11 @@
       "Laisser-faire": "[[ lɛseːfˈɛːr ]]",
       "Flic-en-Flac": "[[ flˈik ɑ̃ flˈak ]]",
       "Advent": "[[ ˈatvɛnt ]]",
-      "Waterfront": "[[ vˈɔːtɜfrant ]]"
+      "Waterfront": "[[ vˈɔːtɜfrant ]]",
+      "Fort George": "[[ fˈɔrt dʒˈɔrdʒ ]]",
+      "Bagasse": "[[ baɡˈasə ]]",
+      "Stromsparen": "[[ ʃtrˈoːmʃpˌaːrən ]]",
+      "Schweröl": "[[ ʃvˈeːɾ ˈøːl ]]"
     },
     "muster": [
       [
@@ -155,8 +159,17 @@
       "Freitag",
       "Samstag",
       "Sonntag",
-      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen",
-      "Hochsommer", "Feiertag", "Feiertage", "Hauptkirche", "Bischofssitz"]
+      "Inselrat",
+      "Hintergrund",
+      "Hintergründe",
+      "Hintergrunds",
+      "Hintergründen",
+      "Hochsommer",
+      "Feiertag",
+      "Feiertage",
+      "Hauptkirche",
+      "Bischofssitz"
+    ]
   },
   "fr": {
     "woerter": {
@@ -181,7 +194,8 @@
       "l'Avent": "[[ lavˈɑ̃ ]]",
       "Jésus-Christ": "[[ ʒezˈy kʁˈi ]]",
       "fête": "[[ fˈɛːt ]]",
-      "Waterfront": "[[ wɔtɛʁfʁɔnt ]]"
+      "Waterfront": "[[ wɔtɛʁfʁɔnt ]]",
+      "Fort George": "[[ fˈɔʁt dʒˈɔʁdʒ ]]"
     },
     "muster": [
       [
@@ -246,7 +260,9 @@
       "Bhagwan": "Bahg-wahn",
       "MauRisCot": "Maw-ris-koh",
       "Belal": "Beh-lal",
-      "Reef Conservation": "Reef Conservation"
+      "Reef Conservation": "Reef Conservation",
+      "bagasse": "[[ bəɡˈas ]]",
+      "Bagasse": "[[ bəɡˈas ]]"
     },
     "muster": [
       [
@@ -352,6 +368,7 @@
     "Port-Mathurin",
     "morisyen",
     "Saint-Louis",
-    "Caudan"
+    "Caudan",
+    "Nicolay"
   ]
 }
