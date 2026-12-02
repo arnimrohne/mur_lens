@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-02T09:40:00+04:00",
- "laeufe": 31,
+ "stand": "2026-12-02T11:40:00+04:00",
+ "laeufe": 32,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -327,12 +327,60 @@
   },
   {
    "id": "chagos",
-   "aktualisiert": "2026-11-29T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T11:40:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
    "status": "aktiv",
-   "titel": "Chagos: Jugnauth wirft Cox Haltung gegen Souveränität vor",
+   "titel": "Chagos: Gesetz gegen Rückgabe im britischen Oberhaus auf 2027 verschoben",
    "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Chagos: Gesetz gegen Rückgabe im britischen Oberhaus auf 2027 verschoben",
+     "text": "Die Prüfung des britischen Gesetzentwurfs gegen die Souveränitätsübertragung der Chagos-Inseln an Mauritius ist im Oberhaus nicht wie geplant am 1. Dezember erfolgt. Der Ausschuss wurde auf das kommende Jahr verschoben, ein neuer Termin steht nicht fest.\n\nDer Entwurf von Lord Weir knüpft jede Übertragung an Bedingungen wie ein Referendum der Chagossianer. Die Regierung in London lehnte mehrere Punkte ab.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/chagos-le-texte-britannique-hostile-la-retrocession-renvoye-2027"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chagos : le texte hostile à la rétrocession renvoyé à 2027",
+       "text": "L'examen du texte britannique contre le transfert de souveraineté sur les Chagos à Maurice n'a pas eu lieu à la Chambre des lords le 1er décembre, comme prévu. Le comité est reporté à l'an prochain, sans nouvelle date.\n\nLe texte de Lord Weir conditionne tout transfert à un référendum des Chagossiens. Le gouvernement britannique s'oppose à plusieurs de ses dispositions."
+      },
+      "en": {
+       "titel": "Chagos: bill opposing handover postponed to 2027",
+       "text": "The examination of the British bill opposing the transfer of sovereignty over the Chagos Islands to Mauritius did not take place in the House of Lords on 1 December as planned. The committee stage has been postponed to next year, with no new date set.\n\nLord Weir’s bill makes any transfer conditional on a referendum of Chagossians. The British government opposes several of its provisions."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im britischen Oberhaus ist das Gesetz gegen die Übertragung der Chagos-Inseln an Mauritius nicht wie geplant am 1. Dezember geprüft worden. Die Ausschusssitzung wurde auf das kommende Jahr verschoben. Der Text stammt von Lord Weir von der nordirischen DUP und würde Gebietsabtretungen an Bedingungen knüpfen, darunter ein Referendum der Chagossianer. Zuvor hatte London mit Mauritius ein Abkommen aus dem Mai 2025 geschlossen.",
+       "stichpunkte": [
+        "Gesetz gegen Chagos-Abtretung verschoben",
+        "Oberhaus-Prüfung auf 2027 verlegt",
+        "Gesetz sieht Referendum der Chagossianer vor"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Au Parlement britannique, la Chambre des lords n'a pas examiné le texte hostile à la rétrocession des Chagos le 1er décembre comme prévu. Son examen en comité est reporté à l'an prochain. Le texte, porté par Lord Weir, conditionnerait tout transfert de souveraineté à un référendum des Chagossiens. Auparavant, Londres et Port-Louis avaient conclu un accord en mai 2025.",
+       "stichpunkte": [
+        "Texte contre la rétrocession reporté",
+        "Examen en comité repoussé à 2027",
+        "Le texte exige un référendum des Chagossiens"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the British House of Lords, the bill opposing the transfer of the Chagos Islands to Mauritius was not examined on 1 December as planned. The committee stage has been postponed to next year. The bill, sponsored by Lord Weir, would make any transfer conditional on a referendum of Chagossians. Earlier, London and Port Louis had agreed a deal in May 2025.",
+       "stichpunkte": [
+        "Bill against transfer postponed",
+        "Committee stage moved to 2027",
+        "Bill requires referendum of Chagossians"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-29T12:00:00+04:00",
      "nurDatum": true,
@@ -2958,12 +3006,60 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Rentenreform: Kabinett billigt zentrale Rentenverwaltung",
-   "status": "archiv",
+   "titel": "Rentenreform: Expertenkommission fordert grundlegende Neuordnung",
+   "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-11-28T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T11:40:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Rentenreform: Expertenkommission fordert grundlegende Neuordnung",
+     "text": "Die Expertenkommission zur Rentenreform fordert in ihrem Abschlussbericht eine grundlegende Neuordnung. Laut Bericht stiegen die Ausgaben für öffentliche Pensionen zwischen 1987 und 2023 von 276,1 Millionen auf 34,9 Milliarden Rupien.\n\nDie Kommission kritisiert, dass die Regierung das Einkommenskriterium für die Grundrente verworfen hat. Sie schlägt vor, die CSG-Beiträge ab Juni 2027 zu beenden und ab Juli 2027 einen kapitalgedeckten Fonds einzuführen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rapport-final-sur-la-reforme-des-pensions-la-commission-dexperts-insiste-fortement-sur-une-refonte"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Réforme des pensions : la commission réclame une refonte globale",
+       "text": "La commission d'experts sur la réforme des pensions réclame, dans son rapport final, une refonte globale. Selon le rapport, les dépenses de pensions publiques sont passées de Rs 276,1 millions en 1987-1988 à Rs 34,9 milliards en 2022-2023.\n\nLa commission critique l'abandon du critère de revenus pour la pension universelle. Elle propose d'arrêter les cotisations CSG en juin 2027 et de lancer un fonds par capitalisation en juillet 2027."
+      },
+      "en": {
+       "titel": "Pension reform: commission calls for full overhaul",
+       "text": "The expert commission on pension reform calls, in its final report, for a complete overhaul. According to the report, public pension spending rose from Rs 276.1 million in 1987-88 to Rs 34.9 billion in 2022-23.\n\nThe commission criticises the dropping of an income test for the universal pension. It proposes ending CSG contributions in June 2027 and launching a funded scheme in July 2027."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Eine Expertenkommission fordert in ihrem Abschlussbericht eine grundlegende Reform der Renten. Die Ausgaben für öffentliche Pensionen sind seit 1987 über 125-fach gestiegen. Die Kommission kritisiert, dass die Regierung das Einkommenskriterium für die Grundrente wieder verworfen hat. Sie empfiehlt, die CSG-Beiträge ab Juni 2027 zu beenden und einen neuen kapitalgedeckten Fonds einzuführen.",
+       "stichpunkte": [
+        "Kommission fordert grundlegende Rentenreform",
+        "Pensionsausgaben seit 1987 mehr als 125-fach",
+        "Neuer kapitalgedeckter Fonds ab Juli 2027 empfohlen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans son rapport final, la commission d'experts réclame une refonte globale des pensions. Les dépenses de pensions publiques ont été multipliées par plus de 125 depuis 1987. Elle critique l'abandon du critère de revenus pour la pension universelle. Elle propose d'arrêter les cotisations CSG en juin 2027 et de créer un fonds par capitalisation en juillet 2027. Auparavant, la réforme était déjà en débat.",
+       "stichpunkte": [
+        "Refonte globale des pensions réclamée",
+        "Dépenses multipliées par plus de 125 depuis 1987",
+        "Nouveau fonds par capitalisation en juillet 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "In its final report, the expert commission calls for a comprehensive overhaul of pensions. Public pension spending has risen more than 125-fold since 1987. It criticises the dropping of an income test for the universal pension and proposes ending CSG contributions in June 2027 and launching a funded scheme in July 2027. Earlier, the reform was already under debate.",
+       "stichpunkte": [
+        "Comprehensive pension overhaul called for",
+        "Spending up more than 125-fold since 1987",
+        "New funded scheme proposed for July 2027"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-28T12:00:00+04:00",
      "nurDatum": true,
@@ -3061,7 +3157,8 @@
       }
      }
     }
-   ]
+   ],
+   "gewicht": 5
   },
   {
    "id": "staatsschulden",
@@ -3530,12 +3627,101 @@
   {
    "id": "devisen-zufluesse",
    "rubrik": "wirtschaft",
-   "titel": "Devisenknappheit: Regierung und Notenbank verschärfen Maßnahmen",
+   "titel": "Devisen: Regierung prüft weitere Maßnahmen gegen Zurückhalten",
    "status": "aktiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-01T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T11:40:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-01T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Devisen: Regierung prüft weitere Maßnahmen gegen Zurückhalten",
+     "text": "Regierung und Notenbank schließen weitere Maßnahmen gegen das Zurückhalten ausländischer Devisen nicht aus, sagte Premierminister Navin Ramgoolam im Parlament. Die Bank of Mauritius hat seit Anfang 2026 bereits 170 Millionen US-Dollar verkauft.\n\nSchon jetzt müssen mindestens 85 Prozent der Erlöse aus Villenverkäufen in Rupien umgetauscht werden. Unternehmen mit mindestens 50 Prozent Devisenumsatz zahlen ihre Steuern vollständig in Devisen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/marche-des-devises-de-nouvelles-mesures-pour-soutenir-la-roupie"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Devises : le gouvernement envisage de nouvelles mesures",
+       "text": "Le gouvernement et la Banque de Maurice n'excluent pas de nouvelles mesures contre la rétention de devises étrangères, a déclaré le Premier ministre Navin Ramgoolam à l'Assemblée nationale. La BoM a déjà vendu USD 170 millions depuis le début de 2026.\n\nAu moins 85 % des revenus de la vente de villas doivent déjà être convertis en roupies. Les entreprises réalisant au moins 50 % de leur chiffre d'affaires en devises paient leurs impôts en devises."
+      },
+      "en": {
+       "titel": "Currency: government considers further measures",
+       "text": "The government and the Bank of Mauritius do not rule out further measures against the retention of foreign currency, Prime Minister Navin Ramgoolam told Parliament. The BoM has already sold USD 170 million since the start of 2026.\n\nAt least 85% of villa sale proceeds must already be converted into rupees. Firms earning at least 50% of turnover in foreign currency must pay all their taxes in foreign currency."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung und die Notenbank prüfen weitere Maßnahmen gegen das Zurückhalten von Devisen. Das hat Premierminister Navin Ramgoolam im Parlament gesagt. Bereits jetzt müssen Villenverkäufe zu mindestens 85 Prozent in Rupien umgerechnet werden. Im Tourismus gilt eine Steuer von 3 Euro pro Gast und Nacht. Die Devisenverkäufe der Touristikbetriebe lagen bis zum 25. November bei 523 Millionen Dollar.",
+       "stichpunkte": [
+        "Weitere Devisen-Maßnahmen werden geprüft",
+        "Mindestens 85 % Villenerlös in Rupien",
+        "Touristen-Devisenverkäufe bis 25. November 523 Mio. USD"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement et la Banque de Maurice n'excluent pas de nouvelles mesures contre la rétention de devises. Le Premier ministre l'a dit à l'Assemblée nationale. Déjà, au moins 85 % des revenus de la vente de villas doivent être convertis en roupies. La taxe touristique est de EUR 3 par touriste et par nuitée. Les ventes de devises des opérateurs touristiques atteignaient USD 523 millions au 25 novembre.",
+       "stichpunkte": [
+        "D'autres mesures sur les devises à l'étude",
+        "Au moins 85 % des villas converties en roupies",
+        "Ventes touristiques : USD 523 millions au 25 novembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government and the Bank of Mauritius are not ruling out further measures against the retention of foreign currency, the Prime Minister told Parliament. Already, at least 85% of villa sale proceeds must be converted into rupees. Tourism operators' currency sales reached USD 523 million up to 25 November.",
+       "stichpunkte": [
+        "More currency measures under review",
+        "At least 85% of villa proceeds in rupees",
+        "Tourism currency sales USD 523m to 25 Nov"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mio. USD",
+       "fr": "millions USD",
+       "en": "million USD"
+      },
+      "titel": {
+       "de": "Devisenverkäufe der Tourismusbetriebe",
+       "fr": "Ventes de devises des opérateurs touristiques",
+       "en": "Currency sales by tourism operators"
+      },
+      "werte": [
+       {
+        "wert": 667,
+        "label": {
+         "de": "2024",
+         "fr": "2024",
+         "en": "2024"
+        }
+       },
+       {
+        "wert": 823,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       },
+       {
+        "wert": 523,
+        "hervor": true,
+        "label": {
+         "de": "2026 bis 25. Nov.",
+         "fr": "2026 au 25 nov.",
+         "en": "2026 to 25 Nov."
+        }
+       }
+      ],
+      "quelle": "Premierminister im Parlament"
+     }
+    },
     {
      "zeit": "2026-12-01T12:00:00+04:00",
      "nurDatum": true,
@@ -4339,9 +4525,9 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-02T09:40:00+04:00",
-  "de": "Die Wetterwarnung für starke Regenfälle ist aufgehoben. Die Regierung sieht die Versorgung mit wichtigen Produkten trotz der Lage im Nahen Osten als gesichert. Bei Rindern bei Khoyratty wurde vorläufig der Serotyp SAT 1 der Maul- und Klauenseuche nachgewiesen.",
-  "fr": "L'avis de fortes pluies est levé à Maurice. Le gouvernement assure que l'approvisionnement reste garanti malgré les tensions au Moyen-Orient. Le sérotype SAT 1 de la fièvre aphteuse a été identifié à titre préliminaire chez des bovins près de Khoyratty.",
-  "en": "The heavy-rain watch for Mauritius has been lifted. The government says supplies remain assured despite tensions in the Middle East. The SAT 1 serotype of foot-and-mouth disease was preliminarily identified in cattle near Khoyratty."
+  "zeit": "2026-12-02T11:40:00+04:00",
+  "de": "Die britische Oberhaus-Prüfung des Chagos-Gesetzes ist auf 2027 verschoben. Regierung und Notenbank prüfen weitere Maßnahmen gegen das Zurückhalten von Devisen. Eine Expertenkommission fordert eine grundlegende Reform der Renten.",
+  "fr": "L'examen du texte britannique sur les Chagos a été reporté à 2027. Le gouvernement et la Banque de Maurice envisagent de nouvelles mesures sur les devises. Une commission d'experts réclame une refonte globale des pensions.",
+  "en": "The British House of Lords has postponed its review of the Chagos bill to 2027. The government and the central bank are considering more measures on currency retention. An expert commission calls for a full overhaul of pensions."
  }
 }
