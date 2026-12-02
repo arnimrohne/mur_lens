@@ -34,6 +34,47 @@ Ausgangspunkt für neuen Code.
   danach `main` in den Arbeitsbranch mergen. `zeitung-daten` nur für Datenänderungen, die der Mensch will
   (z. B. Video ins Dossier eintragen). Niemals Schlüssel oder Secrets in den Chat.
 
+## Automatischer Modus (geplanter Auftrag „Lernvideo-Produktion“)
+
+Der Herausgeber hat entschieden: Für jedes Dossier ohne Video entsteht das Lernvideo **vollautomatisch** – ohne
+Freigaben, bis öffentlich auf YouTube und im Dossier eingebunden. **Höchstens ein Video pro Lauf.** Statt der
+Freigaben gelten die Pflichtprüfungen unten; was nicht besteht, wird behoben oder der Lauf bricht ab, **bevor**
+etwas hochgeladen wird. Es geht nie Ungeprüftes online.
+
+1. **Auswahl:** in `dossiers.json` (Branch `zeitung-daten`) das älteste Dossier ohne `video` mit genug Inhalt
+   (Zahlen, Chronik, Quellen). Kein passendes → Lauf endet („Kein Dossier ohne Video“). Liegt für ein Dossier schon ein
+   Branch `lernvideo/<id>` ohne Merge vor, dort weitermachen statt neu anzufangen.
+2. **Branch** `lernvideo/<dossier-id>` von `main`. Modul `sendung/lernvideos/<id>.py` nach dem Muster von `chagos.py`.
+3. **Inhalt:** Storyboard (als Datei `sendung/lernvideos/<id>-storyboard.md` mit Quellen je Szene),
+   Vollständigkeits-Abgleich. Zusätzlich recherchierte, belegte Inhalte zuerst ins Dossier auf `zeitung-daten`
+   übernehmen (Python, `ensure_ascii=False, indent=1`, nur dieses Dossier, `stand` aktualisieren), dann ins Video.
+   Neutral, nur Belegtes, jede Seite mit ihrer eigenen Position.
+4. **Deutscher Ton – strenge Prüfung (Pflicht):**
+   - Tonspur mit `--nur-ton` erzeugen; `lernvideo_pruefen.py aussprache --sprache de --ton … --zeitplan …` (Whisper
+     `medium`) muss **0 auffällige Sätze** melden.
+   - Vorher gezielt: alle Eigennamen, Orts- und Fremdwörter, Abkürzungen, Zahlen und Daten des Textes auflisten und
+     je die Phoneme (`PiperVoice.phonemize`) gegen die erwartete Aussprache prüfen; fehlende Einträge in
+     `aussprache.json` (espeak-Stil) ergänzen.
+   - Je gemeldetem Satz: Ursache suchen (Phoneme), `aussprache.json` ergänzen oder Satz umformulieren, Ton neu, erneut
+     prüfen. Höchstens 4 Runden je Satz. Bleibt nur ein Verhörer der Erkennung (Phoneme richtig, gleicher Befund mit
+     anderem Modell, z. B. `--modell large-v3`), darf der Satz bleiben – im Bericht nennen.
+   - Rhythmus: keine Sätze über ca. 25 Wörter, kein Doppelpunkt nach Lautschrift, `pause_nach` 1,2–1,6 s vor neuen
+     Abschnitten.
+5. **EN, FR:** gleiche Satzzahl (`satzzahl`), Ton erzeugen, `aussprache` je Sprache (Schwelle wie DE), Eigennamen in
+   `englisch` / `franzoesisch` ergänzen.
+6. **Bild:** `layout` und `wortsync` je Sprache ohne Befund; Kontaktbogen je Sprache selbst ansehen (Überlappungen,
+   deutsche Reste, Zahlformate). Vorschaubild (gezeichnet, schlicht) erzeugen und ansehen.
+7. **Ablegen und mergen:** Tonspuren mit `--ton-ablegen` (`--zeitplan`), alles committen, PR nach `main`, Squash-Merge.
+8. **Upload:** Workflow `lernvideo.yml` (`video=<id>`, `sprachen=de,en,fr`, `hochladen=true`, `sichtbarkeit=public`,
+   `freigegebener_ton=true`) per `gh api` starten, Lauf abwarten, Protokoll prüfen (drei IDs, „Vorschaubild gesetzt“;
+   bei 429 später erneut mit `nur_sichtbarkeit=true`).
+9. **Einbinden:** Vorschaubilder als JPEG nach `public/bilder/lernvideo-<id>-<sprache>.jpg` (PR, Merge), dann im
+   Dossier `video.youtube` und `video.vorschau` setzen (`zeitung-daten`).
+10. **Bericht** (letzte Nachricht, Deutsch, kurz): Thema, drei YouTube-Links, Länge, behobene Aussprache-Stellen,
+    verbleibende Auffälligkeiten, Pfad der deutschen Tonspur (`sendung/lernvideos/ton/…-de-sprecher.opus`) zum
+    Nachhören, Hinweis auf die SRT-Dateien (Artefakt des Workflow-Laufs) für YouTube Studio.
+    Bei Abbruch: woran es scheitert, was schon erledigt ist (Branch), nichts hochgeladen.
+
 ## Themenwahl (wenn der Mensch fragt, welches Video als nächstes)
 
 Vorschläge aus den vorhandenen Dossiers und häufigen Themen der Zeitung machen, je mit kurzer Begründung:
@@ -51,7 +92,7 @@ erstellt); das Video folgt dem Dossier, nie umgekehrt.
 | `sendung/lernvideo.py` | Baukasten: Zeichenhilfen (Cairo für Formen, Pillow für Texte), `Szene`, Ton, Musik, SRT, Zusammenbau |
 | `sendung/lernvideos/<name>.py` | **ein Modul je Video** (Aufbau unten) |
 | `sendung/lernvideo_vorschau.py` | Vorschaubild 1280×720 aus `VORSCHAU` und `VORSCHAU_FOTO` bzw. `vorschau_grafik()` |
-| `sendung/lernvideo_pruefen.py` | Prüfungen: `satzzahl`, `kontaktbogen`, `timing`, `transkript` |
+| `sendung/lernvideo_pruefen.py` | Prüfungen: `satzzahl`, `kontaktbogen`, `timing`, `transkript`, `aussprache`, `worte`, `wortsync`, `layout` |
 | `sendung/lernvideo_upload.py` | Upload direkt in den Kanal (keine Playlist), Vorschaubild, Untertitel, Sichtbarkeit |
 | `.github/workflows/lernvideo.yml` | von Hand starten: `video`, `sprachen`, `hochladen`, `sichtbarkeit`, `nur_sichtbarkeit` |
 | `sendung/aussprache.json` | Aussprache-Verzeichnis (gilt auch für die Sendung): deutsch, `franzoesisch`, `englisch`, `nicht_trennen` |
