@@ -234,7 +234,7 @@ def layout(a) -> int:
 
     v = fassung_einrichten(a)
     aktuell = {'text': [], 'kaesten': []}
-    t_orig, rb_orig, kb_orig = v.text, v.runde_box, v.karte_box
+    t_orig, rb_orig, kb_orig = v.text, v.runde_box, getattr(v, 'karte_box', None)  # karte_box nicht in jedem Modul
 
     def text_spion(bild, xy, inhalt, f, farbe=(255, 255, 255), anker='la', deckkraft=1.0):
         if deckkraft > 0.3 and inhalt:
@@ -263,7 +263,8 @@ def layout(a) -> int:
     ImageDraw.ImageDraw.rounded_rectangle = rr_spion
     v.text = lv.text = text_spion
     v.runde_box = box_spion
-    v.karte_box = karte_spion
+    if kb_orig:
+        v.karte_box = karte_spion
     fehler: dict[tuple, str] = {}
     try:
         for sz in v.SZENEN:
@@ -288,7 +289,9 @@ def layout(a) -> int:
     finally:
         ImageDraw.ImageDraw.rounded_rectangle = rr_orig
         v.text = lv.text = t_orig
-        v.runde_box, v.karte_box = rb_orig, kb_orig
+        v.runde_box = rb_orig
+        if kb_orig:
+            v.karte_box = kb_orig
     for (nr, inhalt, art), meldung in sorted(fehler.items()):
         print(f'Szene {nr:2}: „{inhalt}“ {meldung}')
     print(f'{len(fehler)} Textüberstände.' if fehler else 'Kein Text steht über.')
