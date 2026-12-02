@@ -3067,7 +3067,7 @@
   {
    "id": "energie-ceb",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-02T18:07:45+04:00",
+   "stand": "2026-12-02T20:15:00+04:00",
    "titel": {
     "de": "Strom und CEB",
     "fr": "Électricité et CEB",
@@ -3079,14 +3079,14 @@
     "en": "For summer 2026/27 the electricity reserve in Mauritius is thin: demand is estimated at 600 megawatts and available capacity at 610 megawatts. The Central Electricity Board (CEB) has already triggered alert levels but has not yet ordered load shedding because of a shortfall. The issue returns every year with the summer heat."
    },
    "warum": {
-    "de": "Strom ist die Grundlage für Haushalte, Industrie, Tourismus und Wasserversorgung. Weil Mauritius ein Inselnetz ohne Verbindung zu Nachbarländern betreibt, muss jede Lastspitze mit eigenen Kraftwerken gedeckt werden. Fällt dann eine große Einheit aus, bleibt wenig Spielraum.\n\nDer CEB teilt die Lage in Warnstufen ein: Bei „Gelb“ ist die Reserve knapp, bei „Rot“ drohen Abschaltungen einzelner Gebiete. Die Spitze kommt im Sommer am frühen Abend, wenn Klimaanlagen laufen.",
-    "fr": "L'électricité est indispensable aux ménages, à l'industrie, au tourisme et à l'approvisionnement en eau. Comme Maurice exploite un réseau insulaire sans connexion avec des pays voisins, chaque pointe de consommation doit être couverte par ses propres centrales. Si une grande unité tombe en panne, la marge est faible.\n\nLe CEB classe la situation en niveaux d'alerte : au niveau jaune, la réserve est serrée ; au niveau rouge, des coupures dans certaines zones menacent. La pointe survient en été en début de soirée, quand les climatiseurs fonctionnent.",
-    "en": "Electricity underpins households, industry, tourism and water supply. Because Mauritius runs an island grid with no link to neighbouring countries, every demand peak has to be met with its own power stations. When a large unit goes down, there is little room for manoeuvre.\n\nThe CEB grades the situation in alert levels: at yellow the reserve is tight; at red, outages in individual areas are a risk. The peak comes in summer in the early evening, when air conditioners are running."
+    "de": "Strom ist die Grundlage für Haushalte, Industrie, Tourismus und Wasserversorgung. Weil Mauritius ein Inselnetz ohne Verbindung zu Nachbarländern betreibt, muss jede Lastspitze mit eigenen Kraftwerken gedeckt werden. Fällt dann eine große Einheit aus, bleibt wenig Spielraum.\n\nDer CEB teilt die Lage in Warnstufen ein: Bei „Gelb“ ist die Reserve knapp, bei „Rot“ drohen Abschaltungen einzelner Gebiete. Die Spitze kommt im Sommer am frühen Abend, wenn Klimaanlagen laufen.\n\nSo wird der Strom erzeugt: Im Geschäftsjahr bis 30. Juni 2024 (3.325,74 GWh) stammten 47,03 Prozent vom CEB selbst, aus vier Wärmekraftwerken und zehn Wasserkraftwerken, und 52,97 Prozent von privaten Erzeugern. Den Großteil liefern Schweröl und Kohle; die privaten Kraftwerke verbrennen in der Zuckerrohrsaison Bagasse, sonst Kohle. Nach Angaben des CEB entfallen etwa 9 Prozent auf Bagasse und etwa 4 Prozent auf Wasserkraft (ohne Jahresangabe). Die installierte Leistung betrug Mitte 2024 rund 882 Megawatt, davon steht nicht alles zur Spitze bereit, etwa wegen Wartung oder Ausfällen.",
+    "fr": "L'électricité est indispensable aux ménages, à l'industrie, au tourisme et à l'approvisionnement en eau. Comme Maurice exploite un réseau insulaire sans connexion avec des pays voisins, chaque pointe de consommation doit être couverte par ses propres centrales. Si une grande unité tombe en panne, la marge est faible.\n\nLe CEB classe la situation en niveaux d'alerte : au niveau jaune, la réserve est serrée ; au niveau rouge, des coupures dans certaines zones menacent. La pointe survient en été en début de soirée, quand les climatiseurs fonctionnent.\n\nComment l'électricité est produite : durant l'exercice clos le 30 juin 2024 (3 325,74 GWh), 47,03 % provenaient du CEB lui-même, de quatre centrales thermiques et de dix centrales hydroélectriques, et 52,97 % de producteurs privés. L'essentiel vient du fioul lourd et du charbon ; les centrales privées brûlent de la bagasse pendant la saison de la canne, du charbon le reste de l'année. Selon le CEB, la bagasse représente environ 9 % et l'hydroélectricité environ 4 % (sans année précisée). La puissance installée atteignait environ 882 mégawatts mi-2024, mais tout n'est pas disponible à la pointe, par exemple en cas de maintenance ou de panne.",
+    "en": "Electricity underpins households, industry, tourism and water supply. Because Mauritius runs an island grid with no link to neighbouring countries, every demand peak has to be met with its own power stations. When a large unit goes down, there is little room for manoeuvre.\n\nThe CEB grades the situation in alert levels: at yellow the reserve is tight; at red, outages in individual areas are a risk. The peak comes in summer in the early evening, when air conditioners are running.\n\nHow electricity is generated: in the financial year to 30 June 2024 (3,325.74 GWh), 47.03% came from the CEB itself, from four thermal and ten hydroelectric stations, and 52.97% from private producers. Most of it comes from heavy fuel oil and coal; the private plants burn bagasse during the cane season and coal otherwise. According to the CEB, bagasse accounts for about 9% and hydropower for about 4% (no year given). Installed capacity was about 882 megawatts in mid-2024, but not all of it is available at peak, for example because of maintenance or breakdowns."
    },
    "entwicklung": {
-    "de": "Der Bedarf wächst: Laut Presseberichten stieg er zuletzt um 40 bis 50 Megawatt gegenüber dem Vorjahr, während das übliche Jahreswachstum bei 15 bis 20 Megawatt liegt. Als Treiber gelten vor allem Klimaanlagen.\n\nAuf der Angebotsseite fehlten zuletzt mehrfach große Einheiten. Im Oktober 2025 fielen mehrere Motoren aus, das Netz verlor zeitweise 55 Megawatt. Am 19. November 2026 fiel ein Block im Kraftwerk Nicolay aus; der CEB löste am 20. November die gelbe Warnstufe aus, es gab keine Abschaltungen.\n\nDer CEB setzt auf zusätzliche Kapazität, kleine Solaranlagen, Batteriespeicher und Aufrufe zum Stromsparen zwischen 18 und 21 Uhr. Langfristig gilt das Ziel, bis 2030 einen Anteil von 60 Prozent erneuerbarer Energien zu erreichen und die Kohle abzulösen.",
-    "fr": "La demande augmente : selon la presse, elle a récemment progressé de 40 à 50 mégawatts par rapport à l'année précédente, alors que la croissance annuelle habituelle est de 15 à 20 mégawatts. Les climatiseurs sont considérés comme le principal moteur.\n\nCôté offre, de grandes unités ont fait défaut à plusieurs reprises. En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts. Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne ; le CEB a déclenché l'alerte jaune le 20 novembre, sans coupure.\n\nLe CEB mise sur des capacités supplémentaires, de petites installations solaires, des batteries de stockage et des appels à la sobriété entre 18 h et 21 h. À long terme, l'objectif est d'atteindre 60 % d'énergies renouvelables d'ici 2030 et de sortir du charbon.",
-    "en": "Demand is rising: according to press reports it recently grew by 40 to 50 megawatts compared with the previous year, whereas the usual annual growth is 15 to 20 megawatts. Air conditioners are seen as the main driver.\n\nOn the supply side, large units have failed several times. In October 2025 several engines broke down and the grid temporarily lost 55 megawatts. On 19 November 2026 a unit at the Nicolay power station failed; the CEB triggered the yellow alert on 20 November, with no power cuts.\n\nThe CEB is relying on extra capacity, small solar installations, battery storage and appeals to save electricity between 6 pm and 9 pm. In the long run the goal is a 60% share of renewable energy by 2030 and a coal phase-out."
+    "de": "Der Bedarf wächst: Laut Presseberichten stieg er zuletzt um 40 bis 50 Megawatt gegenüber dem Vorjahr, während das übliche Jahreswachstum bei 15 bis 20 Megawatt liegt. Als Treiber gelten vor allem Klimaanlagen.\n\nAuf der Angebotsseite fehlten zuletzt mehrfach große Einheiten. Im Oktober 2025 fielen mehrere Motoren aus, das Netz verlor zeitweise 55 Megawatt. Am 19. November 2026 fiel ein Block im Kraftwerk Nicolay aus; der CEB löste am 20. November die gelbe Warnstufe aus, es gab keine Abschaltungen.\n\nDer CEB setzt auf zusätzliche Kapazität, kleine Solaranlagen, Batteriespeicher und Aufrufe zum Stromsparen zwischen 18 und 21 Uhr. Langfristig gilt das Ziel, bis 2030 einen Anteil von 60 Prozent erneuerbarer Energien zu erreichen und die Kohle abzulösen.\n\nZum Ausbau der Erneuerbaren nennt die Wirtschaftsförderung EDB über 120 Megawatt in Betrieb befindliche Wind- und Solarparks. In Planung sind Solaranlagen mit Batteriespeichern von mehr als 300 Megawatt (im Text der Seite 376,8, im Kasten 300 Megawatt), die den Anteil der Erneuerbaren auf über 40 Prozent heben sollen, außerdem 20 Megawatt Batteriespeicher und 150.000 intelligente Stromzähler. Für Windkraft auf See, schwimmende Solaranlagen und Pumpspeicher laufen Machbarkeitsstudien. Bei der Kohle läuft laut L'Express (21. Mai 2026) ein zweijähriger Versuch, 15 Prozent der Kohle durch Biomasse zu ersetzen; einen Termin für den Kohleausstieg nennt der Artikel nicht, die EDB nennt 2030.",
+    "fr": "La demande augmente : selon la presse, elle a récemment progressé de 40 à 50 mégawatts par rapport à l'année précédente, alors que la croissance annuelle habituelle est de 15 à 20 mégawatts. Les climatiseurs sont considérés comme le principal moteur.\n\nCôté offre, de grandes unités ont fait défaut à plusieurs reprises. En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts. Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne ; le CEB a déclenché l'alerte jaune le 20 novembre, sans coupure.\n\nLe CEB mise sur des capacités supplémentaires, de petites installations solaires, des batteries de stockage et des appels à la sobriété entre 18 h et 21 h. À long terme, l'objectif est d'atteindre 60 % d'énergies renouvelables d'ici 2030 et de sortir du charbon.\n\nConcernant le développement des renouvelables, l'EDB indique plus de 120 mégawatts de parcs éoliens et solaires en service. Sont prévues des installations solaires avec stockage par batteries de plus de 300 mégawatts (376,8 dans le texte de la page, 300 dans l'encadré), censées porter la part des renouvelables à plus de 40 %, ainsi que 20 mégawatts de batteries et 150 000 compteurs intelligents. Des études de faisabilité portent sur l'éolien en mer, le solaire flottant et le pompage-turbinage. Pour le charbon, un essai de deux ans vise à remplacer 15 % du charbon par de la biomasse, selon L'Express (21 mai 2026) ; l'article ne donne pas de date de sortie du charbon, l'EDB cite 2030.",
+    "en": "Demand is rising: according to press reports it recently grew by 40 to 50 megawatts compared with the previous year, whereas the usual annual growth is 15 to 20 megawatts. Air conditioners are seen as the main driver.\n\nOn the supply side, large units have failed several times. In October 2025 several engines broke down and the grid temporarily lost 55 megawatts. On 19 November 2026 a unit at the Nicolay power station failed; the CEB triggered the yellow alert on 20 November, with no power cuts.\n\nThe CEB is relying on extra capacity, small solar installations, battery storage and appeals to save electricity between 6 pm and 9 pm. In the long run the goal is a 60% share of renewable energy by 2030 and a coal phase-out.\n\nOn the expansion of renewables, the EDB reports more than 120 megawatts of wind and solar farms in operation. Planned are solar installations with battery storage of more than 300 megawatts (376.8 in the page text, 300 in the box), expected to lift the renewable share above 40%, plus 20 megawatts of battery storage and 150,000 smart meters. Feasibility studies cover offshore wind, floating solar and pumped storage. On coal, L'Express (21 May 2026) reports a two-year trial to replace 15% of coal with biomass; the article gives no date for the coal phase-out, the EDB cites 2030."
    },
    "chronik": [
     {
@@ -3101,6 +3101,19 @@
       "en": "Mauritius raises its renewable-energy target for the electricity mix from 35% to 60% by 2030 and plans to phase out coal."
      },
      "quelle": "https://edbmauritius.org/renewable-energy"
+    },
+    {
+     "datum": "Mai 2026",
+     "datumI18n": {
+      "fr": "mai 2026",
+      "en": "May 2026"
+     },
+     "text": {
+      "de": "Laut L'Express beginnt ein zweijähriger Versuch, 15 Prozent der Kohle durch Biomasse zu ersetzen. Mittelfristig ist ein schrittweiser Kohleausstieg vorgesehen, ohne Jahresangabe.",
+      "fr": "Selon L'Express, un essai de deux ans vise à remplacer 15 % du charbon par de la biomasse. À moyen terme, une sortie progressive du charbon est prévue, sans date.",
+      "en": "According to L'Express, a two-year trial to replace 15% of coal with biomass is under way. A gradual coal phase-out is planned for the medium term, without a date."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202605210669.html"
     },
     {
      "datum": "Okt. 2025",
@@ -3220,6 +3233,19 @@
       "en": "Point out that the full planned capacity may not be operational at demand peaks; the CEB's timetable for new capacity is described as tight."
      },
      "quelle": "https://newsmoris.com/ceb-targets-675-mw-capacity-to-avert-summer-grid-power-cuts/"
+    },
+    {
+     "name": {
+      "de": "Wirtschaftsförderung EDB",
+      "fr": "Economic Development Board (EDB)",
+      "en": "Economic Development Board (EDB)"
+     },
+     "position": {
+      "de": "Nennt für den Ausbau der Erneuerbaren das Ziel von 60 Prozent bis 2030 und den Kohleausstieg bis 2030; die Seite nennt das 60-Prozent-Ziel an anderer Stelle auch für 2025.",
+      "fr": "Cite pour les renouvelables l'objectif de 60 % d'ici 2030 et la sortie du charbon d'ici 2030 ; la page mentionne ailleurs aussi l'objectif de 60 % pour 2025.",
+      "en": "Cites a 60% target by 2030 for renewables and a coal phase-out by 2030; elsewhere the page also gives the 60% target for 2025."
+     },
+     "quelle": "https://edbmauritius.org/renewable-energy"
     }
    ],
    "zahlen": [
@@ -3287,6 +3313,71 @@
       "en": "Target share of renewable energy in the electricity mix by 2030."
      },
      "quelle": "https://edbmauritius.org/renewable-energy"
+    },
+    {
+     "wert": {
+      "de": "47 % / 53 %",
+      "fr": "47 % / 53 %",
+      "en": "47% / 53%"
+     },
+     "text": {
+      "de": "Anteil des CEB selbst und der privaten Erzeuger am Strom, Geschäftsjahr bis 30. Juni 2024.",
+      "fr": "Part du CEB lui-même et des producteurs privés dans l'électricité, exercice clos le 30 juin 2024.",
+      "en": "Share of the CEB itself and of private producers in electricity, financial year to 30 June 2024."
+     },
+     "quelle": "https://ceb.mu/our-activities/production-overview"
+    },
+    {
+     "wert": {
+      "de": "882 MW",
+      "fr": "882 MW",
+      "en": "882 MW"
+     },
+     "text": {
+      "de": "Installierte Leistung Mitte 2024 (CEB 512,72, private Erzeuger 368,84 MW).",
+      "fr": "Puissance installée mi-2024 (CEB 512,72, producteurs privés 368,84 MW).",
+      "en": "Installed capacity in mid-2024 (CEB 512.72, private producers 368.84 MW)."
+     },
+     "quelle": "https://ceb.mu/our-activities/production-overview"
+    },
+    {
+     "wert": {
+      "de": "über 120 MW",
+      "fr": "plus de 120 MW",
+      "en": "over 120 MW"
+     },
+     "text": {
+      "de": "Bereits in Betrieb befindliche Wind- und Solarparks (EDB).",
+      "fr": "Parcs éoliens et solaires déjà en service (EDB).",
+      "en": "Wind and solar farms already in operation (EDB)."
+     },
+     "quelle": "https://edbmauritius.org/renewable-energy"
+    },
+    {
+     "wert": {
+      "de": "über 300 MW",
+      "fr": "plus de 300 MW",
+      "en": "over 300 MW"
+     },
+     "text": {
+      "de": "Geplante Solaranlagen mit Batteriespeichern, soll den Anteil der Erneuerbaren auf über 40 % heben (EDB; Text der Seite nennt 376,8, Kasten 300 MW).",
+      "fr": "Installations solaires avec stockage prévues, pour porter les renouvelables à plus de 40 % (EDB ; le texte de la page indique 376,8, l'encadré 300 MW).",
+      "en": "Planned solar installations with battery storage, to lift renewables above 40% (EDB; page text says 376.8, box says 300 MW)."
+     },
+     "quelle": "https://edbmauritius.org/renewable-energy"
+    },
+    {
+     "wert": {
+      "de": "15 %",
+      "fr": "15 %",
+      "en": "15%"
+     },
+     "text": {
+      "de": "Anteil der Kohle, der im zweijährigen Versuch durch Biomasse ersetzt werden soll.",
+      "fr": "Part du charbon à remplacer par de la biomasse lors de l'essai de deux ans.",
+      "en": "Share of coal to be replaced by biomass in the two-year trial."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202605210669.html"
     }
    ],
    "grafiken": [
@@ -3361,6 +3452,11 @@
      "de": "Wie weit reichen Batteriespeicher, Solaranlagen und Stromsparen, um die Abendspitze zu senken?",
      "fr": "Jusqu'où les batteries de stockage, le solaire et les économies d'énergie permettront-ils de réduire la pointe du soir ?",
      "en": "How far can battery storage, solar and energy saving go in lowering the evening peak?"
+    },
+    {
+     "de": "Bis wann steigt Mauritius aus der Kohle aus: 2030 (EDB) oder ohne festes Jahr?",
+     "fr": "D'ici quand Maurice sortira-t-il du charbon : 2030 (EDB) ou sans date fixe ?",
+     "en": "By when will Mauritius phase out coal: 2030 (EDB) or without a fixed year?"
     }
    ],
    "themen": [
@@ -3417,6 +3513,14 @@
     {
      "name": "Défi Media – gelbe Alarmstufe bleibt (Abend)",
      "url": "https://defimedia.info/reseau-electrique-le-ceb-maintient-lalerte-jaune-pour-ce-soir"
+    },
+    {
+     "name": "CEB – Production overview",
+     "url": "https://ceb.mu/our-activities/production-overview"
+    },
+    {
+     "name": "allAfrica / L'Express – Biomasse und Kohleausstieg",
+     "url": "https://fr.allafrica.com/stories/202605210669.html"
     }
    ]
   }
