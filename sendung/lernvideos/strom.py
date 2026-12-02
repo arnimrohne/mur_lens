@@ -43,6 +43,11 @@ MINT_PIL = (140, 235, 190)
 KOHLE = (0.33, 0.38, 0.47)
 
 
+def pz(v) -> str:
+    """Prozentangabe im Format der Fassung (de/fr „47 %“, en „47%“)."""
+    return f'{v}%' if lv.SPRACHE == 'en' else f'{v} %'
+
+
 def passend(bild: Image.Image, xy, inhalt: str, max_breite: float, groesse: int, farbe=es.WEISS, anker: str = 'ma',
             deckkraft: float = 1.0, schrift=None) -> None:
     """Titelschrift; wird verkleinert, bis der Text in max_breite passt (verhindert Überlaufen, vor allem EN/FR)."""
@@ -460,17 +465,17 @@ def szene_04(t: float, s: Szene) -> Image.Image:
         c.stroke()
     kraftwerk(c, 1680, 430, 130, phase(t, T(s, 9.0), 0.5), t, farbe=WASSER)
     bild = zu_pil(fl)
-    text(bild, (cx, cy - 20), '3.326', es.titel_schrift(76), es.WEISS, 'mm', phase(t, T(s, 2.6), 0.6))
+    text(bild, (cx, cy - 20), zahl_de(3326, 0), es.titel_schrift(76), es.WEISS, 'mm', phase(t, T(s, 2.6), 0.6))
     text(bild, (cx, cy + 50), 'GWh', es.mono(32, True), es.HELLBLAU, 'mm', phase(t, T(s, 2.6), 0.6))
     passend(bild, (B / 2, 130), L('Woher kommt der Strom?'), 1600, 60, deckkraft=phase(t, T(s, 0.5), 0.5))
     etikett(bild, (cx, 235), 'GESCHÄFTSJAHR BIS 30. JUNI 2024', 28, es.HELLBLAU, phase(t, T(s, 2.6), 0.6))
     ad = phase(t, T(s, 6.4), 0.6)
-    text(bild, (1000, 330), '47 %', es.titel_schrift(110), MINT_PIL, 'la', ad)
+    text(bild, (1000, 330), pz(47), es.titel_schrift(110), MINT_PIL, 'la', ad)
     text(bild, (1000, 450), L('vom CEB selbst erzeugt'), es.text_schrift(40), es.WEISS, 'la', phase(t, T(s, 7.9), 0.6))
     text(bild, (1000, 510), L('4 Wärmekraftwerke'), es.text_schrift(34), es.HELLBLAU, 'la', phase(t, T(s, 8.9), 0.6))
     text(bild, (1000, 555), L('10 Wasserkraftwerke'), es.text_schrift(34), es.HELLBLAU, 'la', phase(t, T(s, 10.4), 0.6))
     ap = phase(t, T(s, 12.7), 0.6)
-    text(bild, (1000, 700), '53 %', es.titel_schrift(110), es.HELLBLAU, 'la', ap)
+    text(bild, (1000, 700), pz(53), es.titel_schrift(110), es.HELLBLAU, 'la', ap)
     text(bild, (1000, 820), L('von privaten Erzeugern gekauft'), es.text_schrift(40), es.WEISS, 'la',
          phase(t, T(s, 14.0), 0.6))
     return bild
@@ -535,7 +540,7 @@ def szene_06(t: float, s: Szene) -> Image.Image:
     for name, v, st, y in zeilen:
         p = phase(t, T(s, st), 0.9)
         text(bild, (x0, y - 8), L(name), es.titel_schrift(40), es.WEISS, 'ld', min(1, p * 2))
-        text(bild, (x0 + maxb * v / 9 * p + 24, y + 42), f'{v} %' if lv.SPRACHE != 'en' else f'{v}%',
+        text(bild, (x0 + maxb * v / 9 * p + 24, y + 42), pz(v),
              es.titel_schrift(58), MINT_PIL, 'lm', min(1, p * 2))
     text(bild, (1410, 340), L('Solar + Wind'), es.titel_schrift(46), es.WEISS, 'ma', phase(t, T(s, 7.7), 0.5))
     text(bild, (1410, 770), L('über 120 MW'), es.titel_schrift(72), MINT_PIL, 'ma', phase(t, T(s, 9.4), 0.6))
@@ -853,11 +858,11 @@ def szene_17(t: float, s: Szene) -> Image.Image:
     bild = zu_pil(fl)
     passend(bild, (B / 2, 150), L('Ziel: Anteil erneuerbarer Energien'), 1700, 62, deckkraft=phase(t, T(s, 0.5), 0.5))
     for v in (0, 50, 100):
-        text(bild, (x0 + laenge * v / 100, y + 130), f'{v} %' if lv.SPRACHE != 'en' else f'{v}%', es.mono(26, True),
+        text(bild, (x0 + laenge * v / 100, y + 130), pz(v), es.mono(26, True),
              es.HELLBLAU, 'ma', phase(t, T(s, 0.5), 0.5))
-    text(bild, (x0 + laenge * 0.175, y - 18), '35 %', es.titel_schrift(60), es.HELLBLAU, 'md', p35)
+    text(bild, (x0 + laenge * 0.175, y - 18), pz(35), es.titel_schrift(60), es.HELLBLAU, 'md', p35)
     text(bild, (x0 + laenge * 0.175, y + 60), L('bisher'), es.mono(26, True), NAVY_TEXT, 'mm', p35)
-    text(bild, (x0 + laenge * 0.475, y - 18), '60 %', es.titel_schrift(76), MINT_PIL, 'md', phase(t, T(s, 10.6), 0.6))
+    text(bild, (x0 + laenge * 0.475, y - 18), pz(60), es.titel_schrift(76), MINT_PIL, 'md', phase(t, T(s, 10.6), 0.6))
     text(bild, (x0 + laenge * 0.475, y + 60), L('bis 2030'), es.mono(28, True), NAVY_TEXT, 'mm', phase(t, T(s, 11.5), 0.6))
     text(bild, (x0, 270), L('2021–2022 angehoben'), es.mono(28, True), GELB_PIL, 'la', phase(t, T(s, 6.1), 0.6))
     text(bild, (x0, 760), L('Plan: Ausstieg aus der Kohle'), es.titel_schrift(46), es.WEISS, 'la', phase(t, T(s, 13.5), 0.6))
@@ -886,7 +891,7 @@ def szene_18(t: float, s: Szene) -> Image.Image:
     text(bild, (1410, 340), L('Anteil erneuerbarer Energien'), es.text_schrift(36), es.WEISS, 'ma', phase(t, T(s, 10.2), 0.5))
     text(bild, (1410, 440), L('über 40 %'), es.titel_schrift(96), MINT_PIL, 'ma', phase(t, T(s, 12.2), 0.6))
     for v in (0, 100):
-        text(bild, (1110 + 6 * v, 690), f'{v} %' if lv.SPRACHE != 'en' else f'{v}%', es.mono(24, True), es.HELLBLAU,
+        text(bild, (1110 + 6 * v, 690), pz(v), es.mono(24, True), es.HELLBLAU,
              'ma' if v else 'la', phase(t, T(s, 10.0), 0.5))
     return bild
 
@@ -909,7 +914,7 @@ def szene_19(t: float, s: Szene) -> Image.Image:
     passend(bild, (B / 2, 150), L('Kleinere Vorhaben'), 1600, 60, deckkraft=phase(t, T(s, 1.3), 0.5))
     text(bild, (400, 620), '20 MW', es.titel_schrift(70), MINT_PIL, 'ma', phase(t, T(s, 3.4), 0.5))
     text(bild, (400, 710), L('Batteriespeicher'), es.text_schrift(36), es.WEISS, 'ma', phase(t, T(s, 4.1), 0.5))
-    text(bild, (960, 620), '150.000', es.titel_schrift(70), MINT_PIL, 'ma', phase(t, T(s, 5.5), 0.5))
+    text(bild, (960, 620), zahl_de(150000, 0), es.titel_schrift(70), MINT_PIL, 'ma', phase(t, T(s, 5.5), 0.5))
     text(bild, (960, 710), L('intelligente Stromzähler'), es.text_schrift(34), es.WEISS, 'ma', phase(t, T(s, 6.7), 0.5))
     text(bild, (1520, 330), L('Machbarkeitsstudien'), es.titel_schrift(44), GELB_PIL, 'ma', pw)
     text(bild, (1520, 590), L('Windkraft auf See'), es.text_schrift(30), es.WEISS, 'ma', phase(t, T(s, 9.3), 0.5))
@@ -981,10 +986,10 @@ def szene_22(t: float, s: Szene) -> Image.Image:
         logo.putalpha(alpha)
         bild.paste(logo, (260, 300), logo)
     text(bild, (440, 330), 'gazet.morisyen.de', es.titel_schrift(96), deckkraft=a)
-    text(bild, (444, 460), L('DOSSIER: STROM UND CEB · STAND 2.12.2026'), es.mono(30, True), es.HELLBLAU, 'la',
-         phase(t, T(s, 9.6), 0.5))
-    text(bild, (444, 520), L('Alle Quellen, Hintergründe und neue Meldungen'), es.text_schrift(38), es.WEISS, 'la',
-         phase(t, T(s, 10.4), 0.5))
+    passend(bild, (444, 460), L('DOSSIER: STROM UND CEB · STAND 2.12.2026'), 880, 30, es.HELLBLAU, 'la',
+            phase(t, T(s, 9.6), 0.5), schrift=lambda g: es.mono(g, True))
+    passend(bild, (444, 520), L('Alle Quellen, Hintergründe und neue Meldungen'), 880, 38, es.WEISS, 'la',
+            phase(t, T(s, 10.4), 0.5), schrift=es.text_schrift)
     q = phase(t, T(s, 15.5), 0.5)
     if q > 0:
         qr = lv.qr_bild(300, DOSSIER_URL)
@@ -1062,9 +1067,58 @@ SZENEN = [
               'unserem Kanal. Bis bald!', '', szene_22),
 ]
 
-TEXTE: dict[str, dict[int, str]] = {'en': {}, 'fr': {}}
+TEXT_EN: dict[int, str] = {
+    1: 'On 2 December 2026, the electricity company CEB puts the grid of Mauritius on yellow alert again. There have been no power cuts so far.',
+    2: 'Why does electricity run short on an island? And where does it actually come from? As of early December 2026.',
+    3: 'Mauritius runs an island grid with no connection to neighbouring countries. Every demand peak has to be met by its own power stations.',
+    4: 'Where does the electricity come from? In the financial year to June 2024, the CEB generated 47 per cent itself, in four thermal power stations and ten hydroelectric plants. It bought 53 per cent from private producers.',
+    5: 'Most of the electricity comes from heavy fuel oil and coal. The private power stations burn bagasse, the fibrous residue of sugar cane, during the harvest, and coal otherwise.',
+    6: 'Renewables contribute less: bagasse about 9 per cent, hydropower about 4 per cent. In addition there are solar and wind farms with more than 120 megawatts of capacity.',
+    7: 'Installed capacity stood at around 882 megawatts in mid-2024. But not all of it is available on a given evening, because plants are under maintenance or break down.',
+    8: 'For the summer, the CEB expects around 610 megawatts of available capacity, against demand of about 600. The reserve is around 10 megawatts.',
+    9: 'The peak comes in summer in the early evening, when air conditioners are running. The energy ministry therefore asks people to save electricity between 6 and 9 pm.',
+    10: 'Demand is growing: most recently it rose by 40 to 50 megawatts compared with the previous year, while 15 to 20 is usual. Air conditioners are seen as the main driver.',
+    11: 'On top of that, large units have been missing several times lately. In October 2025, several engines failed and the grid temporarily lost 55 megawatts. On 19 November 2026, a unit at the Nicolay power station failed.',
+    12: 'The CEB classifies the situation in alert levels. At yellow, the reserve is tight, and at red, power cuts in individual areas are looming. On 20 November it triggered yellow, and there were no power cuts.',
+    13: 'On 2 December, it stays at yellow. For the afternoon, the CEB expects demand of 520 to 530 megawatts. For the evening, an additional engine at Saint-Louis with 16 megawatts can be switched on.',
+    14: '17 hotels are taking part in the demand response programme and thereby strengthen the reserve. Two units under maintenance, 15 megawatts at Saint-Louis and 20 at Fort George, are due back by 10 December.',
+    15: "How serious is the situation? The CEB's director general sees sufficient capacity. It would only become difficult with a major outage. Experts and the press point out that the full capacity may not be in operation during demand peaks.",
+    16: 'What happens next? For summer 2027, the CEB is aiming for a total capacity of 675 megawatts. According to experts, the schedule for new capacity is tight.',
+    17: 'In the long term, electricity is meant to become greener. In 2021 to 2022, Mauritius raised its renewable energy target from 35 to 60 per cent by 2030 and plans to phase out coal.',
+    18: 'For this, according to the Economic Development Board, the EDB, solar plants with battery storage of more than 300 megawatts are planned. They are meant to lift the share of renewable energy above 40 per cent.',
+    19: 'There are also smaller projects: 20 megawatts of battery storage and 150,000 smart meters. Feasibility studies are under way for offshore wind, floating solar plants and pumped storage.',
+    20: "On coal, a two-year trial is under way: biomass is meant to replace 15 per cent of the coal. The L'Express report gives no fixed date for the coal phase-out, the EDB names the year 2030.",
+    21: 'What remains open: Will the units return from maintenance by 10 December? Will the reserve suffice if another large unit fails? Will the capacity for 2027 be reached on time? And how far will batteries, solar plants and saving electricity help?',
+    22: 'So the question is not only where the electricity comes from, but whether supply and demand match when all the air conditioners run in the evening. More background, all sources and the latest news are at gazet.morisyen.de. And our daily news from Mauritius is right here on our channel. See you soon!',
+}
+
+TEXT_FR: dict[int, str] = {
+    1: "Le 2 décembre 2026, le fournisseur d'électricité CEB place de nouveau le réseau de Maurice en alerte jaune. Il n'y a pas eu de coupures jusqu'ici.",
+    2: "Pourquoi l'électricité vient-elle à manquer sur une île ? Et d'où vient-elle exactement ? Situation début décembre 2026.",
+    3: 'Maurice exploite un réseau insulaire sans liaison avec les pays voisins. Chaque pointe de consommation doit être couverte par ses propres centrales.',
+    4: "D'où vient l'électricité ? Durant l'exercice clos en juin 2024, le CEB en a produit 47 pour cent lui-même, dans quatre centrales thermiques et dix centrales hydroélectriques. Il a acheté 53 pour cent à des producteurs privés.",
+    5: "L'essentiel vient du fioul lourd et du charbon. Les centrales privées brûlent de la bagasse, le résidu fibreux de la canne à sucre, pendant la récolte, et du charbon le reste du temps.",
+    6: "Les renouvelables contribuent moins : la bagasse environ 9 pour cent, l'hydroélectricité environ 4 pour cent. S'y ajoutent des parcs solaires et éoliens de plus de 120 mégawatts.",
+    7: "La puissance installée atteignait environ 882 mégawatts mi-2024. Mais tout n'est pas disponible un soir donné, car des installations sont en maintenance ou tombent en panne.",
+    8: "Pour l'été, le CEB compte sur environ 610 mégawatts disponibles, pour une demande d'environ 600. La réserve est d'environ 10 mégawatts.",
+    9: "La pointe arrive en été en début de soirée, quand les climatiseurs tournent. Le ministère de l'Énergie demande donc d'économiser l'électricité entre dix-huit heures et vingt et une heures.",
+    10: "La demande augmente : récemment, elle a progressé de 40 à 50 mégawatts par rapport à l'année précédente, contre 15 à 20 habituellement. Les climatiseurs sont considérés comme le principal moteur.",
+    11: 'De plus, de grandes unités ont fait défaut à plusieurs reprises. En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts. Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne.',
+    12: "Le CEB classe la situation en niveaux d'alerte. Au jaune, la réserve est serrée, et au rouge, des coupures dans certaines zones menacent. Le 20 novembre, il a déclenché le jaune, sans coupures.",
+    13: "Le 2 décembre, l'alerte reste jaune. Pour l'après-midi, le CEB attend une demande de 520 à 530 mégawatts. Pour la soirée, un moteur supplémentaire à Saint-Louis de 16 mégawatts peut être mis en service.",
+    14: "17 hôtels participent au programme de pilotage de la demande et renforcent ainsi la réserve. Deux unités en maintenance, 15 mégawatts à Saint-Louis et 20 à Fort George, doivent revenir d'ici le 10 décembre.",
+    15: "Quelle est la gravité de la situation ? Le directeur général du CEB estime la capacité suffisante. Il ne deviendrait difficile qu'en cas de grosse panne. Des experts et la presse soulignent que la pleine puissance n'est peut-être pas en service lors des pointes.",
+    16: "Et ensuite ? Pour l'été 2027, le CEB vise une puissance totale de 675 mégawatts. Selon des experts, le calendrier des nouvelles capacités est serré.",
+    17: "À long terme, l'électricité doit devenir plus verte. En 2021 et 2022, Maurice a relevé son objectif d'énergies renouvelables de 35 à 60 pour cent d'ici 2030 et prévoit de sortir du charbon.",
+    18: "Pour cela, selon l'agence de promotion économique EDB, des centrales solaires avec stockage par batteries de plus de 300 mégawatts sont prévues. Elles doivent porter la part des énergies renouvelables à plus de 40 pour cent.",
+    19: "S'y ajoutent des projets plus petits : 20 mégawatts de stockage par batteries et 150 000 compteurs intelligents. Des études de faisabilité sont en cours pour l'éolien en mer, le solaire flottant et le pompage-turbinage.",
+    20: "Côté charbon, un essai de deux ans est en cours : la biomasse doit remplacer 15 pour cent du charbon. L'article de L'Express ne donne pas de date ferme pour la sortie du charbon, l'EDB cite l'année 2030.",
+    21: "Plusieurs questions restent ouvertes : les unités reviendront-elles de maintenance d'ici le 10 décembre ? La réserve suffira-t-elle si un autre grand groupe tombe en panne ? La puissance de 2027 sera-t-elle atteinte à temps ? Et jusqu'où les batteries, le solaire et les économies d'électricité aideront-ils ?",
+    22: "La question n'est donc pas seulement d'où vient l'électricité, mais si l'offre et la demande concordent quand tous les climatiseurs tournent le soir. Pour plus de contexte, toutes les sources et les dernières informations, rendez-vous sur gazet.morisyen.de. Et nos informations quotidiennes de Maurice sont ici, sur notre chaîne. À bientôt !",
+}
+
+TEXTE: dict[str, dict[int, str]] = {'en': TEXT_EN, 'fr': TEXT_FR}
 ANKER: dict[int, list[tuple[str, str, str]]] = {}
-UI: dict[str, dict[str, str]] = {'en': {}, 'fr': {}}
 
 
 # ----------------------------------------------------------------- Vorschaubild, Quellen, YouTube
@@ -1125,4 +1179,217 @@ YOUTUBE = {
                  'Klimaanlagen', 'Erklärvideo', 'Gazet Morisyen'],
         'untertitel': 'Deutsch',
     },
+}
+
+
+# Wort-Anker je Szene (deutsches Wort, englisches Wort, französisches Wort): die Einsatzzeiten der Grafiken sind an der
+# deutschen Tonspur entworfen; lernvideo.T bildet sie über Satzgrenzen und diese Anker auf die Wörter der anderen Sprache
+# ab. Ein leerer Eintrag bedeutet: für diese Sprache kein Anker. Prüfen mit lernvideo_pruefen.py wortsync.
+ANKER: dict[int, list[tuple[str, str, str]]] = {
+    1: [('Stromversorger', 'electricity', 'fournisseur'), ('Netz', 'grid', 'réseau'), ('gelbe', 'yellow', 'jaune'),
+        ('Abschaltungen', 'power', 'coupure')],
+    2: [('Stand', 'As', 'Situation')],
+    3: [('Inselnetz', 'island', 'insulaire'), ('Verbindung', 'connection', 'liaison'),
+        ('Nachbarländern', 'neighbouring', 'voisins'), ('Lastspitze', 'demand', 'pointe'),
+        ('Kraftwerken', 'stations', 'centrales')],
+    4: [('Geschäftsjahr', 'financial', 'exercice'), ('erzeugte', 'generated', 'produit'), ('47', '47', '47'),
+        ('Wärmekraftwerken', 'thermal', 'thermiques'), ('Wasserkraftwerken', 'hydroelectric', 'hydroélectriques'),
+        ('53', '53', '53')],
+    5: [('Großteil', 'Most', 'essentiel'), ('Kohle', 'coal', 'charbon'), ('verbrennen', 'burn', 'brûles'),
+        ('faserigen', 'fibrous', 'fibreux'), ('sonst', 'otherwise', 'reste')],
+    6: [('etwa', 'about', 'environ'), ('Wasserkraft', 'hydropower', 'hydroélectricité'), ('Solar', 'solar', 'solaires'),
+        ('120', '120', '120')],
+    7: [('882', '882', '882'), ('Abend', 'evening', 'soir'), ('Wartung', 'maintenance', 'maintenance')],
+    8: [('Sommer', 'summer', 'été'), ('610', '610', '610'), ('Bedarf', 'demand', 'demande'), ('600.', '600', '600'),
+        ('Reserve', 'reserve', 'réserve')],
+    9: [('Spitze', 'peak', 'pointe'), ('Klimaanlagen', 'conditioners', 'climatiseurs'),
+        ('Energieministerium', 'ministry', 'ministère'), ('zwischen', 'between', 'entre')],
+    10: [('Zuletzt', 'recently', 'Récemment'), ('40', '40', '40'), ('50', '50', '50'),
+         ('Klimaanlagen', 'conditioners', 'climatiseurs')],
+    11: [('Einheiten', 'units', 'unités'), ('Oktober', 'October', 'octobre'), ('Motoren', 'engines', 'moteurs'),
+         ('55', '55', '55'), ('November', 'November', 'novembre'), ('Kraftwerk', 'Power', 'centrale')],
+    12: [('Warnstufen', 'alert', 'alerte'), ('gelb', 'yellow', 'jaune'), ('Reserve', 'reserve', 'réserve'),
+         ('knapp,', 'tight', 'serrée'), ('Abschaltungen', 'cuts', 'coupures'), ('November', 'November', 'novembre')],
+    13: [('Dezember', 'December', 'décembre'), ('Nachmittag', 'afternoon', 'midi'), ('Abend', 'evening', 'soirée'),
+         ('Motor', 'engine', 'moteur')],
+    14: [('Hotels', 'hotels', 'hôtels'), ('Laststeuerung', 'Response', 'pilotage'), ('Wartung', 'maintenance', 'maintenance'),
+         ('Fort', 'Fort', 'Forte'), ('Dezember', 'December', 'décembre')],
+    15: [],
+    16: [('675', '675', '675'), ('Zeitplan', 'schedule', 'calendrier')],
+    17: [('grüner', 'greener', 'verte'), ('35', '35', '35'), ('60', '60', '60'), ('2030', '2030', '2030'),
+         ('Kohle', 'coal', 'charbon')],
+    18: [('Solar', 'Solar', 'solaires'), ('Batteriespeichern', 'Battery', 'batterie'), ('300', '300', '300'),
+         ('Planung.', 'planned', 'prévu'), ('Anteil', 'share', 'part'), ('40', '40', '40')],
+    19: [('Vorhaben.', 'projects', 'projets'), ('20', '20', '20'), ('150', '150', '150'),
+         ('intelligente', 'smart', 'compteurs'), ('schwimmende', 'floating', 'flottant'),
+         ('Pumpspeicher', 'pumped', 'pompage')],
+    20: [('15', '15', '15'), ('Bericht', '', 'article'), ('2030.', '2030', '2030')],
+    21: [],
+    22: [('Angebot', 'supply', 'offre'), ('Bedarf', 'demand', 'demande'), ('Klimaanlagen', 'conditioners', 'climatiseurs')],
+}
+
+
+UI_EN: dict[str, str] = {
+    'STROMNETZ MAURITIUS': 'MAURITIUS POWER GRID', 'GELBE': 'YELLOW', 'ALARMSTUFE': 'ALERT',
+    '2. DEZEMBER 2026': '2 DECEMBER 2026', 'Abschaltungen: bisher keine': 'Power cuts: none so far',
+    'Warum wird der Strom knapp?': 'Why is power running short?', 'Woher kommt er überhaupt?': 'Where does it come from?',
+    'STAND: ANFANG DEZEMBER 2026': 'AS OF EARLY DECEMBER 2026', 'INSELNETZ': 'ISLAND GRID',
+    'kein Kabel zum Nachbarland': 'no cable to a neighbour', 'Lastspitze': 'Demand peak',
+    'eigene Kraftwerke decken jede Spitze': 'own power stations cover every peak',
+    'Woher kommt der Strom?': 'Where does the electricity come from?',
+    'GESCHÄFTSJAHR BIS 30. JUNI 2024': 'FINANCIAL YEAR TO 30 JUNE 2024', 'vom CEB selbst erzeugt': 'generated by the CEB itself',
+    '4 Wärmekraftwerke': '4 thermal power stations', '10 Wasserkraftwerke': '10 hydroelectric plants',
+    'von privaten Erzeugern gekauft': 'bought from private producers', 'Den Großteil des Stroms': 'MOST OF THE ELECTRICITY',
+    'Schweröl': 'Heavy fuel oil', 'Kohle': 'Coal', 'Bagasse': 'Bagasse',
+    'Rückstand des Zuckerrohrs': 'residue of sugar cane', 'private Kraftwerke · Erntezeit': 'private plants · harvest',
+    'auch private Kraftwerke, sonst': 'also private plants, otherwise', 'ANTEIL AM STROM, LAUT CEB': 'SHARE OF ELECTRICITY, ACCORDING TO CEB',
+    'Wasserkraft': 'Hydropower', 'Solar + Wind': 'Solar + wind', 'über 120 MW': 'over 120 MW',
+    'installiert (EDB)': 'installed (EDB)', 'installiert (Mitte 2024)': 'installed (mid-2024)',
+    'am Abend verfügbar': 'available in the evening', 'weniger': 'less', 'Wartung': 'Maintenance', 'Ausfall': 'Outage',
+    'schematisch, ohne Zahlenangabe': 'schematic, no figures given', 'Stromnetz im Sommer': 'The grid in summer',
+    'Verfügbare Leistung': 'Available capacity', 'Spitzenbedarf': 'Peak demand', 'Reserve': 'Reserve',
+    'Stromverbrauch im Tagesverlauf': 'Electricity use over the day', 'Uhr': 'h', 'Spitze': 'Peak',
+    '18–21 Uhr: Strom sparen': '6–9 pm: save power', 'schematisch, nicht gemessen': 'schematic, not measured',
+    'Zuwachs des Bedarfs gegenüber dem Vorjahr': 'Growth in demand compared with the previous year',
+    'Zuletzt': 'Most recently', 'Üblich pro Jahr': 'Usual per year',
+    'Als Treiber gelten vor allem Klimaanlagen': 'Air conditioners are seen as the main driver',
+    'Große Einheiten fehlten': 'Large units were missing', 'OKT. 2025': 'OCT 2025', '19. NOV. 2026': '19 NOV 2026',
+    'mehrere Motoren fallen aus': 'several engines fail', 'Block im Kraftwerk Nicolay': 'Unit at Nicolay power station',
+    'fällt aus': 'fails', 'Die Warnstufen des CEB': 'The CEB alert levels', 'GELB': 'YELLOW', 'Reserve knapp': 'Reserve tight',
+    'ROT': 'RED', 'Abschaltungen einzelner Gebiete drohen': 'Power cuts in some areas loom',
+    '20. November: Gelb ausgelöst': '20 November: yellow triggered', 'Abschaltungen: keine': 'Power cuts: none',
+    '2. Dezember': '2 December', 'bleibt bei Gelb': 'stays at yellow', 'NACHMITTAG': 'AFTERNOON',
+    'Nachfrage erwartet': 'demand expected', 'ABEND': 'EVENING', 'Motor in Saint-Louis, bei Bedarf': 'Saint-Louis engine, if needed',
+    'Hotels in der Laststeuerung': 'hotels in demand response', 'stärken die Reserve': 'strengthen the reserve',
+    'in Wartung': 'under maintenance', 'Saint-Louis': 'Saint-Louis', 'zurück bis 10. Dezember': 'back by 10 December',
+    'Wie ernst ist die Lage?': 'How serious is the situation?', 'CEB-Generaldirektor': 'CEB director general',
+    'sieht ausreichend Kapazität, schwierig werde es nur bei einem großen Ausfall':
+    'sees sufficient capacity, it would only become difficult with a major outage',
+    'Fachleute und Presse': 'Experts and the press',
+    'weisen darauf hin: Die volle Leistung ist bei Lastspitzen möglicherweise nicht in Betrieb':
+    'point out: the full capacity may not be in operation at demand peaks',
+    'Wie geht es weiter?': 'What happens next?', 'Verfügbar im Sommer 2026/27': 'Available in summer 2026/27',
+    'Zeitplan gilt als knapp': 'Schedule is seen as tight', 'Ziel Sommer 2027': 'Target summer 2027',
+    'Ziel: Anteil erneuerbarer Energien': 'Target: share of renewable energy', 'bisher': 'before',
+    'bis 2030': 'by 2030', '2021–2022 angehoben': 'raised in 2021–2022', 'Plan: Ausstieg aus der Kohle': 'Plan: phase out coal',
+    'Ausbau der erneuerbaren Energien': 'Expanding renewable energy', 'Solar + Batteriespeicher': 'Solar + battery storage',
+    'in Planung (EDB)': 'planned (EDB)', 'Anteil erneuerbarer Energien': 'Share of renewable energy', 'über 40 %': 'over 40%',
+    'Kleinere Vorhaben': 'Smaller projects', 'Batteriespeicher': 'battery storage', 'intelligente Stromzähler': 'smart meters',
+    'Machbarkeitsstudien': 'Feasibility studies', 'Windkraft auf See': 'offshore wind',
+    'schwimmende Solaranlagen': 'floating solar plants', 'Pumpspeicher': 'pumped storage',
+    'Kohle und Biomasse': 'Coal and biomass', 'Zweijähriger Versuch': 'Two-year trial', '15 % der Kohle': '15% of the coal',
+    'sollen durch Biomasse ersetzt werden': 'to be replaced by biomass', 'Termin für den Kohleausstieg?': 'Date for the coal phase-out?',
+    "L'Express: kein fester Termin": "L'Express: no fixed date", 'EDB: 2030': 'EDB: 2030', 'Offen bleibt': 'Still open',
+    '10. Dezember': '10 December', 'Kehren die Einheiten aus der Wartung zurück?': 'Will the units return from maintenance?',
+    'Zweiter Ausfall': 'Second outage', 'Reicht die Reserve, wenn ein weiterer Block ausfällt?':
+    'Is the reserve enough if another unit fails?', 'Sommer 2027': 'Summer 2027',
+    'Wird die Leistung rechtzeitig erreicht?': 'Will the capacity be reached in time?',
+    'Speicher, Solar, Sparen': 'Storage, solar, saving', 'Wie weit helfen sie?': 'How far will they help?',
+    'Passen Angebot und Bedarf zusammen?': 'Do supply and demand match?', 'Angebot': 'Supply', 'Bedarf': 'Demand',
+    'abends, wenn alle Klimaanlagen laufen': 'in the evening, when all air conditioners run',
+    'DOSSIER: STROM UND CEB · STAND 2.12.2026': 'EXPLAINER: ELECTRICITY AND THE CEB · AS OF 2 DEC 2026',
+    'Alle Quellen, Hintergründe und neue Meldungen': 'All sources, background and latest news',
+    'ZUM DOSSIER': 'TO THE EXPLAINER', 'Dossier': 'Explainer', 'Défi Media': 'Défi Media',
+}
+
+UI_FR: dict[str, str] = {
+    'STROMNETZ MAURITIUS': "RÉSEAU ÉLECTRIQUE DE MAURICE", 'GELBE': 'ALERTE', 'ALARMSTUFE': 'JAUNE',
+    '2. DEZEMBER 2026': '2 DÉCEMBRE 2026', 'Abschaltungen: bisher keine': "Coupures : aucune jusqu'ici",
+    'Warum wird der Strom knapp?': "Pourquoi l'électricité manque-t-elle ?", 'Woher kommt er überhaupt?': "D'où vient-elle ?",
+    'STAND: ANFANG DEZEMBER 2026': 'SITUATION DÉBUT DÉCEMBRE 2026', 'INSELNETZ': 'RÉSEAU INSULAIRE',
+    'kein Kabel zum Nachbarland': 'aucun câble vers un voisin', 'Lastspitze': 'Pointe de demande',
+    'eigene Kraftwerke decken jede Spitze': 'ses propres centrales couvrent chaque pointe',
+    'Woher kommt der Strom?': "D'où vient l'électricité ?",
+    'GESCHÄFTSJAHR BIS 30. JUNI 2024': "EXERCICE CLOS LE 30 JUIN 2024", 'vom CEB selbst erzeugt': 'produits par le CEB lui-même',
+    '4 Wärmekraftwerke': '4 centrales thermiques', '10 Wasserkraftwerke': '10 centrales hydroélectriques',
+    'von privaten Erzeugern gekauft': 'achetés à des producteurs privés', 'Den Großteil des Stroms': "L'ESSENTIEL DE L'ÉLECTRICITÉ",
+    'Schweröl': 'Fioul lourd', 'Kohle': 'Charbon', 'Bagasse': 'Bagasse',
+    'Rückstand des Zuckerrohrs': 'résidu de la canne', 'private Kraftwerke · Erntezeit': 'centrales privées · récolte',
+    'auch private Kraftwerke, sonst': 'aussi centrales privées, sinon', 'ANTEIL AM STROM, LAUT CEB': "PART DE L'ÉLECTRICITÉ, SELON LE CEB",
+    'Wasserkraft': 'Hydroélectricité', 'Solar + Wind': 'Solaire + éolien', 'über 120 MW': 'plus de 120 MW',
+    'installiert (EDB)': 'installés (EDB)', 'installiert (Mitte 2024)': 'installée (mi-2024)',
+    'am Abend verfügbar': 'disponible le soir', 'weniger': 'moins', 'Wartung': 'Maintenance', 'Ausfall': 'Panne',
+    'schematisch, ohne Zahlenangabe': 'schématique, sans chiffres', 'Stromnetz im Sommer': "Le réseau en été",
+    'Verfügbare Leistung': 'Puissance disponible', 'Spitzenbedarf': 'Demande de pointe', 'Reserve': 'Réserve',
+    'Stromverbrauch im Tagesverlauf': "Consommation d'électricité au fil de la journée", 'Uhr': 'h', 'Spitze': 'Pointe',
+    '18–21 Uhr: Strom sparen': '18–21 h : économiser', 'schematisch, nicht gemessen': 'schématique, non mesuré',
+    'Zuwachs des Bedarfs gegenüber dem Vorjahr': "Hausse de la demande par rapport à l'année précédente",
+    'Zuletzt': 'Récemment', 'Üblich pro Jahr': 'Habituel par an',
+    'Als Treiber gelten vor allem Klimaanlagen': 'Les climatiseurs sont le principal moteur',
+    'Große Einheiten fehlten': 'De grandes unités ont fait défaut', 'OKT. 2025': 'OCT. 2025', '19. NOV. 2026': '19 NOV. 2026',
+    'mehrere Motoren fallen aus': 'plusieurs moteurs en panne', 'Block im Kraftwerk Nicolay': 'Groupe de la centrale de Nicolay',
+    'fällt aus': 'en panne', 'Die Warnstufen des CEB': "Les niveaux d'alerte du CEB", 'GELB': 'JAUNE', 'Reserve knapp': 'Réserve serrée',
+    'ROT': 'ROUGE', 'Abschaltungen einzelner Gebiete drohen': 'Coupures dans certaines zones',
+    '20. November: Gelb ausgelöst': '20 novembre : jaune déclenché', 'Abschaltungen: keine': 'Coupures : aucune',
+    '2. Dezember': '2 décembre', 'bleibt bei Gelb': 'reste au jaune', 'NACHMITTAG': 'APRÈS-MIDI',
+    'Nachfrage erwartet': 'de demande attendue', 'ABEND': 'SOIRÉE', 'Motor in Saint-Louis, bei Bedarf': 'moteur à Saint-Louis, si besoin',
+    'Hotels in der Laststeuerung': 'hôtels dans le pilotage de la demande', 'stärken die Reserve': 'renforcent la réserve',
+    'in Wartung': 'en maintenance', 'Saint-Louis': 'Saint-Louis', 'zurück bis 10. Dezember': "de retour d'ici le 10 décembre",
+    'Wie ernst ist die Lage?': 'Quelle est la gravité de la situation ?', 'CEB-Generaldirektor': 'Directeur général du CEB',
+    'sieht ausreichend Kapazität, schwierig werde es nur bei einem großen Ausfall':
+    "estime la capacité suffisante, la difficulté n'apparaîtrait qu'en cas de grosse panne",
+    'Fachleute und Presse': 'Experts et presse',
+    'weisen darauf hin: Die volle Leistung ist bei Lastspitzen möglicherweise nicht in Betrieb':
+    "soulignent que la pleine puissance n'est peut-être pas en service aux pointes",
+    'Wie geht es weiter?': 'Et ensuite ?', 'Verfügbar im Sommer 2026/27': 'Disponible été 2026/27',
+    'Zeitplan gilt als knapp': 'Calendrier jugé serré', 'Ziel Sommer 2027': 'Objectif été 2027',
+    'Ziel: Anteil erneuerbarer Energien': "Objectif : part des énergies renouvelables", 'bisher': 'avant',
+    'bis 2030': "d'ici 2030", '2021–2022 angehoben': 'relevé en 2021–2022', 'Plan: Ausstieg aus der Kohle': 'Prévu : sortie du charbon',
+    'Ausbau der erneuerbaren Energien': 'Développer les énergies renouvelables', 'Solar + Batteriespeicher': 'Solaire + batteries',
+    'in Planung (EDB)': 'prévu (EDB)', 'Anteil erneuerbarer Energien': 'Part des énergies renouvelables', 'über 40 %': 'plus de 40 %',
+    'Kleinere Vorhaben': 'Projets plus petits', 'Batteriespeicher': 'stockage par batteries', 'intelligente Stromzähler': 'compteurs intelligents',
+    'Machbarkeitsstudien': 'Études de faisabilité', 'Windkraft auf See': 'éolien en mer',
+    'schwimmende Solaranlagen': 'solaire flottant', 'Pumpspeicher': 'pompage-turbinage',
+    'Kohle und Biomasse': 'Charbon et biomasse', 'Zweijähriger Versuch': 'Essai de deux ans', '15 % der Kohle': '15 % du charbon',
+    'sollen durch Biomasse ersetzt werden': 'à remplacer par de la biomasse', 'Termin für den Kohleausstieg?': 'Date de sortie du charbon ?',
+    "L'Express: kein fester Termin": "L'Express : pas de date ferme", 'EDB: 2030': 'EDB : 2030', 'Offen bleibt': 'Questions ouvertes',
+    '10. Dezember': '10 décembre', 'Kehren die Einheiten aus der Wartung zurück?': 'Les unités reviendront-elles de maintenance ?',
+    'Zweiter Ausfall': 'Deuxième panne', 'Reicht die Reserve, wenn ein weiterer Block ausfällt?':
+    'La réserve suffira-t-elle en cas de nouvelle panne ?', 'Sommer 2027': 'Été 2027',
+    'Wird die Leistung rechtzeitig erreicht?': 'La puissance sera-t-elle atteinte à temps ?',
+    'Speicher, Solar, Sparen': 'Stockage, solaire, économies', 'Wie weit helfen sie?': "Jusqu'où aideront-ils ?",
+    'Passen Angebot und Bedarf zusammen?': "L'offre et la demande concordent-elles ?", 'Angebot': 'Offre', 'Bedarf': 'Demande',
+    'abends, wenn alle Klimaanlagen laufen': 'le soir, quand tous les climatiseurs tournent',
+    'DOSSIER: STROM UND CEB · STAND 2.12.2026': 'DOSSIER : ÉLECTRICITÉ ET CEB · SITUATION AU 2.12.2026',
+    'Alle Quellen, Hintergründe und neue Meldungen': 'Toutes les sources, le contexte et les dernières informations',
+    'ZUM DOSSIER': 'VOIR LE DOSSIER', 'Dossier': 'Dossier', 'Défi Media': 'Défi Media',
+}
+UI: dict[str, dict[str, str]] = {'en': UI_EN, 'fr': UI_FR}
+
+VORSCHAU['en'] = {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['Why is the', 'electricity', 'running short?'],
+                  'zahl': '10 MW', 'zahl_text': 'summer reserve', 'stand': 'AS OF DEC 2026', 'foto': ''}
+VORSCHAU['fr'] = {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Pourquoi', "l'électricité", 'manque-t-elle ?'],
+                  'zahl': '10 MW', 'zahl_text': "de réserve l'été", 'stand': 'SITUATION : DÉC. 2026', 'foto': ''}
+YOUTUBE['en'] = {
+    'datei': 'lernvideo-strom-en',
+    'titel': 'Why is electricity running short in Mauritius? Generation, reserve and expansion (Dec 2026) | Gazet Morisyen explains',
+    'text': ('On 2 December 2026 the CEB put the Mauritian grid on yellow alert again. We explain where the '
+             'electricity comes from (CEB and private producers, heavy fuel oil, coal, bagasse, hydropower, solar and '
+             'wind), why the summer reserve is only around 10 megawatts, what the alert levels mean, which units '
+             'have failed and how the expansion of renewable energy is meant to continue.\n\n'
+             'As of 2 December 2026. All figures, sources and latest news in our explainer:\n'
+             f'{DOSSIER_URL}'),
+    'quellen': 'Sources',
+    'foto': '',
+    'ki': 'Note: the narration uses a synthetic voice (Piper, voice "Cori"). Graphics and animation: Gazet Morisyen.',
+    'tags': ['Mauritius', 'electricity', 'CEB', 'power supply', 'renewable energy', 'solar', 'coal',
+             'air conditioning', 'explainer', 'Gazet Morisyen'],
+    'untertitel': 'English',
+}
+YOUTUBE['fr'] = {
+    'datei': 'lernvideo-strom-fr',
+    'titel': "Pourquoi l'électricité manque-t-elle à Maurice ? Production, réserve et développement (déc. 2026) | Gazet Morisyen explique",
+    'text': ("Le 2 décembre 2026, le CEB a de nouveau placé le réseau mauricien en alerte jaune. Nous expliquons d'où "
+             "vient l'électricité (CEB et producteurs privés, fioul lourd, charbon, bagasse, hydroélectricité, solaire "
+             "et éolien), pourquoi la réserve estivale n'est que d'environ 10 mégawatts, ce que signifient les niveaux "
+             "d'alerte, quelles unités sont tombées en panne et comment le développement des énergies renouvelables "
+             "doit se poursuivre.\n\n"
+             'Situation au 2 décembre 2026. Chiffres, sources et dernières informations dans notre dossier :\n'
+             f'{DOSSIER_URL}'),
+    'quellen': 'Sources',
+    'foto': '',
+    'ki': 'Remarque : la voix est synthétique (Piper, voix « SIWIS »). Graphiques et animations : Gazet Morisyen.',
+    'tags': ['Maurice', 'électricité', 'CEB', 'approvisionnement en électricité', 'énergies renouvelables', 'solaire',
+             'charbon', 'climatisation', 'explication', 'Gazet Morisyen'],
+    'untertitel': 'Français',
 }

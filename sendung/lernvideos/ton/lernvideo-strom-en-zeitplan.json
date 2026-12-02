@@ -1,0 +1,436 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 11.167392290249433,
+  "saetze": [
+   [
+    0.5,
+    7.349886621315194,
+    "On 2 December 2026, the electricity company CEB puts the grid of Mauritius on yellow alert again."
+   ],
+   [
+    8.149886621315193,
+    10.367392290249432,
+    "There have been no power cuts so far."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 11.167392290249433,
+  "dauer": 10.814240362811791,
+  "saetze": [
+   [
+    0.5,
+    3.193514739229025,
+    "Why does electricity run short on an island?"
+   ],
+   [
+    3.993514739229025,
+    6.129750566893424,
+    "And where does it actually come from?"
+   ],
+   [
+    6.929750566893424,
+    9.414285714285713,
+    "As of early December 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 21.981632653061226,
+  "dauer": 9.994784580498866,
+  "saetze": [
+   [
+    0.5,
+    4.923401360544218,
+    "Mauritius runs an island grid with no connection to neighbouring countries."
+   ],
+   [
+    5.7234013605442176,
+    9.194784580498865,
+    "Every demand peak has to be met by its own power stations."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 31.976417233560092,
+  "dauer": 17.853650793650793,
+  "saetze": [
+   [
+    0.5,
+    2.5317460317460316,
+    "Where does the electricity come from?"
+   ],
+   [
+    3.331746031746032,
+    13.33954648526077,
+    "In the financial year to June 2024, the CEB generated 47 per cent itself, in four thermal power stations and ten hydroelectric plants."
+   ],
+   [
+    14.139546485260771,
+    17.053650793650792,
+    "It bought 53 per cent from private producers."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 49.830068027210885,
+  "dauer": 13.419727891156462,
+  "saetze": [
+   [
+    0.5,
+    4.180362811791383,
+    "Most of the electricity comes from heavy fuel oil and coal."
+   ],
+   [
+    4.980362811791383,
+    12.619727891156462,
+    "The private power stations burn bagasse, the fibrous residue of sugar cane, during the harvest, and coal otherwise."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 63.24979591836735,
+  "dauer": 14.795873015873015,
+  "saetze": [
+   [
+    0.5,
+    6.589795918367347,
+    "Renewables contribute less: bagasse about 9 per cent, hydropower about 4 per cent."
+   ],
+   [
+    7.389795918367347,
+    13.995873015873014,
+    "In addition there are solar and wind farms with more than 120 megawatts of capacity."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 78.04566893424037,
+  "dauer": 13.973242630385487,
+  "saetze": [
+   [
+    0.5,
+    6.177278911564626,
+    "Installed capacity stood at around 882 megawatts in mid-2024."
+   ],
+   [
+    6.977278911564626,
+    12.57328798185941,
+    "But not all of it is available on a given evening, because plants are under maintenance or break down."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 92.01891156462585,
+  "dauer": 12.746349206349207,
+  "saetze": [
+   [
+    0.5,
+    8.685034013605442,
+    "For the summer, the CEB expects around 610 megawatts of available capacity, against demand of about 600."
+   ],
+   [
+    9.485034013605443,
+    11.946349206349206,
+    "The reserve is around 10 megawatts."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 104.76526077097506,
+  "dauer": 11.863990929705215,
+  "saetze": [
+   [
+    0.5,
+    5.074331065759638,
+    "The peak comes in summer in the early evening, when air conditioners are running."
+   ],
+   [
+    5.8743310657596375,
+    11.063990929705215,
+    "The energy ministry therefore asks people to save electricity between 6 and 9 pm."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 116.62925170068027,
+  "dauer": 13.147256235827664,
+  "saetze": [
+   [
+    0.5,
+    8.993061224489795,
+    "Demand is growing: most recently it rose by 40 to 50 megawatts compared with the previous year, while 15 to 20 is usual."
+   ],
+   [
+    9.793061224489795,
+    12.347256235827663,
+    "Air conditioners are seen as the main driver."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 129.77650793650793,
+  "dauer": 19.324353741496598,
+  "saetze": [
+   [
+    0.5,
+    4.493832199546485,
+    "On top of that, large units have been missing several times lately."
+   ],
+   [
+    5.293832199546485,
+    11.957959183673468,
+    "In October 2025, several engines failed and the grid temporarily lost 55 megawatts."
+   ],
+   [
+    12.757959183673469,
+    17.92439909297052,
+    "On 19 November 2026, a unit at the Nicolay power station failed."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 149.10086167800455,
+  "dauer": 17.04095238095238,
+  "saetze": [
+   [
+    0.5,
+    4.133922902494331,
+    "The CEB classifies the situation in alert levels."
+   ],
+   [
+    4.933922902494331,
+    10.959501133786848,
+    "At yellow, the reserve is tight, and at red, power cuts in individual areas are looming."
+   ],
+   [
+    11.759501133786848,
+    16.24095238095238,
+    "On 20 November it triggered yellow, and there were no power cuts."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 166.14181405895692,
+  "dauer": 18.805668934240362,
+  "saetze": [
+   [
+    0.5,
+    3.611473922902494,
+    "On 2 December, it stays at yellow."
+   ],
+   [
+    4.411473922902494,
+    11.528390022675737,
+    "For the afternoon, the CEB expects demand of 520 to 530 megawatts."
+   ],
+   [
+    12.328390022675737,
+    18.00566893424036,
+    "For the evening, an additional engine at Saint-Louis with 16 megawatts can be switched on."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 184.94748299319727,
+  "dauer": 15.718503401360545,
+  "saetze": [
+   [
+    0.5,
+    6.595238095238096,
+    "17 hotels are taking part in the demand response programme and thereby strengthen the reserve."
+   ],
+   [
+    7.395238095238096,
+    14.918503401360544,
+    "Two units under maintenance, 15 megawatts at Saint-Louis and 20 at Fort George, are due back by 10 December."
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 200.66598639455782,
+  "dauer": 19.125895691609976,
+  "saetze": [
+   [
+    0.5,
+    2.6478458049886617,
+    "How serious is the situation?"
+   ],
+   [
+    3.447845804988662,
+    7.1978684807256235,
+    "The CEB's director general sees sufficient capacity."
+   ],
+   [
+    7.997868480725623,
+    10.865532879818593,
+    "It would only become difficult with a major outage."
+   ],
+   [
+    11.665532879818594,
+    17.7259410430839,
+    "Experts and the press point out that the full capacity may not be in operation during demand peaks."
+   ]
+  ]
+ },
+ {
+  "nr": 16,
+  "start": 219.7918820861678,
+  "dauer": 15.589705215419501,
+  "saetze": [
+   [
+    0.5,
+    1.9048072562358278,
+    "What happens next?"
+   ],
+   [
+    2.704807256235828,
+    9.914603174603174,
+    "For summer 2027, the CEB is aiming for a total capacity of 675 megawatts."
+   ],
+   [
+    10.714603174603175,
+    14.7897052154195,
+    "According to experts, the schedule for new capacity is tight."
+   ]
+  ]
+ },
+ {
+  "nr": 17,
+  "start": 235.3815873015873,
+  "dauer": 15.428253968253967,
+  "saetze": [
+   [
+    0.5,
+    4.261632653061224,
+    "In the long term, electricity is meant to become greener."
+   ],
+   [
+    5.061632653061224,
+    14.628253968253967,
+    "In 2021 to 2022, Mauritius raised its renewable energy target from 35 to 60 per cent by 2030 and plans to phase out coal."
+   ]
+  ]
+ },
+ {
+  "nr": 18,
+  "start": 250.80984126984126,
+  "dauer": 14.70843537414966,
+  "saetze": [
+   [
+    0.5,
+    9.102993197278911,
+    "For this, according to the Economic Development Board, the EDB, solar plants with battery storage of more than 300 megawatts are planned."
+   ],
+   [
+    9.902993197278912,
+    13.90843537414966,
+    "They are meant to lift the share of renewable energy above 40 per cent."
+   ]
+  ]
+ },
+ {
+  "nr": 19,
+  "start": 265.51827664399093,
+  "dauer": 15.364761904761904,
+  "saetze": [
+   [
+    0.5,
+    8.029433106575963,
+    "There are also smaller projects: 20 megawatts of battery storage and 150,000 smart meters."
+   ],
+   [
+    8.829433106575964,
+    14.564761904761903,
+    "Feasibility studies are under way for offshore wind, floating solar plants and pumped storage."
+   ]
+  ]
+ },
+ {
+  "nr": 20,
+  "start": 280.88303854875284,
+  "dauer": 16.15047619047619,
+  "saetze": [
+   [
+    0.5,
+    7.855283446712018,
+    "On coal, a two-year trial is under way: biomass is meant to replace 15 per cent of the coal."
+   ],
+   [
+    8.655283446712017,
+    14.750521541950112,
+    "The L'Express report gives no fixed date for the coal phase-out, the EDB names the year 2030."
+   ]
+  ]
+ },
+ {
+  "nr": 21,
+  "start": 297.033514739229,
+  "dauer": 20.23501133786848,
+  "saetze": [
+   [
+    0.5,
+    5.452018140589569,
+    "What remains open: Will the units return from maintenance by 10 December?"
+   ],
+   [
+    6.252018140589569,
+    9.235782312925169,
+    "Will the reserve suffice if another large unit fails?"
+   ],
+   [
+    10.03578231292517,
+    13.263356009070295,
+    "Will the capacity for 2027 be reached on time?"
+   ],
+   [
+    14.063356009070295,
+    18.8350566893424,
+    "And how far will batteries, solar plants and saving electricity help?"
+   ]
+  ]
+ },
+ {
+  "nr": 22,
+  "start": 317.26852607709753,
+  "dauer": 21.068526077097506,
+  "saetze": [
+   [
+    0.5,
+    7.953605442176872,
+    "So the question is not only where the electricity comes from, but whether supply and demand match when all the air conditioners run in the evening."
+   ],
+   [
+    8.753605442176871,
+    14.268344671201813,
+    "More background, all sources and the latest news are at gazet.morisyen.de."
+   ],
+   [
+    15.068344671201814,
+    18.435238095238095,
+    "And our daily news from Mauritius is right here on our channel."
+   ],
+   [
+    19.235238095238095,
+    20.268526077097505,
+    "See you soon!"
+   ]
+  ]
+ }
+]
