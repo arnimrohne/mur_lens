@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-03T06:10:00+04:00",
- "laeufe": 36,
+ "stand": "2026-12-03T09:40:00+04:00",
+ "laeufe": 37,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -3055,12 +3055,59 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Gewerkschaft MLC warnt vor Gefahr für erworbene Rechte",
+   "titel": "Bericht: Rentensystem finanziell nicht tragfähig",
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-12-02T16:30:00+04:00",
+   "aktualisiert": "2026-12-03T09:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-03T09:00:00+04:00",
+     "titel": "Bericht: Rentensystem finanziell nicht tragfähig",
+     "text": "Eine Expertenkommission hält das nationale Rentensystem laut Bericht finanziell nicht für tragfähig. Nach öffentlichem Druck hat die Regierung das geplante Einkommenskriterium gestrichen, was die Experten als ungelöste fiskalische Krise bewerten. Im 135 Seiten starken Abschlussbericht ist von einer Finanzierungslücke bei den staatlichen Renten von rund 178 Milliarden Rupien die Rede.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/shock-report-exposes-rs-178-billion-unfunded-black-hole-in-state-pensions/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rapport : le système de retraite financièrement insoutenable",
+       "text": "Selon le rapport, la commission d'experts juge le système national de retraite financièrement insoutenable. Après la pression publique, le gouvernement a abandonné le critère de revenus, ce qui laisse une crise budgétaire sans solution. Le document évoque un déficit de financement des pensions d'État d'environ 178 milliards de roupies."
+      },
+      "en": {
+       "titel": "Report: pension system financially unsustainable",
+       "text": "According to the report, the expert commission considers the national retirement system financially unsustainable. After public pressure, the government dropped the means test, which the experts say leaves a critical fiscal crisis unresolved. The 135-page report points to an unfunded gap in state pensions of around 178 billion rupees."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Eine Expertenkommission nennt das Rentensystem finanziell nicht tragfähig. Die Regierung hat das Einkommenskriterium nach öffentlichem Druck gestrichen, doch die Experten sehen darin eine ungelöste Finanzkrise. Nach dem Bericht fehlen bei den staatlichen Renten rund 178 Milliarden Rupien. Zuvor hatte die Kommission eine grundlegende Neuordnung gefordert.",
+       "stichpunkte": [
+        "Rentensystem laut Kommission nicht tragfähig",
+        "Einkommenskriterium gestrichen, Krise ungelöst",
+        "Finanzierungslücke rund 178 Milliarden Rupien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une commission d'experts juge le système national de retraite financièrement insoutenable. Après la pression publique, le gouvernement a abandonné le critère de revenus, ce qui laisse une crise budgétaire sans solution, selon les experts. D'après le rapport, il manque environ 178 milliards de roupies pour les pensions d'État. Auparavant, la commission avait réclamé une refonte globale.",
+       "stichpunkte": [
+        "Système de retraite jugé insoutenable",
+        "Critère de revenus abandonné, crise non résolue",
+        "Manque d'environ 178 milliards de roupies"
+       ]
+      },
+      "en": {
+       "sprechtext": "An expert commission says the national pension system is financially unsustainable. After public pressure, the government dropped the means test, which the experts say leaves a serious fiscal crisis unresolved. According to the report, state pensions are short by around 178 billion rupees. Earlier, the commission had called for a complete overhaul.",
+       "stichpunkte": [
+        "Pension system judged unsustainable",
+        "Means test dropped, crisis unresolved",
+        "Gap of around 178 billion rupees"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-02T16:30:00+04:00",
      "titel": "Gewerkschaft MLC warnt vor Gefahr für erworbene Rechte",
@@ -4928,10 +4975,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-03T06:10:00+04:00",
-  "de": "Ein Abkommen soll die Ansiedlung amerikanischer Universitäten auf Mauritius erleichtern. Die Wasserlage bleibt angespannt, fünf Reservoirs könnten bis 20. Januar womöglich nicht nutzbar sein. Die Gewerkschaft MLC lehnt den Rentenbericht ab.",
-  "fr": "Un accord doit faciliter l'implantation d'universités américaines à Maurice. La situation de l'eau reste tendue, cinq réservoirs pouvant être inutilisables jusqu'au 20 janvier. Le syndicat MLC rejette le rapport sur les pensions.",
-  "en": "An agreement is set to ease the set-up of American universities in Mauritius. The water situation remains tense, with five reservoirs possibly unusable until 20 January. The MLC union rejects the pension report."
+  "zeit": "2026-12-03T09:40:00+04:00",
+  "de": "Eine Expertenkommission hält das Rentensystem laut Bericht finanziell nicht für tragfähig, die Gewerkschaft MLC lehnt den Bericht ab. Die Wasserlage bleibt angespannt. Ein Abkommen soll die Ansiedlung amerikanischer Universitäten erleichtern.",
+  "fr": "Selon un rapport d'experts, le système de retraite n'est pas financièrement viable ; le syndicat MLC rejette ce rapport. La situation de l'eau reste tendue. Un accord doit faciliter l'implantation d'universités américaines.",
+  "en": "According to an expert report, the pension system is not financially sustainable, and the MLC union rejects the report. The water situation remains tense. An agreement is set to ease the set-up of American universities."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-02T21:40:00+04:00",
