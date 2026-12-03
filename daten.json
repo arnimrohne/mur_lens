@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-03T11:40:00+04:00",
- "laeufe": 38,
+ "stand": "2026-12-03T15:55:00+04:00",
+ "laeufe": 39,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -3055,12 +3055,59 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Bericht: Rentensystem finanziell nicht tragfähig",
+   "titel": "Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission",
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-12-03T09:00:00+04:00",
+   "aktualisiert": "2026-12-03T12:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-03T12:00:00+04:00",
+     "titel": "Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission",
+     "text": "Gewerkschaften stellen sich gegen die Vorschläge der Expertenkommission. Begrüßt wird die Empfehlung, Schwerarbeitern einen Ruhestand mit 60 Jahren zu ermöglichen. Bedenken bleiben jedoch wegen der geplanten Ablösung der Basisrente durch eine Staatsrente.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/government-business-reforme-des-pensions-levee-de-boucliers-des-syndicats-contre-les-propositions-du-rapport-prayag/724744/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les syndicats se mobilisent contre les propositions de la commission",
+       "text": "Les syndicats s'opposent aux propositions de la commission d'experts. La recommandation d'une retraite à 60 ans pour les métiers pénibles est saluée. Les inquiétudes persistent face au remplacement de la Basic Retirement Pension par une State Age Pension."
+      },
+      "en": {
+       "titel": "Unions push back on pension commission proposals",
+       "text": "Unions are opposing the expert commission’s proposals. The recommendation to allow retirement at 60 for hard jobs is welcomed. Concerns remain over replacing the Basic Retirement Pension with a State Age Pension."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Gewerkschaften wehren sich gegen Vorschläge der Expertenkommission zur Rentenreform. Die Empfehlung, Schwerarbeitern einen Ruhestand mit 60 zu ermöglichen, findet Zustimmung. Bedenken gibt es aber bei der geplanten Ablösung der Basisrente durch eine Staatsrente. Zuvor hatte der Bericht das Rentensystem als finanziell nicht tragfähig beschrieben.",
+       "stichpunkte": [
+        "Gewerkschaften wehren sich gegen Vorschläge",
+        "Ruhestand mit 60 für Schwerarbeiter begrüßt",
+        "Bedenken bei Ablösung der Basisrente"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les syndicats se mobilisent contre les propositions de la commission d'experts sur les pensions. La recommandation d'une retraite à 60 ans pour les métiers pénibles est saluée. Les inquiétudes persistent face au remplacement de la Basic Retirement Pension. Auparavant, le rapport avait qualifié le système de retraite d'insoutenable.",
+       "stichpunkte": [
+        "Syndicats contre les propositions",
+        "Retraite à 60 ans pour métiers pénibles saluée",
+        "Inquiétudes sur la Basic Retirement Pension"
+       ]
+      },
+      "en": {
+       "sprechtext": "Unions are pushing back against the expert commission's pension proposals. The recommendation to allow retirement at 60 for hard jobs is welcomed. Concerns remain over the planned replacement of the Basic Retirement Pension. Earlier, the report had described the retirement system as unsustainable.",
+       "stichpunkte": [
+        "Unions push back on proposals",
+        "Retirement at 60 for hard jobs welcomed",
+        "Concern over replacing the Basic Retirement Pension"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-03T09:00:00+04:00",
      "titel": "Bericht: Rentensystem finanziell nicht tragfähig",
@@ -3980,11 +4027,58 @@
    "id": "stromreserve-ceb",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Gelbe Alarmstufe bleibt: CEB setzt auf Reserve und Hotels",
+   "titel": "Gelbe Alarmstufe bis Donnerstagabend verlängert",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-02T16:35:00+04:00",
+   "aktualisiert": "2026-12-03T14:50:00+04:00",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-03T14:50:00+04:00",
+     "titel": "Gelbe Alarmstufe bis Donnerstagabend verlängert",
+     "text": "Die CEB hält die gelbe Alarmstufe bis Donnerstagabend aufrecht. Hitze treibt den Strombedarf auf rund 520 Megawatt, während die Kraftwerkskapazität laut CEB 556 Megawatt erreichen soll.\n\nMotoren von Kraftwerken in Wartung sollen ab dem Wochenende wieder zur Verfügung stehen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/ceb-lalerte-jaune-maintenue-jusqua-ce-jeudi-soir"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Alerte jaune prolongée jusqu'à jeudi soir",
+       "text": "Le CEB maintient l'alerte jaune jusqu'à jeudi soir. La chaleur fait grimper la demande à environ 520 mégawatts, tandis que la capacité de production devrait atteindre 556 mégawatts.\n\nLes moteurs des centrales actuellement en révision seront de nouveau disponibles à partir du week-end."
+      },
+      "en": {
+       "titel": "Yellow alert extended to Thursday evening",
+       "text": "The CEB keeps the yellow alert until Thursday evening. Heat is pushing demand to around 520 megawatts, while production capacity is expected to reach 556 megawatts.\n\nEngines at power stations under maintenance will be available again from the weekend."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Stromnetz bleibt bis Donnerstagabend auf gelber Alarmstufe. Wegen der Hitze steigt der Strombedarf auf rund 520 Megawatt. Die CEB rechnet mit einer Kraftwerkskapazität von 556 Megawatt. Ab dem Wochenende sollen die Motoren aus der Wartung wieder laufen. Zuvor hatte die CEB die Reserve auf 10 Megawatt beziffert.",
+       "stichpunkte": [
+        "Gelbe Alarmstufe bis Donnerstagabend",
+        "Bedarf 520 MW, Kapazität 556 MW",
+        "Kraftwerksmotoren ab Wochenende wieder da"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L'alerte jaune reste en vigueur jusqu'à jeudi soir sur le réseau électrique. La chaleur fait grimper la demande à environ 520 mégawatts. Le CEB prévoit une capacité de production de 556 mégawatts. Les moteurs des centrales en révision seront de nouveau disponibles à partir du week-end. Auparavant, la réserve avait été chiffrée à seulement 10 mégawatts.",
+       "stichpunkte": [
+        "Alerte jaune jusqu'à jeudi soir",
+        "Demande 520 MW, capacité 556 MW",
+        "Moteurs de centrales disponibles dès le week-end"
+       ]
+      },
+      "en": {
+       "sprechtext": "The yellow grid alert stays in place until Thursday evening. Heat is pushing demand to around 520 megawatts. The CEB expects production capacity of 556 megawatts. Engines at power stations under maintenance will be available again from the weekend. Earlier, the reserve had been put at only 10 megawatts.",
+       "stichpunkte": [
+        "Yellow alert until Thursday evening",
+        "Demand 520 MW, capacity 556 MW",
+        "Power station engines back from weekend"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-02T16:35:00+04:00",
      "titel": "Gelbe Alarmstufe bleibt: CEB setzt auf Reserve und Hotels",
@@ -4790,6 +4884,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "hinweisgeber-gesetz",
+   "rubrik": "politik",
+   "status": "aktiv",
+   "gewicht": 4,
+   "titel": "Gesetz zum Schutz von Hinweisgebern in Vorbereitung",
+   "erstellt": "2026-12-02T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-02T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Gesetz zum Schutz von Hinweisgebern in Vorbereitung",
+     "text": "Die Regierung arbeitet an einem eigenen Gesetz zum Schutz von Personen, die Korruption oder Fehlverhalten am Arbeitsplatz melden. Das Kabinett hat die Arbeiten laut Bericht am 27. November geprüft; beteiligt sind das Büro des Premierministers und die Generalstaatsanwaltschaft.\n\nGeneralstaatsanwalt Gavin Glover nennt den bisherigen Schutz zersplittert, da er nach Sektoren geregelt ist und vor allem Informanten in Ermittlungen erfasst.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/mauritius-drafts-dedicated-law-to-shield-whistleblowers-from-workplace-reprisals/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Projet de loi sur la protection des lanceurs d’alerte",
+       "text": "Le gouvernement prépare une loi dédiée à la protection des personnes qui signalent la corruption ou des irrégularités au travail. Selon le rapport, le Conseil des ministres a examiné les travaux le 27 novembre, menés par le Bureau du Premier ministre et le Bureau du procureur général.\n\nLe procureur général Gavin Glover juge la protection actuelle morcelée, car elle est organisée par secteur et vise surtout les informateurs d'enquêtes."
+      },
+      "en": {
+       "titel": "Bill to protect whistleblowers in preparation",
+       "text": "The government is drafting a dedicated law to protect people who report corruption or workplace wrongdoing. According to the report, Cabinet reviewed the work on 27 November, led by the Prime Minister’s Office and the Attorney General’s Office.\n\nAttorney General Gavin Glover calls current protection fragmented, as it is organised by sector and mainly targets informants in investigations."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung arbeitet an einem Gesetz zum Schutz von Hinweisgebern. Wer Korruption oder Fehlverhalten am Arbeitsplatz meldet, soll künftig besser geschützt werden. Bisher ist der Schutz nach Generalstaatsanwalt Gavin Glover zersplittert und gilt nach Branchen. Das Kabinett hat die Vorbereitungen am 27. November geprüft.",
+       "stichpunkte": [
+        "Neues Gesetz für Hinweisgeber in Vorbereitung",
+        "Bisher Schutz nach Branchen zersplittert",
+        "Kabinett prüfte Vorarbeiten am 27. November"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement prépare une loi pour mieux protéger les personnes qui signalent la corruption. Selon le procureur général Gavin Glover, la protection actuelle est morcelée, par secteur. Le Conseil des ministres a examiné les travaux le 27 novembre. Les employés ordinaires restent particulièrement vulnérables.",
+       "stichpunkte": [
+        "Loi sur les lanceurs d'alerte en préparation",
+        "Protection actuelle morcelée par secteur",
+        "Conseil des ministres : travaux examinés le 27 novembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government is preparing a law to better protect people who report corruption. According to Attorney General Gavin Glover, current protection is fragmented by sector. Cabinet reviewed the work on 27 November. Ordinary employees remain particularly vulnerable.",
+       "stichpunkte": [
+        "Whistleblower law in preparation",
+        "Current protection fragmented by sector",
+        "Cabinet reviewed the work on 27 November"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -4975,10 +5128,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-03T11:40:00+04:00",
-  "de": "Eine Expertenkommission hält das Rentensystem laut Bericht finanziell nicht für tragfähig, die Gewerkschaft MLC lehnt den Bericht ab. Die Wasserlage bleibt angespannt, fünf Reservoirs könnten bis 20. Januar womöglich nicht nutzbar sein. Die Behörden erinnern an Vorsicht auf See während der Festtage.",
-  "fr": "Selon un rapport d'experts, le système de retraite n'est pas financièrement viable ; le syndicat MLC rejette ce rapport. La situation de l'eau reste tendue, avec cinq réservoirs possiblement inutilisables jusqu'au 20 janvier. Les autorités appellent à la prudence en mer pendant les fêtes.",
-  "en": "According to an expert report, the pension system is not financially sustainable, and the MLC union rejects the report. The water situation remains tense, with five reservoirs possibly unusable until 20 January. Authorities urge caution at sea over the festive period."
+  "zeit": "2026-12-03T15:55:00+04:00",
+  "de": "Die gelbe Alarmstufe im Stromnetz gilt bis Donnerstagabend. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission. Die Regierung arbeitet an einem Gesetz zum Schutz von Hinweisgebern.",
+  "fr": "L'alerte jaune sur le réseau électrique est maintenue jusqu'à jeudi soir. Les syndicats s'opposent aux propositions de la commission sur les retraites. Le gouvernement prépare une loi de protection des lanceurs d'alerte.",
+  "en": "The yellow grid alert stays in place until Thursday evening. Unions oppose the pension commission’s proposals. The government is preparing a law to protect whistleblowers."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-02T21:40:00+04:00",
