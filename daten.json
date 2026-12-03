@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-03T15:55:00+04:00",
- "laeufe": 39,
+ "stand": "2026-12-03T17:25:00+04:00",
+ "laeufe": 40,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -5128,10 +5128,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-03T15:55:00+04:00",
-  "de": "Die gelbe Alarmstufe im Stromnetz gilt bis Donnerstagabend. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission. Die Regierung arbeitet an einem Gesetz zum Schutz von Hinweisgebern.",
-  "fr": "L'alerte jaune sur le réseau électrique est maintenue jusqu'à jeudi soir. Les syndicats s'opposent aux propositions de la commission sur les retraites. Le gouvernement prépare une loi de protection des lanceurs d'alerte.",
-  "en": "The yellow grid alert stays in place until Thursday evening. Unions oppose the pension commission’s proposals. The government is preparing a law to protect whistleblowers."
+  "zeit": "2026-12-03T17:25:00+04:00",
+  "de": "Die gelbe Alarmstufe im Stromnetz gilt laut CEB bis Donnerstagabend, bei Hitze und einem Bedarf von rund 520 Megawatt. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission. Die Regierung arbeitet an einem Gesetz zum Schutz von Hinweisgebern.",
+  "fr": "L'alerte jaune sur le réseau électrique reste en vigueur jusqu'à jeudi soir, avec une demande d'environ 520 mégawatts. Les syndicats s'opposent aux propositions de la commission sur les retraites. Le gouvernement prépare une loi de protection des lanceurs d'alerte.",
+  "en": "The yellow grid alert stays in place until Thursday evening, with demand around 520 megawatts. Unions oppose the pension commission’s proposals. The government is preparing a law to protect whistleblowers."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-02T21:40:00+04:00",
