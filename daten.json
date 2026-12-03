@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-02T21:40:00+04:00",
- "laeufe": 35,
+ "stand": "2026-12-03T06:10:00+04:00",
+ "laeufe": 36,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -4684,6 +4684,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "us-universitaeten",
+   "rubrik": "wirtschaft",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Abkommen soll Ansiedlung amerikanischer Universitäten erleichtern",
+   "erstellt": "2026-12-02T12:00:00+04:00",
+   "aktualisiert": "2026-12-02T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-02T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Abkommen soll Ansiedlung amerikanischer Universitäten erleichtern",
+     "text": "Die Hochschulkommission HEC hat in Port-Louis ein Abkommen mit der US-Akkreditierungsstelle WSCUC unterzeichnet. Die HEC erkennt deren Standards an und will Genehmigungsverfahren verkürzen. So sollen US-Universitäten leichter Campus eröffnen, Programme starten und Partnerschaften eingehen können. Die US-Botschaft begrüßt den Schritt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/enseignement-superieur-un-accord-signe-pour-faciliter-limplantation-duniversites-americaines-maurice"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Un accord facilite l'implantation d'universités américaines",
+       "text": "La Higher Education Commission (HEC) a signé à Port-Louis un accord avec l'accréditeur américain WSCUC. La HEC reconnaît ses normes et veut raccourcir les procédures d'approbation. Les universités américaines accréditées pourront ainsi plus facilement ouvrir des campus, lancer des programmes et nouer des partenariats. L'ambassade des États-Unis salue cette étape."
+      },
+      "en": {
+       "titel": "Agreement to ease US university set-up",
+       "text": "The Higher Education Commission (HEC) signed an agreement in Port Louis with the US accreditor WSCUC. The HEC recognises its standards and wants to shorten approval procedures. US universities accredited by WSCUC will find it easier to open campuses, launch programmes and form partnerships. The US embassy welcomed the step."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius erleichtert amerikanischen Universitäten den Weg ins Land. Die Hochschulkommission HEC hat dazu ein Abkommen mit der US-Akkreditierungsstelle WSCUC unterzeichnet. Genehmigungen für Campus, Studiengänge und Partnerschaften sollen dadurch schneller gehen. Die US-Botschaft spricht von einem verlässlichen Zugang zu einer Region zwischen Afrika und Asien.",
+       "stichpunkte": [
+        "Abkommen mit US-Akkreditierungsstelle WSCUC",
+        "Schnellere Genehmigung für US-Campus",
+        "Unterzeichnet von der Hochschulkommission HEC"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice facilite l'implantation d'universités américaines. La Higher Education Commission a signé un accord avec l'organisme d'accréditation américain WSCUC. Les procédures d'approbation pour les campus, programmes et partenariats doivent être accélérées. L'ambassade américaine parle d'une porte d'entrée fiable vers la région entre l'Afrique et l'Asie.",
+       "stichpunkte": [
+        "Accord avec l'accréditeur américain WSCUC",
+        "Approbations de campus accélérées",
+        "Signé par la Higher Education Commission"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is making it easier for American universities to set up here. The Higher Education Commission has signed an agreement with the US accreditor WSCUC. Approval procedures for campuses, programmes and partnerships are set to become faster. The US embassy calls it a reliable gateway to a region between Africa and Asia.",
+       "stichpunkte": [
+        "Agreement with US accreditor WSCUC",
+        "Faster approvals for US campuses",
+        "Signed by Higher Education Commission"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -4869,10 +4928,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-02T21:40:00+04:00",
-  "de": "Die gelbe Alarmstufe im Stromnetz bleibt am Abend bestehen, die CEB bittet weiter um Stromsparen. Die Gewerkschaft MLC lehnt den Rentenbericht ab. Die Deponie Mare-Chicose ist nach einem Lohnstreik erneut gestört.",
-  "fr": "L'alerte jaune sur le réseau électrique reste en vigueur pour la soirée, et le CEB demande toujours d'économiser l'électricité. Le syndicat MLC rejette le rapport sur les pensions. La décharge de Mare-Chicose est de nouveau perturbée.",
-  "en": "The yellow grid alert stays in place for the evening, and the CEB still asks the public to save electricity. The MLC union rejects the pension report. Operations at Mare-Chicose are disrupted again."
+  "zeit": "2026-12-03T06:10:00+04:00",
+  "de": "Ein Abkommen soll die Ansiedlung amerikanischer Universitäten auf Mauritius erleichtern. Die Wasserlage bleibt angespannt, fünf Reservoirs könnten bis 20. Januar womöglich nicht nutzbar sein. Die Gewerkschaft MLC lehnt den Rentenbericht ab.",
+  "fr": "Un accord doit faciliter l'implantation d'universités américaines à Maurice. La situation de l'eau reste tendue, cinq réservoirs pouvant être inutilisables jusqu'au 20 janvier. Le syndicat MLC rejette le rapport sur les pensions.",
+  "en": "An agreement is set to ease the set-up of American universities in Mauritius. The water situation remains tense, with five reservoirs possibly unusable until 20 January. The MLC union rejects the pension report."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-02T21:40:00+04:00",
