@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-02T18:07:45+04:00",
+ "stand": "2026-12-03T16:22:26+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3067,7 +3067,7 @@
   {
    "id": "energie-ceb",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-02T20:15:00+04:00",
+   "stand": "2026-12-03T16:22:26+04:00",
    "titel": {
     "de": "Strom und CEB",
     "fr": "Électricité et CEB",
@@ -3192,6 +3192,19 @@
       "en": "The CEB keeps the yellow alert for the evening, when the peak is expected between 6 pm and 9 pm. If needed, an additional 16-megawatt engine at the Saint-Louis power station can be brought in. 17 hotels are taking part in the demand response programme and thereby strengthen the reserve."
      },
      "quelle": "https://defimedia.info/reseau-electrique-le-ceb-maintient-lalerte-jaune-pour-ce-soir"
+    },
+    {
+     "datum": "3. Dez. 2026",
+     "datumI18n": {
+      "fr": "3 déc. 2026",
+      "en": "3 Dec 2026"
+     },
+     "text": {
+      "de": "Nach einer Sitzung im Energieministerium bleibt die gelbe Alarmstufe bis Donnerstagabend bestehen. Der CEB rechnet mit etwa 520 Megawatt Bedarf bei einer erwarteten Erzeugungskapazität von 556 Megawatt. Die Motoren der Kraftwerke in Wartung sollen ab dem Wochenende wieder zur Verfügung stehen.",
+      "fr": "Après une réunion au ministère de l'Énergie, l'alerte jaune est maintenue jusqu'à jeudi soir. Le CEB prévoit une demande d'environ 520 mégawatts pour une capacité de production attendue de 556 mégawatts. Les moteurs des centrales en révision seront de nouveau disponibles à partir de ce week-end.",
+      "en": "After a meeting at the Ministry of Energy, the yellow alert remains in place until Thursday evening. The CEB expects demand of about 520 megawatts against expected generation capacity of 556 megawatts. The engines of power stations under maintenance are due to be available again from the weekend."
+     },
+     "quelle": "https://defimedia.info/ceb-lalerte-jaune-maintenue-jusqua-ce-jeudi-soir"
     }
    ],
    "akteure": [
@@ -3521,6 +3534,10 @@
     {
      "name": "allAfrica / L'Express – Biomasse und Kohleausstieg",
      "url": "https://fr.allafrica.com/stories/202605210669.html"
+    },
+    {
+     "name": "Défi Media – gelbe Alarmstufe bis Donnerstagabend",
+     "url": "https://defimedia.info/ceb-lalerte-jaune-maintenue-jusqua-ce-jeudi-soir"
     }
    ],
    "video": {
