@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-04T05:40:00+04:00",
+ "stand": "2026-12-03T21:40:00+04:00",
  "laeufe": 41,
  "topics": [
   {
@@ -5128,7 +5128,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-04T05:40:00+04:00",
+  "zeit": "2026-12-03T21:40:00+04:00",
   "de": "Die gelbe Alarmstufe im Stromnetz gilt laut CEB bis Donnerstagabend. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission. Die Regierung arbeitet an einem Gesetz zum Schutz von Hinweisgebern.",
   "fr": "L'alerte jaune sur le réseau électrique reste en vigueur jusqu'à jeudi soir. Les syndicats s'opposent aux propositions de la commission sur les retraites. Le gouvernement prépare une loi de protection des lanceurs d'alerte.",
   "en": "The yellow grid alert stays in place until Thursday evening. Unions oppose the pension commission’s proposals. The government is preparing a law to protect whistleblowers."
