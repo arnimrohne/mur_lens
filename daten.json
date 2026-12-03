@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-03T09:40:00+04:00",
- "laeufe": 37,
+ "stand": "2026-12-03T11:40:00+04:00",
+ "laeufe": 38,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -4975,10 +4975,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-03T09:40:00+04:00",
-  "de": "Eine Expertenkommission hält das Rentensystem laut Bericht finanziell nicht für tragfähig, die Gewerkschaft MLC lehnt den Bericht ab. Die Wasserlage bleibt angespannt. Ein Abkommen soll die Ansiedlung amerikanischer Universitäten erleichtern.",
-  "fr": "Selon un rapport d'experts, le système de retraite n'est pas financièrement viable ; le syndicat MLC rejette ce rapport. La situation de l'eau reste tendue. Un accord doit faciliter l'implantation d'universités américaines.",
-  "en": "According to an expert report, the pension system is not financially sustainable, and the MLC union rejects the report. The water situation remains tense. An agreement is set to ease the set-up of American universities."
+  "zeit": "2026-12-03T11:40:00+04:00",
+  "de": "Eine Expertenkommission hält das Rentensystem laut Bericht finanziell nicht für tragfähig, die Gewerkschaft MLC lehnt den Bericht ab. Die Wasserlage bleibt angespannt, fünf Reservoirs könnten bis 20. Januar womöglich nicht nutzbar sein. Die Behörden erinnern an Vorsicht auf See während der Festtage.",
+  "fr": "Selon un rapport d'experts, le système de retraite n'est pas financièrement viable ; le syndicat MLC rejette ce rapport. La situation de l'eau reste tendue, avec cinq réservoirs possiblement inutilisables jusqu'au 20 janvier. Les autorités appellent à la prudence en mer pendant les fêtes.",
+  "en": "According to an expert report, the pension system is not financially sustainable, and the MLC union rejects the report. The water situation remains tense, with five reservoirs possibly unusable until 20 January. Authorities urge caution at sea over the festive period."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-02T21:40:00+04:00",
