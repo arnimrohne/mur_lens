@@ -296,7 +296,8 @@ python3 lernvideo_pruefen.py wortsync --video <name> --sprache <de|en|fr> [--zei
 - Sichtbarkeit nachträglich ändern: `nur_sichtbarkeit=true` mit `sichtbarkeit=…` (rendert nicht, lädt nichts neu, setzt
   Sichtbarkeit und Vorschaubild).
 - **YouTube-Upload-Limit** (HTTP 400 `uploadLimitExceeded`): Der Kanal darf nur etwa 10 Videos in 24 Stunden
-  hochladen (fortlaufend gerechnet; die Nachrichtensendung braucht mittwochs und freitags je 3). Deshalb **jede
+  hochladen, gezählt pro Kalendertag (Neustart um Mitternacht US-Westküste = 12:00 Uhr Mauritius); die
+  Nachrichtensendung braucht mittwochs und freitags je 3 (Upload gegen 22:30 Uhr Mauritius). Deshalb **jede
   Fassung nur einmal hochladen** – Probeläufe ohne Upload (`hochladen=false`). Bei diesem Fehler nicht wiederholen,
   sondern im Bericht melden; der nächste Lauf startet den Workflow erneut (schon hochgeladene Titel werden
   übersprungen) und bindet das Video danach ins Dossier ein.
