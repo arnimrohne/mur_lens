@@ -3522,7 +3522,19 @@
      "name": "allAfrica / L'Express – Biomasse und Kohleausstieg",
      "url": "https://fr.allafrica.com/stories/202605210669.html"
     }
-   ]
+   ],
+   "video": {
+    "youtube": {
+     "de": "qnI_K1ayFt0",
+     "en": "GiF-koVIC1w",
+     "fr": "4vj7XKPteNI"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-strom-de.jpg",
+     "en": "/bilder/lernvideo-strom-en.jpg",
+     "fr": "/bilder/lernvideo-strom-fr.jpg"
+    }
+   }
   }
  ],
  "vorschlaege": []
