@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-04T15:55:00+04:00",
- "laeufe": 45,
+ "stand": "2026-12-04T17:25:00+04:00",
+ "laeufe": 46,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -4821,7 +4821,7 @@
   {
    "id": "national-crime-agency",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 4,
    "titel": "Premier verteidigt NCA: unabhängig, aber vor Gerichten und DPP kontrolliert",
    "erstellt": "2026-12-02T12:00:00+04:00",
@@ -5285,7 +5285,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-04T15:55:00+04:00",
+  "zeit": "2026-12-04T17:25:00+04:00",
   "de": "Für E-Scooter und E-Bikes wird ein eigenes Regelwerk vorbereitet. Die Wasserreserven sind weiter gesunken: Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission.",
   "fr": "Un cadre réglementaire pour les trottinettes et vélos électriques est en préparation. Les réserves d'eau continuent de baisser : au 3 décembre, les sept principaux réservoirs étaient remplis à 42,9 %. Les syndicats s'opposent aux propositions de la commission sur les retraites.",
   "en": "A regulatory framework for e-scooters and e-bikes is in preparation. Water reserves keep falling: on 3 December the seven main reservoirs were 42.9% full. Unions oppose the pension commission’s proposals."
