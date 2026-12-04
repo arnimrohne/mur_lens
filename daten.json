@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-04T11:40:00+04:00",
- "laeufe": 44,
+ "stand": "2026-12-04T15:55:00+04:00",
+ "laeufe": 45,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -3633,7 +3633,7 @@
    "id": "welt-aids-tag",
    "rubrik": "soziales",
    "titel": "Welt-Aids-Tag: Minister kündigt verstärkte Maßnahmen an",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-29T12:00:00+04:00",
    "aktualisiert": "2026-12-01T12:00:00+04:00",
    "warTop": false,
@@ -4065,7 +4065,7 @@
    "id": "flughafen-umstrukturierung",
    "rubrik": "wirtschaft",
    "titel": "Airport Holdings: Umbau in zwei Betriebsgruppen bis März 2027",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
    "aktualisiert": "2026-12-01T12:00:00+04:00",
    "warTop": false,
@@ -4465,7 +4465,7 @@
   {
    "id": "aerzte-unbezahlter-urlaub",
    "rubrik": "soziales",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Über 150 Ärzte im unbezahlten Urlaub für Studium im Ausland",
    "erstellt": "2026-12-01T12:00:00+04:00",
@@ -4524,7 +4524,7 @@
   {
    "id": "drogen-untergeschoben-ipcc",
    "rubrik": "justiz",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "IPCC übernimmt Vorwürfe zu untergeschobenen Drogen und sucht Zeugen",
    "erstellt": "2026-12-01T12:00:00+04:00",
@@ -4583,7 +4583,7 @@
   {
    "id": "rodrigues-budgetregel",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "ort": "Rodrigues",
    "titel": "Eigene Haushaltsregel für Rodrigues soll ins Kabinett",
@@ -5285,7 +5285,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-04T11:40:00+04:00",
+  "zeit": "2026-12-04T15:55:00+04:00",
   "de": "Für E-Scooter und E-Bikes wird ein eigenes Regelwerk vorbereitet. Die Wasserreserven sind weiter gesunken: Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission.",
   "fr": "Un cadre réglementaire pour les trottinettes et vélos électriques est en préparation. Les réserves d'eau continuent de baisser : au 3 décembre, les sept principaux réservoirs étaient remplis à 42,9 %. Les syndicats s'opposent aux propositions de la commission sur les retraites.",
   "en": "A regulatory framework for e-scooters and e-bikes is in preparation. Water reserves keep falling: on 3 December the seven main reservoirs were 42.9% full. Unions oppose the pension commission’s proposals."
