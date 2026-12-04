@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "stand": "2026-12-03T16:22:26+04:00",
+ "stand": "2026-12-04T07:06:33+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
    "rubrik": "umwelt",
-   "stand": "2026-11-28T21:08:50+04:00",
+   "stand": "2026-12-04T07:06:33+04:00",
    "titel": {
     "de": "Wasserversorgung auf Mauritius",
     "fr": "L'approvisionnement en eau à Maurice",
@@ -135,17 +135,17 @@
      "quelle": "https://fr.allafrica.com/stories/202611180579.html"
     },
     {
-     "datum": "26.11.2026",
+     "datum": "3.12.2026",
      "datumI18n": {
-      "fr": "26/11/2026",
-      "en": "26 Nov 2026"
+      "fr": "3 déc. 2026",
+      "en": "3 Dec 2026"
      },
      "text": {
-      "de": "Die sieben wichtigsten Reservoirs sind zu 44 Prozent gefüllt, ein Jahr zuvor waren es 69,7 Prozent.",
-      "fr": "Les sept principaux réservoirs sont remplis à 44 %, contre 69,7 % un an plus tôt.",
-      "en": "The seven main reservoirs are 44 per cent full, compared with 69.7 per cent a year earlier."
+      "de": "Die sieben wichtigsten Reservoirs sind zu 42,9 Prozent gefüllt, rund 39,6 Millionen Kubikmeter. Das sind 10 Prozentpunkte weniger als im Durchschnitt (52,9 Prozent) und deutlich weniger als ein Jahr zuvor (67,2 Prozent). Am 26. November waren es noch 44 Prozent.",
+      "fr": "Les sept principaux réservoirs sont remplis à 42,9 %, soit environ 39,6 millions de mètres cubes. C'est 10 points de moins que la moyenne (52,9 %) et nettement moins qu'un an plus tôt (67,2 %). Le 26 novembre, le taux était encore de 44 %.",
+      "en": "The seven main reservoirs are 42.9% full, about 39.6 million cubic metres. That is 10 percentage points below the average (52.9%) and well below a year earlier (67.2%). On 26 November the level was still 44%."
      },
-     "quelle": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-44-au-26-novembre-2026/"
+     "quelle": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/"
     }
    ],
    "akteure": [
@@ -280,6 +280,19 @@
       "en": "year of the last tariff revision"
      },
      "quelle": "https://cwa.govmu.org/cwa/wp-content/uploads/2026/09/CWA_Annual-Report-2024-2025.pdf"
+    },
+    {
+     "wert": {
+      "de": "42,9 %",
+      "fr": "42,9 %",
+      "en": "42.9%"
+     },
+     "text": {
+      "de": "Füllstand der sieben wichtigsten Reservoirs am 3. Dezember 2026 (rund 39,6 Mio. m³ von 92,2 Mio. m³).",
+      "fr": "Taux de remplissage des sept principaux réservoirs au 3 décembre 2026 (environ 39,6 millions de m³ sur 92,2 millions de m³).",
+      "en": "Fill level of the seven main reservoirs on 3 December 2026 (about 39.6 million m³ of 92.2 million m³)."
+     },
+     "quelle": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/"
     }
    ],
    "grafiken": [
@@ -293,36 +306,36 @@
      },
      "kennzahl": {
       "wert": {
-       "de": "44 %",
-       "fr": "44 %",
-       "en": "44%"
+       "de": "42,9 %",
+       "fr": "42,9 %",
+       "en": "42.9%"
       },
       "text": {
-       "de": "am 26. November 2026",
-       "fr": "au 26 novembre 2026",
-       "en": "on 26 November 2026"
+       "de": "am 3. Dezember 2026",
+       "fr": "au 3 décembre 2026",
+       "en": "on 3 December 2026"
       }
      },
      "werte": [
       {
-       "wert": 44,
+       "wert": 42.9,
        "hervor": true,
        "label": {
-        "de": "26.11.2026",
-        "fr": "26/11/2026",
-        "en": "26 Nov 2026"
+        "de": "3.12.2026",
+        "fr": "03/12/2026",
+        "en": "3 Dec 2026"
        }
       },
       {
-       "wert": 55.2,
+       "wert": 52.9,
        "label": {
-        "de": "Saisonaler Schnitt",
-        "fr": "Moyenne saisonnière",
-        "en": "Seasonal average"
+        "de": "Durchschnitt",
+        "fr": "Moyenne",
+        "en": "Average"
        }
       },
       {
-       "wert": 69.7,
+       "wert": 67.2,
        "label": {
         "de": "Vor einem Jahr",
         "fr": "Il y a un an",
@@ -330,7 +343,7 @@
        }
       }
      ],
-     "quelle": "Water Resources Commission"
+     "quelle": "Water Resources Commission (laut Ionnews)"
     },
     {
      "art": "balken",
@@ -479,6 +492,10 @@
     {
      "name": "Statistics Mauritius über ODE – Water Reservoirs",
      "url": "https://ode.govmu.org/water-reservoirs"
+    },
+    {
+     "name": "Ionnews – Reservoirs 3. Dezember 2026",
+     "url": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/"
     }
    ],
    "video": {
