@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-03T21:40:00+04:00",
- "laeufe": 41,
+ "stand": "2026-12-04T06:10:00+04:00",
+ "laeufe": 42,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -1976,12 +1976,110 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-02T06:06:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Wetterwarnung für starken Regen aufgehoben",
+   "titel": "Reservoirs sinken auf 42,9 Prozent",
    "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Reservoirs sinken auf 42,9 Prozent",
+     "text": "Der Füllstand der sieben wichtigsten Reservoirs lag am 3. Dezember bei 42,9 Prozent, das entspricht rund 39,6 Millionen Kubikmetern. Ein Jahr zuvor waren es 67,2 Prozent, der Durchschnitt liegt bei 52,9 Prozent. Die Angaben stammen aus einem Bericht der Water Resources Commission.",
+     "quellen": [
+      {
+       "name": "Ionnews",
+       "url": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les réservoirs reculent à 42,9 %",
+       "text": "Au 3 décembre, le taux de remplissage des sept principaux réservoirs atteignait 42,9 %, soit environ 39,58 millions de m³. Un an plus tôt, il était de 67,2 %, et la moyenne se situe à 52,9 %. Les données proviennent d'un rapport de la Water Resources Commission."
+      },
+      "en": {
+       "titel": "Reservoirs fall to 42.9%",
+       "text": "On 3 December the seven main reservoirs were 42.9% full, about 39.58 million cubic metres. A year earlier they stood at 67.2%, and the average is 52.9%. The figures come from a Water Resources Commission report."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Wasserreserven der Insel sinken weiter. Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Vor einem Jahr lag der Füllstand bei 67,2 Prozent, der Durchschnitt bei 52,9 Prozent. Zuvor war die Lage schon durch die unerlaubte Wasserentnahme eines Pflanzers im Süden in den Schlagzeilen.",
+       "stichpunkte": [
+        "Reservoirs bei 42,9 % am 3. Dezember",
+        "Vor einem Jahr noch 67,2 %",
+        "Durchschnitt liegt bei 52,9 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les réserves d'eau de l'île continuent de baisser. Au 3 décembre, les sept principaux réservoirs n'étaient remplis qu'à 42,9 pour cent. Un an plus tôt, le taux était de 67,2 pour cent, et la moyenne de 52,9 pour cent. Auparavant, un planteur du Sud avait été surpris à puiser de l'eau potable.",
+       "stichpunkte": [
+        "Réservoirs à 42,9 % le 3 décembre",
+        "67,2 % un an plus tôt",
+        "Moyenne à 52,9 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "The island's water reserves keep falling. On 3 December the seven main reservoirs were only 42.9 per cent full. A year earlier the level was 67.2 per cent, and the average is 52.9 per cent. Earlier, a planter in the south had been caught drawing drinking water.",
+       "stichpunkte": [
+        "Reservoirs at 42.9% on 3 December",
+        "67.2% a year earlier",
+        "Average is 52.9%"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand der sieben Hauptreservoirs",
+       "fr": "Taux de remplissage des sept principaux réservoirs",
+       "en": "Fill level of the seven main reservoirs"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "42,9 %",
+        "fr": "42,9 %",
+        "en": "42.9%"
+       },
+       "text": {
+        "de": "Füllstand am 3. Dezember",
+        "fr": "taux au 3 décembre",
+        "en": "level on 3 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 67.2,
+        "label": {
+         "de": "3.12.2025",
+         "fr": "3 déc. 2025",
+         "en": "3 Dec 2025"
+        }
+       },
+       {
+        "wert": 52.9,
+        "label": {
+         "de": "Mittel",
+         "fr": "moyenne",
+         "en": "average"
+        }
+       },
+       {
+        "wert": 42.9,
+        "hervor": true,
+        "label": {
+         "de": "3.12.2026",
+         "fr": "3 déc. 2026",
+         "en": "3 Dec 2026"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "Water Resources Commission (laut Ionnews)"
+     }
+    },
     {
      "zeit": "2026-12-02T03:00:00+04:00",
      "titel": "Wetterwarnung für starken Regen aufgehoben",
@@ -5128,10 +5226,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-03T21:40:00+04:00",
-  "de": "Die gelbe Alarmstufe im Stromnetz gilt laut CEB bis Donnerstagabend. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission. Die Regierung arbeitet an einem Gesetz zum Schutz von Hinweisgebern.",
-  "fr": "L'alerte jaune sur le réseau électrique reste en vigueur jusqu'à jeudi soir. Les syndicats s'opposent aux propositions de la commission sur les retraites. Le gouvernement prépare une loi de protection des lanceurs d'alerte.",
-  "en": "The yellow grid alert stays in place until Thursday evening. Unions oppose the pension commission’s proposals. The government is preparing a law to protect whistleblowers."
+  "zeit": "2026-12-04T06:10:00+04:00",
+  "de": "Die Wasserreserven sind weiter gesunken: Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Die Regierung arbeitet an einem Gesetz zum Schutz von Hinweisgebern. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission.",
+  "fr": "Les réserves d'eau continuent de baisser : au 3 décembre, les sept principaux réservoirs étaient remplis à 42,9 %. Le gouvernement prépare une loi de protection des lanceurs d'alerte. Les syndicats s'opposent aux propositions de la commission sur les retraites.",
+  "en": "Water reserves keep falling: on 3 December the seven main reservoirs were only 42.9% full. The government is preparing a law to protect whistleblowers. Unions oppose the pension commission’s proposals."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-02T21:40:00+04:00",
