@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-04T06:10:00+04:00",
- "laeufe": 42,
+ "stand": "2026-12-04T09:40:00+04:00",
+ "laeufe": 43,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -5226,10 +5226,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-04T06:10:00+04:00",
-  "de": "Die Wasserreserven sind weiter gesunken: Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Die Regierung arbeitet an einem Gesetz zum Schutz von Hinweisgebern. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission.",
-  "fr": "Les réserves d'eau continuent de baisser : au 3 décembre, les sept principaux réservoirs étaient remplis à 42,9 %. Le gouvernement prépare une loi de protection des lanceurs d'alerte. Les syndicats s'opposent aux propositions de la commission sur les retraites.",
-  "en": "Water reserves keep falling: on 3 December the seven main reservoirs were only 42.9% full. The government is preparing a law to protect whistleblowers. Unions oppose the pension commission’s proposals."
+  "zeit": "2026-12-04T09:40:00+04:00",
+  "de": "Die Wasserreserven sind weiter gesunken: Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Der Premierminister ruft im Devisenmarkt zu Maßnahmen gegen das Zurückhalten von Devisen auf. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission.",
+  "fr": "Les réserves d'eau continuent de baisser : au 3 décembre, les sept principaux réservoirs étaient remplis à 42,9 %. Le Premier ministre cible la rétention de devises sur le marché des changes. Les syndicats s'opposent aux propositions de la commission sur les retraites.",
+  "en": "Water reserves keep falling: on 3 December the seven main reservoirs were only 42.9% full. The Prime Minister is targeting the retention of foreign currency on the forex market. Unions oppose the pension commission’s proposals."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-02T21:40:00+04:00",
