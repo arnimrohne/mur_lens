@@ -1,0 +1,145 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 5.269523809523809,
+  "saetze": [
+   [
+    0.5,
+    2.8336054421768706,
+    "Electricity in Mauritius is running short."
+   ],
+   [
+    3.633605442176871,
+    4.4695238095238095,
+    "Why?"
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 5.269523809523809,
+  "dauer": 5.711791383219954,
+  "saetze": [
+   [
+    0.5,
+    4.9117913832199545,
+    "The island has its own grid, with no connection to neighbouring countries."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 10.981315192743764,
+  "dauer": 7.672789115646259,
+  "saetze": [
+   [
+    0.5,
+    4.064263038548753,
+    "Most of the electricity comes from heavy fuel oil and coal."
+   ],
+   [
+    4.864263038548753,
+    6.872789115646259,
+    "Renewables contribute less."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 18.65410430839002,
+  "dauer": 11.18421768707483,
+  "saetze": [
+   [
+    0.5,
+    6.572018140589569,
+    "In summer, around 610 megawatts are available, and about 600 are needed."
+   ],
+   [
+    7.372018140589569,
+    9.984263038548752,
+    "The reserve is around 10 megawatts."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 29.838321995464852,
+  "dauer": 11.114557823129251,
+  "saetze": [
+   [
+    0.5,
+    4.296462585034014,
+    "The peak comes in the early evening, when air conditioners are running."
+   ],
+   [
+    5.096462585034014,
+    9.914603174603174,
+    "Demand recently rose by 40 to 50 megawatts, while 15 to 20 is usual."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 40.952879818594106,
+  "dauer": 10.459183673469388,
+  "saetze": [
+   [
+    0.5,
+    3.5998639455782317,
+    "If a large unit fails, things get tight."
+   ],
+   [
+    4.399863945578232,
+    9.659183673469387,
+    "So the CEB triggered the yellow alert, most recently until Thursday evening."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 51.412063492063496,
+  "dauer": 6.470566893424036,
+  "saetze": [
+   [
+    0.5,
+    2.740725623582766,
+    "At red, power cuts loom."
+   ],
+   [
+    3.5407256235827664,
+    5.2706122448979595,
+    "So far there have been none."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 57.88263038548753,
+  "dauer": 13.332063492063492,
+  "saetze": [
+   [
+    0.5,
+    6.676507936507937,
+    "For 2027, the CEB is aiming for 675 megawatts."
+   ],
+   [
+    7.476507936507937,
+    12.132108843537415,
+    "By 2030, 60 per cent of the electricity is meant to be renewable."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 71.21469387755101,
+  "dauer": 5.382947845804988,
+  "saetze": [
+   [
+    0.5,
+    3.982993197278912,
+    "More in our explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]
