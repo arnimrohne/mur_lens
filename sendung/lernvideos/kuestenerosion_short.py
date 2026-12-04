@@ -428,9 +428,10 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     verlauf.add_color_stop_rgb(1, *lv.hex_rgb(es.NAVY_TIEF))
     c.set_source(verlauf)
     c.paint()
+    c.translate(0, -230)  # Grafik nach oben, damit sie unter dem Logo beginnt
     wy, xs0, xs1 = 560, 330, 620
     c.set_source_rgba(*WASSER, 0.30)
-    c.rectangle(0, wy, breite, hoehe - wy)
+    c.rectangle(0, wy, breite, hoehe + 230 - wy)
     c.fill()
     c.set_source_rgba(*WASSER, 0.95)
     c.set_line_width(7)
@@ -442,8 +443,8 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     c.move_to(*pts[0])
     for q in pts[1:]:
         c.line_to(*q)
-    c.line_to(breite + 40, hoehe)
-    c.line_to(-20, hoehe)
+    c.line_to(breite + 40, hoehe + 230)
+    c.line_to(-20, hoehe + 230)
     c.close_path()
     c.set_source_rgba(*SAND, 1)
     c.fill()
