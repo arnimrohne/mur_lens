@@ -1727,6 +1727,11 @@ def main() -> int:
     daten = json.loads(a.daten.read_text(encoding='utf-8'))
     jetzt = iso(a.jetzt) if a.jetzt else dt.datetime.now(dt.timezone.utc)
     stand = iso(daten['stand'])
+    if FORMAT == 'woche' and not a.jetzt and jetzt.astimezone(MU).weekday() not in SENDETAGE:
+        # z. B. ein stark verspäteter GitHub-Zeitplan: keine Sendung an einem anderen Tag (wäre eine Doppel-Ausgabe)
+        print(f'Heute ({WOCHENTAGE["de"][jetzt.astimezone(MU).weekday()]}) ist kein Sendetag – keine Sendung.',
+              file=sys.stderr)
+        return 0
     if jetzt - stand > dt.timedelta(hours=36):
         print(f'Daten veraltet (Stand {daten["stand"]}) – keine Sendung.', file=sys.stderr)
         return 2
