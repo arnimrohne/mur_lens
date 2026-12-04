@@ -148,48 +148,63 @@ T = {
     },
 }
 
-# Wochenrückblick: abweichende Texte (überschreiben T); FORMAT wird in main() gesetzt.
+# Sendung zweimal pro Woche (FORMAT 'woche'): Themen seit der letzten Sendung. Abweichende Texte überschreiben T.
 FORMAT = 'tag'
+SENDETAGE = (2, 4)  # Mittwoch und Freitag (Montag = 0), je 22:15 Uhr Mauritius (cron-job.org)
+SENDEBEGINN = dt.time(21, 30)  # was vor dieser Uhrzeit am letzten Sendetag gemeldet wurde, lief schon
 WOCHE = {
     'de': {
-        'sendung': 'Wochenrückblick aus Mauritius',
-        'titel': 'Wochenrückblick Mauritius · KW {kw} · {datum_kurz} | Gazet Morisyen',
-        'heute_themen': 'Die Themen der Woche',
+        'titel': 'Nachrichten aus Mauritius · KW {kw} · {wt}, {datum_kurz} | Gazet Morisyen',
         'kurz': 'Kurz notiert',
         'kurz_einleitung': 'Und kurz notiert:',
         'kw': 'KW {kw}',
     },
     'fr': {
-        'sendung': 'La semaine à Maurice',
-        'titel': 'La semaine à Maurice · S{kw} · {datum_kurz} | Gazet Morisyen',
-        'heute_themen': 'Au sommaire de la semaine',
+        'titel': "L'actualité de Maurice · S{kw} · {wt} {datum_kurz} | Gazet Morisyen",
         'kurz': 'En bref',
         'kurz_einleitung': 'Et en bref :',
         'kw': 'Semaine {kw}',
     },
     'en': {
-        'sendung': 'Mauritius week in review',
-        'titel': 'Mauritius week in review · Week {kw} · {datum_kurz} | Gazet Morisyen',
-        'heute_themen': "This week's stories",
+        'titel': 'News from Mauritius · Week {kw} · {wt}, {datum_kurz} | Gazet Morisyen',
         'kurz': 'In brief',
         'kurz_einleitung': 'And in brief:',
         'kw': 'Week {kw}',
     },
 }
 GRUSS_WOCHE = {
-    'de': ('Guten Abend und herzlich willkommen zum Wochenrückblick aus Mauritius. Das waren die wichtigsten Themen der Woche.',
-           'Das war unser Wochenrückblick. Alle Meldungen mit Quellen finden Sie täglich auf gazet punkt morisyen punkt D E. '
-           'Ich wünsche Ihnen ein schönes Wochenende. Bis nächste Woche.'),
-    'fr': ('Bonsoir et bienvenue dans la semaine à Maurice. Voici les sujets qui ont marqué la semaine.',
-           "C'était notre résumé de la semaine. Retrouvez chaque jour toutes les informations et leurs sources sur "
-           'gazet point morisyen point D E. Bon week-end, et à la semaine prochaine.'),
-    'en': ('Good evening and welcome to the Mauritius week in review. Here are the stories that mattered this week.',
-           "That was our week in review. You'll find every story and its sources each day at gazet dot morisyen dot D E. "
-           'Have a good weekend, and see you next week.'),
+    'de': ('Guten Abend und herzlich willkommen zu den Nachrichten aus Mauritius. '
+           'Hier sind die wichtigsten Themen seit {vorher}.',
+           'Das waren die Nachrichten aus Mauritius. Alle Meldungen mit Quellen finden Sie täglich auf '
+           'gazet punkt morisyen punkt D E. Die nächste Ausgabe gibt es am {naechste}. Bis dahin!'),
+    'fr': ("Bonsoir et bienvenue dans l'actualité de Maurice. Voici l'essentiel depuis {vorher}.",
+           "C'était l'actualité de Maurice. Retrouvez chaque jour toutes les informations et leurs sources sur "
+           'gazet point morisyen point D E. Prochain rendez-vous {naechste}. À bientôt !'),
+    'en': ('Good evening and welcome to the news from Mauritius. Here are the main stories since {vorher}.',
+           "That was the news from Mauritius. You'll find every story and its sources each day at "
+           'gazet dot morisyen dot D E. Our next edition is on {naechste}. See you then!'),
 }
 
-WOCHE_MIN = 8  # mindestens so viele Hauptthemen (wenn die Woche so viele hergibt)
-WOCHE_MAX = 12  # Obergrenze, auch wenn viele Themen hohes Gewicht haben
+
+def letzte_sendung(jetzt: dt.datetime) -> dt.datetime:
+    """Beginn des Zeitraums: SENDEBEGINN am letzten Sendetag vor heute (Mauritius-Zeit)."""
+    heute = jetzt.astimezone(MU).date()
+    for zurueck in range(1, 8):
+        tag = heute - dt.timedelta(days=zurueck)
+        if tag.weekday() in SENDETAGE:
+            return dt.datetime.combine(tag, SENDEBEGINN, MU)
+    return jetzt - dt.timedelta(days=7)
+
+
+def naechster_sendetag(tag: dt.date) -> dt.date:
+    for vor in range(1, 8):
+        if (tag + dt.timedelta(days=vor)).weekday() in SENDETAGE:
+            return tag + dt.timedelta(days=vor)
+    return tag + dt.timedelta(days=7)
+
+
+WOCHE_MIN = 6  # mindestens so viele Hauptthemen (wenn der Zeitraum so viele hergibt)
+WOCHE_MAX = 10  # Obergrenze, auch wenn viele Themen hohes Gewicht haben
 WOCHE_KURZ = 6  # Themen in „Kurz notiert“
 RUBRIK_MAX = 3  # höchstens so viele Hauptthemen je Rubrik (Gewicht 5 zählt nicht mit)
 
@@ -239,7 +254,10 @@ GRUSS = {
 
 def gruss_und_abschied(sprache: str, tag: dt.date) -> tuple[str, str]:
     if FORMAT == 'woche':
-        return GRUSS_WOCHE[sprache]
+        vorher = WOCHENTAGE[sprache][letzte_sendung(dt.datetime.combine(tag, dt.time(22), MU)).weekday()]
+        naechste = WOCHENTAGE[sprache][naechster_sendetag(tag).weekday()]
+        gruss, abschied = GRUSS_WOCHE[sprache]
+        return gruss.format(vorher=vorher), abschied.format(naechste=naechste)
     k = GRUSS[sprache]
     n = tag.toordinal()
     wort = k['wort'][n % len(k['wort'])]
@@ -378,13 +396,13 @@ class Kurzmeldung:
 
 
 def waehle_woche(daten: dict, jetzt: dt.datetime) -> tuple[list[Beitrag], list[Kurzmeldung]]:
-    """Themen der letzten 7 Tage (auch archivierte), nach Bedeutung.
+    """Themen seit der letzten Sendung (auch archivierte), nach Bedeutung.
 
     Hat die Redaktion am Sendetag eine Auswahl geschrieben (daten.wochenrueckblick), gilt diese.
     Sonst: Gewicht 5 und 4 kommen immer (bis WOCHE_MAX), aufgefüllt auf mindestens WOCHE_MIN;
     Gewicht 1–2 nie im Hauptteil, höchstens in „Kurz notiert“.
     """
-    grenze = jetzt - dt.timedelta(days=7)
+    grenze = letzte_sendung(jetzt)
     nach_id = {t.get('id'): t for t in daten.get('topics', []) if t.get('updates')}
 
     def letzte(t: dict) -> dict:
@@ -1020,6 +1038,22 @@ def diagramm(g: dict, sprache: str, breite: int = 520, hoehe: int = 450) -> Imag
     return img
 
 
+def kuerze_auf(z: ImageDraw.ImageDraw, text: str, f, breite: float) -> str:
+    """Text wortweise kürzen (mit „…“), bis er in die Breite passt; endet sicher auch bei einem einzelnen langen Wort."""
+    if z.textlength(text, font=f) <= breite:
+        return text
+    worte = text.split()
+    while len(worte) > 1:
+        worte.pop()
+        probe = ' '.join(worte).rstrip(' ,:;–-') + ' …'
+        if z.textlength(probe, font=f) <= breite:
+            return probe
+    wort = worte[0] if worte else ''
+    while wort and z.textlength(wort + '…', font=f) > breite:
+        wort = wort[:-1]
+    return wort + '…'
+
+
 def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: int, ziel: Path) -> None:
     bild = verlauf(NAVY_HELL, NAVY)
     bild.paste(logo_weiss(900, 0.06), (BREITE - 760, 40), logo_weiss(900, 0.06))
@@ -1096,8 +1130,7 @@ def bild_beitrag(sprache: str, tag: dt.date, b: Beitrag, nummer: int, anzahl: in
         z.text((x0, zuvor_y + 6), kopf, font=fk, fill=MINT)
         rest = feld(b.vorher, 'titel', sprache)
         breite = textbreite + 160 - x0 - z.textlength(kopf, font=fk)
-        while z.textlength(rest, font=fv) > breite and ' ' in rest:
-            rest = rest.rsplit(' ', 1)[0].rstrip(' ,:;–-') + ' …'
+        rest = kuerze_auf(z, rest, fv, breite)
         z.text((x0 + z.textlength(kopf, font=fk), zuvor_y), rest, font=fv, fill=HELLBLAU)
 
     # Quellenleiste
@@ -1585,7 +1618,7 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
 
     outro = arbeit / '99-outro.png'
     bild_outro(sprache, tag, outro)
-    # Die Abschieds-Clips sagen „für heute … bis morgen“; im Wochenrückblick spricht die Stimme über der Folie.
+    # Die Abschieds-Clips sagen „für heute … bis morgen“; im Format 'woche' spricht die Stimme über der Folie.
     abschnitte.append(Abschnitt(t['kapitel_ende'], abschied, outro, clip='' if woche else 'abschied'))
 
     modell, stimme_name = STIMMEN[sprache]
@@ -1596,6 +1629,7 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
     teile = [vorspann]
     mit_clip = False
     for i, a in enumerate(abschnitte):
+        print(f'{sprache}: Abschnitt {i + 1}/{len(abschnitte)} – {a.kapitel[:60]}', file=sys.stderr, flush=True)
         teil = arbeit / f'{i:02d}.mp4'
         clip = clip_fuer(sprache, a.clip) if a.clip else None
         if clip is not None:
@@ -1637,7 +1671,9 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
         quellen_zeilen.append(f'• {feld(b.update, "titel", sprache)}')
         for q in b.update.get('quellen', []):
             quellen_zeilen.append(f'  {q.get("name", "")}: {q.get("url", "")}')
-    titel = t['titel'].format(datum_kurz=datum_kurz(tag, sprache), kw=tag.isocalendar().week)[:100]
+    wt = WOCHENTAGE[sprache][tag.weekday()]
+    titel = t['titel'].format(datum_kurz=datum_kurz(tag, sprache), kw=tag.isocalendar().week,
+                              wt=wt[:1].upper() + wt[1:])[:100]
     beschreibung = '\n'.join([
         einleitung or t['sendung'],
         '',
@@ -1683,7 +1719,7 @@ def main() -> int:
     p.add_argument('--sprachen', default='de,fr,en')
     p.add_argument('--jetzt', help='ISO-Zeit, Standard: jetzt')
     p.add_argument('--format', choices=['tag', 'woche'], default='tag',
-                   help='tag = Tagesnachrichten (24 Stunden), woche = Wochenrückblick (7 Tage)')
+                   help='tag = Tagesnachrichten (24 Stunden), woche = zweimal pro Woche (seit der letzten Sendung)')
     a = p.parse_args()
     global FORMAT
     FORMAT = a.format
@@ -1691,6 +1727,11 @@ def main() -> int:
     daten = json.loads(a.daten.read_text(encoding='utf-8'))
     jetzt = iso(a.jetzt) if a.jetzt else dt.datetime.now(dt.timezone.utc)
     stand = iso(daten['stand'])
+    if FORMAT == 'woche' and not a.jetzt and jetzt.astimezone(MU).weekday() not in SENDETAGE:
+        # z. B. ein stark verspäteter GitHub-Zeitplan: keine Sendung an einem anderen Tag (wäre eine Doppel-Ausgabe)
+        print(f'Heute ({WOCHENTAGE["de"][jetzt.astimezone(MU).weekday()]}) ist kein Sendetag – keine Sendung.',
+              file=sys.stderr)
+        return 0
     if jetzt - stand > dt.timedelta(hours=36):
         print(f'Daten veraltet (Stand {daten["stand"]}) – keine Sendung.', file=sys.stderr)
         return 2

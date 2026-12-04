@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Lädt ein Lernvideo „Gazet Morisyen erklärt“ (Modul in lernvideos/) auf YouTube hoch (Standard: privat) – direkt in den Kanal, in keine Playlist.
+Lädt ein Lernvideo „Gazet Morisyen erklärt“ (Modul in lernvideos/) auf YouTube hoch (Standard: öffentlich) – direkt in den Kanal, in keine Playlist.
 Setzt Vorschaubild und lädt die SRT-Untertitel hoch.
 
 Zugangsdaten wie bei der Sendung aus YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (GitHub-Secrets).
@@ -107,7 +107,7 @@ def main() -> int:
     p.add_argument('--ausgabe', required=True, type=Path)
     p.add_argument('--sprachen', default='de,en,fr')
     p.add_argument('--video', default='wasser', help='Modul in lernvideos/')
-    p.add_argument('--sichtbarkeit', choices=['private', 'unlisted', 'public'], default='private')
+    p.add_argument('--sichtbarkeit', choices=['private', 'unlisted', 'public'], default='public')
     p.add_argument('--nur-sichtbarkeit', action='store_true',
                    help='nichts hochladen, nur die Sichtbarkeit der vorhandenen Videos setzen')
     a = p.parse_args()

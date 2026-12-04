@@ -1,4 +1,4 @@
-# Erzeugt ein Lernvideo „Gazet Morisyen erklärt“ (Modul in sendung/lernvideos/) in DE/EN/FR und lädt es privat
+# Erzeugt ein Lernvideo „Gazet Morisyen erklärt“ (Modul in sendung/lernvideos/) in DE/EN/FR und lädt es öffentlich
 # auf YouTube hoch (direkt in den Kanal, keine Playlist). Nur von Hand startbar.
 name: Lernvideo
 
@@ -21,7 +21,7 @@ on:
         description: 'Sichtbarkeit auf YouTube'
         type: choice
         options: [private, unlisted, public]
-        default: private
+        default: public
       nur_sichtbarkeit:
         description: 'Nichts rendern oder hochladen, nur Sichtbarkeit und Vorschaubild der vorhandenen Videos setzen'
         type: boolean

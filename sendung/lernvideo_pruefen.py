@@ -8,6 +8,8 @@ Prüfwerkzeuge für Lernvideos „Gazet Morisyen erklärt“.
         Standbild jeder Szene (ohne Ton gerechnet) als Übersicht, um Texte, Überlappungen und Übersetzungen zu sehen.
     python3 lernvideo_pruefen.py timing --mp4 video.mp4 --srt video.en.srt --ziel timing.png [--suche "Together" ...]
         Je Satz (oder nur die gesuchten) ein Bild 0,3 s vor und 1,2 s nach dem Satzanfang: erscheint das Element zum Satz?
+    python3 lernvideo_pruefen.py aussprache --sprache de --ton <sprecher.wav> --zeitplan <zeitplan.json> --whisper <python>
+        Strenge Sprecher-Prüfung: jeder Satz einzeln transkribiert und Wort für Wort mit dem Text verglichen.
     python3 lernvideo_pruefen.py transkript --mp4 video.mp4 --sprache de [--whisper <python einer venv mit faster-whisper>]
         Transkription mit Zeiten, um Aussprachefehler zu finden (Zahlen, Namen, Fremdwörter).
     python3 lernvideo_pruefen.py worte --video kuestenerosion --sprache en --ton sprecher.wav --zeitplan zeitplan.json
@@ -24,6 +26,8 @@ Prüfwerkzeuge für Lernvideos „Gazet Morisyen erklärt“.
 from __future__ import annotations
 
 import argparse
+import tempfile
+import json
 import importlib
 import re
 import subprocess
@@ -38,6 +42,7 @@ import lernvideo as lv
 def video_modul(name: str):
     v = importlib.import_module(f'lernvideos.{name}')
     lv.VIDEO = v
+    lv.format_setzen(v)
     return v
 
 
@@ -64,11 +69,12 @@ def kontaktbogen(a) -> int:
         szene.dauer = 12
         bild = szene.zeichne(a.zeit, szene)
         lv.rahmen(bild, szene.quelle, '')
-        bilder.append(bild.resize((480, 270)))
-    spalten = 4
-    bogen = Image.new('RGB', (480 * spalten, 270 * ((len(bilder) + spalten - 1) // spalten)))
+        bilder.append(bild.resize((lv.B // 4, lv.H // 4)))
+    spalten = 4 if lv.B > lv.H else 5
+    b4, h4 = lv.B // 4, lv.H // 4
+    bogen = Image.new('RGB', (b4 * spalten, h4 * ((len(bilder) + spalten - 1) // spalten)))
     for i, b in enumerate(bilder):
-        bogen.paste(b, ((i % spalten) * 480, (i // spalten) * 270))
+        bogen.paste(b, ((i % spalten) * b4, (i // spalten) * h4))
     bogen.save(a.ziel)
     print(a.ziel)
     return 0
@@ -90,14 +96,15 @@ def timing(a) -> int:
     for t, satz in saetze:
         for versatz in (-0.3, 1.2):
             aus = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(max(0.0, t + versatz)), '-i', a.mp4,
-                                  '-frames:v', '1', '-vf', 'scale=480:-1', '-f', 'image2pipe', '-vcodec', 'png', '-'],
+                                  '-frames:v', '1', '-vf', 'scale=-2:270', '-f', 'image2pipe', '-vcodec', 'png', '-'],
                                  capture_output=True, check=True).stdout
             from io import BytesIO
             bilder.append(Image.open(BytesIO(aus)).convert('RGB'))
         print(f'{t:7.2f}  {satz[:70]}')
-    bogen = Image.new('RGB', (960, 270 * len(saetze)))
+    breite = bilder[0].width if bilder else 480
+    bogen = Image.new('RGB', (2 * breite, 270 * len(saetze)))
     for i, b in enumerate(bilder):
-        bogen.paste(b, ((i % 2) * 480, (i // 2) * 270))
+        bogen.paste(b, ((i % 2) * breite, (i // 2) * 270))
     bogen.save(a.ziel)
     print(a.ziel)
     return 0
@@ -150,6 +157,56 @@ for s in z:
                     if w.word.strip(' .,!?')]
 json.dump(aus, open({str(lv.TON_ORDNER / f"{v.STAMM}-{a.sprache}-worte.json")!r}, 'w'), ensure_ascii=False)
 print('Wortzeiten gespeichert:', len(aus), 'Szenen')
+'''
+    return subprocess.run([a.whisper, '-c', skript], env={'HF_HUB_DISABLE_XET': '1', **__import__('os').environ}).returncode
+
+
+def aussprache(a) -> int:
+    """Strenge Sprecher-Prüfung: jeden Satz einzeln transkribieren und Wort für Wort mit dem Text vergleichen.
+
+    Meldet jeden Satz mit abweichenden Wörtern (Text → gehört). Zahlen werden auf beiden Seiten ausgeschrieben
+    verglichen. Rückgabe 1, wenn etwas auffällt – dann Ursache suchen (aussprache.json, Umformulierung), Ton neu
+    erzeugen und erneut prüfen. Whisper verhört sich bei Eigennamen manchmal selbst: im Zweifel die Phoneme
+    prüfen (PiperVoice.phonemize) und anhören."""
+    zp = Path(a.zeitplan)
+    plan = json.loads(zp.read_text(encoding='utf-8'))
+    saetze = [(sz['start'] + von, sz['start'] + bis, text, sz['nr']) for sz in plan for von, bis, text in sz['saetze']]
+    eingabe = Path(tempfile.mkdtemp()) / 'saetze.json'
+    eingabe.write_text(json.dumps(saetze, ensure_ascii=False), encoding='utf-8')
+    skript = f'''
+import json, re, subprocess, difflib, numpy as np
+from faster_whisper import WhisperModel
+try:
+    from num2words import num2words
+except ImportError:
+    num2words = None
+SPRACHE = {a.sprache!r}
+def norm(t):
+    t = t.replace('–', ' ').replace('-', ' ')
+    t = re.sub(r'(?<=\\d)[.,  ](?=\\d{{3}}\\b)', '', t)  # Tausenderpunkte
+    if num2words:
+        t = re.sub(r'\\d+(?:[.,]\\d+)?', lambda m: ' ' + num2words(float(m.group().replace(',', '.')) if
+                   re.search('[.,]', m.group()) else int(m.group()), lang=SPRACHE) + ' ', t)
+    t = re.sub(r'%', ' prozent ' if SPRACHE == 'de' else ' pour cent ' if SPRACHE == 'fr' else ' per cent ', t)
+    return [w for w in re.sub(r"[^\\w' ]", ' ', t.lower()).split() if w]
+m = WhisperModel({a.modell!r}, device='cpu', compute_type='int8')
+fehler = 0
+for von, bis, text, nr in json.load(open({str(eingabe)!r}, encoding='utf-8')):
+    roh = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(max(0, von - 0.15)), '-t', str(bis - von + 0.3),
+                          '-i', {a.ton!r}, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    seg, _ = m.transcribe(np.frombuffer(roh, np.float32), language=SPRACHE, beam_size=5)
+    gehoert = ' '.join(x.text.strip() for x in seg)
+    soll, ist = norm(text), norm(gehoert)
+    sm = difflib.SequenceMatcher(None, soll, ist)
+    diff = [(' '.join(soll[i1:i2]), ' '.join(ist[j1:j2])) for op, i1, i2, j1, j2 in sm.get_opcodes() if op != 'equal']
+    if diff and sm.ratio() < {a.schwelle}:
+        fehler += 1
+        print(f'Szene {{nr}}, {{von:6.1f}} s  Übereinstimmung {{sm.ratio():.0%}}')
+        print(f'  Text:   {{text}}')
+        print(f'  gehört: {{gehoert}}')
+        print('  Abweichungen: ' + '; '.join(f'„{{x}}“ → „{{y}}“' for x, y in diff))
+print(f'{{len(json.load(open({str(eingabe)!r}, encoding="utf-8")))}} Sätze geprüft, {{fehler}} auffällig.')
+raise SystemExit(1 if fehler else 0)
 '''
     return subprocess.run([a.whisper, '-c', skript], env={'HF_HUB_DISABLE_XET': '1', **__import__('os').environ}).returncode
 
@@ -231,7 +288,7 @@ def layout(a) -> int:
 
     v = fassung_einrichten(a)
     aktuell = {'text': [], 'kaesten': []}
-    t_orig, rb_orig, kb_orig = v.text, v.runde_box, v.karte_box
+    t_orig, rb_orig, kb_orig = v.text, v.runde_box, getattr(v, 'karte_box', None)  # karte_box nicht in jedem Modul
 
     def text_spion(bild, xy, inhalt, f, farbe=(255, 255, 255), anker='la', deckkraft=1.0):
         if deckkraft > 0.3 and inhalt:
@@ -260,7 +317,8 @@ def layout(a) -> int:
     ImageDraw.ImageDraw.rounded_rectangle = rr_spion
     v.text = lv.text = text_spion
     v.runde_box = box_spion
-    v.karte_box = karte_spion
+    if kb_orig:
+        v.karte_box = karte_spion
     fehler: dict[tuple, str] = {}
     try:
         for sz in v.SZENEN:
@@ -285,7 +343,9 @@ def layout(a) -> int:
     finally:
         ImageDraw.ImageDraw.rounded_rectangle = rr_orig
         v.text = lv.text = t_orig
-        v.runde_box, v.karte_box = rb_orig, kb_orig
+        v.runde_box = rb_orig
+        if kb_orig:
+            v.karte_box = kb_orig
     for (nr, inhalt, art), meldung in sorted(fehler.items()):
         print(f'Szene {nr:2}: „{inhalt}“ {meldung}')
     print(f'{len(fehler)} Textüberstände.' if fehler else 'Kein Text steht über.')
@@ -317,6 +377,13 @@ def main() -> int:
     w.add_argument('--ton', required=True, help='Tonspur (wav/opus) der Sprache')
     w.add_argument('--zeitplan', required=True)
     w.add_argument('--whisper', default=sys.executable, help='Python mit faster-whisper')
+    au = u.add_parser('aussprache')
+    au.add_argument('--sprache', default='de')
+    au.add_argument('--ton', required=True, help='Tonspur (wav/opus) der Sprache')
+    au.add_argument('--zeitplan', required=True)
+    au.add_argument('--whisper', default=sys.executable, help='Python mit faster-whisper (und num2words)')
+    au.add_argument('--modell', default='medium', help='Whisper-Modell (medium hört Namen zuverlässiger als small)')
+    au.add_argument('--schwelle', type=float, default=0.97, help='Sätze unter dieser Übereinstimmung melden')
     for name in ('wortsync', 'layout'):
         q = u.add_parser(name)
         q.add_argument('--video', default='wasser')
@@ -324,7 +391,7 @@ def main() -> int:
         q.add_argument('--zeitplan', help='Zeitplan der Tonspur (Standard: lernvideos/ton/<STAMM>-<sprache>-zeitplan.json)')
     a = p.parse_args()
     return {'satzzahl': satzzahl, 'kontaktbogen': kontaktbogen, 'timing': timing, 'transkript': transkript,
-            'worte': worte, 'wortsync': wortsync, 'layout': layout}[a.befehl](a)
+            'worte': worte, 'wortsync': wortsync, 'layout': layout, 'aussprache': aussprache}[a.befehl](a)
 
 
 if __name__ == '__main__':

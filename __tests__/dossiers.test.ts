@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import dossierDatei from '../data/zeitung/dossiers.json';
 import { dossierFuerThema, dossierPfad, themenZuDossier } from '../lib/zeitung/dossiers';
-import { istFreieLizenz, parseDossierBild, parseDossierKarte, parseDossiers, parseDossierVideo } from '../lib/zeitung/parse-daten';
+import { istFreieLizenz, parseDossierBild, parseDossierKarte, parseDossiers, parseDossierVideo, parseFeiertage } from '../lib/zeitung/parse-daten';
 import { entfernungKm } from '../lib/zeitung/regionalkarte';
 
 const t = (s: string) => ({ de: s, fr: s, en: s });
@@ -139,6 +139,15 @@ describe('Lernvideo im Dossier', () => {
     });
     expect(v?.youtube).toEqual({ de: '4UtA-XNTAlg', en: '-Qen4qRrVa8' });
     expect(v?.vorschau).toEqual({ de: '/bilder/lernvideo-wasser-de.jpg' });
+  });
+
+  it('übernimmt das Short-Video eines Feiertags', () => {
+    const [f] = parseFeiertage([{
+      id: 'weihnachten', gruppe: 'christlich', name: { de: 'Weihnachten', en: 'Christmas', fr: 'Noël' },
+      text: { de: 'x', en: 'x', fr: 'x' },
+      video: { youtube: { de: 'abcdefghijk' }, vorschau: { de: '/bilder/lernvideo-feiertag-weihnachten-de.jpg' } },
+    }]);
+    expect(f.video).toEqual({ youtube: { de: 'abcdefghijk' }, vorschau: { de: '/bilder/lernvideo-feiertag-weihnachten-de.jpg' } });
   });
 
   it('verwirft ein Video ohne gültige ID', () => {

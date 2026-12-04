@@ -18,7 +18,49 @@ W, H = 1280, 720
 
 
 
+def vorschau_hoch(video, sprache: str, ziel: Path) -> None:
+    """Vorschaubild für ein Short (HOCHFORMAT im Modul): 1080 × 1920, oben die Grafik, darunter der Titel."""
+    t = video.VORSCHAU[sprache]
+    b, h = 1080, 1920
+    bild = es.verlauf(es.NAVY, es.NAVY_TIEF).resize((b, h))
+    grafik = video.vorschau_grafik(b, 900)
+    maske = Image.new('L', (b, 900), 255)
+    mz = ImageDraw.Draw(maske)
+    for y in range(300):  # unten weich in Navy
+        mz.line([0, 899 - y, b, 899 - y], fill=round(255 * (y / 300) ** 1.5))
+    bild.paste(grafik, (0, 180), maske)
+    z = ImageDraw.Draw(bild)
+    links = 80
+    logo = es.logo_weiss(84)
+    bild.paste(logo, (links, 70), logo)
+    es.gesperrt(z, (links + 104, 96), t['reihe'], es.mono(30, True), es.HELLBLAU, 0.12)
+    y = 1100
+    groesse = 132
+    while groesse > 80 and max(z.textlength(zl, font=es.titel_schrift(groesse)) for zl in t['titel']) > b - 2 * links - 40:
+        groesse -= 4
+    f = es.titel_schrift(groesse)
+    zeile = round(groesse * 1.12)
+    z.rectangle([links, y + 14, links + 14, y + zeile * len(t['titel']) - 20], fill=es.ROT_TV)
+    for i, zl in enumerate(t['titel']):
+        z.text((links + 40, y + i * zeile), zl, font=f, fill=es.WEISS)
+    y2 = y + zeile * len(t['titel']) + 50
+    fz = es.titel_schrift(76)
+    zb = z.textlength(t['zahl'], font=fz)
+    z.rounded_rectangle([links + 40, y2, links + 40 + zb + 52, y2 + 104], radius=16, fill=es.ROT_TV)
+    z.text((links + 66, y2 + 8), t['zahl'], font=fz, fill=es.WEISS)
+    zeilen = es.umbrechen(z, t['zahl_text'], es.titel_schrift(44), b - (links + 40 + zb + 80) - links)
+    for i, zl in enumerate(zeilen):
+        z.text((links + 40 + zb + 80, y2 + 52 - len(zeilen) * 26 + i * 52), zl, font=es.titel_schrift(44), fill=es.WEISS)
+    es.gesperrt(z, (links + 42, y2 + 160), t['stand'], es.mono(30, True), es.HELLBLAU, 0.12)
+    for i, farbe in enumerate(es.FLAGGE):
+        z.rectangle([round(i * b / 4), h - 16, round((i + 1) * b / 4), h], fill=farbe)
+    bild.save(ziel)
+
+
 def vorschau(video, sprache: str, ziel: Path) -> None:
+    if getattr(video, 'HOCHFORMAT', False):
+        vorschau_hoch(video, sprache, ziel)
+        return
     t = video.VORSCHAU[sprache]
     bild = es.verlauf(es.NAVY, es.NAVY_TIEF).resize((W, H))
     # rechts: Foto (VORSCHAU_FOTO) oder eine gezeichnete Grafik (vorschau_grafik()), nach links weich in Navy

@@ -434,6 +434,13 @@ html:has(.gazet) { background: #fdfaf5; }
   background: rgba(8, 18, 36, .75); color: #fff; font-family: var(--f-display); font-size: .9rem; white-space: nowrap;
 }
 .gz-dossier-video-hinweis { margin: .5rem 0 0; color: var(--muted); font-size: .85rem; }
+.gz-dossier-video-hoch { aspect-ratio: 9 / 16; width: 100%; max-width: 320px; }
+.gz-dossier-video-hoch .gz-dossier-video-label { display: none; } /* Titel steht im Vorschaubild */
+.gz-feiertag-video { margin: .75rem 0 1rem; max-width: 320px; }
+@media (min-width: 760px) {
+  .gz-feiertag-eintrag { display: flow-root; }
+  .gz-feiertag-video { float: right; width: 240px; margin: .25rem 0 1rem 1.5rem; }
+}
 @media (prefers-reduced-motion: reduce) { .gz-dossier-video-play { transition: none; } }
 
 /* Play-Knopf an Dossier-Hinweisen, wenn es ein Lernvideo gibt */

@@ -1,0 +1,147 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 3.981904761904762,
+  "saetze": [
+   [
+    0.5,
+    3.181904761904762,
+    "Noël à Maurice, une fête en plein été."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 3.981904761904762,
+  "dauer": 6.662721088435374,
+  "saetze": [
+   [
+    0.5,
+    2.891655328798186,
+    "Noël célèbre la naissance de Jésus-Christ."
+   ],
+   [
+    3.691655328798186,
+    5.862721088435374,
+    "C'est l'une des plus grandes fêtes chrétiennes."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 10.644625850340136,
+  "dauer": 5.38671201814059,
+  "saetze": [
+   [
+    0.5,
+    4.58671201814059,
+    "La préparation commence avec l'Avent, et la fête a lieu le 25 décembre."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 16.031337868480726,
+  "dauer": 5.821496598639456,
+  "saetze": [
+   [
+    0.5,
+    4.621541950113379,
+    "Maurice se trouve dans l'hémisphère sud, où décembre est en plein été."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 21.852834467120182,
+  "dauer": 12.038140589569162,
+  "saetze": [
+   [
+    0.5,
+    6.65328798185941,
+    "Environ 398 000 personnes dans le pays sont chrétiennes, soit 32,3 pour cent."
+   ],
+   [
+    7.45328798185941,
+    11.238140589569161,
+    "La plupart, quelque 308 000, sont catholiques."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 33.89097505668934,
+  "dauer": 5.473197278911565,
+  "saetze": [
+   [
+    0.5,
+    4.273242630385488,
+    "Mais la fête est célébrée bien au-delà de la communauté chrétienne."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 39.364172335600905,
+  "dauer": 12.862448979591838,
+  "saetze": [
+   [
+    0.5,
+    7.60530612244898,
+    "La principale église catholique est la cathédrale Saint-Louis à Port-Louis, siège épiscopal depuis 1847."
+   ],
+   [
+    8.40530612244898,
+    12.062448979591837,
+    "Des messes de Noël y sont célébrées, comme dans les autres églises."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 52.226621315192745,
+  "dauer": 6.657414965986394,
+  "saetze": [
+   [
+    0.5,
+    5.457460317460318,
+    "En décembre ont lieu de grands marchés, par exemple au Caudan Waterfront."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 58.884036281179135,
+  "dauer": 9.651700680272109,
+  "saetze": [
+   [
+    0.5,
+    5.318140589569161,
+    "Les jours fériés, les administrations, les écoles et les agences bancaires sont fermées."
+   ],
+   [
+    6.118140589569161,
+    8.451746031746032,
+    "Qui doit travailler est payé au moins le double."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 68.53573696145125,
+  "dauer": 9.201541950113379,
+  "saetze": [
+   [
+    0.5,
+    3.5185941043083906,
+    "Noël tombe chaque année le 25 décembre."
+   ],
+   [
+    4.31859410430839,
+    7.801587301587301,
+    "Tous les jours fériés sont dans le dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

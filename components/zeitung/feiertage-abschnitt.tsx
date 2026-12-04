@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
+import { FeiertagVideo } from './dossier-video';
 import { feiertagAnker, tagInMauritius, terminZeitpunkt } from '@/lib/zeitung/feiertage';
 import { tagLang } from '@/lib/zeitung/sprache';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
@@ -51,6 +52,7 @@ export function FeiertageAbschnitt({ dossier, sprache, texte }: FeiertageAbschni
                 <span className="gz-feiertag-gruppe">{texte.feiertagGruppen[f.gruppe]}</span>
                 {f.kalender && <span>{f.kalender[sprache]}</span>}
               </p>
+              {f.video && <FeiertagVideo video={f.video} sprache={sprache} texte={texte} name={f.name[sprache]} />}
               {f.hintergrund ? (
                 f.hintergrund[sprache].split(/\n\s*\n/).map((absatz) => <p key={absatz.slice(0, 40)}>{absatz.trim()}</p>)
               ) : (
