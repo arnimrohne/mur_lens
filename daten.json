@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-04T17:25:00+04:00",
- "laeufe": 46,
+ "stand": "2026-12-04T21:40:00+04:00",
+ "laeufe": 47,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -1079,12 +1079,60 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-12-02T06:06:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Notenbank erwartet rund 5,5 Prozent Inflation für 2027",
+   "titel": "APEC: Ausgleichszahlung reicht bei Inflation nicht aus",
    "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "APEC: Ausgleichszahlung reicht bei Inflation nicht aus",
+     "text": "Die Organisation APEC hält die Ausgleichszahlungen für zu niedrig. Eine einheitliche Zahlung von 1.200 Rupien gleiche die Preissteigerung nur bei Löhnen bis rund 25.500 Rupien aus. Ein Lohn von 25.000 Rupien habe seit 2019 real rund 5.200 Rupien im Monat verloren.\n\nDie Organisation fordert, die Grenze von 50.000 Rupien zu streichen, oberhalb derer die Zahlung ganz entfällt.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/apec-les-salaries-ne-peuvent-plus-faire-les-frais-de-linflation/724846/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "APEC : la compensation ne suit pas l’inflation",
+       "text": "L'organisation APEC estime que les compensations sont insuffisantes. Une compensation uniforme de Rs 1 200 ne compense la hausse des prix que pour des salaires allant jusqu'à environ Rs 25 532. Un salaire de Rs 25 000 aurait perdu depuis 2019 environ Rs 5 200 par mois en pouvoir d'achat.\n\nElle demande la suppression du seuil de Rs 50 000, au-delà duquel la compensation disparaît."
+      },
+      "en": {
+       "titel": "APEC: compensation does not keep up with inflation",
+       "text": "The organisation APEC considers the compensation insufficient. A uniform payment of Rs 1,200 offsets price rises only for salaries up to about Rs 25,532. A salary of Rs 25,000 has lost about Rs 5,200 a month in purchasing power since 2019.\n\nIt calls for scrapping the Rs 50,000 threshold above which compensation disappears."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Organisation APEC sagt, Beschäftigte könnten die Inflation nicht mehr tragen. Eine einheitliche Ausgleichszahlung von 1.200 Rupien reiche nur für Löhne bis rund 25.500 Rupien. Sie verlangt, die Grenze von 50.000 Rupien zu streichen, oberhalb derer die Zahlung entfällt. Zuvor hatte die Notenbank 5,5 Prozent Inflation für 2027 erwartet.",
+       "stichpunkte": [
+        "Ausgleich von 1.200 Rupien reicht nur bis 25.500",
+        "Forderung: 50.000-Rupien-Grenze streichen",
+        "Notenbank erwartet 5,5 % Inflation 2027"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L'organisation APEC estime que les employés ne peuvent plus supporter l'inflation. Une compensation uniforme de Rs 1 200 ne compense que des salaires allant jusqu'à Rs 25 532. Elle demande la suppression du seuil de Rs 50 000, au-delà duquel la compensation disparaît. Auparavant, la Banque de Maurice avait prévu 5,5 pour cent d'inflation en 2027.",
+       "stichpunkte": [
+        "Rs 1 200 ne compensent que jusqu'à Rs 25 532",
+        "Demande : supprimer le seuil de Rs 50 000",
+        "BoM : 5,5 % d'inflation attendus en 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "The organisation APEC says employees can no longer bear the cost of inflation. A uniform compensation of 1,200 rupees only offsets price rises for salaries up to about 25,532 rupees. It calls for scrapping the 50,000-rupee threshold above which compensation disappears. Earlier, the central bank forecast 5.5 per cent inflation for 2027.",
+       "stichpunkte": [
+        "1,200 rupees offsets only up to 25,532",
+        "Call to scrap the 50,000-rupee threshold",
+        "Central bank expects 5.5% inflation in 2027"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-01T12:00:00+04:00",
      "nurDatum": true,
@@ -3796,12 +3844,60 @@
   {
    "id": "mineralwasser-hoechstpreis",
    "rubrik": "wirtschaft",
-   "titel": "Mineralwasser: Höchstpreise für Restaurants und Imbisse",
-   "status": "archiv",
+   "titel": "Mineralwasser: Preisobergrenzen gelten ab Montag",
+   "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-11-28T12:00:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Mineralwasser: Preisobergrenzen gelten ab Montag",
+     "text": "Der Ministerrat hat die Preisobergrenzen für Mineralwasser in Flaschen in Snacks, Fast-Food-Betrieben und Restaurants gebilligt. Sie gelten ab Montag.\n\nLaut Handelsminister Michael Sik Yuen wurden dort Flaschen zu überhöhten Preisen verkauft.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/eau-minerale-les-prix-plafonnes-dans-les-snacks-fast-foods-et-restaurants-des-lundi"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Eau minérale : plafonds de prix dès lundi",
+       "text": "Le Conseil des ministres a validé les plafonds de prix de l'eau minérale en bouteille dans les snacks, les fast-foods et les restaurants. Ils entrent en vigueur lundi.\n\nSelon le ministre du Commerce, Michael Sik Yuen, des bouteilles y étaient vendues à des prix excessifs."
+      },
+      "en": {
+       "titel": "Bottled water: price caps apply from Monday",
+       "text": "The Cabinet has approved price caps on bottled mineral water in snack bars, fast-food outlets and restaurants. They take effect on Monday.\n\nAccording to Trade Minister Michael Sik Yuen, bottles were being sold at excessive prices there."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ab Montag gelten Preisobergrenzen für Mineralwasser in Snacks, Fast-Food-Läden und Restaurants. Der Ministerrat hat die Regel gebilligt. Laut Handelsminister Michael Sik Yuen wurden dort Flaschen zu überhöhten Preisen verkauft. Zuvor hatte die Regierung die Obergrenzen angekündigt.",
+       "stichpunkte": [
+        "Preisdeckel für Mineralwasser ab Montag",
+        "Gilt für Snacks, Fast-Food und Restaurants",
+        "Ministerrat hat Regel gebilligt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À partir de lundi, les prix de l'eau minérale seront plafonnés dans les snacks, les fast-foods et les restaurants. Le Conseil des ministres a validé cette mesure. Selon le ministre du Commerce, des bouteilles y étaient vendues à des prix excessifs. Auparavant, le gouvernement avait annoncé ces plafonds.",
+       "stichpunkte": [
+        "Plafond des prix dès lundi",
+        "Snacks, fast-foods et restaurants concernés",
+        "Mesure validée par le Conseil"
+       ]
+      },
+      "en": {
+       "sprechtext": "From Monday, bottled water prices will be capped in snack bars, fast-food outlets and restaurants. The Cabinet approved the rule. According to the trade minister, bottles were sold there at excessive prices. Earlier, the government had announced these caps.",
+       "stichpunkte": [
+        "Price cap on bottled water from Monday",
+        "Snacks, fast-food and restaurants affected",
+        "Cabinet approved the rule"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-28T12:00:00+04:00",
      "nurDatum": true,
@@ -3850,7 +3946,8 @@
       }
      }
     }
-   ]
+   ],
+   "gewicht": 4
   },
   {
    "id": "ai4ai-lernportal",
@@ -3915,12 +4012,60 @@
   {
    "id": "devisen-zufluesse",
    "rubrik": "wirtschaft",
-   "titel": "Devisen: Regierung prüft weitere Maßnahmen gegen Zurückhalten",
+   "titel": "Premier: Händler horten Devisen, Aufsicht wird verschärft",
    "status": "aktiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-02T11:40:00+04:00",
+   "aktualisiert": "2026-12-03T12:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-03T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Premier: Händler horten Devisen, Aufsicht wird verschärft",
+     "text": "Der Premierminister wirft einigen Betreibern vor, Dollar zu horten, weil sie mit einer schwächeren Rupie rechnen. Die Regierung will vorerst keine gesetzlichen Maßnahmen ergreifen.\n\nDie Notenbank verschärft dagegen die Aufsicht über Geschäfte innerhalb von Konzerngruppen, über Swaps und Derivate. Diese müssen über zugelassene Finanzinstitute laufen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/marche-des-changes-penurie-le-pm-cible-la-retention-des-devises-par-des-operateurs/724722/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le PM cible les opérateurs qui retiennent des devises",
+       "text": "Le Premier ministre accuse certains opérateurs de thésauriser des dollars, dans l'attente d'une roupie plus faible. Le gouvernement hésite pour l'instant à légiférer.\n\nLa Banque de Maurice renforce en revanche la surveillance des opérations entre sociétés d'un même groupe, des swaps et des dérivés, qui doivent passer par des institutions agréées."
+      },
+      "en": {
+       "titel": "PM targets operators hoarding currency",
+       "text": "The Prime Minister accuses some operators of hoarding dollars in expectation of a weaker rupee. For now, the government is reluctant to legislate.\n\nThe central bank is stepping up oversight of transactions within corporate groups, swaps and derivatives, which must go through licensed institutions."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Premierminister wirft einigen Betreibern vor, Dollar zu horten, weil sie mit einer schwächeren Rupie rechnen. Gesetzliche Schritte will die Regierung vorerst vermeiden. Stattdessen soll die Notenbank Geschäfte innerhalb von Konzerngruppen, Swaps und Derivate strenger überwachen. Zuvor hatte der Premier weitere Maßnahmen im Parlament angekündigt.",
+       "stichpunkte": [
+        "Premier: Betreiber horten Dollar",
+        "Strengere Aufsicht über Swaps und Derivate",
+        "Vorerst keine Gesetzesmaßnahme"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Premier ministre accuse certains opérateurs de thésauriser des dollars. Le gouvernement hésite pour l'instant à légiférer. La Banque renforce la surveillance des opérations entre sociétés d'un même groupe, des swaps et des dérivés. Auparavant, le Premier ministre avait annoncé de nouvelles mesures au Parlement.",
+       "stichpunkte": [
+        "Opérateurs accusés de thésauriser des dollars",
+        "Surveillance renforcée des swaps et dérivés",
+        "Pas de loi pour l'instant"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Prime Minister accuses some operators of hoarding dollars, expecting a weaker rupee. For now, the government is reluctant to legislate. The central bank is stepping up oversight of intragroup transactions, swaps and derivatives. Earlier, the Prime Minister had announced further measures in Parliament.",
+       "stichpunkte": [
+        "Operators accused of hoarding dollars",
+        "Tighter oversight of swaps and derivatives",
+        "No legislation for now"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-01T12:00:00+04:00",
      "nurDatum": true,
@@ -4125,11 +4270,59 @@
    "id": "stromreserve-ceb",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Gelbe Alarmstufe bis Donnerstagabend verlängert",
+   "titel": "Gelbe Alarmstufe galt bis Donnerstagabend",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-03T14:50:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Gelbe Alarmstufe galt bis Donnerstagabend",
+     "text": "Die gelbe Alarmstufe im Stromnetz galt bis Donnerstagabend. Bei einem Bedarf von rund 520 Megawatt hatte die CEB eine Kraftwerkskapazität von 556 Megawatt angekündigt.\n\nMotoren aus der Wartung sollten ab dem Wochenende wieder zur Verfügung stehen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/ceb-lalerte-jaune-maintenue-jusqua-ce-jeudi-soir"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Alerte jaune jusqu’à jeudi soir",
+       "text": "L'alerte jaune sur le réseau électrique a été maintenue jusqu'à jeudi soir. Pour une demande d'environ 520 mégawatts, le CEB annonçait une capacité de 556 mégawatts.\n\nLes moteurs en révision devaient revenir dès le week-end."
+      },
+      "en": {
+       "titel": "Yellow alert ran until Thursday evening",
+       "text": "The yellow grid alert was maintained until Thursday evening. With demand around 520 megawatts, the CEB expected capacity of 556 megawatts.\n\nEngines under maintenance were due back from the weekend."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Stromnetz galt die gelbe Alarmstufe bis Donnerstagabend. Bei einem Bedarf von rund 520 Megawatt hatte die CEB eine Kraftwerkskapazität von 556 Megawatt angekündigt. Motoren aus der Wartung sollten ab dem Wochenende wieder laufen. Zuvor war die Reserve auf 10 Megawatt gesunken.",
+       "stichpunkte": [
+        "Gelbe Alarmstufe galt bis Donnerstagabend",
+        "Bedarf 520 MW, Kapazität 556 MW",
+        "Motoren aus der Wartung ab Wochenende"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L'alerte jaune sur le réseau électrique a été maintenue jusqu'à jeudi soir. Pour une demande d'environ 520 mégawatts, le CEB annonçait une capacité de 556 mégawatts. Les moteurs en révision devaient revenir dès le week-end. Auparavant, la réserve n'était plus que de 10 mégawatts.",
+       "stichpunkte": [
+        "Alerte jaune maintenue jusqu'à jeudi soir",
+        "Demande 520 MW, capacité 556 MW",
+        "Moteurs en révision dès le week-end"
+       ]
+      },
+      "en": {
+       "sprechtext": "The yellow grid alert was kept until Thursday evening. With demand around 520 megawatts, the CEB expected capacity of 556 megawatts. Engines under maintenance were due back from the weekend. Earlier, the reserve had fallen to just 10 megawatts.",
+       "stichpunkte": [
+        "Yellow alert kept until Thursday evening",
+        "Demand 520 MW, capacity 556 MW",
+        "Maintenance engines back from weekend"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-03T14:50:00+04:00",
      "titel": "Gelbe Alarmstufe bis Donnerstagabend verlängert",
@@ -5100,6 +5293,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "invaliditaetsrente",
+   "rubrik": "soziales",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Kriterien für Invaliditätsrente sollen überprüft werden",
+   "erstellt": "2026-12-03T12:00:00+04:00",
+   "aktualisiert": "2026-12-03T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-03T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Kriterien für Invaliditätsrente sollen überprüft werden",
+     "text": "Am Internationalen Tag der Menschen mit Behinderung hat Ashok Subron angekündigt, die Kriterien für die Invaliditätsrente zu überprüfen. Nach dem Zensus 2022 leben 86.607 Menschen mit einer Behinderung auf Mauritius, nur rund 6.900 von ihnen haben eine Arbeit.\n\nVizepremierministerin Ariane Navarre-Marie fordert, Hürden im öffentlichen Raum, bei der Mobilität und im Arbeitsleben abzubauen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/journee-internationale-ashok-subron-annonce-la-revision-des-criteres-deligibilite-la-pension"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les critères de la pension d’invalidité seront revus",
+       "text": "À l'occasion de la Journée internationale des personnes handicapées, Ashok Subron a annoncé la révision des critères d'éligibilité à la pension d'invalidité. Le recensement de 2022 compte 86 607 personnes vivant avec un handicap, dont seulement 6 900 ont un emploi.\n\nLa vice-Première ministre Ariane Navarre-Marie appelle à lever les obstacles dans les espaces publics, la mobilité et le travail."
+      },
+      "en": {
+       "titel": "Disability pension criteria to be reviewed",
+       "text": "On the International Day of Persons with Disabilities, Ashok Subron announced a review of the eligibility criteria for the disability pension. The 2022 census counted 86,607 people living with a disability, only about 6,900 of them in work.\n\nDeputy Prime Minister Ariane Navarre-Marie calls for removing barriers in public spaces, mobility and working life."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sollen die Kriterien für die Invaliditätsrente überprüft werden. Das hat Ashok Subron zum Internationalen Tag der Menschen mit Behinderung angekündigt. Nach dem Zensus 2022 leben 86.607 Menschen mit einer Behinderung im Land, nur rund 6.900 von ihnen haben eine Arbeit. Vizepremierministerin Ariane Navarre-Marie verlangt, Hürden im öffentlichen Raum und am Arbeitsplatz abzubauen.",
+       "stichpunkte": [
+        "Kriterien für Invaliditätsrente werden überprüft",
+        "86.607 Menschen mit Behinderung im Land",
+        "Nur rund 6.900 davon haben Arbeit"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les critères d'éligibilité à la pension d'invalidité doivent être revus à Maurice. Ashok Subron l'a annoncé à l'occasion de la Journée internationale des personnes handicapées. Selon le recensement de 2022, 86 607 personnes vivent avec un handicap, dont seulement 6 900 ont un emploi. La vice-Première ministre Ariane Navarre-Marie appelle à lever les obstacles.",
+       "stichpunkte": [
+        "Critères de la pension d'invalidité à revoir",
+        "86 607 personnes handicapées recensées",
+        "Seulement 6 900 ont un emploi"
+       ]
+      },
+      "en": {
+       "sprechtext": "Criteria for the disability pension are to be reviewed in Mauritius. Ashok Subron announced this on the International Day of Persons with Disabilities. The 2022 census counted 86,607 people living with a disability, only about 6,900 of them in work. Deputy Prime Minister Ariane Navarre-Marie calls for removing barriers in public spaces and at work.",
+       "stichpunkte": [
+        "Disability pension criteria under review",
+        "86,607 people with disabilities counted",
+        "Only about 6,900 in work"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -5285,44 +5537,44 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-04T17:25:00+04:00",
-  "de": "Für E-Scooter und E-Bikes wird ein eigenes Regelwerk vorbereitet. Die Wasserreserven sind weiter gesunken: Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission.",
-  "fr": "Un cadre réglementaire pour les trottinettes et vélos électriques est en préparation. Les réserves d'eau continuent de baisser : au 3 décembre, les sept principaux réservoirs étaient remplis à 42,9 %. Les syndicats s'opposent aux propositions de la commission sur les retraites.",
-  "en": "A regulatory framework for e-scooters and e-bikes is in preparation. Water reserves keep falling: on 3 December the seven main reservoirs were 42.9% full. Unions oppose the pension commission’s proposals."
+  "zeit": "2026-12-04T21:40:00+04:00",
+  "de": "Die Reservoirs sind am 3. Dezember auf 42,9 Prozent gefallen. Der Premier will Händler stärker kontrollieren, die Dollar horten. Ab Montag gelten Preisobergrenzen für Mineralwasser in Restaurants.",
+  "fr": "Les réservoirs d'eau sont tombés à 42,9 % le 3 décembre. Le Premier ministre veut mieux contrôler les opérateurs qui thésaurisent des dollars. Dès lundi, des plafonds de prix s'appliquent à l'eau minérale dans les restaurants.",
+  "en": "Reservoirs fell to 42.9% on 3 December. The Prime Minister wants tighter control of operators hoarding dollars. From Monday, price caps apply to bottled water in restaurants."
  },
  "wochenrueckblick": {
-  "zeit": "2026-12-02T21:40:00+04:00",
+  "zeit": "2026-12-04T21:40:00+04:00",
   "einleitung": {
-   "de": "Seit der letzten Sendung standen die Wasserlage, die Renten- und Lohndebatte und die Inflationsprognose der Notenbank im Mittelpunkt. Auch das Stromnetz und die Versorgung mit wichtigen Produkten beschäftigten das Land. Im Parlament ging es um die Chagos-Inseln und eine neue Ermittlungsbehörde.",
-   "fr": "Depuis la dernière émission, l'eau, le débat sur les pensions et les salaires, ainsi que la prévision d'inflation de la banque centrale ont dominé l'actualité. Le réseau électrique et l'approvisionnement en produits essentiels ont aussi préoccupé le pays. Au Parlement, les débats ont porté sur les Chagos et une nouvelle agence d'enquête.",
-   "en": "Since the last broadcast, water supply, the pension and wage debates, and the central bank’s inflation forecast have dominated the news. The power grid and supplies of essential goods also concerned the country. In Parliament, debates covered the Chagos islands and a new investigation agency."
+   "de": "Seit Mittwochabend standen die Wasserlage, die Renten- und Lohndebatte und die Devisenfrage im Mittelpunkt. Das Stromnetz war bis Donnerstag auf gelber Alarmstufe; neue Regeln für E-Scooter und die Invaliditätsrente wurden angekündigt.",
+   "fr": "Depuis mercredi soir, l'eau, le débat sur les pensions et les salaires, ainsi que la question des devises ont dominé l'actualité. Le réseau électrique a été en alerte jaune jusqu'à jeudi ; de nouvelles règles pour les trottinettes et la pension d'invalidité ont été annoncées.",
+   "en": "Since Wednesday evening, water supply, the pension and wage debates, and the currency question have dominated the news. The power grid was on yellow alert until Thursday; new rules for e-scooters and the disability pension were announced."
   },
   "themen": [
    {
     "id": "wasserkrise",
     "sendung": {
      "de": {
-      "sprechtext": "Bei der Wasserkrise steht diese Woche der Wassermangel im Mittelpunkt. Fünf Reservoirs könnten bis zum 20. Januar nicht mehr nutzbar sein, meldete Défi Media. Am Dienstag wurde ein Pflanzer im Süden erwischt, der Trinkwasser für die Bewässerung abgezweigt hatte. Am Mittwoch hob der Wetterdienst die Warnung vor starkem Regen auf. Die Lage bleibt angespannt.",
+      "sprechtext": "Die Wasserlage verschärft sich. Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt, vor einem Jahr waren es 67,2 Prozent. Der Durchschnitt liegt bei 52,9 Prozent. Zuvor hatte ein Pflanzer im Süden Trinkwasser für die Bewässerung abgezweigt.",
       "stichpunkte": [
-       "Fünf Reservoirs bis 20. Januar womöglich unbrauchbar",
-       "Pflanzer im Süden beim Wasserentzug erwischt",
-       "Wetterwarnung für Regen aufgehoben"
+       "Reservoirs bei 42,9 % am 3. Dezember",
+       "Vor einem Jahr noch 67,2 %",
+       "Durchschnitt liegt bei 52,9 %"
       ]
      },
      "fr": {
-      "sprechtext": "La crise de l'eau reste au centre de l'actualité cette semaine. Cinq réservoirs pourraient être inutilisables jusqu'au 20 janvier, selon Défi Media. Mardi, un planteur du Sud a été surpris en train de puiser de l'eau potable pour irriguer. Mercredi, le service météorologique a levé l'avis de fortes pluies. La situation reste tendue.",
+      "sprechtext": "La situation de l'eau se tend. Au 3 décembre, les sept principaux réservoirs n'étaient remplis qu'à 42,9 pour cent, contre 67,2 pour cent un an plus tôt. La moyenne est de 52,9 pour cent. Auparavant, un planteur du Sud avait été surpris à utiliser l'eau potable pour l'irrigation.",
       "stichpunkte": [
-       "Cinq réservoirs possiblement inutilisables jusqu'au 20 janvier",
-       "Planteur du Sud surpris à puiser de l'eau potable",
-       "Avis de fortes pluies levé mercredi"
+       "Réservoirs à 42,9 % le 3 décembre",
+       "67,2 % un an plus tôt",
+       "Moyenne à 52,9 %"
       ]
      },
      "en": {
-      "sprechtext": "The water crisis remained the main story this week. Five reservoirs could be unusable until 20 January, Défi Media reported. On Tuesday, a planter in the south was caught drawing drinking water for irrigation. On Wednesday, the weather service lifted its heavy-rain watch. The situation remains tense.",
+      "sprechtext": "The water situation is getting tighter. On 3 December the seven main reservoirs were only 42.9 per cent full, against 67.2 per cent a year earlier. The average is 52.9 per cent. Earlier, a planter in the south had been caught using drinking water for irrigation.",
       "stichpunkte": [
-       "Five reservoirs possibly unusable until 20 January",
-       "Planter in the south caught drawing drinking water",
-       "Heavy-rain watch lifted on Wednesday"
+       "Reservoirs at 42.9% on 3 December",
+       "67.2% a year earlier",
+       "Average is 52.9%"
       ]
      }
     }
@@ -5331,56 +5583,27 @@
     "id": "rentenreform",
     "sendung": {
      "de": {
-      "sprechtext": "Die Rentenreform beschäftigt das Land diese Woche stark. Eine Expertenkommission fordert in ihrem Abschlussbericht eine grundlegende Neuordnung. Die Ausgaben für öffentliche Pensionen sind seit 1987 deutlich gestiegen. Das Kabinett hat zugleich ein zentrales Rentenverwaltungsbüro gebilligt. Die Gewerkschaft MLC lehnt den Bericht ab und warnt vor einer Gefahr für erworbene Rechte.",
+      "sprechtext": "Bei der Rentenreform wächst der Widerstand. Die Gewerkschaften lehnen die Vorschläge der Expertenkommission ab. Begrüßt wird nur die Empfehlung, Schwerarbeitern einen Ruhestand mit 60 Jahren zu ermöglichen. Zuvor hatte der Bericht das Rentensystem als finanziell nicht tragfähig bezeichnet.",
       "stichpunkte": [
-       "Kommission fordert grundlegende Neuordnung",
-       "Pensionsausgaben seit 1987 stark gestiegen",
-       "Gewerkschaft MLC warnt vor Verlust von Rechten"
+       "Gewerkschaften lehnen Vorschläge ab",
+       "Ruhestand mit 60 für Schwerarbeiter begrüßt",
+       "Bericht: Rentensystem nicht tragfähig"
       ]
      },
      "fr": {
-      "sprechtext": "La réforme des pensions occupe fortement l'actualité cette semaine. Une commission d'experts réclame, dans son rapport final, une refonte globale. Les dépenses de pensions publiques ont fortement augmenté depuis 1987. Le Conseil des ministres a aussi approuvé la création d'un bureau central de gestion des pensions. Le syndicat MLC rejette le rapport et s'inquiète pour les droits acquis.",
+      "sprechtext": "La réforme des pensions suscite de plus en plus d'opposition. Les syndicats rejettent les propositions de la commission d'experts. Seule la recommandation d'une retraite à 60 ans pour les métiers pénibles est saluée. Auparavant, le rapport avait jugé le système financièrement insoutenable.",
       "stichpunkte": [
-       "Commission réclame une refonte globale",
-       "Dépenses de pensions en forte hausse depuis 1987",
-       "Le MLC rejette le rapport"
+       "Syndicats rejettent les propositions",
+       "Retraite à 60 ans pour métiers pénibles saluée",
+       "Rapport : système jugé insoutenable"
       ]
      },
      "en": {
-      "sprechtext": "Pension reform dominated the agenda this week. An expert commission's final report calls for a comprehensive overhaul. Public pension spending has risen sharply since 1987. Cabinet also approved a central pension administration office. The MLC union rejects the report and warns about acquired rights.",
+      "sprechtext": "Opposition to the pension reform is growing. Unions reject the expert commission's proposals. Only the recommendation to allow retirement at 60 for hard jobs is welcomed. Earlier, the report had described the retirement system as financially unsustainable.",
       "stichpunkte": [
-       "Commission calls for comprehensive overhaul",
-       "Pension spending up sharply since 1987",
-       "MLC union rejects the report"
-      ]
-     }
-    }
-   },
-   {
-    "id": "compensation-salariale-2027",
-    "sendung": {
-     "de": {
-      "sprechtext": "Bei der Lohnkompensation für 2027 ist der Verlauf diese Woche von Spannungen geprägt. Das Arbeitsministerium meldet, dass das erste Tripartite-Treffen am 27. November stattfand. Gewerkschaften und Arbeitgeber können ihre Vorschläge bis zum 4. Dezember schriftlich einreichen. Die geschätzte Inflation von 4,7 Prozent sorgt für Streit, und der Premierminister dämpft die Erwartungen.",
-      "stichpunkte": [
-       "Vorschläge bis 4. Dezember einzureichen",
-       "Geschätzte Inflation von 4,7 % sorgt für Streit",
-       "Regierung dämpft hohe Erwartungen"
-      ]
-     },
-     "fr": {
-      "sprechtext": "Les discussions sur la compensation salariale de 2027 restent tendues. Le ministère du Travail indique que la première réunion tripartite a eu lieu le 27 novembre. Syndicats et patronat ont jusqu'au 4 décembre pour déposer leurs propositions par écrit. L'inflation estimée à 4,7 pour cent crée des tensions, et le Premier ministre tempère les attentes.",
-      "stichpunkte": [
-       "Propositions attendues avant le 4 décembre",
-       "Inflation estimée à 4,7 % source de tensions",
-       "Le PM tempère les attentes"
-      ]
-     },
-     "en": {
-      "sprechtext": "Wage compensation for 2027 remained tense this week. The labour ministry says the first tripartite meeting took place on 27 November. Unions and employers have until 4 December to submit their proposals in writing. The estimated inflation rate of 4.7 per cent is causing friction, and the Prime Minister is tempering expectations.",
-      "stichpunkte": [
-       "Proposals due by 4 December",
-       "Estimated 4.7% inflation causes tension",
-       "PM tempers expectations"
+       "Unions reject the proposals",
+       "Retirement at 60 for hard jobs welcomed",
+       "Report: system judged unsustainable"
       ]
      }
     }
@@ -5389,27 +5612,27 @@
     "id": "inflation-zinsen",
     "sendung": {
      "de": {
-      "sprechtext": "Die Bank of Mauritius erwartet, dass die Inflation weiter steigt. Für 2026 rechnet sie mit 4,7 Prozent, für 2027 mit rund 5,5 Prozent. Damit läge sie über dem Zielbereich von 2 bis 5 Prozent. Als Hauptursache nennt die Notenbank hohe Energie- und Frachtkosten. Ein schnelles Mittel gegen die Inflation gibt es laut einer Notenbankerin nicht.",
+      "sprechtext": "Die Organisation APEC sagt, Beschäftigte könnten die Inflation nicht mehr tragen. Eine einheitliche Ausgleichszahlung von 1.200 Rupien reiche nur für Löhne bis rund 25.500 Rupien. Sie verlangt, die Grenze von 50.000 Rupien zu streichen, oberhalb derer die Zahlung entfällt. Zuvor hatte die Notenbank 5,5 Prozent Inflation für 2027 erwartet.",
       "stichpunkte": [
-       "Inflation 2026 laut Prognose 4,7 %",
-       "Für 2027 rund 5,5 % erwartet",
-       "Kein schnelles Mittel gegen Inflation"
+       "Ausgleich von 1.200 Rupien reicht nur bis 25.500",
+       "Forderung: 50.000-Rupien-Grenze streichen",
+       "Notenbank erwartet 5,5 % Inflation 2027"
       ]
      },
      "fr": {
-      "sprechtext": "La Banque de Maurice s'attend à une inflation en hausse. Elle prévoit 4,7 pour cent en 2026, puis environ 5,5 pour cent en 2027, au-dessus de sa fourchette cible de 2 à 5 pour cent. Elle cite le coût élevé de l'énergie et du fret. Selon une responsable de la banque, il n'existe pas de remède immédiat contre l'inflation.",
+      "sprechtext": "L'organisation APEC estime que les employés ne peuvent plus supporter l'inflation. Une compensation uniforme de Rs 1 200 ne compense que des salaires allant jusqu'à Rs 25 532. Elle demande la suppression du seuil de Rs 50 000. Auparavant, la Banque de Maurice avait prévu 5,5 pour cent d'inflation en 2027.",
       "stichpunkte": [
-       "Inflation 2026 prévue à 4,7 %",
-       "Environ 5,5 % attendus en 2027",
-       "Pas de remède immédiat contre l'inflation"
+       "Rs 1 200 ne compensent que jusqu'à Rs 25 532",
+       "Demande : supprimer le seuil de Rs 50 000",
+       "BoM : 5,5 % d'inflation attendus en 2027"
       ]
      },
      "en": {
-      "sprechtext": "The Bank of Mauritius expects inflation to keep rising. It forecasts 4.7 per cent for 2026 and around 5.5 per cent for 2027, above its target range of 2 to 5 per cent. The main cause is high energy and freight costs. A bank official said there is no quick remedy against inflation.",
+      "sprechtext": "The organisation APEC says employees can no longer bear the cost of inflation. A uniform compensation of 1,200 rupees only offsets price rises for salaries up to about 25,532 rupees. It calls for scrapping the 50,000-rupee threshold. Earlier, the central bank forecast 5.5 per cent inflation for 2027.",
       "stichpunkte": [
-       "Inflation forecast 4.7% for 2026",
-       "Around 5.5% expected for 2027",
-       "No quick remedy against inflation"
+       "1,200 rupees offsets only up to 25,532",
+       "Call to scrap the 50,000-rupee threshold",
+       "Central bank expects 5.5% inflation in 2027"
       ]
      }
     }
@@ -5418,85 +5641,27 @@
     "id": "stromreserve-ceb",
     "sendung": {
      "de": {
-      "sprechtext": "Im Stromnetz ist es diese Woche eng geworden. Die Reserve ist laut CEB auf 10 Megawatt gesunken, bei einem Bedarf von rund 600 Megawatt. Am Mittwoch hat der Versorger die gelbe Alarmstufe ausgerufen und die Bevölkerung zum Stromsparen aufgerufen. Für den Abend bleibt die Stufe bestehen. Inzwischen machen 17 Hotels beim Programm zur Laststeuerung mit.",
+      "sprechtext": "Im Stromnetz galt die gelbe Alarmstufe bis Donnerstagabend. Bei einem Bedarf von rund 520 Megawatt hatte die CEB eine Kraftwerkskapazität von 556 Megawatt angekündigt. Motoren aus der Wartung sollten ab dem Wochenende wieder laufen. Zuvor war die Reserve auf 10 Megawatt gesunken.",
       "stichpunkte": [
-       "Reserve nur noch 10 MW",
-       "Gelbe Alarmstufe am Mittwoch und am Abend",
-       "17 Hotels in der Laststeuerung"
+       "Gelbe Alarmstufe galt bis Donnerstagabend",
+       "Bedarf 520 MW, Kapazität 556 MW",
+       "Motoren aus der Wartung ab Wochenende"
       ]
      },
      "fr": {
-      "sprechtext": "Le réseau électrique a été tendu cette semaine. Selon le CEB, la réserve n'était plus que de 10 mégawatts pour une demande d'environ 600 mégawatts. Mercredi, l'alerte jaune a été déclenchée et la population appelée à économiser l'électricité ; elle reste en vigueur pour la soirée. Dix-sept hôtels participent désormais au programme de réponse à la demande.",
+      "sprechtext": "L'alerte jaune a été maintenue jusqu'à jeudi soir. Pour une demande d'environ 520 mégawatts, le CEB annonçait une capacité de 556 mégawatts. Les moteurs en révision devaient revenir dès le week-end. Auparavant, la réserve n'était plus que de 10 mégawatts.",
       "stichpunkte": [
-       "Réserve réduite à 10 MW",
-       "Alerte jaune mercredi et pour la soirée",
-       "17 hôtels dans le programme de demande"
+       "Alerte jaune jusqu'à jeudi soir",
+       "Demande 520 MW, capacité 556 MW",
+       "Moteurs en révision dès le week-end"
       ]
      },
      "en": {
-      "sprechtext": "The power grid was under strain this week. According to the CEB, the reserve fell to just 10 megawatts against demand of around 600 megawatts. On Wednesday a yellow alert was declared and the public was asked to save electricity; it stays in place for the evening. Seventeen hotels now take part in the demand response programme.",
+      "sprechtext": "The yellow alert was kept until Thursday evening. With demand around 520 megawatts, the CEB expected capacity of 556 megawatts. Engines under maintenance were due back from the weekend. Earlier, the reserve had fallen to just 10 megawatts.",
       "stichpunkte": [
-       "Reserve down to just 10 MW",
-       "Yellow alert Wednesday and into evening",
-       "17 hotels in demand response"
-      ]
-     }
-    }
-   },
-   {
-    "id": "chagos",
-    "sendung": {
-     "de": {
-      "sprechtext": "Bei Chagos hat das britische Oberhaus diese Woche die Prüfung eines Gesetzes gegen die Rückgabe der Inseln an Mauritius verschoben. Der Ausschuss tagt nun erst im kommenden Jahr, ein neuer Termin steht nicht fest. Der Entwurf stammt von Lord Weir und würde jede Übertragung an ein Referendum der Chagossianer knüpfen. Zuvor hatte Pravind Jugnauth Sir Geoffrey Cox vorgeworfen, gegen die Souveränität Mauritius’ zu sein.",
-      "stichpunkte": [
-       "Oberhaus verschiebt Prüfung auf 2027",
-       "Gesetz verlangt Referendum der Chagossianer",
-       "Jugnauth warf Cox Haltung gegen Souveränität vor"
-      ]
-     },
-     "fr": {
-      "sprechtext": "Dans le dossier des Chagos, la Chambre des lords britannique a reporté cette semaine l'examen d'un texte contre la rétrocession de l'archipel à Maurice. Le comité ne siégera qu'en 2027, sans nouvelle date. Le projet, porté par Lord Weir, conditionnerait tout transfert à un référendum des Chagossiens. Auparavant, Pravind Jugnauth avait accusé Sir Geoffrey Cox de s'opposer à la souveraineté mauricienne.",
-      "stichpunkte": [
-       "Examen du texte reporté à 2027",
-       "Texte exigeant un référendum des Chagossiens",
-       "Jugnauth accuse Cox de s'opposer"
-      ]
-     },
-     "en": {
-      "sprechtext": "On the Chagos issue, the British House of Lords postponed this week its review of a bill against handing the islands to Mauritius. The committee stage now takes place next year, with no date set. The bill, sponsored by Lord Weir, would require a referendum of Chagossians before any transfer. Earlier, Pravind Jugnauth had accused Sir Geoffrey Cox of opposing Mauritian sovereignty.",
-      "stichpunkte": [
-       "Lords review postponed to 2027",
-       "Bill requires referendum of Chagossians",
-       "Jugnauth accused Cox of opposing sovereignty"
-      ]
-     }
-    }
-   },
-   {
-    "id": "versorgung-nahost",
-    "sendung": {
-     "de": {
-      "sprechtext": "Zur Versorgung hat die Regierung diese Woche beruhigt. Laut Handelsministerium im Parlament reichen die Vorräte an wichtigen Produkten für drei Monate, bei Milch für zwei Monate. Gaslieferungen seien bis Dezember 2027 vertraglich gesichert. Auch der Treibstoff sei nach Angaben der Regierung gesichert.",
-      "stichpunkte": [
-       "Vorrat an wichtigen Produkten: drei Monate",
-       "Milch: zwei Monate Vorrat",
-       "Gas bis Dezember 2027 vertraglich gesichert"
-      ]
-     },
-     "fr": {
-      "sprechtext": "Concernant les approvisionnements, le gouvernement se veut rassurant. Selon le ministre du Commerce au Parlement, les stocks de produits essentiels couvrent trois mois, ceux de lait deux mois. Le gaz de cuisson est livré par contrat jusqu'en décembre 2027. Le carburant serait également garanti.",
-      "stichpunkte": [
-       "Trois mois de stocks pour les produits essentiels",
-       "Deux mois de stocks de lait",
-       "Gaz garanti par contrat jusqu'en 2027"
-      ]
-     },
-     "en": {
-      "sprechtext": "On supplies, the government is reassuring the public. According to the trade minister in Parliament, stocks of essential products cover three months and milk two months. Cooking gas is delivered under contract until December 2027. Fuel supply is also said to be guaranteed.",
-      "stichpunkte": [
-       "Three months of essential product stocks",
-       "Two months of milk stocks",
-       "Gas secured by contract until 2027"
+       "Yellow alert until Thursday evening",
+       "Demand 520 MW, capacity 556 MW",
+       "Maintenance engines back from weekend"
       ]
      }
     }
@@ -5505,102 +5670,119 @@
     "id": "devisen-zufluesse",
     "sendung": {
      "de": {
-      "sprechtext": "Bei den Devisen prüfen Regierung und Notenbank weitere Maßnahmen. Premierminister Ramgoolam sagte im Parlament, man wolle Devisenzuflüsse in den Inlandsmarkt lenken und das Horten bekämpfen. Villenverkäufe müssen bereits zu mindestens 85 Prozent in Rupien umgerechnet werden. Die Tourismusbetriebe haben bis zum 25. November Devisen im Wert von 523 Millionen US-Dollar verkauft.",
+      "sprechtext": "Der Premierminister wirft einigen Betreibern vor, Dollar zu horten. Gesetzliche Schritte will die Regierung vorerst vermeiden. Die Notenbank soll Geschäfte innerhalb von Konzerngruppen, Swaps und Derivate strenger überwachen. Zuvor hatte der Premier weitere Maßnahmen im Parlament angekündigt.",
       "stichpunkte": [
-       "Weitere Maßnahmen gegen Horten von Devisen",
-       "Mindestens 85 % der Villenerlöse in Rupien",
-       "Tourismus-Devisenverkäufe bis 25. November"
+       "Betreiber horten Dollar",
+       "Strengere Aufsicht über Swaps und Derivate",
+       "Vorerst keine Gesetzesmaßnahme"
       ]
      },
      "fr": {
-      "sprechtext": "Sur le front des devises, le gouvernement et la Banque de Maurice envisagent d'autres mesures. Le Premier ministre a expliqué au Parlement qu'il faut mieux orienter les devises vers le marché local et lutter contre leur rétention. Au moins 85 pour cent des revenus de la vente de villas doivent déjà être convertis en roupies. Les ventes de devises des opérateurs touristiques atteignaient USD 523 millions au 25 novembre.",
+      "sprechtext": "Le Premier ministre accuse certains opérateurs de thésauriser des dollars. Le gouvernement hésite pour l'instant à légiférer. La Banque renforce la surveillance des swaps et dérivés. Auparavant, le Premier ministre avait annoncé de nouvelles mesures au Parlement.",
       "stichpunkte": [
-       "Autres mesures contre la rétention de devises",
-       "Au moins 85 % des villas converties en roupies",
-       "Ventes touristiques : USD 523 millions"
+       "Opérateurs accusés de thésauriser des dollars",
+       "Surveillance renforcée des swaps et dérivés",
+       "Pas de loi pour l'instant"
       ]
      },
      "en": {
-      "sprechtext": "On currency, the government and the central bank are considering further measures. The Prime Minister told Parliament that more currency should flow into the domestic market and that hoarding must be stopped. At least 85 per cent of villa sale proceeds must already be converted into rupees. Tourism operators' currency sales reached USD 523 million up to 25 November.",
+      "sprechtext": "The Prime Minister accuses some operators of hoarding dollars. For now, the government is reluctant to legislate. The central bank is stepping up oversight of swaps and derivatives. Earlier, the Prime Minister had announced further measures in Parliament.",
       "stichpunkte": [
-       "More measures against currency hoarding",
-       "At least 85% of villa proceeds in rupees",
-       "Tourism currency sales USD 523m"
+       "Operators accused of hoarding dollars",
+       "Tighter oversight of swaps and derivatives",
+       "No legislation for now"
       ]
      }
     }
    },
    {
-    "id": "national-crime-agency",
+    "id": "mineralwasser-hoechstpreis",
     "sendung": {
      "de": {
-      "sprechtext": "Die National Crime Agency war diese Woche das große Thema im Parlament. Acht Gesetzentwürfe sollen eine neue Ermittlungsbehörde schaffen, die für Finanzkriminalität, Cyberkriminalität und schwere organisierte Kriminalität zuständig wäre. Premierminister Ramgoolam verteidigte die Behörde fast 100 Minuten lang und betonte, dass Gerichte und der Leiter der Staatsanwaltschaft sie kontrollieren. Die Opposition verlangt mehr Garantien.",
+      "sprechtext": "Ab Montag gelten Preisobergrenzen für Mineralwasser in Snacks, Fast-Food-Läden und Restaurants. Der Ministerrat hat die Regel gebilligt. Laut Handelsminister Michael Sik Yuen wurden dort Flaschen zu überhöhten Preisen verkauft. Zuvor hatte die Regierung die Obergrenzen angekündigt.",
       "stichpunkte": [
-       "Acht Gesetzentwürfe für neue Ermittlungsbehörde",
-       "Zuständig für Finanz- und schwere Kriminalität",
-       "Opposition fordert mehr Garantien"
+       "Preisdeckel für Mineralwasser ab Montag",
+       "Gilt für Snacks, Fast-Food und Restaurants",
+       "Ministerrat hat Regel gebilligt"
       ]
      },
      "fr": {
-      "sprechtext": "La National Crime Agency a dominé les débats à l'Assemblée cette semaine. Huit projets de loi doivent créer une nouvelle agence d'enquête pour les crimes financiers, la cybercriminalité et la criminalité organisée grave. Le Premier ministre a défendu la réforme pendant près de 100 minutes, en soulignant qu'elle sera encadrée par les tribunaux et le DPP. L'opposition réclame davantage de garanties.",
+      "sprechtext": "À partir de lundi, les prix de l'eau minérale seront plafonnés dans les snacks, les fast-foods et les restaurants. Le Conseil des ministres a validé cette mesure. Auparavant, le gouvernement avait annoncé ces plafonds.",
       "stichpunkte": [
-       "Huit projets de loi pour une nouvelle agence",
-       "Crimes financiers, cybercriminalité, crime organisé",
-       "L'opposition réclame plus de garanties"
+       "Plafond des prix dès lundi",
+       "Snacks, fast-foods et restaurants concernés",
+       "Mesure validée par le Conseil"
       ]
      },
      "en": {
-      "sprechtext": "The National Crime Agency dominated Parliament this week. Eight bills would create a new investigation agency for financial crime, cybercrime and serious organised crime. The Prime Minister defended the reform for nearly 100 minutes, stressing that courts and the DPP would oversee it. The opposition demands more guarantees.",
+      "sprechtext": "From Monday, bottled water prices will be capped in snack bars, fast-food outlets and restaurants. The Cabinet approved the rule. Earlier, the government had announced these caps.",
       "stichpunkte": [
-       "Eight bills for a new investigation agency",
-       "Financial crime, cybercrime, organised crime",
-       "Opposition demands more guarantees"
+       "Price cap on bottled water from Monday",
+       "Snacks, fast-food and restaurants affected",
+       "Cabinet approved the rule"
+      ]
+     }
+    }
+   },
+   {
+    "id": "e-scooter-regeln",
+    "sendung": {
+     "de": {
+      "sprechtext": "Für E-Scooter und E-Bikes sollen neue Regeln kommen. Verkehrsminister Osman Mahomed kündigte ein eigenes Regelwerk an, das Zulassung, Versicherung und Verkehrsbeschränkungen betreffen soll. Konsultationen mit der Polizei und der Branche laufen bereits.",
+      "stichpunkte": [
+       "Neue Regeln für E-Scooter in Arbeit",
+       "Zulassung, Versicherung, Verkehrsbeschränkungen",
+       "Konsultationen mit Polizei laufen"
+      ]
+     },
+     "fr": {
+      "sprechtext": "De nouvelles règles pourraient s'appliquer aux trottinettes et vélos électriques. Le ministre des Transports prépare un cadre réglementaire sur l'immatriculation, l'assurance et les restrictions. Des consultations avec la police et le secteur ont déjà eu lieu.",
+      "stichpunkte": [
+       "Nouvelles règles en préparation",
+       "Immatriculation, assurance, restrictions",
+       "Consultations avec la police"
+      ]
+     },
+     "en": {
+      "sprechtext": "New rules could apply to e-scooters and e-bikes. The transport minister is drafting a framework on registration, insurance and traffic restrictions. Consultations with police and the sector have already taken place.",
+      "stichpunkte": [
+       "New e-scooter rules in preparation",
+       "Registration, insurance, restrictions",
+       "Consultations with police under way"
+      ]
+     }
+    }
+   },
+   {
+    "id": "invaliditaetsrente",
+    "sendung": {
+     "de": {
+      "sprechtext": "Die Kriterien für die Invaliditätsrente sollen überprüft werden. Das hat Ashok Subron am Tag der Menschen mit Behinderung angekündigt. Nach dem Zensus 2022 leben 86.607 Menschen mit Behinderung im Land, nur rund 6.900 haben eine Arbeit.",
+      "stichpunkte": [
+       "Kriterien für Invaliditätsrente werden überprüft",
+       "86.607 Menschen mit Behinderung im Land",
+       "Nur rund 6.900 davon haben Arbeit"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Les critères de la pension d'invalidité doivent être revus. Ashok Subron l'a annoncé. Selon le recensement de 2022, 86 607 personnes vivent avec un handicap, dont seulement 6 900 ont un emploi.",
+      "stichpunkte": [
+       "Critères de la pension d'invalidité à revoir",
+       "86 607 personnes handicapées recensées",
+       "Seulement 6 900 ont un emploi"
+      ]
+     },
+     "en": {
+      "sprechtext": "Criteria for the disability pension are to be reviewed. Ashok Subron announced it. The 2022 census counted 86,607 people with a disability, only about 6,900 in work.",
+      "stichpunkte": [
+       "Disability pension criteria under review",
+       "86,607 people with disabilities counted",
+       "Only about 6,900 in work"
       ]
      }
     }
    }
   ],
-  "kurz": [
-   {
-    "id": "fieber-aphteuse",
-    "text": {
-     "de": "Bei der Maul- und Klauenseuche wurde der Serotyp SAT 1 vorläufig nachgewiesen; La Réunion verschärft die Einfuhrkontrollen.",
-     "fr": "Fièvre aphteuse : sérotype SAT 1 identifié à titre préliminaire, contrôles renforcés à La Réunion.",
-     "en": "Foot-and-mouth: SAT 1 serotype preliminarily identified; La Réunion tightens import checks."
-    }
-   },
-   {
-    "id": "muelldeponie-mare-chicose",
-    "text": {
-     "de": "Die Deponie Mare-Chicose ist nach einem Lohnstreik erneut gestört.",
-     "fr": "La décharge de Mare-Chicose est de nouveau perturbée après une grève pour salaires.",
-     "en": "The Mare-Chicose landfill is disrupted again after a wage strike."
-    }
-   },
-   {
-    "id": "aerzte-unbezahlter-urlaub",
-    "text": {
-     "de": "Über 150 Ärzte sind im unbezahlten Urlaub für Studien im Ausland.",
-     "fr": "Plus de 150 médecins sont en congé sans solde pour étudier à l'étranger.",
-     "en": "Over 150 doctors are on unpaid leave to study abroad."
-    }
-   },
-   {
-    "id": "polizei-risikozulage",
-    "text": {
-     "de": "Die Risikozulage für Polizisten soll neu geregelt werden.",
-     "fr": "La prime de risque des policiers doit être révisée.",
-     "en": "Police risk allowances are to be revised."
-    }
-   },
-   {
-    "id": "rodrigues-budgetregel",
-    "text": {
-     "de": "Für Rodrigues soll eine eigene Haushaltsregel ins Kabinett.",
-     "fr": "Une règle budgétaire propre à Rodrigues ira bientôt en Conseil des ministres.",
-     "en": "Rodrigues is to get its own budget rule, soon before Cabinet."
-    }
-   }
-  ]
+  "kurz": []
  }
 }
