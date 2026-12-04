@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-04T09:40:00+04:00",
- "laeufe": 43,
+ "stand": "2026-12-04T11:40:00+04:00",
+ "laeufe": 44,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -5041,6 +5041,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "e-scooter-regeln",
+   "rubrik": "alltag",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Neue Regeln für E-Scooter und E-Bikes in Vorbereitung",
+   "erstellt": "2026-12-03T12:00:00+04:00",
+   "aktualisiert": "2026-12-03T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-03T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Neue Regeln für E-Scooter und E-Bikes in Vorbereitung",
+     "text": "Verkehrsminister Osman Mahomed kündigte an, dass sein Ministerium ein eigenes Regelwerk für Elektroroller und Elektrofahrräder erarbeitet. Es soll Zulassung, Versicherung und Verkehrsbeschränkungen betreffen. Mit der Polizei und Akteuren der Branche gab es bereits Konsultationen.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/3-strict-new-rules-target-e-scooters-and-e-bikes-across-mauritius-roads/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Un cadre réglementaire pour les trottinettes et vélos électriques",
+       "text": "Le ministre des Transports, Osman Mahomed, a annoncé que son ministère prépare un cadre réglementaire spécifique pour les trottinettes et vélos électriques. Il porterait sur l'immatriculation, l'assurance et les restrictions de circulation. Des consultations ont déjà eu lieu avec la police et le secteur."
+      },
+      "en": {
+       "titel": "Rules for e-scooters and e-bikes in preparation",
+       "text": "Transport Minister Osman Mahomed announced that his ministry is drafting a specific regulatory framework for e-scooters and e-bikes. It would cover registration, insurance and traffic restrictions. Consultations with the police and the sector have already taken place."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für E-Scooter und E-Bikes auf Mauritius sollen bald neue Regeln gelten. Verkehrsminister Osman Mahomed sagte, sein Ministerium arbeite an einem eigenen Regelwerk. Es soll Zulassung, Versicherung und Verkehrsbeschränkungen betreffen. Dazu gab es bereits Gespräche mit der Polizei und der Branche.",
+       "stichpunkte": [
+        "Regelwerk für E-Scooter und E-Bikes in Arbeit",
+        "Zulassung, Versicherung, Verkehrsbeschränkungen",
+        "Gespräche mit Polizei und Branche laufen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Des règles plus strictes pourraient bientôt s'appliquer aux trottinettes et vélos électriques à Maurice. Le ministre des Transports, Osman Mahomed, indique que son ministère prépare un cadre réglementaire. Il porterait sur l'immatriculation, l'assurance et les restrictions de circulation. Des consultations ont déjà eu lieu avec la police et le secteur.",
+       "stichpunkte": [
+        "Cadre réglementaire en préparation",
+        "Immatriculation, assurance, restrictions",
+        "Consultations avec la police et le secteur"
+       ]
+      },
+      "en": {
+       "sprechtext": "New rules could soon apply to e-scooters and e-bikes in Mauritius. Transport Minister Osman Mahomed says his ministry is drafting a specific regulatory framework. It would cover registration, insurance and traffic restrictions. Consultations with the police and the sector have already taken place.",
+       "stichpunkte": [
+        "Regulatory framework in preparation",
+        "Registration, insurance, traffic restrictions",
+        "Consultations with police and sector"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -5226,10 +5285,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-04T09:40:00+04:00",
-  "de": "Die Wasserreserven sind weiter gesunken: Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Der Premierminister ruft im Devisenmarkt zu Maßnahmen gegen das Zurückhalten von Devisen auf. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission.",
-  "fr": "Les réserves d'eau continuent de baisser : au 3 décembre, les sept principaux réservoirs étaient remplis à 42,9 %. Le Premier ministre cible la rétention de devises sur le marché des changes. Les syndicats s'opposent aux propositions de la commission sur les retraites.",
-  "en": "Water reserves keep falling: on 3 December the seven main reservoirs were only 42.9% full. The Prime Minister is targeting the retention of foreign currency on the forex market. Unions oppose the pension commission’s proposals."
+  "zeit": "2026-12-04T11:40:00+04:00",
+  "de": "Für E-Scooter und E-Bikes wird ein eigenes Regelwerk vorbereitet. Die Wasserreserven sind weiter gesunken: Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt. Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission.",
+  "fr": "Un cadre réglementaire pour les trottinettes et vélos électriques est en préparation. Les réserves d'eau continuent de baisser : au 3 décembre, les sept principaux réservoirs étaient remplis à 42,9 %. Les syndicats s'opposent aux propositions de la commission sur les retraites.",
+  "en": "A regulatory framework for e-scooters and e-bikes is in preparation. Water reserves keep falling: on 3 December the seven main reservoirs were 42.9% full. Unions oppose the pension commission’s proposals."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-02T21:40:00+04:00",
