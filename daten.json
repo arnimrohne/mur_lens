@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-05T06:10:00+04:00",
- "laeufe": 48,
+ "stand": "2026-12-05T09:40:00+04:00",
+ "laeufe": 49,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -5655,7 +5655,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-05T06:10:00+04:00",
+  "zeit": "2026-12-05T09:40:00+04:00",
   "de": "Die Notenbank warnt vor zwei nicht lizenzierten Banken. Auf den Straßen sind bisher 143 Menschen bei 139 Unfällen ums Leben gekommen. Die Reservoirs sind am 3. Dezember auf 42,9 Prozent gefallen.",
   "fr": "La Banque de Maurice met en garde contre deux entités non agréées. Les routes ont fait 143 morts dans 139 accidents. Les réservoirs d'eau étaient remplis à 42,9 % le 3 décembre.",
   "en": "The Bank of Mauritius warns against two unlicensed entities. The roads have claimed 143 lives in 139 accidents. Water reservoirs were 42.9% full on 3 December."
