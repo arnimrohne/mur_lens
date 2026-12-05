@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-05T17:36:29+04:00",
+ "stand": "2026-12-05T17:40:22+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3105,7 +3105,7 @@
   {
    "id": "energie-ceb",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-03T16:22:26+04:00",
+   "stand": "2026-12-05T17:40:22+04:00",
    "titel": {
     "de": "Strom und CEB",
     "fr": "Électricité et CEB",
@@ -3589,6 +3589,20 @@
      "en": "/bilder/lernvideo-strom-en.jpg",
      "fr": "/bilder/lernvideo-strom-fr.jpg"
     }
+   },
+   "bild": {
+    "src": "https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/bilder/energie-ceb.jpg",
+    "breite": 1920,
+    "hoehe": 1440,
+    "alt": {
+     "de": "Kraftwerk Saint-Louis auf Mauritius: ein Strommast und Schornsteine vor bewölktem Himmel.",
+     "fr": "Centrale de Saint-Louis à Maurice : un pylône électrique et des cheminées sous un ciel nuageux.",
+     "en": "Saint Louis power station in Mauritius: a pylon and chimneys under a cloudy sky."
+    },
+    "urheber": "GregRoquette",
+    "seite": "https://commons.wikimedia.org/wiki/File:Saint_Louis_power_station.jpg",
+    "lizenz": "CC BY-SA 4.0",
+    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
