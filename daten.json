@@ -1,8 +1,67 @@
 {
  "schema": 1,
- "stand": "2026-12-05T17:25:00+04:00",
- "laeufe": 52,
+ "stand": "2026-12-05T21:40:00+04:00",
+ "laeufe": 53,
  "topics": [
+  {
+   "id": "kabinett-4-dezember",
+   "rubrik": "politik",
+   "titel": "Kabinett beschließt Cyber-Zelle, Fischereigebühren und Pflegeheim-Regeln",
+   "status": "aktiv",
+   "erstellt": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Kabinett beschließt Cyber-Zelle, Fischereigebühren und Pflegeheim-Regeln",
+     "text": "Der Ministerrat hat am Freitag, 4. Dezember, mehrere Beschlüsse gefasst.\n\nLaut Regierung wird eine neue Cyber-Zelle „Cyber at 86999“ eingerichtet, die ab dem 10. Dezember das bisherige System MAUCORS Plus ablöst. Außerdem beschloss das Kabinett neue Fischereigebühren, die nationale Flotten begünstigen, sowie geänderte Regeln für Residential Care Homes.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4253"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titre": "Le Cabinet crée une cellule cyber, revoit les redevances de pêche et les règles des maisons de soins",
+       "text": "Le Conseil des ministres a pris plusieurs décisions vendredi 4 décembre.\n\nSelon le gouvernement, une nouvelle cellule « Cyber at 86999 » remplacera à partir du 10 décembre le dispositif MAUCORS Plus. Le Cabinet a également approuvé de nouvelles redevances de pêche favorisant les flottes nationales, ainsi que des règles modifiées pour les Residential Care Homes."
+      },
+      "en": {
+       "titre": "Cabinet creates cyber unit, revises fishing fees and care home rules",
+       "text": "The Cabinet took several decisions on Friday 4 December.\n\nAccording to the government, a new unit called \"Cyber at 86999\" will replace MAUCORS Plus from 10 December. The Cabinet also approved new fishing fees that favour national fleets, as well as amended rules for residential care homes."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung hat am Freitag mehrere Beschlüsse gefasst. Eine neue Cyber-Zelle mit dem Namen Cyber at 86999 soll gegen Cyberkriminalität vorgehen. Sie löst ab dem 10. Dezember das bisherige System MAUCORS Plus ab. Außerdem gelten künftig neue Gebühren für Fischereilizenzen, die nationale Flotten begünstigen. Auch die Regeln für Pflegeheime werden angepasst.",
+       "stichpunkte": [
+        "Neue Cyber-Zelle ab 10. Dezember",
+        "Fischereigebühren begünstigen nationale Flotten",
+        "Angepasste Regeln für Pflegeheime"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Conseil des ministres a pris plusieurs décisions vendredi. Une nouvelle cellule contre la cybercriminalité, baptisée Cyber at 86999, remplacera à partir du 10 décembre le dispositif MAUCORS Plus. De nouvelles redevances de pêche favorisent les flottes nationales. Les règles applicables aux Residential Care Homes sont également modifiées.",
+       "stichpunkte": [
+        "Nouvelle cellule Cyber at 86999 dès le 10 décembre",
+        "Redevances de pêche favorisant les flottes nationales",
+        "Règles modifiées pour les Residential Care Homes"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Cabinet took several decisions on Friday. A new cybercrime unit, called Cyber at 86999, will replace MAUCORS Plus from 10 December. New fishing licence fees favour national fleets. Rules for residential care homes are also being amended.",
+       "stichpunkte": [
+        "New cybercrime unit from 10 December",
+        "Fishing fees favour national fleets",
+        "Amended rules for residential care homes"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "3g-abschaltung",
    "aktualisiert": "2026-11-26T12:00:00+04:00",
@@ -5996,10 +6055,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-05T17:25:00+04:00",
-  "de": "Trotz der jüngsten Regenfälle sind die sieben wichtigsten Reservoirs nur leicht gestiegen, am 4. Dezember waren sie zu 42,9 Prozent gefüllt. Die Notenbank warnt vor zwei nicht lizenzierten Banken. Die Dorfratswahlen könnten bis August 2027 verschoben werden.",
-  "fr": "Malgré les pluies récentes, les sept principaux réservoirs ne sont remplis qu'à 42,9 % le 4 décembre. La Banque de Maurice met en garde contre deux entités non agréées. Les élections villageoises pourraient être reportées jusqu'en août 2027.",
-  "en": "Despite recent rain, the seven main reservoirs were only 42.9% full on 4 December. The Bank of Mauritius warns against two unlicensed entities. Village council elections could be pushed back to August 2027."
+  "zeit": "2026-12-05T21:40:00+04:00",
+  "de": "Das Kabinett hat am Freitag eine neue Cyber-Zelle und neue Fischereigebühren beschlossen. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die sieben Hauptreservoirs trotz jüngster Regenfälle nur zu 42,9 Prozent gefüllt.",
+  "fr": "Vendredi, le Conseil des ministres a décidé la création d’une cellule contre la cybercriminalité et de nouvelles redevances de pêche. Malgré les récentes pluies, les sept principaux réservoirs étaient remplis à 42,9 % le 4 décembre.",
+  "en": "On Friday the Cabinet approved a new cybercrime unit and new fishing fees. Despite recent rain, the seven main reservoirs were 42.9% full on 4 December."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
