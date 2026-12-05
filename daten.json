@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-05T15:55:00+04:00",
- "laeufe": 51,
+ "stand": "2026-12-05T17:25:00+04:00",
+ "laeufe": 52,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -2028,8 +2028,86 @@
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Fünf neue Bohrungen sollen Wasserversorgung im Dezember stärken",
+   "titel": "Leichte Entspannung bei zwei Reservoirs trotz Regen",
    "updates": [
+    {
+     "zeit": "2026-12-05T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Leichte Entspannung bei zwei Reservoirs trotz Regen",
+     "text": "Nach den jüngsten Regenfällen hat sich die Lage nur wenig verbessert. Nur La Nicolière und La Ferme sind leicht gestiegen. Insgesamt sind die sieben wichtigsten Reservoirs am 4. Dezember zu 42,9 Prozent gefüllt, ein Jahr zuvor waren es 66,8 Prozent.\n\nDie Wasserbehörde CWA sieht vorerst keinen Anlass für neue Einschränkungen. Mare-aux-Vacoas steht unter besonderer Beobachtung. Rund zehn neue Bohrungen, teils von privaten Betreibern, unterstützen die Versorgung.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/eau-point-de-repit-pour-nos-reservoirs-malgre-les-recentes-pluies"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Léger répit pour deux réservoirs malgré la pluie",
+       "text": "Après les pluies récentes, la situation s'est peu améliorée. Seuls La Nicolière et La Ferme ont légèrement progressé. Le 4 décembre, les sept principaux réservoirs étaient remplis à 42,9 %, contre 66,8 % un an plus tôt.\n\nLa CWA n'envisage pas de nouvelles restrictions pour le moment. Mare-aux-Vacoas reste sous haute surveillance. Une dizaine de forages, dont certains privés, soutiennent l'approvisionnement."
+      },
+      "en": {
+       "titel": "Slight relief for two reservoirs despite rain",
+       "text": "After recent rain the situation has improved only slightly. Only La Nicolière and La Ferme rose. On 4 December the seven main reservoirs were 42.9% full, against 66.8% a year earlier.\n\nThe CWA sees no need for new restrictions for now. Mare-aux-Vacoas remains under close watch. About ten boreholes, some privately run, are supporting supply."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach den Regenfällen hat sich der Wasserstand nur wenig verbessert. Die sieben großen Reservoirs waren am 4. Dezember zu 42,9 Prozent gefüllt, vor einem Jahr waren es 66,8 Prozent. Die Wasserbehörde sieht vorerst keinen Anlass für neue Einschränkungen. Mare-aux-Vacoas bleibt unter besonderer Beobachtung.",
+       "stichpunkte": [
+        "Reservoirs bei 42,9 % nach Regen kaum besser",
+        "Vor einem Jahr noch 66,8 %",
+        "Keine neuen Einschränkungen vorerst"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après les pluies, la situation de l'eau s'est à peine améliorée. Le 4 décembre, les sept réservoirs principaux étaient remplis à 42,9 pour cent, contre 66,8 pour cent un an plus tôt. La CWA n'envisage pas de nouvelles restrictions pour le moment. Auparavant, cinq forages avaient été annoncés pour décembre.",
+       "stichpunkte": [
+        "Réservoirs à 42,9 %, à peine mieux",
+        "66,8 % un an plus tôt",
+        "Pas de nouvelles restrictions pour l'instant"
+       ]
+      },
+      "en": {
+       "sprechtext": "After the rain the water situation has barely improved. On 4 December the seven main reservoirs were 42.9 per cent full, against 66.8 per cent a year earlier. The CWA sees no need for new restrictions for now. Mare-aux-Vacoas remains under close watch.",
+       "stichpunkte": [
+        "Reservoirs at 42.9%, barely better",
+        "66.8% a year earlier",
+        "No new restrictions for now"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand der sieben Hauptreservoirs",
+       "fr": "Taux de remplissage des sept principaux réservoirs",
+       "en": "Fill level of the seven main reservoirs"
+      },
+      "werte": [
+       {
+        "wert": 66.8,
+        "label": {
+         "de": "4.12.2025",
+         "fr": "4 déc. 2025",
+         "en": "4 Dec 2025"
+        }
+       },
+       {
+        "wert": 42.9,
+        "hervor": true,
+        "label": {
+         "de": "4.12.2026",
+         "fr": "4 déc. 2026",
+         "en": "4 Dec 2026"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "laut Défi Media (Water Resources Commission)"
+     }
+    },
     {
      "zeit": "2026-12-05T12:00:00+04:00",
      "nurDatum": true,
@@ -4634,7 +4712,7 @@
   {
    "id": "muelldeponie-mare-chicose",
    "rubrik": "umwelt",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Deponie Mare-Chicose erneut gestört",
    "erstellt": "2026-12-01T12:00:00+04:00",
@@ -5918,10 +5996,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-05T15:55:00+04:00",
-  "de": "Die Dorfratswahlen könnten bis August 2027 verschoben werden. Die Wasserversorgung soll durch fünf neue Bohrungen im Dezember verstärkt werden. Der Staat nahm im dritten Quartal rund 3,3 Milliarden Rupien an Treibstoffsteuern ein.",
-  "fr": "Les élections villageoises pourraient être reportées jusqu'en août 2027. Cinq forages doivent renforcer l'approvisionnement en eau en décembre. L'État a encaissé environ Rs 3,3 milliards de taxes sur les carburants au troisième trimestre.",
-  "en": "Village council elections could be pushed back to August 2027. Five boreholes are due to strengthen water supply in December. The state collected about Rs 3.3 billion in fuel taxes in the third quarter."
+  "zeit": "2026-12-05T17:25:00+04:00",
+  "de": "Trotz der jüngsten Regenfälle sind die sieben wichtigsten Reservoirs nur leicht gestiegen, am 4. Dezember waren sie zu 42,9 Prozent gefüllt. Die Notenbank warnt vor zwei nicht lizenzierten Banken. Die Dorfratswahlen könnten bis August 2027 verschoben werden.",
+  "fr": "Malgré les pluies récentes, les sept principaux réservoirs ne sont remplis qu'à 42,9 % le 4 décembre. La Banque de Maurice met en garde contre deux entités non agréées. Les élections villageoises pourraient être reportées jusqu'en août 2027.",
+  "en": "Despite recent rain, the seven main reservoirs were only 42.9% full on 4 December. The Bank of Mauritius warns against two unlicensed entities. Village council elections could be pushed back to August 2027."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
