@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-05T16:22:38+04:00",
+ "stand": "2026-12-05T17:36:29+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -522,7 +522,7 @@
   {
    "id": "chagos",
    "rubrik": "politik",
-   "stand": "2026-12-02T12:36:43+04:00",
+   "stand": "2026-12-05T17:36:29+04:00",
    "titel": {
     "de": "Das Chagos-Archipel",
     "fr": "L'archipel des Chagos",
@@ -1202,6 +1202,19 @@
      "en": "/bilder/lernvideo-chagos-en.jpg",
      "fr": "/bilder/lernvideo-chagos-fr.jpg"
     }
+   },
+   "bild": {
+    "src": "https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/bilder/chagos.jpg",
+    "breite": 1920,
+    "hoehe": 1133,
+    "alt": {
+     "de": "Küste eines Atolls im Indischen Ozean unter dunklen Wolken; am Himmel fliegt ein Flugzeug in Richtung Diego Garcia.",
+     "fr": "Côte d'un atoll de l'océan Indien sous des nuages sombres ; un avion survole le ciel au-dessus de Diego Garcia.",
+     "en": "Coastline of an atoll in the Indian Ocean under dark clouds, with an aircraft flying overhead at Diego Garcia."
+    },
+    "urheber": "U.S. Air Force photo by 1st Lt. Michael Hardy",
+    "seite": "https://commons.wikimedia.org/wiki/File:B-2_Spirit_arrives_at_Naval_Support_Facility_Diego_Garcia_(6306307).jpg",
+    "lizenz": "Public domain"
    }
   },
   {
