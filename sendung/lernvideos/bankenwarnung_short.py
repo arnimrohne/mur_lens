@@ -508,7 +508,7 @@ TEXTE = {
 }
 # Wort-Anker je Szene (deutsches, englisches, französisches Wort); siehe lernvideos/strom.py
 ANKER: dict[int, list[tuple[str, str, str]]] = {
-    1: [('falsche', 'fake', 'fausses')],
+    1: [('Banken', 'banks', 'banques')],
     2: [('zwei', 'two', 'deux'), ('und', 'and', 'et')],
     3: [('zugelassene', 'licensed', 'agréées'), ('Kredite', 'loans.', 'prêts.')],
     4: [('zugelassen', 'licensed', 'agréée'), ('reguliert.', 'regulated.', 'réglementée.')],
@@ -516,7 +516,7 @@ ANKER: dict[int, list[tuple[str, str, str]]] = {
     6: [('Betrug', 'fraud', 'escroquerie'), ('illegale', 'illegal', 'illicites.')],
     7: [('Bankdaten,', 'details,', 'bancaires,'), ('Passwörter', 'passwords', 'passe'), ('Unbekannte', 'strangers.', 'inconnus.'),
         ('Links', 'links.', 'liens')],
-    8: [('nie', 'never', 'jamais'), ('Telefon', 'phone', 'téléphone')],
+    8: [('nie', 'never', 'jamais')],
     9: [('Polizei', 'police', 'police.'), ('Notenbank', 'bank', 'Maurice')],
     10: [],
 }
