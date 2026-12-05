@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-05T09:40:00+04:00",
- "laeufe": 49,
+ "stand": "2026-12-05T11:40:00+04:00",
+ "laeufe": 50,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -2024,12 +2024,98 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-05T12:00:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Reservoirs sinken auf 42,9 Prozent",
+   "titel": "Fünf neue Bohrungen sollen Wasserversorgung im Dezember stärken",
    "updates": [
+    {
+     "zeit": "2026-12-05T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Fünf neue Bohrungen sollen Wasserversorgung im Dezember stärken",
+     "text": "Laut Le Mauricien sollen fünf Bohrungen im Dezember die Wasserversorgung verstärken. Der Füllstand der wichtigsten Reservoirs lag am 3. Dezember bei 42,9 Prozent.\n\nEinzelne Stauseen sind deutlich schwächer: Mare-aux-Vacoas stand bei 30,9 Prozent, La Nicolière bei 48,9 Prozent.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/crise-de-leau-cinq-forages-pour-renforcer-lapprovisionnement-en-decembre/724899/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Cinq forages pour renforcer l’approvisionnement en décembre",
+       "text": "Selon Le Mauricien, cinq forages doivent renforcer l'approvisionnement en eau en décembre. Au 3 décembre, le taux de remplissage des principaux réservoirs atteignait 42,9 %.\n\nMare-aux-Vacoas n'affichait que 30,9 %, contre 48,9 % pour La Nicolière."
+      },
+      "en": {
+       "titel": "Five boreholes to strengthen supply in December",
+       "text": "According to Le Mauricien, five boreholes are to strengthen water supply in December. On 3 December the main reservoirs stood at 42.9% full.\n\nMare-aux-Vacoas was at 30.9%, against 48.9% for La Nicolière."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Laut Le Mauricien sollen fünf neue Bohrungen die Wasserversorgung im Dezember stärken. Die Reservoirs waren am 3. Dezember insgesamt zu 42,9 Prozent gefüllt. Mare-aux-Vacoas war nur zu 30,9 Prozent gefüllt, La Nicolière zu 48,9 Prozent. Zuvor hatte ein Pflanzer im Süden unerlaubt Trinkwasser entnommen.",
+       "stichpunkte": [
+        "Fünf neue Bohrungen im Dezember",
+        "Mare-aux-Vacoas nur 30,9 %",
+        "La Nicolière bei 48,9 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Selon Le Mauricien, cinq forages doivent renforcer l'approvisionnement en décembre. Au 3 décembre, les réservoirs étaient remplis à 42,9 pour cent. Mare-aux-Vacoas n'atteignait que 30,9 pour cent, La Nicolière 48,9. Auparavant, un planteur du Sud avait été surpris à puiser de l'eau potable.",
+       "stichpunkte": [
+        "Cinq forages prévus en décembre",
+        "Mare-aux-Vacoas seulement 30,9 %",
+        "La Nicolière à 48,9 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "According to Le Mauricien, five boreholes should strengthen supply in December. On 3 December the reservoirs were 42.9 per cent full overall. Mare-aux-Vacoas was only 30.9 per cent full, La Nicolière 48.9. Earlier, a planter in the south had been caught drawing drinking water.",
+       "stichpunkte": [
+        "Five boreholes due in December",
+        "Mare-aux-Vacoas only 30.9%",
+        "La Nicolière at 48.9%"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand ausgewählter Reservoirs",
+       "fr": "Taux de remplissage de réservoirs choisis",
+       "en": "Fill level of selected reservoirs"
+      },
+      "werte": [
+       {
+        "wert": 30.9,
+        "label": {
+         "de": "Mare-aux-Vacoas",
+         "fr": "Mare-aux-Vacoas",
+         "en": "Mare-aux-Vacoas"
+        }
+       },
+       {
+        "wert": 42.9,
+        "hervor": true,
+        "label": {
+         "de": "Gesamt (7 Reservoirs)",
+         "fr": "Total (7 réservoirs)",
+         "en": "Total (7 reservoirs)"
+        }
+       },
+       {
+        "wert": 48.9,
+        "label": {
+         "de": "La Nicolière",
+         "fr": "La Nicolière",
+         "en": "La Nicolière"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "Le Mauricien (Angaben zum 3. Dezember)"
+     }
+    },
     {
      "zeit": "2026-12-04T12:00:00+04:00",
      "nurDatum": true,
@@ -5470,6 +5556,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "treibstoff-steuern-subventionen",
+   "rubrik": "wirtschaft",
+   "status": "aktiv",
+   "gewicht": 4,
+   "titel": "Staat nimmt Rs 3,3 Mrd. aus Treibstoff-Steuern ein",
+   "erstellt": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Staat nimmt Rs 3,3 Mrd. aus Treibstoff-Steuern ein",
+     "text": "Der Staat hat von Juli bis September 2026 rund 3,3 Milliarden Rupien an Verbrauchsteuern und Mehrwertsteuer auf Diesel und Benzin eingenommen. Das waren etwa so viel wie im Vorjahreszeitraum.\n\nIm gleichen Zeitraum zahlte der Staat laut Regierung rund 1,06 Milliarden Rupien an Subventionen, unter anderem für Reis, Mehl und Flüssiggas. Das waren gut 12 Prozent weniger als ein Jahr zuvor.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/carburants-letat-encaisse-rs-33-milliards-de-taxes-et-debourse-plus-dun-milliard-en-subventions"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "L’État encaisse Rs 3,3 milliards de taxes sur les carburants",
+       "text": "De juillet à septembre 2026, l'État a encaissé environ Rs 3,3 milliards de droits d'accise et de TVA sur le gasoil et l'essence, un montant proche de celui de l'année précédente.\n\nSur la même période, il a versé environ Rs 1,06 milliard de subventions, notamment sur le riz, la farine et le GPL, soit environ 12 pour cent de moins qu'un an plus tôt."
+      },
+      "en": {
+       "titel": "State collects Rs 3.3 billion in fuel taxes",
+       "text": "From July to September 2026, the state collected around Rs 3.3 billion in excise duty and VAT on diesel and petrol, close to the previous year’s level.\n\nIn the same period it paid about Rs 1.06 billion in subsidies, including on rice, flour and LPG, around 12% less than a year earlier."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Staat hat von Juli bis September rund 3,3 Milliarden Rupien an Steuern auf Diesel und Benzin eingenommen. Im gleichen Zeitraum zahlte er rund 1,06 Milliarden Rupien an Subventionen, unter anderem für Reis, Mehl und Flüssiggas. Die Subventionen lagen damit gut zwölf Prozent unter dem Vorjahreswert.",
+       "stichpunkte": [
+        "Rs 3,3 Mrd. Steuern auf Treibstoff",
+        "Rs 1,06 Mrd. Subventionen, u. a. Reis und Gas",
+        "Subventionen gut 12 % niedriger"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L'État a encaissé environ Rs 3,3 milliards de taxes sur le gasoil et l'essence de juillet à septembre. Sur la même période, il a versé environ Rs 1,06 milliard de subventions, notamment sur le riz, la farine et le gaz. Les subventions ont reculé d'environ 12 pour cent.",
+       "stichpunkte": [
+        "Rs 3,3 Md de taxes sur les carburants",
+        "Rs 1,06 Md de subventions, riz et gaz",
+        "Subventions en baisse d'environ 12 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "The state collected about Rs 3.3 billion in fuel taxes from July to September. In the same period it paid about Rs 1.06 billion in subsidies, including on rice and gas. Subsidies were about 12 per cent lower than a year earlier.",
+       "stichpunkte": [
+        "Rs 3.3 billion fuel taxes",
+        "Rs 1.06 billion subsidies, rice and gas",
+        "Subsidies about 12% lower"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -5655,10 +5800,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-05T09:40:00+04:00",
-  "de": "Die Notenbank warnt vor zwei nicht lizenzierten Banken. Auf den Straßen sind bisher 143 Menschen bei 139 Unfällen ums Leben gekommen. Die Reservoirs sind am 3. Dezember auf 42,9 Prozent gefallen.",
-  "fr": "La Banque de Maurice met en garde contre deux entités non agréées. Les routes ont fait 143 morts dans 139 accidents. Les réservoirs d'eau étaient remplis à 42,9 % le 3 décembre.",
-  "en": "The Bank of Mauritius warns against two unlicensed entities. The roads have claimed 143 lives in 139 accidents. Water reservoirs were 42.9% full on 3 December."
+  "zeit": "2026-12-05T11:40:00+04:00",
+  "de": "Am 3. Dezember lag der Füllstand der wichtigsten Reservoirs bei 42,9 Prozent, fünf neue Bohrungen sollen im Dezember helfen. Der Staat nahm im dritten Quartal rund 3,3 Milliarden Rupien an Treibstoffsteuern ein. Die Notenbank warnt vor zwei nicht lizenzierten Banken.",
+  "fr": "Au 3 décembre, les réservoirs principaux étaient remplis à 42,9 %, et cinq forages doivent renforcer l'approvisionnement. L'État a encaissé environ Rs 3,3 milliards de taxes sur les carburants au troisième trimestre. La Banque de Maurice met en garde contre deux entités non agréées.",
+  "en": "On 3 December the main reservoirs were 42.9% full, and five boreholes are due to help in December. The state collected about Rs 3.3 billion in fuel taxes in the third quarter. The Bank of Mauritius warns against two unlicensed entities."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
