@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-04T21:40:00+04:00",
- "laeufe": 47,
+ "stand": "2026-12-05T06:10:00+04:00",
+ "laeufe": 48,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -4836,7 +4836,7 @@
   {
    "id": "versorgung-nahost",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 4,
    "titel": "Versorgung: Drei Monate Vorrat an wichtigen Produkten laut Regierung",
    "erstellt": "2026-12-02T06:00:00+04:00",
@@ -4895,7 +4895,7 @@
   {
    "id": "polizei-risikozulage",
    "rubrik": "justiz",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Neue Risikozulage für Polizisten: bis 2.080 Rupien im Monat",
    "erstellt": "2026-12-02T06:00:00+04:00",
@@ -4954,7 +4954,7 @@
   {
    "id": "vermisstensuche-quatre-bornes",
    "rubrik": "justiz",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 2,
    "ort": "Quatre-Bornes",
    "titel": "Vermisst seit 24. November: Kavita Bissessur",
@@ -5352,6 +5352,124 @@
      }
     }
    ]
+  },
+  {
+   "id": "warnung-unlizenzierte-banken",
+   "rubrik": "wirtschaft",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Notenbank warnt vor zwei nicht lizenzierten Banken",
+   "erstellt": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Notenbank warnt vor zwei nicht lizenzierten Banken",
+     "text": "Die Bank of Mauritius warnt vor den Namen „MAURITIUS UNITÉ BANK“ und „ONE BANK“. Beide sind nach ihrer Mitteilung weder zugelassen noch reguliert, um Bankgeschäfte in Mauritius zu betreiben.\n\nDie Notenbank rät, keine Bankdaten, Passwörter oder PIN-Codes an unbekannte Stellen weiterzugeben. Wer mit diesen Stellen Geschäfte macht, riskiert Betrug und mögliche Verwicklung in illegale Transaktionen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/faux-prets-fausses-banques-la-banque-de-maurice-sonne-lalerte-contre-mauritius-unite-bank-et-one-bank"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La BoM alerte contre deux entités non agréées",
+       "text": "La Banque de Maurice met en garde contre « MAURITIUS UNITÉ BANK » et « ONE BANK ». Ces deux entités ne sont ni agréées ni réglementées pour exercer des activités bancaires à Maurice.\n\nLa BoM recommande de ne jamais communiquer ses coordonnées bancaires, mots de passe ou codes PIN à des inconnus. Les transactions avec ces entités exposent à des escroqueries et à une possible implication dans des opérations illicites."
+      },
+      "en": {
+       "titel": "Central bank warns against two unlicensed banks",
+       "text": "The Bank of Mauritius warns against “MAURITIUS UNITÉ BANK” and “ONE BANK”. According to the central bank, neither is licensed or regulated to carry on banking business in Mauritius.\n\nIt advises never to share bank details, passwords or PIN codes with unknown parties. Dealings with these entities expose people to fraud and possible involvement in illicit transactions."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Notenbank warnt vor zwei Namen, die keine Bankzulassung haben: Mauritius Unité Bank und One Bank. Wer dort Geschäfte macht, riskiert Betrug. Die Bank rät, niemals Bankdaten, Passwörter oder PIN-Codes an Unbekannte weiterzugeben.",
+       "stichpunkte": [
+        "Warnung vor zwei nicht lizenzierten Banken",
+        "Kein Bankgeschäft ohne Zulassung erlaubt",
+        "Keine Bankdaten an Unbekannte weitergeben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice met en garde contre deux entités sans agrément. Traiter avec elles expose à des escroqueries. La banque recommande de ne jamais communiquer de coordonnées bancaires, mots de passe ou codes PIN.",
+       "stichpunkte": [
+        "Mise en garde contre deux entités non agréées",
+        "Pas d'activité bancaire sans agrément",
+        "Ne jamais donner ses données bancaires"
+       ]
+      },
+      "en": {
+       "sprechtext": "The central bank warns against two entities that have no banking licence. Dealing with them exposes people to fraud. It advises never to share bank details, passwords or PIN codes.",
+       "stichpunkte": [
+        "Warning against two unlicensed banks",
+        "No banking without a licence",
+        "Never share bank details"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "verkehrstote-punktesystem",
+   "rubrik": "alltag",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "143 Verkehrstote: Kritik am Punktesystem im Führerschein",
+   "erstellt": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "143 Verkehrstote: Kritik am Punktesystem im Führerschein",
+     "text": "Bisher sind 143 Menschen bei 139 Unfällen ums Leben gekommen. Die Zahl beunruhigt besonders vor den Festtagen.\n\nExperten bezweifeln, dass das Punktesystem im Führerschein allein wirkt. Sie plädieren für zusätzliche Maßnahmen wie Aufklärung und Schulungen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/143-morts-sur-nos-routes-le-permis-a-points-sous-le-feu-des-critiques/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "143 morts sur les routes : le permis à points critiqué",
+       "text": "Le bilan s'alourdit : 139 accidents ont déjà fait 143 morts. Cette hausse suscite de vives inquiétudes, à l'approche des fêtes.\n\nDes experts doutent que le permis à points suffise. Ils plaident pour des mesures complémentaires, comme la sensibilisation et la formation."
+      },
+      "en": {
+       "titel": "143 road deaths: criticism of the driving licence points system",
+       "text": "The toll keeps rising: 139 accidents have claimed 143 lives so far. The figure is causing serious concern ahead of the festive season.\n\nExperts doubt that the points system alone is enough. They call for complementary measures such as awareness and training."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sind bisher 143 Menschen bei 139 Unfällen ums Leben gekommen. Die Zahl wächst, besonders vor den Festtagen. Experten bezweifeln, dass das Punktesystem im Führerschein allein wirkt. Sie fordern Aufklärung und Schulungen als Ergänzung.",
+       "stichpunkte": [
+        "143 Verkehrstote bei 139 Unfällen",
+        "Zweifel, ob Punktesystem allein wirkt",
+        "Aufklärung und Schulungen gefordert"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le bilan routier s'alourdit : 139 accidents ont déjà fait 143 morts. Des experts doutent que le permis à points suffise à lui seul. Ils réclament des mesures complémentaires comme la sensibilisation et la formation.",
+       "stichpunkte": [
+        "143 morts dans 139 accidents",
+        "Doutes sur le seul permis à points",
+        "Sensibilisation et formation demandées"
+       ]
+      },
+      "en": {
+       "sprechtext": "The road toll is rising: 139 accidents have claimed 143 lives. Experts doubt the points system alone is enough. They call for complementary measures such as awareness and training.",
+       "stichpunkte": [
+        "143 deaths in 139 accidents",
+        "Doubts about points system alone",
+        "Awareness and training called for"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -5537,10 +5655,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-04T21:40:00+04:00",
-  "de": "Die Reservoirs sind am 3. Dezember auf 42,9 Prozent gefallen. Der Premier will Händler stärker kontrollieren, die Dollar horten. Ab Montag gelten Preisobergrenzen für Mineralwasser in Restaurants.",
-  "fr": "Les réservoirs d'eau sont tombés à 42,9 % le 3 décembre. Le Premier ministre veut mieux contrôler les opérateurs qui thésaurisent des dollars. Dès lundi, des plafonds de prix s'appliquent à l'eau minérale dans les restaurants.",
-  "en": "Reservoirs fell to 42.9% on 3 December. The Prime Minister wants tighter control of operators hoarding dollars. From Monday, price caps apply to bottled water in restaurants."
+  "zeit": "2026-12-05T06:10:00+04:00",
+  "de": "Die Notenbank warnt vor zwei nicht lizenzierten Banken. Auf den Straßen sind bisher 143 Menschen bei 139 Unfällen ums Leben gekommen. Die Reservoirs sind am 3. Dezember auf 42,9 Prozent gefallen.",
+  "fr": "La Banque de Maurice met en garde contre deux entités non agréées. Les routes ont fait 143 morts dans 139 accidents. Les réservoirs d'eau étaient remplis à 42,9 % le 3 décembre.",
+  "en": "The Bank of Mauritius warns against two unlicensed entities. The roads have claimed 143 lives in 139 accidents. Water reservoirs were 42.9% full on 3 December."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
