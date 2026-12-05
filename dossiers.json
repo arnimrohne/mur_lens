@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "stand": "2026-12-04T07:06:33+04:00",
+ "stand": "2026-12-05T12:36:10+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
    "rubrik": "umwelt",
-   "stand": "2026-12-04T07:06:33+04:00",
+   "stand": "2026-12-05T12:36:10+04:00",
    "titel": {
     "de": "Wasserversorgung auf Mauritius",
     "fr": "L'approvisionnement en eau à Maurice",
@@ -47,15 +47,6 @@
       "de": "In Mare-aux-Vacoas entsteht im Sumpfland ein erster, ein Meter hoher Damm: der Beginn des ältesten Reservoirs der Insel.",
       "fr": "À Mare-aux-Vacoas, un premier barrage d'un mètre de haut est construit dans une zone marécageuse : c'est le début du plus ancien réservoir de l'île.",
       "en": "At Mare-aux-Vacoas a first dam, one metre high, is built on marshy land, the start of the island's oldest reservoir."
-     },
-     "quelle": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx"
-    },
-    {
-     "datum": "2002",
-     "text": {
-      "de": "Der Midlands-Damm wird fertiggestellt; er dient als Puffer für das Reservoir La Nicolière.",
-      "fr": "Le barrage de Midlands est achevé ; il sert de réserve tampon pour le réservoir de La Nicolière.",
-      "en": "The Midlands Dam is completed as buffer storage for La Nicolière reservoir."
      },
      "quelle": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx"
     },
@@ -146,6 +137,19 @@
       "en": "The seven main reservoirs are 42.9% full, about 39.6 million cubic metres. That is 10 percentage points below the average (52.9%) and well below a year earlier (67.2%). On 26 November the level was still 44%."
      },
      "quelle": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/"
+    },
+    {
+     "datum": "4.12.2026",
+     "datumI18n": {
+      "fr": "4 déc. 2026",
+      "en": "4 Dec 2026"
+     },
+     "text": {
+      "de": "Nach der Kabinettssitzung vom 4. Dezember sollen fünf Bohrungen die Versorgung stärken. Zwei sind seit dieser Woche für Goodlands, Roche-Terre und Grand-Gaube in Betrieb, drei weitere in Médine sollen bis zum 22. Dezember folgen. Mare-aux-Vacoas steht am 3. Dezember bei 30,9 Prozent, La Nicolière bei 48,9 Prozent.",
+      "fr": "Après le Conseil des ministres du 4 décembre, cinq forages doivent renforcer l'approvisionnement. Deux sont opérationnels depuis cette semaine pour Goodlands, Roche-Terre et Grand-Gaube ; trois autres à Médine doivent suivre d'ici au 22 décembre. Au 3 décembre, Mare-aux-Vacoas est à 30,9 % et La Nicolière à 48,9 %.",
+      "en": "Following the Cabinet meeting of 4 December, five boreholes are meant to strengthen supply. Two have been operating since this week for Goodlands, Roche-Terre and Grand-Gaube; three more at Médine are due by 22 December. On 3 December Mare-aux-Vacoas stood at 30.9% and La Nicolière at 48.9%."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/crise-de-leau-cinq-forages-pour-renforcer-lapprovisionnement-en-decembre/724899/"
     }
    ],
    "akteure": [
@@ -496,6 +500,10 @@
     {
      "name": "Ionnews – Reservoirs 3. Dezember 2026",
      "url": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/"
+    },
+    {
+     "name": "Le Mauricien",
+     "url": "https://www.lemauricien.com/actualites/crise-de-leau-cinq-forages-pour-renforcer-lapprovisionnement-en-decembre/724899/"
     }
    ],
    "video": {
