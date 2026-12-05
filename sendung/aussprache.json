@@ -87,9 +87,18 @@
       "Fort George": "[[ fˈɔrt dʒˈɔrdʒ ]]",
       "Bagasse": "[[ baɡˈasə ]]",
       "Stromsparen": "[[ ʃtrˈoːmʃpˌaːrən ]]",
-      "Schweröl": "[[ ʃvˈeːɾ ˈøːl ]]"
+      "Schweröl": "[[ ʃvˈeːɾ ˈøːl ]]",
+      "One Bank": "[[ ʊˈan bˈɛŋk ]]",
+      "Bank One": "[[ bˈɛŋk ʊˈan ]]",
+      "PIN-Codes": "[[ pˈɪn kˈoːds ]]",
+      "PIN": "[[ pˈɪn ]]",
+      "Unité Bank": "Ünitee [[ bˈɛŋk ]],"
     },
     "muster": [
+      [
+        "\\b202 3800\\b",
+        "zwei null zwei, drei acht, null null"
+      ],
       [
         "\\bRs\\.?\\s?1(?!\\d|[.,]\\d)",
         "eine Rupie"
@@ -204,6 +213,10 @@
     },
     "muster": [
       [
+        "\\b202 3800\\b",
+        "deux zéro deux, trois huit, zéro zéro"
+      ],
+      [
         "\\bRs\\.?\\s?1(?!\\d|[.,  ]\\d)",
         "une roupie"
       ],
@@ -270,6 +283,10 @@
       "Bagasse": "[[ bəɡˈas ]]"
     },
     "muster": [
+      [
+        "\\b202 3800\\b",
+        "two zero two, three eight, zero zero"
+      ],
       [
         "\\b2100\\b",
         "twenty-one hundred"
