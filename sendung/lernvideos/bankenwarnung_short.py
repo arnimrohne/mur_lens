@@ -259,12 +259,12 @@ def szene_01(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
     a = phase(t, 0, 0.5)
     bank(c, MITTE, 330, 560, a)
-    fall = phase(t, T(s, 0.3), 0.5)
+    fall = phase(t, T(s, 0.5), 0.5)
     warndreieck(c, MITTE, 420 - 260 * (1 - fall), 300, fall)
     bild = zu_pil(fl)
-    passend(bild, (MITTE, 900), L('Falsche Banken'), 900, 120, ROT_PIL, 'ma', phase(t, T(s, 0.9), 0.5))
-    passend(bild, (MITTE, 1050), L('auf Mauritius'), 900, 84, es.WEISS, 'ma', phase(t, T(s, 1.7), 0.5))
-    mono_passend(bild, (MITTE, 1220), L('STAND: 4. DEZEMBER 2026'), 860, 30, es.HELLBLAU, 'ma', phase(t, T(s, 2.2), 0.5))
+    passend(bild, (MITTE, 900), L('Falsche Banken'), 900, 120, ROT_PIL, 'ma', phase(t, T(s, 1.6), 0.5))
+    passend(bild, (MITTE, 1050), L('auf Mauritius'), 900, 84, es.WEISS, 'ma', phase(t, T(s, 2.3), 0.5))
+    mono_passend(bild, (MITTE, 1220), L('STAND: 4. DEZEMBER 2026'), 860, 30, es.HELLBLAU, 'ma', phase(t, T(s, 2.9), 0.5))
     return bild
 
 
@@ -272,13 +272,13 @@ def szene_01(t: float, s: Szene) -> Image.Image:
 
 def szene_02(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    bank(c, MITTE, 300, 250, phase(t, T(s, 0.3), 0.5))
+    bank(c, MITTE, 300, 250, phase(t, T(s, 0.5), 0.5))
     texte: list = []
-    namensschild(c, texte, 720, NAME_1, phase(t, T(s, 3.4), 0.5))
-    namensschild(c, texte, 960, NAME_2, phase(t, T(s, 5.6), 0.5))
+    namensschild(c, texte, 720, NAME_1, phase(t, T(s, 3.0), 0.5))
+    namensschild(c, texte, 960, NAME_2, phase(t, T(s, 4.9), 0.5))
     bild = zu_pil(fl)
-    kopf(bild, 'DIE NOTENBANK WARNT', t, T(s, 0.3), 560, GELB_PIL)
-    mono_passend(bild, (MITTE, 640), L('vor zwei Namen'), 860, 30, es.HELLBLAU, 'ma', phase(t, T(s, 2.0), 0.5))
+    kopf(bild, 'DIE NOTENBANK WARNT', t, T(s, 0.5), 560, GELB_PIL)
+    mono_passend(bild, (MITTE, 640), L('vor zwei Namen'), 860, 30, es.HELLBLAU, 'ma', phase(t, T(s, 1.8), 0.5))
     texte_setzen(bild, texte)
     return bild
 
@@ -288,20 +288,20 @@ def szene_02(t: float, s: Szene) -> Image.Image:
 def szene_03(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
     hx, hy, hb, hh = MITTE - 250, 330, 500, 900
-    ha = phase(t, T(s, 0.3), 0.6)
+    ha = phase(t, T(s, 0.5), 0.6)
     handy(c, hx, hy, hb, hh, ha)
-    pa = phase(t, T(s, 1.9), 0.5)
+    pa = phase(t, T(s, 2.7), 0.5)
     kasten(c, hx + 40, hy + 90, hb - 80, 330, pa, HELL)
     bank(c, hx + 130, hy + 130, 110, pa)
-    ka = phase(t, T(s, 3.9), 0.5)
+    ka = phase(t, T(s, 4.6), 0.5)
     kasten(c, hx + 40, hy + 460, hb - 80, 300, ka, WASSER)
     for i in range(3):
         schein(c, hx + 150 + i * 100, hy + 660 - i * 14, 150, ka)
     bild = zu_pil(fl)
-    kopf(bild, 'IN SOZIALEN NETZWERKEN', t, T(s, 0.3), 250)
+    kopf(bild, 'IN SOZIALEN NETZWERKEN', t, T(s, 1.3), 250)
     passend(bild, (hx + 210, hy + 200), L('„Bank“'), 220, 56, es.WEISS, 'lm', pa)
     mono_passend(bild, (hx + hb / 2, hy + 330), L('angeblich zugelassen'), hb - 120, 26, es.HELLBLAU, 'ma',
-                 phase(t, T(s, 2.6), 0.5))
+                 phase(t, T(s, 3.0), 0.5))
     passend(bild, (hx + hb / 2, hy + 500), L('Kredit-Angebot'), hb - 120, 54, MINT_PIL, 'ma', ka)
     return bild
 
@@ -310,14 +310,14 @@ def szene_03(t: float, s: Szene) -> Image.Image:
 
 def szene_04(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    ua = phase(t, T(s, 0.2), 0.5)
+    ua = phase(t, T(s, 0.5), 0.5)
     urkunde(c, MITTE - 170, 330, 340, 420, ua)
-    kreuz(c, MITTE, 540, 330, phase(t, T(s, 0.9), 0.4))
+    kreuz(c, MITTE, 540, 330, phase(t, T(s, 1.6), 0.4))
     texte: list = []
-    namensschild(c, texte, 900, NAME_1, phase(t, T(s, 0.2), 0.5), phase(t, T(s, 1.6), 0.4))
-    namensschild(c, texte, 1180, NAME_2, phase(t, T(s, 0.2), 0.5), phase(t, T(s, 2.4), 0.4))
+    namensschild(c, texte, 900, NAME_1, phase(t, T(s, 0.5), 0.5), phase(t, T(s, 1.6), 0.4))
+    namensschild(c, texte, 1180, NAME_2, phase(t, T(s, 0.5), 0.5), phase(t, T(s, 2.3), 0.4))
     bild = zu_pil(fl)
-    kopf(bild, 'WEDER ZUGELASSEN NOCH REGULIERT', t, T(s, 0.2), 250, ROT_PIL)
+    kopf(bild, 'WEDER ZUGELASSEN NOCH REGULIERT', t, T(s, 1.3), 250, ROT_PIL)
     texte_setzen(bild, texte)
     return bild
 
@@ -326,15 +326,15 @@ def szene_04(t: float, s: Szene) -> Image.Image:
 
 def szene_05(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    la = phase(t, T(s, 0.3), 0.5)
-    ra = phase(t, T(s, 1.9), 0.5)
+    la = phase(t, T(s, 1.0), 0.5)
+    ra = phase(t, T(s, 1.7), 0.5)
     b, h = 880, 330
     x = MITTE - b / 2
     kasten(c, x, 380, b, h, la, ROT)
     kreuz(c, x + 130, 380 + h / 2, 120, la)
     kasten(c, x, 900, b, h, ra, WASSER)
-    haken(c, x + 80, 900 + h / 2, 110, phase(t, T(s, 2.9), 0.4))
-    un = phase(t, T(s, 0.9), 0.4)
+    haken(c, x + 80, 900 + h / 2, 110, phase(t, T(s, 2.8), 0.4))
+    un = phase(t, T(s, 1.7), 0.4)
     if un > 0:
         c.set_source_rgba(*GELB, un)
         c.set_line_width(10)
@@ -347,7 +347,7 @@ def szene_05(t: float, s: Szene) -> Image.Image:
         c.line_to(MITTE - 30, 850)
         c.stroke()
     bild = zu_pil(fl)
-    kopf(bild, 'NICHT VERWECHSELN', t, T(s, 0.3), 250, GELB_PIL)
+    kopf(bild, 'NICHT VERWECHSELN', t, T(s, 0.5), 250, GELB_PIL)
     passend(bild, (x + 240, 380 + h / 2 - 40), NAME_2, 600, 84, es.WEISS, 'lm', la)
     mono_passend(bild, (x + 240, 380 + h / 2 + 50), L('KEINE LIZENZ'), 600, 32, ROT_PIL, 'la', la)
     passend(bild, (x + 240, 900 + h / 2 - 40), 'Bank One', 600, 84, es.WEISS, 'lm', ra)
@@ -359,23 +359,23 @@ def szene_05(t: float, s: Szene) -> Image.Image:
 
 def szene_06(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    ba = phase(t, T(s, 2.4), 0.5)
+    ba = phase(t, T(s, 2.5), 0.5)
     kasten(c, MITTE - 440, 360, 880, 370, ba, ROT)
-    lauf = phase(t, T(s, 2.4), 1.6)
+    lauf = phase(t, T(s, 2.5), 1.6)
     for i in range(3):
         p = max(0.0, min(1.0, lauf * 1.6 - i * 0.25))
         schein(c, MITTE - 300 + 600 * p, 600, 170, ba * (1 - p * 0.85))
-    warndreieck(c, MITTE + 290, 450, 190, phase(t, T(s, 3.0), 0.4))
-    ia = phase(t, T(s, 4.4), 0.5)
+    warndreieck(c, MITTE + 290, 450, 190, phase(t, T(s, 2.5), 0.4))
+    ia = phase(t, T(s, 3.8), 0.5)
     kasten(c, MITTE - 440, 800, 880, 370, ia, ROT)
     for i, sx in enumerate((-70, 70)):  # Kettenglieder
         if ia > 0:
             c.set_source_rgba(*HELL, 0.95 * ia)
             c.set_line_width(22)
-            runde_box(c, MITTE + 290 + sx - 80, 1030, 160, 84, 42)
+            runde_box(c, MITTE + 240 + sx - 80, 1030, 160, 84, 42)
             c.stroke()
     bild = zu_pil(fl)
-    kopf(bild, 'DAS RISIKO', t, T(s, 0.3), 250, ROT_PIL)
+    kopf(bild, 'DAS RISIKO', t, T(s, 2.2), 250, ROT_PIL)
     passend(bild, (MITTE - 400, 440), L('Betrug'), 520, 84, es.WEISS, 'lm', ba)
     passend(bild, (MITTE - 400, 880), L('Illegale Geschäfte'), 800, 68, es.WEISS, 'lm', ia)
     mono_passend(bild, (MITTE - 400, 1040), L('mögliche Verwicklung'), 480, 30, es.HELLBLAU, 'lm', ia)
@@ -386,7 +386,7 @@ def szene_06(t: float, s: Szene) -> Image.Image:
 
 def szene_07(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    zeilen = (('Bankdaten', 1.7), ('Passwörter', 2.7), ('PIN-Codes', 3.7))
+    zeilen = (('Bankdaten', 2.4), ('Passwörter', 3.4), ('PIN-Codes', 4.0))
     b, h = 880, 170
     x = MITTE - b / 2
     for i, (_name, st) in enumerate(zeilen):
@@ -396,12 +396,12 @@ def szene_07(t: float, s: Szene) -> Image.Image:
         schloss(c, x + 100, y + 30, 84, a)
     la = phase(t, T(s, 7.0), 0.5)
     kasten(c, x, 1010, b, h, la, ROT)
-    kreuz(c, x + 100, 1010 + h / 2, 90, phase(t, T(s, 7.6), 0.4))
+    kreuz(c, x + 100, 1010 + h / 2, 90, phase(t, T(s, 7.7), 0.4))
     bild = zu_pil(fl)
-    kopf(bild, 'DIE NOTENBANK RÄT', t, T(s, 0.3), 250, GELB_PIL)
+    kopf(bild, 'DIE NOTENBANK EMPFIEHLT', t, T(s, 0.5), 250, GELB_PIL)
     for i, (name, st) in enumerate(zeilen):
         passend(bild, (x + 200, 350 + i * 200 + h / 2), L(name), 640, 68, es.WEISS, 'lm', phase(t, T(s, st), 0.5))
-    mono_passend(bild, (MITTE, 960), L('NIE AN UNBEKANNTE GEBEN'), 860, 30, MINT_PIL, 'ma', phase(t, T(s, 4.6), 0.5))
+    mono_passend(bild, (MITTE, 960), L('NIE AN UNBEKANNTE GEBEN'), 860, 30, MINT_PIL, 'ma', phase(t, T(s, 4.5), 0.5))
     passend(bild, (x + 200, 1010 + h / 2), L('Verdächtige Links'), 640, 60, es.WEISS, 'lm', la)
     return bild
 
@@ -410,16 +410,16 @@ def szene_07(t: float, s: Szene) -> Image.Image:
 
 def szene_08(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    ha = phase(t, T(s, 1.9), 0.5)
+    ha = phase(t, T(s, 2.4), 0.5)
     hoerer(c, MITTE - 250, 950, 330, ha)
     sa = phase(t, T(s, 3.0), 0.5)
     sprechblase(c, MITTE - 150, 470, 560, 300, sa)
-    kreuz(c, MITTE + 130, 620, 330, phase(t, T(s, 1.2), 0.4))
+    kreuz(c, MITTE + 130, 620, 330, phase(t, T(s, 3.4), 0.4))
     bild = zu_pil(fl)
-    kopf(bild, 'EINE ECHTE BANK FRAGT NIE', t, T(s, 0.3), 250, MINT_PIL)
+    kopf(bild, 'EINE ECHTE BANK FRAGT NIE', t, T(s, 0.5), 250, MINT_PIL)
     text(bild, (MITTE + 130, 620), 'PIN?', es.titel_schrift(150), es.NAVY, 'mm', sa)
     passend(bild, (MITTE, 1180), L('PIN oder Einmal-Passwort'), 900, 60, es.WEISS, 'ma', phase(t, T(s, 3.0), 0.5))
-    mono_passend(bild, (MITTE, 1280), L('NIE AM TELEFON'), 860, 34, ROT_PIL, 'ma', phase(t, T(s, 1.9), 0.5))
+    mono_passend(bild, (MITTE, 1280), L('NIE AM TELEFON'), 860, 34, ROT_PIL, 'ma', phase(t, T(s, 2.1), 0.5))
     return bild
 
 
@@ -427,15 +427,15 @@ def szene_08(t: float, s: Szene) -> Image.Image:
 
 def szene_09(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    pa = phase(t, T(s, 1.3), 0.5)
+    pa = phase(t, T(s, 1.2), 0.5)
     wappen(c, MITTE, 340, 250, pa)
-    na = phase(t, T(s, 6.3), 0.5)
+    na = phase(t, T(s, 5.9), 0.5)
     kasten(c, MITTE - 440, 900, 880, 330, na, WASSER)
     bild = zu_pil(fl)
-    kopf(bild, 'BEI VERDACHT', t, T(s, 0.3), 250, GELB_PIL)
+    kopf(bild, 'BEI VERDACHT', t, T(s, 0.5), 250, GELB_PIL)
     passend(bild, (MITTE, 680), L('Sofort zur Polizei'), 900, 76, es.WEISS, 'ma', pa)
     mono_passend(bild, (MITTE, 940), L('NACHFRAGEN BEI DER NOTENBANK'), 800, 30, es.HELLBLAU, 'ma',
-                 phase(t, T(s, 4.0), 0.5))
+                 phase(t, T(s, 3.7), 0.5))
     passend(bild, (MITTE, 1020), TELEFON, 800, 150, MINT_PIL, 'ma', na)
     return bild
 
@@ -529,7 +529,7 @@ UI_EN: dict[str, str] = {
     'Keine Lizenz': 'No licence', 'KEINE LIZENZ': 'NO LICENCE', 'NICHT VERWECHSELN': 'DO NOT CONFUSE',
     'ZUGELASSENE BANK': 'LICENSED BANK', 'DAS RISIKO': 'THE RISK', 'Betrug': 'Fraud',
     'Illegale Geschäfte': 'Illegal transactions', 'mögliche Verwicklung': 'possible involvement',
-    'DIE NOTENBANK RÄT': 'THE CENTRAL BANK ADVISES', 'Bankdaten': 'Bank details', 'Passwörter': 'Passwords',
+    'DIE NOTENBANK EMPFIEHLT': 'THE CENTRAL BANK ADVISES', 'Bankdaten': 'Bank details', 'Passwörter': 'Passwords',
     'PIN-Codes': 'PIN codes', 'NIE AN UNBEKANNTE GEBEN': 'NEVER SHARE WITH STRANGERS',
     'Verdächtige Links': 'Suspicious links', 'EINE ECHTE BANK FRAGT NIE': 'A REAL BANK NEVER ASKS',
     'PIN oder Einmal-Passwort': 'PIN or one-time password', 'NIE AM TELEFON': 'NEVER OVER THE PHONE',
@@ -549,7 +549,7 @@ UI_FR: dict[str, str] = {
     'KEINE LIZENZ': 'SANS AGRÉMENT', 'NICHT VERWECHSELN': 'À NE PAS CONFONDRE',
     'ZUGELASSENE BANK': 'BANQUE AGRÉÉE', 'DAS RISIKO': 'LE RISQUE', 'Betrug': 'Escroquerie',
     'Illegale Geschäfte': 'Transactions illicites', 'mögliche Verwicklung': 'implication possible',
-    'DIE NOTENBANK RÄT': 'LA BANQUE DE MAURICE CONSEILLE', 'Bankdaten': 'Coordonnées bancaires',
+    'DIE NOTENBANK EMPFIEHLT': 'LA BANQUE DE MAURICE CONSEILLE', 'Bankdaten': 'Coordonnées bancaires',
     'Passwörter': 'Mots de passe', 'PIN-Codes': 'Codes PIN', 'NIE AN UNBEKANNTE GEBEN': 'JAMAIS À DES INCONNUS',
     'Verdächtige Links': 'Liens suspects', 'EINE ECHTE BANK FRAGT NIE': 'UNE VRAIE BANQUE NE DEMANDE JAMAIS',
     'PIN oder Einmal-Passwort': 'Code PIN ou mot de passe unique', 'NIE AM TELEFON': 'JAMAIS PAR TÉLÉPHONE',
