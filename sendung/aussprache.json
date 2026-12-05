@@ -87,9 +87,18 @@
       "Fort George": "[[ fˈɔrt dʒˈɔrdʒ ]]",
       "Bagasse": "[[ baɡˈasə ]]",
       "Stromsparen": "[[ ʃtrˈoːmʃpˌaːrən ]]",
-      "Schweröl": "[[ ʃvˈeːɾ ˈøːl ]]"
+      "Schweröl": "[[ ʃvˈeːɾ ˈøːl ]]",
+      "One Bank": "[[ ʊˈan bˈɛŋk ]]",
+      "Bank One": "[[ bˈɛŋk ʊˈan ]]",
+      "PIN-Codes": "[[ pˈɪn kˈoːds ]]",
+      "PIN": "[[ pˈɪn ]]",
+      "Unité Bank": "Ünitee [[ bˈɛŋk ]],"
     },
     "muster": [
+      [
+        "\\b202 3800\\b",
+        "zwei null zwei, drei acht, null null"
+      ],
       [
         "\\bRs\\.?\\s?1(?!\\d|[.,]\\d)",
         "eine Rupie"
@@ -200,9 +209,19 @@
       "Jésus-Christ": "[[ ʒezˈy kʁˈi ]]",
       "fête": "[[ fˈɛːt ]]",
       "Waterfront": "[[ wɔtɛʁfʁɔnt ]]",
-      "Fort George": "[[ fˈɔʁt dʒˈɔʁdʒ ]]"
+      "Fort George": "[[ fˈɔʁt dʒˈɔʁdʒ ]]",
+      "PIN": "[[ pˈin ]]",
+      "Mauritius": "[[ moʁisjˈys ]]",
+      "Banque de Maurice": "[[ bˈɑ̃kə ]] de Maurice",
+      "codes PIN": "[[ kˈɔdə pˈin ]]",
+      "Bank One": "[[ bˈɑ̃k wˈɔn ]]",
+      "banques agréées": "banques [[ aɡʁeˈe ]],"
     },
     "muster": [
+      [
+        "\\b202 3800\\b",
+        "deux zéro deux, trois huit, zéro zéro"
+      ],
       [
         "\\bRs\\.?\\s?1(?!\\d|[.,  ]\\d)",
         "une roupie"
@@ -267,9 +286,14 @@
       "Belal": "Beh-lal",
       "Reef Conservation": "Reef Conservation",
       "bagasse": "[[ bəɡˈas ]]",
-      "Bagasse": "[[ bəɡˈas ]]"
+      "Bagasse": "[[ bəɡˈas ]]",
+      "PIN": "[[ pˈɪn ]]"
     },
     "muster": [
+      [
+        "\\b202 3800\\b",
+        "two zero two, three eight, zero zero"
+      ],
       [
         "\\b2100\\b",
         "twenty-one hundred"
