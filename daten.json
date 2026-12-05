@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-05T11:40:00+04:00",
- "laeufe": 50,
+ "stand": "2026-12-05T15:55:00+04:00",
+ "laeufe": 51,
  "topics": [
   {
    "id": "3g-abschaltung",
@@ -330,7 +330,7 @@
    "aktualisiert": "2026-12-02T11:40:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Chagos: Gesetz gegen Rückgabe im britischen Oberhaus auf 2027 verschoben",
    "updates": [
     {
@@ -2969,7 +2969,7 @@
    "id": "fieber-aphteuse",
    "rubrik": "umwelt",
    "titel": "La Réunion verschärft Kontrollen wegen Seuche auf Mauritius",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-02T15:50:00+04:00",
    "warTop": false,
@@ -5206,7 +5206,7 @@
   {
    "id": "us-universitaeten",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Abkommen soll Ansiedlung amerikanischer Universitäten erleichtern",
    "erstellt": "2026-12-02T12:00:00+04:00",
@@ -5265,7 +5265,7 @@
   {
    "id": "hinweisgeber-gesetz",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 4,
    "titel": "Gesetz zum Schutz von Hinweisgebern in Vorbereitung",
    "erstellt": "2026-12-02T12:00:00+04:00",
@@ -5615,6 +5615,124 @@
      }
     }
    ]
+  },
+  {
+   "id": "dorfratswahlen",
+   "rubrik": "politik",
+   "status": "aktiv",
+   "gewicht": 4,
+   "titel": "Dorfratswahlen könnten bis August 2027 verschoben werden",
+   "erstellt": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Dorfratswahlen könnten bis August 2027 verschoben werden",
+     "text": "Der Ministerrat hat am 4. Dezember die Vorlage eines Änderungsgesetzes zur Local Government Act gebilligt. Die Frist für die Ausschreibung der Dorfratswahlen soll von 60 auf 240 Tage verlängert werden.\n\nDas Mandat der Dorfräte ist am 22. November 2026 abgelaufen. Ohne Änderung hätten die Wahlausschreibungen bis spätestens 20. Januar 2027 erfolgen müssen. Der Wahltermin könnte damit bis August 2027 rutschen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/elections-villageoises-un-report-jusquen-aout-2027-au-plus-tard-envisage-apres-la-reforme-locale/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Élections villageoises : report possible jusqu’en août 2027",
+       "text": "Le Conseil des ministres a approuvé le 4 décembre la présentation d'un amendement à la Local Government Act. Le délai d'émission des writs of election pour les élections des conseils de village passerait de 60 à 240 jours.\n\nLe mandat des conseils de village a expiré le 22 novembre 2026. Sans modification, les writs auraient dû être émis au plus tard le 20 janvier 2027. Le scrutin pourrait désormais être reporté jusqu'en août 2027."
+      },
+      "en": {
+       "titel": "Village council elections may be pushed back to August 2027",
+       "text": "On 4 December the Cabinet approved presenting an amendment to the Local Government Act. The period for issuing writs of election for village council elections would rise from 60 to 240 days.\n\nThe village councils’ mandate expired on 22 November 2026. Without the change, writs would have had to be issued by 20 January 2027. The vote could now slip to August 2027."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Dorfratswahlen könnten bis August 2027 verschoben werden. Der Ministerrat hat eine Gesetzesänderung gebilligt, die die Frist für die Ausschreibung von 60 auf 240 Tage verlängert. Das Mandat der Dorfräte ist am 22. November abgelaufen. Ohne Änderung hätten die Wahlausschreibungen bis zum 20. Januar erfolgen müssen.",
+       "stichpunkte": [
+        "Dorfratswahlen könnten auf August 2027 rutschen",
+        "Ausschreibungsfrist von 60 auf 240 Tage",
+        "Mandat der Dorfräte seit 22. November abgelaufen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les élections villageoises pourraient être reportées jusqu'en août 2027. Le Conseil des ministres a approuvé un amendement qui porte le délai d'émission des writs de 60 à 240 jours. Le mandat des conseils de village a expiré le 22 novembre.",
+       "stichpunkte": [
+        "Élections villageoises possiblement reportées à août 2027",
+        "Délai des writs de 60 à 240 jours",
+        "Mandat des conseils expiré le 22 novembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "Village council elections could be pushed back to August 2027. The Cabinet approved an amendment extending the period for issuing writs from 60 to 240 days. The councils' mandate expired on 22 November.",
+       "stichpunkte": [
+        "Village elections may slip to August 2027",
+        "Writ period extended from 60 to 240 days",
+        "Councils' mandate expired on 22 November"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "pflegeheime-regeln",
+   "rubrik": "soziales",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Neue Regeln für Residential Care Homes beschlossen",
+   "erstellt": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "updates": [
+    {
+     "zeit": "2026-12-04T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Neue Regeln für Residential Care Homes beschlossen",
+     "text": "Der Ministerrat hat am 4. Dezember neue Regeln für Pflegeheime gebilligt. Auslöser sind Vorfälle in Einrichtungen für stationäre Pflege.\n\nDie nicht erstattungsfähige Gebühr für Lizenzanträge steigt von 1.000 auf 3.000 Rupien. Lizenzen gelten künftig zwei statt ein Jahr. Eine Sicherheitsbescheinigung des Polizeikommissars ist nicht mehr nötig.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/de-nouveaux-reglements-pour-les-residential-care-homes/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nouvelles règles pour les Residential Care Homes",
+       "text": "Le Conseil des ministres a approuvé le 4 décembre de nouvelles règles pour les établissements de soins résidentiels, à la suite d'incidents.\n\nLes frais non remboursables pour une demande de licence passent de Rs 1 000 à Rs 3 000. La licence sera valable deux ans au lieu d'un. L'habilitation de sécurité auprès du commissaire de police n'est plus exigée."
+      },
+      "en": {
+       "titel": "New rules for residential care homes approved",
+       "text": "On 4 December the Cabinet approved new rules for residential care homes, following incidents at such establishments.\n\nThe non-refundable fee for licence applications rises from Rs 1,000 to Rs 3,000. Licences will be valid for two years instead of one. A security clearance from the police commissioner is no longer required."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Ministerrat hat neue Regeln für Pflegeheime gebilligt, nach Vorfällen in solchen Einrichtungen. Die Gebühr für Lizenzanträge steigt von 1.000 auf 3.000 Rupien. Die Lizenz gilt künftig zwei statt ein Jahr. Eine Sicherheitsbescheinigung der Polizei ist nicht mehr nötig.",
+       "stichpunkte": [
+        "Neue Regeln nach Vorfällen in Pflegeheimen",
+        "Lizenzgebühr steigt auf 3.000 Rupien",
+        "Lizenz künftig zwei statt ein Jahr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Conseil des ministres a approuvé de nouvelles règles pour les établissements de soins résidentiels, après des incidents. Les frais pour une demande de licence passent de Rs 1 000 à Rs 3 000. La licence est valable deux ans.",
+       "stichpunkte": [
+        "Nouvelles règles après des incidents",
+        "Frais de licence portés à Rs 3 000",
+        "Licence désormais valable deux ans"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Cabinet approved new rules for residential care homes after incidents. The licence application fee rises from Rs 1,000 to Rs 3,000, and licences last two years.",
+       "stichpunkte": [
+        "New rules after incidents",
+        "Licence fee raised to Rs 3,000",
+        "Licences now valid for two years"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -5800,10 +5918,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-05T11:40:00+04:00",
-  "de": "Am 3. Dezember lag der Füllstand der wichtigsten Reservoirs bei 42,9 Prozent, fünf neue Bohrungen sollen im Dezember helfen. Der Staat nahm im dritten Quartal rund 3,3 Milliarden Rupien an Treibstoffsteuern ein. Die Notenbank warnt vor zwei nicht lizenzierten Banken.",
-  "fr": "Au 3 décembre, les réservoirs principaux étaient remplis à 42,9 %, et cinq forages doivent renforcer l'approvisionnement. L'État a encaissé environ Rs 3,3 milliards de taxes sur les carburants au troisième trimestre. La Banque de Maurice met en garde contre deux entités non agréées.",
-  "en": "On 3 December the main reservoirs were 42.9% full, and five boreholes are due to help in December. The state collected about Rs 3.3 billion in fuel taxes in the third quarter. The Bank of Mauritius warns against two unlicensed entities."
+  "zeit": "2026-12-05T15:55:00+04:00",
+  "de": "Die Dorfratswahlen könnten bis August 2027 verschoben werden. Die Wasserversorgung soll durch fünf neue Bohrungen im Dezember verstärkt werden. Der Staat nahm im dritten Quartal rund 3,3 Milliarden Rupien an Treibstoffsteuern ein.",
+  "fr": "Les élections villageoises pourraient être reportées jusqu'en août 2027. Cinq forages doivent renforcer l'approvisionnement en eau en décembre. L'État a encaissé environ Rs 3,3 milliards de taxes sur les carburants au troisième trimestre.",
+  "en": "Village council elections could be pushed back to August 2027. Five boreholes are due to strengthen water supply in December. The state collected about Rs 3.3 billion in fuel taxes in the third quarter."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",

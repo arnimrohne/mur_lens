@@ -3579,5 +3579,17 @@
    }
   }
  ],
- "vorschlaege": []
+ "vorschlaege": [
+  {
+   "id": "dorfratswahlen",
+   "titel": "Dorfratswahlen",
+   "rubrik": "politik",
+   "grund": "Mandat der Dorfräte abgelaufen; Wahltermin könnte bis August 2027 verschoben werden. Kommunal- und Dorfratswahlen wiederkehrend.",
+   "themen": [
+    "dorfratswahlen"
+   ],
+   "rhythmus": "zweijaehrlich",
+   "vorgeschlagen": "2026-12-05T15:55:00+04:00"
+  }
+ ]
 }
