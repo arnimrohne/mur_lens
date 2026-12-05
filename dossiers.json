@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-05T12:36:10+04:00",
+ "stand": "2026-12-05T16:22:38+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3577,19 +3577,378 @@
      "fr": "/bilder/lernvideo-strom-fr.jpg"
     }
    }
-  }
- ],
- "vorschlaege": [
+  },
   {
    "id": "dorfratswahlen",
-   "titel": "Dorfratswahlen",
    "rubrik": "politik",
-   "grund": "Mandat der Dorfräte abgelaufen; Wahltermin könnte bis August 2027 verschoben werden. Kommunal- und Dorfratswahlen wiederkehrend.",
+   "stand": "2026-12-05T16:22:38+04:00",
+   "titel": {
+    "de": "Dorfratswahlen",
+    "fr": "Élections villageoises",
+    "en": "Village council elections"
+   },
+   "kurz": {
+    "de": "Die Mandate der 130 Dorfräte sind am 22. November 2026 abgelaufen. Am 4. Dezember billigte der Ministerrat einen Gesetzentwurf, der die Frist für die Wahlausschreibung von 60 auf 240 Tage verlängert; gewählt würde dann spätestens im August 2027 statt bis zum 21. April 2027. Die Regierung begründet das mit einer geplanten neuen Kommunalgesetzgebung.",
+    "fr": "Les mandats des 130 conseils de village ont pris fin le 22 novembre 2026. Le 4 décembre, le Conseil des ministres a approuvé un projet de loi qui porte de 60 à 240 jours le délai d'émission des writs of election ; le scrutin se tiendrait alors en août 2027 au plus tard, au lieu du 21 avril 2027. Le gouvernement invoque une nouvelle législation sur les collectivités locales en préparation.",
+    "en": "The terms of Mauritius's 130 village councils ended on 22 November 2026. On 4 December the Cabinet approved a bill that extends the deadline for issuing the writs of election from 60 to 240 days; the vote would then take place by August 2027 at the latest instead of by 21 April 2027. The government cites new local government legislation that is being prepared."
+   },
+   "warum": {
+    "de": "Die Dorfräte sind die unterste gewählte Ebene des Staates. Sie kümmern sich um Straßen, Entwässerungsgräben, Müllabfuhr, Gemeindesäle und kleine Gemeinschaftsprojekte. Mauritius hat 130 Dorfräte mit je neun Mitgliedern, zusammen 1.170 Ratsmitglieder. Die Räte wählen außerdem die Vertreter in den sieben Distriktsräten.\n\nParteien treten bei Dorfratswahlen selten offen an; meist stehen lose Listen und örtliche Gruppen zur Wahl. Trotzdem werden die Ergebnisse politisch gelesen: Kommentare im Land sehen in der Wahl den ersten größeren Stimmungstest für die Regierung seit dem Machtwechsel Ende 2024.\n\nBis zur Neuwahl gibt es keine Dorfräte mehr. Laut Kommunalminister dürfen die bisherigen Dorfrätinnen und -räte ihr Amt nicht mehr ausüben; die Distriktsräte arbeiten weiter, und die grundlegenden Dienste der Kommunen sollen ohne Unterbrechung laufen.",
+    "fr": "Les conseils de village sont l'échelon élu le plus proche des habitants. Ils s'occupent des routes, des drains, de la collecte des déchets, des salles polyvalentes et de petits projets communautaires. Maurice compte 130 conseils de village de neuf membres chacun, soit 1 170 conseillers au total. Ils désignent aussi les représentants des sept conseils de district.\n\nLes partis se présentent rarement ouvertement aux villageoises ; ce sont le plus souvent des listes souples et des groupes locaux qui sont en lice. Les résultats n'en sont pas moins lus politiquement : des commentaires voient dans ce scrutin le premier test électoral d'envergure du gouvernement depuis l'alternance de fin 2024.\n\nJusqu'aux prochaines élections, il n'y a plus de conseils de village. Selon le ministre des Collectivités locales, les conseillers sortants ne peuvent plus exercer leurs fonctions à ce titre ; les conseils de district continuent de fonctionner et les services essentiels des collectivités doivent être assurés sans interruption.",
+    "en": "Village councils are the lowest elected tier of government. They deal with roads, drains, rubbish collection, community halls and small local projects. Mauritius has 130 village councils of nine members each, 1,170 councillors in all. The councils also choose the representatives on the seven district councils.\n\nParties rarely stand openly in village council elections; loose lists and local groups are more usual. The results are nevertheless read politically: commentators see the vote as the first sizeable electoral test for the government since the change of power at the end of 2024.\n\nUntil the next election there are no village councils. According to the Minister of Local Government, outgoing village councillors can no longer act in that capacity; the district councils carry on, and the essential services of the local authorities are to continue without interruption."
+   },
+   "entwicklung": {
+    "de": "Gewählt wurde zuletzt im November 2020. Das Mandat dieser Räte endete am 22. November 2026. Nach dem geltenden Gesetz müssen die Wahlausschreibungen („writs of election“) dann binnen 60 Tagen erfolgen, spätestens am 20. Januar 2027, und die Wahl selbst bis zum 21. April 2027 stattfinden. Ein Wahltermin war Ende November noch nicht genannt.\n\nSchon Mitte November hatte der Kommunalminister erklärt, die Regierung wolle die gesetzliche Frist einhalten, zugleich aber das Kommunalgesetz grundlegend neu fassen und die Wahl nach Möglichkeit unter dem neuen Rahmen abhalten. Ein interministerieller Ausschuss, im Dezember 2024 eingesetzt, hatte dafür elf Mal getagt; die Rechtsabteilung des Staates prüfte die Vorschläge. Geplant sind unter anderem mehr eigene Einnahmen der Kommunen durch Grundsteuern auf Zweit-, Gewerbe- und Industrieimmobilien (Hauptwohnsitze bleiben befreit) sowie mehr Verwaltungsleistungen online.\n\nAm 4. Dezember 2026 zog der Ministerrat die Konsequenz aus diesem Zeitplan: Die Frist für die Ausschreibung soll einmalig und nur für diese Wahl von 60 auf 240 Tage steigen. Die Wahl könnte damit bis August 2027 rutschen. Ein zweiter Gesetzentwurf mit der Neufassung des Kommunalgesetzes soll erst nach Beratungen mit den Beteiligten folgen.\n\nBei der Kommunalwahl waren zuvor ebenfalls Termine verschoben worden: Die Wahlen in den fünf Städten, zuletzt 2015, wurden 2021, 2022 und 2023 vertagt und fanden erst am 4. Mai 2025 statt. Zeitungskommentare erinnern daran, dass die Labour Party damals als Opposition die Verschiebungen kritisierte.",
+    "fr": "Les dernières élections villageoises ont eu lieu en novembre 2020. Le mandat de ces conseils a pris fin le 22 novembre 2026. D'après la loi en vigueur, les writs of election doivent alors être émis sous 60 jours, au plus tard le 20 janvier 2027, et le scrutin doit se tenir au plus tard le 21 avril 2027. Fin novembre, aucune date de scrutin n'avait encore été annoncée.\n\nDès la mi-novembre, le ministre des Collectivités locales avait déclaré que le gouvernement entendait respecter le délai légal, tout en refondant en profondeur la législation locale et en organisant, si possible, le scrutin dans ce nouveau cadre. Un comité interministériel, créé en décembre 2024, s'était réuni onze fois à cet effet ; les services juridiques de l'État examinaient les propositions. Sont notamment prévus : davantage de ressources propres pour les collectivités grâce à des taxes foncières sur les résidences secondaires et les biens commerciaux et industriels (les résidences principales restent exonérées) et davantage de services en ligne.\n\nLe 4 décembre 2026, le Conseil des ministres a tiré la conséquence de ce calendrier : le délai d'émission des writs passerait, à titre exceptionnel et pour ce seul scrutin, de 60 à 240 jours. Le vote pourrait ainsi être repoussé jusqu'en août 2027. Un second projet de loi, portant la nouvelle législation sur les collectivités locales, ne sera déposé qu'après consultation des parties prenantes.\n\nLes élections municipales avaient elles aussi été reportées : prévues pour les cinq villes après 2015, elles ont été repoussées en 2021, 2022 et 2023, puis organisées le 4 mai 2025. Des commentaires de presse rappellent que le Parti travailliste, alors dans l'opposition, critiquait ces reports.",
+    "en": "The last village council elections were held in November 2020. The mandate of those councils ended on 22 November 2026. Under the law in force, the writs of election must then be issued within 60 days, by 20 January 2027 at the latest, and the vote must take place by 21 April 2027. At the end of November no polling date had yet been announced.\n\nAs early as mid-November the Minister of Local Government had said the government intended to keep to the legal deadline, while at the same time thoroughly rewriting local government law and, if possible, holding the vote under the new framework. An inter-ministerial committee set up in December 2024 had met eleven times for this purpose, and the state's legal service was examining the proposals. Plans include more own revenue for local authorities through property rates on second homes and on commercial and industrial property (main residences stay exempt) and more services online.\n\nOn 4 December 2026 the Cabinet drew the conclusion from that timetable: the deadline for issuing the writs would rise from 60 to 240 days, as an exceptional measure and for this one election only. The vote could therefore slip to August 2027. A second bill containing the new local government law is to follow only after consultation with stakeholders.\n\nMunicipal elections had also been postponed earlier: the votes in the five towns, last held in 2015, were put off in 2021, 2022 and 2023 and finally took place on 4 May 2025. Press commentary recalls that the Labour Party, then in opposition, criticised those postponements."
+   },
+   "chronik": [
+    {
+     "datum": "Nov. 2020",
+     "datumI18n": {
+      "fr": "nov. 2020",
+      "en": "Nov 2020"
+     },
+     "text": {
+      "de": "Die bislang letzten Dorfratswahlen finden statt; die Ergebnisse aus allen 130 Dörfern veröffentlicht die Wahlkommission.",
+      "fr": "Les dernières élections villageoises ont lieu ; la Commission électorale publie les résultats des 130 villages.",
+      "en": "The most recent village council elections take place; the Electoral Commission publishes the results for all 130 villages."
+     },
+     "quelle": "https://electoral.govmu.org/Pages/VCE2020/Result.aspx"
+    },
+    {
+     "datum": "2021–2023",
+     "datumI18n": {
+      "fr": "2021–2023",
+      "en": "2021–2023"
+     },
+     "text": {
+      "de": "Die Kommunalwahlen in den fünf Städten, zuletzt 2015, werden dreimal verschoben, zunächst mit Verweis auf die Corona-Pandemie. Die damalige Opposition kritisiert das.",
+      "fr": "Les municipales dans les cinq villes, dernier scrutin en 2015, sont reportées à trois reprises, d'abord en raison de la pandémie de Covid-19. L'opposition d'alors critique ces reports.",
+      "en": "The municipal elections in the five towns, last held in 2015, are postponed three times, at first because of the Covid-19 pandemic. The then opposition criticises this."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/2025_Mauritian_municipal_elections"
+    },
+    {
+     "datum": "Dez. 2024",
+     "datumI18n": {
+      "fr": "déc. 2024",
+      "en": "Dec 2024"
+     },
+     "text": {
+      "de": "Ein interministerieller Ausschuss unter dem Kommunalminister nimmt die Arbeit an einer Reform der Kommunalverwaltung auf.",
+      "fr": "Un comité interministériel présidé par le ministre des Collectivités locales commence ses travaux sur une réforme des collectivités locales.",
+      "en": "An inter-ministerial committee chaired by the Minister of Local Government begins work on a reform of local government."
+     },
+     "quelle": "https://defimedia.info/elections-villageoises-le-gouvernement-veut-porter-de-60-240-jours-le-delai-demission-des-writs"
+    },
+    {
+     "datum": "4. Mai 2025",
+     "datumI18n": {
+      "fr": "4 mai 2025",
+      "en": "4 May 2025"
+     },
+     "text": {
+      "de": "Die Kommunalwahlen finden statt. Die Regierungsallianz gewinnt fast alle Sitze; die Wahlbeteiligung liegt bei 26 Prozent nach 35 Prozent im Jahr 2015.",
+      "fr": "Les municipales ont lieu. L'alliance au pouvoir remporte presque tous les sièges ; la participation est de 26 %, contre 35 % en 2015.",
+      "en": "The municipal elections take place. The governing alliance wins nearly all seats; turnout is 26%, down from 35% in 2015."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/2025_Mauritian_municipal_elections"
+    },
+    {
+     "datum": "Feb. 2026",
+     "datumI18n": {
+      "fr": "févr. 2026",
+      "en": "Feb 2026"
+     },
+     "text": {
+      "de": "Der Kommunalminister hält am 5. Februar einen nationalen Workshop mit rund 300 Kommunalpolitikern ab, am 19. Februar folgt eine Arbeitssitzung mit Ministern und Abgeordneten.",
+      "fr": "Le ministre des Collectivités locales organise le 5 février un atelier national avec quelque 300 élus locaux ; une séance de travail avec ministres et parlementaires suit le 19 février.",
+      "en": "On 5 February the Minister of Local Government holds a national workshop with about 300 local elected officials; a working session with ministers and MPs follows on 19 February."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611160572.html"
+    },
+    {
+     "datum": "15. Nov. 2026",
+     "datumI18n": {
+      "fr": "15 nov. 2026",
+      "en": "15 Nov 2026"
+     },
+     "text": {
+      "de": "Der Kommunalminister kündigt in einem Interview an, die gesetzliche Frist von 150 Tagen einhalten zu wollen, und will zugleich das Kommunalgesetz ersetzen. Einen Wahltermin nennt er nicht.",
+      "fr": "Dans un entretien, le ministre des Collectivités locales dit vouloir respecter le délai légal de 150 jours tout en remplaçant la Local Government Act. Il ne donne pas de date de scrutin.",
+      "en": "In an interview the Minister of Local Government says he intends to keep to the legal 150-day deadline while also replacing the Local Government Act. He gives no polling date."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611160572.html"
+    },
+    {
+     "datum": "22. Nov. 2026",
+     "datumI18n": {
+      "fr": "22 nov. 2026",
+      "en": "22 Nov 2026"
+     },
+     "text": {
+      "de": "Das Mandat der Dorfräte endet. Die Distriktsräte arbeiten weiter; als gesetzliche Grenze für die Wahl gilt der 21. April 2027.",
+      "fr": "Le mandat des conseils de village prend fin. Les conseils de district continuent de fonctionner ; la limite légale pour le scrutin est le 21 avril 2027.",
+      "en": "The village councils' mandate ends. The district councils carry on; the legal limit for the vote is 21 April 2027."
+     },
+     "quelle": "https://defimedia.info/conseils-de-village-dissous-les-elections-doivent-se-tenir-dans-un-delai-de-150-jours"
+    },
+    {
+     "datum": "4. Dez. 2026",
+     "datumI18n": {
+      "fr": "4 déc. 2026",
+      "en": "4 Dec 2026"
+     },
+     "text": {
+      "de": "Der Ministerrat billigt das Local Government (Amendment) Bill: Die Frist für die Wahlausschreibung steigt für diese Wahl von 60 auf 240 Tage, die Wahl soll spätestens im August 2027 stattfinden.",
+      "fr": "Le Conseil des ministres approuve le Local Government (Amendment) Bill : le délai d'émission des writs passe de 60 à 240 jours pour ce scrutin, qui doit se tenir au plus tard en août 2027.",
+      "en": "The Cabinet approves the Local Government (Amendment) Bill: the deadline for issuing the writs rises from 60 to 240 days for this election, which is to be held by August 2027 at the latest."
+     },
+     "quelle": "https://defimedia.info/elections-villageoises-le-gouvernement-veut-porter-de-60-240-jours-le-delai-demission-des-writs"
+    }
+   ],
+   "akteure": [
+    {
+     "name": {
+      "de": "Regierung / Premierministerbüro",
+      "fr": "Gouvernement / Bureau du Premier ministre",
+      "en": "Government / Prime Minister's Office"
+     },
+     "position": {
+      "de": "Will die Wahlausschreibung einmalig auf bis zu 240 Tage strecken, um die Kommunalgesetzgebung neu zu fassen und die Beteiligten anzuhören. Die Wahl soll spätestens im August 2027 stattfinden.",
+      "fr": "Veut allonger à titre exceptionnel le délai d'émission des writs jusqu'à 240 jours afin de refondre la législation locale et de consulter les parties prenantes. Le scrutin doit avoir lieu en août 2027 au plus tard.",
+      "en": "Wants to stretch the deadline for issuing the writs, as a one-off, to up to 240 days so that local government law can be rewritten and stakeholders consulted. The vote is to be held by August 2027 at the latest."
+     },
+     "quelle": "https://defimedia.info/elections-villageoises-le-gouvernement-veut-porter-de-60-240-jours-le-delai-demission-des-writs"
+    },
+    {
+     "name": {
+      "de": "Kommunalminister Ranjiv Woochit",
+      "fr": "Ministre des Collectivités locales Ranjiv Woochit",
+      "en": "Minister of Local Government Ranjiv Woochit"
+     },
+     "position": {
+      "de": "Wollte Mitte November die gesetzliche Frist einhalten und zugleich ein neues Kommunalgesetz mit mehr Eigenmitteln und mehr Online-Diensten auf den Weg bringen; die Wahl nach Möglichkeit unter dem neuen Rahmen.",
+      "fr": "À la mi-novembre, voulait respecter le délai légal tout en lançant une nouvelle loi sur les collectivités locales avec davantage de ressources propres et de services en ligne ; scrutin si possible sous ce nouveau cadre.",
+      "en": "In mid-November wanted to keep to the legal deadline while launching a new local government law with more own revenue and more online services, with the vote held under the new framework if possible."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611160572.html"
+    },
+    {
+     "name": {
+      "de": "Regierungsgegner (laut L'Express-Kommentar)",
+      "fr": "Adversaires du gouvernement (selon un commentaire de L'Express)",
+      "en": "Government opponents (per an L'Express commentary)"
+     },
+     "position": {
+      "de": "Werfen der Regierung laut dem Kommentar vor, die Dorfratswahl zu fürchten und Zeit gewinnen zu wollen.",
+      "fr": "Accusent le gouvernement, selon le commentaire, de redouter les villageoises et de chercher à gagner du temps.",
+      "en": "Accuse the government, according to the commentary, of fearing the village polls and trying to buy time."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611190578.html"
+    },
+    {
+     "name": {
+      "de": "ION News (Analyse)",
+      "fr": "ION News (analyse)",
+      "en": "ION News (analysis)"
+     },
+     "position": {
+      "de": "Hält die Verschiebung demokratisch nicht für akzeptabler, nur weil sie als Ausnahme gilt, und stellt die Reformbegründung infrage.",
+      "fr": "Estime qu'un report exceptionnel n'en devient pas plus acceptable sur le plan démocratique et interroge l'argument de la réforme.",
+      "en": "Argues that an exceptional postponement does not become more acceptable democratically and questions the reform argument."
+     },
+     "quelle": "https://ionnews.mu/elections-villageoises-repoussees-la-desillusion-du-terrain-en-cause/"
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "130 Dorfräte",
+      "fr": "130 conseils de village",
+      "en": "130 village councils"
+     },
+     "text": {
+      "de": "Jeder Rat hat neun Mitglieder, zusammen 1.170 Dorfratsmitglieder.",
+      "fr": "Chaque conseil compte neuf membres, soit 1 170 conseillers au total.",
+      "en": "Each council has nine members, 1,170 councillors in all."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/Elections_in_Mauritius"
+    },
+    {
+     "wert": {
+      "de": "22.11.2026",
+      "fr": "22.11.2026",
+      "en": "22 Nov 2026"
+     },
+     "text": {
+      "de": "Tag, an dem die Mandate der bisherigen Dorfräte endeten.",
+      "fr": "Date de fin du mandat des conseils de village sortants.",
+      "en": "Date on which the outgoing village councils' mandates ended."
+     },
+     "quelle": "https://defimedia.info/elections-villageoises-le-gouvernement-veut-porter-de-60-240-jours-le-delai-demission-des-writs"
+    },
+    {
+     "wert": {
+      "de": "21. April 2027",
+      "fr": "21 avril 2027",
+      "en": "21 April 2027"
+     },
+     "text": {
+      "de": "Späteste Wahl nach geltendem Gesetz (150 Tage nach Mandatsende); Ausschreibung spätestens am 20. Januar 2027.",
+      "fr": "Date limite du scrutin selon la loi en vigueur (150 jours après la fin du mandat) ; writs au plus tard le 20 janvier 2027.",
+      "en": "Latest date for the vote under current law (150 days after the mandate ended); writs by 20 January 2027."
+     },
+     "quelle": "https://defimedia.info/elections-villageoises-le-gouvernement-veut-porter-de-60-240-jours-le-delai-demission-des-writs"
+    },
+    {
+     "wert": {
+      "de": "60 → 240 Tage",
+      "fr": "60 → 240 jours",
+      "en": "60 → 240 days"
+     },
+     "text": {
+      "de": "Geplante Frist für die Ausschreibung (writs of election), nur für diese Wahl.",
+      "fr": "Délai prévu pour l'émission des writs of election, pour ce seul scrutin.",
+      "en": "Planned deadline for issuing the writs of election, for this election only."
+     },
+     "quelle": "https://defimedia.info/elections-villageoises-le-gouvernement-veut-porter-de-60-240-jours-le-delai-demission-des-writs"
+    },
+    {
+     "wert": {
+      "de": "August 2027",
+      "fr": "août 2027",
+      "en": "August 2027"
+     },
+     "text": {
+      "de": "Spätester möglicher Wahlmonat nach dem Entwurf; ein genauer Termin ist nicht genannt.",
+      "fr": "Mois limite possible du scrutin selon le projet ; aucune date précise n'est annoncée.",
+      "en": "Latest possible month for the vote under the draft; no exact date has been given."
+     },
+     "quelle": "https://ionnews.mu/elections-villageoises-un-report-jusquen-aout-2027-au-plus-tard-envisage-apres-la-reforme-locale/"
+    },
+    {
+     "wert": {
+      "de": "26 %",
+      "fr": "26 %",
+      "en": "26%"
+     },
+     "text": {
+      "de": "Wahlbeteiligung bei den Kommunalwahlen am 4. Mai 2025 (2015: 35 %).",
+      "fr": "Participation aux municipales du 4 mai 2025 (2015 : 35 %).",
+      "en": "Turnout in the municipal elections of 4 May 2025 (2015: 35%)."
+     },
+     "quelle": "https://en.wikipedia.org/wiki/2025_Mauritian_municipal_elections"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Prozent",
+      "fr": "pour cent",
+      "en": "per cent"
+     },
+     "titel": {
+      "de": "Wahlbeteiligung bei den Kommunalwahlen",
+      "fr": "Participation aux municipales",
+      "en": "Turnout in municipal elections"
+     },
+     "werte": [
+      {
+       "wert": 35,
+       "label": {
+        "de": "2015",
+        "fr": "2015",
+        "en": "2015"
+       }
+      },
+      {
+       "wert": 26,
+       "hervor": true,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       }
+      }
+     ],
+     "quelle": "https://en.wikipedia.org/wiki/2025_Mauritian_municipal_elections"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Wann genau wird gewählt? Der Entwurf nennt nur „spätestens August 2027“; ein Termin ist nicht angekündigt.",
+     "fr": "À quelle date exacte aura lieu le scrutin ? Le projet parle seulement d'« août 2027 au plus tard » ; aucune date n'est annoncée.",
+     "en": "On what exact date will the vote be held? The draft says only “by August 2027 at the latest”; no date has been announced."
+    },
+    {
+     "de": "Wann behandelt die Nationalversammlung den Änderungsentwurf, und wird er unverändert verabschiedet?",
+     "fr": "Quand l'Assemblée nationale examinera-t-elle le projet d'amendement, et sera-t-il adopté tel quel ?",
+     "en": "When will the National Assembly take up the amending bill, and will it pass unchanged?"
+    },
+    {
+     "de": "Gilt für die Wahl schon das neue Kommunalgesetz oder noch das alte? Der zweite Entwurf soll erst nach Beratungen mit den Beteiligten folgen.",
+     "fr": "L'élection se tiendra-t-elle déjà sous la nouvelle loi ou encore sous l'ancienne ? Le second projet ne sera déposé qu'après consultation des parties prenantes.",
+     "en": "Will the election already be held under the new local government law or still under the old one? The second bill is to follow only after consultation with stakeholders."
+    },
+    {
+     "de": "Wie lassen sich die Dienste vor Ort sichern, solange keine Dorfräte im Amt sind und nur die Distriktsräte weiterarbeiten?",
+     "fr": "Comment assurer les services de proximité tant qu'aucun conseil de village n'est en place et que seuls les conseils de district fonctionnent ?",
+     "en": "How will local services be maintained while no village councils are in office and only the district councils carry on?"
+    }
+   ],
    "themen": [
     "dorfratswahlen"
    ],
-   "rhythmus": "zweijaehrlich",
-   "vorgeschlagen": "2026-12-05T15:55:00+04:00"
+   "stichworte": [
+    "Dorfräte",
+    "Dorfratswahlen",
+    "Local Government Act",
+    "Kommunalreform",
+    "Ranjiv Woochit",
+    "Writs of election"
+   ],
+   "quellen": [
+    {
+     "name": "Defimedia (4.12.2026)",
+     "url": "https://defimedia.info/elections-villageoises-le-gouvernement-veut-porter-de-60-240-jours-le-delai-demission-des-writs"
+    },
+    {
+     "name": "Defimedia (22.11.2026)",
+     "url": "https://defimedia.info/conseils-de-village-dissous-les-elections-doivent-se-tenir-dans-un-delai-de-150-jours"
+    },
+    {
+     "name": "ION News (5.12.2026)",
+     "url": "https://ionnews.mu/elections-villageoises-un-report-jusquen-aout-2027-au-plus-tard-envisage-apres-la-reforme-locale/"
+    },
+    {
+     "name": "ION News, Analyse (5.12.2026)",
+     "url": "https://ionnews.mu/elections-villageoises-repoussees-la-desillusion-du-terrain-en-cause/"
+    },
+    {
+     "name": "L'Express via allAfrica (19.11.2026)",
+     "url": "https://fr.allafrica.com/stories/202611190578.html"
+    },
+    {
+     "name": "L'Express via allAfrica, Interview (15.11.2026)",
+     "url": "https://fr.allafrica.com/stories/202611160572.html"
+    },
+    {
+     "name": "Wikipedia: 2025 Mauritian municipal elections",
+     "url": "https://en.wikipedia.org/wiki/2025_Mauritian_municipal_elections"
+    },
+    {
+     "name": "Wikipedia: Elections in Mauritius",
+     "url": "https://en.wikipedia.org/wiki/Elections_in_Mauritius"
+    },
+    {
+     "name": "Wahlkommission: Ergebnisse Dorfratswahlen 2020",
+     "url": "https://electoral.govmu.org/Pages/VCE2020/Result.aspx"
+    }
+   ]
   }
- ]
+ ],
+ "vorschlaege": []
 }
