@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-06T17:20:00+04:00",
- "laeufe": 58,
+ "stand": "2026-12-06T21:35:00+04:00",
+ "laeufe": 59,
  "topics": [
   {
    "id": "muttermord-urteil",
@@ -6222,7 +6222,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-06T17:20:00+04:00",
+  "zeit": "2026-12-06T21:35:00+04:00",
   "de": "Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Ein Gericht hat einen Mann wegen Mordes an seiner Mutter zu 30 Jahren Haft verurteilt. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
   "fr": "Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. Un tribunal a par ailleurs condamné un homme à 30 ans de prison pour le meurtre de sa mère. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
   "en": "According to the government, David Sauvage will chair the Just Transition Commission for six months. A court has also sentenced a man to 30 years in prison for the murder of his mother. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
