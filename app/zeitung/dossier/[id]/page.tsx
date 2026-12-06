@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
+
+import { vorschauPfad } from '@/lib/zeitung/vorschau';
 import { notFound } from 'next/navigation';
 
 import { DossierAnsicht } from '@/components/zeitung/dossier-ansicht';
 import { dossierPfad, findeDossier, themenZuDossier } from '@/lib/zeitung/dossiers';
 import { ladeDossiers, ladeZeitung } from '@/lib/zeitung/lade-daten';
-import { SEITEN_NAME, SEITEN_URL } from '@/lib/zeitung/seite';
-import { alsSkriptJson } from '@/lib/zeitung/strukturierte-daten';
+import { SEITEN_NAME } from '@/lib/zeitung/seite';
+import { alsSkriptJson, dossierDaten } from '@/lib/zeitung/strukturierte-daten';
 
 export const revalidate = 600;
 export const dynamicParams = true;
@@ -34,7 +36,9 @@ export async function generateMetadata({ params }: DossierSeiteProps): Promise<M
       url: dossierPfad(dossier.id),
       locale: 'de_DE',
       modifiedTime: dossier.stand,
+      images: [{ url: vorschauPfad('dossier', dossier.id), width: 1200, height: 630, alt: dossier.titel.de }],
     },
+    twitter: { card: 'summary_large_image', title: dossier.titel.de, images: [vorschauPfad('dossier', dossier.id)] },
   };
 }
 
@@ -43,16 +47,7 @@ export default async function DossierSeite({ params }: DossierSeiteProps) {
   const [daten, dossiers] = await Promise.all([ladeZeitung(), ladeDossiers()]);
   const dossier = findeDossier(dossiers, decodeURIComponent(id));
   if (!dossier) notFound();
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: dossier.titel.de,
-    description: dossier.kurz.de,
-    dateModified: dossier.stand,
-    inLanguage: 'de',
-    url: `${SEITEN_URL}${dossierPfad(dossier.id)}`,
-    publisher: { '@type': 'Organization', name: SEITEN_NAME, url: SEITEN_URL },
-  };
+  const jsonLd = dossierDaten(dossier);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: alsSkriptJson(jsonLd) }} />

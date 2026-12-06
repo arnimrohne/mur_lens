@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+
+import { vorschauPfad } from '@/lib/zeitung/vorschau';
 import { notFound } from 'next/navigation';
 
 import { ThemaAnsicht } from '@/components/zeitung/thema-ansicht';
@@ -45,8 +47,9 @@ export async function generateMetadata({ params }: ThemaSeiteProps): Promise<Met
       publishedTime: thema.erstellt,
       modifiedTime: thema.aktualisiert,
       section: TEXTE.de.rubriken[thema.rubrik].lang,
+      images: [{ url: vorschauPfad('thema', thema.id), width: 1200, height: 630, alt: neueste.titel }],
     },
-    twitter: { card: 'summary', title: neueste.titel, description: beschreibung },
+    twitter: { card: 'summary_large_image', title: neueste.titel, description: beschreibung, images: [vorschauPfad('thema', thema.id)] },
   };
 }
 
