@@ -120,7 +120,7 @@ export function Analyse() {
       <div className="gz-zustimmung-inhalt">
         <p className="gz-zustimmung-titel" id="gz-zustimmung-titel">{t.titel}</p>
         <p className="gz-zustimmung-text">
-          {t.text} <a href="/zeitung/datenschutz#analytics">{t.mehr}</a>
+          {t.text} <a href="/datenschutz#analytics">{t.mehr}</a>
         </p>
         <div className="gz-zustimmung-knoepfe">
           <button type="button" onClick={() => entscheide('nein')}>{t.nein}</button>

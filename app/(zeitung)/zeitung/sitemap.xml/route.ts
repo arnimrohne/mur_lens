@@ -22,6 +22,7 @@ export async function GET(): Promise<Response> {
   const eintraege: Eintrag[] = [
     { pfad: '/', geaendert: stand, haeufigkeit: 'hourly', prioritaet: '1.0', sprachen: true },
     { pfad: '/newsletter', geaendert: stand, haeufigkeit: 'monthly', prioritaet: '0.3', sprachen: true },
+    { pfad: '/so-arbeiten-wir', geaendert: stand, haeufigkeit: 'monthly', prioritaet: '0.3', sprachen: false },
     { pfad: '/impressum', geaendert: stand, haeufigkeit: 'yearly', prioritaet: '0.1', sprachen: false },
     { pfad: '/datenschutz', geaendert: stand, haeufigkeit: 'yearly', prioritaet: '0.1', sprachen: false },
     { pfad: '/nutzungsbedingungen', geaendert: stand, haeufigkeit: 'yearly', prioritaet: '0.1', sprachen: false },

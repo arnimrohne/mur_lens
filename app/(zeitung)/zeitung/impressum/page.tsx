@@ -14,7 +14,7 @@ function Angabe({ wert }: { wert: string }) {
 export default function ImpressumSeite() {
   return (
     <main className="gz-rahmen gz-rechtstext">
-      <p><a href="/zeitung">← {SEITEN_NAME}</a></p>
+      <p><a href="/">← {SEITEN_NAME}</a></p>
       <h1>Impressum</h1>
       <h2>Angaben gemäß § 5 DDG</h2>
       <p>

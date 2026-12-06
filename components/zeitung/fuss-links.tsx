@@ -20,13 +20,16 @@ export function YouTubeSymbol() {
   );
 }
 
+const SO_ARBEITEN_WIR: Record<Sprache, string> = { de: 'So arbeiten wir', fr: 'Notre méthode', en: 'How we work' };
+
 /** Fußzeilen-Links: Impressum, Datenschutz, Nutzungsbedingungen, YouTube-Kanal, Newsletter. */
 export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLinksProps) {
   return (
     <p className="gz-fuss-links">
-      <a href="/zeitung/impressum">{texte.impressum}</a>
-      <a href="/zeitung/datenschutz">{texte.datenschutz}</a>
-      <a href="/zeitung/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
+      <a href="/so-arbeiten-wir">{SO_ARBEITEN_WIR[sprache]}</a>
+      <a href="/impressum">{texte.impressum}</a>
+      <a href="/datenschutz">{texte.datenschutz}</a>
+      <a href="/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
       <ZustimmungLink text={texte.analyseEinstellungen} />
       {newsletter && <a href={mitSprache('/newsletter', sprache)}>Newsletter</a>}
       {YOUTUBE_KANAL && (

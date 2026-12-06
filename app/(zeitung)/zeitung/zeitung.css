@@ -136,7 +136,7 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-band-temp { font-family: var(--f-display); font-weight: 700; font-size: .95rem; }
 .gz-band-regen { color: var(--blue); font-size: .66rem; min-height: 1em; white-space: nowrap; }
 .gz-wetter-band li.gz-band-sonne { position: relative; flex: 0 0 2px; min-width: 0; width: 2px; margin: 0 -4px; padding: 0; background: transparent; border: 0; border-radius: 0; font-size: .62rem; color: var(--yellow); align-self: stretch; z-index: 1; }
-.gz-wetter-band li.gz-band-sonne time { position: absolute; top: -17px; left: 50%; transform: translateX(-50%); white-space: nowrap; line-height: 1; }
+.gz-wetter-band li.gz-band-sonne time { position: absolute; top: -17px; left: 50%; transform: translateX(-50%); white-space: nowrap; line-height: 1; color: color-mix(in srgb, var(--yellow) 68%, var(--fg)); }
 .gz-wetter-band li.gz-band-unter { color: var(--red); }
 .gz-band-linie { flex: 1; width: 0; margin-top: -4px; border-left: 2px dashed currentColor; }
 .gz-nur-vorlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -263,7 +263,7 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-shop { --shop-bg: #0f6e5c; --shop-fg: #ffffff; --shop-knopf: #fdfaf5; --shop-knopf-text: #0f6e5c; background: var(--shop-bg); color: var(--shop-fg); margin-top: 32px; }
 @media (prefers-color-scheme: dark) { .gazet .gz-shop { --shop-bg: #1a1f26; --shop-fg: #eef1f4; --shop-knopf: #35c9a5; --shop-knopf-text: #0b1210; border-block: 1px solid #2a313b; } }
 .gz-shop-innen { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'marke marke' 'text knopf'; gap: 8px 24px; align-items: center; padding-block: 28px; }
-.gz-shop-kennzeichnung { grid-area: marke; font-family: var(--f-mono); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; opacity: .65; }
+.gz-shop-kennzeichnung { grid-area: marke; font-family: var(--f-mono); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; opacity: .9; }
 .gz-shop-text { grid-area: text; display: grid; gap: 4px; min-width: 0; }
 .gz-shop-text strong { font-family: var(--f-display); font-weight: 800; font-size: 1.6rem; letter-spacing: -.01em; line-height: 1.1; }
 .gz-shop-text span { font-size: 1rem; opacity: .85; }
@@ -349,6 +349,7 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-zustimmung-inhalt { max-width: 760px; margin: 0 auto; padding: 16px 18px; background: var(--paper); color: var(--fg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 8px 30px rgba(0, 0, 0, .18); }
 .gz-zustimmung-titel { margin: 0 0 4px; font-family: var(--f-display); font-weight: 700; font-size: 1rem; }
 .gz-zustimmung-text { margin: 0 0 12px; font-size: .9rem; line-height: 1.5; }
+.gazet .gz-zustimmung-text a { text-decoration: underline; text-underline-offset: 2px; }
 .gz-zustimmung-knoepfe { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
 .gz-zustimmung-knoepfe button { flex: 1 1 140px; max-width: 220px; padding: 10px 16px; border-radius: 999px; font-family: var(--f-display); font-weight: 600; font-size: .95rem; cursor: pointer; border: 1px solid var(--lagoon); background: var(--lagoon); color: var(--on-lagoon); }
 .gz-link-knopf { background: none; border: 0; padding: 0; font: inherit; color: var(--lagoon); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
@@ -665,3 +666,23 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-mk-landesweit { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .1); font-size: .86rem; color: var(--mk-gedaempft); }
 @media (prefers-reduced-motion: reduce) { .gz-mk-neu::after, .gz-mk-punkt { animation: none; } .gz-mk-punkt { transition: none; } }
 .gz-nicht-gefunden { padding-block: 64px 96px; } .gz-nicht-gefunden h1 { font-family: var(--f-display); font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 4px 0 8px; }
+
+/* Mehr zum Thema (Themenseite) */
+.gz-verwandt { margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--line); }
+.gz-verwandt ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 640px) { .gz-verwandt ul { grid-template-columns: 1fr; } }
+.gz-verwandt li { --k: var(--lagoon); position: relative; display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; border: 1px solid var(--line); border-top: 4px solid var(--k); border-radius: var(--radius); background: var(--paper); transition: transform .18s ease, box-shadow .18s ease; }
+.gz-verwandt li:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(13, 32, 62, .1); }
+.gz-verwandt-politik, .gz-verwandt-alltag { --k: var(--red) !important; }
+.gz-verwandt-wirtschaft { --k: var(--blue) !important; }
+.gz-verwandt-soziales { --k: var(--yellow) !important; }
+.gz-verwandt-umwelt { --k: var(--green) !important; }
+.gz-verwandt-justiz { --k: var(--muted) !important; }
+.gz-verwandt-marke { font-family: var(--f-mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.gazet .gz-verwandt a { font-family: var(--f-display); font-weight: 700; font-size: 1.02rem; line-height: 1.3; color: var(--fg); text-decoration: none; }
+.gazet .gz-verwandt a::after { content: ""; position: absolute; inset: 0; }
+.gazet .gz-verwandt li:hover a { color: var(--lagoon); }
+@media (prefers-reduced-motion: reduce) { .gz-verwandt li { transition: none; } .gz-verwandt li:hover { transform: none; } }
+.gazet .gz-dossier-video-hinweis a { text-decoration: underline; text-underline-offset: 2px; }
+.gz-dossier-quellenliste li { padding-block: 3px; }
+.gz-dossier-quellenliste a { display: inline-block; min-height: 24px; }

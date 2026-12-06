@@ -32,8 +32,8 @@ export function NewsletterSeite(props: NewsletterSeiteProps) {
           (props.e && props.t ? <EinstellungenFormular e={props.e} t={props.t} /> : <p className="gz-nl-fehler">{t.linkUngueltig}</p>)}
         {props.art === 'bestaetigt' && <p className="gz-nl-erfolg">{t.bestaetigtText}</p>}
         <p className="gz-fuss-links">
-          <a href="/zeitung/impressum">{TEXTE[sprache].impressum}</a>
-          <a href="/zeitung/datenschutz">{TEXTE[sprache].datenschutz}</a>
+          <a href="/impressum">{TEXTE[sprache].impressum}</a>
+          <a href="/datenschutz">{TEXTE[sprache].datenschutz}</a>
         </p>
       </main>
     </>

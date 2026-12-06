@@ -47,7 +47,7 @@ function VideoFlaeche({ video, sprache, texte, titel, hochformat = false }: Vide
       </div>
       <p className="gz-dossier-video-hinweis">
         {!eigene && <strong>{texte.dossierVideoAndereSprache}. </strong>}
-        {texte.dossierVideoHinweis} <a href="/zeitung/datenschutz#youtube">{texte.dossierVideoDatenschutz}</a>
+        {texte.dossierVideoHinweis} <a href="/datenschutz#youtube">{texte.dossierVideoDatenschutz}</a>
       </p>
     </>
   );

@@ -10,15 +10,15 @@ export const metadata: Metadata = {
 export default function NutzungsbedingungenSeite() {
   return (
     <main className="gz-rahmen gz-rechtstext">
-      <p><a href="/zeitung">← {SEITEN_NAME}</a></p>
+      <p><a href="/">← {SEITEN_NAME}</a></p>
       <h1>Nutzungsbedingungen</h1>
 
       <h2>Angebot</h2>
       <p>
         {SEITEN_NAME} ({SEITEN_URL}) ist ein kostenloses Nachrichtenangebot über Mauritius, Rodrigues und die
         Region in deutscher, französischer und englischer Sprache. Dazu gehören die Website, der E-Mail-Newsletter
-        und eine tägliche Nachrichtensendung auf unserem YouTube-Kanal. Anbieter ist {IMPRESSUM.name},{' '}
-        {IMPRESSUM.anschrift} (siehe <a href="/zeitung/impressum">Impressum</a>).
+        und eine zweimal wöchentlich erscheinende Nachrichtensendung auf unserem YouTube-Kanal. Anbieter ist {IMPRESSUM.name},{' '}
+        {IMPRESSUM.anschrift} (siehe <a href="/impressum">Impressum</a>).
       </p>
 
       <h2>Inhalte und Quellen</h2>
@@ -43,7 +43,7 @@ export default function NutzungsbedingungenSeite() {
         Verarbeitung von Daten durch YouTube gilt die{' '}
         <a href="https://policies.google.com/privacy" rel="noopener">Datenschutzerklärung von Google</a>. Wie
         wir selbst die YouTube API Services nutzen, beschreibt unsere{' '}
-        <a href="/zeitung/datenschutz#youtube">Datenschutzerklärung</a>.
+        <a href="/datenschutz#youtube">Datenschutzerklärung</a>.
       </p>
 
       <h2>Newsletter</h2>
@@ -61,7 +61,7 @@ export default function NutzungsbedingungenSeite() {
         <h2 id="terms-en">Terms of use (English)</h2>
         <p>
           {SEITEN_NAME} ({SEITEN_URL}) is a free news service about Mauritius, Rodrigues and the region in German,
-          French and English, consisting of the website, an email newsletter and a daily news bulletin on our
+          French and English, consisting of the website, an email newsletter and a twice-weekly news bulletin on our
           YouTube channel. It is provided by {IMPRESSUM.name}, {IMPRESSUM.anschrift}.
         </p>
         <p>
@@ -76,7 +76,7 @@ export default function NutzungsbedingungenSeite() {
           <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>; the{' '}
           <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> applies to data
           processed by YouTube. How we use the YouTube API Services is described in our{' '}
-          <a href="/zeitung/datenschutz#youtube-en">privacy policy</a>.
+          <a href="/datenschutz#youtube-en">privacy policy</a>.
         </p>
         <p>
           We may update these terms; the version published here applies. Contact: {IMPRESSUM.email}. German law

@@ -12,7 +12,7 @@ export default function DatenschutzSeite() {
 
   return (
     <main className="gz-rahmen gz-rechtstext">
-      <p><a href="/zeitung">← {SEITEN_NAME}</a></p>
+      <p><a href="/">← {SEITEN_NAME}</a></p>
       <h1>Datenschutzerklärung</h1>
 
       <h2>Verantwortlicher</h2>
@@ -95,7 +95,7 @@ export default function DatenschutzSeite() {
 
       <h2 id="youtube">YouTube-Kanal und YouTube API Services</h2>
       <p>
-        Wir veröffentlichen eine tägliche Nachrichtensendung auf unserem YouTube-Kanal. Die Videos werden von
+        Wir veröffentlichen zweimal wöchentlich eine Nachrichtensendung auf unserem YouTube-Kanal. Die Videos werden von
         unserem Server automatisch über die YouTube API Services (ein Dienst von Google) hochgeladen und in
         Playlists sortiert. Dabei verwenden wir ausschließlich den Zugang zu unserem eigenen Kanal. Daten von
         Besucherinnen und Besuchern dieser Website oder von anderen YouTube-Nutzern werden über die API weder
@@ -121,7 +121,7 @@ export default function DatenschutzSeite() {
       <section lang="en" aria-labelledby="youtube-en">
         <h2 id="youtube-en">YouTube channel and YouTube API Services (English)</h2>
         <p>
-          We publish a daily news bulletin on our YouTube channel. The videos are uploaded automatically by our
+          We publish a twice-weekly news bulletin on our YouTube channel. The videos are uploaded automatically by our
           server using the YouTube API Services (a Google service) and added to playlists. We only use access to
           our own channel. No data of visitors to this website or of other YouTube users is accessed, stored or
           shared through the API. We only read the list of our own uploads and playlists to avoid duplicate
