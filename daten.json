@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-06T06:05:00+04:00",
- "laeufe": 54,
+ "stand": "2026-12-06T09:35:00+04:00",
+ "laeufe": 55,
  "topics": [
   {
    "id": "coeur-de-ville-flacq",
@@ -66,12 +66,60 @@
   {
    "id": "kabinett-4-dezember",
    "rubrik": "politik",
-   "titel": "Kabinett beschließt Cyber-Zelle, Fischereigebühren und Pflegeheim-Regeln",
+   "titel": "David Sauvage übernimmt Vorsitz der Just Transition Commission",
    "status": "aktiv",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-06T12:00:00+04:00",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-06T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "David Sauvage übernimmt Vorsitz der Just Transition Commission",
+     "text": "Die Just Transition Commission hat einen Vorsitz. Laut Regierung übernimmt David Sauvage den Vorsitz für sechs Monate ohne Vergütung.\n\nDie Kommission war am 4. Dezember vom Kabinett gebilligt worden.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4253"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "David Sauvage préside la Just Transition Commission",
+       "text": "La Just Transition Commission a désormais un président.\n\nSelon le gouvernement, David Sauvage en assumera la présidence pendant six mois, à titre bénévole.\n\nLe Cabinet avait approuvé la mise en place de la commission le 4 décembre."
+      },
+      "en": {
+       "titel": "David Sauvage to chair Just Transition Commission",
+       "text": "The Just Transition Commission now has a chairperson.\n\nAccording to the government, David Sauvage will chair it for six months on a voluntary basis.\n\nThe Cabinet had approved setting up the commission on 4 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Kommission für einen gerechten Übergang zur grünen Wirtschaft hat einen Vorsitz. Laut Regierung übernimmt David Sauvage das Amt für sechs Monate ohne Vergütung. Zuvor hatte das Kabinett am 4. Dezember die Einsetzung der Kommission gebilligt.",
+       "stichpunkte": [
+        "David Sauvage leitet Just Transition Commission",
+        "Sechs Monate ehrenamtlich",
+        "Kabinett billigte Einsetzung am 4. Dezember"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La commission pour une transition juste a désormais un président. Selon le gouvernement, David Sauvage prend la présidence à titre bénévole pour six mois. Auparavant, le Cabinet avait approuvé la mise en place de la commission le 4 décembre.",
+       "stichpunkte": [
+        "David Sauvage préside la Just Transition Commission",
+        "Six mois à titre bénévole",
+        "Cabinet approuvé la mise en place le 4 décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Just Transition Commission now has a chairperson. According to the government, David Sauvage will chair it for six months on a voluntary basis. Earlier, the Cabinet had approved setting up the commission on 4 December.",
+       "stichpunkte": [
+        "David Sauvage chairs Just Transition Commission",
+        "Six months on a voluntary basis",
+        "Cabinet approved setup on 4 December"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-04T12:00:00+04:00",
      "nurDatum": true,
@@ -6115,10 +6163,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-06T06:05:00+04:00",
-  "de": "Das Kabinett hat am Freitag eine nationale Cyber-Einheit und neue Fischereigebühren beschlossen; die Cyber-Einheit startet am 10. Dezember. Am Samstag eröffnete in Flacq eine neue Aile des Einkaufszentrums Cœur de Ville. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "Vendredi, le Conseil des ministres a décidé la création d’une cellule nationale de cybersécurité et de nouvelles redevances de pêche ; la cellule entrera en service le 10 décembre. Samedi, une nouvelle aile du centre commercial Cœur de Ville a ouvert à Flacq. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "On Friday the Cabinet approved a national cyber unit and new fishing fees; the cyber unit starts on 10 December. On Saturday a new wing of the Cœur de Ville shopping centre opened in Flacq. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-06T09:35:00+04:00",
+  "de": "Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission, die das Kabinett am Freitag gebilligt hatte. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission, approuvée vendredi par le Cabinet. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "According to the government, David Sauvage will chair the Just Transition Commission for six months; the Cabinet approved the commission on Friday. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
