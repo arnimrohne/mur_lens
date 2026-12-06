@@ -33,11 +33,13 @@ export const metadata: Metadata = {
     url: '/',
     locale: 'de_DE',
     alternateLocale: ['fr_FR', 'en_GB'],
+    images: [{ url: '/og/seite/start', width: 1200, height: 630, alt: SEITEN_NAME }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${SEITEN_NAME} – Nachrichten aus Mauritius`,
     description: SEITEN_BESCHREIBUNG,
+    images: ['/og/seite/start'],
   },
   appleWebApp: { capable: true, title: SEITEN_NAME, statusBarStyle: 'default' },
   robots: indexierbar
