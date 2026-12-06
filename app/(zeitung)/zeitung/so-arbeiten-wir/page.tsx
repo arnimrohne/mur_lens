@@ -23,8 +23,8 @@ export default function SoArbeitenWirSeite() {
 
       <h2>Warum es {SEITEN_NAME} gibt – und für wen</h2>
       <p>
-        Am Anfang stand eigenes Interesse: verlässlich und ohne langes Suchen zu verfolgen, was auf Mauritius
-        passiert. Mauritische Nachrichten erscheinen überwiegend auf Französisch und Englisch, verteilt auf viele
+        Am Anfang stand eigenes Interesse: Mauritius ist für uns mehr als ein Reiseziel, und wir wollten
+        verlässlich und ohne langes Suchen verfolgen, was auf der Insel passiert. Mauritische Nachrichten erscheinen überwiegend auf Französisch und Englisch, verteilt auf viele
         Zeitungen, Sender und amtliche Seiten. Wir bündeln sie, ordnen sie Themen zu und erklären in Dossiers die
         Hintergründe – damit Zusammenhänge sichtbar werden, die in einer einzelnen Meldung untergehen.
       </p>
