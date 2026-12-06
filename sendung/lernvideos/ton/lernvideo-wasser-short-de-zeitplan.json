@@ -1,0 +1,135 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 6.476961451247165,
+  "saetze": [
+   [
+    0.5,
+    1.6145578231292517,
+    "Es hat geregnet."
+   ],
+   [
+    2.4145578231292517,
+    5.676961451247165,
+    "Trotzdem sinken die Reservoirs von Mauritius weiter."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 6.476961451247165,
+  "dauer": 11.248662131519275,
+  "saetze": [
+   [
+    0.5,
+    6.258548752834467,
+    "Am 4. Dezember waren die sieben großen Reservoirs zu 42,9 Prozent gefüllt."
+   ],
+   [
+    7.058548752834467,
+    10.448662131519274,
+    "Ein Jahr zuvor waren es 66,8 Prozent."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 17.72562358276644,
+  "dauer": 5.879546485260771,
+  "saetze": [
+   [
+    0.5,
+    4.679591836734694,
+    "Das sind rund 22 Millionen Kubikmeter Wasser weniger als vor einem Jahr."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 23.60517006802721,
+  "dauer": 9.728843537414965,
+  "saetze": [
+   [
+    0.5,
+    8.928843537414965,
+    "Am niedrigsten stehen La Ferme mit 27,3 Prozent und Mare-aux-Vacoas, das größte Reservoir, mit 30,6 Prozent."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 33.33401360544217,
+  "dauer": 5.368707482993197,
+  "saetze": [
+   [
+    0.5,
+    4.168752834467121,
+    "Nur zwei der sieben Reservoirs sind nach dem Regen leicht gestiegen."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 38.702721088435375,
+  "dauer": 8.845396825396826,
+  "saetze": [
+   [
+    0.5,
+    4.31968253968254,
+    "Neue Einschränkungen plant die Wasserbehörde CWA vorerst nicht."
+   ],
+   [
+    5.11968253968254,
+    8.045396825396825,
+    "Mare-aux-Vacoas steht aber unter besonderer Beobachtung."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 47.5481179138322,
+  "dauer": 8.955102040816326,
+  "saetze": [
+   [
+    0.5,
+    1.742267573696145,
+    "Helfen sollen Bohrungen."
+   ],
+   [
+    2.542267573696145,
+    7.75514739229025,
+    "Rund zehn sind in Betrieb, drei weitere sollen bis zum 22. Dezember folgen."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 56.50321995464853,
+  "dauer": 7.701224489795918,
+  "saetze": [
+   [
+    0.5,
+    2.6362358276643993,
+    "Entscheidend ist der Regen der nächsten Wochen."
+   ],
+   [
+    3.436235827664399,
+    6.501269841269841,
+    "Fast zwei Drittel des Jahresregens fallen im Sommer."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 64.20444444444445,
+  "dauer": 4.999818594104308,
+  "saetze": [
+   [
+    0.5,
+    3.5998639455782317,
+    "Mehr im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]

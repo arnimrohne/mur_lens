@@ -1,0 +1,135 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 5.908072562358277,
+  "saetze": [
+   [
+    0.5,
+    1.6958276643990928,
+    "It has rained."
+   ],
+   [
+    2.495827664399093,
+    5.108072562358277,
+    "Yet the reservoirs of Mauritius keep falling."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 5.908072562358277,
+  "dauer": 10.70299319727891,
+  "saetze": [
+   [
+    0.5,
+    5.561950113378685,
+    "On 4 December, the seven main reservoirs were 42.9 per cent full."
+   ],
+   [
+    6.361950113378684,
+    9.90299319727891,
+    "A year earlier, it was 66.8 per cent."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 16.61106575963719,
+  "dauer": 5.902766439909297,
+  "saetze": [
+   [
+    0.5,
+    4.70281179138322,
+    "That is around 22 million cubic metres of water less than a year ago."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 22.513832199546485,
+  "dauer": 10.00204081632653,
+  "saetze": [
+   [
+    0.5,
+    9.20204081632653,
+    "Lowest of all: La Ferme at 27.3 per cent, and Mare-aux-Vacoas, the largest reservoir, at 30.6 per cent."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 32.51587301587302,
+  "dauer": 5.589297052154195,
+  "saetze": [
+   [
+    0.5,
+    4.389342403628118,
+    "Only two of the seven reservoirs have risen slightly after the rain."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 38.10517006802721,
+  "dauer": 8.717687074829932,
+  "saetze": [
+   [
+    0.5,
+    4.85374149659864,
+    "The water authority CWA is not planning new restrictions for now."
+   ],
+   [
+    5.65374149659864,
+    7.917687074829932,
+    "But Mare-aux-Vacoas is under close watch."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 46.822857142857146,
+  "dauer": 9.164081632653062,
+  "saetze": [
+   [
+    0.5,
+    2.241496598639456,
+    "New boreholes are meant to help."
+   ],
+   [
+    3.0414965986394558,
+    7.964126984126984,
+    "About ten are in service, and three more will follow by 22 December."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 55.986938775510204,
+  "dauer": 8.583582766439909,
+  "saetze": [
+   [
+    0.5,
+    3.5998639455782317,
+    "What matters now is the rainfall of the coming weeks."
+   ],
+   [
+    4.399863945578232,
+    7.383628117913832,
+    "Nearly two thirds of the annual rainfall comes in summer."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 64.57052154195011,
+  "dauer": 5.475827664399093,
+  "saetze": [
+   [
+    0.5,
+    4.075873015873016,
+    "More in our explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]
