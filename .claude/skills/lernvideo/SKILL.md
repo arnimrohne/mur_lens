@@ -54,19 +54,27 @@ etwas hochgeladen wird. Es geht nie Ungeprüftes online.
    Vollständigkeits-Abgleich. Zusätzlich recherchierte, belegte Inhalte zuerst ins Dossier auf `zeitung-daten`
    übernehmen (Python, `ensure_ascii=False, indent=1`, nur dieses Dossier, `stand` aktualisieren), dann ins Video.
    Neutral, nur Belegtes, jede Seite mit ihrer eigenen Position.
-4. **Deutscher Ton – strenge Prüfung (Pflicht):**
-   - Tonspur mit `--nur-ton` erzeugen; `lernvideo_pruefen.py aussprache --sprache de --ton … --zeitplan …` (Whisper
-     `medium`) muss **0 auffällige Sätze** melden.
+4. **Deutscher Ton – Prüfung mit zwei Erkennungsmodellen (Pflicht):**
    - Vorher gezielt: alle Eigennamen, Orts- und Fremdwörter, Abkürzungen, Zahlen und Daten des Textes auflisten und
      je die Phoneme (`PiperVoice.phonemize`) gegen die erwartete Aussprache prüfen; fehlende Einträge in
      `aussprache.json` (espeak-Stil) ergänzen.
-   - Je gemeldetem Satz: Ursache suchen (Phoneme), `aussprache.json` ergänzen oder Satz umformulieren, Ton neu, erneut
-     prüfen. Höchstens 4 Runden je Satz. Bleibt nur ein Verhörer der Erkennung (Phoneme richtig, gleicher Befund mit
-     anderem Modell, z. B. `--modell large-v3`), darf der Satz bleiben – im Bericht nennen.
+   - Tonspur mit `--nur-ton` erzeugen und **dieselbe Aufnahme zweimal prüfen**:
+     `lernvideo_pruefen.py aussprache --sprache de --ton … --zeitplan …` (Whisper `medium`) und noch einmal mit
+     `--modell large-v3` (auf der CPU über 10 Minuten für ein langes Video: im Hintergrund oder mit langem Timeout).
+   - **Als Fehler gilt nur eine Stelle, die beide Modelle beanstanden** (derselbe Satz, dasselbe Wort oder dieselbe
+     Wortgruppe). Meldet nur ein Modell eine Stelle, ist es ein Verhörer der Erkennung: Die Stimme spricht bei jedem
+     Durchlauf minimal anders, und die Erkennung verhört sich jedes Mal an anderen Wörtern (Erfahrung aus Dezember
+     2026: ein Modell allein kam nie auf 0).
+   - Nicht als Fehler zählen, auch wenn beide Modelle sie melden: reine Schreibweisen (Zahl- und Datumsformate,
+     Getrennt-/Zusammenschreibung, gleich klingende Wörter wie „alerter“/„alertez“), die Webadresse und Eigennamen,
+     deren Phoneme geprüft und richtig sind.
+   - Je Fehler: Ursache suchen (Phoneme), `aussprache.json` ergänzen oder Satz umformulieren, Ton neu, erneut mit
+     beiden Modellen prüfen. Höchstens 4 Runden je Satz. Bleibt danach ein Fehler: nicht hochladen, abbrechen.
+   - Im Bericht nennen: die behobenen Stellen und alle Stellen, die nach dieser Regel stehen geblieben sind.
    - Rhythmus: keine Sätze über ca. 25 Wörter, kein Doppelpunkt nach Lautschrift, `pause_nach` 1,2–1,6 s vor neuen
      Abschnitten.
-5. **EN, FR:** gleiche Satzzahl (`satzzahl`), Ton erzeugen, `aussprache` je Sprache (Schwelle wie DE), Eigennamen in
-   `englisch` / `franzoesisch` ergänzen.
+5. **EN, FR:** gleiche Satzzahl (`satzzahl`), Ton erzeugen, `aussprache` je Sprache mit beiden Modellen (Regel wie
+   DE), Eigennamen unter `en` / `fr` in `aussprache.json` ergänzen.
 6. **Bild:** `layout` und `wortsync` je Sprache ohne Befund; Kontaktbogen je Sprache selbst ansehen (Überlappungen,
    deutsche Reste, Zahlformate). Vorschaubild (gezeichnet, schlicht) erzeugen und ansehen.
 7. **Ablegen und mergen:** Tonspuren mit `--ton-ablegen` (`--zeitplan`), alles committen, PR nach `main`, Squash-Merge.
