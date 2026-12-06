@@ -1,0 +1,135 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 6.082222222222223,
+  "saetze": [
+   [
+    0.5,
+    1.440408163265306,
+    "Il a plu."
+   ],
+   [
+    2.240408163265306,
+    5.282222222222223,
+    "Pourtant, les réservoirs de Maurice continuent de baisser."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 6.082222222222223,
+  "dauer": 11.65501133786848,
+  "saetze": [
+   [
+    0.5,
+    6.572018140589569,
+    "Le 4 décembre, les sept principaux réservoirs étaient remplis à 42,9 pour cent."
+   ],
+   [
+    7.372018140589569,
+    10.85501133786848,
+    "Un an plus tôt, ils l'étaient à 66,8 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 17.737233560090704,
+  "dauer": 5.11328798185941,
+  "saetze": [
+   [
+    0.5,
+    3.913333333333333,
+    "C'est environ 22 millions de mètres cubes d'eau de moins qu'il y a un an."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 22.850521541950112,
+  "dauer": 9.183174603174603,
+  "saetze": [
+   [
+    0.5,
+    8.383174603174602,
+    "Les plus bas sont La Ferme, à 27,3 pour cent, et Mare-aux-Vacoas, le plus grand réservoir, à 30,6 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 32.033696145124715,
+  "dauer": 5.020408163265306,
+  "saetze": [
+   [
+    0.5,
+    3.8204535147392296,
+    "Seuls deux des sept réservoirs ont légèrement monté après la pluie."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 37.05410430839002,
+  "dauer": 9.634875283446712,
+  "saetze": [
+   [
+    0.5,
+    5.155600907029479,
+    "La CWA, l'autorité de l'eau, ne prévoit pas de nouvelles restrictions pour le moment."
+   ],
+   [
+    5.955600907029479,
+    8.834875283446712,
+    "Mais Mare-aux-Vacoas reste sous haute surveillance."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 46.688979591836734,
+  "dauer": 9.036371882086168,
+  "saetze": [
+   [
+    0.5,
+    2.1370068027210882,
+    "Des forages doivent aider."
+   ],
+   [
+    2.9370068027210885,
+    7.83641723356009,
+    "Une dizaine sont en service, et trois autres doivent suivre d'ici le 22 décembre."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 55.7253514739229,
+  "dauer": 7.666394557823129,
+  "saetze": [
+   [
+    0.5,
+    3.1006349206349206,
+    "Tout dépend de la pluie des prochaines semaines."
+   ],
+   [
+    3.9006349206349205,
+    6.466439909297052,
+    "Près des deux tiers des pluies annuelles tombent en été."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 63.39174603174603,
+  "dauer": 5.626757369614513,
+  "saetze": [
+   [
+    0.5,
+    4.226802721088435,
+    "Plus d'informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]
