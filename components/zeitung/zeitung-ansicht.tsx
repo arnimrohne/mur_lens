@@ -94,7 +94,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
         <span /><span /><span /><span />
       </div>
       <div className="gz-rahmen" ref={kopfRef}>
-        <ZeitungKopf stand={daten.stand} sprache={sprache} texte={texte} waehleSprache={waehleSprache} />
+        <ZeitungKopf stand={daten.stand} sprache={sprache} texte={texte} waehleSprache={waehleSprache} hauptTitel />
       </div>
 
       <nav className={kopfWeg ? 'gz-nav gz-nav-mit-logo' : 'gz-nav'} aria-label={texte.rubrikenLabel}>

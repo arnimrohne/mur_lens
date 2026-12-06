@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
 
-import { startMetadaten, StartSeite } from '../_seiten/start';
-import { sprachePruefen, sprachParameter } from './sprache';
+import { dossiersMetadaten, DossiersSeite } from '@/app/(zeitung)/zeitung/_seiten/dossier';
+import { sprachePruefen, sprachParameter } from '../sprache';
 
 export const revalidate = 600;
-export const dynamicParams = false;
 export const generateStaticParams = sprachParameter;
 
 interface Props {
@@ -12,9 +11,9 @@ interface Props {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return startMetadaten(sprachePruefen((await params).lang));
+  return dossiersMetadaten(sprachePruefen((await params).lang));
 }
 
 export default async function Seite({ params }: Props) {
-  return <StartSeite sprache={sprachePruefen((await params).lang)} />;
+  return <DossiersSeite sprache={sprachePruefen((await params).lang)} />;
 }

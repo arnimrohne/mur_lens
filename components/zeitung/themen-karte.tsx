@@ -51,6 +51,7 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
             texte={texte}
             marke={marke(thema, thema.updates[0], jetzt, texte)}
             topMarke={!oberzeile && thema.warTop ? texte.aufmacher : undefined}
+            hauptTitel
           />
           {anzahl > 1 && (
             <>

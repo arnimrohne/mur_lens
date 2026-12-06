@@ -4,7 +4,8 @@ import { Bricolage_Grotesque, IBM_Plex_Mono, Source_Serif_4 } from 'next/font/go
 import { Analyse } from '@/components/zeitung/analyse';
 import { impressumVollstaendig, SEITEN_BESCHREIBUNG, SEITEN_NAME, SEITEN_URL, SUCHBEGRIFFE } from '@/lib/zeitung/seite';
 
-import './zeitung.css';
+import '@/app/globals.css';
+import '@/app/(zeitung)/zeitung/zeitung.css';
 
 // Schriften werden beim Build heruntergeladen und von der eigenen Domain
 // ausgeliefert: Besucher stellen keine Verbindung zu Google her.
@@ -14,7 +15,7 @@ const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variabl
 
 const indexierbar = impressumVollstaendig();
 
-export const metadata: Metadata = {
+export const ZEITUNG_METADATEN: Metadata = {
   metadataBase: new URL(SEITEN_URL),
   title: {
     default: `${SEITEN_NAME} – Nachrichten aus Mauritius`,
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
     : { index: false, follow: false },
 };
 
-export const viewport: Viewport = {
+export const ZEITUNG_VIEWPORT: Viewport = {
   themeColor: [
     { media: '(prefers-color-scheme: light)', color: '#fdfaf5' },
     { media: '(prefers-color-scheme: dark)', color: '#101418' },
@@ -61,11 +62,16 @@ export const viewport: Viewport = {
   viewportFit: 'cover',
 };
 
-export default function ZeitungLayout({ children }: { children: React.ReactNode }) {
+/** HTML-Grundgerüst der Zeitung; lang folgt der Sprache der Seite (DE ohne Präfix, /fr, /en). */
+export function ZeitungHtml({ lang, children }: { lang: string; children: React.ReactNode }) {
   return (
-    <div className={`gazet ${display.variable} ${body.variable} ${mono.variable}`}>
-      {children}
-      <Analyse />
-    </div>
+    <html lang={lang}>
+      <body>
+        <div className={`gazet ${display.variable} ${body.variable} ${mono.variable}`}>
+          {children}
+          <Analyse />
+        </div>
+      </body>
+    </html>
   );
 }
