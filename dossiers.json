@@ -4021,7 +4021,19 @@
      "name": "Wahlkommission: Ergebnisse Dorfratswahlen 2020",
      "url": "https://electoral.govmu.org/Pages/VCE2020/Result.aspx"
     }
-   ]
+   ],
+   "video": {
+    "youtube": {
+     "de": "dx1mO0BsowI",
+     "en": "66u1toUm3VM",
+     "fr": "hV6IzPQnxEg"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-dorfratswahlen-de.jpg",
+     "en": "/bilder/lernvideo-dorfratswahlen-en.jpg",
+     "fr": "/bilder/lernvideo-dorfratswahlen-fr.jpg"
+    }
+   }
   }
  ],
  "vorschlaege": []
