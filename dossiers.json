@@ -5,7 +5,7 @@
   {
    "id": "wasserversorgung",
    "rubrik": "umwelt",
-   "stand": "2026-12-05T12:36:10+04:00",
+   "stand": "2026-12-06T21:07:00+04:00",
    "titel": {
     "de": "Wasserversorgung auf Mauritius",
     "fr": "L'approvisionnement en eau à Maurice",
@@ -126,6 +126,19 @@
      "quelle": "https://fr.allafrica.com/stories/202611180579.html"
     },
     {
+     "datum": "27.11.2026",
+     "datumI18n": {
+      "fr": "27 nov. 2026",
+      "en": "27 Nov 2026"
+     },
+     "text": {
+      "de": "Der Wetterdienst weist darauf hin, dass die beiden letzten Sommer trockener waren als normal. Im Durchschnitt fallen fast zwei Drittel des Jahresregens im Sommer.",
+      "fr": "Les services météorologiques rappellent que les deux derniers étés ont été moins pluvieux que la normale. En moyenne, près des deux tiers des précipitations annuelles tombent en été.",
+      "en": "The meteorological services point out that the last two summers were drier than normal. On average, nearly two thirds of annual rainfall comes in summer."
+     },
+     "quelle": "https://defimedia.info/crise-de-leau-le-repit-depend-des-pluies-de-decembre"
+    },
+    {
      "datum": "3.12.2026",
      "datumI18n": {
       "fr": "3 déc. 2026",
@@ -150,6 +163,19 @@
       "en": "Following the Cabinet meeting of 4 December, five boreholes are meant to strengthen supply. Two have been operating since this week for Goodlands, Roche-Terre and Grand-Gaube; three more at Médine are due by 22 December. On 3 December Mare-aux-Vacoas stood at 30.9% and La Nicolière at 48.9%."
      },
      "quelle": "https://www.lemauricien.com/actualites/crise-de-leau-cinq-forages-pour-renforcer-lapprovisionnement-en-decembre/724899/"
+    },
+    {
+     "datum": "5.12.2026",
+     "datumI18n": {
+      "fr": "5 déc. 2026",
+      "en": "5 Dec 2026"
+     },
+     "text": {
+      "de": "Trotz Regen sinkt der Füllstand der sieben Reservoirs laut Water Resources Commission von 43,3 Prozent am 30. November auf 42,9 Prozent am 4. Dezember (39,59 Millionen Kubikmeter). Ein Jahr zuvor waren es 66,8 Prozent, rund 22 Millionen Kubikmeter mehr. Nur La Nicolière (49,4 Prozent) und La Ferme (27,3 Prozent) steigen leicht; Mare-aux-Vacoas steht bei 30,6 Prozent, Bagatelle bei 43 Prozent nach 76,7 Prozent im Vorjahr. Die CWA plant vorerst keine neuen Einschränkungen; rund zehn Bohrungen, teils von privaten Betreibern, sind in Betrieb.",
+      "fr": "Malgré les pluies, le taux de remplissage des sept réservoirs passe, selon la Water Resources Commission, de 43,3 % le 30 novembre à 42,9 % le 4 décembre (39,59 millions de m³). Un an plus tôt, il était de 66,8 %, soit environ 22 millions de m³ de plus. Seuls La Nicolière (49,4 %) et La Ferme (27,3 %) progressent légèrement ; Mare-aux-Vacoas est à 30,6 % et Bagatelle à 43 %, contre 76,7 % un an plus tôt. La CWA n'envisage pas de nouvelles restrictions pour le moment ; une dizaine de forages, dont certains du secteur privé, sont en service.",
+      "en": "Despite the rain, the fill level of the seven reservoirs fell, according to the Water Resources Commission, from 43.3% on 30 November to 42.9% on 4 December (39.59 million m³). A year earlier it was 66.8%, about 22 million m³ more. Only La Nicolière (49.4%) and La Ferme (27.3%) rose slightly; Mare-aux-Vacoas stands at 30.6% and Bagatelle at 43%, down from 76.7% a year earlier. The CWA plans no new restrictions for now; around ten boreholes, some privately operated, are in service."
+     },
+     "quelle": "https://defimedia.info/eau-point-de-repit-pour-nos-reservoirs-malgre-les-recentes-pluies"
     }
    ],
    "akteure": [
@@ -297,6 +323,19 @@
       "en": "Fill level of the seven main reservoirs on 3 December 2026 (about 39.6 million m³ of 92.2 million m³)."
      },
      "quelle": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/"
+    },
+    {
+     "wert": {
+      "de": "≈ 22 Mio. m³",
+      "fr": "≈ 22 millions de m³",
+      "en": "≈ 22 million m³"
+     },
+     "text": {
+      "de": "So viel weniger Wasser als ein Jahr zuvor lag am 4. Dezember 2026 in den sieben Reservoirs (39,59 statt 61,58 Mio. m³).",
+      "fr": "Volume d'eau en moins dans les sept réservoirs au 4 décembre 2026 par rapport à l'année précédente (39,59 contre 61,58 millions de m³).",
+      "en": "How much less water the seven reservoirs held on 4 December 2026 than a year earlier (39.59 versus 61.58 million m³)."
+     },
+     "quelle": "https://defimedia.info/eau-point-de-repit-pour-nos-reservoirs-malgre-les-recentes-pluies"
     }
    ],
    "grafiken": [
@@ -504,6 +543,14 @@
     {
      "name": "Le Mauricien",
      "url": "https://www.lemauricien.com/actualites/crise-de-leau-cinq-forages-pour-renforcer-lapprovisionnement-en-decembre/724899/"
+    },
+    {
+     "name": "Défi Media – Reservoirs 4. Dezember 2026",
+     "url": "https://defimedia.info/eau-point-de-repit-pour-nos-reservoirs-malgre-les-recentes-pluies"
+    },
+    {
+     "name": "Défi Media – Wetterdienst, 27. November 2026",
+     "url": "https://defimedia.info/crise-de-leau-le-repit-depend-des-pluies-de-decembre"
     }
    ],
    "video": {
