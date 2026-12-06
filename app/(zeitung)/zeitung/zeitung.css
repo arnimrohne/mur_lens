@@ -584,37 +584,84 @@ html:has(.gazet) { background: #fdfaf5; }
   .gazet a.gz-zahl:hover, .gz-kachel:hover, .gz-dossier-karte:hover { transform: none; }
 }
 
-/* Wo es passiert: Meldungskarte */
+/* Wo es passiert: Meldungskarte (Seekarte im Stil der Sendung) */
 .gz-mk { padding-block: 22px 26px; border-bottom: 1px solid var(--line); }
-.gz-mk-raster { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px 32px; align-items: start; }
-@media (max-width: 760px) { .gz-mk-raster { grid-template-columns: 1fr; } }
-.gz-mk-karten { display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 12px; align-items: start; padding: 14px; border-radius: var(--radius); background: color-mix(in srgb, var(--blue) 8%, var(--paper)); border: 1px solid var(--line); }
-.gz-mk-nebeninseln { display: grid; gap: 12px; }
-.gz-mk-nebeninseln figure { margin: 0; text-align: center; }
-.gz-mk-nebeninseln figcaption { font-family: var(--f-mono); font-size: .66rem; letter-spacing: .06em; color: var(--muted); margin-top: 2px; }
-.gz-mk-insel { position: relative; width: 100%; max-width: 440px; margin: 0 auto; }
+.gz-mk-buehne {
+  --mk-meer-1: #1f527c; --mk-meer-2: #11304f; --mk-meer-3: #0a1a31;
+  --mk-land-hell: #f4efdf; --mk-land-dunkel: #d9e7c8; --mk-lagune: #4fd6c0; --mk-hell: #e6eef8; --mk-gedaempft: #9fb3cc;
+  --mk-politik: #e0525b; --mk-wirtschaft: #6f9bea; --mk-soziales: #e0a800; --mk-umwelt: #35c9a5; --mk-justiz: #b9a7f0; --mk-sport: #f08a4b; --mk-alltag: #f0c35a;
+  position: relative; overflow: hidden; border-radius: calc(var(--radius) + 6px); color: var(--mk-hell);
+  background:
+    radial-gradient(60% 70% at 30% 45%, rgba(79, 214, 192, .16), transparent 70%),
+    radial-gradient(120% 100% at 30% 40%, var(--mk-meer-1) 0%, var(--mk-meer-2) 55%, var(--mk-meer-3) 100%);
+  box-shadow: 0 18px 40px rgba(13, 32, 62, .22), inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+/* feine Wellenlinien als Wasserstruktur */
+.gz-mk-buehne::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background-image: repeating-radial-gradient(circle at 30% 45%, transparent 0 22px, rgba(255, 255, 255, .035) 22px 23px); }
+.gz-mk-leiste { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding: 16px 20px 0; }
+.gz-mk-leiste strong { font-family: var(--f-display); font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; }
+.gz-mk-legende { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; font-family: var(--f-mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--mk-gedaempft); }
+.gz-mk-legende li { display: inline-flex; align-items: center; gap: 6px; }
+.gz-mk-legende li span { width: 9px; height: 9px; border-radius: 50%; background: var(--farbe); box-shadow: 0 0 8px var(--farbe); }
+.gz-mk-legende em { font-style: normal; color: var(--mk-hell); }
+.gz-mk-raster { position: relative; display: grid; grid-template-columns: minmax(0, 1.35fr) 150px minmax(0, 1fr); grid-template-areas: "meer neben liste"; gap: 18px; padding: 14px 20px 20px; align-items: start; }
+@media (max-width: 980px) { .gz-mk-raster { grid-template-columns: minmax(0, 1fr) 130px; grid-template-areas: "meer neben" "liste liste"; } }
+@media (max-width: 560px) { .gz-mk-raster { grid-template-columns: 1fr 1fr; grid-template-areas: "meer meer" "neben neben" "liste liste"; padding: 10px 12px 14px; gap: 12px; } .gz-mk-leiste { padding: 14px 14px 0; } }
+.gz-mk-raster > .gz-mk-meer { grid-area: meer; position: relative; padding: 8px 18px 22px 8px; }
+.gz-mk-nebeninseln { grid-area: neben; display: grid; gap: 12px; }
+@media (max-width: 560px) { .gz-mk-nebeninseln { grid-template-columns: 1fr 1fr; } }
+.gz-mk-nebeninseln figure { margin: 0; padding: 10px 10px 8px; border-radius: var(--radius); background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .1); }
+.gz-mk-nebeninseln figcaption { display: grid; gap: 1px; text-align: center; margin-top: 6px; }
+.gz-mk-nebeninseln figcaption strong { font-family: var(--f-display); font-size: .82rem; }
+.gz-mk-nebeninseln figcaption span { font-family: var(--f-mono); font-size: .6rem; letter-spacing: .04em; color: var(--mk-gedaempft); }
+.gz-mk-nord { position: absolute; top: 6px; left: 8px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .25); font-family: var(--f-mono); font-size: .7rem; color: var(--mk-hell); }
+.gz-mk-nord::before { content: ""; position: absolute; top: -7px; left: 50%; translate: -50% 0; border: 5px solid transparent; border-bottom: 7px solid var(--mk-lagune); }
+.gz-mk-insel { position: relative; width: 100%; max-width: 470px; margin: 0 auto; }
+.gz-mk-klein { max-width: 110px; }
 .gz-mk-insel svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.gz-mk-land { fill: var(--paper); stroke: var(--lagoon); stroke-width: 1.1; stroke-linejoin: round; }
-.gz-mk-klein .gz-mk-land { stroke-width: 2.4; }
-.gz-mk-punkt { --groesse: 22px; --farbe: var(--lagoon); position: absolute; width: var(--groesse); height: var(--groesse); transform: translate(-50%, -50%); border-radius: 50%; border: 2px solid var(--paper); background: var(--farbe); color: #fff; font-family: var(--f-display); font-weight: 700; font-size: .78rem; line-height: 1; display: grid; place-items: center; cursor: pointer; padding: 0; box-shadow: 0 2px 8px rgba(13, 32, 62, .25); transition: transform .15s ease; }
-.gz-mk-klein .gz-mk-punkt { --groesse: 20px !important; font-size: .68rem; }
-.gz-mk-punkt:hover { transform: translate(-50%, -50%) scale(1.12); }
-.gz-mk-punkt.gz-mk-aktiv { outline: 3px solid var(--fg); outline-offset: 2px; z-index: 2; }
-.gz-mk-politik, .gz-mk-alltag { --farbe: var(--red); }
-.gz-mk-wirtschaft { --farbe: var(--blue); }
-.gz-mk-soziales { --farbe: var(--yellow); }
-.gz-mk-umwelt { --farbe: var(--green); }
-.gz-mk-justiz { --farbe: var(--muted); }
-.gz-mk-neu::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--farbe); opacity: 0; animation: gz-puls 2.4s ease-out infinite; pointer-events: none; }
-@keyframes gz-puls { 0% { transform: scale(.7); opacity: .8; } 100% { transform: scale(1.5); opacity: 0; } }
-.gz-mk-liste h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-family: var(--f-display); font-size: 1.35rem; margin: 0 0 10px; }
-.gz-mk-liste h3 span { font-family: var(--f-mono); font-size: .72rem; font-weight: 400; color: var(--muted); }
-.gz-mk-liste ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
-.gz-mk-liste li { display: grid; grid-template-columns: 6px minmax(0, 1fr); gap: 12px; }
-.gz-mk-liste li .gz-farbe { width: 6px; border-radius: 3px; align-self: stretch; }
-.gz-mk-liste time { display: block; font-family: var(--f-mono); font-size: .7rem; color: var(--muted); margin-bottom: 2px; }
-.gazet .gz-mk-liste a { font-family: var(--f-display); font-weight: 600; color: var(--fg); text-decoration: none; line-height: 1.3; }
-.gazet .gz-mk-liste a:hover { color: var(--lagoon); text-decoration: underline; }
-.gz-mk-landesweit { margin: 14px 0 0; font-size: .88rem; color: var(--muted); }
-@media (prefers-reduced-motion: reduce) { .gz-mk-neu::after { animation: none; } .gz-mk-punkt { transition: none; } }
+.gz-mk-gradnetz line { stroke: rgba(255, 255, 255, .09); stroke-width: .25; stroke-dasharray: 1 1.4; }
+.gz-mk-gradnetz text { fill: rgba(255, 255, 255, .38); font-family: var(--f-mono); font-size: 2.2px; letter-spacing: .05em; }
+.gz-mk-lagune { fill: none; stroke: var(--mk-lagune); stroke-linejoin: round; opacity: .14; }
+.gz-mk-lagune-innen { opacity: .28; }
+.gz-mk-riff { fill: none; stroke: rgba(255, 255, 255, .45); stroke-dasharray: .6 1.2; stroke-linecap: round; }
+.gz-mk-klein .gz-mk-riff { stroke-dasharray: 1.5 3; }
+.gz-mk-land { filter: drop-shadow(0 1.2px 1.4px rgba(0, 0, 0, .35)); }
+.gz-mk-hoehen path { fill: none; stroke: rgba(31, 138, 76, .22); }
+.gz-mk-kueste { fill: none; stroke: #fff; stroke-opacity: .85; stroke-linejoin: round; }
+.gz-mk-orte circle { fill: #0d203e; opacity: .55; }
+.gz-mk-orte text { fill: #0d203e; opacity: .62; font-family: var(--f-mono); letter-spacing: .02em; }
+.gz-mk-punkt { --groesse: 22px; --farbe: var(--mk-umwelt); position: absolute; width: var(--groesse); height: var(--groesse); translate: -50% -50%; border-radius: 50%; border: 2px solid #fff; background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--farbe) 70%, #fff), var(--farbe) 60%); color: #fff; font-family: var(--f-display); font-weight: 800; font-size: .78rem; line-height: 1; text-shadow: 0 1px 2px rgba(0, 0, 0, .35); display: grid; place-items: center; cursor: pointer; padding: 0;
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--farbe) 22%, transparent), 0 6px 14px rgba(0, 0, 0, .35); transition: scale .18s ease, box-shadow .18s ease; animation: gz-mk-rein .5s cubic-bezier(.3, 1.6, .5, 1) both; animation-delay: var(--verzug, 0ms); }
+.gz-mk-klein .gz-mk-punkt { --groesse: 20px !important; font-size: .68rem; border-width: 1.5px; }
+.gz-mk-punkt:hover { scale: 1.15; }
+.gz-mk-punkt:focus-visible { outline: 3px solid var(--mk-lagune); outline-offset: 3px; }
+.gz-mk-punkt.gz-mk-aktiv { scale: 1.22; z-index: 3; box-shadow: 0 0 0 4px #fff, 0 0 0 9px color-mix(in srgb, var(--farbe) 45%, transparent), 0 8px 22px rgba(0, 0, 0, .45); }
+.gz-mk-schild { position: absolute; bottom: calc(100% + 12px); left: 50%; translate: -50% 0; white-space: nowrap; padding: 4px 9px; border-radius: 999px; background: #fff; color: #0d203e; font-family: var(--f-display); font-size: .74rem; font-weight: 700; text-shadow: none; box-shadow: 0 4px 12px rgba(0, 0, 0, .3); pointer-events: none; scale: .82; }
+.gz-mk-schild::after { content: ""; position: absolute; top: 100%; left: 50%; translate: -50% 0; border: 5px solid transparent; border-top-color: #fff; }
+.gz-mk-politik { --farbe: var(--mk-politik); }
+.gz-mk-wirtschaft { --farbe: var(--mk-wirtschaft); }
+.gz-mk-soziales { --farbe: var(--mk-soziales); }
+.gz-mk-umwelt { --farbe: var(--mk-umwelt); }
+.gz-mk-justiz { --farbe: var(--mk-justiz); }
+.gz-mk-sport { --farbe: var(--mk-sport); }
+.gz-mk-alltag { --farbe: var(--mk-alltag); }
+.gz-mk-neu::after { content: ""; position: absolute; inset: -7px; border-radius: 50%; border: 2px solid var(--farbe); opacity: 0; animation: gz-puls 2.4s ease-out infinite; pointer-events: none; }
+@keyframes gz-puls { 0% { transform: scale(.7); opacity: .9; } 100% { transform: scale(1.7); opacity: 0; } }
+@keyframes gz-mk-rein { from { scale: 0; opacity: 0; } to { scale: 1; opacity: 1; } }
+.gz-mk-liste { grid-area: liste; padding: 16px 18px; border-radius: var(--radius); background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); backdrop-filter: blur(6px); }
+.gz-mk-liste h3 { display: flex; align-items: center; gap: 10px; font-family: var(--f-display); font-size: 1.45rem; letter-spacing: -.01em; margin: 0 0 14px; color: #fff; }
+.gz-mk-liste h3 small { margin-left: auto; font-family: var(--f-mono); font-size: .68rem; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; color: var(--mk-gedaempft); white-space: nowrap; }
+.gz-mk-ortpunkt { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--farbe); box-shadow: 0 0 0 4px color-mix(in srgb, var(--farbe) 25%, transparent); }
+.gz-mk-liste ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.gz-mk-liste li { position: relative; padding: 9px 10px 9px 16px; border-radius: 8px; transition: background .15s ease; }
+.gz-mk-liste li::before { content: ""; position: absolute; left: 4px; top: 11px; bottom: 11px; width: 3px; border-radius: 2px; background: var(--farbe); }
+.gz-mk-liste li:hover { background: rgba(255, 255, 255, .06); }
+.gz-mk-liste time { display: block; font-family: var(--f-mono); font-size: .66rem; letter-spacing: .04em; color: var(--mk-gedaempft); margin-bottom: 3px; }
+.gazet .gz-mk-liste a { font-family: var(--f-display); font-weight: 600; color: #fff; text-decoration: none; line-height: 1.3; }
+.gazet .gz-mk-liste a::after { content: ""; position: absolute; inset: 0; }
+.gazet .gz-mk-liste li:hover a { color: var(--mk-lagune); }
+.gz-mk-mehr { margin: 8px 0 0 16px; font-family: var(--f-mono); font-size: .68rem; color: var(--mk-gedaempft); }
+.gz-mk-landesweit { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .1); font-size: .86rem; color: var(--mk-gedaempft); }
+@media (prefers-reduced-motion: reduce) { .gz-mk-neu::after, .gz-mk-punkt { animation: none; } .gz-mk-punkt { transition: none; } }
 .gz-nicht-gefunden { padding-block: 64px 96px; } .gz-nicht-gefunden h1 { font-family: var(--f-display); font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 4px 0 8px; }

@@ -34,6 +34,17 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
   const inselName = ort ? texte.inseln[ort.insel] : '';
   const ortText = ort ? (ort.name && ort.name !== inselName ? `${ort.name} · ${inselName}` : inselName) : '';
 
+  const dossierLink = dossier && (
+    <a className={dossier.video ? 'gz-dossier-link gz-mit-video' : 'gz-dossier-link'} href={mitSprache(dossierZiel(dossier), sprache)}>
+      {dossier.video && <span className="gz-play-knopf" aria-hidden="true" />}
+      <span className="gz-dossier-text">
+        <span className="gz-dossier-marke">{dossier.video ? texte.hintergrundVideo : texte.hintergrund}</span>
+        <span className="gz-dossier-titel">{dossier.titel[sprache]}</span>
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  );
+
   return (
     <article className="gz-thema" id={`thema-${thema.id}`}>
       {oberzeile && <div className="gz-oberzeile">{oberzeile}</div>}
@@ -53,6 +64,8 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
             topMarke={!oberzeile && thema.warTop ? texte.aufmacher : undefined}
             hauptTitel
           />
+          {/* Auf der Themenseite: Video und Hintergrund direkt nach der aktuellen Meldung, vor dem Verlauf */}
+          {dossierLink}
           {anzahl > 1 && (
             <>
               <h2 className="gz-verlauf-kopf">{texte.bisherigeMeldungen(anzahl - 1)}</h2>
@@ -106,16 +119,7 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
         )}
         </>
       )}
-      {dossier && (
-        <a className={dossier.video ? 'gz-dossier-link gz-mit-video' : 'gz-dossier-link'} href={mitSprache(dossierZiel(dossier), sprache)}>
-          {dossier.video && <span className="gz-play-knopf" aria-hidden="true" />}
-          <span className="gz-dossier-text">
-            <span className="gz-dossier-marke">{dossier.video ? texte.hintergrundVideo : texte.hintergrund}</span>
-            <span className="gz-dossier-titel">{dossier.titel[sprache]}</span>
-          </span>
-          <span aria-hidden="true">→</span>
-        </a>
-      )}
+      {!liste && dossierLink}
       <div className="gz-aktionen">
         <TeilenKnopf themaId={thema.id} titel={titel} texte={texte} />
       </div>
