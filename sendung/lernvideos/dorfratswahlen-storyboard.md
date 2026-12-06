@@ -6,7 +6,7 @@ Dossier: https://gazet.morisyen.de/dossier/dorfratswahlen (Stand 5.12.2026). All
 | --- | --- | --- | --- |
 | 1 | Auf Mauritius gibt es seit Ende November keine Dorfräte mehr. Die neue Wahl soll später kommen als bisher vorgesehen. Warum? Stand: Anfang Dezember 2026. | Häuserreihe, Wahlurne mit Pause-Zeichen, Titel und Stand | Dossier |
 | 2 | Die Dorfräte sind die unterste gewählte Ebene des Staates. Es gibt 130 Räte mit jeweils neun Mitgliedern, zusammen 1.170 Ratsmitglieder. | 130 × 9 = 1.170 in drei Kästen | Wikipedia |
-| 3 | Sie kümmern sich um Straßen, Abflussgräben, Müllabfuhr, Gemeindehäuser und kleine Gemeinschaftsprojekte. | Fünf Karten mit Symbolen der Aufgaben | Dossier |
+| 3 | Sie sind zuständig für Straßen, Abflussgräben, Müllabfuhr, Gemeindehäuser und kleine Gemeinschaftsprojekte. | Fünf Karten mit Symbolen der Aufgaben | Dossier |
 | 4 | Die Dorfräte wählen außerdem die Vertreter in den sieben Distriktsräten. | 130 Häuser, Pfeil, 7 Distriktsräte | Dossier |
 | 5 | Bei diesen Wahlen treten Parteien selten offen an. Meist kandidieren lose Listen und örtliche Gruppen. Trotzdem gilt die Wahl als erster größerer Stimmungstest für die Regierung seit dem Machtwechsel Ende 2024. | Zwei Karten: wer antritt, wie die Wahl gelesen wird | L'Express |
 | 6 | Gewählt wurde zuletzt im November 2020. Am 22. November 2026 endete das Mandat dieser Dorfräte. | Zeitstrahl November 2020 bis 22. November 2026 | Défi Media |
@@ -18,7 +18,7 @@ Dossier: https://gazet.morisyen.de/dossier/dorfratswahlen (Stand 5.12.2026). All
 | 12 | Es gibt aber Kritik. Regierungsgegner werfen der Regierung laut einem Kommentar in L'Express vor, sie habe Angst vor der Wahl und wolle Zeit gewinnen. Eine Analyse von ION News hält die Verschiebung nicht für akzeptabler, nur weil sie als Ausnahme gilt. | Zwei Karten mit den Positionen der Kritiker | L'Express, ION News |
 | 13 | Verschoben wurde schon früher. Die Wahlen in den fünf Städten, zuletzt 2015, wurden 2021, 2022 und 2023 vertagt. Sie fanden erst im Mai 2025 statt. Zeitungskommentare erinnern daran, dass die Arbeitspartei die Verschiebungen damals als Opposition kritisierte. | Zeitstrahl 2015, 2021–2023 vertagt, Mai 2025 gewählt | Wikipedia, Dossier |
 | 14 | Bei dieser Kommunalwahl im Mai 2025 lag die Wahlbeteiligung bei 26 Prozent, nach 35 Prozent im Jahr 2015. | Säulen 35 % (2015) und 26 % (2025) | Wikipedia |
-| 15 | Bis zur Neuwahl gibt es keine Dorfräte. Die bisherigen Mitglieder dürfen ihr Amt nicht mehr ausüben. Die Distriktsräte arbeiten weiter, und die grundlegenden Dienste sollen ohne Unterbrechung laufen. | Drei Zeilen mit Kreuz und Haken | Défi Media |
+| 15 | Bis zur Neuwahl gibt es keine Dorfräte. Die bisherigen Mitglieder dürfen ihr Mandat nicht mehr ausüben. Die Distriktsräte arbeiten weiter, und die grundlegenden Dienste sollen ohne Unterbrechung laufen. | Drei Zeilen mit Kreuz und Haken | Défi Media |
 | 16 | Wann genau wird gewählt? Wann behandelt die Nationalversammlung den Entwurf? Und gilt für die Wahl schon das neue Kommunalgesetz? | Drei Fragekarten | Dossier |
 | 17 | Alle Zahlen, Quellen und neue Meldungen finden Sie im Dossier auf gazet.morisyen.de. | Abspann mit Dossier-Hinweis und QR-Code | – |
 

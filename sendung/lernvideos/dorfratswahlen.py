@@ -522,7 +522,7 @@ def szene_14(t: float, s: Szene) -> Image.Image:
 
 def szene_15(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    zeilen = (('Dorfräte', 'Die bisherigen Mitglieder dürfen ihr Amt nicht mehr ausüben', False, 1),
+    zeilen = (('Dorfräte', 'Die bisherigen Mitglieder dürfen ihr Mandat nicht mehr ausüben', False, 1),
               ('Distriktsräte', 'Arbeiten weiter', True, 2),
               ('Grundlegende Dienste', 'Sollen ohne Unterbrechung laufen', True, 3))
     ps = []
@@ -583,7 +583,7 @@ SZENEN = [
     # --- Was Dorfräte sind
     Szene(2, 'Die Dorfräte sind die unterste gewählte Ebene des Staates. Es gibt 130 Räte mit jeweils neun Mitgliedern, '
              'zusammen 1.170 Ratsmitglieder.', 'Wikipedia', szene_02),
-    Szene(3, 'Sie kümmern sich um Straßen, Abflussgräben, Müllabfuhr, Gemeindehäuser und kleine '
+    Szene(3, 'Sie sind zuständig für Straßen, Abflussgräben, Müllabfuhr, Gemeindehäuser und kleine '
              'Gemeinschaftsprojekte.', 'Dossier', szene_03),
     Szene(4, 'Die Dorfräte wählen außerdem die Vertreter in den sieben Distriktsräten.', 'Dossier', szene_04),
     Szene(5, 'Bei diesen Wahlen treten Parteien selten offen an. Meist kandidieren lose Listen und örtliche '
@@ -615,7 +615,7 @@ SZENEN = [
     Szene(14, 'Bei dieser Kommunalwahl im Mai 2025 lag die Wahlbeteiligung bei 26 Prozent, nach 35 Prozent im Jahr '
               '2015.', 'Wikipedia', szene_14, pause_nach=1.4),
     # --- Wie es weitergeht
-    Szene(15, 'Bis zur Neuwahl gibt es keine Dorfräte. Die bisherigen Mitglieder dürfen ihr Amt nicht mehr ausüben. '
+    Szene(15, 'Bis zur Neuwahl gibt es keine Dorfräte. Die bisherigen Mitglieder dürfen ihr Mandat nicht mehr ausüben. '
               'Die Distriktsräte arbeiten weiter, und die grundlegenden Dienste sollen ohne Unterbrechung laufen.',
           'Défi Media', szene_15),
     Szene(16, 'Wann genau wird gewählt? Wann behandelt die Nationalversammlung den Entwurf? Und gilt für die Wahl schon '
