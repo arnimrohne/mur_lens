@@ -30,8 +30,9 @@ export default function SoArbeitenWirSeite() {
       </p>
       <p>Daraus ist ein Angebot für alle geworden, die die Insel besser verstehen wollen:</p>
       <ul>
-        <li>Menschen, die auf Mauritius oder Rodrigues leben oder dort Familie, Freunde oder Arbeit haben,</li>
-        <li>alle, die die Insel kennen, dort Urlaub machen oder einen längeren Aufenthalt planen,</li>
+        <li>Expats und alle, die schon länger auf Mauritius oder Rodrigues leben,</li>
+        <li>Auswanderer, die dorthin ziehen wollen oder es sich überlegen,</li>
+        <li>Touristen, die ihre Reise planen oder gerade auf der Insel sind,</li>
         <li>
           und alle, die mehr wissen wollen als die Schlagzeile: warum das Wasser knapp wird, wie sich Preise und
           Wirtschaft entwickeln oder was Entscheidungen der Regierung für den Alltag bedeuten.
