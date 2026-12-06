@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 
+import { KennzahlSymbol } from './kennzahl-symbol';
+import { kennzahlSymbol } from '@/lib/zeitung/kennzahl-symbol';
 import type { Kennzahl } from '@/lib/zeitung/kennzahlen';
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import type { Sprache } from '@/lib/zeitung/types';
@@ -70,6 +72,7 @@ export function KennzahlLeiste({ zahlen, sprache }: { zahlen: Kennzahl[]; sprach
       <div className="gz-zahlen-raster">
         {zahlen.map((k) => (
           <a key={k.pfad + k.wert.de} className={`gz-zahl gz-zahl-${k.rubrik}`} href={mitSprache(k.pfad, sprache)}>
+            <KennzahlSymbol art={kennzahlSymbol(k)} />
             <span className="gz-zahl-art">{ART[k.art][sprache]}</span>
             <strong className="gz-zahl-wert"><ZaehlWert text={k.wert[sprache] || k.wert.de} sprache={sprache} /></strong>
             <span className="gz-zahl-text">{k.text[sprache] || k.text.de}</span>
