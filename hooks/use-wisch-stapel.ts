@@ -5,6 +5,24 @@ import type { KeyboardEvent, RefObject } from 'react';
 
 const ABSTAND_PX = 24;
 
+type Messung = () => (() => void) | undefined;
+let warteschlange: Messung[] = [];
+let geplant = false;
+
+/** Messungen aller Stapel in einem Frame: zuerst alle lesen, dann alle schreiben. */
+function planeLayout(messung: Messung) {
+  warteschlange.push(messung);
+  if (geplant) return;
+  geplant = true;
+  requestAnimationFrame(() => {
+    const aktuell = warteschlange;
+    warteschlange = [];
+    geplant = false;
+    const schreiben = aktuell.map((m) => m());
+    for (const s of schreiben) s?.();
+  });
+}
+
 interface WischStapel {
   spurRef: RefObject<HTMLDivElement | null>;
   position: number;
@@ -31,28 +49,36 @@ export function useWischStapel(anzahl: number): WischStapel {
       return Math.min(anzahl - 1, Math.max(0, Math.round(spur.scrollLeft / breite)));
     };
     // Höhe folgt der sichtbaren Meldung, damit unter kurzen Meldungen keine Lücke bleibt.
-    const passeHoeheAn = (index: number) => {
+    const hoeheVon = (index: number) => {
       const folie = spur.children[index];
-      if (folie instanceof HTMLElement && folie.offsetHeight > 0) {
-        spur.style.height = `${folie.offsetHeight}px`;
-      }
+      return folie instanceof HTMLElement ? folie.offsetHeight : 0;
     };
-    const zumNeuesten = () => {
-      if (spur.clientWidth === 0) return;
-      if (!angefasst.current) spur.scrollLeft = spur.scrollWidth;
-      passeHoeheAn(aktuellePosition());
+    const setzeHoehe = (hoehe: number) => {
+      if (hoehe > 0) spur.style.height = `${hoehe}px`;
     };
+    // Erst messen, dann schreiben – gebündelt mit allen anderen Stapeln der Seite (kein erzwungener Umbruch je Karte).
+    const zumNeuesten = () =>
+      planeLayout(() => {
+        if (spur.clientWidth === 0) return undefined;
+        const ziel = angefasst.current ? null : spur.scrollWidth;
+        const hoehe = hoeheVon(angefasst.current ? aktuellePosition() : anzahl - 1);
+        return () => {
+          if (ziel !== null) spur.scrollLeft = ziel;
+          setzeHoehe(hoehe);
+        };
+      });
     const beiScroll = () => {
       const neu = aktuellePosition();
+      const hoehe = hoeheVon(neu);
       setzePosition(neu);
-      passeHoeheAn(neu);
+      setzeHoehe(hoehe);
       if (neu !== anzahl - 1) angefasst.current = true;
     };
 
+    // Der ResizeObserver meldet sich auch gleich nach dem Einhängen; das ersetzt den ersten Aufruf.
     const beobachter = new ResizeObserver(zumNeuesten);
     beobachter.observe(spur);
     spur.addEventListener('scroll', beiScroll, { passive: true });
-    zumNeuesten();
     return () => {
       beobachter.disconnect();
       spur.removeEventListener('scroll', beiScroll);

@@ -12,6 +12,8 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // CSS direkt ins HTML statt als blockierende Datei (schnellerer erster Seitenaufbau).
+  experimental: { inlineCss: true },
   // Vorschaubilder (Open Graph) lesen Schriften und Logo aus dem Repository.
   outputFileTracingIncludes: {
     // Schlüssel mit und ohne Routengruppe, damit es unabhängig von der Schreibweise der Next-Version greift.
