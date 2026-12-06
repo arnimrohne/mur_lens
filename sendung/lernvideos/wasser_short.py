@@ -403,12 +403,12 @@ TEXTE = {
         1: 'It has rained. Yet the reservoirs of Mauritius keep falling.',
         2: 'On 4 December, the seven main reservoirs were 42.9 per cent full. A year earlier, it was 66.8 per cent.',
         3: 'That is around 22 million cubic metres of water less than a year ago.',
-        4: 'The lowest are La Ferme at 27.3 per cent and Mare-aux-Vacoas, the largest reservoir, at 30.6 per cent.',
+        4: 'Lowest of all: La Ferme at 27.3 per cent, and Mare-aux-Vacoas, the largest reservoir, at 30.6 per cent.',
         5: 'Only two of the seven reservoirs have risen slightly after the rain.',
         6: 'The water authority CWA is not planning new restrictions for now. But Mare-aux-Vacoas is under close '
            'watch.',
-        7: 'Boreholes are meant to help. Around ten are in service, and three more are due by 22 December.',
-        8: 'What matters now is the rain of the coming weeks. Nearly two thirds of the annual rainfall comes in '
+        7: 'New boreholes are meant to help. About ten are in service, and three more will follow by 22 December.',
+        8: 'What matters now is the rainfall of the coming weeks. Nearly two thirds of the annual rainfall comes in '
            'summer.',
         9: 'More in our explainer at gazet.morisyen.de.',
     },
@@ -434,7 +434,7 @@ ANKER: dict[int, list[tuple[str, str, str]]] = {
     2: [('Reservoirs', 'reservoirs', 'réservoirs')],
     3: [('Millionen', 'million', 'millions')],
     5: [('sieben', 'seven', 'sept')],
-    7: [('Rund', 'Around', 'dizaine'), ('drei', 'three', 'trois')],
+    7: [('Rund', 'About', 'dizaine'), ('drei', 'three', 'trois')],
     8: [('Drittel', 'thirds', 'tiers')],
 }
 
@@ -448,7 +448,7 @@ UI_EN: dict[str, str] = {
     'Nur 2 von 7 gestiegen': 'Only 2 of 7 have risen', 'WASSERBEHÖRDE CWA': 'WATER AUTHORITY CWA',
     'Vorerst keine': 'For now, no', 'neuen': 'new', 'Einschränkungen': 'restrictions',
     'unter besonderer': 'under close', 'Beobachtung': 'watch', 'BOHRUNGEN SOLLEN HELFEN': 'BOREHOLES ARE MEANT TO HELP',
-    'rund 10': 'around 10', 'IN BETRIEB': 'IN SERVICE', '+ 3 weitere': '+ 3 more',
+    'rund 10': 'about 10', 'IN BETRIEB': 'IN SERVICE', '+ 3 weitere': '+ 3 more',
     'bis zum 22. Dezember': 'by 22 December', 'DER REGEN ENTSCHEIDET': 'THE RAIN WILL DECIDE',
     'Fast zwei Drittel': 'Nearly two thirds', 'des Jahresregens fallen im Sommer': 'of annual rainfall comes in summer',
     'Dossier Wasserversorgung': 'Explainer: water supply', 'Stand: 4.12.2026': 'As of 4 Dec 2026',
