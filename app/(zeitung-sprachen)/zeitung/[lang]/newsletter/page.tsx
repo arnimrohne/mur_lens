@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-import { newsletterMetadaten, NewsletterAnmeldeSeite } from '../../_seiten/newsletter';
+import { newsletterMetadaten, NewsletterAnmeldeSeite } from '@/app/(zeitung)/zeitung/_seiten/newsletter';
 import { sprachePruefen } from '../sprache';
 
 export const dynamic = 'force-dynamic';

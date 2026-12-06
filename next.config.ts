@@ -14,7 +14,9 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   // Vorschaubilder (Open Graph) lesen Schriften und Logo aus dem Repository.
   outputFileTracingIncludes: {
+    // Schlüssel mit und ohne Routengruppe, damit es unabhängig von der Schreibweise der Next-Version greift.
     "/zeitung/og/[art]/[id]": ["./lib/zeitung/schriften/*.ttf", "./public/icons/gazet-logo-weiss.png"],
+    "/(zeitung)/zeitung/og/[art]/[id]": ["./lib/zeitung/schriften/*.ttf", "./public/icons/gazet-logo-weiss.png"],
   },
   images: {
     // Dossier-Bilder (frei lizenziert) vom Daten-Branch; ausgeliefert über die eigene Domain.

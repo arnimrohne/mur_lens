@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { schlankeDossiers } from '@/lib/zeitung/schlank';
 
 import { DossierAnsicht, DossierUebersicht } from '@/components/zeitung/dossier-ansicht';
 import { dossierPfad, DOSSIERS_PFAD, findeDossier, themenZuDossier } from '@/lib/zeitung/dossiers';
@@ -56,7 +57,7 @@ export async function DossiersSeite({ sprache }: { sprache: Sprache }) {
   );
   return (
     <SprachRahmen sprache={sprache}>
-      <DossierUebersicht dossiers={sortiert} stand={daten.stand} />
+      <DossierUebersicht dossiers={schlankeDossiers(sortiert)} stand={daten.stand} />
     </SprachRahmen>
   );
 }

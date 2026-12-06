@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { schlankeDaten, schlankeDossiers } from '@/lib/zeitung/schlank';
 
 import { ZeitungAnsicht } from '@/components/zeitung/zeitung-ansicht';
 import { newsletterBereit } from '@/lib/newsletter/konfiguration';
@@ -28,7 +29,7 @@ export async function StartSeite({ sprache }: { sprache: Sprache }) {
   return (
     <SprachRahmen sprache={sprache} startseite>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: alsSkriptJson(jsonLd) }} />
-      <ZeitungAnsicht daten={daten} wetter={wetter} newsletterBereit={newsletterBereit()} dossiers={dossiers} />
+      <ZeitungAnsicht daten={schlankeDaten(daten, sprache)} wetter={wetter} newsletterBereit={newsletterBereit()} dossiers={schlankeDossiers(dossiers)} />
     </SprachRahmen>
   );
 }

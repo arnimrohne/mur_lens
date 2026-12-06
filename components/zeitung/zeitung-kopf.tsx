@@ -16,19 +16,22 @@ interface ZeitungKopfProps {
   sprache: Sprache;
   texte: OberflaechenTexte;
   waehleSprache: (sprache: Sprache) => void;
+  /** Nur auf der Startseite ist der Zeitungsname die Hauptüberschrift; auf Unterseiten ist es deren Titel. */
+  hauptTitel?: boolean;
 }
 
-export function ZeitungKopf({ stand, sprache, texte, waehleSprache }: ZeitungKopfProps) {
+export function ZeitungKopf({ stand, sprache, texte, waehleSprache, hauptTitel = false }: ZeitungKopfProps) {
+  const Marke = hauptTitel ? 'h1' : 'p';
   const standZeit = Date.parse(stand);
 
   return (
     <header className="gz-kopf">
       <div className="gz-marke-kopf">
         <Image className="gz-logo" src={LOGO_PFAD} alt="" width={256} height={256} priority />
-        <h1>
+        <Marke className="gz-kopf-titel">
           {SEITEN_NAME}
           <small>{texte.untertitel}</small>
-        </h1>
+        </Marke>
       </div>
       <div className="gz-kopf-rechts">
         <div className="gz-sprachen" role="group" aria-label="Sprache / Langue / Language">

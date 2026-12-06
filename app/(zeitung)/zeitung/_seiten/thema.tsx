@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { schlankeDossiers, schlankesThema } from '@/lib/zeitung/schlank';
 
 import { ThemaAnsicht } from '@/components/zeitung/thema-ansicht';
 import { ladeDossiers, ladeZeitung } from '@/lib/zeitung/lade-daten';
@@ -39,7 +40,7 @@ export async function ThemaSeite({ id, sprache }: { id: string; sprache: Sprache
   return (
     <SprachRahmen sprache={sprache}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: alsSkriptJson(artikelDaten(thema, sprache)) }} />
-      <ThemaAnsicht thema={thema} stand={daten.stand} dossiers={dossiers} />
+      <ThemaAnsicht thema={schlankesThema(thema, sprache)} stand={daten.stand} dossiers={schlankeDossiers(dossiers)} />
     </SprachRahmen>
   );
 }

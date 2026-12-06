@@ -100,3 +100,8 @@ export function ortNachName(name: string): Kartenort | undefined {
 
 /** Alle bekannten Orts- und Inselnamen, längste zuerst (für die Suche im Meldungstext). */
 export const ORTSNAMEN: string[] = [...Object.keys(ORTE), ...Object.keys(NUR_INSEL)].sort((a, b) => b.length - a.length);
+
+/** Lage eines Punkts (Länge, Breite) im Piktogramm der Insel, z. B. für Ortsnamen und Gradnetz. */
+export function projiziere(insel: InselId, lon: number, lat: number): { x: number; y: number } {
+  return projektion(insel).punkt(lon, lat);
+}

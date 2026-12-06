@@ -11,9 +11,12 @@ interface MeldungFolieProps {
   marke?: { text: string; art: 'neu' | 'aktualisiert' | 'alt' };
   /** Kennzeichnung als (ehemaliges) Top-Thema. */
   topMarke?: string;
+  /** Auf der Themenseite ist die Schlagzeile die Hauptüberschrift der Seite (h1). */
+  hauptTitel?: boolean;
 }
 
-export function MeldungFolie({ meldung, sprache, texte, marke, topMarke }: MeldungFolieProps) {
+export function MeldungFolie({ meldung, sprache, texte, marke, topMarke, hauptTitel = false }: MeldungFolieProps) {
+  const Titel = hauptTitel ? 'h1' : 'h3';
   const absaetze = meldungText(meldung, 'text', sprache)
     .split(/\n\s*\n/)
     .map((absatz) => absatz.trim())
@@ -29,7 +32,7 @@ export function MeldungFolie({ meldung, sprache, texte, marke, topMarke }: Meldu
           <span className="gz-marke gz-marke-alt">{texte.nurDeutsch}</span>
         )}
       </div>
-      <h3>{meldungText(meldung, 'titel', sprache)}</h3>
+      <Titel className="gz-folie-titel">{meldungText(meldung, 'titel', sprache)}</Titel>
       {absaetze.map((absatz) => (
         <p key={absatz}>{absatz}</p>
       ))}

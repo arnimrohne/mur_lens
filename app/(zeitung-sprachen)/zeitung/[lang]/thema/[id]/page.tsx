@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-import { dossierMetadaten, DossierSeite } from '../../../_seiten/dossier';
+import { themaMetadaten, ThemaSeite } from '@/app/(zeitung)/zeitung/_seiten/thema';
 import { sprachePruefen } from '../../sprache';
 
 export const revalidate = 600;
@@ -16,10 +16,10 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang, id } = await params;
-  return dossierMetadaten(id, sprachePruefen(lang));
+  return themaMetadaten(id, sprachePruefen(lang));
 }
 
 export default async function Seite({ params }: Props) {
   const { lang, id } = await params;
-  return <DossierSeite id={id} sprache={sprachePruefen(lang)} />;
+  return <ThemaSeite id={id} sprache={sprachePruefen(lang)} />;
 }
