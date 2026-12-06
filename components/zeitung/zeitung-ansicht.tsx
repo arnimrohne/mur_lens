@@ -6,6 +6,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { RubrikAbschnitt } from './rubrik-abschnitt';
 import { ErklaerVideos } from './erklaer-videos';
 import { KennzahlLeiste } from './kennzahl-leiste';
+import { MeldungsKarte } from './meldungs-karte';
+import { kartenMeldungen } from '@/lib/zeitung/karten-meldungen';
 import { kennzahlen } from '@/lib/zeitung/kennzahlen';
 import { AnmeldeFormular } from '@/components/newsletter/anmelde-formular';
 import { ShopBanner } from './shop-banner';
@@ -45,6 +47,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
   const texte = TEXTE[sprache];
   const { topThemen } = ausgabe;
   const zahlen = useMemo(() => kennzahlen(daten, dossiers, jetzt), [daten, dossiers, jetzt]);
+  const karte = useMemo(() => kartenMeldungen(daten, jetzt), [daten, jetzt]);
 
   // Sobald der Kopf aus dem Bild ist, erscheint das Logo klein in der Rubrikleiste.
   const kopfRef = useRef<HTMLDivElement>(null);
@@ -114,6 +117,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
         <KennzahlLeiste zahlen={zahlen} sprache={sprache} />
         {wetter && <WetterLeiste wetter={wetter} sprache={sprache} texte={texte} jetzt={jetzt} />}
         <ErklaerVideos dossiers={dossiers} sprache={sprache} />
+        <MeldungsKarte karte={karte} sprache={sprache} texte={texte} jetzt={jetzt} />
         {ausgabe.rubriken.map((block) => (
           <RubrikAbschnitt key={block.rubrik} block={block} sprache={sprache} texte={texte} jetzt={jetzt} />
         ))}
