@@ -1,8 +1,67 @@
 {
  "schema": 1,
- "stand": "2026-12-06T11:35:00+04:00",
- "laeufe": 56,
+ "stand": "2026-12-06T15:50:00+04:00",
+ "laeufe": 57,
  "topics": [
+  {
+   "id": "muttermord-urteil",
+   "rubrik": "justiz",
+   "titel": "Muttermord: 30 Jahre Haft verhängt",
+   "status": "aktiv",
+   "erstellt": "2026-12-06T12:00:00+04:00",
+   "aktualisiert": "2026-12-06T12:00:00+04:00",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-06T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Muttermord: 30 Jahre Haft verhängt",
+     "text": "Ein Gericht hat einen Mann wegen Mordes an seiner Mutter zu 30 Jahren Haft verurteilt.\n\nDie Meldung stützt sich auf die Berichterstattung der Medien; Details zum Verfahren sind dort nicht genannt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/matricide-30-ans-de-prison-pour-muhammad-altaaf-hussein-futloo/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Matricide : 30 ans de prison prononcés",
+       "text": "Un tribunal a condamné un homme à 30 ans de prison pour le meurtre de sa mère.\n\nSelon les médias, la décision s’appuie sur la procédure en cours ; les détails du dossier ne sont pas précisés."
+      },
+      "en": {
+       "titel": "Matricide: 30 years in prison handed down",
+       "text": "A court has sentenced a man to 30 years in prison for the murder of his mother.\n\nAccording to media reports, the decision is based on the ongoing proceedings; details of the case are not specified."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ein Gericht hat einen Mann wegen Mordes an seiner Mutter zu 30 Jahren Haft verurteilt. Die Meldung stammt aus der Berichterstattung der Medien. Weitere Details zum Verfahren werden dort nicht genannt.",
+       "stichpunkte": [
+        "Mord an der Mutter: 30 Jahre Haft",
+        "Urteil laut Medienberichten",
+        "Details zum Verfahren nicht genannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un tribunal a condamné un homme à trente ans de prison pour le meurtre de sa mère. L’information vient des médias. D’autres détails sur la procédure ne sont pas précisés.",
+       "stichpunkte": [
+        "Meurtre de la mère : 30 ans de prison",
+        "Décision selon les médias",
+        "Détails de la procédure non précisés"
+       ]
+      },
+      "en": {
+       "sprechtext": "A court has sentenced a man to thirty years in prison for murdering his mother. The report comes from media coverage. Further details of the case are not given there.",
+       "stichpunkte": [
+        "Murder of mother: 30 years in prison",
+        "Verdict according to media reports",
+        "Case details not specified"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "coeur-de-ville-flacq",
    "rubrik": "wirtschaft",
@@ -3533,7 +3592,7 @@
    "id": "rentenreform",
    "rubrik": "soziales",
    "titel": "Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-03T12:00:00+04:00",
    "warTop": false,
@@ -4344,7 +4403,7 @@
    "id": "devisen-zufluesse",
    "rubrik": "wirtschaft",
    "titel": "Premier: Händler horten Devisen, Aufsicht wird verschärft",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
    "aktualisiert": "2026-12-03T12:00:00+04:00",
    "warTop": false,
@@ -5569,7 +5628,7 @@
   {
    "id": "e-scooter-regeln",
    "rubrik": "alltag",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Neue Regeln für E-Scooter und E-Bikes in Vorbereitung",
    "erstellt": "2026-12-03T12:00:00+04:00",
@@ -5628,7 +5687,7 @@
   {
    "id": "invaliditaetsrente",
    "rubrik": "soziales",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Kriterien für Invaliditätsrente sollen überprüft werden",
    "erstellt": "2026-12-03T12:00:00+04:00",
@@ -6163,10 +6222,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-06T11:35:00+04:00",
-  "de": "Neue Meldungen des Vormittags liegen nicht vor, die Top-Themen bleiben unverändert. Die Wasserlage ist weiterhin angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "Aucune nouvelle information majeure ce matin ; les sujets principaux restent inchangés. La situation hydrique demeure tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "No major new developments this morning; the main topics remain unchanged. Water supply is still tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-06T15:50:00+04:00",
+  "de": "Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Ein Gericht hat außerdem einen Mann wegen Mordes an seiner Mutter zu 30 Jahren Haft verurteilt. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. Un tribunal a par ailleurs condamné un homme à 30 ans de prison pour le meurtre de sa mère. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "According to the government, David Sauvage will chair the Just Transition Commission for six months. A court has also sentenced a man to 30 years in prison for the murder of his mother. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
