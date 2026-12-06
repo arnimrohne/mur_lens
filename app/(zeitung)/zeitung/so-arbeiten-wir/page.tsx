@@ -39,6 +39,14 @@ export default function SoArbeitenWirSeite() {
         Die französische und die englische Fassung werden automatisch aus der deutschen Zusammenfassung übersetzt.
       </p>
 
+      <h2>Dossiers, Sendung und Lernvideos</h2>
+      <p>
+        Dossiers bündeln Hintergründe zu Themen, die Mauritius länger beschäftigen. Jede Zahl darin ist mit Quelle
+        belegt, und jedes Dossier nennt seinen Stand. Die Nachrichtensendung erscheint mittwochs und freitags auf
+        unserem YouTube-Kanal, die Lernvideos „{SEITEN_NAME} erklärt“ entstehen aus den Dossiers. In beiden spricht
+        eine synthetische Stimme; YouTube kennzeichnet die Videos als künstlich erzeugte Inhalte.
+      </p>
+
       <h2>Unsere Regeln</h2>
       <ul>
         <li>Wir fassen in eigenen Worten zusammen und übernehmen keine Texte. Zitate sind kurz, gekennzeichnet und mit Quelle.</li>
@@ -53,14 +61,6 @@ export default function SoArbeitenWirSeite() {
         Die laufenden Meldungen erscheinen ohne vorherige Prüfung durch einen Menschen. Der Herausgeber legt die
         Regeln fest, überwacht die Abläufe und korrigiert Fehler, sobald sie bekannt werden. KI-Systeme können sich
         irren, etwa bei Namen, Zahlen oder Zusammenhängen. Maßgeblich sind die verlinkten Originale.
-      </p>
-
-      <h2>Dossiers, Sendung und Lernvideos</h2>
-      <p>
-        Dossiers bündeln Hintergründe zu Themen, die Mauritius länger beschäftigen. Jede Zahl darin ist mit Quelle
-        belegt, und jedes Dossier nennt seinen Stand. Die Nachrichtensendung erscheint mittwochs und freitags auf
-        unserem YouTube-Kanal, die Lernvideos „{SEITEN_NAME} erklärt“ entstehen aus den Dossiers. In beiden spricht
-        eine synthetische Stimme; YouTube kennzeichnet die Videos als künstlich erzeugte Inhalte.
       </p>
 
       <h2>Aktualität und Archiv</h2>
