@@ -9,6 +9,7 @@ import { alsSkriptJson, artikelDaten } from '@/lib/zeitung/strukturierte-daten';
 import { findeThema, themaPfad } from '@/lib/zeitung/teilen';
 import { TEXTE } from '@/lib/zeitung/texte';
 import type { Sprache } from '@/lib/zeitung/types';
+import { verwandteThemen } from '@/lib/zeitung/verwandt';
 import { vorschauPfad } from '@/lib/zeitung/vorschau';
 
 import { sprachMetadaten, SprachRahmen } from './gemeinsam';
@@ -40,7 +41,7 @@ export async function ThemaSeite({ id, sprache }: { id: string; sprache: Sprache
   return (
     <SprachRahmen sprache={sprache}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: alsSkriptJson(artikelDaten(thema, sprache)) }} />
-      <ThemaAnsicht thema={schlankesThema(thema, sprache)} stand={daten.stand} dossiers={schlankeDossiers(dossiers)} />
+      <ThemaAnsicht thema={schlankesThema(thema, sprache)} stand={daten.stand} dossiers={schlankeDossiers(dossiers)} verwandt={verwandteThemen(daten, thema, dossiers, sprache)} />
     </SprachRahmen>
   );
 }

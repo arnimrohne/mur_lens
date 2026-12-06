@@ -19,7 +19,7 @@ export const HERAUSGEBER = {
   url: SEITEN_URL,
   logo: { '@type': 'ImageObject', url: `${SEITEN_URL}/icons/gazet-logo.png`, width: 256, height: 256 },
   sameAs: YOUTUBE_KANAL ? [YOUTUBE_KANAL] : [],
-  publishingPrinciples: `${SEITEN_URL}/nutzungsbedingungen`,
+  publishingPrinciples: `${SEITEN_URL}/so-arbeiten-wir`,
 };
 const HERAUSGEBER_VERWEIS = { '@id': `${SEITEN_URL}/#herausgeber` };
 

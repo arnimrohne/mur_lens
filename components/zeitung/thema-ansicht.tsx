@@ -4,21 +4,25 @@ import { DossierKontext } from './dossier-kontext';
 import { FussLinks } from './fuss-links';
 import { ShopBanner } from './shop-banner';
 import { ThemenKarte } from './themen-karte';
+import { VerwandteThemen } from './verwandte-themen';
 import { ZeitungKopf } from './zeitung-kopf';
 import { useJetzt } from '@/hooks/use-jetzt';
 import { useZeitungSprache } from '@/hooks/use-zeitung-sprache';
 import { TEXTE } from '@/lib/zeitung/texte';
 import type { Dossier, Thema } from '@/lib/zeitung/types';
+import type { VerwandtesThema } from '@/lib/zeitung/verwandt';
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
 interface ThemaAnsichtProps {
   thema: Thema;
   stand: string;
   dossiers?: Dossier[];
+  /** Verwandte Themen (serverseitig ausgewählt). */
+  verwandt?: VerwandtesThema[];
 }
 
 /** Einzelnes Thema, z. B. aus einem geteilten Link. */
-export function ThemaAnsicht({ thema, stand, dossiers = [] }: ThemaAnsichtProps) {
+export function ThemaAnsicht({ thema, stand, dossiers = [], verwandt = [] }: ThemaAnsichtProps) {
   const [sprache, waehleSprache] = useZeitungSprache();
   const { jetzt } = useJetzt(Date.parse(stand) || 0);
   const texte = TEXTE[sprache];
@@ -45,6 +49,7 @@ export function ThemaAnsicht({ thema, stand, dossiers = [] }: ThemaAnsichtProps)
             oberzeile={texte.rubriken[thema.rubrik].lang + (thema.ort ? ` · ${thema.ort}` : '')}
           />
         </section>
+        <VerwandteThemen themen={verwandt} sprache={sprache} texte={texte} />
       </main>
       <ShopBanner texte={texte} />
       <footer className="gz-rahmen gz-fuss">

@@ -76,7 +76,7 @@ export function AnmeldeFormular({ sprache, bereit, ohneTitel = false }: AnmeldeF
           <label className="gz-nl-check">
             <input id="nl-einwilligung" name="einwilligung" type="checkbox" required />
             <span>
-              {t.einwilligung} <a href="/zeitung/datenschutz">{t.datenschutzLink}</a>
+              {t.einwilligung} <a href="/datenschutz">{t.datenschutzLink}</a>
             </span>
           </label>
           <label className="gz-nl-check">

@@ -17,7 +17,7 @@ export const YOUTUBE_PLAYLISTS = {
 } as const;
 
 export const SEITEN_BESCHREIBUNG =
-  'Nachrichten aus Mauritius auf Deutsch, Französisch und Englisch: Politik, Wirtschaft, Gesellschaft, Umwelt, Sport und Kultur, nach Themen gebündelt und alle vier Stunden aktualisiert.';
+  'Nachrichten aus Mauritius auf Deutsch, Französisch und Englisch: Politik, Wirtschaft, Gesellschaft, Umwelt, Sport und Kultur, nach Themen gebündelt und dreimal täglich aktualisiert.';
 
 /** Titel und Beschreibung der Startseite je Sprache (Suchmaschinen, Vorschau beim Teilen). */
 export const SEITEN_TITEL = {
@@ -28,8 +28,8 @@ export const SEITEN_TITEL = {
 
 export const SEITEN_BESCHREIBUNGEN = {
   de: SEITEN_BESCHREIBUNG,
-  fr: "L'actualité de l'île Maurice en français, anglais et allemand : politique, économie, société, environnement, sport et culture, regroupés par thèmes et mis à jour toutes les quatre heures.",
-  en: 'News from Mauritius in English, French and German: politics, business, society, environment, sport and culture, grouped by story and updated every four hours.',
+  fr: "L'actualité de l'île Maurice en français, anglais et allemand : politique, économie, société, environnement, sport et culture, regroupés par thèmes et mis à jour trois fois par jour.",
+  en: 'News from Mauritius in English, French and German: politics, business, society, environment, sport and culture, grouped by story and updated three times a day.',
 } as const;
 
 export const NEWSLETTER_BESCHREIBUNG = {
