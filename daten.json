@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-06T09:35:00+04:00",
- "laeufe": 55,
+ "stand": "2026-12-06T11:35:00+04:00",
+ "laeufe": 56,
  "topics": [
   {
    "id": "coeur-de-ville-flacq",
@@ -6163,10 +6163,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-06T09:35:00+04:00",
-  "de": "Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission, die das Kabinett am Freitag gebilligt hatte. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission, approuvée vendredi par le Cabinet. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "According to the government, David Sauvage will chair the Just Transition Commission for six months; the Cabinet approved the commission on Friday. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-06T11:35:00+04:00",
+  "de": "Neue Meldungen des Vormittags liegen nicht vor, die Top-Themen bleiben unverändert. Die Wasserlage ist weiterhin angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "Aucune nouvelle information majeure ce matin ; les sujets principaux restent inchangés. La situation hydrique demeure tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "No major new developments this morning; the main topics remain unchanged. Water supply is still tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
