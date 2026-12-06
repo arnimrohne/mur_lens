@@ -1,0 +1,132 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.086394557823129,
+  "saetze": [
+   [
+    0.5,
+    3.2863945578231295,
+    "Achtung, falsche Banken auf Mauritius!"
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.086394557823129,
+  "dauer": 6.3681179138322,
+  "saetze": [
+   [
+    0.5,
+    5.5681179138322,
+    "Die Notenbank warnt vor zwei Namen: Mauritius Unité Bank und One Bank."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 10.45451247165533,
+  "dauer": 6.118140589569161,
+  "saetze": [
+   [
+    0.5,
+    5.318140589569161,
+    "Sie treten in sozialen Netzwerken als zugelassene Banken auf und bieten Kredite an."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 16.57265306122449,
+  "dauer": 3.680045351473923,
+  "saetze": [
+   [
+    0.5,
+    2.880045351473923,
+    "Beide sind weder zugelassen noch reguliert."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 20.25269841269841,
+  "dauer": 5.844716553287982,
+  "saetze": [
+   [
+    0.5,
+    4.644761904761905,
+    "Nicht zu verwechseln mit Bank One, einer zugelassenen Bank auf Mauritius."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 26.097414965986395,
+  "dauer": 6.738684807256236,
+  "saetze": [
+   [
+    0.5,
+    5.538730158730159,
+    "Wer sich darauf einlässt, riskiert Betrug und kann in illegale Geschäfte verwickelt werden."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 32.83609977324263,
+  "dauer": 9.38562358276644,
+  "saetze": [
+   [
+    0.5,
+    5.823537414965987,
+    "Die Notenbank empfiehlt: Bankdaten, Passwörter und PIN-Codes nie an Unbekannte geben."
+   ],
+   [
+    6.623537414965987,
+    8.58562358276644,
+    "Keine verdächtigen Links anklicken."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 42.22172335600907,
+  "dauer": 5.960816326530613,
+  "saetze": [
+   [
+    0.5,
+    4.760861678004535,
+    "Eine echte Bank fragt nie am Telefon nach PIN oder Einmal-Passwort."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 48.182539682539684,
+  "dauer": 9.489160997732426,
+  "saetze": [
+   [
+    0.5,
+    2.856825396825397,
+    "Bei Verdacht sofort die Polizei informieren."
+   ],
+   [
+    3.656825396825397,
+    8.28920634920635,
+    "Nachfragen kann man bei der Notenbank unter 202 3800."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 57.67170068027211,
+  "dauer": 4.54702947845805,
+  "saetze": [
+   [
+    0.5,
+    3.147074829931973,
+    "Mehr auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]
