@@ -24,21 +24,22 @@ DOSSIER_URL = 'https://gazet.morisyen.de/dossier/dorfratswahlen'
 # Einsatzzeiten der Grafiken je Szene (Sekunden ab Szenenbeginn, an der deutschen Tonspur); lernvideo.T bildet sie über
 # ANKER auf EN/FR ab.
 CUES: dict[int, list[float]] = {
-    1: [0.5, 3.3, 5.5, 9.4],
-    2: [0.5, 4.9, 6.7, 8.9],
-    3: [0.5, 1.7, 2.3, 3.7, 4.8, 6.1],
-    4: [0.5, 0.9, 2.6, 4.1],
-    5: [0.5, 5.3, 9.4],
-    6: [0.5, 1.4, 3.6],
-    7: [0.5, 3.5, 5.6, 8.2, 9.5],
-    8: [0.5, 1.6, 5.9, 7.1, 9.4, 12.4],
-    9: [0.5, 2.4, 5.1],
-    10: [0.5, 2.0, 9.5],
-    11: [0.5, 1.9, 3.1],
-    13: [0.5, 2.6, 5.0, 5.9, 6.7, 9.0, 11.2],
-    14: [0.5, 3.9, 6.0],
-    15: [0.5, 2.5, 6.5, 8.6],
-    17: [0.9, 1.8, 2.6, 5.0],
+    1: [0.5, 4.9, 5.7, 10.2],
+    2: [0.5, 4.9, 6.4, 8.1],
+    3: [0.9, 1.7, 2.5, 3.6, 4.4, 5.5],
+    4: [0.5, 0.8, 1.4, 3.2],
+    5: [0.5, 2.0, 9.5],
+    6: [0.5, 1.9, 4.6],
+    7: [1.0, 2.7, 5.4, 9.0, 10.5],
+    8: [0.5, 0.8, 5.4, 7.6, 9.8, 13.3],
+    9: [0.8, 2.4, 5.0],
+    10: [0.5, 1.3, 10.4],
+    11: [0.5, 0.5, 1.7],
+    12: [0.5, 3.5, 10.8],
+    13: [0.5, 4.4, 6.2, 7.9, 9.3, 13.3, 16.6],
+    14: [0.5, 5.3, 7.0],
+    15: [0.5, 1.9, 7.8, 10.5],
+    17: [0.5, 3.8, 0.9, 5.6],
 }
 
 
@@ -240,14 +241,14 @@ def szene_01(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
     a = phase(t, Z(s, 0), 0.6)
     for i in range(5):  # Dorf: Häuserreihe
-        haus(c, 250 + i * 150, 620 - (i % 2) * 30, 110, a * 0.55)
+        haus(c, 250 + i * 150, 640 - (i % 2) * 30, 110, a * 0.55)
     ua = phase(t, Z(s, 1), 0.6)
-    urne(c, 550, 420, 300, ua, zettel=phase(t, Z(s, 1) + 0.3, 0.9) * 0.55)
+    urne(c, 550, 300, 230, ua, zettel=phase(t, Z(s, 1) + 0.3, 0.9) * 0.55)
     pa = phase(t, Z(s, 2), 0.4)
     if pa > 0:  # Pause-Zeichen: später
         c.set_source_rgba(*ROT, pa)
         for dx in (-34, 14):
-            runde_box(c, 550 + dx, 250, 22, 90, 8)
+            runde_box(c, 790 + dx, 340, 22, 90, 8)
             c.fill()
     bild = zu_pil(fl)
     passend(bild, (1000, 330), L('Dorfratswahlen'), 800, 110, es.WEISS, 'la', a)
@@ -281,7 +282,7 @@ def szene_02(t: float, s: Szene) -> Image.Image:
 def szene_03(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
     arten = ('strasse', 'graben', 'muell', 'saal', 'projekte')
-    namen = ('Straßen', 'Gräben', 'Müllabfuhr', 'Gemeindehäuser', 'Gemeinschaftsprojekte')
+    namen = ('Straßen', 'Gräben', 'Müllabfuhr', 'Gemeindehäuser', 'Kleine Projekte')
     b, abstand = 320, 30
     x0 = (B - (5 * b + 4 * abstand)) / 2
     ps = [phase(t, Z(s, i + 1), 0.5) for i in range(5)]
@@ -458,11 +459,12 @@ def szene_11(t: float, s: Szene) -> Image.Image:
 # ----------------------------------------------------------------- Szene 12: Kritik
 
 def szene_12(t: float, s: Szene) -> Image.Image:
-    return lv.karten(t, s, [('Regierungsgegner', 'Die Regierung fürchte die Wahl und wolle Zeit gewinnen (laut einem '
-                                                 'Kommentar in L’Express).'),
-                            ('Analyse von ION News', 'Die Verschiebung sei nicht akzeptabler, nur weil sie als Ausnahme '
-                                                     'gilt.')],
-                     L('Die Kritik'))
+    return zwei_karten(t, s, 'Die Kritik',
+                       [('Regierungsgegner', 'Die Regierung fürchte die Wahl und wolle Zeit gewinnen (laut einem '
+                                             'Kommentar in L’Express).'),
+                        ('Analyse von ION News', 'Die Verschiebung sei nicht akzeptabler, nur weil sie als Ausnahme '
+                                                 'gilt.')],
+                       [Z(s, 1), Z(s, 2)], Z(s, 0))
 
 
 # ----------------------------------------------------------------- Szene 13: Vorgeschichte in den Städten
@@ -624,9 +626,327 @@ SZENEN = [
           pause_nach=2.5),
 ]
 
-TEXTE: dict[str, dict[int, str]] = {'en': {}, 'fr': {}}
-ANKER: dict[int, list[tuple[str, str, str]]] = {}
-UI: dict[str, dict[str, str]] = {'en': {}, 'fr': {}}
+TEXT_EN: dict[int, str] = {1: 'Since the end of November, Mauritius has had no village councils. The new election is to come later than '
+    'planned. Why? As of early December 2026.',
+ 2: 'The village councils are the lowest elected level of the state. There are 130 councils with nine members each, '
+    '1,170 councillors in all.',
+ 3: 'They are responsible for roads, drainage ditches, refuse collection, village halls and small community projects.',
+ 4: 'The village councils also elect the representatives on the seven district councils.',
+ 5: 'Parties rarely stand openly in these elections. Most candidates run on loose lists and local groups. Even so, '
+    'the vote is seen as the first major test of opinion for the government since the change of power at the end of '
+    '2024.',
+ 6: 'The last election was held in November 2020. On 22 November 2026, the term of these village councils ended.',
+ 7: 'Under current law, the election must be called within 60 days, that is by 20 January 2027. Voting must take '
+    'place by 21 April 2027.',
+ 8: 'On 4 December, the Cabinet approved a bill. The deadline for calling the election is to rise from 60 to 240 '
+    'days, once only and just for this election. Voting would then take place in August 2027 at the latest.',
+ 9: 'The government justifies this with a new local government law. If possible, the election should already be held '
+    'under the new framework.',
+ 10: 'The plan is for local authorities to raise more revenue of their own, through property taxes on second homes, '
+     'commercial and industrial property. Main residences remain exempt. There are also to be more administrative '
+     'services online.',
+ 11: 'The bill for the new local government law is to follow only after consultations with those concerned.',
+ 12: "But there is criticism. According to a commentary in L'Express, opponents accuse the government of being "
+     'afraid of the election and wanting to gain time. An analysis by ION News says the postponement is no more '
+     'acceptable just because it is presented as an exception.',
+ 13: 'There have been postponements before. The elections in the five towns, last held in 2015, were put off in 2021, '
+     '2022 and 2023. They finally took place in May 2025. Newspaper commentaries recall that the Labour Party '
+     'criticised the postponements at the time, when it was in opposition.',
+ 14: 'In that municipal election in May 2025, turnout was 26 per cent, down from 35 per cent in 2015.',
+ 15: 'Until the new election, there are no village councils. The former members may no longer exercise their '
+     'mandate. The district councils continue to work, and basic services are meant to run without interruption.',
+ 16: 'When exactly will the vote be held? When will the National Assembly debate the bill? And will the new local '
+     'government law already apply to this election?',
+ 17: 'You will find all figures, sources and the latest news in our explainer at gazet.morisyen.de.'}
+
+TEXT_FR: dict[int, str] = {1: "Depuis fin novembre, Maurice n'a plus de conseils de village. Les nouvelles élections doivent avoir lieu plus "
+    'tard que prévu. Pourquoi ? Situation début décembre 2026.',
+ 2: "Les conseils de village sont le premier échelon élu de l'État. Il existe 130 conseils de neuf membres chacun, "
+    'soit 1 170 conseillers au total.',
+ 3: "Ils s'occupent des routes, des drains, du ramassage des ordures, des salles communales et de petits projets "
+    'communautaires.',
+ 4: 'Les conseils de village élisent aussi les représentants aux sept conseils de district.',
+ 5: 'Les partis se présentent rarement ouvertement à ces élections. Le plus souvent, ce sont des listes informelles '
+    'et des groupes locaux qui sont candidats. Le scrutin est pourtant vu comme le premier grand test pour le '
+    "gouvernement depuis l'alternance de fin 2024.",
+ 6: 'Les dernières élections ont eu lieu en novembre 2020. Le 22 novembre 2026, le mandat de ces conseils de village '
+    'a pris fin.',
+ 7: 'Selon la loi en vigueur, les élections doivent être convoquées dans un délai de 60 jours, soit avant le 20 '
+    'janvier 2027. Le scrutin doit se tenir au plus tard le 21 avril 2027.',
+ 8: 'Le 4 décembre, le Conseil des ministres a approuvé un projet de loi. Le délai de convocation doit passer de 60 '
+    'à 240 jours, à titre exceptionnel et pour ce seul scrutin. Le vote aurait alors lieu en août 2027 au plus tard.',
+ 9: 'Le gouvernement invoque une nouvelle loi sur les collectivités locales. Le scrutin devrait, si possible, déjà '
+    'se tenir sous ce nouveau cadre.',
+ 10: 'Il est prévu davantage de recettes propres pour les collectivités, grâce à des taxes foncières sur les '
+     'résidences secondaires et les biens commerciaux et industriels. Les résidences principales restent exemptées. '
+     'Davantage de services administratifs doivent aussi être proposés en ligne.',
+ 11: "Le projet de nouvelle loi sur les collectivités locales ne doit suivre qu'après des consultations avec les "
+     'parties concernées.',
+ 12: "Mais il y a des critiques. Selon un commentaire de L'Express, des opposants reprochent au gouvernement d'avoir "
+     "peur du scrutin et de vouloir gagner du temps. Une analyse de ION News estime que le report n'est pas plus "
+     "acceptable parce qu'il est présenté comme une exception.",
+ 13: 'Des reports ont déjà eu lieu. Les élections dans les cinq villes, tenues pour la dernière fois en 2015, ont '
+     "été reportées en 2021, 2022 et 2023. Elles n'ont eu lieu qu'en mai 2025. Des commentaires de presse rappellent "
+     "que le Parti travailliste critiquait alors ces reports, quand il était dans l'opposition.",
+ 14: 'Lors de ces élections municipales de mai 2025, la participation a été de 26 pour cent, contre 35 pour cent en '
+     '2015.',
+ 15: "D'ici aux nouvelles élections, il n'y a pas de conseils de village. Les anciens membres ne peuvent plus "
+     'exercer leur mandat. Les conseils de district continuent de travailler, et les services de base doivent '
+     'fonctionner sans interruption.',
+ 16: "Quand le vote aura-t-il lieu exactement ? Quand l'Assemblée nationale examinera-t-elle le projet de loi ? Et la nouvelle "
+     "loi sur les collectivités locales s'appliquera-t-elle déjà à ce scrutin ?",
+ 17: 'Vous trouverez tous les chiffres, les sources et les dernières informations dans notre dossier sur '
+     'gazet.morisyen.de.'}
+
+TEXTE: dict[str, dict[int, str]] = {'en': TEXT_EN, 'fr': TEXT_FR}
+# Wort-Anker je Szene (deutsches, englisches, französisches Wort); siehe lernvideos/strom.py
+ANKER: dict[int, list[tuple[str, str, str]]] = {
+    1: [('später', 'later', 'tard')],
+    7: [('60', '60', '60'), ('Januar', 'January', 'janvier'), ('April', 'April', 'avril')],
+    8: [('240', '240', '240'), ('einmalig', 'once', 'titre'), ('August', 'August', 'août')],
+    13: [('2021,', '2021,', '2021,'), ('2022', '2022', '2022'), ('2023', '2023', '2023'), ('Mai', 'May', 'mai'),
+         ('Zeitungskommentare', 'Commentaries', 'commentaires')],
+    14: [('26', '26', '26'), ('35', '35', '35')],
+    15: [('arbeiten', 'continue', 'continuent'), ('Dienste', 'services', 'services')],
+}
+
+UI_EN: dict[str, str] = {'Dorfratswahlen': 'Village council elections',
+ 'Warum wird später gewählt?': 'Why is the vote being delayed?',
+ 'STAND: ANFANG DEZEMBER 2026': 'AS OF EARLY DECEMBER 2026',
+ 'Die unterste gewählte Ebene des Staates': 'The lowest elected level of the state',
+ 'Dorfräte': 'Village councils',
+ 'Mitglieder je Rat': 'Members per council',
+ 'Ratsmitglieder': 'Councillors',
+ 'Wofür die Dorfräte zuständig sind': 'What the village councils are responsible for',
+ 'Straßen': 'Roads',
+ 'Gräben': 'Drains',
+ 'Müllabfuhr': 'Refuse collection',
+ 'Gemeindehäuser': 'Village halls',
+ 'Kleine Projekte': 'Small projects',
+ 'Die Dorfräte wählen die Distriktsräte': 'The village councils elect the district councils',
+ '130 Dorfräte': '130 village councils',
+ '7 Distriktsräte': '7 district councils',
+ 'Kaum Parteien, trotzdem politisch': 'Few parties, yet political',
+ 'Wer antritt': 'Who stands',
+ 'Parteien treten selten offen an. Meist kandidieren lose Listen und örtliche Gruppen.': 'Parties rarely stand '
+                                                                                         'openly. Most candidates '
+                                                                                         'run on loose lists and '
+                                                                                         'local groups.',
+ 'Wie die Wahl gelesen wird': 'How the vote is read',
+ 'Als erster größerer Stimmungstest für die Regierung seit dem Machtwechsel Ende 2024.': 'As the first major test of '
+                                                                                         'opinion for the government '
+                                                                                         'since the change of power '
+                                                                                         'at the end of 2024.',
+ 'Sechs Jahre nach der letzten Wahl': 'Six years after the last election',
+ 'November 2020': 'November 2020',
+ 'LETZTE DORFRATSWAHL': 'LAST VILLAGE COUNCIL ELECTION',
+ '22. November 2026': '22 November 2026',
+ 'MANDAT ENDET': 'TERM ENDS',
+ 'Das geltende Gesetz': 'The current law',
+ 'MANDATSENDE 22.11.2026': 'TERM ENDED 22 NOV 2026',
+ '60 Tage': '60 days',
+ 'Ausschreibung bis 20. Januar 2027': 'Election called by 20 January 2027',
+ '150 Tage': '150 days',
+ 'Wahl bis 21. April 2027': 'Vote by 21 April 2027',
+ 'Der Entwurf vom 4. Dezember 2026': 'The bill of 4 December 2026',
+ '240 Tage für die Ausschreibung': '240 days to call the election',
+ 'EINMALIG, NUR FÜR DIESE WAHL': 'ONCE ONLY, JUST FOR THIS ELECTION',
+ 'Wahl spätestens August 2027': 'Vote in August 2027 at the latest',
+ 'Die Begründung der Regierung': "The government's justification",
+ 'Neues Kommunalgesetz': 'New local government law',
+ 'Wahl nach neuem Rahmen': 'Election under the new framework',
+ 'NACH MÖGLICHKEIT': 'IF POSSIBLE',
+ 'Was die Reform bringen soll': 'What the reform is meant to bring',
+ 'Mehr eigene Einnahmen': 'More revenue of their own',
+ 'Grundsteuern auf Zweit-, Gewerbe- und Industrieimmobilien. Hauptwohnsitze bleiben befreit.': 'Property taxes on '
+                                                                                               'second homes, '
+                                                                                               'commercial and '
+                                                                                               'industrial property. '
+                                                                                               'Main residences '
+                                                                                               'remain exempt.',
+ 'Mehr online': 'More online',
+ 'Mehr Verwaltungsleistungen der Kommunen im Netz.': 'More local administrative services on the internet.',
+ 'Zwei Gesetzentwürfe': 'Two bills',
+ 'Längere Frist für die Ausschreibung': 'Longer deadline for calling the election',
+ 'Am 4. Dezember vom Ministerrat gebilligt': 'Approved by the Cabinet on 4 December',
+ 'Folgt erst nach Beratungen mit den Beteiligten': 'To follow only after consultations with those concerned',
+ 'Regierungsgegner': 'Opponents of the government',
+ 'Die Regierung fürchte die Wahl und wolle Zeit gewinnen (laut einem Kommentar in L’Express).': 'The government '
+                                                                                                'fears the election '
+                                                                                                'and wants to gain '
+                                                                                                'time (according to '
+                                                                                                'a commentary in '
+                                                                                                'L’Express).',
+ 'Analyse von ION News': 'Analysis by ION News',
+ 'Die Verschiebung sei nicht akzeptabler, nur weil sie als Ausnahme gilt.': 'The postponement is no more acceptable '
+                                                                            'just because it is presented as an '
+                                                                            'exception.',
+ 'Die Kritik': 'The criticism',
+ 'Auch in den fünf Städten wurde verschoben': 'Elections in the five towns were postponed too',
+ '2015': '2015',
+ '2021': '2021',
+ '2022': '2022',
+ '2023': '2023',
+ 'Mai 2025': 'May 2025',
+ 'LETZTE WAHL': 'LAST ELECTION',
+ 'VERTAGT': 'POSTPONED',
+ 'GEWÄHLT': 'VOTE HELD',
+ 'Zeitungskommentare erinnern: Die Arbeitspartei (Labour) kritisierte die Verschiebungen damals als Opposition.': 'Newspaper '
+                                                                                                                  'commentaries '
+                                                                                                                  'recall: '
+                                                                                                                  'the '
+                                                                                                                  'Labour '
+                                                                                                                  'Party '
+                                                                                                                  'criticised '
+                                                                                                                  'the '
+                                                                                                                  'postponements '
+                                                                                                                  'at '
+                                                                                                                  'the '
+                                                                                                                  'time, '
+                                                                                                                  'in '
+                                                                                                                  'opposition.',
+ 'Wahlbeteiligung bei den Kommunalwahlen': 'Turnout in the municipal elections',
+ 'Bis zur Neuwahl': 'Until the new election',
+ 'Die bisherigen Mitglieder dürfen ihr Mandat nicht mehr ausüben': 'The former members may no longer exercise their '
+                                                                   'mandate',
+ 'Distriktsräte': 'District councils',
+ 'Arbeiten weiter': 'Continue to work',
+ 'Grundlegende Dienste': 'Basic services',
+ 'Sollen ohne Unterbrechung laufen': 'Meant to run without interruption',
+ 'Der Termin': 'The date',
+ 'Wann genau wird gewählt?': 'When exactly will the vote be held?',
+ 'Das Parlament': 'Parliament',
+ 'Wann behandelt die Nationalversammlung den Entwurf?': 'When will the National Assembly debate the bill?',
+ 'Das Gesetz': 'The law',
+ 'Gilt für die Wahl schon das neue Kommunalgesetz?': 'Will the new local government law already apply?',
+ 'Offen bleibt': 'What remains open',
+ 'DOSSIER: DORFRATSWAHLEN · STAND 5.12.2026': 'EXPLAINER: VILLAGE COUNCIL ELECTIONS · AS OF 5 DEC 2026',
+ 'Alle Zahlen, Quellen und neue Meldungen': 'All figures, sources and the latest news',
+ 'ZUM DOSSIER': 'TO THE EXPLAINER',
+ 'Dossier': 'Explainer',
+ 'Wikipedia, Dossier': 'Wikipedia, explainer'}
+UI_FR: dict[str, str] = {'Dorfratswahlen': 'Élections villageoises',
+ 'Warum wird später gewählt?': 'Pourquoi voter plus tard ?',
+ 'STAND: ANFANG DEZEMBER 2026': 'SITUATION DÉBUT DÉCEMBRE 2026',
+ 'Die unterste gewählte Ebene des Staates': "Le premier échelon élu de l'État",
+ 'Dorfräte': 'Conseils de village',
+ 'Mitglieder je Rat': 'Membres par conseil',
+ 'Ratsmitglieder': 'Conseillers',
+ 'Wofür die Dorfräte zuständig sind': 'Ce dont les conseils de village sont chargés',
+ 'Straßen': 'Routes',
+ 'Gräben': 'Drains',
+ 'Müllabfuhr': 'Ordures',
+ 'Gemeindehäuser': 'Salles communales',
+ 'Kleine Projekte': 'Petits projets',
+ 'Die Dorfräte wählen die Distriktsräte': 'Les conseils de village élisent les conseils de district',
+ '130 Dorfräte': '130 conseils de village',
+ '7 Distriktsräte': '7 conseils de district',
+ 'Kaum Parteien, trotzdem politisch': 'Peu de partis, mais un scrutin politique',
+ 'Wer antritt': 'Qui se présente',
+ 'Parteien treten selten offen an. Meist kandidieren lose Listen und örtliche Gruppen.': 'Les partis se présentent '
+                                                                                         'rarement ouvertement. Le '
+                                                                                         'plus souvent, des listes '
+                                                                                         'informelles et des groupes '
+                                                                                         'locaux.',
+ 'Wie die Wahl gelesen wird': 'Comment le scrutin est lu',
+ 'Als erster größerer Stimmungstest für die Regierung seit dem Machtwechsel Ende 2024.': 'Comme le premier grand '
+                                                                                         'test pour le gouvernement '
+                                                                                         "depuis l'alternance de fin "
+                                                                                         '2024.',
+ 'Sechs Jahre nach der letzten Wahl': 'Six ans après les dernières élections',
+ 'November 2020': 'Novembre 2020',
+ 'LETZTE DORFRATSWAHL': 'DERNIÈRES ÉLECTIONS VILLAGEOISES',
+ '22. November 2026': '22 novembre 2026',
+ 'MANDAT ENDET': 'FIN DU MANDAT',
+ 'Das geltende Gesetz': 'La loi en vigueur',
+ 'MANDATSENDE 22.11.2026': 'FIN DU MANDAT 22.11.2026',
+ '60 Tage': '60 jours',
+ 'Ausschreibung bis 20. Januar 2027': 'Convocation avant le 20 janvier 2027',
+ '150 Tage': '150 jours',
+ 'Wahl bis 21. April 2027': 'Scrutin au plus tard le 21 avril 2027',
+ 'Der Entwurf vom 4. Dezember 2026': 'Le projet de loi du 4 décembre 2026',
+ '240 Tage für die Ausschreibung': '240 jours pour la convocation',
+ 'EINMALIG, NUR FÜR DIESE WAHL': 'À TITRE EXCEPTIONNEL, POUR CE SEUL SCRUTIN',
+ 'Wahl spätestens August 2027': 'Scrutin en août 2027 au plus tard',
+ 'Die Begründung der Regierung': 'La justification du gouvernement',
+ 'Neues Kommunalgesetz': 'Nouvelle loi sur les collectivités',
+ 'Wahl nach neuem Rahmen': 'Scrutin sous le nouveau cadre',
+ 'NACH MÖGLICHKEIT': 'SI POSSIBLE',
+ 'Was die Reform bringen soll': 'Ce que la réforme doit apporter',
+ 'Mehr eigene Einnahmen': 'Plus de recettes propres',
+ 'Grundsteuern auf Zweit-, Gewerbe- und Industrieimmobilien. Hauptwohnsitze bleiben befreit.': 'Taxes foncières sur '
+                                                                                               'les résidences '
+                                                                                               'secondaires et les '
+                                                                                               'biens commerciaux et '
+                                                                                               'industriels. Les '
+                                                                                               'résidences '
+                                                                                               'principales restent '
+                                                                                               'exemptées.',
+ 'Mehr online': 'Plus de services en ligne',
+ 'Mehr Verwaltungsleistungen der Kommunen im Netz.': 'Davantage de services administratifs locaux en ligne.',
+ 'Zwei Gesetzentwürfe': 'Deux projets de loi',
+ 'Längere Frist für die Ausschreibung': 'Délai de convocation plus long',
+ 'Am 4. Dezember vom Ministerrat gebilligt': 'Approuvé par le Conseil des ministres le 4 décembre',
+ 'Folgt erst nach Beratungen mit den Beteiligten': "Ne suivra qu'après des consultations",
+ 'Regierungsgegner': 'Opposants au gouvernement',
+ 'Die Regierung fürchte die Wahl und wolle Zeit gewinnen (laut einem Kommentar in L’Express).': 'Le gouvernement '
+                                                                                                'craindrait le '
+                                                                                                'scrutin et voudrait '
+                                                                                                'gagner du temps '
+                                                                                                '(selon un '
+                                                                                                'commentaire de '
+                                                                                                'L’Express).',
+ 'Analyse von ION News': 'Analyse de ION News',
+ 'Die Verschiebung sei nicht akzeptabler, nur weil sie als Ausnahme gilt.': 'Le report ne serait pas plus acceptable '
+                                                                            "parce qu'il est présenté comme une "
+                                                                            'exception.',
+ 'Die Kritik': 'Les critiques',
+ 'Auch in den fünf Städten wurde verschoben': 'Des reports aussi dans les cinq villes',
+ '2015': '2015',
+ '2021': '2021',
+ '2022': '2022',
+ '2023': '2023',
+ 'Mai 2025': 'Mai 2025',
+ 'LETZTE WAHL': 'DERNIER SCRUTIN',
+ 'VERTAGT': 'REPORTÉ',
+ 'GEWÄHLT': 'SCRUTIN TENU',
+ 'Zeitungskommentare erinnern: Die Arbeitspartei (Labour) kritisierte die Verschiebungen damals als Opposition.': 'Des '
+                                                                                                                  'commentaires '
+                                                                                                                  'de '
+                                                                                                                  'presse '
+                                                                                                                  'le '
+                                                                                                                  'rappellent '
+                                                                                                                  ': '
+                                                                                                                  'le '
+                                                                                                                  'Parti '
+                                                                                                                  'travailliste '
+                                                                                                                  'critiquait '
+                                                                                                                  'alors '
+                                                                                                                  'ces '
+                                                                                                                  'reports, '
+                                                                                                                  'dans '
+                                                                                                                  "l'opposition.",
+ 'Wahlbeteiligung bei den Kommunalwahlen': 'Participation aux élections municipales',
+ 'Bis zur Neuwahl': "D'ici aux nouvelles élections",
+ 'Die bisherigen Mitglieder dürfen ihr Mandat nicht mehr ausüben': 'Les anciens membres ne peuvent plus exercer leur '
+                                                                   'mandat',
+ 'Distriktsräte': 'Conseils de district',
+ 'Arbeiten weiter': 'Continuent de travailler',
+ 'Grundlegende Dienste': 'Services de base',
+ 'Sollen ohne Unterbrechung laufen': 'Doivent fonctionner sans interruption',
+ 'Der Termin': 'La date',
+ 'Wann genau wird gewählt?': 'Quand exactement votera-t-on ?',
+ 'Das Parlament': 'Le Parlement',
+ 'Wann behandelt die Nationalversammlung den Entwurf?': "Quand l'Assemblée nationale examinera-t-elle le projet ?",
+ 'Das Gesetz': 'La loi',
+ 'Gilt für die Wahl schon das neue Kommunalgesetz?': "La nouvelle loi s'appliquera-t-elle déjà ?",
+ 'Offen bleibt': 'Ce qui reste ouvert',
+ 'DOSSIER: DORFRATSWAHLEN · STAND 5.12.2026': 'DOSSIER : ÉLECTIONS VILLAGEOISES · SITUATION AU 5.12.2026',
+ 'Alle Zahlen, Quellen und neue Meldungen': 'Tous les chiffres, les sources et les dernières informations',
+ 'ZUM DOSSIER': 'VERS LE DOSSIER',
+ 'Dossier': 'Dossier',
+ 'Wikipedia, Dossier': 'Wikipedia, dossier'}
+UI: dict[str, dict[str, str]] = {'en': UI_EN, 'fr': UI_FR}
 
 QUELLEN = [
     ('Défi Media – Frist soll von 60 auf 240 Tage steigen (4.12.2026)',
@@ -654,10 +974,10 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     c.set_source_rgb(*lv.NAVY)
     c.paint()
     x = breite - 250
-    urne(c, x, 330, 330, 1.0, zettel=0.55)
+    urne(c, x, 360, 330, 1.0, zettel=0)
     c.set_source_rgba(*ROT, 1.0)
     for dx in (-44, 14):
-        runde_box(c, x + dx, 90, 30, 110, 10)
+        runde_box(c, x + dx, 170, 30, 120, 10)
         c.fill()
     return Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
 
@@ -666,6 +986,10 @@ VORSCHAU_FOTO = None
 VORSCHAU = {
     'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Dorfratswahlen:', 'Warum später', 'gewählt wird'],
            'zahl': '240', 'zahl_text': 'statt 60 Tage Frist', 'stand': 'STAND: DEZ. 2026', 'foto': ''},
+    'en': {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['Village councils:', 'why the vote', 'is delayed'],
+           'zahl': '240', 'zahl_text': 'days instead of 60', 'stand': 'AS OF DEC 2026', 'foto': ''},
+    'fr': {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Villageoises :', 'pourquoi voter', 'plus tard'],
+           'zahl': '240', 'zahl_text': 'jours au lieu de 60', 'stand': 'SITUATION : DÉC. 2026', 'foto': ''},
 }
 
 YOUTUBE = {
@@ -685,5 +1009,37 @@ YOUTUBE = {
         'tags': ['Mauritius', 'Dorfratswahlen', 'Dorfräte', 'Kommunalwahl', 'Kommunalreform', 'Wahlen',
                  'Erklärvideo', 'Gazet Morisyen'],
         'untertitel': 'Deutsch',
+    },
+    'en': {
+        'datei': f'{STAMM}-en',
+        'titel': 'Why are village council elections in Mauritius delayed? (Dec 2026) | Gazet Morisyen explains',
+        'text': ('Since 22 November 2026, Mauritius has had no village councils. On 4 December the Cabinet approved a '
+                 'bill extending the deadline for calling the election from 60 to 240 days; voting would then take '
+                 'place in August 2027 at the latest. We explain what village councils do, which deadlines apply, how '
+                 'the government justifies the delay and what critics say.\n\n'
+                 'As of 5 December 2026. All figures, sources and latest news in our explainer:\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': '',
+        'ki': 'Note: the narration uses a synthetic voice (Piper, voice "Cori"). Graphics and animation: Gazet Morisyen.',
+        'tags': ['Mauritius', 'village council elections', 'village councils', 'local government', 'elections',
+                 'explainer', 'Gazet Morisyen'],
+        'untertitel': 'English',
+    },
+    'fr': {
+        'datei': f'{STAMM}-fr',
+        'titel': 'Maurice : pourquoi les élections villageoises sont reportées (déc. 2026) | Gazet Morisyen explique',
+        'text': ("Depuis le 22 novembre 2026, Maurice n'a plus de conseils de village. Le 4 décembre, le Conseil des "
+                 'ministres a approuvé un projet de loi qui porte de 60 à 240 jours le délai de convocation ; le '
+                 'scrutin aurait alors lieu en août 2027 au plus tard. Nous expliquons le rôle des conseils de '
+                 'village, les délais, la justification du gouvernement et les critiques.\n\n'
+                 'Situation au 5 décembre 2026. Chiffres, sources et dernières informations dans notre dossier :\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': '',
+        'ki': 'Remarque : la voix est synthétique (Piper, voix « SIWIS »). Graphiques et animations : Gazet Morisyen.',
+        'tags': ['Maurice', 'élections villageoises', 'conseils de village', 'collectivités locales', 'élections',
+                 'vidéo explicative', 'Gazet Morisyen'],
+        'untertitel': 'Français',
     },
 }
