@@ -517,3 +517,61 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-sprachvorschlag span { flex: 1; min-width: 0; }
 .gazet .gz-sprachvorschlag a { color: var(--band); background: var(--on-band); padding: 6px 12px; border-radius: 999px; text-decoration: none; font-weight: 600; white-space: nowrap; }
 .gz-sprachvorschlag button { background: none; border: 0; color: var(--on-band-muted); font-size: 1.3rem; line-height: 1; cursor: pointer; padding: 2px 6px; }
+
+/* ---------- Lebendigere Startseite ---------- */
+.gz-abschnitt-titel { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--red); font-weight: 500; margin: 0 0 12px; }
+
+/* Mauritius in Zahlen */
+.gz-zahlen { padding-block: 22px 26px; border-bottom: 1px solid var(--line); }
+.gz-zahlen-raster { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 860px) { .gz-zahlen-raster { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.gazet a.gz-zahl { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 16px; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-top: 5px solid var(--lagoon); color: var(--fg); text-decoration: none; transition: transform .18s ease, box-shadow .18s ease; min-width: 0; }
+.gazet a.gz-zahl:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(13, 32, 62, .12); }
+.gz-zahl-politik, .gz-zahl-alltag { border-top-color: var(--red) !important; }
+.gz-zahl-wirtschaft { border-top-color: var(--blue) !important; }
+.gz-zahl-soziales, .gz-zahl-feiertag { border-top-color: var(--yellow) !important; }
+.gz-zahl-umwelt { border-top-color: var(--green) !important; }
+.gz-zahl-art { font-family: var(--f-mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.gz-zahl-wert { font-family: var(--f-display); font-weight: 800; font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.05; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.gz-zahl-text { font-size: .92rem; line-height: 1.35; color: var(--fg); opacity: .85; }
+
+/* Gazet Morisyen erklärt: Lernvideos mit Vorschaubild */
+.gz-erklaer { padding-block: 22px 26px; border-bottom: 1px solid var(--line); }
+.gz-erklaer-kopf { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 12px; }
+.gz-erklaer-kopf .gz-abschnitt-titel { margin: 0; }
+.gz-erklaer-unter { font-size: .9rem; color: var(--muted); }
+.gz-erklaer-spur { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(240px, calc((100% - 48px) / 4)); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 6px; }
+.gz-erklaer-spur::-webkit-scrollbar { display: none; }
+@media (max-width: 760px) { .gz-erklaer-spur { grid-auto-columns: 78%; } }
+.gazet a.gz-erklaer-karte { scroll-snap-align: start; display: flex; flex-direction: column; gap: 8px; color: var(--fg); text-decoration: none; }
+.gz-erklaer-bild { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: var(--band); }
+.gz-erklaer-bild img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gazet a.gz-erklaer-karte:hover .gz-erklaer-bild img { transform: scale(1.04); }
+.gz-erklaer-platzhalter { position: absolute; inset: 0; opacity: .7; }
+.gz-play-gross { position: absolute; right: 10px; bottom: 10px; width: 40px; height: 40px; border-radius: 50%; background: var(--red); box-shadow: 0 4px 14px rgba(0,0,0,.3); }
+.gz-play-gross::after { content: ""; position: absolute; left: 15px; top: 12px; border-style: solid; border-width: 8px 0 8px 13px; border-color: transparent transparent transparent #fff; }
+.gz-erklaer-karte strong { font-family: var(--f-display); font-size: 1.02rem; line-height: 1.25; }
+
+/* Karten heben sich beim Überfahren leicht an */
+.gz-kachel, .gz-dossier-karte { transition: transform .18s ease, box-shadow .18s ease; }
+@media (hover: hover) { .gz-kachel:hover, .gz-dossier-karte:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(13, 32, 62, .10); } }
+
+/* Handy: kompakter Kopf – Logo, Name und Sprachwahl in einer Zeile, Datum klein darunter */
+@media (max-width: 560px) {
+  .gz-kopf { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'marke sprachen' 'datum datum'; align-items: center; gap: 8px 10px; padding-block: 14px 10px; }
+  .gz-kopf-rechts { display: contents; }
+  .gz-marke-kopf { grid-area: marke; gap: 10px; }
+  .gz-marke-kopf .gz-logo { width: 46px; }
+  .gz-kopf h1 { font-size: 1.55rem; }
+  .gz-kopf h1 small { font-size: .6rem; margin-top: 4px; letter-spacing: .08em; }
+  .gz-sprachen { grid-area: sprachen; align-self: center; }
+  .gz-sprachen button { padding: 6px 9px; font-size: .7rem; }
+  .gz-datumszeile { grid-area: datum; text-align: left; font-size: .72rem; line-height: 1.4; }
+  .gz-datumszeile br { display: none; }
+  .gz-datumszeile time::before { content: " · "; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gazet a.gz-zahl, .gz-erklaer-bild img, .gz-kachel, .gz-dossier-karte { transition: none; }
+  .gazet a.gz-zahl:hover, .gz-kachel:hover, .gz-dossier-karte:hover { transform: none; }
+}
