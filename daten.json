@@ -1,8 +1,68 @@
 {
  "schema": 1,
- "stand": "2026-12-05T21:40:00+04:00",
- "laeufe": 53,
+ "stand": "2026-12-06T06:05:00+04:00",
+ "laeufe": 54,
  "topics": [
+  {
+   "id": "coeur-de-ville-flacq",
+   "rubrik": "wirtschaft",
+   "titel": "Cœur de Ville in Flacq eröffnet neue Aile mit elf Geschäften",
+   "status": "aktiv",
+   "erstellt": "2026-12-05T12:00:00+04:00",
+   "aktualisiert": "2026-12-05T12:00:00+04:00",
+   "gewicht": 3,
+   "ort": "Flacq",
+   "updates": [
+    {
+     "zeit": "2026-12-05T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Cœur de Ville in Flacq eröffnet neue Aile mit elf Geschäften",
+     "text": "Das Einkaufszentrum Cœur de Ville in Flacq hat am Samstag, 5. Dezember, eine neue Erweiterung eröffnet.\n\nNach Angaben der Medien umfasst der Anbau 13.187 Quadratmeter mit elf neuen Geschäften. Dazu kommt eine Parkfläche mit 360 Plätzen auf drei Ebenen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/coeur-de-ville-flacq-inaugure-une-extension-de-13-187-m%c2%b2-et-360-places-de-stationnement-ce-samedi/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le Cœur de Ville de Flacq inaugure une nouvelle aile avec onze boutiques",
+       "text": "Le centre commercial Cœur de Ville à Flacq a inauguré samedi 5 décembre une extension.\n\nSelon les médias, l’extension compte 13 187 mètres carrés et onze nouveaux points de vente. S’y ajoute une aire de stationnement de 360 places réparties sur trois niveaux."
+      },
+      "en": {
+       "titel": "Cœur de Ville in Flacq opens new wing with eleven shops",
+       "text": "The Cœur de Ville shopping centre in Flacq opened an extension on Saturday 5 December.\n\nAccording to the media, the extension covers 13,187 square metres and eleven new shops. It also adds a car park with 360 spaces on three levels."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Einkaufszentrum Cœur de Ville in Flacq ist am Samstag eine neue Aile eröffnet worden. Sie hat eine Fläche von 13.187 Quadratmetern. Dort gibt es elf neue Geschäfte. Zusätzlich entstand eine Parkfläche mit 360 Plätzen auf drei Ebenen.",
+       "stichpunkte": [
+        "Neue Aile in Cœur de Ville Flacq eröffnet",
+        "13.187 m² Fläche und 11 neue Geschäfte",
+        "360 Parkplätze auf drei Ebenen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le centre commercial Cœur de Ville à Flacq a inauguré samedi une nouvelle aile. Elle représente 13 187 mètres carrés. Onze nouveaux points de vente y ouvrent. Une aire de stationnement de 360 places, réparties sur trois niveaux, a également été aménagée.",
+       "stichpunkte": [
+        "Nouvelle aile du Cœur de Ville Flacq inaugurée",
+        "13 187 m² et 11 nouveaux points de vente",
+        "360 places de stationnement sur trois niveaux"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Cœur de Ville shopping centre in Flacq opened a new wing on Saturday. It covers 13,187 square metres. Eleven new shops are opening there. A car park with 360 spaces on three levels has also been built.",
+       "stichpunkte": [
+        "New wing at Cœur de Ville Flacq opened",
+        "13,187 m² and 11 new shops",
+        "360 parking spaces on three levels"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "kabinett-4-dezember",
    "rubrik": "politik",
@@ -6055,10 +6115,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-05T21:40:00+04:00",
-  "de": "Das Kabinett hat am Freitag eine neue Cyber-Zelle und neue Fischereigebühren beschlossen. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die sieben Hauptreservoirs trotz jüngster Regenfälle nur zu 42,9 Prozent gefüllt.",
-  "fr": "Vendredi, le Conseil des ministres a décidé la création d’une cellule contre la cybercriminalité et de nouvelles redevances de pêche. Malgré les récentes pluies, les sept principaux réservoirs étaient remplis à 42,9 % le 4 décembre.",
-  "en": "On Friday the Cabinet approved a new cybercrime unit and new fishing fees. Despite recent rain, the seven main reservoirs were 42.9% full on 4 December."
+  "zeit": "2026-12-06T06:05:00+04:00",
+  "de": "Das Kabinett hat am Freitag eine nationale Cyber-Einheit und neue Fischereigebühren beschlossen; die Cyber-Einheit startet am 10. Dezember. Am Samstag eröffnete in Flacq eine neue Aile des Einkaufszentrums Cœur de Ville. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "Vendredi, le Conseil des ministres a décidé la création d’une cellule nationale de cybersécurité et de nouvelles redevances de pêche ; la cellule entrera en service le 10 décembre. Samedi, une nouvelle aile du centre commercial Cœur de Ville a ouvert à Flacq. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "On Friday the Cabinet approved a national cyber unit and new fishing fees; the cyber unit starts on 10 December. On Saturday a new wing of the Cœur de Ville shopping centre opened in Flacq. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
