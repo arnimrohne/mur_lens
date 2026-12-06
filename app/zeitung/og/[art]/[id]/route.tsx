@@ -5,10 +5,11 @@ import { ImageResponse } from 'next/og';
 
 import { findeDossier } from '@/lib/zeitung/dossiers';
 import { ladeDossiers, ladeZeitung } from '@/lib/zeitung/lade-daten';
-import { SEITEN_BESCHREIBUNG, SEITEN_NAME } from '@/lib/zeitung/seite';
+import { SEITEN_BESCHREIBUNGEN, SEITEN_NAME } from '@/lib/zeitung/seite';
+import { istSprache, meldungText } from '@/lib/zeitung/sprache';
 import { findeThema } from '@/lib/zeitung/teilen';
 import { TEXTE } from '@/lib/zeitung/texte';
-import type { RubrikId } from '@/lib/zeitung/types';
+import type { RubrikId, Sprache } from '@/lib/zeitung/types';
 
 /**
  * Vorschaubild (1200×630) für Links in Messengern, sozialen Netzen und Google:
@@ -45,10 +46,14 @@ function lade() {
   return schriften;
 }
 
-function datum(iso: string): string {
+const LOCALE: Record<Sprache, string> = { de: 'de-DE', fr: 'fr-FR', en: 'en-GB' };
+const START_MARKE: Record<Sprache, string> = { de: 'NACHRICHTEN AUS MAURITIUS', fr: "L'ACTUALITÉ DE MAURICE", en: 'NEWS FROM MAURITIUS' };
+const STAND: Record<Sprache, string> = { de: 'Stand', fr: 'Mis à jour le', en: 'Updated' };
+
+function datum(iso: string, sprache: Sprache): string {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return '';
-  return d.toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Indian/Mauritius' });
+  return d.toLocaleDateString(LOCALE[sprache], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Indian/Mauritius' });
 }
 
 /** Auf ganze Wörter kürzen, mit „…“. */
@@ -65,39 +70,41 @@ interface Inhalt {
   fuss: string;
 }
 
-async function inhalt(art: string, id: string): Promise<Inhalt | null> {
+async function inhalt(art: string, id: string, sprache: Sprache): Promise<Inhalt | null> {
   if (art === 'thema') {
     const thema = findeThema(await ladeZeitung(), id);
     if (!thema) return null;
     const u = thema.updates[0];
     return {
-      marke: TEXTE.de.rubriken[thema.rubrik].lang.toUpperCase() + (thema.ort ? ` · ${thema.ort.toUpperCase()}` : ''),
+      marke: TEXTE[sprache].rubriken[thema.rubrik].lang.toUpperCase() + (thema.ort ? ` · ${thema.ort.toUpperCase()}` : ''),
       farbe: RUBRIK_FARBE[thema.rubrik],
-      titel: u.titel,
+      titel: meldungText(u, 'titel', sprache),
       unter: '',
-      fuss: datum(thema.aktualisiert),
+      fuss: datum(thema.aktualisiert, sprache),
     };
   }
   if (art === 'dossier') {
     const dossier = findeDossier(await ladeDossiers(), id);
     if (!dossier) return null;
     return {
-      marke: `DOSSIER · ${TEXTE.de.rubriken[dossier.rubrik].lang.toUpperCase()}`,
+      marke: `DOSSIER · ${TEXTE[sprache].rubriken[dossier.rubrik].lang.toUpperCase()}`,
       farbe: RUBRIK_FARBE[dossier.rubrik],
-      titel: dossier.titel.de,
-      unter: dossier.kurz.de.split(/(?<=[.!?])\s/)[0] ?? '',
-      fuss: `Stand ${datum(dossier.stand)}`,
+      titel: dossier.titel[sprache] || dossier.titel.de,
+      unter: (dossier.kurz[sprache] || dossier.kurz.de).split(/(?<=[.!?])\s/)[0] ?? '',
+      fuss: `${STAND[sprache]} ${datum(dossier.stand, sprache)}`,
     };
   }
   if (art === 'seite') {
-    return { marke: 'NACHRICHTEN AUS MAURITIUS', farbe: MINT, titel: SEITEN_NAME, unter: SEITEN_BESCHREIBUNG, fuss: 'DE · FR · EN' };
+    return { marke: START_MARKE[sprache], farbe: MINT, titel: SEITEN_NAME, unter: SEITEN_BESCHREIBUNGEN[sprache], fuss: 'DE · FR · EN' };
   }
   return null;
 }
 
-export async function GET(_anfrage: Request, { params }: { params: Promise<{ art: string; id: string }> }) {
+export async function GET(anfrage: Request, { params }: { params: Promise<{ art: string; id: string }> }) {
   const { art, id } = await params;
-  const daten = await inhalt(art, decodeURIComponent(id).replace(/\.png$/, ''));
+  const s = new URL(anfrage.url).searchParams.get('s');
+  const sprache: Sprache = istSprache(s) ? s : 'de';
+  const daten = await inhalt(art, decodeURIComponent(id).replace(/\.png$/, ''), sprache);
   if (!daten) return new Response('Nicht gefunden', { status: 404 });
   const { titel, mono, logo } = await lade();
   const groesse = daten.titel.length > 90 ? 52 : daten.titel.length > 60 ? 60 : 70;

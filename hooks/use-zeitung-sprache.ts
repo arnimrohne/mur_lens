@@ -1,13 +1,16 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useContext, useEffect, useState } from 'react';
 
+import { SeitenSpracheKontext } from '@/components/zeitung/seiten-sprache';
+import { mitSprache, pfadInSprache } from '@/lib/zeitung/sprach-pfade';
 import { istSprache, spracheAusBrowser } from '@/lib/zeitung/sprache';
 import type { Sprache } from '@/lib/zeitung/types';
 
 const SPEICHER_SCHLUESSEL = 'gazet-sprache';
 
-function gespeicherteSprache(): Sprache | undefined {
+/** Ausdrücklich gewählte Sprache (Sprachumschalter), falls gespeichert. */
+export function gespeicherteSprache(): Sprache | undefined {
   try {
     const wert = window.localStorage.getItem(SPEICHER_SCHLUESSEL);
     return istSprache(wert) ? wert : undefined;
@@ -17,30 +20,59 @@ function gespeicherteSprache(): Sprache | undefined {
   }
 }
 
+function speichere(sprache: Sprache): void {
+  try {
+    window.localStorage.setItem(SPEICHER_SCHLUESSEL, sprache);
+  } catch {
+    // Ohne Speicher gilt die Wahl nur bis zum Neuladen.
+  }
+}
+
+/** Bevorzugte Sprache des Besuchers: eigene Wahl, sonst Browsersprache. */
+export function bevorzugteSprache(): Sprache {
+  const browser = navigator.languages?.length ? navigator.languages : [navigator.language];
+  return gespeicherteSprache() ?? spracheAusBrowser(browser);
+}
+
 /**
- * Sprache der Zeitung: eigene Wahl, sonst Browsersprache, sonst Englisch.
- * Der Server rendert Deutsch; die Umstellung erfolgt nach dem Laden.
+ * Sprache der Zeitung.
+ * - Auf Seiten mit Sprach-Adresse (/, /fr, /en …) bestimmt die Adresse die Sprache; ein Wechsel speichert die Wahl
+ *   und öffnet dieselbe Seite unter der Adresse der neuen Sprache.
+ * - Auf den übrigen Seiten: eigene Wahl, sonst Browsersprache (der Server rendert Deutsch).
  */
 export function useZeitungSprache(): [Sprache, (sprache: Sprache) => void] {
-  const [sprache, setzeSprache] = useState<Sprache>('de');
+  const ausAdresse = useContext(SeitenSpracheKontext);
+  const [erkannt, setzeErkannt] = useState<Sprache>('de');
+  const sprache = ausAdresse ?? erkannt;
 
   useEffect(() => {
-    const browser = navigator.languages?.length ? navigator.languages : [navigator.language];
-    setzeSprache(gespeicherteSprache() ?? spracheAusBrowser(browser));
-  }, []);
+    if (!ausAdresse) setzeErkannt(bevorzugteSprache());
+  }, [ausAdresse]);
 
   useEffect(() => {
     document.documentElement.lang = sprache;
   }, [sprache]);
 
-  const waehle = useCallback((neu: Sprache) => {
-    setzeSprache(neu);
-    try {
-      window.localStorage.setItem(SPEICHER_SCHLUESSEL, neu);
-    } catch {
-      // Ohne Speicher gilt die Wahl nur bis zum Neuladen.
-    }
-  }, []);
+  const waehle = useCallback(
+    (neu: Sprache) => {
+      speichere(neu);
+      if (ausAdresse) {
+        if (neu !== ausAdresse) {
+          const { pathname, search, hash } = window.location;
+          window.location.assign(pfadInSprache(pathname, neu) + search + hash);
+        }
+      } else {
+        setzeErkannt(neu);
+      }
+    },
+    [ausAdresse],
+  );
 
   return [sprache, waehle];
+}
+
+/** Interne Links in der Sprache der Seite (z. B. '/thema/x' → '/fr/thema/x'). */
+export function useSprachLink(): (pfad: string) => string {
+  const [sprache] = useZeitungSprache();
+  return useCallback((pfad: string) => mitSprache(pfad, sprache), [sprache]);
 }

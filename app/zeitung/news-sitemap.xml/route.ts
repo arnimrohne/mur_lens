@@ -1,5 +1,7 @@
 import { ladeZeitung } from '@/lib/zeitung/lade-daten';
 import { SEITEN_NAME } from '@/lib/zeitung/seite';
+import { SPRACHEN } from '@/lib/zeitung/sprach-pfade';
+import { meldungText } from '@/lib/zeitung/sprache';
 import { themaUrl } from '@/lib/zeitung/teilen';
 
 export const revalidate = 600;
@@ -18,17 +20,20 @@ export async function GET(): Promise<Response> {
   const neu = daten.themen
     .filter((t) => Date.parse(t.aktualisiert) >= grenze)
     .sort((a, b) => Date.parse(b.aktualisiert) - Date.parse(a.aktualisiert))
-    .slice(0, 1000);
-  const eintraege = neu.map(
-    (t) =>
-      '  <url>' +
-      `<loc>${xml(themaUrl(t.id))}</loc>` +
-      '<news:news><news:publication>' +
-      `<news:name>${xml(SEITEN_NAME)}</news:name><news:language>de</news:language>` +
-      '</news:publication>' +
-      `<news:publication_date>${new Date(t.aktualisiert).toISOString()}</news:publication_date>` +
-      `<news:title>${xml(t.updates[0].titel)}</news:title>` +
-      '</news:news></url>',
+    .slice(0, 330); // Google: höchstens 1000 Einträge je News-Sitemap (3 Sprachen)
+  // Jede Sprachfassung ist ein eigener Eintrag mit Titel und Sprache.
+  const eintraege = neu.flatMap((t) =>
+    SPRACHEN.map(
+      (sprache) =>
+        '  <url>' +
+        `<loc>${xml(themaUrl(t.id, sprache))}</loc>` +
+        '<news:news><news:publication>' +
+        `<news:name>${xml(SEITEN_NAME)}</news:name><news:language>${sprache}</news:language>` +
+        '</news:publication>' +
+        `<news:publication_date>${new Date(t.aktualisiert).toISOString()}</news:publication_date>` +
+        `<news:title>${xml(meldungText(t.updates[0], 'titel', sprache))}</news:title>` +
+        '</news:news></url>',
+    ),
   );
   const text = [
     '<?xml version="1.0" encoding="UTF-8"?>',

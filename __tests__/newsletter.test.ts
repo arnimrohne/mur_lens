@@ -1,9 +1,10 @@
+import { sprachUrl } from '@/lib/zeitung/sprach-pfade';
 import { describe, expect, it } from 'vitest';
 
 import { VERSANDZEITEN_FUER, istHaeufigkeit, newsletterBereit } from '@/lib/newsletter/konfiguration';
 import { baueMail, themenFuerMail } from '@/lib/newsletter/mail';
 import { inhaltFuer, maskiere } from '@/lib/newsletter/mail-html';
-import { SEITEN_URL, YOUTUBE_PLAYLISTS } from '@/lib/zeitung/seite';
+import { YOUTUBE_PLAYLISTS } from '@/lib/zeitung/seite';
 import { einstellungsLink, einstellungsToken, emailAusLink, istEmail, tokenGueltig } from '@/lib/newsletter/token';
 import { parseZeitungDaten } from '@/lib/zeitung/parse-daten';
 import type { Thema, ZeitungDaten } from '@/lib/zeitung/types';
@@ -88,11 +89,11 @@ describe('Newsletter: Mail', () => {
     expect(mail?.betreff).toContain('Gazet Morisyen');
   });
 
-  it('verlinkt ganz oben Zeitung und Playlist der jeweiligen Sprache', () => {
+  it('verlinkt ganz oben Zeitung (Sprachfassung) und Playlist der jeweiligen Sprache', () => {
     const html = baueMail(daten([thema('a', 1)]), undefined, 'morgen', JETZT)?.html ?? '';
     for (const sprache of ['de', 'fr', 'en'] as const) {
       const block = inhaltFuer(sprache, { top: [], neu: [], jetzt: JETZT });
-      const zeitung = block.indexOf(`href="${SEITEN_URL}"`);
+      const zeitung = block.indexOf(`href="${sprachUrl('/', sprache)}"`);
       const playlist = block.indexOf(YOUTUBE_PLAYLISTS[sprache]);
       expect(zeitung).toBeGreaterThan(-1);
       expect(playlist).toBeGreaterThan(-1);

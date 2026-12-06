@@ -4,6 +4,7 @@
  */
 
 import { IMPRESSUM, SEITEN_NAME, SEITEN_URL, YOUTUBE_PLAYLISTS } from '@/lib/zeitung/seite';
+import { sprachUrl } from '@/lib/zeitung/sprach-pfade';
 import { meldungText, uhrzeit } from '@/lib/zeitung/sprache';
 import { themaUrl } from '@/lib/zeitung/teilen';
 import { TEXTE } from '@/lib/zeitung/texte';
@@ -58,7 +59,7 @@ function tickerBlock(ticker: Ticker, sprache: Sprache): string {
 <div style="${SANS}font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:${FARBE.rot};font-weight:700;">● ${maskiere(t.ticker)} · ${maskiere(t.tickerOrtszeit)}</div>
 <div style="${SANS}font-size:17px;font-weight:700;color:${FARBE.text};margin:4px 0 6px;">${maskiere(ticker.anlass[sprache])}${stufe}</div>
 <table role="presentation" cellpadding="0" cellspacing="0">${zeilen}</table>
-<a href="${SEITEN_URL}" style="${SANS}font-size:13px;font-weight:700;color:${FARBE.gruen};text-decoration:none;">${maskiere(t.weiterlesen)}</a>
+<a href="${sprachUrl('/', sprache)}" style="${SANS}font-size:13px;font-weight:700;color:${FARBE.gruen};text-decoration:none;">${maskiere(t.weiterlesen)}</a>
 </td></tr><tr><td style="height:12px;"></td></tr>`;
 }
 
@@ -69,7 +70,7 @@ function feiertagBlock(f: FeiertagHinweisDaten, sprache: Sprache): string {
   const marke = f.wann === 'heute' ? t.feiertagHeute : t.feiertagMorgen;
   const geschlossen = f.wann === 'heute' ? t.feiertagGeschlossen : t.feiertagGeschlossenMorgen;
   const zusatz = f.termin.hinweis ? ` <span style="font-weight:400;color:${FARBE.leise};">· ${maskiere(f.termin.hinweis[sprache])}</span>` : '';
-  const url = maskiere(`${SEITEN_URL}${dossierPfad(FEIERTAGE_DOSSIER)}#${feiertagAnker(f.feiertag.id)}`);
+  const url = maskiere(`${sprachUrl(dossierPfad(FEIERTAGE_DOSSIER), sprache)}#${feiertagAnker(f.feiertag.id)}`);
   return `<tr><td style="padding:12px 14px;background:${FARBE.papier};border:1px solid ${FARBE.linie};border-left:4px solid ${FARBE.gelb};border-radius:10px;">
 <div style="${SANS}font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:${FARBE.gelb};font-weight:700;">${maskiere(marke)}</div>
 <div style="${SANS}font-size:17px;font-weight:700;color:${FARBE.text};margin:4px 0 6px;">${maskiere(f.feiertag.name[sprache])}${zusatz}</div>
@@ -85,7 +86,7 @@ function themaBlock(thema: Thema, sprache: Sprache, istTop: boolean): string {
   const anriss = maskiere(meldungText(neueste, 'text', sprache).split(/\n\s*\n/)[0] ?? '');
   const rubrik = maskiere(TEXTE[sprache].rubriken[thema.rubrik].kurz);
   const marke = istTop ? `<span style="color:${FARBE.rot};">${maskiere(TEXTE[sprache].aufmacher)}</span> · ` : '';
-  const url = maskiere(themaUrl(thema.id));
+  const url = maskiere(themaUrl(thema.id, sprache));
   return `<tr><td style="padding:14px 0;border-top:1px solid ${FARBE.linie};">
 <div style="${SANS}font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:${FARBE.leise};">${marke}${rubrik}</div>
 <a href="${url}" style="${SANS}font-size:${istTop ? 22 : 17}px;font-weight:700;line-height:1.25;color:${FARBE.text};text-decoration:none;display:block;margin:4px 0 6px;">${titel}</a>
@@ -111,7 +112,7 @@ function linkLeiste(sprache: Sprache): string {
     `<a href="${maskiere(url)}" style="display:inline-block;margin:0 8px 8px 0;padding:9px 16px;border-radius:999px;${SANS}font-size:14px;font-weight:700;text-decoration:none;${
       voll ? `background:${FARBE.gruen};color:#ffffff;` : `background:${FARBE.papier};color:${FARBE.rot};border:1px solid ${FARBE.linie};`
     }">${maskiere(text)}</a>`;
-  return `<tr><td style="padding:0 0 10px;">${knopf(SEITEN_URL, m.zurZeitung + ' →', true)}${knopf(YOUTUBE_PLAYLISTS[sprache], '▶ ' + m.zurSendung, false)}</td></tr>`;
+  return `<tr><td style="padding:0 0 10px;">${knopf(sprachUrl('/', sprache), m.zurZeitung + ' →', true)}${knopf(YOUTUBE_PLAYLISTS[sprache], '▶ ' + m.zurSendung, false)}</td></tr>`;
 }
 
 /** Inhalt einer Sprache (ohne Rahmen, Kopf und Fuß). */
@@ -131,7 +132,7 @@ ${maskiere(d.einleitung.texte[sprache])}</td></tr>`);
     teile.push(`<tr><td style="padding:18px 0 4px;${SANS}font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:${FARBE.leise};">${maskiere(m.weitere)}</td></tr>`);
     d.neu.forEach((t) => teile.push(themaBlock(t, sprache, false)));
   }
-  teile.push(`<tr><td style="padding:18px 0;"><a href="${SEITEN_URL}" style="${SANS}font-size:14px;font-weight:700;color:${FARBE.gruen};">${maskiere(m.alles)}</a></td></tr>`);
+  teile.push(`<tr><td style="padding:18px 0;"><a href="${sprachUrl('/', sprache)}" style="${SANS}font-size:14px;font-weight:700;color:${FARBE.gruen};">${maskiere(m.alles)}</a></td></tr>`);
   return teile.join('\n');
 }
 

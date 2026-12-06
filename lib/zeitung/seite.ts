@@ -19,6 +19,25 @@ export const YOUTUBE_PLAYLISTS = {
 export const SEITEN_BESCHREIBUNG =
   'Nachrichten aus Mauritius auf Deutsch, Französisch und Englisch: Politik, Wirtschaft, Gesellschaft, Umwelt, Sport und Kultur, nach Themen gebündelt und alle vier Stunden aktualisiert.';
 
+/** Titel und Beschreibung der Startseite je Sprache (Suchmaschinen, Vorschau beim Teilen). */
+export const SEITEN_TITEL = {
+  de: 'Gazet Morisyen – Nachrichten aus Mauritius',
+  fr: "Gazet Morisyen – L'actualité de Maurice",
+  en: 'Gazet Morisyen – News from Mauritius',
+} as const;
+
+export const SEITEN_BESCHREIBUNGEN = {
+  de: SEITEN_BESCHREIBUNG,
+  fr: "L'actualité de l'île Maurice en français, anglais et allemand : politique, économie, société, environnement, sport et culture, regroupés par thèmes et mis à jour toutes les quatre heures.",
+  en: 'News from Mauritius in English, French and German: politics, business, society, environment, sport and culture, grouped by story and updated every four hours.',
+} as const;
+
+export const NEWSLETTER_BESCHREIBUNG = {
+  de: 'Gazet Morisyen per E-Mail: die wichtigsten Nachrichten aus Mauritius, ein- bis dreimal täglich.',
+  fr: "Gazet Morisyen par e-mail : l'essentiel de l'actualité de Maurice, une à trois fois par jour.",
+  en: 'Gazet Morisyen by email: the main news from Mauritius, one to three times a day.',
+} as const;
+
 export const SUCHBEGRIFFE = [
   'Mauritius Nachrichten',
   'Mauritius News',

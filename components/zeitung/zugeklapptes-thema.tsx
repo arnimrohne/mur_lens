@@ -6,6 +6,7 @@ import { dossierFuerThema, dossierZiel } from '@/lib/zeitung/dossiers';
 import { meldungText, meldungZeit } from '@/lib/zeitung/sprache';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Sprache, Thema } from '@/lib/zeitung/types';
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
 interface ZugeklapptesThemaProps {
   thema: Thema;
@@ -31,7 +32,7 @@ export function ZugeklapptesThema({ thema, sprache, texte, jetzt }: Zugeklapptes
           {dossier && (
             <a
               className="gz-marke gz-marke-dossier"
-              href={dossierZiel(dossier)}
+              href={mitSprache(dossierZiel(dossier), sprache)}
               title={dossier.titel[sprache]}
               aria-label={`${dossier.video ? texte.hintergrundVideo : texte.hintergrund}: ${dossier.titel[sprache]}`}
             >

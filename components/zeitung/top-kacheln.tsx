@@ -8,6 +8,7 @@ import { meldungText, meldungZeit } from '@/lib/zeitung/sprache';
 import { themaPfad } from '@/lib/zeitung/teilen';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Sprache, Thema } from '@/lib/zeitung/types';
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
 interface TopKachelnProps {
   themen: Thema[];
@@ -71,11 +72,11 @@ function TopKachel({ thema, sprache, texte, aktuell }: TopKachelProps) {
         {anzahl > 1 && <span>· {texte.staende(anzahl)}</span>}
       </div>
       <h3>
-        <a href={`/zeitung${themaPfad(thema.id)}`}>{titel}</a>
+        <a href={mitSprache(themaPfad(thema.id), sprache)}>{titel}</a>
       </h3>
       <p>{anriss}</p>
       {dossier && (
-        <a className={dossier.video ? 'gz-kachel-dossier gz-mit-video' : 'gz-kachel-dossier'} href={dossierZiel(dossier)}>
+        <a className={dossier.video ? 'gz-kachel-dossier gz-mit-video' : 'gz-kachel-dossier'} href={mitSprache(dossierZiel(dossier), sprache)}>
           {dossier.video && <span className="gz-play-knopf" aria-hidden="true" />}
           <span className="gz-dossier-text">
             <span className="gz-dossier-marke">{dossier.video ? texte.hintergrundVideo : texte.hintergrund}</span>
@@ -84,7 +85,7 @@ function TopKachel({ thema, sprache, texte, aktuell }: TopKachelProps) {
         </a>
       )}
       <div className="gz-kachel-fuss">
-        <a className="gz-weiter" href={`/zeitung${themaPfad(thema.id)}`}>{texte.weiterlesen}</a>
+        <a className="gz-weiter" href={mitSprache(themaPfad(thema.id), sprache)}>{texte.weiterlesen}</a>
         <TeilenKnopf themaId={thema.id} titel={titel} texte={texte} />
       </div>
     </article>

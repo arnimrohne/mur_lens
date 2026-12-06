@@ -9,6 +9,7 @@ import { useJetzt } from '@/hooks/use-jetzt';
 import { useZeitungSprache } from '@/hooks/use-zeitung-sprache';
 import { TEXTE } from '@/lib/zeitung/texte';
 import type { Dossier, Thema } from '@/lib/zeitung/types';
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
 interface ThemaAnsichtProps {
   thema: Thema;
@@ -32,7 +33,7 @@ export function ThemaAnsicht({ thema, stand, dossiers = [] }: ThemaAnsichtProps)
       </div>
       <main className="gz-rahmen gz-einzel">
         <p className="gz-zurueck">
-          <a href="/zeitung">{texte.zurAusgabe}</a>
+          <a href={mitSprache('/', sprache)}>{texte.zurAusgabe}</a>
         </p>
         <section className="gz-aufmacher">
           <ThemenKarte

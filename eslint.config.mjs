@@ -13,6 +13,9 @@ const eslintConfig = [
   ...compat.extends("next/core-web-vitals", "next/typescript"),
   {
     rules: {
+      // Regel für den Pages-Router; die Zeitung verlinkt bewusst mit <a> (Host-Umschreibung per Middleware),
+      // und die Sprach-Route /zeitung/[lang] würde sonst jeden /zeitung/…-Link als Seitenlink werten.
+      '@next/next/no-html-link-for-pages': 'off',
       '@typescript-eslint/no-unused-vars': ['warn', {
         argsIgnorePattern: '^_',
         varsIgnorePattern: '^_',

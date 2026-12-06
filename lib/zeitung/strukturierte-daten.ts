@@ -4,8 +4,10 @@
 
 import { baueAusgabe } from './ausgabe';
 import { dossierPfad } from './dossiers';
-import { SEITEN_BESCHREIBUNG, SEITEN_NAME, SEITEN_URL, YOUTUBE_KANAL } from './seite';
-import { themaUrl } from './teilen';
+import { SEITEN_BESCHREIBUNGEN, SEITEN_NAME, SEITEN_TITEL, SEITEN_URL, YOUTUBE_KANAL } from './seite';
+import { mitSprache, sprachUrl } from './sprach-pfade';
+import { meldungText } from './sprache';
+import { themaPfad } from './teilen';
 import type { Dossier, Sprache, Thema, ZeitungDaten } from './types';
 import { vorschauPfad } from './vorschau';
 
@@ -23,19 +25,20 @@ const HERAUSGEBER_VERWEIS = { '@id': `${SEITEN_URL}/#herausgeber` };
 
 const MAX_ARTIKEL = 30;
 
-function artikel(thema: Thema) {
+function artikel(thema: Thema, sprache: Sprache) {
   const neueste = thema.updates[0];
+  const url = sprachUrl(themaPfad(thema.id), sprache);
   return {
     '@type': 'NewsArticle',
-    headline: neueste.titel.slice(0, 110),
-    description: neueste.text.slice(0, 300),
+    headline: meldungText(neueste, 'titel', sprache).slice(0, 110),
+    description: meldungText(neueste, 'text', sprache).slice(0, 300),
     datePublished: thema.erstellt,
     dateModified: thema.aktualisiert,
-    inLanguage: 'de',
-    url: themaUrl(thema.id),
-    mainEntityOfPage: themaUrl(thema.id),
+    inLanguage: sprache,
+    url,
+    mainEntityOfPage: url,
     isBasedOn: neueste.quellen.map((quelle) => quelle.url),
-    image: [`${SEITEN_URL}${vorschauPfad('thema', thema.id)}`],
+    image: [`${SEITEN_URL}${vorschauPfad('thema', thema.id, sprache)}`],
     author: HERAUSGEBER_VERWEIS,
     publisher: HERAUSGEBER,
     contentLocation: { '@type': 'Place', name: thema.ort ?? 'Mauritius' },
@@ -43,11 +46,11 @@ function artikel(thema: Thema) {
 }
 
 /** NewsArticle für die Seite eines einzelnen Themas. */
-export function artikelDaten(thema: Thema) {
-  return { '@context': 'https://schema.org', ...artikel(thema) };
+export function artikelDaten(thema: Thema, sprache: Sprache = 'de') {
+  return { '@context': 'https://schema.org', ...artikel(thema, sprache) };
 }
 
-export function strukturierteDaten(daten: ZeitungDaten, jetzt: number) {
+export function strukturierteDaten(daten: ZeitungDaten, jetzt: number, sprache: Sprache = 'de') {
   const ausgabe = baueAusgabe(daten, jetzt);
   const aktuell = [
     ...ausgabe.topThemen,
@@ -63,15 +66,16 @@ export function strukturierteDaten(daten: ZeitungDaten, jetzt: number) {
         '@id': `${SEITEN_URL}/#website`,
         name: SEITEN_NAME,
         url: SEITEN_URL,
-        description: SEITEN_BESCHREIBUNG,
+        description: SEITEN_BESCHREIBUNGEN[sprache],
         inLanguage: ['de', 'fr', 'en'],
         publisher: HERAUSGEBER_VERWEIS,
       },
       {
         '@type': 'CollectionPage',
-        '@id': `${SEITEN_URL}/#ausgabe`,
-        url: SEITEN_URL,
-        name: `${SEITEN_NAME} – Nachrichten aus Mauritius`,
+        '@id': `${SEITEN_URL}${mitSprache('/', sprache)}#ausgabe`,
+        url: sprachUrl('/', sprache),
+        name: SEITEN_TITEL[sprache],
+        inLanguage: sprache,
         isPartOf: { '@id': `${SEITEN_URL}/#website` },
         dateModified: daten.stand || undefined,
         about: { '@type': 'Country', name: 'Mauritius' },
@@ -80,7 +84,7 @@ export function strukturierteDaten(daten: ZeitungDaten, jetzt: number) {
           itemListElement: aktuell.map((thema, index) => ({
             '@type': 'ListItem',
             position: index + 1,
-            item: artikel(thema),
+            item: artikel(thema, sprache),
           })),
         },
       },
@@ -91,8 +95,8 @@ export function strukturierteDaten(daten: ZeitungDaten, jetzt: number) {
 const SPRACHNAME: Record<Sprache, string> = { de: 'Deutsch', fr: 'Français', en: 'English' };
 
 /** Article für ein Dossier, dazu je Sprachfassung des Lernvideos ein VideoObject. */
-export function dossierDaten(dossier: Dossier) {
-  const url = `${SEITEN_URL}${dossierPfad(dossier.id)}`;
+export function dossierDaten(dossier: Dossier, sprache: Sprache = 'de') {
+  const url = sprachUrl(dossierPfad(dossier.id), sprache);
   const videos = Object.entries(dossier.video?.youtube ?? {}).flatMap(([sprache, id]) => {
     if (!id) return [];
     const s = sprache as Sprache;
@@ -115,13 +119,13 @@ export function dossierDaten(dossier: Dossier) {
       HERAUSGEBER,
       {
         '@type': 'Article',
-        headline: dossier.titel.de.slice(0, 110),
-        description: dossier.kurz.de,
+        headline: (dossier.titel[sprache] || dossier.titel.de).slice(0, 110),
+        description: dossier.kurz[sprache] || dossier.kurz.de,
         dateModified: dossier.stand,
-        inLanguage: 'de',
+        inLanguage: sprache,
         url,
         mainEntityOfPage: url,
-        image: [`${SEITEN_URL}${vorschauPfad('dossier', dossier.id)}`],
+        image: [`${SEITEN_URL}${vorschauPfad('dossier', dossier.id, sprache)}`],
         author: HERAUSGEBER_VERWEIS,
         publisher: HERAUSGEBER_VERWEIS,
         ...(videos.length ? { video: videos } : {}),

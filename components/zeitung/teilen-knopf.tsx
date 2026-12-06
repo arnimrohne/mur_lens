@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 
+import { useZeitungSprache } from '@/hooks/use-zeitung-sprache';
 import { themaUrlFuerHost } from '@/lib/zeitung/teilen';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 
@@ -21,9 +22,10 @@ const ANZEIGE_MS = 2500;
  */
 export function TeilenKnopf({ themaId, titel, texte }: TeilenKnopfProps) {
   const [zustand, setzeZustand] = useState<Zustand>('bereit');
+  const [sprache] = useZeitungSprache();
 
   async function teilen() {
-    const url = themaUrlFuerHost(themaId, window.location.hostname, window.location.origin);
+    const url = themaUrlFuerHost(themaId, window.location.hostname, window.location.origin, sprache);
     if (typeof navigator.share === 'function') {
       try {
         await navigator.share({ title: titel, url });

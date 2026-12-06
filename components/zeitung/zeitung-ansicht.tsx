@@ -24,6 +24,7 @@ import { SEITEN_NAME } from '@/lib/zeitung/seite';
 import { TEXTE } from '@/lib/zeitung/texte';
 import type { Dossier, ZeitungDaten } from '@/lib/zeitung/types';
 import type { Wetter } from '@/lib/zeitung/wetter';
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
 interface ZeitungAnsichtProps {
   daten: ZeitungDaten;
@@ -97,7 +98,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
           {ausgabe.rubriken.map((block) => navLink(block.rubrik, texte.rubriken[block.rubrik].kurz))}
           {daten.videos.length > 0 && navLink('videos', texte.videos)}
           {ausgabe.archiv.length > 0 && navLink('archiv', texte.archiv)}
-          {dossiers.length > 0 && <a className="gz-nav-dossiers" href={DOSSIERS_PFAD}>{texte.dossiers}</a>}
+          {dossiers.length > 0 && <a className="gz-nav-dossiers" href={mitSprache(DOSSIERS_PFAD, sprache)}>{texte.dossiers}</a>}
         </div>
       </nav>
 
@@ -140,7 +141,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
         {texte.fussnoten.map((absatz) => (
           <p key={absatz}>{absatz}</p>
         ))}
-        <FussLinks texte={texte} newsletter={newsletterBereit} />
+        <FussLinks texte={texte} newsletter={newsletterBereit} sprache={sprache} />
       </footer>
     </DossierKontext.Provider>
   );
