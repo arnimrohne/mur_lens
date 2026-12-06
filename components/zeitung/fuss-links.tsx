@@ -1,8 +1,11 @@
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
+import type { Sprache } from '@/lib/zeitung/types';
 import { ZustimmungLink } from './analyse';
 import { YOUTUBE_KANAL } from '@/lib/zeitung/seite';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 
 interface FussLinksProps {
+  sprache?: Sprache;
   texte: OberflaechenTexte;
   newsletter?: boolean;
 }
@@ -18,14 +21,14 @@ export function YouTubeSymbol() {
 }
 
 /** Fußzeilen-Links: Impressum, Datenschutz, Nutzungsbedingungen, YouTube-Kanal, Newsletter. */
-export function FussLinks({ texte, newsletter = false }: FussLinksProps) {
+export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLinksProps) {
   return (
     <p className="gz-fuss-links">
       <a href="/zeitung/impressum">{texte.impressum}</a>
       <a href="/zeitung/datenschutz">{texte.datenschutz}</a>
       <a href="/zeitung/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
       <ZustimmungLink text={texte.analyseEinstellungen} />
-      {newsletter && <a href="/zeitung/newsletter">Newsletter</a>}
+      {newsletter && <a href={mitSprache('/newsletter', sprache)}>Newsletter</a>}
       {YOUTUBE_KANAL && (
         <a className="gz-yt-link" href={YOUTUBE_KANAL} rel="noopener">
           <YouTubeSymbol />

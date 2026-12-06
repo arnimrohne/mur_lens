@@ -2,6 +2,7 @@ import { dossierPfad } from '@/lib/zeitung/dossiers';
 import { feiertagAnker, FEIERTAGE_DOSSIER, feiertagHeuteOderMorgen } from '@/lib/zeitung/feiertage';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Dossier, Sprache } from '@/lib/zeitung/types';
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
 interface FeiertagHinweisProps {
   dossiers: Dossier[];
@@ -25,7 +26,7 @@ export function FeiertagHinweis({ dossiers, jetzt, sprache, texte }: FeiertagHin
       </strong>
       <p>{feiertag.text[sprache]}</p>
       <p className="gz-feiertag-geschlossen">{wann === 'heute' ? texte.feiertagGeschlossen : texte.feiertagGeschlossenMorgen}</p>
-      <a href={`${dossierPfad(FEIERTAGE_DOSSIER)}#${feiertagAnker(feiertag.id)}`}>{texte.feiertagMehr} →</a>
+      <a href={`${mitSprache(dossierPfad(FEIERTAGE_DOSSIER), sprache)}#${feiertagAnker(feiertag.id)}`}>{texte.feiertagMehr} →</a>
     </aside>
   );
 }

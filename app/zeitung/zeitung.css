@@ -511,3 +511,9 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-feiertag-quellen { font-family: var(--f-mono); font-size: .72rem; color: var(--muted); }
 .gz-feiertag-quellen a { color: var(--lagoon); }
 @media (max-width: 640px) { .gz-feiertag-fakten div { grid-template-columns: 1fr; gap: 0; } }
+
+/* Vorschlag der passenden Sprachfassung (unten, unaufdringlich) */
+.gz-sprachvorschlag { position: fixed; left: 16px; right: 16px; top: max(14px, env(safe-area-inset-top)); z-index: 60; margin: 0 auto; max-width: 560px; display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 18px; background: var(--band); color: var(--on-band); border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.18); font-family: var(--f-display); font-size: .92rem; }
+.gz-sprachvorschlag span { flex: 1; min-width: 0; }
+.gazet .gz-sprachvorschlag a { color: var(--band); background: var(--on-band); padding: 6px 12px; border-radius: 999px; text-decoration: none; font-weight: 600; white-space: nowrap; }
+.gz-sprachvorschlag button { background: none; border: 0; color: var(--on-band-muted); font-size: 1.3rem; line-height: 1; cursor: pointer; padding: 2px 6px; }

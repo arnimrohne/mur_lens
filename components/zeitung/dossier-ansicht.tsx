@@ -16,6 +16,7 @@ import { themaPfad } from '@/lib/zeitung/teilen';
 import { TEXTE } from '@/lib/zeitung/texte';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Dossier, DossierBild, Mehrsprachig, Sprache, Thema } from '@/lib/zeitung/types';
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
 function Absaetze({ text, sprache }: { text?: Mehrsprachig; sprache: Sprache }) {
   if (!text) return null;
@@ -81,7 +82,7 @@ export function DossierUebersicht({ dossiers, stand }: { dossiers: Dossier[]; st
     <Rahmen stand={stand}>
       {(sprache, texte) => (
         <>
-          <p className="gz-zurueck"><a href="/zeitung">{texte.zurAusgabe}</a></p>
+          <p className="gz-zurueck"><a href={mitSprache('/', sprache)}>{texte.zurAusgabe}</a></p>
           <h1 className="gz-dossier-h1">{texte.dossiers}</h1>
           <p className="gz-dossier-unter">{texte.dossiersUntertitel}</p>
           {dossiers.length === 0 && <p className="gz-notiz">{texte.keineDossiers}</p>}
@@ -96,7 +97,7 @@ export function DossierUebersicht({ dossiers, stand }: { dossiers: Dossier[]; st
                   </figure>
                 )}
                 <span className="gz-dossier-rubrik">{texte.rubriken[d.rubrik].kurz}</span>
-                <a className="gz-dossier-karte-link" href={dossierPfad(d.id)}>
+                <a className="gz-dossier-karte-link" href={mitSprache(dossierPfad(d.id), sprache)}>
                   <strong>{d.titel[sprache]}</strong>
                 </a>
                 <span className="gz-dossier-kurz">{d.kurz[sprache]}</span>
@@ -118,7 +119,7 @@ export function DossierAnsicht({ dossier, themen, stand }: { dossier: Dossier; t
         const a = texte.dossierAbschnitte;
         return (
           <article className="gz-dossier">
-            <p className="gz-zurueck"><a href={DOSSIERS_PFAD}>{texte.alleDossiers}</a></p>
+            <p className="gz-zurueck"><a href={mitSprache(DOSSIERS_PFAD, sprache)}>{texte.alleDossiers}</a></p>
             <div className="gz-oberzeile">{texte.dossiers} · {texte.rubriken[dossier.rubrik].lang}</div>
             <h1 className="gz-dossier-h1">{dossier.titel[sprache]}</h1>
             <p className="gz-dossier-stand">{texte.dossierStand(tagLang(Date.parse(dossier.stand), sprache))}</p>
@@ -230,7 +231,7 @@ export function DossierAnsicht({ dossier, themen, stand }: { dossier: Dossier; t
                   {themen.slice(0, 8).map((t) => (
                     <li key={t.id}>
                       <time dateTime={t.aktualisiert}>{tagLang(Date.parse(t.aktualisiert), sprache)}</time>
-                      <a href={themaPfad(t.id)}>{meldungText(t.updates[0], 'titel', sprache)}</a>
+                      <a href={mitSprache(themaPfad(t.id), sprache)}>{meldungText(t.updates[0], 'titel', sprache)}</a>
                     </li>
                   ))}
                 </ul>
