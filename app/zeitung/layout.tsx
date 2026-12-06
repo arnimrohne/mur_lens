@@ -41,6 +41,8 @@ export const metadata: Metadata = {
     description: SEITEN_BESCHREIBUNG,
     images: ['/og/seite/start'],
   },
+  // Google Search Console (Property https://gazet.morisyen.de/, Bestätigung per HTML-Tag; öffentlicher Wert)
+  verification: { google: '41dn6z2n--fPriCAmB5vwq-dWfrLdLFDiFpsPw4fooE' },
   appleWebApp: { capable: true, title: SEITEN_NAME, statusBarStyle: 'default' },
   robots: indexierbar
     ? { index: true, follow: true, googleBot: { index: true, follow: true, 'max-snippet': -1 } }
