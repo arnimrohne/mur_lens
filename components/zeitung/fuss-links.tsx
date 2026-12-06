@@ -26,7 +26,7 @@ const SO_ARBEITEN_WIR: Record<Sprache, string> = { de: 'So arbeiten wir', fr: 'N
 export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLinksProps) {
   return (
     <p className="gz-fuss-links">
-      <a href="/so-arbeiten-wir">{SO_ARBEITEN_WIR[sprache]}</a>
+      <a href={mitSprache('/so-arbeiten-wir', sprache)}>{SO_ARBEITEN_WIR[sprache]}</a>
       <a href="/impressum">{texte.impressum}</a>
       <a href="/datenschutz">{texte.datenschutz}</a>
       <a href="/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
