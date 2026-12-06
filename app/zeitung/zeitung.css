@@ -575,3 +575,37 @@ html:has(.gazet) { background: #fdfaf5; }
   .gazet a.gz-zahl, .gz-erklaer-bild img, .gz-kachel, .gz-dossier-karte { transition: none; }
   .gazet a.gz-zahl:hover, .gz-kachel:hover, .gz-dossier-karte:hover { transform: none; }
 }
+
+/* Wo es passiert: Meldungskarte */
+.gz-mk { padding-block: 22px 26px; border-bottom: 1px solid var(--line); }
+.gz-mk-raster { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px 32px; align-items: start; }
+@media (max-width: 760px) { .gz-mk-raster { grid-template-columns: 1fr; } }
+.gz-mk-karten { display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 12px; align-items: start; padding: 14px; border-radius: var(--radius); background: color-mix(in srgb, var(--blue) 8%, var(--paper)); border: 1px solid var(--line); }
+.gz-mk-nebeninseln { display: grid; gap: 12px; }
+.gz-mk-nebeninseln figure { margin: 0; text-align: center; }
+.gz-mk-nebeninseln figcaption { font-family: var(--f-mono); font-size: .66rem; letter-spacing: .06em; color: var(--muted); margin-top: 2px; }
+.gz-mk-insel { position: relative; width: 100%; max-width: 440px; margin: 0 auto; }
+.gz-mk-insel svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.gz-mk-land { fill: var(--paper); stroke: var(--lagoon); stroke-width: 1.1; stroke-linejoin: round; }
+.gz-mk-klein .gz-mk-land { stroke-width: 2.4; }
+.gz-mk-punkt { --groesse: 22px; --farbe: var(--lagoon); position: absolute; width: var(--groesse); height: var(--groesse); transform: translate(-50%, -50%); border-radius: 50%; border: 2px solid var(--paper); background: var(--farbe); color: #fff; font-family: var(--f-display); font-weight: 700; font-size: .78rem; line-height: 1; display: grid; place-items: center; cursor: pointer; padding: 0; box-shadow: 0 2px 8px rgba(13, 32, 62, .25); transition: transform .15s ease; }
+.gz-mk-klein .gz-mk-punkt { --groesse: 20px !important; font-size: .68rem; }
+.gz-mk-punkt:hover { transform: translate(-50%, -50%) scale(1.12); }
+.gz-mk-punkt.gz-mk-aktiv { outline: 3px solid var(--fg); outline-offset: 2px; z-index: 2; }
+.gz-mk-politik, .gz-mk-alltag { --farbe: var(--red); }
+.gz-mk-wirtschaft { --farbe: var(--blue); }
+.gz-mk-soziales { --farbe: var(--yellow); }
+.gz-mk-umwelt { --farbe: var(--green); }
+.gz-mk-justiz { --farbe: var(--muted); }
+.gz-mk-neu::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--farbe); opacity: 0; animation: gz-puls 2.4s ease-out infinite; pointer-events: none; }
+@keyframes gz-puls { 0% { transform: scale(.7); opacity: .8; } 100% { transform: scale(1.5); opacity: 0; } }
+.gz-mk-liste h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-family: var(--f-display); font-size: 1.35rem; margin: 0 0 10px; }
+.gz-mk-liste h3 span { font-family: var(--f-mono); font-size: .72rem; font-weight: 400; color: var(--muted); }
+.gz-mk-liste ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.gz-mk-liste li { display: grid; grid-template-columns: 6px minmax(0, 1fr); gap: 12px; }
+.gz-mk-liste li .gz-farbe { width: 6px; border-radius: 3px; align-self: stretch; }
+.gz-mk-liste time { display: block; font-family: var(--f-mono); font-size: .7rem; color: var(--muted); margin-bottom: 2px; }
+.gazet .gz-mk-liste a { font-family: var(--f-display); font-weight: 600; color: var(--fg); text-decoration: none; line-height: 1.3; }
+.gazet .gz-mk-liste a:hover { color: var(--lagoon); text-decoration: underline; }
+.gz-mk-landesweit { margin: 14px 0 0; font-size: .88rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .gz-mk-neu::after { animation: none; } .gz-mk-punkt { transition: none; } }

@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import sonneHeute from './fixtures/zeitung/sonne-metno-1.json';
 import sonneMorgen from './fixtures/zeitung/sonne-metno-2.json';
 import vorhersage from './fixtures/zeitung/wetter-metno.json';
-import { baueBand, naechsteSonne, parseSonne, parseVorhersage, symbolZuArt } from '@/lib/zeitung/wetter';
+import { baueBand, istNacht, nachtZu, naechsteSonne, parseSonne, parseVorhersage, symbolZuArt } from '@/lib/zeitung/wetter';
 import type { SonnenTag, Wetter } from '@/lib/zeitung/wetter';
 
 const JETZT = Date.parse('2026-11-26T21:30:00Z');
@@ -46,6 +46,20 @@ describe('Wetter', () => {
     const zeiten = band.map((e) => Date.parse(e.zeit));
     expect([...zeiten].sort((a, b) => a - b)).toEqual(zeiten);
     expect(naechsteSonne(wetter(), JETZT).aufgang).toBe('2026-11-27T05:21+04:00');
+  });
+
+  it('erkennt Nacht am Sonnenstand, auch bei Symbolen ohne Tag/Nacht-Zusatz (z. B. „rain“)', () => {
+    const w = wetter();
+    const band = baueBand(w, JETZT).filter((e) => e.typ === 'stunde');
+    const nacht = (iso: string) => band.find((e) => Date.parse(e.zeit) === Date.parse(iso))?.nacht;
+    expect(nacht('2026-11-27T02:00+04:00')).toBe(true);
+    expect(nacht('2026-11-27T04:00+04:00')).toBe(true);
+    expect(nacht('2026-11-27T05:00+04:00')).toBe(false); // Aufgang 05:21, Stundenmitte 05:30
+    expect(nacht('2026-11-27T06:00+04:00')).toBe(false);
+    expect(nacht('2026-11-27T12:00+04:00')).toBe(false);
+    expect(nacht('2026-11-27T19:00+04:00')).toBe(true);
+    expect(istNacht('2026-11-27T12:00+04:00', [], true)).toBe(true); // ohne Sonnendaten: Symbol
+    expect(nachtZu(JETZT, w.sonne, false)).toBe(true);
   });
 
   it('verwirft unbrauchbare Antworten', () => {

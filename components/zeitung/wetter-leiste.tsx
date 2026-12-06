@@ -3,7 +3,7 @@
 import { WetterSymbol } from './wetter-symbol';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Sprache } from '@/lib/zeitung/types';
-import { baueBand, naechsteSonne } from '@/lib/zeitung/wetter';
+import { baueBand, nachtZu, naechsteSonne } from '@/lib/zeitung/wetter';
 import type { BandEintrag, Wetter } from '@/lib/zeitung/wetter';
 
 interface WetterLeisteProps {
@@ -40,7 +40,7 @@ export function WetterLeiste({ wetter, sprache, texte, jetzt }: WetterLeisteProp
       <div className="gz-wetter-jetzt">
         <h2 id="h-wetter">{t.titel}</h2>
         <div className="gz-wetter-haupt">
-          <WetterSymbol art={aktuell.art} nacht={aktuell.nacht} groesse={52} label={t.arten[aktuell.art]} />
+          <WetterSymbol art={aktuell.art} nacht={nachtZu(jetzt, wetter.sonne, aktuell.nacht)} groesse={52} label={t.arten[aktuell.art]} />
           <span className="gz-wetter-temp">{Math.round(aktuell.temperatur)}°</span>
           <div className="gz-wetter-lage">
             <strong>{t.arten[aktuell.art]}</strong>
