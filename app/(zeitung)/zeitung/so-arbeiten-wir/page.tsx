@@ -4,7 +4,7 @@ import { IMPRESSUM, SEITEN_NAME } from '@/lib/zeitung/seite';
 
 export const metadata: Metadata = {
   title: 'So arbeiten wir',
-  description: 'Wer hinter Gazet Morisyen steht, wie die Meldungen entstehen, welche Regeln gelten und wie Sie Fehler melden.',
+  description: 'Wer hinter Gazet Morisyen steht, warum und für wen es die Seite gibt, wie die Meldungen entstehen, welche Regeln gelten und wie Sie Fehler melden.',
   alternates: { canonical: '/so-arbeiten-wir' },
 };
 
@@ -20,6 +20,23 @@ export default function SoArbeitenWirSeite() {
         Region – auf Deutsch, Französisch und Englisch. Herausgeber ist {IMPRESSUM.name} (siehe{' '}
         <a href="/impressum">Impressum</a>). Wir gehören zu keiner Partei, keinem Unternehmen und keiner Behörde.
       </p>
+
+      <h2>Warum es {SEITEN_NAME} gibt – und für wen</h2>
+      <p>
+        Am Anfang stand eigenes Interesse: verlässlich und ohne langes Suchen zu verfolgen, was auf Mauritius
+        passiert. Mauritische Nachrichten erscheinen überwiegend auf Französisch und Englisch, verteilt auf viele
+        Zeitungen, Sender und amtliche Seiten. Wir bündeln sie, ordnen sie Themen zu und erklären in Dossiers die
+        Hintergründe – damit Zusammenhänge sichtbar werden, die in einer einzelnen Meldung untergehen.
+      </p>
+      <p>Daraus ist ein Angebot für alle geworden, die die Insel besser verstehen wollen:</p>
+      <ul>
+        <li>Menschen, die auf Mauritius oder Rodrigues leben oder dort Familie, Freunde oder Arbeit haben,</li>
+        <li>alle, die die Insel kennen, dort Urlaub machen oder einen längeren Aufenthalt planen,</li>
+        <li>
+          und alle, die mehr wissen wollen als die Schlagzeile: warum das Wasser knapp wird, wie sich Preise und
+          Wirtschaft entwickeln oder was Entscheidungen der Regierung für den Alltag bedeuten.
+        </li>
+      </ul>
 
       <h2>Wie die Meldungen entstehen</h2>
       <p>
