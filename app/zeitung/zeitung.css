@@ -525,12 +525,20 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-zahlen { padding-block: 22px 26px; border-bottom: 1px solid var(--line); }
 .gz-zahlen-raster { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 @media (max-width: 860px) { .gz-zahlen-raster { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.gazet a.gz-zahl { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 16px; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-top: 5px solid var(--lagoon); color: var(--fg); text-decoration: none; transition: transform .18s ease, box-shadow .18s ease; min-width: 0; }
+.gazet a.gz-zahl { --k: var(--lagoon); position: relative; display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 16px; border-radius: var(--radius); background: color-mix(in srgb, var(--k) 11%, var(--paper)); border: 1px solid color-mix(in srgb, var(--k) 26%, transparent); color: var(--fg); text-decoration: none; transition: transform .18s ease, box-shadow .18s ease; min-width: 0; }
 .gazet a.gz-zahl:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(13, 32, 62, .12); }
-.gz-zahl-politik, .gz-zahl-alltag { border-top-color: var(--red) !important; }
-.gz-zahl-wirtschaft { border-top-color: var(--blue) !important; }
-.gz-zahl-soziales, .gz-zahl-feiertag { border-top-color: var(--yellow) !important; }
-.gz-zahl-umwelt { border-top-color: var(--green) !important; }
+.gz-zahl-politik, .gz-zahl-alltag, .gz-zahl-justiz { --k: var(--red) !important; }
+.gz-zahl-wirtschaft { --k: var(--blue) !important; }
+.gz-zahl-soziales, .gz-zahl-feiertag, .gz-zahl-sport { --k: var(--yellow) !important; }
+.gz-zahl-umwelt { --k: var(--green) !important; }
+.gz-zahl-symbol { position: absolute; top: 12px; right: 12px; box-sizing: content-box; width: 22px; height: 22px; padding: 9px; border-radius: 50%; background: var(--k); color: #fff; }
+.gazet a.gz-zahl .gz-zahl-wert { color: color-mix(in srgb, var(--k) 68%, #000); }
+.gazet a.gz-zahl .gz-zahl-art, .gazet a.gz-zahl .gz-zahl-wert { padding-right: 46px; }
+@media (max-width: 480px) { .gz-zahl-symbol { width: 18px; height: 18px; padding: 7px; top: 10px; right: 10px; } .gazet a.gz-zahl .gz-zahl-art { padding-right: 38px; } .gazet a.gz-zahl .gz-zahl-wert { padding-right: 0; } }
+@media (prefers-color-scheme: dark) {
+  .gazet a.gz-zahl { background: color-mix(in srgb, var(--k) 18%, var(--paper)); border-color: color-mix(in srgb, var(--k) 40%, transparent); }
+  .gazet a.gz-zahl .gz-zahl-wert { color: color-mix(in srgb, var(--k) 45%, #fff); }
+}
 .gz-zahl-art { font-family: var(--f-mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .gz-zahl-wert { font-family: var(--f-display); font-weight: 800; font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.05; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .gz-zahl-text { font-size: .92rem; line-height: 1.35; color: var(--fg); opacity: .85; }
