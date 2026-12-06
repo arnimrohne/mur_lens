@@ -686,3 +686,6 @@ html:has(.gazet) { background: #fdfaf5; }
 .gazet .gz-dossier-video-hinweis a { text-decoration: underline; text-underline-offset: 2px; }
 .gz-dossier-quellenliste li { padding-block: 3px; }
 .gz-dossier-quellenliste a { display: inline-block; min-height: 24px; }
+
+/* Link in der Einwilligung des Newsletter-Formulars nicht nur über die Farbe erkennbar */
+.gz-nl-check a { text-decoration: underline; text-underline-offset: 2px; }
