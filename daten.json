@@ -1,18 +1,66 @@
 {
  "schema": 1,
- "stand": "2026-12-07T09:35:00+04:00",
- "laeufe": 61,
+ "stand": "2026-12-07T11:35:00+04:00",
+ "laeufe": 62,
  "topics": [
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Wetterdienst warnt vor Regen und Gewittern am Montag",
+   "titel": "Katastrophenschutz ruft zu Vorsicht bei Starkregen auf",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-07T06:00:00+04:00",
+   "aktualisiert": "2026-12-07T10:00:00+04:00",
    "gewicht": 3,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-07T10:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Katastrophenschutz ruft zu Vorsicht bei Starkregen auf",
+     "text": "Die Katastrophenschutzbehörde NDRRMC hat die Bevölkerung zur Vorsicht bei Starkregen aufgerufen.\n\nLaut Mitteilung sollen Menschen höher gelegene Orte aufsuchen, Unterführungen und Tiefgaragen meiden und überflutete Straßen nicht befahren. Besonders gefährdet seien Gebiete um Port-Louis und Hänge mit Erdrutschgefahr. Polizei, Feuerwehr und Spezialeinheiten seien in Alarmbereitschaft.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/risques-de-catastrophe-appel-a-la-prudence/725028/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Protection civile appelle à la prudence face aux fortes pluies",
+       "text": "La NDRRMC, l’agence de gestion des risques de catastrophe, demande à la population de rester vigilante face aux fortes pluies.\n\nSelon le communiqué, il faut rejoindre des lieux plus élevés, éviter les passages inondés et les sous-sols, surtout autour de Port-Louis, et se tenir à distance des falaises. La police, les pompiers et les forces spéciales sont en alerte."
+      },
+      "en": {
+       "titel": "Disaster agency urges caution as heavy rain approaches",
+       "text": "The National Disaster Risk Reduction and Management Centre (NDRRMC) asks the public to stay alert to heavy rain.\n\nAccording to the statement, people should move to higher ground, avoid flooded roads and basements, especially around Port-Louis, and keep away from cliffs. The police, fire service and special forces are on alert."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Katastrophenschutzbehörde NDRRMC ruft zu Vorsicht bei Starkregen auf. Die Menschen sollen höher gelegene Orte aufsuchen und überflutete Straßen sowie Tiefgaragen meiden. Besonders betroffen sein könnten Gebiete um Port-Louis. Zuvor hatte der Wetterdienst Schauer und Gewitter für Montag angekündigt.",
+       "stichpunkte": [
+        "NDRRMC warnt vor Starkregen",
+        "Überflutete Straßen und Tiefgaragen meiden",
+        "Polizei und Feuerwehr in Alarmbereitschaft"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La NDRRMC appelle la population à la prudence face aux fortes pluies. Il faut éviter les routes inondées et les sous-sols, surtout autour de Port-Louis. La police et les pompiers sont en alerte. Auparavant, la station météorologique avait annoncé lundi des averses et des orages.",
+       "stichpunkte": [
+        "NDRRMC appelle à la prudence",
+        "Éviter routes inondées et sous-sols",
+        "Police et pompiers en alerte"
+       ]
+      },
+      "en": {
+       "sprechtext": "The disaster agency NDRRMC is calling on the public to take care in heavy rain. People should move to higher ground and avoid flooded roads and basements, especially around Port-Louis. Police and fire services are on alert. Earlier, the weather service had forecast showers and thunderstorms for Monday.",
+       "stichpunkte": [
+        "NDRRMC calls for caution in heavy rain",
+        "Avoid flooded roads and basements",
+        "Police and fire service on alert"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-07T06:00:00+04:00",
      "nurDatum": true,
@@ -6342,10 +6390,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-07T09:35:00+04:00",
-  "de": "Der Wetterdienst erwartet für Montag Schauer und Gewitter mit lokalem Starkregen. Das Wichtigste aus der Politik: Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "La station météorologique prévoit lundi des averses et des orages avec des risques de fortes pluies localement. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "The weather service expects showers and thunderstorms on Monday, with local heavy rain possible. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-07T11:35:00+04:00",
+  "de": "Die Katastrophenschutzbehörde NDRRMC ruft zu Vorsicht bei Starkregen auf, besonders im Raum Port-Louis. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "La NDRRMC appelle à la prudence face aux fortes pluies, notamment autour de Port-Louis. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "The disaster agency NDRRMC is calling for caution in heavy rain, especially around Port-Louis. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
