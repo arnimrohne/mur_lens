@@ -1,8 +1,68 @@
 {
  "schema": 1,
- "stand": "2026-12-06T21:35:00+04:00",
- "laeufe": 59,
+ "stand": "2026-12-07T06:05:00+04:00",
+ "laeufe": 60,
  "topics": [
+  {
+   "id": "air-mauritius-flugplan",
+   "rubrik": "alltag",
+   "titel": "Air Mauritius ändert Flugpläne und streicht einen Flug",
+   "status": "aktiv",
+   "erstellt": "2026-12-06T12:00:00+04:00",
+   "aktualisiert": "2026-12-06T12:00:00+04:00",
+   "gewicht": 3,
+   "ort": "Plaisance",
+   "updates": [
+    {
+     "zeit": "2026-12-06T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Air Mauritius ändert Flugpläne und streicht einen Flug",
+     "text": "Die Fluggesellschaft Air Mauritius hat am Sonntag, 6. Dezember, Änderungen an ihrem Flugplan bekanntgegeben.\n\nLaut Mitteilung der Airline betrifft dies Zeitänderungen und die Streichung eines Fluges. Passagiere sollten ihre Buchung prüfen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/air-mauritius-des-changements-dhoraires-et-une-annulation-de-vol-ce-dimanche/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Air Mauritius modifie ses horaires et annule un vol",
+       "text": "La compagnie Air Mauritius a annoncé dimanche 6 décembre des changements dans son programme de vols.\n\nSelon le communiqué de la compagnie, il s’agit de modifications d’horaires et de l’annulation d’un vol. Les passagers sont invités à vérifier leur réservation."
+      },
+      "en": {
+       "titel": "Air Mauritius changes timetables and cancels a flight",
+       "text": "Air Mauritius announced changes to its flight schedule on Sunday 6 December.\n\nAccording to the airline’s statement, the changes involve timetable adjustments and the cancellation of one flight. Passengers are advised to check their bookings."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Fluggesellschaft Air Mauritius hat am Sonntag Änderungen an ihrem Flugplan angekündigt. Laut Mitteilung der Airline ändern sich Abflugzeiten, und ein Flug fällt aus. Reisende sollten ihre Buchung prüfen.",
+       "stichpunkte": [
+        "Air Mauritius ändert Flugzeiten",
+        "Ein Flug wird gestrichen",
+        "Passagiere sollten Buchung prüfen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La compagnie Air Mauritius a annoncé dimanche des changements dans son programme de vols. Selon la compagnie, les horaires changent et un vol est annulé. Les voyageurs doivent vérifier leur réservation.",
+       "stichpunkte": [
+        "Air Mauritius modifie ses horaires",
+        "Un vol annulé",
+        "Vérifier sa réservation"
+       ]
+      },
+      "en": {
+       "sprechtext": "Air Mauritius has announced changes to its flight schedule on Sunday. According to the airline, departure times are changing and one flight has been cancelled. Passengers should check their bookings.",
+       "stichpunkte": [
+        "Air Mauritius changes flight times",
+        "One flight cancelled",
+        "Passengers should check bookings"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "muttermord-urteil",
    "rubrik": "justiz",
@@ -6222,10 +6282,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-06T21:35:00+04:00",
-  "de": "Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Ein Gericht hat einen Mann wegen Mordes an seiner Mutter zu 30 Jahren Haft verurteilt. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. Un tribunal a par ailleurs condamné un homme à 30 ans de prison pour le meurtre de sa mère. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "According to the government, David Sauvage will chair the Just Transition Commission for six months. A court has also sentenced a man to 30 years in prison for the murder of his mother. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-07T06:05:00+04:00",
+  "de": "Air Mauritius hat am Sonntag Änderungen am Flugplan angekündigt, ein Flug fällt aus. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "Air Mauritius a annoncé dimanche des modifications de son programme de vols, dont l’annulation d’un vol. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "Air Mauritius announced flight schedule changes on Sunday, including one cancelled flight. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
