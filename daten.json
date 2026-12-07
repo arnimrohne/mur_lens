@@ -1,8 +1,68 @@
 {
  "schema": 1,
- "stand": "2026-12-07T06:05:00+04:00",
- "laeufe": 60,
+ "stand": "2026-12-07T09:35:00+04:00",
+ "laeufe": 61,
  "topics": [
+  {
+   "id": "wetter-montag-gewitter",
+   "rubrik": "umwelt",
+   "titel": "Wetterdienst warnt vor Regen und Gewittern am Montag",
+   "status": "aktiv",
+   "erstellt": "2026-12-07T06:00:00+04:00",
+   "aktualisiert": "2026-12-07T06:00:00+04:00",
+   "gewicht": 3,
+   "ort": "Mauritius",
+   "updates": [
+    {
+     "zeit": "2026-12-07T06:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Wetterdienst warnt vor Regen und Gewittern am Montag",
+     "text": "Der Wetterdienst erwartet am Montag, 7. Dezember, wechselnd bewölkten Himmel mit Schauern und Gewittern, zunächst im Norden, Osten und auf dem zentralen Plateau.\n\nNach Angaben der Station sind lokale Starkregen und Wasseransammlungen möglich. Die Behörde rät, bei Gewittern Schutz zu suchen und Ausflüge in die Ebenen, Wanderungen und Seefahrten zu meiden. Laut Wetterdienst liegt der Zyklon Bertrand rund 1.275 Kilometer östlich von Diego Garcia.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/meteo-maurice/725015/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La météo annonce pluies et orages lundi, prudence recommandée",
+       "text": "Selon la station météorologique, lundi 7 décembre sera mi-couvert avec des averses et des orages, d’abord au nord, à l’est et sur le plateau central.\n\nDes accumulations d’eau sont possibles. La station conseille de se mettre à l’abri en cas d’orages et d’éviter les plaines, les randonnées et les sorties en mer. Le cyclone Bertrand se trouve à environ 1 275 kilomètres à l’est de Diego Garcia."
+      },
+      "en": {
+       "titel": "Weather service warns of rain and thunderstorms on Monday",
+       "text": "According to the weather service, Monday 7 December will be partly cloudy with showers and thunderstorms, first in the north, east and central plateau.\n\nLocal heavy rain and water accumulations are possible. The service advises taking shelter during thunderstorms and avoiding the plains, hikes and sea trips. Tropical cyclone Bertrand is about 1,275 km east of Diego Garcia."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Wetterdienst erwartet für Montag Schauer und Gewitter, zuerst im Norden, Osten und auf dem Plateau. Lokal kann es zu Starkregen und Wasseransammlungen kommen. Die Behörde rät, bei Gewittern Schutz zu suchen und Ausflüge in die Ebenen zu meiden. Der Zyklon Bertrand liegt laut Wetterdienst rund 1.275 Kilometer östlich von Diego Garcia.",
+       "stichpunkte": [
+        "Schauer und Gewitter am Montag",
+        "Lokaler Starkregen und Wasseransammlungen",
+        "Zyklon Bertrand rund 1.275 km entfernt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La station météorologique prévoit lundi des averses et des orages, d’abord au nord, à l’est et sur le plateau central. Des accumulations d’eau sont possibles par endroits. Elle conseille de se mettre à l’abri pendant les orages. Le cyclone Bertrand se trouve à environ 1 275 kilomètres à l’est de Diego Garcia.",
+       "stichpunkte": [
+        "Averses et orages lundi",
+        "Accumulations d’eau possibles",
+        "Cyclone Bertrand à 1 275 km"
+       ]
+      },
+      "en": {
+       "sprechtext": "The weather service expects showers and thunderstorms on Monday, first in the north, east and on the plateau. Local heavy rain and water accumulations are possible. The service advises taking shelter during storms. Tropical cyclone Bertrand is about 1,275 kilometres east of Diego Garcia.",
+       "stichpunkte": [
+        "Showers and thunderstorms on Monday",
+        "Local heavy rain and water build-up",
+        "Cyclone Bertrand about 1,275 km away"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "air-mauritius-flugplan",
    "rubrik": "alltag",
@@ -6282,10 +6342,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-07T06:05:00+04:00",
-  "de": "Air Mauritius hat am Sonntag Änderungen am Flugplan angekündigt, ein Flug fällt aus. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "Air Mauritius a annoncé dimanche des modifications de son programme de vols, dont l’annulation d’un vol. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "Air Mauritius announced flight schedule changes on Sunday, including one cancelled flight. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-07T09:35:00+04:00",
+  "de": "Der Wetterdienst erwartet für Montag Schauer und Gewitter mit lokalem Starkregen. Das Wichtigste aus der Politik: Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "La station météorologique prévoit lundi des averses et des orages avec des risques de fortes pluies localement. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "The weather service expects showers and thunderstorms on Monday, with local heavy rain possible. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
