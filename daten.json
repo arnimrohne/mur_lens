@@ -1,18 +1,126 @@
 {
  "schema": 1,
- "stand": "2026-12-07T17:20:00+04:00",
- "laeufe": 64,
+ "stand": "2026-12-07T21:35:00+04:00",
+ "laeufe": 65,
  "topics": [
+  {
+   "id": "stromnetz-alarmstufe",
+   "rubrik": "wirtschaft",
+   "titel": "CEB ruft gelbe Alarmstufe für das Stromnetz aus",
+   "status": "aktiv",
+   "erstellt": "2026-12-07T18:00:00+04:00",
+   "aktualisiert": "2026-12-07T18:00:00+04:00",
+   "gewicht": 4,
+   "ort": "Mauritius",
+   "updates": [
+    {
+     "zeit": "2026-12-07T18:00:00+04:00",
+     "nurDatum": false,
+     "titel": "CEB ruft gelbe Alarmstufe für das Stromnetz aus",
+     "text": "Das staatliche Energieunternehmen CEB hat am Montagabend für das Stromnetz die gelbe Alarmstufe ausgerufen.\n\nLaut CEB steigt der Verbrauch am Abend auf voraussichtlich 525 bis 530 Megawatt, während die Reserve nur 16,2 Megawatt beträgt. Betriebe mit mehr als 200 Kilowatt Anschlussleistung sollen ihren Verbrauch senken. Die Bevölkerung wird gebeten, zwischen 18 und 21 Uhr sparsam mit Strom umzugehen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/reseau-electrique-le-ceb-decrete-lalerte-jaune-ce-lundi-soir/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le CEB décrète l’alerte jaune sur le réseau électrique",
+       "text": "Le Central Electricity Board a placé le réseau électrique en alerte jaune lundi soir.\n\nSelon le CEB, la consommation devrait atteindre 525 à 530 mégawatts en soirée, pour une marge de réserve de 16,2 mégawatts. Les entreprises dépassant 200 kilowatts sont invitées à réduire leur charge, et la population à modérer sa consommation entre 18 h et 21 h."
+      },
+      "en": {
+       "titel": "CEB declares yellow alert for the power grid",
+       "text": "The Central Electricity Board has placed the power grid on yellow alert on Monday evening.\n\nAccording to the CEB, demand is expected to peak at 525 to 530 megawatts in the evening, with a reserve margin of only 16.2 megawatts. Businesses above 200 kilowatts are asked to reduce their load, and the public to cut consumption between 6 and 9 pm."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Stromnetz Mauritius steht am Montagabend unter gelber Alarmstufe. Das staatliche Unternehmen CEB erwartet einen Verbrauchsspitzenwert von 525 bis 530 Megawatt, die Reserve liegt nur bei 16,2 Megawatt. Betriebe mit mehr als 200 Kilowatt sollen ihre Last senken. Die Bevölkerung wird gebeten, zwischen 18 und 21 Uhr Strom zu sparen.",
+       "stichpunkte": [
+        "Gelbe Alarmstufe im Stromnetz",
+        "Spitzenverbrauch 525 bis 530 Megawatt",
+        "Reserve nur 16,2 Megawatt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le réseau électrique mauricien est en alerte jaune depuis lundi soir. Le CEB attend une consommation de pointe entre 525 et 530 mégawatts, avec une réserve de seulement 16,2 mégawatts. Les entreprises de plus de 200 kilowatts doivent réduire leur charge. La population est invitée à modérer sa consommation entre 18 et 21 heures.",
+       "stichpunkte": [
+        "Alerte jaune sur le réseau électrique",
+        "Pointe attendue de 525 à 530 MW",
+        "Réserve limitée à 16,2 MW"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Mauritian power grid is on yellow alert since Monday evening. The CEB expects peak demand between 525 and 530 megawatts, with a reserve of only 16.2 megawatts. Businesses above 200 kilowatts are asked to reduce their load. The public is asked to cut consumption between 6 and 9 pm.",
+       "stichpunkte": [
+        "Yellow alert on the power grid",
+        "Peak demand 525 to 530 MW",
+        "Reserve margin only 16.2 MW"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Katastrophenschutz ruft zu Vorsicht bei Starkregen auf",
+   "titel": "Warnung vor starkem Regen am Montag aufgehoben",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-07T10:00:00+04:00",
+   "aktualisiert": "2026-12-07T20:00:00+04:00",
    "gewicht": 3,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-07T20:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Warnung vor starkem Regen am Montag aufgehoben",
+     "text": "Die Vorwarnung für starke Regenfälle ist am Montagabend um 20 Uhr aufgehoben worden.\n\nLaut Wetterstation Vacoas haben sich die Wolkenmassen aufgelöst, die Wahrscheinlichkeit für ausgeprägte Regenfälle und Gewitter ist deutlich gesunken.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/meteo-levee-de-la-veille-de-fortes-pluies-a-maurice-a-20-h-ce-lundi/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Fin de la veille pour fortes pluies",
+       "text": "La veille pour fortes pluies n’est plus active depuis 20 heures lundi.\n\nSelon la station météo de Vacoas, les masses nuageuses se sont dispersées et la probabilité de pluies marquées et d’orages a nettement reculé."
+      },
+      "en": {
+       "titel": "Heavy rain watch lifted",
+       "text": "The heavy rain watch was lifted at 8 pm on Monday.\n\nAccording to the Vacoas weather station, the cloud masses have dispersed and the chance of heavy rain and thunderstorms has fallen markedly."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Warnung vor starkem Regen auf Mauritius ist am Montagabend um 20 Uhr aufgehoben worden. Laut Wetterstation Vacoas haben sich die Wolkenmassen aufgelöst. Die Wahrscheinlichkeit für Gewitter und kräftigen Regen ist deutlich gesunken. Zuvor hatte der Katastrophenschutz zur Vorsicht aufgerufen.",
+       "stichpunkte": [
+        "Regenwarnung um 20 Uhr aufgehoben",
+        "Wolkenmassen haben sich aufgelöst",
+        "Gewitterrisiko deutlich gesunken"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La veille pour fortes pluies sur l’île a été levée lundi à 20 heures. Selon la station de Vacoas, les masses nuageuses se sont dispersées. Le risque d’orages et de pluies marquées a nettement reculé. Auparavant, la NDRRMC avait appelé à la prudence.",
+       "stichpunkte": [
+        "Veille pluies levée à 20 heures",
+        "Masses nuageuses dispersées",
+        "Risque d’orages nettement réduit"
+       ]
+      },
+      "en": {
+       "sprechtext": "The heavy rain watch for the island was lifted at 8 pm on Monday. According to the Vacoas station, the cloud masses have dispersed. The risk of thunderstorms and heavy rain has fallen markedly. Earlier, the disaster agency had called for caution.",
+       "stichpunkte": [
+        "Rain watch lifted at 8 pm",
+        "Cloud masses have dispersed",
+        "Thunderstorm risk markedly lower"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-07T10:00:00+04:00",
      "nurDatum": true,
@@ -6390,10 +6498,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-07T17:20:00+04:00",
-  "de": "Die Katastrophenschutzbehörde NDRRMC ruft zu Vorsicht bei Starkregen auf, besonders im Raum Port-Louis. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "La NDRRMC appelle à la prudence face aux fortes pluies, notamment autour de Port-Louis. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "The disaster agency NDRRMC is calling for caution in heavy rain, especially around Port-Louis. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-07T21:35:00+04:00",
+  "de": "Das Stromnetz steht am Montagabend unter gelber Alarmstufe, der CEB bittet um Sparsamkeit zwischen 18 und 21 Uhr. Die Regenwarnung wurde um 20 Uhr aufgehoben. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
+  "fr": "Le réseau électrique est en alerte jaune lundi soir ; le CEB demande de modérer la consommation entre 18 et 21 heures. La veille pour fortes pluies a été levée à 20 heures. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
+  "en": "The power grid is on yellow alert on Monday evening; the CEB asks the public to cut consumption between 6 and 9 pm. The heavy rain watch was lifted at 8 pm. According to the government, David Sauvage will chair the Just Transition Commission for six months."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
