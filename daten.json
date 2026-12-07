@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-07T11:35:00+04:00",
- "laeufe": 62,
+ "stand": "2026-12-07T15:50:00+04:00",
+ "laeufe": 63,
  "topics": [
   {
    "id": "wetter-montag-gewitter",
@@ -1476,7 +1476,7 @@
    "aktualisiert": "2026-12-04T12:00:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "APEC: Ausgleichszahlung reicht bei Inflation nicht aus",
    "updates": [
     {
@@ -4403,7 +4403,7 @@
    "id": "mineralwasser-hoechstpreis",
    "rubrik": "wirtschaft",
    "titel": "Mineralwasser: Preisobergrenzen gelten ab Montag",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-04T12:00:00+04:00",
    "warTop": false,
@@ -4827,7 +4827,7 @@
   {
    "id": "stromreserve-ceb",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Gelbe Alarmstufe galt bis Donnerstagabend",
    "erstellt": "2026-12-01T12:00:00+04:00",
    "aktualisiert": "2026-12-04T12:00:00+04:00",
@@ -5914,7 +5914,7 @@
   {
    "id": "warnung-unlizenzierte-banken",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Notenbank warnt vor zwei nicht lizenzierten Banken",
    "erstellt": "2026-12-04T12:00:00+04:00",
@@ -5973,7 +5973,7 @@
   {
    "id": "verkehrstote-punktesystem",
    "rubrik": "alltag",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "143 Verkehrstote: Kritik am Punktesystem im Führerschein",
    "erstellt": "2026-12-04T12:00:00+04:00",
@@ -6032,7 +6032,7 @@
   {
    "id": "treibstoff-steuern-subventionen",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 4,
    "titel": "Staat nimmt Rs 3,3 Mrd. aus Treibstoff-Steuern ein",
    "erstellt": "2026-12-04T12:00:00+04:00",
@@ -6091,7 +6091,7 @@
   {
    "id": "dorfratswahlen",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 4,
    "titel": "Dorfratswahlen könnten bis August 2027 verschoben werden",
    "erstellt": "2026-12-04T12:00:00+04:00",
@@ -6150,7 +6150,7 @@
   {
    "id": "pflegeheime-regeln",
    "rubrik": "soziales",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Neue Regeln für Residential Care Homes beschlossen",
    "erstellt": "2026-12-04T12:00:00+04:00",
@@ -6390,7 +6390,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-07T11:35:00+04:00",
+  "zeit": "2026-12-07T15:50:00+04:00",
   "de": "Die Katastrophenschutzbehörde NDRRMC ruft zu Vorsicht bei Starkregen auf, besonders im Raum Port-Louis. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
   "fr": "La NDRRMC appelle à la prudence face aux fortes pluies, notamment autour de Port-Louis. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
   "en": "The disaster agency NDRRMC is calling for caution in heavy rain, especially around Port-Louis. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
