@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-07T15:50:00+04:00",
- "laeufe": 63,
+ "stand": "2026-12-07T17:20:00+04:00",
+ "laeufe": 64,
  "topics": [
   {
    "id": "wetter-montag-gewitter",
@@ -6390,7 +6390,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-07T15:50:00+04:00",
+  "zeit": "2026-12-07T17:20:00+04:00",
   "de": "Die Katastrophenschutzbehörde NDRRMC ruft zu Vorsicht bei Starkregen auf, besonders im Raum Port-Louis. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
   "fr": "La NDRRMC appelle à la prudence face aux fortes pluies, notamment autour de Port-Louis. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
   "en": "The disaster agency NDRRMC is calling for caution in heavy rain, especially around Port-Louis. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
