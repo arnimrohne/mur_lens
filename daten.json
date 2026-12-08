@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-08T17:35:00+04:00",
- "laeufe": 70,
+ "stand": "2026-12-08T21:35:00+04:00",
+ "laeufe": 71,
  "topics": [
   {
    "id": "night-market-champ-de-mars",
@@ -6827,7 +6827,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-08T17:35:00+04:00",
+  "zeit": "2026-12-08T21:35:00+04:00",
   "de": "Das nationale Notfallzentrum NEOC hat wegen erwarteter starker Regenfälle die Einsatzstufe 2 ausgerufen. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Staatsschulden steigen: Für 2027/28 sind 32,6 Milliarden Rupien Zinsen projiziert.",
   "fr": "Le NEOC est passé au niveau 2 face aux fortes pluies attendues. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. Les intérêts de la dette publique atteindront 32,6 milliards de roupies en 2027-2028.",
   "en": "The National Emergency Operations Centre has moved to response level 2 because of expected heavy rain. According to the government, David Sauvage will chair the Just Transition Commission for six months. Government interest payments are projected at Rs 32.6 billion for 2027/28."
