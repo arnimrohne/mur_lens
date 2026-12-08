@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-08T15:50:00+04:00",
- "laeufe": 69,
+ "stand": "2026-12-08T17:35:00+04:00",
+ "laeufe": 70,
  "topics": [
   {
    "id": "night-market-champ-de-mars",
@@ -126,13 +126,61 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Erneute Vorwarnung vor starkem Regen am Dienstag",
+   "titel": "Notfallzentrum erhöht Alarmstufe wegen starker Regenfälle",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-08T04:20:00+04:00",
+   "aktualisiert": "2026-12-08T12:00:00+04:00",
    "gewicht": 3,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-08T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Notfallzentrum erhöht Alarmstufe wegen starker Regenfälle",
+     "text": "Das nationale Notfallzentrum NEOC hat seine Einsatzstufe auf Stufe 2 angehoben. Grund sind die erwarteten starken Niederschläge.\n\nDie Maßnahme verstärkt die Bereitschaft und die Koordination der Behörden bei Unwetterrisiken. Die Vorwarnung des Wetterdienstes gilt bis 21 Uhr.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/fortes-precipitations-le-neoc-releve-son-niveau-dalerte-a-2/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le NEOC passe au niveau d’alerte 2 face aux fortes pluies",
+       "text": "Le Centre national des opérations d’urgence (NEOC) est passé au niveau 2 de son dispositif d’intervention.\n\nCette décision répond aux fortes précipitations attendues. Elle renforce la veille et la coordination face aux risques liés aux intempéries. La veille météorologique est valable jusqu’à 21 heures."
+      },
+      "en": {
+       "titel": "Emergency centre raises alert to level 2 over heavy rain",
+       "text": "The National Emergency Operations Centre (NEOC) has moved to level 2 of its response system.\n\nThe move responds to the heavy rainfall expected. It strengthens monitoring and coordination against weather risks. The weather watch is valid until 9 pm."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das nationale Notfallzentrum NEOC hat die Einsatzstufe 2 ausgerufen. Grund sind die erwarteten starken Niederschläge auf Mauritius. Die Behörden verstärken damit Bereitschaft und Koordination. Die Vorwarnung des Wetterdienstes gilt bis 21 Uhr.",
+       "stichpunkte": [
+        "Notfallzentrum auf Einsatzstufe 2",
+        "Starke Niederschläge erwartet",
+        "Vorwarnung gilt bis 21 Uhr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Centre national des opérations d’urgence a relevé son niveau d’intervention au niveau 2. La raison : de fortes pluies sont attendues sur l’île. Les autorités renforcent ainsi la veille et la coordination. La veille météo est valable jusqu’à 21 heures.",
+       "stichpunkte": [
+        "NEOC passe au niveau d’alerte 2",
+        "Fortes pluies attendues",
+        "Veille valable jusqu’à 21 heures"
+       ]
+      },
+      "en": {
+       "sprechtext": "The National Emergency Operations Centre has moved to response level 2. The reason is the heavy rain expected across the island. Authorities are strengthening monitoring and coordination. The weather watch is valid until 9 pm.",
+       "stichpunkte": [
+        "Emergency centre moves to level 2",
+        "Heavy rain expected across the island",
+        "Watch valid until 9 pm"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-08T04:20:00+04:00",
      "nurDatum": false,
@@ -6779,10 +6827,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-08T15:50:00+04:00",
-  "de": "Der Staat wird laut Premierminister Ramgoolam im Parlament künftig mehr Zinsen zahlen: 32,6 Milliarden Rupien sind für 2027/28 projiziert. Der Wetterdienst hatte für Dienstag eine Vorwarnung vor starkem Regen herausgegeben. Die Inflation im Jahresvergleich liegt im November bei 6,5 Prozent.",
-  "fr": "Selon le Premier ministre, les intérêts de la dette publique atteindront 32,6 milliards de roupies en 2027-2028. La veille pour fortes pluies émise mardi était valable jusqu’à 21 heures. L’inflation sur un an atteint 6,5 % en novembre.",
-  "en": "According to Prime Minister Ramgoolam, government interest payments are projected at Rs 32.6 billion for 2027/28. A heavy rain watch issued for Tuesday was valid until 9 pm. Year-on-year inflation was 6.5% in November."
+  "zeit": "2026-12-08T17:35:00+04:00",
+  "de": "Das nationale Notfallzentrum NEOC hat wegen erwarteter starker Regenfälle die Einsatzstufe 2 ausgerufen. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Staatsschulden steigen: Für 2027/28 sind 32,6 Milliarden Rupien Zinsen projiziert.",
+  "fr": "Le NEOC est passé au niveau 2 face aux fortes pluies attendues. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. Les intérêts de la dette publique atteindront 32,6 milliards de roupies en 2027-2028.",
+  "en": "The National Emergency Operations Centre has moved to response level 2 because of expected heavy rain. According to the government, David Sauvage will chair the Just Transition Commission for six months. Government interest payments are projected at Rs 32.6 billion for 2027/28."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
