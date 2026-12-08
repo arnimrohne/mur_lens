@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-08T09:35:00+04:00",
- "laeufe": 67,
+ "stand": "2026-12-08T11:35:00+04:00",
+ "laeufe": 68,
  "topics": [
   {
    "id": "stromnetz-alarmstufe",
@@ -1629,12 +1629,101 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-07T12:00:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "archiv",
-   "titel": "APEC: Ausgleichszahlung reicht bei Inflation nicht aus",
+   "status": "aktiv",
+   "titel": "Inflation steigt im November auf 6,5 Prozent im Jahresvergleich",
    "updates": [
+    {
+     "zeit": "2026-12-07T12:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Inflation steigt im November auf 6,5 Prozent im Jahresvergleich",
+     "text": "Statistics Mauritius hat am 7. Dezember die Verbraucherpreise für November veröffentlicht. Der Preisindex stieg gegenüber Oktober um 0,3 Prozent, von 114,8 auf 115,2 Punkte.\n\nIm Jahresvergleich liegt die Teuerung bei 6,5 Prozent, nach 4,0 Prozent im November 2025. Als größte Preistreiber nennt die Behörde Bier sowie Zinsen für Immobilienkredite. Die Gesamtinflation über zwölf Monate beträgt 4,5 Prozent.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/inflation-lipc-grimpe-en-novembre-la-biere-et-les-credits-immobiliers-pesent-davantage/"
+      }
+     ],
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Inflation im Jahresvergleich",
+       "fr": "Inflation sur un an",
+       "en": "Year-on-year inflation"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "6,5 %",
+        "fr": "6,5 %",
+        "en": "6.5%"
+       },
+       "text": {
+        "de": "Teuerung im November 2026",
+        "fr": "inflation en novembre 2026",
+        "en": "inflation in November 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 4.0,
+        "label": {
+         "de": "Nov. 2025",
+         "fr": "nov. 2025",
+         "en": "Nov 2025"
+        }
+       },
+       {
+        "wert": 6.5,
+        "hervor": true,
+        "label": {
+         "de": "Nov. 2026",
+         "fr": "nov. 2026",
+         "en": "Nov 2026"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     },
+     "i18n": {
+      "fr": {
+       "titel": "L’inflation grimpe à 6,5 % sur un an en novembre",
+       "text": "Statistics Mauritius a publié le 7 décembre les prix à la consommation de novembre. L’indice a progressé de 0,3 % par rapport à octobre, de 114,8 à 115,2 points.\n\nSur un an, l’inflation atteint 6,5 %, contre 4,0 % en novembre 2025. Selon l’institut, la bière et les taux des prêts immobiliers ont le plus pesé. L’inflation globale sur douze mois s’établit à 4,5 %."
+      },
+      "en": {
+       "titel": "Inflation rises to 6.5% year on year in November",
+       "text": "Statistics Mauritius published November consumer prices on 7 December. The index rose 0.3% from October, from 114.8 to 115.2 points.\n\nYear on year, inflation stands at 6.5%, compared with 4.0% in November 2025. According to the office, beer and mortgage rates weighed most. Headline inflation over twelve months is 4.5%."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Inflation auf Mauritius ist im November weiter gestiegen. Laut Statistics Mauritius liegt die Teuerung im Jahresvergleich bei 6,5 Prozent, im November 2025 waren es 4,0 Prozent. Den stärksten Anstieg gab es bei Bier und bei den Zinsen für Immobilienkredite. Zuvor hatte die Notenbank für 2027 rund 5,5 Prozent Inflation erwartet.",
+       "stichpunkte": [
+        "Inflation im November: 6,5 Prozent",
+        "Preisanstieg vor allem bei Bier",
+        "Zinsen für Immobilienkredite steigen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’inflation à Maurice a encore augmenté en novembre. Selon Statistics Mauritius, elle atteint 6,5 pour cent sur un an, contre 4,0 pour cent en novembre 2025. La bière et les taux des prêts immobiliers ont le plus pesé. Auparavant, la Banque de Maurice prévoyait environ 5,5 pour cent d’inflation pour 2027.",
+       "stichpunkte": [
+        "Inflation de 6,5 % sur un an en novembre",
+        "Hausse surtout due à la bière",
+        "Taux des prêts immobiliers en hausse"
+       ]
+      },
+      "en": {
+       "sprechtext": "Inflation in Mauritius rose again in November. According to Statistics Mauritius, it stands at 6.5 per cent year on year, compared with 4.0 per cent in November 2025. Beer and mortgage rates weighed most. Earlier, the central bank had forecast about 5.5 per cent inflation for 2027.",
+       "stichpunkte": [
+        "Inflation 6.5% year on year in November",
+        "Beer the main price driver",
+        "Mortgage rates pushing prices up"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-04T12:00:00+04:00",
      "nurDatum": true,
@@ -1896,7 +1985,8 @@
      "zeit": "2026-11-11T12:00:00+04:00"
     }
    ],
-   "gewicht": 5
+   "gewicht": 5,
+   "ort": "Mauritius"
   },
   {
    "id": "itu-rat",
@@ -6546,10 +6636,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-08T09:35:00+04:00",
-  "de": "Der Wetterdienst hat für Dienstag erneut eine Vorwarnung vor starkem Regen herausgegeben, gültig bis 21 Uhr. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "La station météorologique a émis une nouvelle veille pour fortes pluies mardi, valable jusqu’à 21 heures. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "The weather station has issued a new heavy rain watch for Tuesday, valid until 9 pm. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-08T11:35:00+04:00",
+  "de": "Die Inflation im Jahresvergleich ist im November auf 6,5 Prozent gestiegen, nach 4,0 Prozent im Vorjahr. Der Wetterdienst hat für Dienstag eine Vorwarnung vor starkem Regen herausgegeben, gültig bis 21 Uhr. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "L’inflation sur un an atteint 6,5 % en novembre, contre 4,0 % un an plus tôt. La station météorologique a émis une veille pour fortes pluies mardi, valable jusqu’à 21 heures. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "Year-on-year inflation rose to 6.5% in November, from 4.0% a year earlier. The weather station has issued a heavy rain watch for Tuesday, valid until 9 pm. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
