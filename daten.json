@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-07T21:35:00+04:00",
- "laeufe": 65,
+ "stand": "2026-12-08T06:05:00+04:00",
+ "laeufe": 66,
  "topics": [
   {
    "id": "stromnetz-alarmstufe",
@@ -66,13 +66,61 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Warnung vor starkem Regen am Montag aufgehoben",
+   "titel": "Erneute Vorwarnung vor starkem Regen am Dienstag",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-07T20:00:00+04:00",
+   "aktualisiert": "2026-12-08T04:20:00+04:00",
    "gewicht": 3,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-08T04:20:00+04:00",
+     "nurDatum": false,
+     "titel": "Erneute Vorwarnung vor starkem Regen am Dienstag",
+     "text": "Der Wetterdienst hat für Dienstag, 8. Dezember, erneut eine Vorwarnung für starke Regenfälle herausgegeben. Das Bulletin wurde um 4.20 Uhr ausgegeben und gilt bis 21 Uhr.\n\nNach Angaben der Station sind örtliche Schauer zu erwarten, vor allem im Westen und auf dem zentralen Plateau, zeitweise stark und mit Gewittern. Am Abend könnten sie sich auf weitere Regionen ausweiten. Der Katastrophenschutz NDRRMC rät, überflutete Straßen sowie Flüsse und Kanäle zu meiden.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/meteo-maurice-maurice-placee-en-veille-jusqua-21-heures-ce-mardi/725132/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nouvelle veille de fortes pluies pour mardi",
+       "text": "La station météorologique a émis mardi, à 4 h 20, une nouvelle veille pour fortes pluies, valable jusqu’à 21 heures.\n\nSelon la station, des averses localisées sont attendues surtout dans l’ouest et sur le plateau central, parfois fortes et orageuses, avant de gagner d’autres secteurs en soirée. Le NDRRMC conseille d’éviter les routes inondées, les rivières et les canaux."
+      },
+      "en": {
+       "titel": "New heavy rain watch for Tuesday",
+       "text": "The weather station issued a new heavy rain watch for Tuesday at 4.20 am, valid until 9 pm.\n\nAccording to the station, localised showers are expected mainly in the west and on the central plateau, at times heavy with thunderstorms, spreading to other areas in the evening. The NDRRMC advises avoiding flooded roads, rivers and canals."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für Mauritius gilt am Dienstag erneut eine Vorwarnung vor starkem Regen, bis 21 Uhr. Der Wetterdienst erwartet vor allem im Westen und auf dem Plateau zeitweise starke Schauer mit Gewittern. Der Katastrophenschutz rät, überflutete Straßen und Flüsse zu meiden. Zuvor war die Warnung vom Montag am Abend aufgehoben worden.",
+       "stichpunkte": [
+        "Erneute Regenwarnung bis 21 Uhr",
+        "Schauer vor allem im Westen und Plateau",
+        "Überflutete Straßen meiden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice est de nouveau en veille de fortes pluies mardi, jusqu’à 21 heures. La station météorologique attend des averses, surtout dans l’ouest et sur le plateau central, parfois fortes et orageuses. Le NDRRMC conseille d’éviter les routes inondées. Auparavant, la veille de lundi avait été levée à 20 heures.",
+       "stichpunkte": [
+        "Nouvelle veille de pluies jusqu’à 21 heures",
+        "Averses surtout à l’ouest et sur le plateau",
+        "Éviter les routes inondées"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is under a new heavy rain watch on Tuesday, valid until 9 pm. The weather station expects showers, mainly in the west and on the plateau, at times heavy with thunderstorms. The disaster agency advises avoiding flooded roads. Earlier, Monday’s watch had been lifted at 8 pm.",
+       "stichpunkte": [
+        "New rain watch until 9 pm",
+        "Showers mainly west and plateau",
+        "Avoid flooded roads"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-07T20:00:00+04:00",
      "nurDatum": false,
@@ -6498,10 +6546,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-07T21:35:00+04:00",
-  "de": "Das Stromnetz steht am Montagabend unter gelber Alarmstufe, der CEB bittet um Sparsamkeit zwischen 18 und 21 Uhr. Die Regenwarnung wurde um 20 Uhr aufgehoben. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
-  "fr": "Le réseau électrique est en alerte jaune lundi soir ; le CEB demande de modérer la consommation entre 18 et 21 heures. La veille pour fortes pluies a été levée à 20 heures. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
-  "en": "The power grid is on yellow alert on Monday evening; the CEB asks the public to cut consumption between 6 and 9 pm. The heavy rain watch was lifted at 8 pm. According to the government, David Sauvage will chair the Just Transition Commission for six months."
+  "zeit": "2026-12-08T06:05:00+04:00",
+  "de": "Der Wetterdienst hat für Dienstag erneut eine Vorwarnung vor starkem Regen herausgegeben, gültig bis 21 Uhr. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "La station météorologique a émis une nouvelle veille pour fortes pluies mardi, valable jusqu’à 21 heures. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "The weather station has issued a new heavy rain watch for Tuesday, valid until 9 pm. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
