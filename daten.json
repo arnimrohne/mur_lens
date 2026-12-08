@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-08T06:05:00+04:00",
- "laeufe": 66,
+ "stand": "2026-12-08T09:35:00+04:00",
+ "laeufe": 67,
  "topics": [
   {
    "id": "stromnetz-alarmstufe",
@@ -6546,7 +6546,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-08T06:05:00+04:00",
+  "zeit": "2026-12-08T09:35:00+04:00",
   "de": "Der Wetterdienst hat für Dienstag erneut eine Vorwarnung vor starkem Regen herausgegeben, gültig bis 21 Uhr. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
   "fr": "La station météorologique a émis une nouvelle veille pour fortes pluies mardi, valable jusqu’à 21 heures. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
   "en": "The weather station has issued a new heavy rain watch for Tuesday, valid until 9 pm. According to the government, David Sauvage will chair the Just Transition Commission for six months. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
