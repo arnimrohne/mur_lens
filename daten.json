@@ -1,8 +1,68 @@
 {
  "schema": 1,
- "stand": "2026-12-08T11:35:00+04:00",
- "laeufe": 68,
+ "stand": "2026-12-08T15:50:00+04:00",
+ "laeufe": 69,
  "topics": [
+  {
+   "id": "night-market-champ-de-mars",
+   "rubrik": "alltag",
+   "titel": "320 Händler für den Night Market am Champ de Mars ausgelost",
+   "status": "aktiv",
+   "erstellt": "2026-12-07T18:00:00+04:00",
+   "aktualisiert": "2026-12-07T18:00:00+04:00",
+   "gewicht": 2,
+   "ort": "Champ-de-Mars",
+   "updates": [
+    {
+     "zeit": "2026-12-07T18:00:00+04:00",
+     "nurDatum": false,
+     "titel": "320 Händler für den Night Market am Champ de Mars ausgelost",
+     "text": "Für den Night Market am Champ de Mars sind 320 Händler ausgewählt worden. Insgesamt hatten sich 642 berechtigte Händler beworben.\n\nDie Auswahl erfolgte am Montag durch Losentscheid, weil die Zahl der Stände begrenzt ist. Der erste Besucherandrang ist für Freitag, 18. Dezember, vorgesehen. Die Stadtverwaltung von Port-Louis organisiert den Markt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/night-market-au-champ-de-mars-320-marchands-selectionnes-sur-642-candidats/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "320 marchands retenus par tirage au sort pour le Night Market",
+       "text": "Le Night Market du Champ-de-Mars accueille 320 marchands, sur 642 candidats éligibles.\n\nLe tirage au sort a eu lieu lundi, les places étant limitées. Les premiers visiteurs sont attendus vendredi 18 décembre. La municipalité de Port-Louis organise le marché."
+      },
+      "en": {
+       "titel": "320 traders drawn by lot for Champ de Mars Night Market",
+       "text": "The Champ de Mars Night Market has selected 320 traders from 642 eligible applicants.\n\nThe draw took place on Monday because stalls are limited. The first visitors are expected on Friday 18 December. The Port-Louis municipality is organising the market."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Night Market am Champ de Mars öffnet am Freitag, dem 18. Dezember. Dafür wurden 320 von 642 berechtigten Händlern per Losentscheid ausgewählt. Die Stadtverwaltung von Port-Louis organisiert den Markt.",
+       "stichpunkte": [
+        "Night Market ab Freitag, 18. Dezember",
+        "320 von 642 Händlern ausgelost",
+        "Organisation durch Stadt Port-Louis"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Night Market du Champ-de-Mars ouvrira ses portes vendredi 18 décembre. Sur 642 marchands éligibles, 320 ont été retenus par tirage au sort. La municipalité de Port-Louis organise le marché.",
+       "stichpunkte": [
+        "Night Market dès vendredi 18 décembre",
+        "320 marchands sur 642 retenus",
+        "Organisé par la municipalité de Port-Louis"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Night Market at Champ de Mars opens on Friday, 18 December. Of 642 eligible traders, 320 were chosen by lot. The Port-Louis municipality is organising the market.",
+       "stichpunkte": [
+        "Night Market opens Friday 18 December",
+        "320 of 642 traders drawn by lot",
+        "Organised by Port-Louis municipality"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
@@ -390,7 +450,7 @@
    "id": "coeur-de-ville-flacq",
    "rubrik": "wirtschaft",
    "titel": "Cœur de Ville in Flacq eröffnet neue Aile mit elf Geschäften",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-05T12:00:00+04:00",
    "aktualisiert": "2026-12-05T12:00:00+04:00",
    "gewicht": 3,
@@ -4303,12 +4363,93 @@
   {
    "id": "staatsschulden",
    "rubrik": "wirtschaft",
-   "titel": "Staatsschulden steigen auf 700,6 Milliarden Rupien",
-   "status": "archiv",
+   "titel": "Zinszahlungen des Staates sollen auf 32,6 Milliarden Rupien steigen",
+   "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-11-28T12:00:00+04:00",
+   "aktualisiert": "2026-12-08T13:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-08T13:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Zinszahlungen des Staates sollen auf 32,6 Milliarden Rupien steigen",
+     "text": "Laut Premierminister Navin Ramgoolam wird der Staat für Zinsen auf seine Schulden in den kommenden Jahren mehr zahlen. Er antwortete am Dienstag im Parlament auf eine Anfrage des Abgeordneten Ram Etwareea.\n\nDie Projektion sieht 30,1 Milliarden Rupien für 2026/27 und 32,6 Milliarden Rupien für 2027/28 vor. Die vorläufigen Zahlen von Statistics Mauritius beziffern die Schuldenquote auf 81,9 Prozent des Bruttoinlandsprodukts.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/dette-publique-rs-326-milliards-prevues-pour-les-interets-en-2027-2028/"
+      }
+     ],
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rs",
+       "fr": "Mrd Rs",
+       "en": "bn Rs"
+      },
+      "titel": {
+       "de": "Zinszahlungen des Staates",
+       "fr": "Intérêts de la dette publique",
+       "en": "Government interest payments"
+      },
+      "werte": [
+       {
+        "wert": 30.1,
+        "label": {
+         "de": "2026/27",
+         "fr": "2026-2027",
+         "en": "2026/27"
+        }
+       },
+       {
+        "wert": 32.6,
+        "hervor": true,
+        "label": {
+         "de": "2027/28",
+         "fr": "2027-2028",
+         "en": "2027/28"
+        }
+       }
+      ],
+      "quelle": "Premierminister, Parlament"
+     },
+     "i18n": {
+      "fr": {
+       "titel": "Les intérêts de la dette publique atteindront 32,6 milliards de roupies",
+       "text": "Selon le Premier ministre Navin Ramgoolam, le coût du service de la dette publique continuera d’augmenter. Il l’a indiqué mardi à l’Assemblée nationale, en réponse à une question du député Ram Etwareea.\n\nLes projections prévoient 30,1 milliards de roupies pour 2026-2027 et 32,6 milliards pour 2027-2028. Selon les chiffres provisoires de Statistics Mauritius, la dette atteint 81,9 % du PIB."
+      },
+      "en": {
+       "titel": "Government interest payments set to rise to Rs 32.6 billion",
+       "text": "According to Prime Minister Navin Ramgoolam, the cost of servicing public debt will keep rising. He said so on Tuesday in the National Assembly, answering a question from MP Ram Etwareea.\n\nProjections show Rs 30.1 billion for 2026/27 and Rs 32.6 billion for 2027/28. Provisional Statistics Mauritius figures put debt at 81.9% of GDP."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Staat muss künftig mehr Zinsen für seine Schulden zahlen. Laut Premierminister Ramgoolam sind im Haushaltsjahr 2026/27 rund 30,1 Milliarden Rupien und 2027/28 rund 32,6 Milliarden Rupien vorgesehen. Er sprach am Dienstag im Parlament. Die Schuldenquote liegt laut Statistics Mauritius bei 81,9 Prozent des Bruttoinlandsprodukts.",
+       "stichpunkte": [
+        "Zinszahlungen steigen auf 32,6 Mrd. Rupien",
+        "Prognose 2027/28 im Parlament genannt",
+        "Schuldenquote bei 81,9 Prozent des BIP"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le coût du service de la dette publique va continuer d’augmenter. Selon le Premier ministre Navin Ramgoolam, il atteindra 30,1 milliards de roupies en 2026-2027, puis 32,6 milliards en 2027-2028. Il s’exprimait mardi à l’Assemblée nationale. Selon Statistics Mauritius, la dette représente 81,9 % du PIB.",
+       "stichpunkte": [
+        "Intérêts de la dette à 32,6 milliards de roupies",
+        "Projection 2027-2028 annoncée au Parlement",
+        "Dette à 81,9 % du PIB"
+       ]
+      },
+      "en": {
+       "sprechtext": "Government debt interest payments will keep rising. According to Prime Minister Navin Ramgoolam, they are projected at 30.1 billion rupees in 2026/27, then 32.6 billion in 2027/28. He spoke on Tuesday in the National Assembly. Statistics Mauritius puts debt at 81.9 per cent of GDP.",
+       "stichpunkte": [
+        "Interest payments rise to Rs 32.6 bn",
+        "2027/28 projection given in parliament",
+        "Debt at 81.9% of GDP"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-28T12:00:00+04:00",
      "nurDatum": true,
@@ -4357,7 +4498,9 @@
       }
      }
     }
-   ]
+   ],
+   "gewicht": 5,
+   "ort": "Mauritius"
   },
   {
    "id": "plastik-verantwortung",
@@ -6636,10 +6779,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-08T11:35:00+04:00",
-  "de": "Die Inflation im Jahresvergleich ist im November auf 6,5 Prozent gestiegen, nach 4,0 Prozent im Vorjahr. Der Wetterdienst hat für Dienstag eine Vorwarnung vor starkem Regen herausgegeben, gültig bis 21 Uhr. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "L’inflation sur un an atteint 6,5 % en novembre, contre 4,0 % un an plus tôt. La station météorologique a émis une veille pour fortes pluies mardi, valable jusqu’à 21 heures. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "Year-on-year inflation rose to 6.5% in November, from 4.0% a year earlier. The weather station has issued a heavy rain watch for Tuesday, valid until 9 pm. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-08T15:50:00+04:00",
+  "de": "Der Staat wird laut Premierminister Ramgoolam im Parlament künftig mehr Zinsen zahlen: 32,6 Milliarden Rupien sind für 2027/28 projiziert. Der Wetterdienst hatte für Dienstag eine Vorwarnung vor starkem Regen herausgegeben. Die Inflation im Jahresvergleich liegt im November bei 6,5 Prozent.",
+  "fr": "Selon le Premier ministre, les intérêts de la dette publique atteindront 32,6 milliards de roupies en 2027-2028. La veille pour fortes pluies émise mardi était valable jusqu’à 21 heures. L’inflation sur un an atteint 6,5 % en novembre.",
+  "en": "According to Prime Minister Ramgoolam, government interest payments are projected at Rs 32.6 billion for 2027/28. A heavy rain watch issued for Tuesday was valid until 9 pm. Year-on-year inflation was 6.5% in November."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
