@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-09T17:35:00+04:00",
- "laeufe": 76,
+ "stand": "2026-12-09T21:35:00+04:00",
+ "laeufe": 77,
  "topics": [
   {
    "id": "devisenreserven-bom",
@@ -7040,73 +7040,44 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-09T17:35:00+04:00",
-  "de": "Die Devisenreserven sind Ende November auf 517,9 Milliarden Rupien gestiegen, nach 469,1 Milliarden im Oktober. Die Notenbank sieht das Finanzsystem als widerstandsfähig, mit Schwachstellen bei einzelnen Haushalten. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
-  "fr": "Les réserves de change ont atteint 517,9 milliards de roupies fin novembre, contre 469,1 milliards en octobre. La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
-  "en": "Foreign reserves rose to Rs 517.9 billion at the end of November, from Rs 469.1 billion in October. The Bank of Mauritius considers the financial system resilient, with weak spots among some households. According to the government, David Sauvage will chair the Just Transition Commission for six months."
+  "zeit": "2026-12-09T21:35:00+04:00",
+  "de": "Am Mittwochabend steht die Wochenschau: Die Wasserlage bleibt angespannt, und der Staat muss laut Regierung künftig mehr Zinsen zahlen. Die Inflation im Jahresvergleich liegt im November bei 6,5 Prozent.",
+  "fr": "Le soir de mercredi, l’eau reste au centre de l’actualité. Selon le gouvernement, les intérêts de la dette publique vont augmenter. L’inflation sur un an atteint 6,5 % en novembre.",
+  "en": "Water supply remains the main concern. According to the government, state interest payments will rise. Year-on-year inflation was 6.5% in November."
  },
  "wochenrueckblick": {
-  "zeit": "2026-12-04T21:40:00+04:00",
+  "zeit": "2026-12-09T21:35:00+04:00",
   "einleitung": {
-   "de": "Seit Mittwochabend standen die Wasserlage, die Renten- und Lohndebatte und die Devisenfrage im Mittelpunkt. Das Stromnetz war bis Donnerstag auf gelber Alarmstufe; neue Regeln für E-Scooter und die Invaliditätsrente wurden angekündigt.",
-   "fr": "Depuis mercredi soir, l'eau, le débat sur les pensions et les salaires, ainsi que la question des devises ont dominé l'actualité. Le réseau électrique a été en alerte jaune jusqu'à jeudi ; de nouvelles règles pour les trottinettes et la pension d'invalidité ont été annoncées.",
-   "en": "Since Wednesday evening, water supply, the pension and wage debates, and the currency question have dominated the news. The power grid was on yellow alert until Thursday; new rules for e-scooters and the disability pension were announced."
+   "de": "Die Wasserlage bleibt angespannt, die Inflation im Jahresvergleich liegt bei 6,5 Prozent. Der Staat muss laut Regierung künftig mehr Zinsen zahlen, und das Stromnetz war am Montag auf gelber Alarmstufe.",
+   "fr": "La situation hydrique reste tendue et l’inflation sur un an atteint 6,5 %. Selon le gouvernement, les intérêts de la dette publique vont augmenter, et le réseau électrique était en alerte jaune lundi.",
+   "en": "Water supply remains tight and year-on-year inflation is 6.5%. According to the government, state interest payments will rise, and the power grid was on yellow alert on Monday."
   },
   "themen": [
    {
     "id": "wasserkrise",
     "sendung": {
      "de": {
-      "sprechtext": "Die Wasserlage verschärft sich. Am 3. Dezember waren die sieben wichtigsten Reservoirs nur noch zu 42,9 Prozent gefüllt, vor einem Jahr waren es 67,2 Prozent. Der Durchschnitt liegt bei 52,9 Prozent. Zuvor hatte ein Pflanzer im Süden Trinkwasser für die Bewässerung abgezweigt.",
+      "sprechtext": "Die Wasserlage auf Mauritius bleibt angespannt. Am 4. Dezember waren die sieben wichtigsten Reservoirs zu 42,9 Prozent gefüllt, vor einem Jahr waren es 66,8 Prozent. Nach dem jüngsten Regen hat sich die Lage nur wenig verbessert. Die Wasserbehörde sieht vorerst keinen Anlass für neue Einschränkungen. Mare-aux-Vacoas bleibt unter besonderer Beobachtung.",
       "stichpunkte": [
-       "Reservoirs bei 42,9 % am 3. Dezember",
-       "Vor einem Jahr noch 67,2 %",
-       "Durchschnitt liegt bei 52,9 %"
+       "Reservoirs am 4. Dezember bei 42,9 %",
+       "Vor einem Jahr waren es 66,8 %",
+       "Keine neuen Einschränkungen geplant"
       ]
      },
      "fr": {
-      "sprechtext": "La situation de l'eau se tend. Au 3 décembre, les sept principaux réservoirs n'étaient remplis qu'à 42,9 pour cent, contre 67,2 pour cent un an plus tôt. La moyenne est de 52,9 pour cent. Auparavant, un planteur du Sud avait été surpris à utiliser l'eau potable pour l'irrigation.",
+      "sprechtext": "Les sept principaux réservoirs étaient remplis à 42,9 pour cent le 4 décembre, contre 66,8 pour cent un an plus tôt. Malgré les dernières pluies, la situation s’est peu améliorée. La CWA n’envisage pas, pour l’instant, de nouvelles restrictions. Mare-aux-Vacoas reste sous surveillance particulière.",
       "stichpunkte": [
-       "Réservoirs à 42,9 % le 3 décembre",
-       "67,2 % un an plus tôt",
-       "Moyenne à 52,9 %"
+       "Réservoirs à 42,9 % le 4 décembre",
+       "Contre 66,8 % un an plus tôt",
+       "Pas de nouvelles restrictions prévues"
       ]
      },
      "en": {
-      "sprechtext": "The water situation is getting tighter. On 3 December the seven main reservoirs were only 42.9 per cent full, against 67.2 per cent a year earlier. The average is 52.9 per cent. Earlier, a planter in the south had been caught using drinking water for irrigation.",
+      "sprechtext": "The seven main reservoirs were 42.9 per cent full on 4 December, compared with 66.8 per cent a year earlier. Despite recent rain, the situation has improved only slightly. The water authority sees no reason for new restrictions for now. Mare-aux-Vacoas remains under close watch.",
       "stichpunkte": [
-       "Reservoirs at 42.9% on 3 December",
-       "67.2% a year earlier",
-       "Average is 52.9%"
-      ]
-     }
-    }
-   },
-   {
-    "id": "rentenreform",
-    "sendung": {
-     "de": {
-      "sprechtext": "Bei der Rentenreform wächst der Widerstand. Die Gewerkschaften lehnen die Vorschläge der Expertenkommission ab. Begrüßt wird nur die Empfehlung, Schwerarbeitern einen Ruhestand mit 60 Jahren zu ermöglichen. Zuvor hatte der Bericht das Rentensystem als finanziell nicht tragfähig bezeichnet.",
-      "stichpunkte": [
-       "Gewerkschaften lehnen Vorschläge ab",
-       "Ruhestand mit 60 für Schwerarbeiter begrüßt",
-       "Bericht: Rentensystem nicht tragfähig"
-      ]
-     },
-     "fr": {
-      "sprechtext": "La réforme des pensions suscite de plus en plus d'opposition. Les syndicats rejettent les propositions de la commission d'experts. Seule la recommandation d'une retraite à 60 ans pour les métiers pénibles est saluée. Auparavant, le rapport avait jugé le système financièrement insoutenable.",
-      "stichpunkte": [
-       "Syndicats rejettent les propositions",
-       "Retraite à 60 ans pour métiers pénibles saluée",
-       "Rapport : système jugé insoutenable"
-      ]
-     },
-     "en": {
-      "sprechtext": "Opposition to the pension reform is growing. Unions reject the expert commission's proposals. Only the recommendation to allow retirement at 60 for hard jobs is welcomed. Earlier, the report had described the retirement system as financially unsustainable.",
-      "stichpunkte": [
-       "Unions reject the proposals",
-       "Retirement at 60 for hard jobs welcomed",
-       "Report: system judged unsustainable"
+       "Reservoirs at 42.9% on 4 December",
+       "Compared with 66.8% a year earlier",
+       "No new restrictions planned"
       ]
      }
     }
@@ -7115,177 +7086,197 @@
     "id": "inflation-zinsen",
     "sendung": {
      "de": {
-      "sprechtext": "Die Organisation APEC sagt, Beschäftigte könnten die Inflation nicht mehr tragen. Eine einheitliche Ausgleichszahlung von 1.200 Rupien reiche nur für Löhne bis rund 25.500 Rupien. Sie verlangt, die Grenze von 50.000 Rupien zu streichen, oberhalb derer die Zahlung entfällt. Zuvor hatte die Notenbank 5,5 Prozent Inflation für 2027 erwartet.",
+      "sprechtext": "Die Inflation auf Mauritius ist im November weiter gestiegen. Laut Statistics Mauritius liegt die Teuerung im Jahresvergleich bei 6,5 Prozent, im November 2025 waren es 4,0 Prozent. Der Preisindex stieg gegenüber Oktober um 0,3 Prozent. Den stärksten Anstieg gab es bei Bier und bei den Zinsen für Immobilienkredite.",
       "stichpunkte": [
-       "Ausgleich von 1.200 Rupien reicht nur bis 25.500",
-       "Forderung: 50.000-Rupien-Grenze streichen",
-       "Notenbank erwartet 5,5 % Inflation 2027"
+       "Inflation im November: 6,5 Prozent",
+       "Preisanstieg vor allem bei Bier",
+       "Zinsen für Immobilienkredite steigen"
       ]
      },
      "fr": {
-      "sprechtext": "L'organisation APEC estime que les employés ne peuvent plus supporter l'inflation. Une compensation uniforme de Rs 1 200 ne compense que des salaires allant jusqu'à Rs 25 532. Elle demande la suppression du seuil de Rs 50 000. Auparavant, la Banque de Maurice avait prévu 5,5 pour cent d'inflation en 2027.",
+      "sprechtext": "L’inflation a encore progressé à Maurice en novembre. Selon Statistics Mauritius, elle atteint 6,5 pour cent sur un an, contre 4,0 pour cent en novembre 2025. L’indice a augmenté de 0,3 pour cent par rapport à octobre. La bière et les taux des prêts immobiliers ont le plus pesé.",
       "stichpunkte": [
-       "Rs 1 200 ne compensent que jusqu'à Rs 25 532",
-       "Demande : supprimer le seuil de Rs 50 000",
-       "BoM : 5,5 % d'inflation attendus en 2027"
+       "Inflation de 6,5 % sur un an en novembre",
+       "Hausse surtout due à la bière",
+       "Taux des prêts immobiliers en hausse"
       ]
      },
      "en": {
-      "sprechtext": "The organisation APEC says employees can no longer bear the cost of inflation. A uniform compensation of 1,200 rupees only offsets price rises for salaries up to about 25,532 rupees. It calls for scrapping the 50,000-rupee threshold. Earlier, the central bank forecast 5.5 per cent inflation for 2027.",
+      "sprechtext": "Inflation in Mauritius rose again in November. According to Statistics Mauritius, it stands at 6.5 per cent year on year, compared with 4.0 per cent in November 2025. The price index rose 0.3 per cent from October. Beer and mortgage rates saw the biggest increases.",
       "stichpunkte": [
-       "1,200 rupees offsets only up to 25,532",
-       "Call to scrap the 50,000-rupee threshold",
-       "Central bank expects 5.5% inflation in 2027"
+       "Inflation 6.5% year on year in November",
+       "Beer the main price driver",
+       "Mortgage rates pushing prices up"
       ]
      }
     }
    },
    {
-    "id": "stromreserve-ceb",
+    "id": "staatsschulden",
     "sendung": {
      "de": {
-      "sprechtext": "Im Stromnetz galt die gelbe Alarmstufe bis Donnerstagabend. Bei einem Bedarf von rund 520 Megawatt hatte die CEB eine Kraftwerkskapazität von 556 Megawatt angekündigt. Motoren aus der Wartung sollten ab dem Wochenende wieder laufen. Zuvor war die Reserve auf 10 Megawatt gesunken.",
+      "sprechtext": "Der Staat muss künftig mehr Zinsen zahlen. Premierminister Ramgoolam hat im Parlament Zinszahlungen von 30,1 Milliarden Rupien für 2026/27 und 32,6 Milliarden Rupien für 2027/28 genannt. Die Schuldenquote liegt laut vorläufigen Zahlen bei 81,9 Prozent des Bruttoinlandsprodukts.",
       "stichpunkte": [
-       "Gelbe Alarmstufe galt bis Donnerstagabend",
-       "Bedarf 520 MW, Kapazität 556 MW",
-       "Motoren aus der Wartung ab Wochenende"
+       "Zinszahlungen steigen auf 32,6 Mrd. Rupien",
+       "Prognose 2027/28 im Parlament genannt",
+       "Schuldenquote bei 81,9 Prozent des BIP"
       ]
      },
      "fr": {
-      "sprechtext": "L'alerte jaune a été maintenue jusqu'à jeudi soir. Pour une demande d'environ 520 mégawatts, le CEB annonçait une capacité de 556 mégawatts. Les moteurs en révision devaient revenir dès le week-end. Auparavant, la réserve n'était plus que de 10 mégawatts.",
+      "sprechtext": "Le coût du service de la dette publique va continuer d’augmenter. Le Premier ministre Navin Ramgoolam a évoqué mardi à l’Assemblée nationale 30,1 milliards de roupies d’intérêts en 2026-2027, puis 32,6 milliards en 2027-2028. Selon Statistics Mauritius, la dette représente 81,9 pour cent du PIB.",
       "stichpunkte": [
-       "Alerte jaune jusqu'à jeudi soir",
-       "Demande 520 MW, capacité 556 MW",
-       "Moteurs en révision dès le week-end"
+       "Intérêts à 32,6 milliards de roupies",
+       "Projection 2027-2028 au Parlement",
+       "Dette à 81,9 % du PIB"
       ]
      },
      "en": {
-      "sprechtext": "The yellow alert was kept until Thursday evening. With demand around 520 megawatts, the CEB expected capacity of 556 megawatts. Engines under maintenance were due back from the weekend. Earlier, the reserve had fallen to just 10 megawatts.",
+      "sprechtext": "Government interest payments will keep rising. Prime Minister Navin Ramgoolam told parliament on Tuesday that they are projected at 30.1 billion rupees in 2026/27 and 32.6 billion in 2027/28. Statistics Mauritius puts debt at 81.9 per cent of GDP.",
       "stichpunkte": [
-       "Yellow alert until Thursday evening",
-       "Demand 520 MW, capacity 556 MW",
-       "Maintenance engines back from weekend"
+       "Interest payments rise to Rs 32.6 bn",
+       "2027/28 projection given in parliament",
+       "Debt at 81.9% of GDP"
       ]
      }
     }
    },
    {
-    "id": "devisen-zufluesse",
+    "id": "stromnetz-alarmstufe",
     "sendung": {
      "de": {
-      "sprechtext": "Der Premierminister wirft einigen Betreibern vor, Dollar zu horten. Gesetzliche Schritte will die Regierung vorerst vermeiden. Die Notenbank soll Geschäfte innerhalb von Konzerngruppen, Swaps und Derivate strenger überwachen. Zuvor hatte der Premier weitere Maßnahmen im Parlament angekündigt.",
+      "sprechtext": "Das Stromnetz Mauritius stand am Montagabend unter gelber Alarmstufe. Der staatliche Versorger CEB erwartete einen Spitzenverbrauch von 525 bis 530 Megawatt, die Reserve lag nur bei 16,2 Megawatt. Betriebe mit mehr als 200 Kilowatt sollten ihre Last senken. Die Bevölkerung wurde gebeten, zwischen 18 und 21 Uhr Strom zu sparen.",
       "stichpunkte": [
-       "Betreiber horten Dollar",
-       "Strengere Aufsicht über Swaps und Derivate",
-       "Vorerst keine Gesetzesmaßnahme"
+       "Gelbe Alarmstufe im Stromnetz",
+       "Spitzenverbrauch 525 bis 530 Megawatt",
+       "Reserve nur 16,2 Megawatt"
       ]
      },
      "fr": {
-      "sprechtext": "Le Premier ministre accuse certains opérateurs de thésauriser des dollars. Le gouvernement hésite pour l'instant à légiférer. La Banque renforce la surveillance des swaps et dérivés. Auparavant, le Premier ministre avait annoncé de nouvelles mesures au Parlement.",
+      "sprechtext": "Le réseau électrique mauricien a été placé en alerte jaune lundi soir. Le CEB attendait une consommation de pointe entre 525 et 530 mégawatts, avec une réserve de seulement 16,2 mégawatts. Les entreprises de plus de 200 kilowatts devaient réduire leur charge. La population était invitée à modérer sa consommation entre 18 et 21 heures.",
       "stichpunkte": [
-       "Opérateurs accusés de thésauriser des dollars",
-       "Surveillance renforcée des swaps et dérivés",
-       "Pas de loi pour l'instant"
+       "Alerte jaune sur le réseau",
+       "Pointe attendue de 525 à 530 MW",
+       "Réserve limitée à 16,2 MW"
       ]
      },
      "en": {
-      "sprechtext": "The Prime Minister accuses some operators of hoarding dollars. For now, the government is reluctant to legislate. The central bank is stepping up oversight of swaps and derivatives. Earlier, the Prime Minister had announced further measures in Parliament.",
+      "sprechtext": "The power grid was on yellow alert on Monday evening. The CEB expected peak demand of 525 to 530 megawatts, with a reserve of only 16.2 megawatts. Businesses above 200 kilowatts were asked to cut their load. The public was asked to save electricity between 6 and 9 pm.",
       "stichpunkte": [
-       "Operators accused of hoarding dollars",
-       "Tighter oversight of swaps and derivatives",
-       "No legislation for now"
+       "Yellow alert on the power grid",
+       "Peak demand 525 to 530 MW",
+       "Reserve margin only 16.2 MW"
       ]
      }
     }
    },
    {
-    "id": "mineralwasser-hoechstpreis",
+    "id": "finanzstabilitaet-notenbank",
     "sendung": {
      "de": {
-      "sprechtext": "Ab Montag gelten Preisobergrenzen für Mineralwasser in Snacks, Fast-Food-Läden und Restaurants. Der Ministerrat hat die Regel gebilligt. Laut Handelsminister Michael Sik Yuen wurden dort Flaschen zu überhöhten Preisen verkauft. Zuvor hatte die Regierung die Obergrenzen angekündigt.",
+      "sprechtext": "Die Banque de Maurice sieht das Finanzsystem im ersten Halbjahr 2026 als widerstandsfähig. Trotz Nahostkonflikt, höherer Energiekosten und steigender Inflation hat es gehalten. Schwachstellen gibt es bei einzelnen Haushalten und in bestimmten Wirtschaftsbereichen. Das Wirtschaftswachstum lag im zweiten Quartal bei 3,0 Prozent.",
       "stichpunkte": [
-       "Preisdeckel für Mineralwasser ab Montag",
-       "Gilt für Snacks, Fast-Food und Restaurants",
-       "Ministerrat hat Regel gebilligt"
+       "Finanzsystem im ersten Halbjahr stabil",
+       "Schwachstellen bei einzelnen Haushalten",
+       "Wachstum im zweiten Quartal 3,0 Prozent"
       ]
      },
      "fr": {
-      "sprechtext": "À partir de lundi, les prix de l'eau minérale seront plafonnés dans les snacks, les fast-foods et les restaurants. Le Conseil des ministres a validé cette mesure. Auparavant, le gouvernement avait annoncé ces plafonds.",
+      "sprechtext": "La Banque de Maurice juge le système financier résistant au premier semestre 2026. Malgré le conflit au Moyen-Orient, la hausse de l’énergie et de l’inflation, il a tenu. Des fragilités subsistent chez certains ménages et dans certains secteurs. La croissance a atteint 3,0 pour cent au deuxième trimestre.",
       "stichpunkte": [
-       "Plafond des prix dès lundi",
-       "Snacks, fast-foods et restaurants concernés",
-       "Mesure validée par le Conseil"
+       "Système financier résistant au premier semestre",
+       "Fragilités chez certains ménages",
+       "Croissance de 3,0 % au deuxième trimestre"
       ]
      },
      "en": {
-      "sprechtext": "From Monday, bottled water prices will be capped in snack bars, fast-food outlets and restaurants. The Cabinet approved the rule. Earlier, the government had announced these caps.",
+      "sprechtext": "The Bank of Mauritius considers the financial system resilient in the first half of 2026. Despite the Middle East conflict, higher energy costs and inflation, it held up. Some households and sectors show weak spots. Growth reached 3.0 per cent in the second quarter.",
       "stichpunkte": [
-       "Price cap on bottled water from Monday",
-       "Snacks, fast-food and restaurants affected",
-       "Cabinet approved the rule"
+       "Financial system resilient in first half",
+       "Weak spots among some households",
+       "Growth 3.0% in second quarter"
       ]
      }
     }
    },
    {
-    "id": "e-scooter-regeln",
+    "id": "kabinett-4-dezember",
     "sendung": {
      "de": {
-      "sprechtext": "Für E-Scooter und E-Bikes sollen neue Regeln kommen. Verkehrsminister Osman Mahomed kündigte ein eigenes Regelwerk an, das Zulassung, Versicherung und Verkehrsbeschränkungen betreffen soll. Konsultationen mit der Polizei und der Branche laufen bereits.",
+      "sprechtext": "Die Regierung hat eine Just Transition Commission eingesetzt, die einen gerechten Übergang zu einer nachhaltigen Wirtschaft begleiten soll. Laut Regierung übernimmt David Sauvage den Vorsitz für sechs Monate ohne Vergütung. Das Kabinett hatte die Einsetzung am 4. Dezember gebilligt.",
       "stichpunkte": [
-       "Neue Regeln für E-Scooter in Arbeit",
-       "Zulassung, Versicherung, Verkehrsbeschränkungen",
-       "Konsultationen mit Polizei laufen"
+       "David Sauvage leitet die Kommission",
+       "Sechs Monate ehrenamtlich",
+       "Kabinett billigte Einsetzung am 4. Dezember"
       ]
      },
      "fr": {
-      "sprechtext": "De nouvelles règles pourraient s'appliquer aux trottinettes et vélos électriques. Le ministre des Transports prépare un cadre réglementaire sur l'immatriculation, l'assurance et les restrictions. Des consultations avec la police et le secteur ont déjà eu lieu.",
+      "sprechtext": "Le gouvernement a mis en place une Just Transition Commission pour accompagner une transition juste. Selon le gouvernement, David Sauvage en assure la présidence pendant six mois à titre bénévole. Le Cabinet avait approuvé la mise en place de la commission le 4 décembre.",
       "stichpunkte": [
-       "Nouvelles règles en préparation",
-       "Immatriculation, assurance, restrictions",
-       "Consultations avec la police"
+       "David Sauvage préside la commission",
+       "Six mois à titre bénévole",
+       "Cabinet approuvé le 4 décembre"
       ]
      },
      "en": {
-      "sprechtext": "New rules could apply to e-scooters and e-bikes. The transport minister is drafting a framework on registration, insurance and traffic restrictions. Consultations with police and the sector have already taken place.",
+      "sprechtext": "The government has set up a Just Transition Commission to guide a fair transition. According to the government, David Sauvage will chair it for six months on a voluntary basis. The Cabinet had approved setting up the commission on 4 December.",
       "stichpunkte": [
-       "New e-scooter rules in preparation",
-       "Registration, insurance, restrictions",
-       "Consultations with police under way"
-      ]
-     }
-    }
-   },
-   {
-    "id": "invaliditaetsrente",
-    "sendung": {
-     "de": {
-      "sprechtext": "Die Kriterien für die Invaliditätsrente sollen überprüft werden. Das hat Ashok Subron am Tag der Menschen mit Behinderung angekündigt. Nach dem Zensus 2022 leben 86.607 Menschen mit Behinderung im Land, nur rund 6.900 haben eine Arbeit.",
-      "stichpunkte": [
-       "Kriterien für Invaliditätsrente werden überprüft",
-       "86.607 Menschen mit Behinderung im Land",
-       "Nur rund 6.900 davon haben Arbeit"
-      ]
-     },
-     "fr": {
-      "sprechtext": "Les critères de la pension d'invalidité doivent être revus. Ashok Subron l'a annoncé. Selon le recensement de 2022, 86 607 personnes vivent avec un handicap, dont seulement 6 900 ont un emploi.",
-      "stichpunkte": [
-       "Critères de la pension d'invalidité à revoir",
-       "86 607 personnes handicapées recensées",
-       "Seulement 6 900 ont un emploi"
-      ]
-     },
-     "en": {
-      "sprechtext": "Criteria for the disability pension are to be reviewed. Ashok Subron announced it. The 2022 census counted 86,607 people with a disability, only about 6,900 in work.",
-      "stichpunkte": [
-       "Disability pension criteria under review",
-       "86,607 people with disabilities counted",
-       "Only about 6,900 in work"
+       "David Sauvage chairs the commission",
+       "Six months on a voluntary basis",
+       "Cabinet approved setup on 4 December"
       ]
      }
     }
    }
   ],
-  "kurz": []
+  "kurz": [
+   {
+    "id": "wetter-montag-gewitter",
+    "text": {
+     "de": "Mehrere Vorwarnungen vor starkem Regen und Gewittern, am Dienstag hat die Notfallstelle NEOC auf Stufe 2 erhöht.",
+     "fr": "Plusieurs veilles pour fortes pluies et orages, mardi le NEOC est passé au niveau 2.",
+     "en": "Several heavy rain watches with thunderstorms; on Tuesday the NEOC moved to level 2."
+    }
+   },
+   {
+    "id": "devisenreserven-bom",
+    "text": {
+     "de": "Die Devisenreserven stiegen Ende November auf 517,9 Milliarden Rupien, nach 469,1 Milliarden im Oktober.",
+     "fr": "Les réserves de change ont atteint 517,9 milliards de roupies fin novembre, contre 469,1 milliards en octobre.",
+     "en": "Foreign reserves reached Rs 517.9 billion at the end of November, up from Rs 469.1 billion in October."
+    }
+   },
+   {
+    "id": "air-mauritius-flugplan",
+    "text": {
+     "de": "Air Mauritius hat Änderungen am Flugplan angekündigt, ein Flug fällt aus.",
+     "fr": "Air Mauritius a annoncé des changements d’horaires et l’annulation d’un vol.",
+     "en": "Air Mauritius announced timetable changes and the cancellation of one flight."
+    }
+   },
+   {
+    "id": "coeur-de-ville-flacq",
+    "text": {
+     "de": "Das Einkaufszentrum Cœur de Ville in Flacq hat eine neue Aile mit elf Geschäften eröffnet.",
+     "fr": "Le centre Cœur de Ville à Flacq a inauguré une nouvelle aile avec onze boutiques.",
+     "en": "The Cœur de Ville shopping centre in Flacq opened a new wing with eleven shops."
+    }
+   },
+   {
+    "id": "night-market-champ-de-mars",
+    "text": {
+     "de": "Für den Night Market am Champ de Mars wurden 320 von 642 Händlern ausgelost, er öffnet am 18. Dezember.",
+     "fr": "Le Night Market du Champ-de-Mars a retenu 320 marchands sur 642, ouverture le 18 décembre.",
+     "en": "The Champ de Mars Night Market selected 320 of 642 traders; it opens on 18 December."
+    }
+   },
+   {
+    "id": "muttermord-urteil",
+    "text": {
+     "de": "Ein Gericht hat einen Mann wegen Mordes an seiner Mutter zu 30 Jahren Haft verurteilt.",
+     "fr": "Un tribunal a condamné un homme à 30 ans de prison pour le meurtre de sa mère.",
+     "en": "A court sentenced a man to 30 years in prison for the murder of his mother."
+    }
+   }
+  ]
  }
 }
