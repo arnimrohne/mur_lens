@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-09T09:35:00+04:00",
- "laeufe": 73,
+ "stand": "2026-12-09T13:35:00+04:00",
+ "laeufe": 74,
  "topics": [
   {
    "id": "finanzstabilitaet-notenbank",
@@ -487,7 +487,7 @@
    "id": "air-mauritius-flugplan",
    "rubrik": "alltag",
    "titel": "Air Mauritius ändert Flugpläne und streicht einen Flug",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-06T12:00:00+04:00",
    "aktualisiert": "2026-12-06T12:00:00+04:00",
    "gewicht": 3,
@@ -547,7 +547,7 @@
    "id": "muttermord-urteil",
    "rubrik": "justiz",
    "titel": "Muttermord: 30 Jahre Haft verhängt",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-06T12:00:00+04:00",
    "aktualisiert": "2026-12-06T12:00:00+04:00",
    "gewicht": 2,
@@ -666,7 +666,7 @@
    "id": "kabinett-4-dezember",
    "rubrik": "politik",
    "titel": "David Sauvage übernimmt Vorsitz der Just Transition Commission",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-04T12:00:00+04:00",
    "aktualisiert": "2026-12-06T12:00:00+04:00",
    "gewicht": 4,
@@ -6935,7 +6935,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-09T09:35:00+04:00",
+  "zeit": "2026-12-09T13:35:00+04:00",
   "de": "Die Notenbank sieht das Finanzsystem im ersten Halbjahr als widerstandsfähig, aber mit Schwachstellen bei einzelnen Haushalten. Für Mittwoch gilt eine Vorwarnung vor starkem Regen, vor allem im Nordwesten und Norden. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
   "fr": "La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Une veille pour fortes pluies est en vigueur mercredi, surtout dans le nord-ouest et le nord. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
   "en": "The Bank of Mauritius considers the financial system resilient, with weak spots among some households. A heavy rain watch is in force for Wednesday, mainly in the north-west and north. According to the government, David Sauvage will chair the Just Transition Commission for six months."
