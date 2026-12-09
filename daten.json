@@ -1,8 +1,68 @@
 {
  "schema": 1,
- "stand": "2026-12-08T21:35:00+04:00",
- "laeufe": 71,
+ "stand": "2026-12-09T06:05:00+04:00",
+ "laeufe": 72,
  "topics": [
+  {
+   "id": "finanzstabilitaet-notenbank",
+   "rubrik": "wirtschaft",
+   "titel": "Banque de Maurice: Finanzsystem widerstandsfähig, aber Schwachstellen bei Haushalten",
+   "status": "aktiv",
+   "erstellt": "2026-12-08T12:00:00+04:00",
+   "aktualisiert": "2026-12-08T12:00:00+04:00",
+   "gewicht": 4,
+   "ort": "Mauritius",
+   "updates": [
+    {
+     "zeit": "2026-12-08T12:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Banque de Maurice: Finanzsystem widerstandsfähig, aber Schwachstellen bei Haushalten",
+     "text": "Die Banque de Maurice hat am 8. Dezember ihren Bericht zur Finanzstabilität veröffentlicht. Demnach hat das Finanzsystem das erste Halbjahr 2026 trotz Folgen des Nahostkonflikts, höherer Energiekosten und wieder steigender Inflation gut überstanden.\n\nBei einzelnen Haushalten und in bestimmten Wirtschaftsbereichen gibt es jedoch Schwachstellen. Das reale Bruttoinlandsprodukt wuchs im zweiten Quartal um 3,0 Prozent im Jahresvergleich, nach 1,7 Prozent im ersten Quartal.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/menages-immobilier-et-entreprises-la-stabilite-financiere-mauricienne-sous-la-loupe-de-la-banque-de-maurice/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Banque de Maurice : système financier résistant, mais fragilités chez les ménages",
+       "text": "La Banque de Maurice a publié le 8 décembre son rapport sur la stabilité financière. Selon elle, le système financier a résisté au premier semestre 2026, malgré le conflit au Moyen-Orient, la hausse des coûts de l’énergie et le rebond de l’inflation.\n\nDes fragilités apparaissent toutefois chez certains ménages et dans certains secteurs. La croissance du PIB réel a atteint 3,0 % sur un an au deuxième trimestre, contre 1,7 % au premier."
+      },
+      "en": {
+       "titel": "Bank of Mauritius: financial system resilient, but household weak spots",
+       "text": "The Bank of Mauritius published its Financial Stability Report on 8 December. It says the financial system held up in the first half of 2026, despite the Middle East conflict, higher energy costs and rising inflation.\n\nHowever, weak spots remain among some households and in certain sectors. Real GDP growth reached 3.0% year on year in the second quarter, after 1.7% in the first."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Banque de Maurice sieht das Finanzsystem im ersten Halbjahr 2026 als widerstandsfähig. Trotz Nahostkonflikt, höherer Energiekosten und steigender Inflation hat es gehalten. Schwachstellen gibt es bei einzelnen Haushalten und in bestimmten Wirtschaftsbereichen. Das Wirtschaftswachstum lag im zweiten Quartal bei 3,0 Prozent.",
+       "stichpunkte": [
+        "Finanzsystem im ersten Halbjahr stabil",
+        "Schwachstellen bei einzelnen Haushalten",
+        "Wachstum im zweiten Quartal 3,0 Prozent"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice juge le système financier résistant au premier semestre 2026. Malgré le conflit au Moyen-Orient, la hausse de l’énergie et de l’inflation, il a tenu. Des fragilités subsistent chez certains ménages et dans certains secteurs. La croissance a atteint 3,0 pour cent au deuxième trimestre.",
+       "stichpunkte": [
+        "Système financier résistant au premier semestre",
+        "Fragilités chez certains ménages",
+        "Croissance de 3,0 % au deuxième trimestre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Bank of Mauritius considers the financial system resilient in the first half of 2026. Despite the Middle East conflict, higher energy costs and inflation, it held up. Some households and sectors show weak spots. Growth reached 3.0 per cent in the second quarter.",
+       "stichpunkte": [
+        "Financial system resilient in first half",
+        "Weak spots among some households",
+        "Growth 3.0% in second quarter"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "night-market-champ-de-mars",
    "rubrik": "alltag",
@@ -126,13 +186,61 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Notfallzentrum erhöht Alarmstufe wegen starker Regenfälle",
+   "titel": "Erneute Vorwarnung für Regen am Mittwoch im Nordwesten und Norden",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-08T12:00:00+04:00",
+   "aktualisiert": "2026-12-09T06:00:00+04:00",
    "gewicht": 3,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-09T06:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Erneute Vorwarnung für Regen am Mittwoch im Nordwesten und Norden",
+     "text": "Das Katastrophenschutzzentrum NDRRMC hat am Dienstag eine Mitteilung veröffentlicht. Die Luft bleibt feucht und instabil, deshalb ist für Mittwoch erneut eine Vorwarnung für starke Regenfälle in Kraft.\n\nSchauer sind vor allem im Nordwesten, im Norden und auf dem zentralen Plateau zu erwarten, zeitweise mäßig bis stark und mit Gewittern. In Port-Louis sollen Autofahrer nicht in Tiefgaragen und den Straßen rund um die Rue Poudrière parken. Die Behörde empfiehlt, überflutete Straßen, Flüsse und Kanäle zu meiden.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/veille-de-fortes-pluies-le-nord-ouest-le-nord-et-le-plateau-central-concernes/725211/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nouvelle veille de fortes pluies mercredi, dans le nord-ouest et le nord",
+       "text": "Le NDRRMC a publié mardi un communiqué. L’air reste humide et instable, si bien qu’une veille pour fortes pluies est de nouveau en vigueur mercredi.\n\nLes averses sont attendues surtout dans le nord-ouest, le nord et sur le plateau central, parfois modérées à fortes et orageuses. À Port-Louis, les automobilistes sont invités à éviter de stationner dans les parkings souterrains. Il faut aussi éviter les routes inondées, les rivières et les canaux."
+      },
+      "en": {
+       "titel": "New heavy rain watch for Wednesday in the north-west and north",
+       "text": "The NDRRMC issued a statement on Tuesday. The air remains humid and unstable, so a heavy rain watch is in force again on Wednesday.\n\nShowers are expected mainly in the north-west, the north and on the central plateau, at times moderate to heavy with thunderstorms. In Port-Louis, drivers are asked not to park in underground car parks. Flooded roads, rivers and canals should be avoided."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für Mittwoch gilt auf Mauritius erneut eine Vorwarnung vor starkem Regen. Schauer und Gewitter werden vor allem im Nordwesten, im Norden und auf dem Plateau erwartet. Das Katastrophenschutzzentrum rät, überflutete Straßen zu meiden. In Port-Louis sollen Autofahrer keine Tiefgaragen nutzen.",
+       "stichpunkte": [
+        "Regenwarnung für Mittwoch",
+        "Schauer im Nordwesten, Norden und Plateau",
+        "Port-Louis: Tiefgaragen meiden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une nouvelle veille pour fortes pluies est en vigueur mercredi à Maurice. Les averses et les orages sont attendus surtout dans le nord-ouest, le nord et sur le plateau central. Le centre de gestion des risques conseille d’éviter les routes inondées. À Port-Louis, il faut éviter les parkings souterrains.",
+       "stichpunkte": [
+        "Nouvelle veille de pluies mercredi",
+        "Averses au nord-ouest, nord et plateau",
+        "Port-Louis : éviter les parkings souterrains"
+       ]
+      },
+      "en": {
+       "sprechtext": "A new heavy rain watch is in force for Wednesday in Mauritius. Showers and thunderstorms are expected mainly in the north-west, the north and on the plateau. The disaster agency advises avoiding flooded roads. In Port-Louis, drivers should avoid underground car parks.",
+       "stichpunkte": [
+        "New rain watch for Wednesday",
+        "Showers north-west, north and plateau",
+        "Port-Louis: avoid underground car parks"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-08T12:00:00+04:00",
      "nurDatum": true,
@@ -6827,10 +6935,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-08T21:35:00+04:00",
-  "de": "Das nationale Notfallzentrum NEOC hat wegen erwarteter starker Regenfälle die Einsatzstufe 2 ausgerufen. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission. Die Staatsschulden steigen: Für 2027/28 sind 32,6 Milliarden Rupien Zinsen projiziert.",
-  "fr": "Le NEOC est passé au niveau 2 face aux fortes pluies attendues. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission. Les intérêts de la dette publique atteindront 32,6 milliards de roupies en 2027-2028.",
-  "en": "The National Emergency Operations Centre has moved to response level 2 because of expected heavy rain. According to the government, David Sauvage will chair the Just Transition Commission for six months. Government interest payments are projected at Rs 32.6 billion for 2027/28."
+  "zeit": "2026-12-09T06:05:00+04:00",
+  "de": "Die Notenbank sieht das Finanzsystem im ersten Halbjahr als widerstandsfähig, aber mit Schwachstellen bei einzelnen Haushalten. Der Katastrophenschutz warnt erneut vor starkem Regen am Mittwoch, vor allem im Nordwesten und Norden. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
+  "fr": "La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Une nouvelle veille pour fortes pluies est en vigueur mercredi, surtout dans le nord-ouest et le nord. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
+  "en": "The Bank of Mauritius considers the financial system resilient, with weak spots among some households. A new heavy rain watch is in force for Wednesday, mainly in the north-west and north. According to the government, David Sauvage will chair the Just Transition Commission for six months."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
