@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-09T06:05:00+04:00",
- "laeufe": 72,
+ "stand": "2026-12-09T09:35:00+04:00",
+ "laeufe": 73,
  "topics": [
   {
    "id": "finanzstabilitaet-notenbank",
@@ -6935,10 +6935,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-09T06:05:00+04:00",
-  "de": "Die Notenbank sieht das Finanzsystem im ersten Halbjahr als widerstandsfähig, aber mit Schwachstellen bei einzelnen Haushalten. Der Katastrophenschutz warnt erneut vor starkem Regen am Mittwoch, vor allem im Nordwesten und Norden. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
-  "fr": "La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Une nouvelle veille pour fortes pluies est en vigueur mercredi, surtout dans le nord-ouest et le nord. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
-  "en": "The Bank of Mauritius considers the financial system resilient, with weak spots among some households. A new heavy rain watch is in force for Wednesday, mainly in the north-west and north. According to the government, David Sauvage will chair the Just Transition Commission for six months."
+  "zeit": "2026-12-09T09:35:00+04:00",
+  "de": "Die Notenbank sieht das Finanzsystem im ersten Halbjahr als widerstandsfähig, aber mit Schwachstellen bei einzelnen Haushalten. Für Mittwoch gilt eine Vorwarnung vor starkem Regen, vor allem im Nordwesten und Norden. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
+  "fr": "La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Une veille pour fortes pluies est en vigueur mercredi, surtout dans le nord-ouest et le nord. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
+  "en": "The Bank of Mauritius considers the financial system resilient, with weak spots among some households. A heavy rain watch is in force for Wednesday, mainly in the north-west and north. According to the government, David Sauvage will chair the Just Transition Commission for six months."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
