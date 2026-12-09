@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-09T15:50:00+04:00",
- "laeufe": 75,
+ "stand": "2026-12-09T17:35:00+04:00",
+ "laeufe": 76,
  "topics": [
   {
    "id": "devisenreserven-bom",
@@ -7040,10 +7040,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-09T15:50:00+04:00",
-  "de": "Die Devisenreserven sind Ende November auf 517,9 Milliarden Rupien gestiegen, nach 469,1 Milliarden im Oktober. Die Notenbank sieht das Finanzsystem im ersten Halbjahr als widerstandsfähig, mit Schwachstellen bei einzelnen Haushalten. Für Mittwoch gilt eine Vorwarnung vor starkem Regen, vor allem im Nordwesten und Norden.",
-  "fr": "Les réserves de change ont atteint 517,9 milliards de roupies fin novembre, contre 469,1 milliards en octobre. La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Une veille pour fortes pluies est en vigueur mercredi, surtout dans le nord-ouest et le nord.",
-  "en": "Foreign reserves rose to Rs 517.9 billion at the end of November, from Rs 469.1 billion in October. The Bank of Mauritius considers the financial system resilient, with weak spots among some households. A heavy rain watch is in force for Wednesday, mainly in the north-west and north."
+  "zeit": "2026-12-09T17:35:00+04:00",
+  "de": "Die Devisenreserven sind Ende November auf 517,9 Milliarden Rupien gestiegen, nach 469,1 Milliarden im Oktober. Die Notenbank sieht das Finanzsystem als widerstandsfähig, mit Schwachstellen bei einzelnen Haushalten. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
+  "fr": "Les réserves de change ont atteint 517,9 milliards de roupies fin novembre, contre 469,1 milliards en octobre. La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
+  "en": "Foreign reserves rose to Rs 517.9 billion at the end of November, from Rs 469.1 billion in October. The Bank of Mauritius considers the financial system resilient, with weak spots among some households. According to the government, David Sauvage will chair the Just Transition Commission for six months."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
