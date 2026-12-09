@@ -1,8 +1,113 @@
 {
  "schema": 1,
- "stand": "2026-12-09T13:35:00+04:00",
- "laeufe": 74,
+ "stand": "2026-12-09T15:50:00+04:00",
+ "laeufe": 75,
  "topics": [
+  {
+   "id": "devisenreserven-bom",
+   "rubrik": "wirtschaft",
+   "titel": "Devisenreserven steigen im November auf 517,9 Milliarden Rupien",
+   "status": "aktiv",
+   "erstellt": "2026-12-09T12:00:00+04:00",
+   "aktualisiert": "2026-12-09T12:00:00+04:00",
+   "gewicht": 3,
+   "ort": "Mauritius",
+   "updates": [
+    {
+     "zeit": "2026-12-09T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Devisenreserven steigen im November auf 517,9 Milliarden Rupien",
+     "text": "Die Banque de Maurice meldet in ihrem Bericht vom 7. Dezember Devisenreserven von 517,9 Milliarden Rupien Ende November 2026. Im Oktober waren es 469,1 Milliarden Rupien.\n\nDie Reserven decken nach Angaben der Notenbank 15,4 Monate Importe ohne Dienstleistungen des Global Business Sektors. Die Zahlen für November sind vorläufig.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/bom-les-reserves-internationales-passent-a-rs-5179-milliards-a-fin-novembre-2026/"
+      }
+     ],
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rs",
+       "fr": "Mrd Rs",
+       "en": "bn Rs"
+      },
+      "titel": {
+       "de": "Devisenreserven",
+       "fr": "Réserves de change",
+       "en": "Foreign reserves"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "517,9 Mrd. Rs",
+        "fr": "517,9 Mrd Rs",
+        "en": "Rs 517.9 bn"
+       },
+       "text": {
+        "de": "Ende November 2026",
+        "fr": "fin novembre 2026",
+        "en": "end November 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 469.1,
+        "label": {
+         "de": "Okt. 2026",
+         "fr": "oct. 2026",
+         "en": "Oct 2026"
+        }
+       },
+       {
+        "wert": 517.9,
+        "hervor": true,
+        "label": {
+         "de": "Nov. 2026",
+         "fr": "nov. 2026",
+         "en": "Nov 2026"
+        }
+       }
+      ],
+      "quelle": "Banque de Maurice"
+     },
+     "i18n": {
+      "fr": {
+       "titel": "Les réserves de change atteignent 517,9 milliards de roupies en novembre",
+       "text": "Selon le rapport de la Banque de Maurice daté du 7 décembre, les réserves internationales brutes atteignaient 517,9 milliards de roupies fin novembre 2026. En octobre, elles s’élevaient à 469,1 milliards.\n\nLa banque centrale indique qu’elles couvrent 15,4 mois d’importations hors services du Global Business. Les chiffres de novembre restent provisoires."
+      },
+      "en": {
+       "titel": "Foreign reserves rise to Rs 517.9 billion in November",
+       "text": "According to the Bank of Mauritius report dated 7 December, gross official international reserves reached Rs 517.9 billion at the end of November 2026. In October they stood at Rs 469.1 billion.\n\nThe central bank says they cover 15.4 months of imports excluding Global Business services. November figures are provisional."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Devisenreserven Mauritius sind Ende November auf 517,9 Milliarden Rupien gestiegen. Im Oktober lagen sie bei 469,1 Milliarden Rupien. Laut Banque de Maurice reichen die Reserven für 15,4 Monate Importe ohne den Global-Business-Sektor. Die November-Zahlen sind vorläufig.",
+       "stichpunkte": [
+        "Devisenreserven: 517,9 Mrd. Rupien",
+        "Anstieg gegenüber Oktober (469,1 Mrd.)",
+        "Deckung 15,4 Monate Importe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les réserves de change de Maurice ont atteint 517,9 milliards de roupies fin novembre. En octobre, elles s’élevaient à 469,1 milliards. Selon la Banque de Maurice, elles couvrent 15,4 mois d’importations hors Global Business. Les chiffres de novembre sont provisoires.",
+       "stichpunkte": [
+        "Réserves de change : 517,9 Mrd Rs",
+        "Hausse par rapport à octobre (469,1 Mrd)",
+        "Couverture de 15,4 mois d’importations"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius foreign reserves rose to 517.9 billion rupees at the end of November. In October they stood at 469.1 billion. According to the Bank of Mauritius, they cover 15.4 months of imports excluding Global Business services. November figures are provisional.",
+       "stichpunkte": [
+        "Foreign reserves: Rs 517.9 bn",
+        "Rise from October (Rs 469.1 bn)",
+        "Cover of 15.4 months of imports"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "finanzstabilitaet-notenbank",
    "rubrik": "wirtschaft",
@@ -6935,10 +7040,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-09T13:35:00+04:00",
-  "de": "Die Notenbank sieht das Finanzsystem im ersten Halbjahr als widerstandsfähig, aber mit Schwachstellen bei einzelnen Haushalten. Für Mittwoch gilt eine Vorwarnung vor starkem Regen, vor allem im Nordwesten und Norden. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
-  "fr": "La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Une veille pour fortes pluies est en vigueur mercredi, surtout dans le nord-ouest et le nord. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
-  "en": "The Bank of Mauritius considers the financial system resilient, with weak spots among some households. A heavy rain watch is in force for Wednesday, mainly in the north-west and north. According to the government, David Sauvage will chair the Just Transition Commission for six months."
+  "zeit": "2026-12-09T15:50:00+04:00",
+  "de": "Die Devisenreserven sind Ende November auf 517,9 Milliarden Rupien gestiegen, nach 469,1 Milliarden im Oktober. Die Notenbank sieht das Finanzsystem im ersten Halbjahr als widerstandsfähig, mit Schwachstellen bei einzelnen Haushalten. Für Mittwoch gilt eine Vorwarnung vor starkem Regen, vor allem im Nordwesten und Norden.",
+  "fr": "Les réserves de change ont atteint 517,9 milliards de roupies fin novembre, contre 469,1 milliards en octobre. La Banque de Maurice juge le système financier résistant, avec des fragilités chez certains ménages. Une veille pour fortes pluies est en vigueur mercredi, surtout dans le nord-ouest et le nord.",
+  "en": "Foreign reserves rose to Rs 517.9 billion at the end of November, from Rs 469.1 billion in October. The Bank of Mauritius considers the financial system resilient, with weak spots among some households. A heavy rain watch is in force for Wednesday, mainly in the north-west and north."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-04T21:40:00+04:00",
