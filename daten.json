@@ -1,8 +1,68 @@
 {
  "schema": 1,
- "stand": "2026-12-09T21:35:00+04:00",
- "laeufe": 77,
+ "stand": "2026-12-10T06:05:00+04:00",
+ "laeufe": 78,
  "topics": [
+  {
+   "id": "prostata-biopsie-wartezeit",
+   "rubrik": "soziales",
+   "titel": "Bis zu sechs Wochen Wartezeit auf Biopsie-Ergebnisse bei Prostatakrebs-Verdacht",
+   "status": "aktiv",
+   "erstellt": "2026-12-09T12:00:00+04:00",
+   "aktualisiert": "2026-12-09T12:00:00+04:00",
+   "gewicht": 3,
+   "ort": "Mauritius",
+   "updates": [
+    {
+     "zeit": "2026-12-09T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Bis zu sechs Wochen Wartezeit auf Biopsie-Ergebnisse bei Prostatakrebs-Verdacht",
+     "text": "Patienten mit Verdacht auf Prostatakrebs müssen auf Mauritius teils vier bis sechs Wochen auf Biopsie-Ergebnisse warten. Als Hauptgrund nennt das Gesundheitsministerium den Mangel an Pathologen im öffentlichen Sektor.\n\nLaut Gesundheitsminister Anil Bachoo, der im Parlament antwortete, werden ausländische Pathologen erwogen. Auch private Kliniken sollen einzelne Analysen übernehmen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/cancer-de-la-prostate-jusqua-six-semaines-dattente-le-manque-de-specialistes-pointe-du-doigt/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Cancer de la prostate : jusqu’à six semaines d’attente pour les biopsies",
+       "text": "Les patients suspectés d’un cancer de la prostate doivent parfois attendre quatre à six semaines pour les résultats de leur biopsie. Le ministère de la Santé attribue ce délai principalement au manque de pathologistes dans le secteur public.\n\nSelon le ministre Anil Bachoo, qui a répondu à l’Assemblée nationale, le recours à des pathologistes étrangers et aux cliniques privées est envisagé."
+      },
+      "en": {
+       "titel": "Up to six weeks wait for prostate biopsy results",
+       "text": "Patients suspected of prostate cancer sometimes wait four to six weeks for biopsy results. The Health Ministry mainly blames a shortage of pathologists in the public sector.\n\nAccording to Health Minister Anil Bachoo, who answered in the National Assembly, foreign pathologists and private clinics are being considered."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Patienten mit Verdacht auf Prostatakrebs müssen auf Mauritius teils vier bis sechs Wochen auf ihre Biopsie-Ergebnisse warten. Der Grund ist vor allem der Mangel an Pathologen im öffentlichen Sektor. Gesundheitsminister Anil Bachoo hat im Parlament angekündigt, ausländische Fachkräfte und Privatkliniken einzubeziehen.",
+       "stichpunkte": [
+        "Wartezeit bis zu sechs Wochen",
+        "Mangel an Pathologen im öffentlichen Sektor",
+        "Ausländische Pathologen werden geprüft"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les patients suspectés d’un cancer de la prostate attendent parfois quatre à six semaines les résultats de leur biopsie. La cause principale est le manque de pathologistes dans le secteur public. Le ministre de la Santé, Anil Bachoo, a indiqué à l’Assemblée nationale qu’il envisage de faire appel à des spécialistes étrangers et aux cliniques privées.",
+       "stichpunkte": [
+        "Attente jusqu’à six semaines",
+        "Manque de pathologistes au public",
+        "Spécialistes étrangers envisagés"
+       ]
+      },
+      "en": {
+       "sprechtext": "Patients suspected of prostate cancer in Mauritius sometimes wait four to six weeks for biopsy results. The main cause is a shortage of pathologists in the public sector. Health Minister Anil Bachoo told parliament that foreign specialists and private clinics are being considered.",
+       "stichpunkte": [
+        "Wait of up to six weeks",
+        "Shortage of pathologists in public sector",
+        "Foreign specialists being considered"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "devisenreserven-bom",
    "rubrik": "wirtschaft",
@@ -7040,10 +7100,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-09T21:35:00+04:00",
-  "de": "Am Mittwochabend steht die Wochenschau: Die Wasserlage bleibt angespannt, und der Staat muss laut Regierung künftig mehr Zinsen zahlen. Die Inflation im Jahresvergleich liegt im November bei 6,5 Prozent.",
-  "fr": "Le soir de mercredi, l’eau reste au centre de l’actualité. Selon le gouvernement, les intérêts de la dette publique vont augmenter. L’inflation sur un an atteint 6,5 % en novembre.",
-  "en": "Water supply remains the main concern. According to the government, state interest payments will rise. Year-on-year inflation was 6.5% in November."
+  "zeit": "2026-12-10T06:05:00+04:00",
+  "de": "Patienten mit Prostatakrebs-Verdacht warten auf Mauritius teils bis zu sechs Wochen auf Biopsie-Ergebnisse. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
+  "fr": "Les patients suspectés d’un cancer de la prostate attendent parfois jusqu’à six semaines leurs résultats de biopsie. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
+  "en": "Patients suspected of prostate cancer sometimes wait up to six weeks for biopsy results. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full. According to the government, David Sauvage will chair the Just Transition Commission for six months."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
