@@ -1,8 +1,113 @@
 {
  "schema": 1,
- "stand": "2026-12-10T17:35:00+04:00",
- "laeufe": 82,
+ "stand": "2026-12-10T21:35:00+04:00",
+ "laeufe": 83,
  "topics": [
+  {
+   "id": "chouchou-preis",
+   "rubrik": "wirtschaft",
+   "titel": "Chouchou-Preis steigt innerhalb eines Monats von 25 auf 55 Rupien je Pfund",
+   "status": "aktiv",
+   "erstellt": "2026-12-10T12:00:00+04:00",
+   "aktualisiert": "2026-12-10T12:00:00+04:00",
+   "gewicht": 3,
+   "ort": "Mauritius",
+   "updates": [
+    {
+     "zeit": "2026-12-10T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Chouchou-Preis steigt innerhalb eines Monats von 25 auf 55 Rupien je Pfund",
+     "text": "Der Preis für Chouchou ist binnen eines Monats stark gestiegen. Am 8. Dezember kostete das Gemüse auf dem Großmarkt 44 Rupien je Pfund, auf dem Markt 55 Rupien.\n\nAm 9. November lag der Marktpreis noch bei 25 Rupien, der Großmarktpreis bei 16 Rupien je Pfund.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/chouchou-au-marche-le-prix-grimpe-de-rs-25-a-rs-55-la-livre-en-un-mois/"
+      }
+     ],
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Rs je Pfund",
+       "fr": "Rs la livre",
+       "en": "Rs per lb"
+      },
+      "titel": {
+       "de": "Chouchou-Preis auf dem Markt",
+       "fr": "Prix du chouchou sur le marché",
+       "en": "Chouchou price at the market"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "55 Rs",
+        "fr": "Rs 55",
+        "en": "Rs 55"
+       },
+       "text": {
+        "de": "je Pfund am 8. Dezember",
+        "fr": "la livre le 8 décembre",
+        "en": "per lb on 8 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 25,
+        "label": {
+         "de": "9. Nov.",
+         "fr": "9 nov.",
+         "en": "9 Nov"
+        }
+       },
+       {
+        "wert": 55,
+        "hervor": true,
+        "label": {
+         "de": "8. Dez.",
+         "fr": "8 déc.",
+         "en": "8 Dec"
+        }
+       }
+      ],
+      "quelle": "Marktpreise laut ION News"
+     },
+     "i18n": {
+      "fr": {
+       "titel": "Le prix du chouchou passe de 25 à 55 roupies la livre en un mois",
+       "text": "Le prix du chouchou a fortement augmenté en un mois. Le 8 décembre, le légume se négociait à 44 roupies la livre à l’encan et se vendait 55 roupies sur le marché.\n\nLe 9 novembre, il était à 16 roupies la livre à l’encan et 25 roupies sur le marché."
+      },
+      "en": {
+       "titel": "Chouchou price rises from Rs 25 to Rs 55 per pound in a month",
+       "text": "The price of chouchou has risen sharply in a month. On 8 December the vegetable sold at Rs 44 per pound at auction and Rs 55 at the market.\n\nOn 9 November it was Rs 16 at auction and Rs 25 at the market."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Chouchou ist auf Mauritius in einem Monat stark teurer geworden. Am 9. November kostete das Pfund auf dem Markt 25 Rupien, am 8. Dezember bereits 55 Rupien. Auf dem Großmarkt stieg der Preis von 16 auf 44 Rupien. Zuvor war der Preis über Wochen vergleichsweise stabil.",
+       "stichpunkte": [
+        "Chouchou: 55 Rupien je Pfund",
+        "Anstieg von 25 Rupien im November",
+        "Großmarkt: 44 Rupien je Pfund"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le chouchou a fortement renchéri à Maurice en un mois. Le 9 novembre, la livre se vendait 25 roupies sur le marché, le 8 décembre 55 roupies. À l’encan, le prix est passé de 16 à 44 roupies.",
+       "stichpunkte": [
+        "Chouchou : 55 roupies la livre",
+        "Hausse depuis 25 roupies en novembre",
+        "Encan : 44 roupies la livre"
+       ]
+      },
+      "en": {
+       "sprechtext": "Chouchou has become much more expensive in Mauritius within a month. On 9 November a pound cost 25 rupees at the market, on 8 December already 55 rupees. At auction the price rose from 16 to 44 rupees.",
+       "stichpunkte": [
+        "Chouchou: Rs 55 per pound",
+        "Up from Rs 25 in November",
+        "Auction: Rs 44 per pound"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "vermisstensuche-12-jaehriger",
    "rubrik": "justiz",
@@ -292,7 +397,7 @@
    "id": "night-market-champ-de-mars",
    "rubrik": "alltag",
    "titel": "320 Händler für den Night Market am Champ de Mars ausgelost",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
    "aktualisiert": "2026-12-07T18:00:00+04:00",
    "gewicht": 2,
@@ -352,7 +457,7 @@
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
    "titel": "CEB ruft gelbe Alarmstufe für das Stromnetz aus",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
    "aktualisiert": "2026-12-07T18:00:00+04:00",
    "gewicht": 4,
@@ -7210,10 +7315,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-10T17:35:00+04:00",
-  "de": "Die Polizei sucht einen seit Oktober vermissten 12-Jährigen und bittet um Hinweise. Die Zahl der Touristen bis November liegt bei 1.328.369, 6,2 Prozent mehr im November. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "La police recherche un garçon de 12 ans disparu depuis octobre et demande des informations. Maurice a accueilli 1 328 369 touristes de janvier à novembre. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "Police are searching for a 12-year-old boy missing since October and ask for information. Mauritius welcomed 1,328,369 tourists from January to November. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-10T21:35:00+04:00",
+  "de": "Chouchou hat sich binnen eines Monats auf 55 Rupien je Pfund verteuert. Die Polizei sucht einen seit Oktober vermissten 12-Jährigen. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "Le chouchou a grimpé à 55 roupies la livre en un mois. La police recherche un garçon de 12 ans disparu depuis octobre. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "Chouchou has risen to Rs 55 per pound within a month. Police are searching for a 12-year-old boy missing since October. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
