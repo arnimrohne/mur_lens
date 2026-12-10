@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-10T06:05:00+04:00",
- "laeufe": 78,
+ "stand": "2026-12-10T09:35:00+04:00",
+ "laeufe": 79,
  "topics": [
   {
    "id": "prostata-biopsie-wartezeit",
@@ -7100,7 +7100,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-10T06:05:00+04:00",
+  "zeit": "2026-12-10T09:35:00+04:00",
   "de": "Patienten mit Prostatakrebs-Verdacht warten auf Mauritius teils bis zu sechs Wochen auf Biopsie-Ergebnisse. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
   "fr": "Les patients suspectés d’un cancer de la prostate attendent parfois jusqu’à six semaines leurs résultats de biopsie. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
   "en": "Patients suspected of prostate cancer sometimes wait up to six weeks for biopsy results. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full. According to the government, David Sauvage will chair the Just Transition Commission for six months."
