@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-10T15:50:00+04:00",
- "laeufe": 81,
+ "stand": "2026-12-10T17:35:00+04:00",
+ "laeufe": 82,
  "topics": [
   {
    "id": "vermisstensuche-12-jaehriger",
@@ -7210,7 +7210,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-10T15:50:00+04:00",
+  "zeit": "2026-12-10T17:35:00+04:00",
   "de": "Die Polizei sucht einen seit Oktober vermissten 12-Jährigen und bittet um Hinweise. Die Zahl der Touristen bis November liegt bei 1.328.369, 6,2 Prozent mehr im November. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
   "fr": "La police recherche un garçon de 12 ans disparu depuis octobre et demande des informations. Maurice a accueilli 1 328 369 touristes de janvier à novembre. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
   "en": "Police are searching for a 12-year-old boy missing since October and ask for information. Mauritius welcomed 1,328,369 tourists from January to November. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
