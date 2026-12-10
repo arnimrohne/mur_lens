@@ -1,8 +1,68 @@
 {
  "schema": 1,
- "stand": "2026-12-10T11:35:00+04:00",
- "laeufe": 80,
+ "stand": "2026-12-10T15:50:00+04:00",
+ "laeufe": 81,
  "topics": [
+  {
+   "id": "vermisstensuche-12-jaehriger",
+   "rubrik": "justiz",
+   "titel": "Polizei sucht vermissten 12-Jährigen",
+   "status": "aktiv",
+   "erstellt": "2026-12-10T11:00:00+04:00",
+   "aktualisiert": "2026-12-10T11:00:00+04:00",
+   "gewicht": 3,
+   "ort": "Curepipe",
+   "updates": [
+    {
+     "zeit": "2026-12-10T11:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Polizei sucht vermissten 12-Jährigen",
+     "text": "Die Polizei bittet die Bevölkerung um Hinweise auf einen 12 Jahre alten Jungen, der seit dem 3. Oktober 2026 vermisst wird. Laut Polizeimitteilung vom 10. Dezember ist er etwa 1,40 Meter groß und schlank, mit kurzen schwarzen Haaren. Wer ihn gesehen hat, soll sich bei der nächsten Polizeistation melden.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/assael-stephano-mootoosamy-age-de-12-ans-est-porte-disparu/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La police recherche un garçon de 12 ans porté disparu",
+       "text": "La police lance un appel à la population pour retrouver un garçon de 12 ans, porté disparu depuis le 3 octobre 2026. Selon le communiqué de la police du 10 décembre, il mesure environ 1,40 mètre et a les cheveux courts et noirs.\n\nToute personne l’ayant aperçu est invitée à se signaler au poste de police le plus proche."
+      },
+      "en": {
+       "titel": "Police seek missing 12-year-old boy",
+       "text": "Police appeal to the public for information about a 12-year-old boy who has been missing since 3 October 2026. According to the police statement of 10 December, he is about 1.40 metres tall, slim, with short black hair.\n\nAnyone who has seen him is asked to contact the nearest police station."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei sucht einen 12 Jahre alten Jungen, der seit dem 3. Oktober vermisst wird. Er ist etwa 1,40 Meter groß, schlank, mit kurzen schwarzen Haaren. Wer ihn gesehen hat oder Hinweise geben kann, soll sich bei der nächsten Polizeistation melden oder die 999 anrufen.",
+       "stichpunkte": [
+        "Vermisster 12-Jähriger gesucht",
+        "Vermisst seit 3. Oktober 2026",
+        "Hinweise an Polizei oder 999"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police recherche un garçon de douze ans, porté disparu depuis le trois octobre. Il mesure environ un mètre quarante, il est mince et a les cheveux courts et noirs. Toute personne ayant des informations doit contacter le poste de police le plus proche ou composer le 999.",
+       "stichpunkte": [
+        "Garçon de 12 ans recherché",
+        "Disparu depuis le 3 octobre 2026",
+        "Informations au poste ou au 999"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police are searching for a 12-year-old boy who has been missing since the third of October. He is about one metre forty tall, slim, with short black hair. Anyone with information should contact the nearest police station or call 999.",
+       "stichpunkte": [
+        "12-year-old boy sought by police",
+        "Missing since 3 October 2026",
+        "Information to police or call 999"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "prostata-biopsie-wartezeit",
    "rubrik": "soziales",
@@ -2013,7 +2073,7 @@
    "aktualisiert": "2026-12-07T12:00:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Inflation steigt im November auf 6,5 Prozent im Jahresvergleich",
    "updates": [
     {
@@ -2906,12 +2966,60 @@
   },
   {
    "id": "tourismus-zahlen",
-   "aktualisiert": "2026-11-26T12:00:00+04:00",
+   "aktualisiert": "2026-12-10T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "archiv",
-   "titel": "Tourismus: Über 1,26 Millionen Besucher bis Mitte November",
+   "status": "aktiv",
+   "titel": "Mehr als 1,3 Millionen Touristen bis November",
    "updates": [
+    {
+     "zeit": "2026-12-10T12:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Mehr als 1,3 Millionen Touristen bis November",
+     "text": "Von Januar bis November 2026 sind 1.328.369 Touristen auf Mauritius angekommen, 53.559 mehr als im Vorjahreszeitraum. Im November kamen 136.855 Besucher, ein Plus von 6,2 Prozent.\n\nLaut Tourismusminister Richard Duval könnte das Ziel von 1,5 Millionen Besuchern bis Jahresende knapp werden. Die Einnahmen lagen Ende Oktober bei 94,5 Milliarden Rupien.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/arrivees-touristiques-le-cap-des-13-million-de-visiteurs-franchi/725309/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plus de 1,3 million de touristes jusqu’en novembre",
+       "text": "De janvier à novembre 2026, 1 328 369 touristes sont arrivés à Maurice, soit 53 559 de plus que l’année précédente. En novembre, 136 855 visiteurs sont venus, en hausse de 6,2 %.\n\nSelon le ministre du Tourisme Richard Duval, l’objectif de 1,5 million de visiteurs pourrait être difficile à atteindre d’ici la fin de l’année. Les recettes atteignaient 94,5 milliards de roupies fin octobre."
+      },
+      "en": {
+       "titel": "More than 1.3 million tourists up to November",
+       "text": "From January to November 2026, 1,328,369 tourists arrived in Mauritius, 53,559 more than a year earlier. In November, 136,855 visitors came, up 6.2%.\n\nAccording to Tourism Minister Richard Duval, the target of 1.5 million visitors by year end could be hard to reach. Receipts stood at Rs 94.5 billion at the end of October."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bis Ende November sind auf Mauritius 1.328.369 Touristen angekommen. Das sind 53.559 mehr als im Vorjahr. Im November kamen 136.855 Besucher, ein Plus von 6,2 Prozent. Tourismusminister Richard Duval hält das Ziel von 1,5 Millionen für schwer erreichbar. Zuvor hatte die Statistikbehörde bis Mitte November rund 1,26 Millionen Besucher gemeldet.",
+       "stichpunkte": [
+        "1.328.369 Touristen bis November",
+        "Plus von 6,2 Prozent im November",
+        "Ziel 1,5 Millionen wird knapp"
+       ]
+      },
+      "fr": {
+       "sprechtext": "De janvier à novembre, Maurice a accueilli 1 328 369 touristes, soit 53 559 de plus que l’an passé. En novembre, 136 855 visiteurs sont venus, en hausse de 6,2 pour cent. Le ministre du Tourisme, Richard Duval, doute d’atteindre 1,5 million d’ici la fin de l’année. Auparavant, environ 1,26 million de visiteurs avaient été recensés jusqu’à mi-novembre.",
+       "stichpunkte": [
+        "1 328 369 touristes jusqu’en novembre",
+        "Hausse de 6,2 % en novembre",
+        "Objectif de 1,5 million incertain"
+       ]
+      },
+      "en": {
+       "sprechtext": "From January to November, Mauritius welcomed 1,328,369 tourists, 53,559 more than last year. In November, 136,855 visitors came, up 6.2 per cent. Tourism Minister Richard Duval doubts the target of 1.5 million will be reached by year end. Earlier, about 1.26 million visitors had been recorded up to mid-November.",
+       "stichpunkte": [
+        "1,328,369 tourists to November",
+        "Up 6.2% in November",
+        "1.5 million target uncertain"
+       ]
+      }
+     }
+    },
     {
      "i18n": {
       "en": {
@@ -2934,7 +3042,9 @@
      "titel": "Tourismus: Über 1,26 Millionen Besucher bis Mitte November",
      "zeit": "2026-11-26T12:00:00+04:00"
     }
-   ]
+   ],
+   "ort": "Mauritius",
+   "gewicht": 3
   },
   {
    "id": "unwetter-gesetz",
@@ -7100,10 +7210,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-10T11:35:00+04:00",
-  "de": "Patienten mit Prostatakrebs-Verdacht warten auf Mauritius teils bis zu sechs Wochen auf Biopsie-Ergebnisse. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt. Laut Regierung übernimmt David Sauvage für sechs Monate den Vorsitz der Just Transition Commission.",
-  "fr": "Les patients suspectés d’un cancer de la prostate attendent parfois jusqu’à six semaines leurs résultats de biopsie. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %. Selon le gouvernement, David Sauvage présidera pendant six mois la Just Transition Commission.",
-  "en": "Patients suspected of prostate cancer sometimes wait up to six weeks for biopsy results. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full. According to the government, David Sauvage will chair the Just Transition Commission for six months."
+  "zeit": "2026-12-10T15:50:00+04:00",
+  "de": "Die Polizei sucht einen seit Oktober vermissten 12-Jährigen und bittet um Hinweise. Die Zahl der Touristen bis November liegt bei 1.328.369, 6,2 Prozent mehr im November. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "La police recherche un garçon de 12 ans disparu depuis octobre et demande des informations. Maurice a accueilli 1 328 369 touristes de janvier à novembre. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "Police are searching for a 12-year-old boy missing since October and ask for information. Mauritius welcomed 1,328,369 tourists from January to November. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
