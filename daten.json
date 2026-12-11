@@ -1,8 +1,68 @@
 {
  "schema": 1,
- "stand": "2026-12-11T11:35:00+04:00",
- "laeufe": 86,
+ "stand": "2026-12-11T15:50:00+04:00",
+ "laeufe": 87,
  "topics": [
+  {
+   "id": "cyberkriminalitaet-statistik",
+   "rubrik": "justiz",
+   "titel": "5.754 Cyber-Vorfälle in Mauritius bis Anfang November gemeldet",
+   "status": "aktiv",
+   "erstellt": "2026-12-11T12:00:00+04:00",
+   "aktualisiert": "2026-12-11T12:00:00+04:00",
+   "gewicht": 3,
+   "ort": "Mauritius",
+   "updates": [
+    {
+     "zeit": "2026-12-11T12:00:00+04:00",
+     "nurDatum": false,
+     "titel": "5.754 Cyber-Vorfälle in Mauritius bis Anfang November gemeldet",
+     "text": "Zwischen dem 1. Januar und dem 5. November 2026 sind auf Mauritius 5.754 Vorfälle im Zusammenhang mit Cyberkriminalität registriert worden. Die Zahlen veröffentlichte das Regierungsinformationsbüro GIS.\n\nDie Behörden setzen deshalb auf Aufklärung. Die Kampagne „Kone ki pe poste! Lor rezo sosio“ läuft seit dem 6. November und wirbt für einen verantwortungsvollen Umgang mit sozialen Netzwerken.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/cybercriminalite-5-754-incidents-signales-en-dix-mois-a-maurice/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "5 754 incidents de cybercriminalité signalés à Maurice jusqu’en novembre",
+       "text": "Maurice a enregistré 5 754 incidents liés à la cybercriminalité entre le 1er janvier et le 5 novembre 2026, selon le Government Information Service.\n\nLes autorités misent sur la sensibilisation. La campagne « Kone ki pe poste ! Lor rezo sosio », lancée le 6 novembre, promeut un usage responsable des réseaux sociaux."
+      },
+      "en": {
+       "titel": "5,754 cybercrime incidents reported in Mauritius up to early November",
+       "text": "Mauritius recorded 5,754 cybercrime incidents between 1 January and 5 November 2026, according to the Government Information Service.\n\nAuthorities are focusing on awareness. The campaign \"Kone ki pe poste! Lor rezo sosio\", launched on 6 November, promotes responsible use of social networks."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sind zwischen dem 1. Januar und dem 5. November 2026 insgesamt 5.754 Fälle von Cyberkriminalität gemeldet worden. Das geht aus Zahlen des Regierungsinformationsbüros GIS hervor. Die Behörden setzen deshalb auf Aufklärung. Die Kampagne „Kone ki pe poste“ wirbt seit dem 6. November für einen verantwortungsvollen Umgang mit sozialen Netzwerken.",
+       "stichpunkte": [
+        "5.754 Cyber-Vorfälle bis 5. November",
+        "Zahlen des Regierungsinformationsbüros GIS",
+        "Kampagne für verantwortungsvolle Nutzung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice a enregistré 5 754 incidents de cybercriminalité entre le 1er janvier et le 5 novembre. Ces chiffres viennent du Government Information Service. Les autorités misent sur la sensibilisation. La campagne « Kone ki pe poste ! » promeut depuis le 6 novembre un usage responsable des réseaux sociaux.",
+       "stichpunkte": [
+        "5 754 incidents jusqu’au 5 novembre",
+        "Chiffres du GIS",
+        "Campagne pour un usage responsable"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius recorded 5,754 cybercrime incidents between the first of January and the fifth of November. The figures come from the Government Information Service. Authorities are focusing on awareness. The campaign \"Kone ki pe poste\" has promoted responsible use of social networks since 6 November.",
+       "stichpunkte": [
+        "5,754 incidents up to 5 November",
+        "Figures from the GIS",
+        "Campaign for responsible use"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "chouchou-preis",
    "rubrik": "wirtschaft",
@@ -337,7 +397,7 @@
    "id": "finanzstabilitaet-notenbank",
    "rubrik": "wirtschaft",
    "titel": "Banque de Maurice: Finanzsystem widerstandsfähig, aber Schwachstellen bei Haushalten",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-08T12:00:00+04:00",
    "aktualisiert": "2026-12-08T12:00:00+04:00",
    "gewicht": 4,
@@ -516,13 +576,61 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Erneute Vorwarnung für Regen am Mittwoch im Nordwesten und Norden",
+   "titel": "Zyklon Bertrand entfernt sich von Mauritius",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-09T06:00:00+04:00",
+   "aktualisiert": "2026-12-11T12:00:00+04:00",
    "gewicht": 3,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-11T12:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Zyklon Bertrand entfernt sich von Mauritius",
+     "text": "Laut Wetterdienst Vacoas vom Freitag, 11. Dezember, entfernt sich der intensive tropische Zyklon Bertrand von Mauritius. Er befand sich rund 2.395 Kilometer ostnordöstlich der Insel und etwa 500 Kilometer ostsüdöstlich von Diego Garcia.\n\nFür den Freitagnachmittag sind im Nordwesten, Westen und auf den Hochlagen des Zentrums vereinzelte Schauer vorhergesagt. Der Rest der Insel bleibt überwiegend bewölkt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/meteo-le-cyclone-tropical-intense-bertrand-seloigne-des-averses-prevues-ce-vendredi-apres-midi/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le cyclone Bertrand s’éloigne de Maurice",
+       "text": "Selon la station météo de Vacoas, le cyclone tropical intense Bertrand s’éloigne de Maurice. Vendredi 11 décembre, il se trouvait à environ 2 395 kilomètres à l’est-nord-est de l’île et à près de 500 kilomètres à l’est-sud-est de Diego Garcia.\n\nVendredi après-midi, des averses éparses sont attendues dans le nord-ouest, l’ouest et sur les hauteurs du centre."
+      },
+      "en": {
+       "titel": "Cyclone Bertrand moves away from Mauritius",
+       "text": "According to the Vacoas weather station, intense tropical cyclone Bertrand is moving away from Mauritius. On Friday 11 December it was about 2,395 km east-north-east of the island and close to 500 km east-south-east of Diego Garcia.\n\nIn the Friday afternoon, scattered showers are expected in the north-west, the west and the central heights."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der intensive tropische Zyklon Bertrand entfernt sich von Mauritius. Laut Wetterdienst liegt er rund 2.395 Kilometer ostnordöstlich der Insel. Am Freitagnachmittag sind im Nordwesten und Westen vereinzelte Schauer zu erwarten. Zuvor hatte der Wetterdienst vor starken Regenfällen gewarnt.",
+       "stichpunkte": [
+        "Zyklon Bertrand entfernt sich",
+        "Rund 2.395 km ostnordöstlich",
+        "Vereinzelte Schauer am Freitagnachmittag"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le cyclone tropical intense Bertrand s’éloigne de Maurice. Selon la station météo, il se trouve à environ 2 395 kilomètres à l’est-nord-est de l’île. Vendredi après-midi, des averses éparses sont attendues dans le nord-ouest et l’ouest. Auparavant, la station avait annoncé de fortes pluies.",
+       "stichpunkte": [
+        "Le cyclone Bertrand s’éloigne",
+        "Environ 2 395 km à l’est-nord-est",
+        "Averses éparses vendredi après-midi"
+       ]
+      },
+      "en": {
+       "sprechtext": "Intense tropical cyclone Bertrand is moving away from Mauritius. According to the weather station, it lies about 2,395 kilometres east-north-east of the island. On Friday afternoon, scattered showers are expected in the north-west and west. Earlier, the weather service had warned of heavy rain.",
+       "stichpunkte": [
+        "Cyclone Bertrand moving away",
+        "About 2,395 km east-north-east",
+        "Scattered showers Friday afternoon"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-09T06:00:00+04:00",
      "nurDatum": false,
@@ -4900,7 +5008,7 @@
    "id": "staatsschulden",
    "rubrik": "wirtschaft",
    "titel": "Zinszahlungen des Staates sollen auf 32,6 Milliarden Rupien steigen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-08T13:00:00+04:00",
    "warTop": false,
@@ -7315,10 +7423,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-11T11:35:00+04:00",
-  "de": "Chouchou hat sich binnen eines Monats auf 55 Rupien je Pfund verteuert. Die Polizei sucht einen seit Oktober vermissten 12-Jährigen. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "Le chouchou a grimpé à 55 roupies la livre en un mois. La police recherche un garçon de 12 ans disparu depuis octobre. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "Chouchou has risen to Rs 55 per pound within a month. Police are searching for a 12-year-old boy missing since October. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-11T15:50:00+04:00",
+  "de": "Zyklon Bertrand entfernt sich von Mauritius, im Nordwesten und Westen sind am Nachmittag vereinzelte Schauer zu erwarten. Das Regierungsinformationsbüro meldet 5.754 Cyber-Vorfälle bis Anfang November. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "Le cyclone Bertrand s’éloigne de Maurice ; des averses éparses sont attendues vendredi après-midi. Le GIS fait état de 5 754 incidents de cybercriminalité jusqu’au 5 novembre. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "Cyclone Bertrand is moving away from Mauritius, with scattered showers expected in the north-west and west in the afternoon. The Government Information Service reports 5,754 cybercrime incidents up to early November. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
