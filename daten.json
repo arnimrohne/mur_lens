@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-11T15:50:00+04:00",
- "laeufe": 87,
+ "stand": "2026-12-11T17:20:00+04:00",
+ "laeufe": 88,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -7423,8 +7423,8 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-11T15:50:00+04:00",
-  "de": "Zyklon Bertrand entfernt sich von Mauritius, im Nordwesten und Westen sind am Nachmittag vereinzelte Schauer zu erwarten. Das Regierungsinformationsbüro meldet 5.754 Cyber-Vorfälle bis Anfang November. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "zeit": "2026-12-11T17:20:00+04:00",
+  "de": "Zyklon Bertrand entfernt sich von Mauritius, am Nachmittag sind vereinzelte Schauer im Nordwesten und Westen zu erwarten. Das Regierungsinformationsbüro meldet 5.754 Cyber-Vorfälle bis Anfang November. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
   "fr": "Le cyclone Bertrand s’éloigne de Maurice ; des averses éparses sont attendues vendredi après-midi. Le GIS fait état de 5 754 incidents de cybercriminalité jusqu’au 5 novembre. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
   "en": "Cyclone Bertrand is moving away from Mauritius, with scattered showers expected in the north-west and west in the afternoon. The Government Information Service reports 5,754 cybercrime incidents up to early November. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
