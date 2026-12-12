@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-12T17:20:00+04:00",
- "laeufe": 94,
+ "stand": "2026-12-12T21:40:00+04:00",
+ "laeufe": 95,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -576,13 +576,65 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Zyklon Bertrand entfernt sich von Mauritius",
+   "titel": "Zyklon Bertrand nähert sich Rodrigues",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-11T12:00:00+04:00",
+   "aktualisiert": "2026-12-12T16:15:00+04:00",
    "gewicht": 3,
-   "ort": "Mauritius",
+   "ort": "Rodrigues",
    "updates": [
+    {
+     "zeit": "2026-12-12T16:15:00+04:00",
+     "nurDatum": false,
+     "titel": "Zyklon Bertrand nähert sich Rodrigues",
+     "text": "Der intensive tropische Wirbelsturm Bertrand lag am Samstag um 16 Uhr rund 1.160 Kilometer nordöstlich von Rodrigues. Er zieht mit etwa 20 Kilometern pro Stunde nach Südwesten und nähert sich der Region Rodrigues allmählich.\n\nDer Wetterdienst in Vacoas veröffentlicht laufend neue Bulletins und Prognosen zur Zugbahn.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/rodrigues-le-cyclone-tropical-intense-bertrand-1-160-km-de-lile"
+      },
+      {
+       "name": "Wetterdienst Mauritius",
+       "url": "https://metservice.intnet.mu/current-cyclone.php"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le cyclone Bertrand se rapproche de Rodrigues",
+       "text": "Le cyclone tropical intense Bertrand se trouvait samedi à 16 heures à environ 1 160 km au nord-est de Rodrigues. Il se déplace vers le sud-ouest à environ 20 km/h et se rapproche progressivement de la région de Rodrigues.\n\nLe service météorologique de Vacoas publie régulièrement de nouveaux bulletins et prévisions sur sa trajectoire."
+      },
+      "en": {
+       "titel": "Cyclone Bertrand approaches Rodrigues",
+       "text": "At 4 pm on Saturday, intense tropical cyclone Bertrand was about 1,160 km north-east of Rodrigues. It is moving south-west at roughly 20 km/h and is gradually approaching the Rodrigues region.\n\nThe Vacoas meteorological station issues regular new bulletins and track forecasts."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der intensive Wirbelsturm Bertrand lag am Samstagnachmittag rund 1.160 Kilometer nordöstlich von Rodrigues. Er zieht mit etwa 20 Kilometern pro Stunde nach Südwesten und nähert sich der Inselgruppe allmählich.",
+       "stichpunkte": [
+        "Zyklon Bertrand 1.160 km nordöstlich von Rodrigues",
+        "Zugrichtung Südwesten, rund 20 km/h",
+        "Wetterdienst gibt laufend neue Bulletins aus"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le cyclone intense Bertrand se trouvait samedi après-midi à environ mille cent soixante kilomètres au nord-est de Rodrigues. Il se dirige vers le sud-ouest à environ vingt kilomètres par heure.",
+       "stichpunkte": [
+        "Cyclone Bertrand à 1 160 km au nord-est de Rodrigues",
+        "Trajectoire sud-ouest, environ 20 km/h",
+        "Nouveaux bulletins du service météo"
+       ]
+      },
+      "en": {
+       "sprechtext": "Intense tropical cyclone Bertrand was on Saturday afternoon about one thousand one hundred and sixty kilometres north-east of Rodrigues. It is moving south-west at about twenty kilometres an hour.",
+       "stichpunkte": [
+        "Cyclone Bertrand 1,160 km north-east of Rodrigues",
+        "Track south-west at about 20 km/h",
+        "Weather service issues new bulletins"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-11T12:00:00+04:00",
      "nurDatum": false,
@@ -3179,12 +3231,106 @@
   },
   {
    "id": "tourismus-zahlen",
-   "aktualisiert": "2026-12-10T12:00:00+04:00",
+   "aktualisiert": "2026-12-11T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Mehr als 1,3 Millionen Touristen bis November",
+   "titel": "Tourismuseinnahmen bis Oktober um 16,4 Prozent gestiegen",
    "updates": [
+    {
+     "zeit": "2026-12-11T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Tourismuseinnahmen bis Oktober um 16,4 Prozent gestiegen",
+     "text": "Die Tourismuseinnahmen lagen von Januar bis Oktober 2026 bei 94,52 Milliarden Rupien. Das sind 16,4 Prozent oder 13,34 Milliarden Rupien mehr als im gleichen Zeitraum 2025 mit 81,18 Milliarden Rupien.\n\nJeder Monat zwischen Januar und Oktober lag über dem entsprechenden Vorjahresmonat. Die höchsten Einnahmen brachten Januar mit 11,29 und Oktober mit 10,9 Milliarden Rupien.",
+     "quellen": [
+      {
+       "name": "News on Sunday (newsmoris)",
+       "url": "https://newsmoris.com/mauritius-tourism-receipts-surge-16-4-to-rs-94-52-billion-in-first-10-months-of-2026/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Recettes touristiques en hausse de 16,4 % jusqu’en octobre",
+       "text": "Les recettes touristiques de janvier à octobre 2026 atteignent Rs 94,52 milliards. Cela représente 16,4 % ou Rs 13,34 milliards de plus que sur la même période de 2025 (Rs 81,18 milliards).\n\nChaque mois de janvier à octobre a dépassé le mois correspondant de l’année précédente. Janvier (Rs 11,29 milliards) et octobre (Rs 10,9 milliards) ont été les mois les plus rentables."
+      },
+      "en": {
+       "titel": "Tourism receipts up 16.4% to October",
+       "text": "Tourism receipts from January to October 2026 reached Rs 94.52 billion. That is 16.4% or Rs 13.34 billion more than in the same period of 2025 (Rs 81.18 billion).\n\nEvery month from January to October beat the same month of the previous year. January (Rs 11.29 billion) and October (Rs 10.9 billion) were the strongest months."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Tourismuseinnahmen steigen deutlich. Von Januar bis Oktober kamen 94,52 Milliarden Rupien herein, 16,4 Prozent mehr als im Vorjahreszeitraum. Jeder Monat lag über dem Vorjahresmonat.",
+       "stichpunkte": [
+        "Einnahmen Januar bis Oktober: 94,52 Milliarden Rupien",
+        "Plus 16,4 Prozent zum Vorjahr",
+        "Jeder Monat über dem Vorjahresmonat"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les recettes touristiques augmentent nettement. De janvier à octobre, elles atteignent quatre-vingt-quatorze milliards cinq cent vingt millions de roupies, soit seize virgule quatre pour cent de plus. Chaque mois dépasse celui de l’année précédente.",
+       "stichpunkte": [
+        "Recettes de janvier à octobre : 94,52 milliards",
+        "Hausse de 16,4 % sur un an",
+        "Chaque mois au-dessus de l’année précédente"
+       ]
+      },
+      "en": {
+       "sprechtext": "Tourism receipts are rising sharply. From January to October they reached ninety-four point five two billion rupees, sixteen point four per cent more than a year earlier. Every month beat the same month last year.",
+       "stichpunkte": [
+        "January to October receipts: Rs 94.52 billion",
+        "Up 16.4 per cent on last year",
+        "Every month above the previous year"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rs",
+       "fr": "Md Rs",
+       "en": "bn Rs"
+      },
+      "titel": {
+       "de": "Tourismuseinnahmen Januar bis Oktober",
+       "fr": "Recettes touristiques de janvier à octobre",
+       "en": "Tourism receipts January to October"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "+16,4 %",
+        "fr": "+16,4 %",
+        "en": "+16.4%"
+       },
+       "text": {
+        "de": "gegenüber dem Vorjahreszeitraum",
+        "fr": "par rapport à la même période",
+        "en": "compared with the same period last year"
+       }
+      },
+      "werte": [
+       {
+        "wert": 81.18,
+        "label": {
+         "de": "Jan.–Okt. 2025",
+         "fr": "janv.–oct. 2025",
+         "en": "Jan–Oct 2025"
+        }
+       },
+       {
+        "wert": 94.52,
+        "hervor": true,
+        "label": {
+         "de": "Jan.–Okt. 2026",
+         "fr": "janv.–oct. 2026",
+         "en": "Jan–Oct 2026"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "newsmoris"
+     }
+    },
     {
      "zeit": "2026-12-10T12:00:00+04:00",
      "nurDatum": false,
@@ -3296,12 +3442,64 @@
   },
   {
    "id": "usafrica-gipfel",
-   "aktualisiert": "2026-11-23T12:00:00+04:00",
+   "aktualisiert": "2026-12-09T12:00:00+04:00",
    "erstellt": "2026-11-23T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "archiv",
-   "titel": "In zwei Wochen: U.S.-Africa Business Summit auf Mauritius",
+   "titel": "U.S.-Africa Business Summit: Abschlüsse über rund 5,9 Milliarden Dollar",
    "updates": [
+    {
+     "zeit": "2026-12-09T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "U.S.-Africa Business Summit: Abschlüsse über rund 5,9 Milliarden Dollar",
+     "text": "Zum Abschluss des Gipfels am Mittwoch, dem 9. Dezember, nannte Außenminister Ramful Geschäfte und Zusagen über rund 5,9 Milliarden Dollar. Laut Ministerium sollen davon rund eine Milliarde Dollar mögliche Investitionen des Privatsektors auf Mauritius sein.\n\nEin großer Teil der Transaktionen soll über das Finanzzentrum Mauritius laufen. Wie viel davon tatsächlich umgesetzt wird, bleibt abzuwarten.",
+     "quellen": [
+      {
+       "name": "News on Sunday (newsmoris)",
+       "url": "https://newsmoris.com/mauritius-secures-1-billion-potential-investment-as-us-africa-summit-closes-successfully/"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/u-s-africa-business-summit-2026-les-59-milliards-de-dollars-annonces-peuvent-ils-transformer-les-ambitions/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "U.S.-Africa Business Summit : accords pour environ 5,9 milliards de dollars",
+       "text": "À la clôture du sommet mercredi 9 décembre, le ministre des Affaires étrangères a annoncé des accords et engagements d’environ 5,9 milliards de dollars. Selon le ministère, environ un milliard de dollars d’investissements privés potentiels concernent l’île Maurice.\n\nUne grande partie des transactions doit passer par le Centre financier international de Maurice. Reste à savoir ce qui sera concrétisé."
+      },
+      "en": {
+       "titel": "U.S.-Africa Business Summit: deals worth about $5.9 billion",
+       "text": "At the close of the summit on Wednesday 9 December, the foreign minister announced deals and commitments worth about $5.9 billion. According to the ministry, about $1 billion of potential private-sector investment is earmarked for Mauritius.\n\nA large share of the transactions is to be structured through the Mauritius International Financial Centre. What will actually be delivered remains to be seen."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zum Abschluss des U.S.-Africa Business Summit nannte Außenminister Ramful Abkommen und Zusagen über rund 5,9 Milliarden Dollar. Für Mauritius sind etwa eine Milliarde Dollar mögliche Investitionen vorgesehen. Ob das Geld tatsächlich fließt, bleibt abzuwarten. Zuvor war der Gipfel nur angekündigt.",
+       "stichpunkte": [
+        "Abkommen über rund 5,9 Milliarden Dollar",
+        "Rund 1 Milliarde Dollar für Mauritius möglich",
+        "Geld soll über das Finanzzentrum laufen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Lors de la clôture du sommet, le ministre Ramful a annoncé des accords d’environ cinq virgule neuf milliards de dollars. Environ un milliard de dollars d’investissements privés pourraient revenir à l’île Maurice. Reste à savoir ce qui sera concrétisé. Auparavant, le sommet était seulement annoncé.",
+       "stichpunkte": [
+        "Accords d’environ 5,9 milliards de dollars",
+        "Environ 1 milliard de dollars pour Maurice",
+        "Transactions via le centre financier"
+       ]
+      },
+      "en": {
+       "sprechtext": "At the close of the summit, minister Ramful announced deals worth about five point nine billion dollars. About one billion dollars of potential private-sector investment could go to Mauritius. What will materialise remains to be seen. Earlier, the summit had only been announced.",
+       "stichpunkte": [
+        "Deals worth about 5.9 billion dollars",
+        "About 1 billion dollars possible for Mauritius",
+        "Transactions via the financial centre"
+       ]
+      }
+     }
+    },
     {
      "i18n": {
       "en": {
@@ -3332,7 +3530,8 @@
      "titel": "In zwei Wochen: U.S.-Africa Business Summit auf Mauritius",
      "zeit": "2026-11-23T12:00:00+04:00"
     }
-   ]
+   ],
+   "ort": "Mauritius"
   },
   {
    "id": "vision-2050",
@@ -3371,7 +3570,7 @@
    "aktualisiert": "2026-12-05T12:00:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Leichte Entspannung bei zwei Reservoirs trotz Regen",
    "updates": [
     {
@@ -3906,7 +4105,6 @@
      "zeit": "2026-11-12T12:00:00+04:00"
     }
    ],
-   "top": true,
    "warTop": true,
    "topSeit": "2026-11-27T13:50:00+04:00",
    "dossier": "wasserversorgung",
@@ -4713,7 +4911,7 @@
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-12T08:00:00+04:00",
-   "warTop": false,
+   "warTop": true,
    "updates": [
     {
      "zeit": "2026-12-12T08:00:00+04:00",
@@ -5051,7 +5249,9 @@
     }
    ],
    "gewicht": 5,
-   "ort": "Mauritius"
+   "ort": "Mauritius",
+   "top": true,
+   "topSeit": "2026-12-12T21:40:00+04:00"
   },
   {
    "id": "staatsschulden",
@@ -5909,12 +6109,106 @@
   {
    "id": "stromreserve-ceb",
    "rubrik": "wirtschaft",
-   "status": "archiv",
-   "titel": "Gelbe Alarmstufe galt bis Donnerstagabend",
+   "status": "aktiv",
+   "titel": "CEB: Reserve im Sommer nur 10 Megawatt, 80 Megawatt sollen dazukommen",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-10T12:00:00+04:00",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-10T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "CEB: Reserve im Sommer nur 10 Megawatt, 80 Megawatt sollen dazukommen",
+     "text": "Laut dem Stromversorger CEB liegt die Reserve im Sommer bei nur 10 Megawatt: Der Bedarf wird auf 600 Megawatt geschätzt, verfügbar sind rund 610. Ein 20-Megawatt-Block im Kraftwerk Nicolay ist ausgefallen.\n\nBis Ende Dezember sollen rund 80 Megawatt zusätzlich ins Netz kommen, sodass die Kapazität auf etwa 660 Megawatt steigt. Der Spitzenbedarf wird im Februar 2027 auf 600 bis 610 Megawatt geschätzt.",
+     "quellen": [
+      {
+       "name": "News on Sunday (newsmoris)",
+       "url": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+      },
+      {
+       "name": "News on Sunday (newsmoris)",
+       "url": "https://newsmoris.com/central-electricity-board-boosts-supply-by-80-mw-ahead-of-summer-peak/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "CEB : réserve de 10 MW seulement en été, 80 MW supplémentaires prévus",
+       "text": "Selon la CEB, la réserve d’électricité ne sera que de 10 MW cet été : la demande est estimée à 600 MW pour 610 MW disponibles. Un groupe de 20 MW de la centrale de Nicolay est en panne.\n\nD’ici fin décembre, environ 80 MW supplémentaires doivent être raccordés, ce qui porterait la capacité à environ 660 MW. La pointe de consommation est attendue entre 600 et 610 MW en février 2027."
+      },
+      "en": {
+       "titel": "CEB: summer reserve only 10 MW, 80 MW to be added",
+       "text": "According to the CEB, the summer reserve margin is just 10 MW: demand is estimated at 600 MW against about 610 MW available. A 20 MW unit at the Nicolay power station is out of service.\n\nAbout 80 MW more is to be added by the end of December, lifting capacity to roughly 660 MW. Peak demand is expected at 600 to 610 MW in February 2027."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Stromversorger CEB rechnet im Sommer mit einer Reserve von nur zehn Megawatt. Ein Block im Kraftwerk Nicolay ist ausgefallen. Bis Ende Dezember sollen rund 80 Megawatt zusätzlich ins Netz. Zuvor hatte die CEB bis Donnerstagabend eine gelbe Alarmstufe ausgerufen.",
+       "stichpunkte": [
+        "Reserve im Sommer nur 10 Megawatt",
+        "Plus rund 80 Megawatt bis Ende Dezember",
+        "Spitzenbedarf Februar 2027: 600 bis 610 MW"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Selon la CEB, la réserve d’été n’est que de dix mégawatts. Une unité de la centrale de Nicolay est en panne. D’ici fin décembre, environ quatre-vingts mégawatts supplémentaires doivent arriver sur le réseau. Auparavant, une alerte jaune avait été lancée jusqu’à jeudi soir.",
+       "stichpunkte": [
+        "Réserve d’été : seulement dix mégawatts",
+        "Environ quatre-vingts mégawatts d’ici fin décembre",
+        "Pointe attendue en février 2027 : 600 à 610 MW"
+       ]
+      },
+      "en": {
+       "sprechtext": "According to the CEB, the summer reserve is only ten megawatts. A unit at the Nicolay power station is out of service. About eighty megawatts more are to join the grid by the end of December. Earlier, a yellow alert had been in place until Thursday evening.",
+       "stichpunkte": [
+        "Summer reserve only ten megawatts",
+        "About eighty megawatts more by end of December",
+        "Peak expected February 2027: 600 to 610 MW"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "MW",
+      "titel": {
+       "de": "Erzeugungskapazität",
+       "fr": "Capacité de production",
+       "en": "Generating capacity"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "rund 660 MW",
+        "fr": "environ 660 MW",
+        "en": "about 660 MW"
+       },
+       "text": {
+        "de": "nach dem Ausbau (geplant)",
+        "fr": "après extension (prévu)",
+        "en": "after expansion (planned)"
+       }
+      },
+      "werte": [
+       {
+        "wert": 580,
+        "label": {
+         "de": "heute",
+         "fr": "aujourd’hui",
+         "en": "today"
+        }
+       },
+       {
+        "wert": 660,
+        "hervor": true,
+        "label": {
+         "de": "Ende Dezember (geplant)",
+         "fr": "fin décembre (prévu)",
+         "en": "end of December (planned)"
+        }
+       }
+      ],
+      "max": 700,
+      "quelle": "CEB (laut newsmoris)"
+     }
+    },
     {
      "zeit": "2026-12-04T12:00:00+04:00",
      "nurDatum": true,
@@ -6183,7 +6477,8 @@
      }
     }
    ],
-   "dossier": "energie-ceb"
+   "dossier": "energie-ceb",
+   "ort": "Mauritius"
   },
   {
    "id": "muelldeponie-mare-chicose",
@@ -7104,12 +7399,64 @@
   {
    "id": "verkehrstote-punktesystem",
    "rubrik": "alltag",
-   "status": "archiv",
+   "status": "aktiv",
    "gewicht": 3,
-   "titel": "143 Verkehrstote: Kritik am Punktesystem im Führerschein",
+   "titel": "148 Verkehrstote bis 11. Dezember – Poudre-d’Or: drei Tote nach Motorradunfall",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-11T12:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-11T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "148 Verkehrstote bis 11. Dezember – Poudre-d’Or: drei Tote nach Motorradunfall",
+     "text": "Laut Angaben vom 11. Dezember sind in diesem Jahr auf Mauritius bereits 148 Menschen im Straßenverkehr gestorben. Die Polizei und Verbände warnen vor Alkohol und Drogen am Steuer, besonders in der Ferienzeit.\n\nAm Donnerstagabend, dem 10. Dezember, kamen bei Poudre-d’Or drei Menschen ums Leben, als zwei Motorräder zusammenstießen. Zwei Mitfahrerinnen wurden schwer verletzt. Die Ermittlungen laufen.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/148-deces-sur-nos-routes-au-11-decembre-le-si-boodhun-ne-laissez-jamais-lalcool-ou-la-drogue-prendre"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/accident-a-poudre-dor-deux-motocyclistes-tues-deux-passageres-gravement-blessees/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "148 décès sur les routes au 11 décembre ; trois morts à Poudre-d’Or",
+       "text": "Au 11 décembre, 148 personnes sont mortes sur les routes de Maurice cette année. Les autorités et les associations appellent à ne pas conduire sous l’effet de l’alcool ou de drogues, surtout pendant les fêtes.\n\nJeudi soir, le 10 décembre, trois personnes ont perdu la vie à Poudre-d’Or dans la collision de deux motos. Deux passagères sont grièvement blessées. L’enquête se poursuit."
+      },
+      "en": {
+       "titel": "148 road deaths as of 11 December; three killed at Poudre-d’Or",
+       "text": "As of 11 December, 148 people have died on Mauritian roads this year. Authorities and associations urge drivers not to drive under the influence of alcohol or drugs, especially during the holidays.\n\nOn the evening of Thursday 10 December, three people died at Poudre-d’Or in a collision between two motorbikes. Two pillion passengers were seriously injured. The investigation is ongoing."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bis zum 11. Dezember sind in diesem Jahr auf Mauritius 148 Menschen im Straßenverkehr gestorben. Am Donnerstagabend kamen bei Poudre-d’Or drei Menschen ums Leben, als zwei Motorräder zusammenstießen. Die Ermittlungen laufen. Zuvor hatte man 143 Verkehrstote gezählt.",
+       "stichpunkte": [
+        "148 Verkehrstote bis 11. Dezember",
+        "Drei Tote bei Motorradunfall in Poudre-d’Or",
+        "Warnung vor Alkohol und Drogen am Steuer"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Au onze décembre, cent quarante-huit personnes sont mortes sur les routes cette année. Jeudi soir, trois personnes ont péri à Poudre-d’Or dans la collision de deux motos. L’enquête se poursuit. Auparavant, on comptait cent quarante-trois décès.",
+       "stichpunkte": [
+        "Cent quarante-huit décès au onze décembre",
+        "Trois morts à Poudre-d’Or",
+        "Alerte : alcool et drogue au volant"
+       ]
+      },
+      "en": {
+       "sprechtext": "As of the eleventh of December, one hundred and forty-eight people have died on the roads this year. On Thursday evening, three people were killed at Poudre-d’Or when two motorbikes collided. The investigation is ongoing. Earlier, one hundred and forty-three deaths had been counted.",
+       "stichpunkte": [
+        "148 road deaths as of 11 December",
+        "Three killed in Poudre-d’Or motorbike crash",
+        "Warning: alcohol and drugs at the wheel"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-04T12:00:00+04:00",
      "nurDatum": true,
@@ -7158,7 +7505,8 @@
       }
      }
     }
-   ]
+   ],
+   "ort": "Mauritius"
   },
   {
    "id": "treibstoff-steuern-subventionen",
@@ -7336,54 +7684,175 @@
      }
     }
    ]
+  },
+  {
+   "id": "psac-2026",
+   "rubrik": "soziales",
+   "titel": "PSAC 2026: Erfolgsquote sinkt auf 74,22 Prozent",
+   "status": "aktiv",
+   "erstellt": "2026-12-11T12:00:00+04:00",
+   "aktualisiert": "2026-12-11T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-11T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "PSAC 2026: Erfolgsquote sinkt auf 74,22 Prozent",
+     "text": "Beim ersten Durchgang des Grundschulabschlusses PSAC 2026 haben 10.163 von 13.693 Prüflingen bestanden. Die Quote liegt bei 74,22 Prozent, rund 2,7 Prozentpunkte unter dem Vorjahreswert von 76,90 Prozent vor den Nachprüfungen.\n\nLaut Prüfungsbehörde MES liegt Rodrigues mit 81,71 Prozent vorn, die Insel Mauritius erreicht 73,68 Prozent. Auch zwischen einzelnen Schulen, besonders in Einrichtungen des ZEP-Förderprogramms, gibt es große Unterschiede.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/psac-2026-3530-ecoliers-sur-13693-echouent"
+      },
+      {
+       "name": "News on Sunday (newsmoris)",
+       "url": "https://newsmoris.com/national-psac-pass-rate-dips-to-74-22-while-rodrigues-tops-regional-results/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "PSAC 2026 : le taux de réussite recule à 74,22 %",
+       "text": "Sur 13 693 candidats du PSAC 2026, 10 163 ont réussi au premier passage, soit un taux de 74,22 %. Ce chiffre est d’environ 2,7 points inférieur à celui de 2025 avant les sessions de rattrapage, qui s’établissait à 76,90 %.\n\nSelon l’examinateur MES, Rodrigues est en tête avec 81,71 %, tandis que l’île Maurice atteint 73,68 %. Les écarts entre établissements, notamment dans les écoles du dispositif ZEP, sont aussi importants."
+      },
+      "en": {
+       "titel": "PSAC 2026: pass rate falls to 74.22%",
+       "text": "Of 13,693 candidates in the 2026 PSAC, 10,163 passed at the first attempt, a rate of 74.22%. That is about 2.7 percentage points below the 2025 figure of 76.90% before resits.\n\nAccording to the MES exam body, Rodrigues leads with 81.71%, while the island of Mauritius reached 73.68%. Differences between individual schools, especially in ZEP programme schools, are also large."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Beim Grundschulabschluss PSAC haben in diesem Jahr 74,22 Prozent der Kinder bestanden. Das sind 10.163 von 13.693 Prüflingen. Im Vorjahr lag die Quote vor den Nachprüfungen bei 76,90 Prozent. Rodrigues liegt mit 81,71 Prozent vorn, auf der Insel Mauritius waren es 73,68 Prozent.",
+       "stichpunkte": [
+        "PSAC 2026: 74,22 Prozent bestanden",
+        "10.163 von 13.693 Prüflingen",
+        "Rodrigues vorn mit 81,71 Prozent"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le taux de réussite au PSAC 2026 atteint 74,22 pour cent. Cela représente 10 163 candidats sur 13 693. L’année dernière, le taux était de 76,90 pour cent avant les rattrapages. Rodrigues est en tête avec 81,71 pour cent, l’île Maurice atteint 73,68 pour cent.",
+       "stichpunkte": [
+        "PSAC 2026 : 74,22 pour cent de réussite",
+        "10 163 candidats sur 13 693",
+        "Rodrigues en tête avec 81,71 pour cent"
+       ]
+      },
+      "en": {
+       "sprechtext": "The pass rate for the 2026 PSAC is 74.22 percent. That is 10,163 candidates out of 13,693. Last year it stood at 76.90 percent before the resits. Rodrigues leads with 81.71 percent, the island of Mauritius reached 73.68 percent.",
+       "stichpunkte": [
+        "PSAC 2026: 74.22 per cent pass rate",
+        "10,163 of 13,693 candidates",
+        "Rodrigues leads with 81.71 per cent"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "PSAC-Erfolgsquote",
+       "fr": "Taux de réussite au PSAC",
+       "en": "PSAC pass rate"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "74,22 %",
+        "fr": "74,22 %",
+        "en": "74.22%"
+       },
+       "text": {
+        "de": "Erfolgsquote 2026",
+        "fr": "taux de réussite 2026",
+        "en": "pass rate 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 76.9,
+        "label": {
+         "de": "2025 (vor Nachprüfung)",
+         "fr": "2025 (avant rattrapage)",
+         "en": "2025 (before resits)"
+        }
+       },
+       {
+        "wert": 74.22,
+        "hervor": true,
+        "label": {
+         "de": "2026",
+         "fr": "2026",
+         "en": "2026"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "MES (laut newsmoris)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "amiante-ex-cha",
+   "rubrik": "soziales",
+   "titel": "Kabinett beschließt Hilfen für Asbest in ehemaligen CHA- und EDC-Häusern",
+   "status": "aktiv",
+   "erstellt": "2026-12-11T12:00:00+04:00",
+   "aktualisiert": "2026-12-11T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-11T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Kabinett beschließt Hilfen für Asbest in ehemaligen CHA- und EDC-Häusern",
+     "text": "Das Kabinett hat am Freitag Empfehlungen einer interministeriellen Kommission gebilligt. Sie betreffen frühere Wohnhäuser der CHA und der EDC, in denen Asbest gefunden wurde. Pro Wohnung sind 660.000 Rupien vorgesehen, unter anderem für Abriss, Wiederaufbauhilfe und vorübergehende Unterbringung.\n\nEine Erhebung von Statistics Mauritius vom April 2026 nennt 1.374 solcher Häuser mit Asbest. Auf 164 Grundstücken wurden zudem asbesthaltige Trümmer entdeckt.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/amiante-dans-les-maisons-ex-chaedc-une-enveloppe-de-rs-660-000-par-logement"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Amiante : le Conseil des ministres débloque Rs 660 000 par logement",
+       "text": "Le Conseil des ministres a approuvé vendredi les recommandations d’un comité interministériel sur l’amiante dans les anciennes maisons de la CHA et de l’EDC. Un montant de Rs 660 000 par logement est prévu, notamment pour la démolition, l’aide à la reconstruction et le relogement temporaire.\n\nUne enquête de Statistics Mauritius d’avril 2026 recense 1 374 maisons contenant de l’amiante. Des débris amiantés ont en outre été relevés sur 164 terrains."
+      },
+      "en": {
+       "titel": "Asbestos: cabinet approves Rs 660,000 per home for former CHA and EDC houses",
+       "text": "On Friday the Cabinet approved the recommendations of an inter-ministerial committee on asbestos in former CHA and EDC houses. Rs 660,000 per home is planned, covering demolition, rebuilding aid and temporary rehousing.\n\nA Statistics Mauritius survey from April 2026 counted 1,374 such houses containing asbestos. Asbestos debris was also found on 164 plots."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Kabinett hat am Freitag beschlossen, Asbest in früheren Wohnhäusern der CHA und der EDC zu beseitigen. Pro Wohnung sind 660.000 Rupien vorgesehen, für Abriss, Wiederaufbau und vorübergehende Unterkunft. Eine Erhebung vom April nennt 1.374 solcher Häuser mit Asbest.",
+       "stichpunkte": [
+        "Kabinett: 660.000 Rupien pro Wohnung",
+        "1.374 Häuser mit Asbest laut Erhebung",
+        "Abriss, Wiederaufbau, Übergangswohnung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Conseil des ministres a approuvé vendredi la prise en charge de l’amiante dans les anciennes maisons de la CHA et de l’EDC. Chaque logement reçoit 660 000 roupies, pour la démolition, la reconstruction et un relogement provisoire. Une enquête d’avril recense 1 374 maisons concernées.",
+       "stichpunkte": [
+        "Conseil des ministres : 660 000 roupies par logement",
+        "1 374 maisons contenant de l’amiante",
+        "Démolition, reconstruction, relogement"
+       ]
+      },
+      "en": {
+       "sprechtext": "On Friday the Cabinet approved measures for asbestos in former CHA and EDC houses. Each home receives 660,000 rupees, for demolition, rebuilding and temporary rehousing. An April survey counted 1,374 such houses.",
+       "stichpunkte": [
+        "Cabinet: 660,000 rupees per home",
+        "1,374 houses with asbestos per survey",
+        "Demolition, rebuilding, temporary housing"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
-  {
-   "id": "defi-gewalt",
-   "beschreibung": "Welche Antworten gibt es? Zum Aktionstag am 25. November.",
-   "datumText": "Sendewoche 23.–29.11.2026",
-   "hinzugefuegt": "2026-11-26T22:00:00+04:00",
-   "i18n": {
-    "en": {
-     "beschreibung": "What responses are there? Around the 25 November day of action.",
-     "datumText": "week of 23–29 Nov 2026",
-     "titel": "Au Cœur de l'Info: violence against women"
-    },
-    "fr": {
-     "beschreibung": "Quelles réponses ? Autour de la journée du 25 novembre.",
-     "datumText": "semaine du 23 au 29/11/2026",
-     "titel": "Au Cœur de l'Info : violences faites aux femmes"
-    }
-   },
-   "quelle": "Défi Media · Sendung",
-   "reihenfolge": 2,
-   "titel": "Au Cœur de l'Info: Gewalt an Frauen",
-   "url": "https://defimedia.info/au-coeur-de-linfo-quelles-reponses-aux-violences-faites-aux-femmes"
-  },
-  {
-   "id": "defi-world-knits",
-   "beschreibung": "Was wird aus den 450 betroffenen Familien?",
-   "datum": "2026-11-25T12:00:00+04:00",
-   "datumText": "25.11.2026",
-   "hinzugefuegt": "2026-11-26T22:00:00+04:00",
-   "i18n": {
-    "en": {
-     "beschreibung": "What future for the 450 families affected?",
-     "datumText": "25 Nov 2026",
-     "titel": "Au Cœur de l'Info: World Knits"
-    },
-    "fr": {
-     "beschreibung": "Quel avenir pour les 450 familles concernées ?",
-     "datumText": "25/11/2026",
-     "titel": "Au Cœur de l'Info : World Knits"
-    }
-   },
-   "quelle": "Défi Media · Sendung",
-   "reihenfolge": 1,
-   "titel": "Au Cœur de l'Info: World Knits",
-   "url": "https://defimedia.info/au-coeur-de-linfo-world-knits-quel-avenir-pour-les-familles-concernees"
-  },
   {
    "id": "kanal-lexpress",
    "beschreibung": "Videos der Tageszeitung L'Express.",
@@ -7429,102 +7898,13 @@
    "reihenfolge": 6,
    "titel": "MBC Online",
    "url": "https://www.youtube.com/@MBCOnlineMauritius/streams"
-  },
-  {
-   "id": "mbc-19h30",
-   "beschreibung": "Die Abendnachrichten des Staatsfernsehens als Aufzeichnung.",
-   "datum": "2026-11-25T19:30:00+04:00",
-   "datumText": "25.11.2026, 19:30 Uhr",
-   "hinzugefuegt": "2026-11-26T22:00:00+04:00",
-   "i18n": {
-    "en": {
-     "beschreibung": "The public broadcaster's evening news on replay.",
-     "datumText": "25 Nov 2026, 7:30 pm",
-     "titel": "The 7:30 pm news, 25 November"
-    },
-    "fr": {
-     "beschreibung": "Le journal du soir de la télévision publique en replay.",
-     "datumText": "25/11/2026, 19 h 30",
-     "titel": "Le 19h30 du 25 novembre"
-    }
-   },
-   "quelle": "MBC · Replay",
-   "reihenfolge": 0,
-   "titel": "Le 19h30 vom 25. November",
-   "url": "https://mbcradio.tv/replay/JT"
-  },
-  {
-   "id": "yt-chagos",
-   "beschreibung": "Hintergrund vom Frühjahr, als der Deal mit London scheiterte.",
-   "datumText": "ca. April 2026",
-   "hinzugefuegt": "2026-11-26T22:00:00+04:00",
-   "i18n": {
-    "en": {
-     "beschreibung": "Background from the spring, when the deal with London collapsed.",
-     "datumText": "c. April 2026",
-     "titel": "Chagos: Mauritius won't give up"
-    },
-    "fr": {
-     "beschreibung": "Contexte du printemps, quand l'accord avec Londres a échoué.",
-     "datumText": "vers avril 2026",
-     "titel": "Chagos : Maurice ne renonce pas"
-    }
-   },
-   "quelle": "YouTube · Hintergrund",
-   "reihenfolge": 5,
-   "titel": "Chagos: Mauritius gibt nicht auf",
-   "url": "https://www.youtube.com/watch?v=BEFnCuI-E_0"
-  },
-  {
-   "id": "yt-unruhen",
-   "beschreibung": "Hintergrund: Proteste nach Polizeischüssen im Oktober, auf Englisch.",
-   "datumText": "Oktober 2026",
-   "hinzugefuegt": "2026-11-26T22:00:00+04:00",
-   "i18n": {
-    "en": {
-     "beschreibung": "Background: protests after the police shooting in October, in English.",
-     "datumText": "October 2026",
-     "titel": "Curfew after the unrest"
-    },
-    "fr": {
-     "beschreibung": "Contexte : les manifestations après les tirs policiers d'octobre, en anglais.",
-     "datumText": "octobre 2026",
-     "titel": "Couvre-feu après les émeutes"
-    }
-   },
-   "quelle": "YouTube · Hintergrund",
-   "reihenfolge": 4,
-   "titel": "Ausgangssperre nach Unruhen",
-   "url": "https://www.youtube.com/watch?v=v334Nl_s2CE"
-  },
-  {
-   "id": "yt-wasser",
-   "beschreibung": "Wasser-Update Mauritius 2026, auf Englisch.",
-   "datumText": "2026, genaues Datum unbekannt",
-   "hinzugefuegt": "2026-11-26T22:00:00+04:00",
-   "i18n": {
-    "en": {
-     "beschreibung": "Mauritius water update 2026, in English.",
-     "datumText": "2026, exact date unknown",
-     "titel": "Reservoir levels dropping fast"
-    },
-    "fr": {
-     "beschreibung": "Point sur l'eau à Maurice en 2026, en anglais.",
-     "datumText": "2026, date exacte inconnue",
-     "titel": "Les réservoirs baissent vite"
-    }
-   },
-   "quelle": "YouTube",
-   "reihenfolge": 3,
-   "titel": "Stauseen sinken schnell",
-   "url": "https://www.youtube.com/watch?v=5yUhl2hw30Y"
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-12T17:20:00+04:00",
-  "de": "Das Parlament hat die gesetzliche Grundlage für die NCA beschlossen, die Verfassungsänderung erhielt 58 Ja-Stimmen. Eine Expertenkommission empfiehlt eine begrenzte Paar-Rente; die Regierung hat dies noch nicht gebilligt. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "Le Parlement a adopté les textes de la NCA, la révision constitutionnelle ayant recueilli 58 voix. Une commission d’experts recommande une pension de couple réduite, sans approbation du gouvernement. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "Parliament passed the NCA framework, with the constitutional amendment winning 58 votes. An expert commission recommends a reduced couple pension, which the government has not yet approved. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-12T21:40:00+04:00",
+  "de": "Der Wirbelsturm Bertrand nähert sich Rodrigues. Bei der Grundschulprüfung PSAC lag die Erfolgsquote 2026 bei 74,22 Prozent. Eine Expertenkommission hat Vorschläge zur Paar-Rente vorgelegt; die Regierung hat sie noch nicht gebilligt.",
+  "fr": "Le cyclone Bertrand se rapproche de Rodrigues. Au PSAC 2026, le taux de réussite atteint 74,22 %. Une commission d’experts a présenté des propositions sur la pension de couple ; le gouvernement ne les a pas encore approuvées.",
+  "en": "Cyclone Bertrand is approaching Rodrigues. The 2026 PSAC pass rate stands at 74.22%. An expert commission has put forward proposals on the couple's pension; the government has not yet approved them."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",

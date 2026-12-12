@@ -4036,5 +4036,17 @@
    }
   }
  ],
- "vorschlaege": []
+ "vorschlaege": [
+  {
+   "id": "lohnausgleich",
+   "titel": "Lohnausgleich",
+   "rubrik": "wirtschaft",
+   "grund": "Die Frage des Lohnausgleichs kehrt jedes Jahr zurück; Gewerkschaften und Regierung ringen um die Höhe.",
+   "themen": [
+    "compensation-salariale-2027"
+   ],
+   "rhythmus": "jaehrlich",
+   "vorgeschlagen": "2026-12-12T21:40:00+04:00"
+  }
+ ]
 }
