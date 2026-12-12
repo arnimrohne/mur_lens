@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-05T17:40:22+04:00",
+ "stand": "2026-12-12T21:53:57+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -4034,19 +4034,372 @@
      "fr": "/bilder/lernvideo-dorfratswahlen-fr.jpg"
     }
    }
-  }
- ],
- "vorschlaege": [
+  },
   {
    "id": "lohnausgleich",
-   "titel": "Lohnausgleich",
    "rubrik": "wirtschaft",
-   "grund": "Die Frage des Lohnausgleichs kehrt jedes Jahr zurück; Gewerkschaften und Regierung ringen um die Höhe.",
+   "stand": "2026-12-12T21:53:57+04:00",
+   "titel": {
+    "de": "Lohnausgleich",
+    "fr": "Compensation salariale",
+    "en": "Salary compensation"
+   },
+   "kurz": {
+    "de": "Jedes Jahr legt die Regierung nach Gesprächen mit Gewerkschaften und Arbeitgebern einen Ausgleich für die Teuerung fest. Für 2026 waren es 635 Rupien im Monat für Beschäftigte bis 50.000 Rupien; für 2027 fordern die Gewerkschaften 1.200 bis 1.700 Rupien, die Entscheidung steht noch aus.",
+    "fr": "Chaque année, le gouvernement fixe, après des consultations avec les syndicats et le patronat, une compensation pour l'inflation. Pour 2026, elle était de 635 roupies par mois pour les salariés jusqu'à 50 000 roupies ; pour 2027, les syndicats réclament 1 200 à 1 700 roupies et la décision est attendue.",
+    "en": "Each year the government sets an inflation compensation after consulting unions and employers. For 2026 it was Rs 635 a month for employees earning up to Rs 50,000; for 2027 unions are asking for Rs 1,200 to Rs 1,700 and the decision is still pending."
+   },
+   "warum": {
+    "de": "Der Lohnausgleich betrifft fast alle Beschäftigten des Landes. Für 2026 erhielten 409.400 Beschäftigte den Betrag, das sind 88 Prozent der Arbeitnehmer.\n\nEr ist kein Lohnabschluss im üblichen Sinn. Der Arbeitsminister betont, es gehe um einen Ausgleich für verlorene Kaufkraft und nicht um eine Gehaltsrevision. Wie hoch er ausfällt, entscheidet am Ende die Regierung, nachdem Statistics Mauritius die Inflationsrate genannt und Gewerkschaften wie Arbeitgeber ihre Vorschläge eingereicht haben.\n\nDer Streit dreht sich deshalb um drei Fragen: welche Inflationszahl gilt, ob ein fester Betrag oder ein Prozentsatz gezahlt wird und bis zu welchem Gehalt der Ausgleich reicht. Ein Verbraucherverband verlangt zum Beispiel, die Obergrenze von 50.000 Rupien ganz zu streichen.",
+    "fr": "La compensation salariale concerne presque tous les salariés. Pour 2026, elle a bénéficié à 409 400 salariés, soit 88 % des employés de l'économie.\n\nCe n'est pas une négociation salariale au sens habituel. Le ministre du Travail souligne qu'il s'agit d'un ajustement pour la perte de pouvoir d'achat et non d'une révision des salaires. Le montant est tranché par le gouvernement, après que Statistics Mauritius a indiqué le taux d'inflation et que syndicats et employeurs ont remis leurs propositions.\n\nLe débat porte donc sur trois points : quel taux d'inflation retenir, un montant fixe ou un pourcentage, et jusqu'à quel salaire la compensation s'applique. Une association de consommateurs demande par exemple de supprimer entièrement le plafond de 50 000 roupies.",
+    "en": "Salary compensation affects almost all employees. For 2026 it went to 409,400 employees, 88% of the workforce.\n\nIt is not a pay settlement in the usual sense. The Minister of Labour stresses that it is an adjustment for lost purchasing power and not a salary review. The government makes the final decision once Statistics Mauritius has given the inflation rate and unions and employers have submitted their proposals.\n\nThe dispute therefore turns on three questions: which inflation figure applies, whether a flat amount or a percentage is paid, and up to which salary the compensation reaches. A consumer association, for instance, wants the Rs 50,000 ceiling scrapped altogether."
+   },
+   "entwicklung": {
+    "de": "Das Verfahren wiederholt sich jedes Jahr im Spätherbst. Ende November tagt ein technisches Dreiergremium aus Regierung, Gewerkschaften und Arbeitgebern, in dem Statistics Mauritius die Inflationsrate vorstellt. Danach haben die Beteiligten gut eine Woche Zeit für schriftliche Vorschläge; in der zweiten Dezemberwoche folgt eine Sitzung unter Vorsitz des Premierministers. Der Finanzminister fasst die Vorschläge zusammen, der Ministerrat beschließt, und der Betrag gilt ab Januar.\n\nDie Beträge der vergangenen Runden unterscheiden sich in der Form: 2023 gab es pauschal 1.000 Rupien im Monat, 2024 zehn Prozent des Grundgehalts mit einem Mindestbetrag von 1.500 und einem Höchstbetrag von 2.000 Rupien. 2025 waren es 610 Rupien, 2026 dann 635 Rupien für Beschäftigte mit einem Grundgehalt bis 50.000 Rupien. Die 635 Rupien entsprechen 3,7 Prozent des gesetzlichen Mindestlohns von 17.110 Rupien; sie kosten den Staat und die Betriebe laut Regierung rund 3,38 Milliarden Rupien im Jahr.\n\nIn der Runde für 2027 wird die Inflation für 2026 mit 4,7 Prozent veranschlagt; die Gewerkschaften bezweifeln die Zahl. Sie fordern 1.200 bis 1.700 Rupien im Monat, die Arbeitgeber mahnen zur Mäßigung. Eine Entscheidung ist nach den bisherigen Meldungen noch nicht gefallen; das Arbeitsministerium will den Betrag zum 1. Januar 2027 auszahlen lassen und plant auch eine Anpassung der Renten.",
+    "fr": "La procédure se répète chaque année à la fin de l'automne. Fin novembre se réunit un comité technique tripartite avec le gouvernement, les syndicats et le patronat, où Statistics Mauritius présente le taux d'inflation. Les parties disposent ensuite d'environ une semaine pour remettre des propositions écrites ; une réunion présidée par le Premier ministre suit la deuxième semaine de décembre. Le ministre des Finances synthétise les propositions, le Conseil des ministres tranche et le montant s'applique à partir de janvier.\n\nLes montants des dernières années diffèrent dans leur forme : en 2023, 1 000 roupies forfaitaires par mois ; en 2024, 10 % du salaire de base avec un minimum de 1 500 et un maximum de 2 000 roupies. En 2025, 610 roupies, puis en 2026 635 roupies pour les salariés dont le salaire de base va jusqu'à 50 000 roupies. Ces 635 roupies correspondent à 3,7 % du salaire minimum national de 17 110 roupies ; le coût annuel est estimé à 3,38 milliards de roupies.\n\nPour le cycle 2027, l'inflation 2026 est estimée à 4,7 %, chiffre que les syndicats contestent. Ils réclament 1 200 à 1 700 roupies par mois, tandis que les employeurs appellent à la modération. Selon les informations disponibles, aucune décision n'est encore tombée ; le ministère du Travail vise un versement dès le 1er janvier 2027 et envisage aussi un ajustement des pensions.",
+    "en": "The procedure repeats every year in late autumn. At the end of November a technical tripartite committee of government, unions and employers meets, where Statistics Mauritius presents the inflation rate. The parties then have about a week to submit written proposals; a meeting chaired by the Prime Minister follows in the second week of December. The Finance Minister summarises the proposals, the Cabinet decides, and the amount applies from January.\n\nThe amounts of recent rounds differ in form: in 2023, a flat Rs 1,000 a month; in 2024, 10% of basic pay with a minimum of Rs 1,500 and a maximum of Rs 2,000. In 2025 it was Rs 610, then in 2026 Rs 635 for employees with basic pay up to Rs 50,000. The Rs 635 equals 3.7% of the national minimum wage of Rs 17,110; the annual cost is put at Rs 3.38 billion.\n\nFor the 2027 round, 2026 inflation is estimated at 4.7%, a figure the unions dispute. They are asking for Rs 1,200 to Rs 1,700 a month while employers call for restraint. According to the reports available, no decision has been taken yet; the Ministry of Labour aims for payment from 1 January 2027 and also envisages a pension adjustment."
+   },
+   "chronik": [
+    {
+     "datum": "Dez. 2022",
+     "datumI18n": {
+      "fr": "déc. 2022",
+      "en": "Dec 2022"
+     },
+     "text": {
+      "de": "Das Kabinett beschließt für 2023 eine Pauschale von 1.000 Rupien im Monat. Davon profitieren 106.000 Beschäftigte im öffentlichen Dienst und 327.000 in der Privatwirtschaft; kleine und mittlere Betriebe erhalten Unterstützung über die Steuerbehörde.",
+      "fr": "Le Conseil des ministres décide pour 2023 un forfait de 1 000 roupies par mois. Il bénéficie à 106 000 salariés du secteur public et 327 000 du privé ; les PME reçoivent un soutien via l'administration fiscale (MRA).",
+      "en": "The Cabinet decides a flat Rs 1,000 a month for 2023. It benefits 106,000 public-sector and 327,000 private-sector employees; small and medium enterprises get support through the revenue authority."
+     },
+     "quelle": "https://ionnews.mu/compensation-salariale-433-000-employes-recevront-rs-1-000-a-partir-de-janvier-2023/"
+    },
+    {
+     "datum": "Dez. 2023",
+     "datumI18n": {
+      "fr": "déc. 2023",
+      "en": "Dec 2023"
+     },
+     "text": {
+      "de": "Im Wahljahr 2024 kündigt der Finanzminister für 2024 zehn Prozent auf das Grundgehalt an, mindestens 1.500 und höchstens 2.000 Rupien im Monat, für Beschäftigte im öffentlichen und privaten Sektor.",
+      "fr": "À l'approche de l'année électorale 2024, le ministre des Finances annonce pour 2024 une hausse de 10 % sur le salaire de base, avec un minimum de 1 500 et un maximum de 2 000 roupies par mois, pour les secteurs public et privé.",
+      "en": "Ahead of the 2024 election year, the Finance Minister announces for 2024 an increase of 10% on basic pay, with a minimum of Rs 1,500 and a maximum of Rs 2,000 a month, for the public and private sectors."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/societe/annee-electorale-2024-compensation-salariale-dans-la-fourchette-de-rs-1-500-a-rs-2-000/616237/"
+    },
+    {
+     "datum": "Jan. 2025",
+     "datumI18n": {
+      "fr": "janv. 2025",
+      "en": "Jan 2025"
+     },
+     "text": {
+      "de": "Für 2025 gilt ein Ausgleich von 610 Rupien im Monat für Vollzeitbeschäftigte mit einem Grundgehalt bis 50.000 Rupien.",
+      "fr": "Pour 2025, la compensation est de 610 roupies par mois pour les salariés à temps plein dont le salaire de base va jusqu'à 50 000 roupies.",
+      "en": "For 2025 the compensation is Rs 610 a month for full-time employees with basic pay up to Rs 50,000."
+     },
+     "quelle": "https://www.mra.mu/eservices1/financial-assistance/fa-to-employers-payment-of-salary-compensation-2025"
+    },
+    {
+     "datum": "11./12. Dez. 2025",
+     "datumI18n": {
+      "fr": "11/12 déc. 2025",
+      "en": "11/12 Dec 2025"
+     },
+     "text": {
+      "de": "Nach der Sitzung unter Vorsitz des Premierministers legt die Regierung für 2026 635 Rupien im Monat fest, für Beschäftigte bis 50.000 Rupien Grundgehalt. Gewerkschaften hatten 855 bis 1.792 Rupien gefordert, Business Mauritius 3,7 Prozent nur bis 18.000 Rupien Grundgehalt. Begünstigt sind 409.400 Beschäftigte, die Kosten liegen bei 3,38 Milliarden Rupien im Jahr.",
+      "fr": "Après la réunion présidée par le Premier ministre, le gouvernement fixe pour 2026 la compensation à 635 roupies par mois, pour les salariés jusqu'à 50 000 roupies de salaire de base. Les syndicats avaient demandé 855 à 1 792 roupies, Business Mauritius 3,7 % uniquement jusqu'à 18 000 roupies. 409 400 salariés en bénéficient ; le coût annuel est de 3,38 milliards de roupies.",
+      "en": "After the meeting chaired by the Prime Minister, the government sets 2026 compensation at Rs 635 a month for employees with basic pay up to Rs 50,000. Unions had asked for Rs 855 to Rs 1,792, Business Mauritius for 3.7% only up to Rs 18,000 basic pay. 409,400 employees benefit; the annual cost is Rs 3.38 billion."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202512130019.html"
+    },
+    {
+     "datum": "27. Nov. 2026",
+     "datumI18n": {
+      "fr": "27 nov. 2026",
+      "en": "27 Nov 2026"
+     },
+     "text": {
+      "de": "Die Beratungen für 2027 beginnen mit der technischen Sitzung in Port-Louis; Statistics Mauritius nennt die Inflationsrate. Die Gewerkschaften fordern 1.200 bis 1.700 Rupien im Monat, die Arbeitgeber mahnen zur Mäßigung.",
+      "fr": "Les consultations pour 2027 s'ouvrent avec la réunion technique à Port-Louis ; Statistics Mauritius présente le taux d'inflation. Les syndicats réclament 1 200 à 1 700 roupies par mois, les employeurs plaident pour la modération.",
+      "en": "The 2027 consultations open with the technical meeting in Port Louis; Statistics Mauritius presents the inflation rate. Unions ask for Rs 1,200 to Rs 1,700 a month while employers call for restraint."
+     },
+     "quelle": "https://defimedia.info/compensation-salariale-2027-les-syndicats-reclament-entre-rs-1-200-et-rs-1-700-les-employeurs-0"
+    },
+    {
+     "datum": "4. Dez. 2026",
+     "datumI18n": {
+      "fr": "4 déc. 2026",
+      "en": "4 Dec 2026"
+     },
+     "text": {
+      "de": "Frist für die schriftlichen Vorschläge von Gewerkschaften und Arbeitgebern. Danach soll unter Vorsitz des Premierministers eine Sitzung folgen; der Ministerrat soll den Betrag für Januar 2027 beschließen.",
+      "fr": "Date limite pour les mémorandums écrits des syndicats et du patronat. Une réunion présidée par le Premier ministre doit suivre ; le Conseil des ministres doit trancher le montant pour janvier 2027.",
+      "en": "Deadline for written proposals from unions and employers. A meeting chaired by the Prime Minister is to follow; the Cabinet is to decide the amount for January 2027."
+     },
+     "quelle": "https://defimedia.info/compensation-salariale-syndicats-et-patronat-ont-jusquau-4-decembre-pour-soumettre-leurs"
+    }
+   ],
+   "akteure": [
+    {
+     "name": {
+      "de": "Regierung / Arbeitsminister Reza Uteem",
+      "fr": "Gouvernement / ministre du Travail Reza Uteem",
+      "en": "Government / Minister of Labour Reza Uteem"
+     },
+     "position": {
+      "de": "Versteht den Ausgleich als Anpassung für verlorene Kaufkraft, nicht als Gehaltsrevision. Der Finanzminister fasst die Vorschläge zusammen, der Ministerrat entscheidet; ausgezahlt werden soll ab Januar 2027.",
+      "fr": "Présente la compensation comme un ajustement pour la perte de pouvoir d'achat, non comme une révision salariale. Le ministre des Finances synthétise les propositions, le Conseil des ministres tranche ; versement prévu dès janvier 2027.",
+      "en": "Describes the compensation as an adjustment for lost purchasing power, not a salary review. The Finance Minister summarises the proposals and the Cabinet decides; payment is planned from January 2027."
+     },
+     "quelle": "https://defimedia.info/compensation-salariale-2027-les-syndicats-reclament-entre-rs-1-200-et-rs-1-700-les-employeurs-0"
+    },
+    {
+     "name": {
+      "de": "Gewerkschaften",
+      "fr": "Syndicats",
+      "en": "Trade unions"
+     },
+     "position": {
+      "de": "Fordern 1.200 bis 1.700 Rupien im Monat für 2027. Sie bezweifeln die Inflationsschätzung von 4,7 Prozent.",
+      "fr": "Réclament 1 200 à 1 700 roupies par mois pour 2027. Ils contestent l'estimation d'inflation de 4,7 %.",
+      "en": "Ask for Rs 1,200 to Rs 1,700 a month for 2027. They dispute the 4.7% inflation estimate."
+     },
+     "quelle": "https://defimedia.info/compensation-salariale-2027-les-syndicats-reclament-entre-rs-1-200-et-rs-1-700-les-employeurs-0"
+    },
+    {
+     "name": {
+      "de": "Arbeitgeber",
+      "fr": "Employeurs",
+      "en": "Employers"
+     },
+     "position": {
+      "de": "Verlangen eine „vernünftige“ Höhe, die auch Produktivität und die wirtschaftliche Lage der Betriebe berücksichtigt; einen Betrag nennt ein Industrievertreter zunächst nicht.",
+      "fr": "Demandent un montant « raisonnable » qui tienne compte de la productivité et de la situation économique des entreprises ; un représentant industriel n'avance pas de montant dans un premier temps.",
+      "en": "Call for a “reasonable” amount that also takes productivity and firms' economic situation into account; an industry representative names no figure at first."
+     },
+     "quelle": "https://defimedia.info/compensation-salariale-2027-les-syndicats-reclament-entre-rs-1-200-et-rs-1-700-les-employeurs-0"
+    },
+    {
+     "name": {
+      "de": "Verbraucherverband APEC",
+      "fr": "Association de consommateurs APEC",
+      "en": "Consumer association APEC"
+     },
+     "position": {
+      "de": "Fordert mindestens 1.200 Rupien im Monat ab 1. Januar 2027, mehr bei höherer Inflation, und die Abschaffung der Gehaltsgrenze von 50.000 Rupien.",
+      "fr": "Réclame au moins 1 200 roupies par mois dès le 1er janvier 2027, davantage si l'inflation le justifie, et la suppression du seuil salarial de 50 000 roupies.",
+      "en": "Asks for at least Rs 1,200 a month from 1 January 2027, more if inflation justifies it, and removal of the Rs 50,000 salary threshold."
+     },
+     "quelle": "https://defimedia.info/compensation-salariale-2027-suttyhudeo-tengur-reclame-au-moins-rs-1-200-par-mois"
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "635 Rupien",
+      "fr": "635 roupies",
+      "en": "Rs 635"
+     },
+     "text": {
+      "de": "Monatlicher Ausgleich 2026 für Beschäftigte bis 50.000 Rupien Grundgehalt; 3,7 % des Mindestlohns von 17.110 Rupien.",
+      "fr": "Compensation mensuelle 2026 pour les salariés jusqu'à 50 000 roupies de salaire de base ; 3,7 % du salaire minimum de 17 110 roupies.",
+      "en": "Monthly compensation for 2026 for employees with basic pay up to Rs 50,000; 3.7% of the minimum wage of Rs 17,110."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202512130019.html"
+    },
+    {
+     "wert": {
+      "de": "409.400",
+      "fr": "409 400",
+      "en": "409,400"
+     },
+     "text": {
+      "de": "Begünstigte Beschäftigte 2026 (88 % der Arbeitnehmer), davon 89.100 im öffentlichen und 320.300 im privaten Sektor.",
+      "fr": "Salariés bénéficiaires en 2026 (88 % des employés), dont 89 100 dans le public et 320 300 dans le privé.",
+      "en": "Beneficiary employees in 2026 (88% of the workforce), of which 89,100 in the public and 320,300 in the private sector."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202512130019.html"
+    },
+    {
+     "wert": {
+      "de": "Rs 3,38 Mrd.",
+      "fr": "3,38 Mds Rs",
+      "en": "Rs 3.38 bn"
+     },
+     "text": {
+      "de": "Geschätzte Jahreskosten des Ausgleichs 2026, davon 740 Mio. öffentlicher Sektor und 2,64 Mrd. Privatwirtschaft.",
+      "fr": "Coût annuel estimé de la compensation 2026, dont 740 M dans le public et 2,64 Mds dans le privé.",
+      "en": "Estimated annual cost of the 2026 compensation, of which Rs 740 m public sector and Rs 2.64 bn private sector."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202512130019.html"
+    },
+    {
+     "wert": {
+      "de": "1.200–1.700 Rupien",
+      "fr": "1 200–1 700 roupies",
+      "en": "Rs 1,200–1,700"
+     },
+     "text": {
+      "de": "Forderung der Gewerkschaften für 2027 pro Monat.",
+      "fr": "Revendication des syndicats pour 2027, par mois.",
+      "en": "Unions' demand for 2027, per month."
+     },
+     "quelle": "https://defimedia.info/compensation-salariale-2027-les-syndicats-reclament-entre-rs-1-200-et-rs-1-700-les-employeurs-0"
+    },
+    {
+     "wert": {
+      "de": "4,7 %",
+      "fr": "4,7 %",
+      "en": "4.7%"
+     },
+     "text": {
+      "de": "Prognostizierte durchschnittliche Inflation 2026 laut Bank of Mauritius; die Gewerkschaften bezweifeln die Zahl.",
+      "fr": "Inflation moyenne prévue pour 2026 selon la Banque de Maurice ; les syndicats contestent le chiffre.",
+      "en": "Forecast average inflation for 2026 according to the Bank of Mauritius; unions dispute the figure."
+     },
+     "quelle": "https://defimedia.info/compensation-salariale-2027-suttyhudeo-tengur-reclame-au-moins-rs-1-200-par-mois"
+    },
+    {
+     "wert": {
+      "de": "50.000 Rupien",
+      "fr": "50 000 roupies",
+      "en": "Rs 50,000"
+     },
+     "text": {
+      "de": "Gehaltsgrenze, bis zu der der Ausgleich 2025 und 2026 gezahlt wurde.",
+      "fr": "Plafond de salaire jusqu'auquel la compensation a été versée en 2025 et 2026.",
+      "en": "Salary ceiling up to which the compensation was paid in 2025 and 2026."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202512130019.html"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Rupien pro Monat",
+      "fr": "roupies par mois",
+      "en": "rupees per month"
+     },
+     "titel": {
+      "de": "Monatlicher Ausgleich je Runde (2024: Höchstbetrag bei 10 % Aufschlag)",
+      "fr": "Compensation mensuelle par cycle (2024 : plafond avec +10 %)",
+      "en": "Monthly compensation per round (2024: cap with a 10% increase)"
+     },
+     "werte": [
+      {
+       "wert": 1000,
+       "label": {
+        "de": "2023",
+        "fr": "2023",
+        "en": "2023"
+       }
+      },
+      {
+       "wert": 2000,
+       "label": {
+        "de": "2024 (max.)",
+        "fr": "2024 (max.)",
+        "en": "2024 (max.)"
+       }
+      },
+      {
+       "wert": 610,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       }
+      },
+      {
+       "wert": 635,
+       "hervor": true,
+       "label": {
+        "de": "2026",
+        "fr": "2026",
+        "en": "2026"
+       }
+      }
+     ],
+     "quelle": "https://fr.allafrica.com/stories/202512130019.html"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Wie hoch fällt der Ausgleich für 2027 aus? Der Ministerrat soll in der zweiten Dezemberwoche entscheiden; bis zuletzt lagen die Forderungen bei 1.200 bis 1.700 Rupien.",
+     "fr": "Quel sera le montant de la compensation pour 2027 ? Le Conseil des ministres doit trancher la deuxième semaine de décembre ; les revendications vont de 1 200 à 1 700 roupies.",
+     "en": "How much will the 2027 compensation be? The Cabinet is to decide in the second week of December; demands stand at Rs 1,200 to Rs 1,700."
+    },
+    {
+     "de": "Bleibt es bei der Gehaltsgrenze von 50.000 Rupien, oder wird sie gelockert, wie es der Verbraucherverband verlangt?",
+     "fr": "Le plafond de 50 000 roupies sera-t-il maintenu ou assoupli, comme le demande l'association de consommateurs ?",
+     "en": "Will the Rs 50,000 ceiling stay, or be relaxed as the consumer association asks?"
+    },
+    {
+     "de": "Welche Inflationszahl legt die Regierung zugrunde, die 4,7 Prozent oder eine höhere Zahl?",
+     "fr": "Quel taux d'inflation le gouvernement retiendra-t-il, 4,7 % ou un chiffre plus élevé ?",
+     "en": "Which inflation figure will the government use, 4.7% or a higher one?"
+    },
+    {
+     "de": "Wie werden die Renten angepasst? Das Arbeitsministerium kündigt eine Anpassung für die Kaufkraft an, nennt aber noch keinen Betrag.",
+     "fr": "Comment les pensions seront-elles ajustées ? Le ministère du Travail envisage un ajustement pour le pouvoir d'achat, sans montant à ce stade.",
+     "en": "How will pensions be adjusted? The Ministry of Labour envisages an adjustment for purchasing power but names no amount yet."
+    }
+   ],
    "themen": [
     "compensation-salariale-2027"
    ],
-   "rhythmus": "jaehrlich",
-   "vorgeschlagen": "2026-12-12T21:40:00+04:00"
+   "stichworte": [
+    "Lohnausgleich",
+    "Compensation salariale",
+    "Tripartite",
+    "Inflation",
+    "Mindestlohn",
+    "Kaufkraft"
+   ],
+   "quellen": [
+    {
+     "name": "Défi Media (27.11.2026)",
+     "url": "https://defimedia.info/compensation-salariale-2027-les-syndicats-reclament-entre-rs-1-200-et-rs-1-700-les-employeurs-0"
+    },
+    {
+     "name": "Défi Media, APEC (27.11.2026)",
+     "url": "https://defimedia.info/compensation-salariale-2027-suttyhudeo-tengur-reclame-au-moins-rs-1-200-par-mois"
+    },
+    {
+     "name": "Défi Media (Frist 4.12.)",
+     "url": "https://defimedia.info/compensation-salariale-syndicats-et-patronat-ont-jusquau-4-decembre-pour-soumettre-leurs"
+    },
+    {
+     "name": "L'Express via allAfrica (13.12.2025)",
+     "url": "https://fr.allafrica.com/stories/202512130019.html"
+    },
+    {
+     "name": "allAfrica (28.11.2026)",
+     "url": "https://fr.allafrica.com/stories/202611280154.html"
+    },
+    {
+     "name": "ION News (3.12.2022)",
+     "url": "https://ionnews.mu/compensation-salariale-433-000-employes-recevront-rs-1-000-a-partir-de-janvier-2023/"
+    },
+    {
+     "name": "Le Mauricien (8.12.2023)",
+     "url": "https://www.lemauricien.com/actualites/societe/annee-electorale-2024-compensation-salariale-dans-la-fourchette-de-rs-1-500-a-rs-2-000/616237/"
+    },
+    {
+     "name": "Mauritius Revenue Authority (2025)",
+     "url": "https://www.mra.mu/eservices1/financial-assistance/fa-to-employers-payment-of-salary-compensation-2025"
+    },
+    {
+     "name": "Mega Business (15.12.2025)",
+     "url": "https://business.mega.mu/2025/12/15/salary-compensation-rs-635-for-those-earning-less-than-rs-50000/"
+    },
+    {
+     "name": "Défi Media (12.12.2025)",
+     "url": "https://defimedia.info/compensation-salariale-verdict-attendu-ce-vendredi"
+    }
+   ]
   }
- ]
+ ],
+ "vorschlaege": []
 }
