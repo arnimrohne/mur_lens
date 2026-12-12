@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-12T15:50:00+04:00",
- "laeufe": 93,
+ "stand": "2026-12-12T17:20:00+04:00",
+ "laeufe": 94,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -7521,7 +7521,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-12T15:50:00+04:00",
+  "zeit": "2026-12-12T17:20:00+04:00",
   "de": "Das Parlament hat die gesetzliche Grundlage für die NCA beschlossen, die Verfassungsänderung erhielt 58 Ja-Stimmen. Eine Expertenkommission empfiehlt eine begrenzte Paar-Rente; die Regierung hat dies noch nicht gebilligt. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
   "fr": "Le Parlement a adopté les textes de la NCA, la révision constitutionnelle ayant recueilli 58 voix. Une commission d’experts recommande une pension de couple réduite, sans approbation du gouvernement. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
   "en": "Parliament passed the NCA framework, with the constitutional amendment winning 58 votes. An expert commission recommends a reduced couple pension, which the government has not yet approved. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
