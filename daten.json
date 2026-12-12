@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-12T06:05:00+04:00",
- "laeufe": 90,
+ "stand": "2026-12-12T09:35:00+04:00",
+ "laeufe": 91,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4709,12 +4709,60 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission",
-   "status": "archiv",
+   "titel": "Expertenkommission empfiehlt halbierte Paar-Rente, Regierung hat noch nicht zugestimmt",
+   "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-12-03T12:00:00+04:00",
+   "aktualisiert": "2026-12-12T08:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-12T08:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Expertenkommission empfiehlt halbierte Paar-Rente, Regierung hat noch nicht zugestimmt",
+     "text": "Laut Bericht der Expertenkommission zur Rentenreform soll die Rente für Paare, die im selben Haushalt leben, auf das 1,5-fache einer Einzelrente begrenzt werden. Das entspricht bei einer Einzelrente von 16.555 Rupien einem Gesamtbetrag von 24.832,50 Rupien statt 33.110 Rupien.\n\nDie Kommission begründet dies mit Einsparungen durch gemeinsames Wohnen. Laut Medienbericht war die Maßnahme innerhalb der Kommission nicht unumstritten. Die Regierung hat den Bericht bislang nicht gebilligt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/pension-de-couple-rapport-prayag-bhadain-denonce-une-baisse-de-rs-8-277-par-mois/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La commission recommande une pension de couple réduite, le gouvernement n’a pas encore approuvé",
+       "text": "Selon le rapport de la commission d’experts sur la réforme des pensions, la pension d’un couple vivant sous le même toit serait fixée à 1,5 fois la pension individuelle. Pour une pension individuelle de 16 555 roupies, le total passerait à 24 832,50 roupies au lieu de 33 110 roupies.\n\nLa commission invoque les économies d’échelle du partage du logement. D’après un article de presse, la mesure n’a pas fait l’unanimité au sein de la commission. Le gouvernement n’a pas encore approuvé le rapport."
+      },
+      "en": {
+       "titel": "Expert panel recommends reduced couple pension, government has not yet approved",
+       "text": "According to the expert commission report on pension reform, the pension for a couple living under the same roof would be set at 1.5 times the individual pension. For an individual pension of Rs 16,555, the total would drop to Rs 24,832.50 instead of Rs 33,110.\n\nThe commission cites economies of scale from shared housing. According to a press report, the measure was not unanimous within the commission. The government has not yet approved the report."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Expertenkommission zur Rentenreform empfiehlt, die Rente für Paare im selben Haushalt auf das 1,5-fache einer Einzelrente zu begrenzen. Bei 16.555 Rupien Einzelrente wären das 24.832,50 Rupien statt 33.110 Rupien. Die Regierung hat den Bericht noch nicht gebilligt. Zuvor hatten die Gewerkschaften gegen die Vorschläge der Kommission protestiert.",
+       "stichpunkte": [
+        "Paar-Rente auf 1,5-fache begrenzt",
+        "Bei 16.555 Rupien: 24.832,50 statt 33.110",
+        "Regierung hat noch nicht zugestimmt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La commission d’experts sur la réforme des pensions recommande de limiter la pension d’un couple vivant sous le même toit à 1,5 fois la pension individuelle. Pour une pension de 16 555 roupies, le total passerait à 24 832,50 roupies au lieu de 33 110. Le gouvernement n’a pas encore approuvé le rapport.",
+       "stichpunkte": [
+        "Pension de couple limitée à 1,5 fois",
+        "24 832,50 au lieu de 33 110 roupies",
+        "Gouvernement pas encore d’accord"
+       ]
+      },
+      "en": {
+       "sprechtext": "The expert commission on pension reform recommends capping the pension for a couple living under one roof at 1.5 times the individual pension. For a pension of Rs 16,555, the total would fall to Rs 24,832.50 instead of Rs 33,110. The government has not yet approved the report.",
+       "stichpunkte": [
+        "Couple pension capped at 1.5 times",
+        "Rs 24,832.50 instead of Rs 33,110",
+        "Government has not yet approved"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-03T12:00:00+04:00",
      "titel": "Gewerkschaften wehren sich gegen Vorschläge der Rentenkommission",
@@ -5002,7 +5050,8 @@
      }
     }
    ],
-   "gewicht": 5
+   "gewicht": 5,
+   "ort": "Mauritius"
   },
   {
    "id": "staatsschulden",
@@ -6605,12 +6654,60 @@
   {
    "id": "national-crime-agency",
    "rubrik": "politik",
-   "status": "archiv",
+   "status": "aktiv",
    "gewicht": 4,
-   "titel": "Premier verteidigt NCA: unabhängig, aber vor Gerichten und DPP kontrolliert",
+   "titel": "Parlament verabschiedet NCA-Gesetze, Verfassungsänderung mit 58 Stimmen",
    "erstellt": "2026-12-02T12:00:00+04:00",
-   "aktualisiert": "2026-12-01T16:00:00+04:00",
+   "aktualisiert": "2026-12-11T22:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-11T22:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Parlament verabschiedet NCA-Gesetze, Verfassungsänderung mit 58 Stimmen",
+     "text": "Die Nationale Kriminalitätsbehörde NCA hat ihre gesetzliche Grundlage erhalten. Das Parlament hat am Freitagabend den NCA-Gesetzentwurf und sieben begleitende Gesetze mit Änderungen angenommen.\n\nDie Verfassungsänderung erhielt 58 Ja-Stimmen und sechs Nein-Stimmen. Laut Premierminister Navin Ramgoolam sollen Ermittler künftig nicht nur Festnahmen erzielen, sondern Netzwerke und ihre Finanzierung zerschlagen. Er sicherte zu, die Ermittlungsbehörden vor politischer Einflussnahme zu schützen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/nca-huit-textes-votes-lamendement-constitutionnel-passe-a-58-voix-contre-6/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le Parlement adopte les textes de la NCA, révision constitutionnelle à 58 voix",
+       "text": "La National Crime Agency dispose désormais de son cadre législatif. Vendredi soir, l’Assemblée nationale a adopté, avec amendements, le NCA Bill et sept projets de loi qui l’accompagnent.\n\nLa révision constitutionnelle a recueilli 58 voix pour et six contre. Selon le Premier ministre Navin Ramgoolam, les enquêteurs doivent viser les réseaux et leur financement, et non seulement les arrestations. Il a promis de protéger les institutions d’enquête de toute ingérence politique."
+      },
+      "en": {
+       "titel": "Parliament passes NCA laws, constitutional amendment wins 58 votes",
+       "text": "The National Crime Agency now has its legal framework. On Friday evening the National Assembly adopted, with amendments, the NCA Bill and seven accompanying bills.\n\nThe constitutional amendment received 58 votes in favour and six against. According to Prime Minister Navin Ramgoolam, investigators should target networks and their financing, not only arrests. He pledged to shield investigative bodies from political interference."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Parlament hat am Freitagabend die gesetzliche Grundlage für die Nationale Kriminalitätsbehörde NCA beschlossen. Der NCA-Gesetzentwurf und sieben begleitende Gesetze wurden mit Änderungen angenommen. Die Verfassungsänderung erhielt 58 Ja-Stimmen bei sechs Nein-Stimmen. Premierminister Ramgoolam will künftig Netzwerke und deren Finanzierung zerschlagen lassen.",
+       "stichpunkte": [
+        "NCA-Gesetze vom Parlament angenommen",
+        "Verfassungsänderung: 58 Ja, 6 Nein",
+        "Ziel: Netzwerke und Finanzierung zerschlagen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Parlement a adopté vendredi soir le cadre législatif de la National Crime Agency. Le projet de loi et sept textes d’accompagnement ont été votés avec amendements. La révision constitutionnelle a obtenu 58 voix contre six. Le Premier ministre veut que les enquêtes visent les réseaux et leur financement.",
+       "stichpunkte": [
+        "Textes NCA adoptés par le Parlement",
+        "Révision constitutionnelle : 58 voix contre 6",
+        "Objectif : réseaux et financement"
+       ]
+      },
+      "en": {
+       "sprechtext": "Parliament adopted the legal framework for the National Crime Agency on Friday evening. The NCA Bill and seven accompanying bills passed with amendments. The constitutional amendment won 58 votes to six. The Prime Minister wants investigations to target networks and their financing.",
+       "stichpunkte": [
+        "NCA laws passed by parliament",
+        "Constitutional amendment: 58 to 6",
+        "Goal: networks and financing"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-01T16:00:00+04:00",
      "titel": "Premier verteidigt NCA: unabhängig, aber vor Gerichten und dem DPP kontrolliert",
@@ -6706,7 +6803,8 @@
       }
      }
     }
-   ]
+   ],
+   "ort": "Mauritius"
   },
   {
    "id": "us-universitaeten",
@@ -7423,10 +7521,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-12T06:05:00+04:00",
-  "de": "Zyklon Bertrand entfernt sich von Mauritius, am Nachmittag sind vereinzelte Schauer im Nordwesten und Westen zu erwarten. Das Regierungsinformationsbüro meldet 5.754 Cyber-Vorfälle bis Anfang November. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
-  "fr": "Le cyclone Bertrand s’éloigne de Maurice ; des averses éparses sont attendues vendredi après-midi. Le GIS fait état de 5 754 incidents de cybercriminalité jusqu’au 5 novembre. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
-  "en": "Cyclone Bertrand is moving away from Mauritius, with scattered showers expected in the north-west and west in the afternoon. The Government Information Service reports 5,754 cybercrime incidents up to early November. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
+  "zeit": "2026-12-12T09:35:00+04:00",
+  "de": "Das Parlament hat die gesetzliche Grundlage für die NCA beschlossen, die Verfassungsänderung erhielt 58 Ja-Stimmen. Eine Expertenkommission empfiehlt eine begrenzte Paar-Rente; die Regierung hat dies noch nicht gebilligt. Die Wasserlage bleibt angespannt: Am 4. Dezember waren die Hauptreservoirs nur zu 42,9 Prozent gefüllt.",
+  "fr": "Le Parlement a adopté les textes de la NCA, la révision constitutionnelle ayant recueilli 58 voix. Une commission d’experts recommande une pension de couple réduite, sans approbation du gouvernement. La situation hydrique reste tendue : le 4 décembre, les principaux réservoirs étaient remplis à 42,9 %.",
+  "en": "Parliament passed the NCA framework, with the constitutional amendment winning 58 votes. An expert commission recommends a reduced couple pension, which the government has not yet approved. Water supply remains tight: on 4 December the main reservoirs were only 42.9% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
