@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-12T21:40:00+04:00",
- "laeufe": 95,
+ "stand": "2026-12-13T06:10:00+04:00",
+ "laeufe": 96,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -5852,12 +5852,60 @@
   {
    "id": "devisen-zufluesse",
    "rubrik": "wirtschaft",
-   "titel": "Premier: Händler horten Devisen, Aufsicht wird verschärft",
-   "status": "archiv",
+   "titel": "Bank of Mauritius verkaufte Devisen für 235 Millionen US-Dollar",
+   "status": "aktiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-03T12:00:00+04:00",
+   "aktualisiert": "2026-12-12T12:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-12T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Bank of Mauritius verkaufte Devisen für 235 Millionen US-Dollar",
+     "text": "Die Bank of Mauritius hat laut Medienbericht zwischen dem 1. Juli 2025 und dem 30. Juni 2026 Devisen im Wert von 235 Millionen US-Dollar am heimischen Devisenmarkt verkauft. Ziel war, Unternehmen mit Geschäften und Finanzierung zu unterstützen.\n\nFachleute sehen langfristig Bedarf an moderneren grenzüberschreitenden Zahlungssystemen und an mehr regionaler Zusammenarbeit.",
+     "quellen": [
+      {
+       "name": "News on Sunday (newsmoris)",
+       "url": "https://newsmoris.com/rising-tourism-revenues-and-235-million-central-bank-boost-ease-mauritian-forex-demand/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Banque de Maurice a vendu 235 millions de dollars de devises",
+       "text": "Selon un article de presse, la Banque de Maurice a vendu directement sur le marché des changes local, entre le 1er juillet 2025 et le 30 juin 2026, des devises d’une valeur de 235 millions de dollars américains. L’objectif était de soutenir les entreprises dans leurs opérations et leur financement.\n\nLes spécialistes estiment qu’à long terme, il faudra des systèmes de paiement transfrontaliers plus modernes et une coopération régionale renforcée."
+      },
+      "en": {
+       "titel": "Bank of Mauritius sold $235 million in foreign currency",
+       "text": "According to a press report, the Bank of Mauritius sold foreign currency worth 235 million US dollars on the domestic market between 1 July 2025 and 30 June 2026. The aim was to support businesses in their operations and financing.\n\nSpecialists see a long-term need for more modern cross-border payment systems and closer regional cooperation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Bank of Mauritius hat zwischen Juli 2025 und Juni 2026 Devisen für 235 Millionen US-Dollar verkauft. Ziel war, Unternehmen mit Geschäften und Finanzierung zu unterstützen. Laut Berichten haben die Eingriffe und die höheren Tourismuseinnahmen die Lage etwas entspannt. Fachleute fordern langfristig modernere Zahlungssysteme. Zuvor hatte der Premierminister geäußert, Händler würden Devisen horten.",
+       "stichpunkte": [
+        "235 Millionen US-Dollar Devisenverkauf der Notenbank",
+        "Zeitraum Juli 2025 bis Juni 2026",
+        "Mehr Tourismus entspannt die Lage"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice a vendu des devises pour deux cent trente-cinq millions de dollars américains entre juillet 2025 et juin 2026. L’objectif était d’aider les entreprises du commerce international. Selon les informations, cette intervention et des recettes touristiques plus élevées ont allégé la situation. Les experts réclament à long terme des systèmes de paiement plus modernes. Auparavant, le Premier ministre avait affirmé que des commerçants stockaient des devises.",
+       "stichpunkte": [
+        "235 millions de dollars vendus par la banque centrale",
+        "Période de juillet 2025 à juin 2026",
+        "Recettes touristiques plus élevées"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Bank of Mauritius sold 235 million US dollars in foreign currency between July 2025 and June 2026. The aim was to support businesses in international trade. According to reports, the intervention and higher tourism income have eased the situation somewhat. Experts call for modern payment systems in the long run. Earlier, the prime minister had said traders were hoarding foreign currency.",
+       "stichpunkte": [
+        "235 million US dollars sold by central bank",
+        "Period July 2025 to June 2026",
+        "Higher tourism receipts ease pressure"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-03T12:00:00+04:00",
      "nurDatum": true,
@@ -6044,7 +6092,8 @@
      }
     }
    ],
-   "gewicht": 4
+   "gewicht": 4,
+   "ort": "Mauritius"
   },
   {
    "id": "flughafen-umstrukturierung",
@@ -7901,10 +7950,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-12T21:40:00+04:00",
-  "de": "Der Wirbelsturm Bertrand nähert sich Rodrigues. Bei der Grundschulprüfung PSAC lag die Erfolgsquote 2026 bei 74,22 Prozent. Eine Expertenkommission hat Vorschläge zur Paar-Rente vorgelegt; die Regierung hat sie noch nicht gebilligt.",
-  "fr": "Le cyclone Bertrand se rapproche de Rodrigues. Au PSAC 2026, le taux de réussite atteint 74,22 %. Une commission d’experts a présenté des propositions sur la pension de couple ; le gouvernement ne les a pas encore approuvées.",
-  "en": "Cyclone Bertrand is approaching Rodrigues. The 2026 PSAC pass rate stands at 74.22%. An expert commission has put forward proposals on the couple's pension; the government has not yet approved them."
+  "zeit": "2026-12-13T06:10:00+04:00",
+  "de": "Laut einem Medienbericht hat die Notenbank zwischen Juli 2025 und Juni 2026 Devisen für 235 Millionen US-Dollar verkauft, um Engpässe zu lindern. Der Wirbelsturm Bertrand nähert sich weiter Rodrigues. Eine Expertenkommission hat Vorschläge zur Paar-Rente vorgelegt; die Regierung hat sie noch nicht gebilligt.",
+  "fr": "Selon un article de presse, la Banque de Maurice a vendu pour 235 millions de dollars américains de devises entre juillet 2025 et juin 2026 pour soulager les tensions. Le cyclone Bertrand continue de se rapprocher de Rodrigues. Une commission d’experts a présenté des propositions sur la pension de couple ; le gouvernement ne les a pas encore approuvées.",
+  "en": "According to a press report, the Bank of Mauritius sold 235 million US dollars in foreign currency between July 2025 and June 2026 to ease shortages. Cyclone Bertrand continues to approach Rodrigues. An expert commission has proposed changes to the couple's pension; the government has not yet approved them."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
