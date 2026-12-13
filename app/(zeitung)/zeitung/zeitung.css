@@ -689,3 +689,9 @@ html:has(.gazet) { background: #fdfaf5; }
 
 /* Link in der Einwilligung des Newsletter-Formulars nicht nur über die Farbe erkennbar */
 .gz-nl-check a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Aktuelle Nachrichtensendung auf der Startseite */
+.gz-sendung { padding-block: 22px 26px; border-bottom: 1px solid var(--line); }
+.gz-sendung-player { max-width: 760px; }
+.gz-sendung-zeile { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; max-width: 760px; margin: .6rem 0 0; font-size: .9rem; color: var(--muted); }
+.gz-sendung-zeile a { color: var(--lagoon); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }

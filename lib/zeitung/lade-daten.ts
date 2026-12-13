@@ -9,8 +9,8 @@
 import mitgeliefert from '@/data/zeitung/daten.json';
 import dossiersMitgeliefert from '@/data/zeitung/dossiers.json';
 
-import { parseDossiers, parseZeitungDaten } from './parse-daten';
-import type { Dossier, ZeitungDaten } from './types';
+import { parseDossiers, parseSendung, parseZeitungDaten } from './parse-daten';
+import type { Dossier, Sendung, ZeitungDaten } from './types';
 
 export const DATEN_URL =
   'https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/daten.json';
@@ -50,5 +50,19 @@ export async function ladeDossiers(): Promise<Dossier[]> {
     return dossiers.length > 0 ? dossiers : ersatz;
   } catch {
     return ersatz;
+  }
+}
+
+export const SENDUNG_URL =
+  'https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/sendung.json';
+
+/** Aktuelle Nachrichtensendung; fehlt sie (noch), zeigt die Startseite keinen Player. */
+export async function ladeSendung(): Promise<Sendung | undefined> {
+  if (process.env.GAZET_DATEN_LOKAL === '1') return undefined;
+  try {
+    const antwort = await fetch(SENDUNG_URL, { next: { revalidate: AKTUALISIERUNG_SEKUNDEN } });
+    return antwort.ok ? parseSendung(await antwort.json()) : undefined;
+  } catch {
+    return undefined;
   }
 }
