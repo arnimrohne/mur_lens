@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-12T21:53:57+04:00",
+ "stand": "2026-12-13T07:06:01+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3152,7 +3152,7 @@
   {
    "id": "energie-ceb",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-05T17:40:22+04:00",
+   "stand": "2026-12-13T07:06:01+04:00",
    "titel": {
     "de": "Strom und CEB",
     "fr": "Électricité et CEB",
@@ -3290,6 +3290,19 @@
       "en": "After a meeting at the Ministry of Energy, the yellow alert remains in place until Thursday evening. The CEB expects demand of about 520 megawatts against expected generation capacity of 556 megawatts. The engines of power stations under maintenance are due to be available again from the weekend."
      },
      "quelle": "https://defimedia.info/ceb-lalerte-jaune-maintenue-jusqua-ce-jeudi-soir"
+    },
+    {
+     "datum": "10. Dez. 2026",
+     "datumI18n": {
+      "fr": "10 déc. 2026",
+      "en": "10 Dec 2026"
+     },
+     "text": {
+      "de": "Der CEB will bis Ende Dezember rund 80 Megawatt zusätzlich ans Netz bringen und die Kapazität von etwa 580 auf rund 660 Megawatt erhöhen: 30 Megawatt aus dem Kraftwerk Nicolay (Inbetriebnahme am 9. oder 10. Dezember), 4 Megawatt aus dem Wasserkraftwerk Tamarin und 30 bis 35 Megawatt von unabhängigen Erzeugern kurz vor Weihnachten. Der Spitzenbedarf wird für Februar 2027 auf 600 bis 610 Megawatt geschätzt; die Reserve soll dann bei 30 bis 40 Megawatt liegen. Hotels trugen im Laststeuerungsprogramm zuletzt 11, 15 und 12 Megawatt bei.",
+      "fr": "Le CEB veut ajouter environ 80 mégawatts au réseau d'ici fin décembre et porter la capacité d'environ 580 à quelque 660 mégawatts : 30 mégawatts de la centrale de Nicolay (mise en service les 9 ou 10 décembre), 4 mégawatts de la centrale hydroélectrique de Tamarin et 30 à 35 mégawatts de producteurs indépendants peu avant Noël. La pointe de demande est estimée à 600-610 mégawatts en février 2027 ; la réserve devrait alors atteindre 30 à 40 mégawatts. Les hôtels ont récemment apporté 11, 15 et 12 mégawatts via le programme de gestion de la demande.",
+      "en": "The CEB plans to add about 80 megawatts to the grid by the end of December, lifting capacity from roughly 580 to about 660 megawatts: 30 megawatts from the Nicolay power station (commissioning on 9 or 10 December), 4 megawatts from the Tamarin hydro station and 30 to 35 megawatts from independent producers shortly before Christmas. Peak demand is estimated at 600 to 610 megawatts in February 2027; the reserve is then expected to be 30 to 40 megawatts. Hotels recently contributed 11, 15 and 12 megawatts through the demand response programme."
+     },
+     "quelle": "https://newsmoris.com/central-electricity-board-boosts-supply-by-80-mw-ahead-of-summer-peak/"
     }
    ],
    "akteure": [
@@ -3623,6 +3636,10 @@
     {
      "name": "Défi Media – gelbe Alarmstufe bis Donnerstagabend",
      "url": "https://defimedia.info/ceb-lalerte-jaune-maintenue-jusqua-ce-jeudi-soir"
+    },
+    {
+     "name": "News Moris (10.12.2026)",
+     "url": "https://newsmoris.com/central-electricity-board-boosts-supply-by-80-mw-ahead-of-summer-peak/"
     }
    ],
    "video": {
