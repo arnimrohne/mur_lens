@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-13T11:40:00+04:00",
- "laeufe": 98,
+ "stand": "2026-12-13T15:50:00+04:00",
+ "laeufe": 99,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -67,7 +67,7 @@
    "id": "chouchou-preis",
    "rubrik": "wirtschaft",
    "titel": "Chouchou-Preis steigt innerhalb eines Monats von 25 auf 55 Rupien je Pfund",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-10T12:00:00+04:00",
    "aktualisiert": "2026-12-10T12:00:00+04:00",
    "gewicht": 3,
@@ -1583,12 +1583,61 @@
   },
   {
    "id": "chagos",
-   "aktualisiert": "2026-12-02T11:40:00+04:00",
+   "aktualisiert": "2026-12-13T12:00:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "archiv",
-   "titel": "Chagos: Gesetz gegen Rückgabe im britischen Oberhaus auf 2027 verschoben",
+   "status": "aktiv",
+   "titel": "USA wollen Chagos-Gespräche mit London erst 2027 fortsetzen",
    "updates": [
+    {
+     "zeit": "2026-12-13T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "USA wollen Chagos-Gespräche mit London erst 2027 fortsetzen",
+     "text": "Laut einem Medienbericht wollen die USA die Gespräche mit Großbritannien über das Abkommen zu den Chagos-Inseln, zu denen Diego Garcia gehört, erst 2027 wieder aufnehmen. Außenminister Rubio wollte am 9. Dezember nicht sagen, ob Washington den Vertrag ablehnt.\n\nNach seinen Angaben hatte er das Thema kurz mit britischen Kollegen am Rande eines NATO-Treffens besprochen.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/diego-garcia-washington-renvoie-les-discussions-avec-londres-2027"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Chagos : Washington reporte les discussions avec Londres à 2027",
+       "text": "Selon un article de presse, les États-Unis veulent reprendre en 2027 les discussions avec le Royaume-Uni sur l’accord concernant les Chagos, dont fait partie Diego Garcia. Le 9 décembre, le secrétaire d’État Rubio a refusé de dire si Washington s’oppose au traité.\n\nSelon ses dires, il en a brièvement parlé avec des homologues britanniques en marge d’une réunion de l’OTAN."
+      },
+      "en": {
+       "titel": "Chagos: Washington to resume talks with London in 2027",
+       "text": "According to a press report, the United States wants to resume talks with the United Kingdom in 2027 on the Chagos agreement, which includes Diego Garcia. On 9 December, Secretary of State Rubio declined to say whether Washington opposes the treaty.\n\nHe said he had briefly raised the issue with British counterparts on the sidelines of a NATO meeting."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Vereinigten Staaten wollen die Gespräche mit Großbritannien über das Chagos-Abkommen erst 2027 wieder aufnehmen. Das berichtet eine Zeitung. Dazu gehört auch Diego Garcia. Außenminister Rubio wollte am 9. Dezember nicht sagen, ob Washington den Vertrag ablehnt. Zuvor war das Gesetz im britischen Oberhaus auf 2027 verschoben worden.",
+       "stichpunkte": [
+        "USA wollen Chagos-Gespräche erst 2027 fortsetzen",
+        "Rubio legt sich nicht auf Position fest",
+        "Britisches Gesetz im Oberhaus auf 2027 verschoben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les États-Unis veulent reprendre les discussions avec le Royaume-Uni sur l’accord concernant les Chagos seulement en 2027, selon un article de presse. Diego Garcia fait partie de ce dossier. Le secrétaire d’État Rubio n’a pas voulu dire, le 9 décembre, si Washington rejette le traité. Auparavant, la loi avait été reportée à 2027 à la Chambre des lords britannique.",
+       "stichpunkte": [
+        "Les États-Unis reportent les discussions à 2027",
+        "Rubio ne précise pas la position américaine",
+        "Loi britannique reportée à 2027 aux Lords"
+       ]
+      },
+      "en": {
+       "sprechtext": "The United States wants to resume talks with Britain on the Chagos agreement only in 2027, according to a newspaper report. Diego Garcia is part of this issue. On 9 December, Secretary of State Rubio declined to say whether Washington rejects the treaty. Earlier, the bill had been delayed until 2027 in the British House of Lords.",
+       "stichpunkte": [
+        "US to resume Chagos talks only in 2027",
+        "Rubio does not state US position",
+        "UK bill delayed to 2027 in the Lords"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-01T12:00:00+04:00",
      "nurDatum": true,
@@ -1802,7 +1851,8 @@
     }
    ],
    "gewicht": 4,
-   "dossier": "chagos"
+   "dossier": "chagos",
+   "ort": "Mauritius"
   },
   {
    "id": "competition-amnestie",
@@ -6158,7 +6208,7 @@
   {
    "id": "stromreserve-ceb",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "CEB: Reserve im Sommer nur 10 Megawatt, 80 Megawatt sollen dazukommen",
    "erstellt": "2026-12-01T12:00:00+04:00",
    "aktualisiert": "2026-12-10T12:00:00+04:00",
@@ -7450,10 +7500,59 @@
    "rubrik": "alltag",
    "status": "aktiv",
    "gewicht": 3,
-   "titel": "148 Verkehrstote bis 11. Dezember – Poudre-d’Or: drei Tote nach Motorradunfall",
+   "titel": "Poudre-d’Or: vierte Person stirbt an den Folgen des Unfalls",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-11T12:00:00+04:00",
+   "aktualisiert": "2026-12-13T12:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-13T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Poudre-d’Or: vierte Person stirbt an den Folgen des Unfalls",
+     "text": "Drei Tage nach dem Zusammenstoß zweier Motorräder in Poudre-d’Or ist eine Mitfahrerin ihren schweren Verletzungen erlegen. Damit steigt die Zahl der Todesopfer dieses Unfalls auf vier.\n\nDie Ermittlungen zu dem Unfall laufen weiter.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/accident-poudre-dor-une-quatrieme-personne-succombe-ses-blessures"
+      }
+     ],
+     "ort": "Poudre-d’Or",
+     "i18n": {
+      "fr": {
+       "titel": "Poudre-d’Or : une quatrième victime succombe à ses blessures",
+       "text": "Trois jours après la collision entre deux motos à Poudre-d’Or, une passagère a succombé à ses blessures. Le nombre de morts de cet accident atteint ainsi quatre.\n\nL’enquête se poursuit."
+      },
+      "en": {
+       "titel": "Poudre-d’Or: fourth victim dies of injuries",
+       "text": "Three days after the collision between two motorbikes at Poudre-d’Or, a pillion passenger has died of her injuries. The death toll from the accident is now four.\n\nThe investigation continues."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Poudre-d’Or ist eine Mitfahrerin an den Folgen des Motorradunfalls gestorben. Der Zusammenstoß zweier Motorräder hatte sich am Donnerstagabend ereignet. Damit steigt die Zahl der Todesopfer auf vier. Zuvor waren drei Menschen am Unfallort gestorben. Die Ermittlungen laufen weiter.",
+       "stichpunkte": [
+        "Vierte Todesopfer bei Unfall in Poudre-d’Or",
+        "Zusammenstoß zweier Motorräder am Donnerstagabend",
+        "Ermittlungen laufen weiter"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Poudre-d’Or, une passagère est décédée des suites de la collision entre deux motos. L’accident a eu lieu jeudi soir. Le bilan atteint quatre morts. Auparavant, trois personnes étaient mortes sur place. L’enquête se poursuit.",
+       "stichpunkte": [
+        "Quatrième victime à Poudre-d’Or",
+        "Collision de deux motos jeudi soir",
+        "L’enquête se poursuit"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Poudre-d’Or, a pillion passenger has died of her injuries from the motorbike crash. The collision between two motorbikes happened on Thursday evening. The death toll is now four. Earlier, three people had died at the scene. The investigation continues.",
+       "stichpunkte": [
+        "Fourth victim of Poudre-d’Or crash",
+        "Two motorbikes collided on Thursday evening",
+        "Investigation continues"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-11T12:00:00+04:00",
      "nurDatum": true,
@@ -7950,10 +8049,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-13T11:40:00+04:00",
-  "de": "Die Notenbank hat laut einem Medienbericht zwischen Juli 2025 und Juni 2026 Devisen für 235 Millionen US-Dollar verkauft. Der Wirbelsturm Bertrand nähert sich weiter Rodrigues. Die Vorschläge der Expertenkommission zur Paar-Rente sind von der Regierung noch nicht gebilligt.",
-  "fr": "Selon un article de presse, la Banque de Maurice a vendu pour 235 millions de dollars américains de devises entre juillet 2025 et juin 2026. Le cyclone Bertrand se rapproche toujours de Rodrigues. Les propositions d’une commission d’experts sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
-  "en": "According to a press report, the Bank of Mauritius sold 235 million US dollars in foreign currency between July 2025 and June 2026. Cyclone Bertrand is still approaching Rodrigues. The government has not yet approved the expert commission's proposals on the couple's pension."
+  "zeit": "2026-12-13T15:50:00+04:00",
+  "de": "Die Zahl der Todesopfer beim Motorradunfall in Poudre-d’Or ist auf vier gestiegen. Laut einem Medienbericht wollen die USA die Chagos-Gespräche mit London erst 2027 fortsetzen. Die Paar-Rente-Vorschläge der Expertenkommission sind noch nicht von der Regierung gebilligt.",
+  "fr": "Le bilan de l’accident de motos à Poudre-d’Or atteint quatre morts. Selon un article de presse, les États-Unis veulent reprendre les discussions sur les Chagos avec Londres seulement en 2027. Les propositions de la commission d’experts sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
+  "en": "The death toll from the motorbike crash at Poudre-d’Or has risen to four. According to a press report, the United States wants to resume Chagos talks with London only in 2027. The government has not yet approved the expert commission's couple's pension proposals."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
