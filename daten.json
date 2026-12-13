@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-13T15:50:00+04:00",
- "laeufe": 99,
+ "stand": "2026-12-13T17:25:00+04:00",
+ "laeufe": 100,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -576,13 +576,62 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Zyklon Bertrand nähert sich Rodrigues",
+   "titel": "Starke Dünung für Rodrigues ab Montag angekündigt",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-12T16:15:00+04:00",
+   "aktualisiert": "2026-12-13T16:15:00+04:00",
    "gewicht": 3,
    "ort": "Rodrigues",
    "updates": [
+    {
+     "zeit": "2026-12-13T16:15:00+04:00",
+     "nurDatum": false,
+     "titel": "Starke Dünung für Rodrigues ab Montag angekündigt",
+     "text": "Für Rodrigues hat der Wetterdienst am Sonntag um 16.15 Uhr eine Warnung vor starker Dünung herausgegeben. Sie gilt von Montag mittag bis Mittwoch um 10 Uhr.\n\nDer intensive Wirbelsturm Bertrand lag am Sonntag um 16 Uhr rund 780 Kilometer nordöstlich der Insel. Er zieht mit etwa 20 Kilometern pro Stunde nach Südwesten und nähert sich langsam.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/rodrigues-avertissement-de-fortes-houles-partir-de-lundi"
+      }
+     ],
+     "ort": "Rodrigues",
+     "i18n": {
+      "fr": {
+       "titel": "Forte houle annoncée pour Rodrigues à partir de lundi",
+       "text": "Le service météo a émis dimanche à 16 h 15 un avertissement de fortes houles pour Rodrigues. Il est valable de lundi midi à mercredi 10 heures.\n\nLe cyclone tropical intense Bertrand se trouvait dimanche à 16 heures à environ 780 km au nord-est de l’île. Il se déplace vers le sud-ouest à environ 20 km/h et s’approche lentement."
+      },
+      "en": {
+       "titel": "Heavy swell warning for Rodrigues from Monday",
+       "text": "The weather service issued a heavy swell warning for Rodrigues on Sunday at 4.15 pm. It applies from midday on Monday until 10 am on Wednesday.\n\nIntense tropical cyclone Bertrand was about 780 km north-east of the island at 4 pm on Sunday. It is moving south-west at about 20 km/h and slowly approaching."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für Rodrigues gilt ab Montag mittag eine Warnung vor starker Dünung. Sie endet am Mittwoch um 10 Uhr. Grund ist der intensive Wirbelsturm Bertrand, der sich langsam der Insel nähert. Am Sonntagnachmittag lag er rund 780 Kilometer nordöstlich von Rodrigues. Zuvor war er noch etwa 1.160 Kilometer entfernt gemeldet worden.",
+       "stichpunkte": [
+        "Warnung vor starker Dünung für Rodrigues",
+        "Gültig von Montag mittag bis Mittwoch 10 Uhr",
+        "Zyklon Bertrand rund 780 km entfernt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une alerte à la forte houle est en vigueur pour Rodrigues à partir de lundi midi, jusqu’à mercredi 10 heures. La cause est le cyclone intense Bertrand, qui se rapproche lentement de l’île. Dimanche après-midi, il se trouvait à environ 780 kilomètres au nord-est. Auparavant, il était signalé à environ 1 160 kilomètres.",
+       "stichpunkte": [
+        "Alerte à la forte houle pour Rodrigues",
+        "Valable de lundi midi à mercredi 10 heures",
+        "Cyclone Bertrand à environ 780 km"
+       ]
+      },
+      "en": {
+       "sprechtext": "A heavy swell warning for Rodrigues is in force from midday on Monday until 10 am on Wednesday. The cause is intense cyclone Bertrand, which is slowly approaching the island. On Sunday afternoon it was about 780 kilometres north-east. Earlier, it had been reported about 1,160 kilometres away.",
+       "stichpunkte": [
+        "Heavy swell warning for Rodrigues",
+        "Valid Monday midday to Wednesday 10 am",
+        "Cyclone Bertrand about 780 km away"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-12T16:15:00+04:00",
      "nurDatum": false,
@@ -8049,10 +8098,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-13T15:50:00+04:00",
-  "de": "Die Zahl der Todesopfer beim Motorradunfall in Poudre-d’Or ist auf vier gestiegen. Laut einem Medienbericht wollen die USA die Chagos-Gespräche mit London erst 2027 fortsetzen. Die Paar-Rente-Vorschläge der Expertenkommission sind noch nicht von der Regierung gebilligt.",
-  "fr": "Le bilan de l’accident de motos à Poudre-d’Or atteint quatre morts. Selon un article de presse, les États-Unis veulent reprendre les discussions sur les Chagos avec Londres seulement en 2027. Les propositions de la commission d’experts sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
-  "en": "The death toll from the motorbike crash at Poudre-d’Or has risen to four. According to a press report, the United States wants to resume Chagos talks with London only in 2027. The government has not yet approved the expert commission's couple's pension proposals."
+  "zeit": "2026-12-13T17:25:00+04:00",
+  "de": "Für Rodrigues ist ab Montag eine Warnung vor starker Dünung angekündigt, während der Wirbelsturm Bertrand langsam näher kommt. Die Zahl der Todesopfer beim Motorradunfall in Poudre-d’Or ist auf vier gestiegen. Laut einem Medienbericht wollen die USA die Chagos-Gespräche mit London erst 2027 fortsetzen.",
+  "fr": "Un avertissement de forte houle est annoncé pour Rodrigues à partir de lundi, alors que le cyclone Bertrand se rapproche lentement. Le bilan de l’accident de motos à Poudre-d’Or atteint quatre morts. Selon un article de presse, les États-Unis veulent reprendre les discussions sur les Chagos avec Londres seulement en 2027.",
+  "en": "A heavy swell warning for Rodrigues applies from Monday as cyclone Bertrand slowly approaches. The death toll from the motorbike crash at Poudre-d’Or has risen to four. According to a press report, the United States wants to resume Chagos talks with London only in 2027."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
