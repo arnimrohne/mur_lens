@@ -30,7 +30,8 @@ on:
         default: ''
 
 permissions:
-  contents: read
+  # write: die aktuelle Sendung wird für die Startseite auf dem Branch zeitung-daten eingetragen
+  contents: write
 
 concurrency:
   group: sendung
@@ -102,6 +103,31 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_SICHTBARKEIT: ${{ vars.YT_SICHTBARKEIT || 'public' }}
         run: python sendung/youtube_upload.py --ausgabe ausgabe
+
+      - name: Auf der Startseite eintragen
+        # Auch wenn eine Sprache beim Upload scheiterte: die übrigen eintragen.
+        if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.hochladen) }}
+        # Schreibt sendung.json und die Vorschaubilder auf zeitung-daten; bei gleichzeitigem Redaktionslauf neu versuchen.
+        run: |
+          [ -s ausgabe/youtube-ergebnis.json ] || { echo "Kein Upload-Ergebnis – nichts einzutragen."; exit 0; }
+          git config user.name "Gazet Morisyen Sendung"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for versuch in 1 2 3 4; do
+            rm -rf daten-branch
+            git fetch --depth 1 origin zeitung-daten
+            git worktree add -f daten-branch FETCH_HEAD
+            python sendung/sendung_eintragen.py --ausgabe ausgabe --ziel daten-branch
+            cd daten-branch
+            git add sendung.json bilder
+            if git diff --cached --quiet; then echo "Unverändert."; exit 0; fi
+            git commit -q -m "sendung: $(python -c 'import json;print(json.load(open("sendung.json"))["datum"])')"
+            if git push origin HEAD:zeitung-daten; then exit 0; fi
+            cd ..
+            git worktree remove --force daten-branch
+            sleep $((versuch * 10))
+          done
+          echo "Eintragen fehlgeschlagen." >&2
+          exit 1
 
       - name: Datum bestimmen
         if: always()

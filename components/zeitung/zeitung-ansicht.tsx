@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { useEffect, useMemo, useRef, useState } from 'react';
 
 import { RubrikAbschnitt } from './rubrik-abschnitt';
+import { AktuelleSendung } from './aktuelle-sendung';
 import { ErklaerVideos } from './erklaer-videos';
 import { KennzahlLeiste } from './kennzahl-leiste';
 import { MeldungsKarte } from './meldungs-karte';
@@ -27,7 +28,7 @@ import { baueAusgabe } from '@/lib/zeitung/ausgabe';
 import { DOSSIERS_PFAD } from '@/lib/zeitung/dossiers';
 import { SEITEN_NAME } from '@/lib/zeitung/seite';
 import { TEXTE } from '@/lib/zeitung/texte';
-import type { Dossier, ZeitungDaten } from '@/lib/zeitung/types';
+import type { Dossier, Sendung, ZeitungDaten } from '@/lib/zeitung/types';
 import type { Wetter } from '@/lib/zeitung/wetter';
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
@@ -38,9 +39,11 @@ interface ZeitungAnsichtProps {
   /** Newsletter-Anmeldung freigeschaltet (Brevo und Impressum eingerichtet). */
   newsletterBereit?: boolean;
   dossiers?: Dossier[];
+  /** Neueste Nachrichtensendung (fehlt, solange keine eingetragen ist). */
+  sendung?: Sendung;
 }
 
-export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossiers = [] }: ZeitungAnsichtProps) {
+export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossiers = [], sendung }: ZeitungAnsichtProps) {
   const [sprache, waehleSprache] = useZeitungSprache();
   const { jetzt, zeitzone } = useJetzt(Date.parse(daten.stand) || 0);
   const ausgabe = useMemo(() => baueAusgabe(daten, jetzt, zeitzone), [daten, jetzt, zeitzone]);
@@ -116,6 +119,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
         {topThemen.length > 0 && <TopKacheln themen={topThemen} sprache={sprache} texte={texte} />}
         <KennzahlLeiste zahlen={zahlen} sprache={sprache} />
         {wetter && <WetterLeiste wetter={wetter} sprache={sprache} texte={texte} jetzt={jetzt} />}
+        <AktuelleSendung sendung={sendung} sprache={sprache} texte={texte} />
         <ErklaerVideos dossiers={dossiers} sprache={sprache} />
         <MeldungsKarte karte={karte} sprache={sprache} texte={texte} jetzt={jetzt} />
         {ausgabe.rubriken.map((block) => (

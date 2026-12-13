@@ -274,3 +274,11 @@ export interface Dossier {
   themen: string[];
   quellen: Quelle[];
 }
+
+/** Aktuelle Nachrichtensendung (sendung.json auf zeitung-daten, vom Sendungs-Workflow geschrieben). */
+export interface Sendung {
+  /** Sendetag, JJJJ-MM-TT. */
+  datum: string;
+  titel: Partial<Record<Sprache, string>>;
+  video: DossierVideo;
+}
