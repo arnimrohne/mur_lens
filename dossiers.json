@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-13T07:06:01+04:00",
+ "stand": "2026-12-13T16:21:01+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -569,7 +569,7 @@
   {
    "id": "chagos",
    "rubrik": "politik",
-   "stand": "2026-12-05T17:36:29+04:00",
+   "stand": "2026-12-13T16:21:01+04:00",
    "titel": {
     "de": "Das Chagos-Archipel",
     "fr": "L'archipel des Chagos",
@@ -926,6 +926,19 @@
       "en": "The committee stage of the bill in the House of Lords, scheduled for that day, does not take place and is postponed to 2027, with no new date set. The report cites a crowded parliamentary agenda."
      },
      "quelle": "https://defimedia.info/chagos-le-texte-britannique-hostile-la-retrocession-renvoye-2027"
+    },
+    {
+     "datum": "9. Dez. 2026",
+     "datumI18n": {
+      "fr": "9 déc. 2026",
+      "en": "9 Dec 2026"
+     },
+     "text": {
+      "de": "US-Außenminister Marco Rubio will die Gespräche mit London über das Chagos-Abkommen erst 2027 wieder aufnehmen. Auf die Frage nach einem möglichen US-Veto antwortet er nicht, er habe das Thema nur kurz am Rande eines NATO-Treffens mit britischen Kollegen besprochen und mit der neuen britischen Regierung noch keine vertieften Gespräche geführt. Der Vertrag vom 22. Mai 2025 ist weiterhin nicht in Kraft.",
+      "fr": "Le secrétaire d'État américain Marco Rubio entend reprendre en 2027 les discussions avec Londres sur l'accord des Chagos. Interrogé sur un éventuel veto américain, il ne répond pas ; il a seulement évoqué brièvement le dossier avec ses homologues britanniques en marge d'une réunion de l'OTAN et n'a pas encore eu de discussions approfondies avec le nouveau gouvernement britannique. Le traité du 22 mai 2025 n'est toujours pas entré en vigueur.",
+      "en": "US Secretary of State Marco Rubio intends to resume talks with London on the Chagos agreement only in 2027. Asked about a possible US veto, he gives no answer; he says he discussed the matter only briefly with British counterparts on the sidelines of a NATO meeting and has not yet held in-depth talks with the new British government. The treaty of 22 May 2025 is still not in force."
+     },
+     "quelle": "https://defimedia.info/diego-garcia-washington-renvoie-les-discussions-avec-londres-2027"
     }
    ],
    "akteure": [
@@ -1236,6 +1249,10 @@
     {
      "name": "Défi Media – Gesetzentwurf Oberhaus auf 2027 verschoben",
      "url": "https://defimedia.info/chagos-le-texte-britannique-hostile-la-retrocession-renvoye-2027"
+    },
+    {
+     "name": "Defimedia (13.12.2026)",
+     "url": "https://defimedia.info/diego-garcia-washington-renvoie-les-discussions-avec-londres-2027"
     }
    ],
    "video": {
