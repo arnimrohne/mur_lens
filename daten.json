@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-13T09:40:00+04:00",
- "laeufe": 97,
+ "stand": "2026-12-13T11:40:00+04:00",
+ "laeufe": 98,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -172,7 +172,7 @@
    "id": "vermisstensuche-12-jaehriger",
    "rubrik": "justiz",
    "titel": "Polizei sucht vermissten 12-Jährigen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-10T11:00:00+04:00",
    "aktualisiert": "2026-12-10T11:00:00+04:00",
    "gewicht": 3,
@@ -7950,7 +7950,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-13T09:40:00+04:00",
+  "zeit": "2026-12-13T11:40:00+04:00",
   "de": "Die Notenbank hat laut einem Medienbericht zwischen Juli 2025 und Juni 2026 Devisen für 235 Millionen US-Dollar verkauft. Der Wirbelsturm Bertrand nähert sich weiter Rodrigues. Die Vorschläge der Expertenkommission zur Paar-Rente sind von der Regierung noch nicht gebilligt.",
   "fr": "Selon un article de presse, la Banque de Maurice a vendu pour 235 millions de dollars américains de devises entre juillet 2025 et juin 2026. Le cyclone Bertrand se rapproche toujours de Rodrigues. Les propositions d’une commission d’experts sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
   "en": "According to a press report, the Bank of Mauritius sold 235 million US dollars in foreign currency between July 2025 and June 2026. Cyclone Bertrand is still approaching Rodrigues. The government has not yet approved the expert commission's proposals on the couple's pension."
