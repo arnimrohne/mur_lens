@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-14T06:10:00+04:00",
- "laeufe": 102,
+ "stand": "2026-12-14T09:40:00+04:00",
+ "laeufe": 103,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -576,13 +576,62 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Starke Dünung für Rodrigues ab Montag angekündigt",
+   "titel": "Zyklonwarnung Klasse I für Rodrigues in Kraft",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-13T16:15:00+04:00",
+   "aktualisiert": "2026-12-14T04:30:00+04:00",
    "gewicht": 3,
    "ort": "Rodrigues",
    "updates": [
+    {
+     "zeit": "2026-12-14T04:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Zyklonwarnung Klasse I für Rodrigues in Kraft",
+     "text": "Für Rodrigues gilt eine Zyklonwarnung der Klasse I. Der Wetterdienst hat das erste Bulletin für die Insel am Montag um 4.30 Uhr herausgegeben.\n\nDer intensive Wirbelsturm Bertrand lag um 4 Uhr rund 675 Kilometer nordöstlich der Insel. Er hat sich in der Nacht nach Südwesten bewegt und nähert sich Rodrigues weiter.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/cyclone-bertrand-un-avertissement-de-classe-i-en-vigueur-rodrigues"
+      }
+     ],
+     "ort": "Rodrigues",
+     "i18n": {
+      "fr": {
+       "titel": "Cyclone Bertrand : avertissement de classe I pour Rodrigues",
+       "text": "Un avertissement de cyclone de classe I est en vigueur à Rodrigues. Le premier bulletin pour l’île a été émis lundi à 4 h 30 par le service météorologique.\n\nÀ 4 heures, le cyclone intense Bertrand se trouvait à environ 675 km au nord-est de l’île après s’être déplacé vers le sud-ouest pendant la nuit."
+      },
+      "en": {
+       "titel": "Cyclone Bertrand: class I warning in force for Rodrigues",
+       "text": "A class I cyclone warning is in force for Rodrigues. The weather service issued the first bulletin for the island on Monday at 4.30 am.\n\nAt 4 am intense cyclone Bertrand was about 675 km north-east of the island, having moved south-west overnight."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für Rodrigues gilt jetzt eine Zyklonwarnung der Klasse I. Der Wetterdienst hat das erste Bulletin für die Insel am Montag um 4 Uhr 30 herausgegeben. Der intensive Wirbelsturm Bertrand lag um 4 Uhr rund 675 Kilometer nordöstlich der Insel. Er bewegt sich weiter nach Südwesten. Zuvor war eine Dünungswarnung für Montag bis Mittwoch angekündigt worden.",
+       "stichpunkte": [
+        "Zyklonwarnung Klasse I für Rodrigues",
+        "Zyklon Bertrand rund 675 km nordöstlich",
+        "Erstes Bulletin Montag 4 Uhr 30"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un avertissement de cyclone de classe un est en vigueur à Rodrigues. Le service météo a publié lundi à quatre heures trente le premier bulletin pour l’île. À quatre heures, le cyclone intense Bertrand se trouvait à environ six cent soixante-quinze kilomètres au nord-est. Il se rapproche vers le sud-ouest. Auparavant, une alerte à la forte houle avait été annoncée.",
+       "stichpunkte": [
+        "Avertissement de cyclone classe I à Rodrigues",
+        "Cyclone Bertrand à environ 675 km",
+        "Premier bulletin lundi à 4 h 30"
+       ]
+      },
+      "en": {
+       "sprechtext": "A class one cyclone warning is now in force for Rodrigues. The weather service issued the first bulletin for the island on Monday at 4.30 am. At 4 am, intense cyclone Bertrand was about 675 kilometres north-east of the island and moving south-west. Earlier, a heavy swell warning had been announced.",
+       "stichpunkte": [
+        "Class I cyclone warning for Rodrigues",
+        "Cyclone Bertrand about 675 km north-east",
+        "First bulletin Monday 4.30 am"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-13T16:15:00+04:00",
      "nurDatum": false,
@@ -8047,6 +8096,67 @@
      }
     }
    ]
+  },
+  {
+   "id": "haushaltsschulden",
+   "rubrik": "wirtschaft",
+   "titel": "Haushaltsschulden auf Mauritius bei 308 Milliarden Rupien",
+   "status": "aktiv",
+   "erstellt": "2026-12-14T08:00:00+04:00",
+   "aktualisiert": "2026-12-14T08:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-14T08:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Haushaltsschulden auf Mauritius bei 308 Milliarden Rupien",
+     "text": "Die Schulden der privaten Haushalte auf Mauritius belaufen sich laut Banque de Maurice auf 308,1 Milliarden Rupien. 19,1 Prozent der Einkommen fließen in Rückzahlungen, und es gibt Immobilienrückstände von 7,2 Milliarden Rupien.\n\nDie Notenbank hat die Banken mit drei Krisenszenarien getestet. Die Institute könnten die Verluste laut Ergebnis absorbieren, die Kreditnehmer gelten jedoch als zunehmend belastet.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/endettement-des-menages-la-bom-teste-les-banques-face-trois-scenarios-de-crise"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Endettement des ménages : 308 milliards de roupies",
+       "text": "Selon la Banque de Maurice, les dettes des ménages s’élèvent à Rs 308,1 milliards. 19,1 % des revenus servent au remboursement, et les impayés immobiliers atteignent Rs 7,2 milliards.\n\nLa banque centrale a soumis les banques à trois scénarios de crise. D’après le test, elles pourraient absorber les pertes, mais les emprunteurs sont de plus en plus fragilisés."
+      },
+      "en": {
+       "titel": "Household debt: Rs 308 billion",
+       "text": "According to the Bank of Mauritius, household debt stands at Rs 308.1 billion. 19.1% of income goes on repayments, and property arrears total Rs 7.2 billion.\n\nThe central bank put banks through three crisis scenarios. According to the test, banks could absorb the losses, but borrowers are increasingly strained."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Schulden der Haushalte auf Mauritius belaufen sich auf 308,1 Milliarden Rupien. Rund 19,1 Prozent der Einkommen gehen für Rückzahlungen drauf. Die Notenbank hat die Banken mit drei Krisenszenarien getestet. Die Institute könnten Verluste auffangen, die Kreditnehmer werden aber zunehmend belastet.",
+       "stichpunkte": [
+        "Haushaltsschulden: 308,1 Milliarden Rupien",
+        "19,1 Prozent der Einkommen für Rückzahlungen",
+        "Notenbank testet Banken mit drei Krisenszenarien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les dettes des ménages à Maurice atteignent trois cent huit virgule un milliards de roupies. Environ dix-neuf virgule un pour cent des revenus servent au remboursement. La Banque de Maurice a soumis les banques à trois scénarios de crise. Elles pourraient absorber les pertes, mais les emprunteurs sont de plus en plus fragilisés.",
+       "stichpunkte": [
+        "Dettes des ménages : 308,1 milliards de roupies",
+        "19,1 % des revenus pour le remboursement",
+        "Banque centrale : trois scénarios de crise"
+       ]
+      },
+      "en": {
+       "sprechtext": "Household debt in Mauritius stands at 308.1 billion rupees. About 19.1 per cent of income goes on repayments. The Bank of Mauritius has put banks through three crisis scenarios. The banks could absorb the losses, but borrowers are increasingly strained.",
+       "stichpunkte": [
+        "Household debt: 308.1 billion rupees",
+        "19.1 per cent of income goes on repayments",
+        "Central bank tests banks with three crisis scenarios"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -8098,10 +8208,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-14T06:10:00+04:00",
-  "de": "Die Expertenkommission hat Vorschläge zur Paar-Rente vorgelegt; die Regierung hat sie noch nicht gebilligt. Für Rodrigues gilt eine Warnung vor starker Dünung von Montag mittag bis Mittwoch 10 Uhr, während der Wirbelsturm Bertrand sich nähert. Laut einem Medienbericht wollen die USA die Chagos-Gespräche mit London erst 2027 fortsetzen.",
-  "fr": "La commission d’experts a présenté des propositions sur la pension de couple ; le gouvernement ne les a pas encore approuvées. Une alerte à la forte houle vaut pour Rodrigues de lundi midi à mercredi 10 heures, alors que le cyclone Bertrand se rapproche. Selon un article de presse, les États-Unis veulent reprendre les discussions sur les Chagos avec Londres seulement en 2027.",
-  "en": "The expert commission has put forward proposals on the couple's pension; the government has not yet approved them. A heavy swell warning for Rodrigues applies from Monday midday to Wednesday 10 am as cyclone Bertrand approaches. According to a press report, the United States wants to resume Chagos talks with London only in 2027."
+  "zeit": "2026-12-14T09:40:00+04:00",
+  "de": "Ein Zyklonwarnung der Klasse I gilt seit Montag früh für Rodrigues, während der Wirbelsturm Bertrand näher kommt. Die Schulden der Haushalte auf Mauritius belaufen sich laut Notenbank auf 308,1 Milliarden Rupien. Die Vorschläge zur Paar-Rente sind von der Regierung noch nicht gebilligt.",
+  "fr": "Un avertissement de cyclone de classe I est en vigueur à Rodrigues depuis lundi matin, alors que le cyclone Bertrand se rapproche. Selon la Banque de Maurice, l’endettement des ménages atteint Rs 308,1 milliards. Les propositions sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
+  "en": "A class I cyclone warning has been in force for Rodrigues since early Monday as cyclone Bertrand approaches. According to the Bank of Mauritius, household debt stands at Rs 308.1 billion. The government has not yet approved the proposals on the couple's pension."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
