@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-14T09:40:00+04:00",
- "laeufe": 103,
+ "stand": "2026-12-14T11:40:00+04:00",
+ "laeufe": 104,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -576,13 +576,62 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Zyklonwarnung Klasse I für Rodrigues in Kraft",
+   "titel": "Zyklonalarm Klasse I für Rodrigues bleibt bestehen",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-14T04:30:00+04:00",
+   "aktualisiert": "2026-12-14T10:10:00+04:00",
    "gewicht": 3,
    "ort": "Rodrigues",
    "updates": [
+    {
+     "zeit": "2026-12-14T10:10:00+04:00",
+     "nurDatum": false,
+     "titel": "Zyklonalarm Klasse I für Rodrigues bleibt bestehen",
+     "text": "Der Wetterdienst hat um 10.10 Uhr ein neues Bulletin herausgegeben: Für Rodrigues bleibt die Zyklonwarnung der Klasse I in Kraft. Der intensive Wirbelsturm Bertrand lag um 10 Uhr rund 600 Kilometer nordöstlich der Insel und zieht langsam nach Süd-Südwest.\n\nFür Dienstag früh werden Böen bis zu 100 Kilometer pro Stunde erwartet. Die See ist sehr rau, und der Wetterdienst rät, nicht aufs Meer zu fahren und die Strände zu meiden.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/cyclone-bertrand-lalerte-i-maintenue-pour-rodrigues"
+      }
+     ],
+     "ort": "Rodrigues",
+     "i18n": {
+      "fr": {
+       "titel": "Cyclone Bertrand : l’alerte I maintenue pour Rodrigues",
+       "text": "L’avertissement de classe I reste en vigueur à Rodrigues. Selon le deuxième bulletin de lundi à 10 h 10, le cyclone intense Bertrand se trouvait à 10 heures à environ 600 km au nord-est de l’île et se déplace lentement vers le sud-sud-ouest.\n\nDes rafales pouvant atteindre 100 km/h sont attendues mardi matin. La mer est très forte, et il est conseillé de ne pas prendre la mer et d’éviter les plages."
+      },
+      "en": {
+       "titel": "Cyclone Bertrand: class I alert maintained for Rodrigues",
+       "text": "The class I cyclone warning remains in force for Rodrigues. According to the second bulletin issued on Monday at 10.10 am, intense cyclone Bertrand was about 600 km north-east of the island at 10 am, moving slowly south-south-west.\n\nGusts of up to 100 km/h are expected on Tuesday morning. The sea is very rough, and people are advised to stay out of the sea and avoid beaches."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen. Der Wirbelsturm Bertrand lag am Montagvormittag rund 600 Kilometer nordöstlich der Insel. Für Dienstag früh werden Böen bis zu 100 Kilometer pro Stunde erwartet. Der Wetterdienst rät, nicht aufs Meer zu fahren und die Strände zu meiden. Zuvor war eine Dünungswarnung angekündigt worden.",
+       "stichpunkte": [
+        "Zyklonwarnung Klasse I für Rodrigues bleibt",
+        "Bertrand rund 600 km nordöstlich der Insel",
+        "Böen bis 100 km/h am Dienstag früh"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’avertissement de cyclone de classe un reste en vigueur à Rodrigues. Lundi à dix heures, le cyclone intense Bertrand se trouvait à environ six cents kilomètres au nord-est de l’île. Des rafales pouvant atteindre cent kilomètres par heure sont attendues mardi matin. Il est conseillé de ne pas prendre la mer et d’éviter les plages. Auparavant, une alerte à la forte houle avait été annoncée.",
+       "stichpunkte": [
+        "Avertissement de cyclone classe I maintenu",
+        "Bertrand à environ 600 km au nord-est",
+        "Rafales jusqu’à 100 km/h mardi matin"
+       ]
+      },
+      "en": {
+       "sprechtext": "The class one cyclone warning remains in force for Rodrigues. At ten am on Monday, intense cyclone Bertrand was about six hundred kilometres north-east of the island. Gusts of up to one hundred kilometres an hour are expected on Tuesday morning. People are advised to stay out of the sea and avoid beaches. Earlier, a heavy swell warning had been announced.",
+       "stichpunkte": [
+        "Class I cyclone warning remains for Rodrigues",
+        "Bertrand about 600 km north-east",
+        "Gusts up to 100 km/h on Tuesday morning"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-14T04:30:00+04:00",
      "nurDatum": false,
@@ -8157,6 +8206,68 @@
      }
     }
    ]
+  },
+  {
+   "id": "wolkenimpfung-trockenheit",
+   "rubrik": "umwelt",
+   "titel": "Regierung prüft künstliche Regenerzeugung gegen Trockenheit",
+   "status": "aktiv",
+   "erstellt": "2026-12-14T09:00:00+04:00",
+   "aktualisiert": "2026-12-14T09:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "dossier": "wasserversorgung",
+   "updates": [
+    {
+     "zeit": "2026-12-14T09:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Regierung prüft künstliche Regenerzeugung gegen Trockenheit",
+     "text": "Die Regierung erwägt, Wolken künstlich zu impfen, um Niederschläge anzuregen. Laut Bericht hat das Premierministeramt die Einleitung des Verfahrens angeordnet; neue Machbarkeitsstudien mit ausländischen Experten sollen bald beginnen.\n\nDas Verfahren funktioniert nur bei geeigneten Wolken, und die Wirksamkeit ist umstritten. Der Mauritius Research Council hatte bereits 1999 eine Machbarkeitsstudie erstellt.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/secheresse-maurice-envisage-de-provoquer-artificiellement-la-pluie"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Sécheresse : le gouvernement étudie l’ensemencement des nuages",
+       "text": "Le gouvernement envisage de recourir à l’ensemencement des nuages pour favoriser les précipitations. Selon le rapport, le Prime Minister’s Office a demandé de lancer la procédure ; de nouvelles études de faisabilité, avec des experts étrangers, doivent bientôt commencer.\n\nLa méthode ne fonctionne qu’avec certaines formations nuageuses, et son efficacité fait débat. Le Mauritius Research Council avait déjà réalisé une étude de faisabilité en 1999."
+      },
+      "en": {
+       "titel": "Drought: government looks at cloud seeding",
+       "text": "The government is considering cloud seeding to encourage rainfall. According to the report, the Prime Minister's Office has instructed that the process be started; new feasibility studies with foreign experts are expected to begin soon.\n\nThe method only works with suitable clouds, and its effectiveness is disputed. The Mauritius Research Council carried out a feasibility study as early as 1999."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach Monaten der Trockenheit prüft die Regierung, Regen künstlich anzuregen. Das Verfahren heißt Wolkenimpfung. Bald sollen neue Machbarkeitsstudien mit ausländischen Experten beginnen. Die Methode funktioniert nur bei bestimmten Wolken, und ihre Wirksamkeit ist umstritten.",
+       "stichpunkte": [
+        "Regierung prüft Wolkenimpfung gegen Trockenheit",
+        "Machbarkeitsstudien mit ausländischen Experten",
+        "Wirksamkeit bei Wolken umstritten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après des mois de sécheresse, le gouvernement étudie l’ensemencement des nuages pour provoquer des pluies. De nouvelles études de faisabilité, avec des experts étrangers, doivent bientôt commencer. La méthode ne marche qu’avec certains nuages, et son efficacité fait débat.",
+       "stichpunkte": [
+        "Le gouvernement étudie l’ensemencement des nuages",
+        "Études de faisabilité avec experts étrangers",
+        "Efficacité contestée selon les nuages"
+       ]
+      },
+      "en": {
+       "sprechtext": "After months of drought, the government is looking at cloud seeding to make rain fall. New feasibility studies with foreign experts are expected to start soon. The method only works with certain clouds, and its effectiveness is disputed.",
+       "stichpunkte": [
+        "Government looks at cloud seeding for drought",
+        "Feasibility studies with foreign experts",
+        "Effectiveness depends on cloud type"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -8208,10 +8319,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-14T09:40:00+04:00",
-  "de": "Ein Zyklonwarnung der Klasse I gilt seit Montag früh für Rodrigues, während der Wirbelsturm Bertrand näher kommt. Die Schulden der Haushalte auf Mauritius belaufen sich laut Notenbank auf 308,1 Milliarden Rupien. Die Vorschläge zur Paar-Rente sind von der Regierung noch nicht gebilligt.",
-  "fr": "Un avertissement de cyclone de classe I est en vigueur à Rodrigues depuis lundi matin, alors que le cyclone Bertrand se rapproche. Selon la Banque de Maurice, l’endettement des ménages atteint Rs 308,1 milliards. Les propositions sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
-  "en": "A class I cyclone warning has been in force for Rodrigues since early Monday as cyclone Bertrand approaches. According to the Bank of Mauritius, household debt stands at Rs 308.1 billion. The government has not yet approved the proposals on the couple's pension."
+  "zeit": "2026-12-14T11:40:00+04:00",
+  "de": "Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen; der Wirbelsturm Bertrand liegt rund 600 Kilometer nordöstlich der Insel. Die Regierung prüft laut Bericht, Regen künstlich anzuregen, weil die Trockenheit anhält. Die Vorschläge zur Paar-Rente sind noch nicht von der Regierung gebilligt.",
+  "fr": "L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, où le cyclone Bertrand se trouve à environ 600 km au nord-est. Selon un article de presse, le gouvernement étudie l’ensemencement des nuages face à la sécheresse. Les propositions sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
+  "en": "The class I cyclone warning remains in force for Rodrigues, where cyclone Bertrand is about 600 km north-east. According to a press report, the government is looking at cloud seeding because of the ongoing drought. The government has not yet approved the proposals on the couple's pension."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
