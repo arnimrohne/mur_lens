@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-14T17:20:00+04:00",
- "laeufe": 106,
+ "stand": "2026-12-14T21:35:00+04:00",
+ "laeufe": 107,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4363,12 +4363,61 @@
   },
   {
    "id": "world-knits",
-   "aktualisiert": "2026-11-25T12:00:00+04:00",
+   "aktualisiert": "2026-12-14T12:00:00+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
-   "status": "archiv",
-   "titel": "World Knits: Was wird aus 450 Familien?",
+   "status": "aktiv",
+   "titel": "World Knits: Beschäftigte warten weiter auf Löhne",
    "updates": [
+    {
+     "zeit": "2026-12-14T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "World Knits: Beschäftigte warten weiter auf Löhne",
+     "text": "Der Arbeitsminister hat am Montag Beschäftigte der Firmen World Knits und Kline Textile empfangen. Laut Minister erhielten Beschäftigte mit Verdiensten unter 50.000 Rupien eine Entschädigung über den Wage Guarantee Fund; höhere Einkommen gingen bisher leer aus.\n\nDer Minister rief die Anteilseigner auf, Geld für ausstehende Löhne und den Jahresbonus bereitzustellen. Die Beschäftigten fordern außerdem, dass die Regierung bei den amerikanischen Investoren die Anerkennung ihrer Dienstjahre anfragt. Gewerkschaften kündigen Protestaktionen an, falls keine Lösung gefunden wird.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/world-knits-reza-uteem-interpelle-les-actionnaires-sur-le-paiement-des-salaires"
+      }
+     ],
+     "ort": "Port-Louis",
+     "i18n": {
+      "fr": {
+       "titel": "World Knits : les salariés attendent toujours leurs salaires",
+       "text": "Le ministre du Travail a reçu lundi des employés de World Knits et de Kline Textile. Selon le ministre, les salariés gagnant moins de Rs 50 000 ont reçu une compensation via le Wage Guarantee Fund ; ceux qui gagnent davantage n’ont rien touché.\n\nLe ministre a demandé aux actionnaires de réunir les fonds pour les salaires impayés et le bonus de fin d’année. Les salariés demandent aussi que le gouvernement interroge les investisseurs américains sur la reconnaissance de leurs années de service. Les syndicats annoncent des actions de protestation si aucune solution n’est trouvée."
+      },
+      "en": {
+       "titel": "World Knits: workers still waiting for wages",
+       "text": "The labour minister met workers from World Knits and Kline Textile on Monday. According to the minister, staff earning under Rs 50,000 received compensation through the Wage Guarantee Fund, while those earning more received nothing.\n\nThe minister urged shareholders to provide funds for unpaid wages and the year-end bonus. Workers also want the government to ask US investors to recognise their years of service. Unions announced protests if no solution is found."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Beschäftigte der Firmen World Knits und Kline Textile warten weiter auf ihre Löhne. Der Arbeitsminister hat sie am Montag empfangen. Wer weniger als 50.000 Rupien verdient, hat eine Entschädigung über den Lohngarantiefonds bekommen. Höhere Einkommen gingen bisher leer aus. Der Minister fordert die Anteilseigner auf, das Geld bereitzustellen. Die Gewerkschaften kündigen Proteste an.",
+       "stichpunkte": [
+        "World Knits: Löhne weiter ausstehend",
+        "Lohngarantiefonds zahlt nur bis 50.000 Rupien",
+        "Gewerkschaften drohen mit Protesten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les salariés de World Knits et de Kline Textile attendent toujours leurs salaires. Le ministre du Travail les a reçus lundi. Ceux qui gagnent moins de cinquante mille roupies ont reçu une compensation via le Wage Guarantee Fund. Les autres n’ont rien reçu. Le ministre demande aux actionnaires de financer les salaires. Les syndicats annoncent des protestations.",
+       "stichpunkte": [
+        "World Knits : salaires toujours impayés",
+        "Wage Guarantee Fund jusqu’à Rs 50 000",
+        "Syndicats menacent de protester"
+       ]
+      },
+      "en": {
+       "sprechtext": "Workers at World Knits and Kline Textile are still waiting for their wages. The labour minister met them on Monday. Those earning less than fifty thousand rupees received compensation through the Wage Guarantee Fund. Higher earners received nothing. The minister is asking shareholders to provide the money. Unions announce protests.",
+       "stichpunkte": [
+        "World Knits: wages still unpaid",
+        "Wage Guarantee Fund covers up to Rs 50,000",
+        "Unions threaten protests"
+       ]
+      }
+     }
+    },
     {
      "i18n": {
       "en": {
@@ -4413,7 +4462,9 @@
      "titel": "World Knits: Belegschaft stimmt gegen Liquidation",
      "zeit": "2026-11-13T12:00:00+04:00"
     }
-   ]
+   ],
+   "ort": "Port-Louis",
+   "gewicht": 3
   },
   {
    "id": "compensation-salariale-2027",
@@ -7647,10 +7698,59 @@
    "rubrik": "alltag",
    "status": "aktiv",
    "gewicht": 3,
-   "titel": "150 Verkehrstote bis 13. Dezember – 2025 waren es 124",
+   "titel": "1.759 Verkehrsverstöße in vier Tagen bei Polizeikontrollen",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-13T12:00:00+04:00",
+   "aktualisiert": "2026-12-14T12:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-14T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "1.759 Verkehrsverstöße in vier Tagen bei Polizeikontrollen",
+     "text": "Die Polizei hat zwischen dem 11. und dem 14. Dezember bei Straßenkontrollen 1.759 Verstöße festgestellt. 6.879 Fahrzeuge wurden überprüft.\n\nDarunter waren 102 Fälle von zu schnellem Fahren, 78 Verstöße gegen die Gurtpflicht, 33 Fälle von Handynutzung am Steuer und 23 Fälle von Trunkenheit am Steuer.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/controles-routiers-1-759-contraventions-dressees-en-quatre-jours"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "1 759 contraventions lors de contrôles routiers en quatre jours",
+       "text": "La police a dressé 1 759 contraventions lors de contrôles routiers entre le 11 et le 14 décembre. 6 879 véhicules ont été contrôlés.\n\nParmi les infractions figurent 102 excès de vitesse, 78 cas de non-port de la ceinture, 33 cas d’usage du téléphone au volant et 23 cas de conduite en état d’ivresse."
+      },
+      "en": {
+       "titel": "1,759 traffic offences in four days of police checks",
+       "text": "Police issued 1,759 offences during road checks between 11 and 14 December. A total of 6,879 vehicles were checked.\n\nThe offences included 102 cases of speeding, 78 of not wearing a seatbelt, 33 of phone use at the wheel and 23 of drink driving."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei hat zwischen dem 11. und dem 14. Dezember bei Straßenkontrollen 1.759 Verstöße festgestellt. Insgesamt wurden 6.879 Fahrzeuge überprüft. Am häufigsten ging es um zu schnelles Fahren, 102 Fälle. Dazu kamen 78 Verstöße gegen die Gurtpflicht und 23 Fälle von Trunkenheit am Steuer. Zuvor waren bis zum 11. Dezember 150 Verkehrstote gezählt worden.",
+       "stichpunkte": [
+        "1.759 Verstöße bei Kontrollen vom 11. bis 14. Dezember",
+        "6.879 Fahrzeuge überprüft",
+        "102 Fälle von zu schnellem Fahren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police a dressé mille sept cent cinquante-neuf contraventions lors de contrôles routiers entre le onze et le quatorze décembre. Six mille huit cent soixante-dix-neuf véhicules ont été contrôlés. Les excès de vitesse sont les plus fréquents, cent deux cas. Auparavant, cent cinquante décès sur les routes avaient été recensés.",
+       "stichpunkte": [
+        "1 759 contraventions du 11 au 14 décembre",
+        "6 879 véhicules contrôlés",
+        "102 excès de vitesse"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police issued one thousand seven hundred and fifty-nine offences during road checks between the eleventh and the fourteenth of December. Six thousand eight hundred and seventy-nine vehicles were checked. Speeding was the most common offence, with one hundred and two cases. Earlier, one hundred and fifty road deaths had been recorded.",
+       "stichpunkte": [
+        "1,759 offences from 11 to 14 December",
+        "6,879 vehicles checked",
+        "102 cases of speeding"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-13T12:00:00+04:00",
      "nurDatum": true,
@@ -8418,10 +8518,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-14T17:20:00+04:00",
-  "de": "Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen, während der Wirbelsturm Bertrand näher kommt. Auf Mauritius sind bis zum 13. Dezember 150 Verkehrstote gezählt worden. Die Regierung prüft laut Bericht künstlichen Regen gegen die Trockenheit; die Vorschläge zur Paar-Rente sind noch nicht gebilligt.",
-  "fr": "L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, alors que Bertrand se rapproche. Au 13 décembre, 150 décès sur les routes de Maurice ont été recensés cette année. Selon un article de presse, le gouvernement étudie l’ensemencement des nuages face à la sécheresse.",
-  "en": "The class I cyclone warning remains in force for Rodrigues as Bertrand approaches. By 13 December, 150 road deaths had been recorded on Mauritian roads this year. According to a press report, the government is looking at cloud seeding because of the drought."
+  "zeit": "2026-12-14T21:35:00+04:00",
+  "de": "Bei Polizeikontrollen vom 11. bis 14. Dezember sind 1.759 Verstöße festgestellt worden. Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen, während der Wirbelsturm Bertrand näher kommt. Die Beschäftigten von World Knits warten weiter auf ihre Löhne.",
+  "fr": "Lors de contrôles de police du 11 au 14 décembre, 1 759 infractions ont été relevées. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, alors que Bertrand se rapproche. Les salariés de World Knits attendent toujours leurs salaires.",
+  "en": "Police checks from 11 to 14 December recorded 1,759 offences. The class I cyclone warning remains in force for Rodrigues as Bertrand approaches. Workers at World Knits are still waiting for their wages."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
