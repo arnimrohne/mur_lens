@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-14T15:50:00+04:00",
- "laeufe": 105,
+ "stand": "2026-12-14T17:20:00+04:00",
+ "laeufe": 106,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -8418,10 +8418,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-14T15:50:00+04:00",
-  "de": "Bis zum 13. Dezember sind auf Mauritius 150 Verkehrstote gezählt worden. Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen, während der Wirbelsturm Bertrand näher kommt. Die Regierung prüft laut Bericht künstlichen Regen gegen die anhaltende Trockenheit.",
-  "fr": "Au 13 décembre, 150 décès sur les routes de Maurice ont été recensés cette année. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, où Bertrand se rapproche. Selon un article de presse, le gouvernement étudie l’ensemencement des nuages face à la sécheresse.",
-  "en": "By 13 December, 150 road deaths had been recorded on Mauritian roads this year. The class I cyclone warning remains in force for Rodrigues as cyclone Bertrand approaches. According to a press report, the government is looking at cloud seeding because of the drought."
+  "zeit": "2026-12-14T17:20:00+04:00",
+  "de": "Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen, während der Wirbelsturm Bertrand näher kommt. Auf Mauritius sind bis zum 13. Dezember 150 Verkehrstote gezählt worden. Die Regierung prüft laut Bericht künstlichen Regen gegen die Trockenheit; die Vorschläge zur Paar-Rente sind noch nicht gebilligt.",
+  "fr": "L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, alors que Bertrand se rapproche. Au 13 décembre, 150 décès sur les routes de Maurice ont été recensés cette année. Selon un article de presse, le gouvernement étudie l’ensemencement des nuages face à la sécheresse.",
+  "en": "The class I cyclone warning remains in force for Rodrigues as Bertrand approaches. By 13 December, 150 road deaths had been recorded on Mauritian roads this year. According to a press report, the government is looking at cloud seeding because of the drought."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
