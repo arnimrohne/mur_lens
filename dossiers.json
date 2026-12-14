@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "stand": "2026-12-13T16:21:01+04:00",
+ "stand": "2026-12-14T12:35:53+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
    "rubrik": "umwelt",
-   "stand": "2026-12-06T21:07:00+04:00",
+   "stand": "2026-12-14T12:35:53+04:00",
    "titel": {
     "de": "Wasserversorgung auf Mauritius",
     "fr": "L'approvisionnement en eau à Maurice",
@@ -176,6 +176,19 @@
       "en": "Despite the rain, the fill level of the seven reservoirs fell, according to the Water Resources Commission, from 43.3% on 30 November to 42.9% on 4 December (39.59 million m³). A year earlier it was 66.8%, about 22 million m³ more. Only La Nicolière (49.4%) and La Ferme (27.3%) rose slightly; Mare-aux-Vacoas stands at 30.6% and Bagatelle at 43%, down from 76.7% a year earlier. The CWA plans no new restrictions for now; around ten boreholes, some privately operated, are in service."
      },
      "quelle": "https://defimedia.info/eau-point-de-repit-pour-nos-reservoirs-malgre-les-recentes-pluies"
+    },
+    {
+     "datum": "14.12.2026",
+     "datumI18n": {
+      "fr": "14 déc. 2026",
+      "en": "14 Dec 2026"
+     },
+     "text": {
+      "de": "Nach einer Dürre von mehreren Monaten erwägt die Regierung, Wolken künstlich zu „impfen“, um Niederschlag anzuregen. Laut Defimedia hat das Premierministeramt das Verfahren angestoßen; neue Machbarkeitsstudien mit ausländischen Experten sollen bald beginnen. Der Mauritius Research Council hatte schon 1999 eine Studie erstellt. Das Verfahren funktioniert nur bei geeigneten Wolken, und seine Wirksamkeit ist umstritten.",
+      "fr": "Après une sécheresse de plusieurs mois, le gouvernement envisage l'ensemencement des nuages pour favoriser les précipitations. Selon Defimedia, le Bureau du Premier ministre a lancé le processus ; de nouvelles études de faisabilité avec des experts étrangers doivent débuter prochainement. Le Mauritius Research Council avait déjà réalisé une étude en 1999. La méthode exige des nuages adaptés et son efficacité ne fait pas l'unanimité.",
+      "en": "After a drought lasting several months, the government is considering cloud seeding to encourage rainfall. According to Defimedia, the Prime Minister's Office has set the process in motion; new feasibility studies with foreign experts are due to start soon. The Mauritius Research Council had already carried out a study in 1999. The method needs suitable clouds and its effectiveness is disputed."
+     },
+     "quelle": "https://defimedia.info/secheresse-maurice-envisage-de-provoquer-artificiellement-la-pluie"
     }
    ],
    "akteure": [
@@ -551,6 +564,10 @@
     {
      "name": "Défi Media – Wetterdienst, 27. November 2026",
      "url": "https://defimedia.info/crise-de-leau-le-repit-depend-des-pluies-de-decembre"
+    },
+    {
+     "name": "Defimedia (14.12.2026)",
+     "url": "https://defimedia.info/secheresse-maurice-envisage-de-provoquer-artificiellement-la-pluie"
     }
    ],
    "video": {
