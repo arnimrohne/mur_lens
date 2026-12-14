@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "stand": "2026-12-14T11:40:00+04:00",
- "laeufe": 104,
+ "stand": "2026-12-14T15:50:00+04:00",
+ "laeufe": 105,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
    "rubrik": "justiz",
    "titel": "5.754 Cyber-Vorfälle in Mauritius bis Anfang November gemeldet",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-11T12:00:00+04:00",
    "aktualisiert": "2026-12-11T12:00:00+04:00",
    "gewicht": 3,
@@ -3431,7 +3431,7 @@
    "aktualisiert": "2026-12-11T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Tourismuseinnahmen bis Oktober um 16,4 Prozent gestiegen",
    "updates": [
     {
@@ -7647,10 +7647,109 @@
    "rubrik": "alltag",
    "status": "aktiv",
    "gewicht": 3,
-   "titel": "Poudre-d’Or: vierte Person stirbt an den Folgen des Unfalls",
+   "titel": "150 Verkehrstote bis 13. Dezember – 2025 waren es 124",
    "erstellt": "2026-12-04T12:00:00+04:00",
    "aktualisiert": "2026-12-13T12:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-13T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "150 Verkehrstote bis 13. Dezember – 2025 waren es 124",
+     "text": "Bis zum 13. Dezember sind in diesem Jahr auf Mauritius 150 Menschen im Straßenverkehr gestorben. Im Jahr 2025 waren es insgesamt 124, im Jahr davor 134.\n\nDie Zahl der Unfälle steigt dagegen: Laut Statistikamt wurden 2025 rund 40.220 Unfälle registriert, zehn Jahre zuvor knapp 28.500.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/accidents-de-la-route-157-morts-en-2017-deja-150-au-13-decembre-2026"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "150 décès sur les routes au 13 décembre ; 124 en 2025",
+       "text": "Au 13 décembre, 150 personnes sont mortes cette année sur les routes de Maurice. En 2025, le bilan annuel était de 124 décès, contre 134 en 2024.\n\nLe nombre d’accidents, lui, augmente : selon Statistics Mauritius, environ 40 220 accidents ont été enregistrés en 2025, contre près de 28 500 dix ans plus tôt."
+      },
+      "en": {
+       "titel": "150 road deaths by 13 December; 124 in 2025",
+       "text": "By 13 December, 150 people had died on Mauritian roads this year. The 2025 total was 124 deaths, compared with 134 in 2024.\n\nThe number of accidents is rising: according to Statistics Mauritius, about 40,220 accidents were recorded in 2025, compared with nearly 28,500 ten years earlier."
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "Todesfälle",
+      "titel": {
+       "de": "Verkehrstote pro Jahr",
+       "fr": "Décès sur les routes par an",
+       "en": "Road deaths per year"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "124",
+        "fr": "124",
+        "en": "124"
+       },
+       "text": {
+        "de": "im Jahr 2025",
+        "fr": "en 2025",
+        "en": "in 2025"
+       }
+      },
+      "werte": [
+       {
+        "wert": 138,
+        "label": {
+         "de": "2023",
+         "fr": "2023",
+         "en": "2023"
+        }
+       },
+       {
+        "wert": 134,
+        "label": {
+         "de": "2024",
+         "fr": "2024",
+         "en": "2024"
+        }
+       },
+       {
+        "wert": 124,
+        "hervor": true,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       }
+      ],
+      "max": 160,
+      "quelle": "Statistics Mauritius (laut Defimedia)"
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bis zum 13. Dezember sind in diesem Jahr auf Mauritius 150 Menschen im Straßenverkehr gestorben. Im Jahr 2025 waren es insgesamt 124 Todesopfer, im Jahr davor 134. Die Zahl der Unfälle steigt dagegen. Laut Statistikamt gab es 2025 rund 40.220 Unfälle. Zuvor hatte man bis zum 11. Dezember 148 Verkehrstote gezählt.",
+       "stichpunkte": [
+        "150 Verkehrstote bis 13. Dezember",
+        "2025 insgesamt 124 Todesopfer",
+        "Rund 40.220 Unfälle im Jahr 2025"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Au treize décembre, cent cinquante personnes sont mortes sur les routes de Maurice cette année. En deux mille vingt-cinq, le bilan annuel était de cent vingt-quatre décès, contre cent trente-quatre en deux mille vingt-quatre. Le nombre d’accidents augmente : environ quarante mille deux cent vingt en deux mille vingt-cinq, selon Statistics Mauritius. Auparavant, on comptait cent quarante-huit décès au onze décembre.",
+       "stichpunkte": [
+        "150 décès sur les routes au 13 décembre",
+        "124 décès en 2025 au total",
+        "Environ 40 220 accidents en 2025"
+       ]
+      },
+      "en": {
+       "sprechtext": "By the thirteenth of December, one hundred and fifty people had died on Mauritian roads this year. The 2025 total was one hundred and twenty-four deaths, against one hundred and thirty-four in 2024. The number of accidents is rising. According to Statistics Mauritius, about forty thousand two hundred and twenty accidents were recorded in 2025. Earlier, one hundred and forty-eight deaths had been counted by the eleventh of December.",
+       "stichpunkte": [
+        "150 road deaths by 13 December",
+        "124 deaths in total in 2025",
+        "About 40,220 accidents in 2025"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-13T12:00:00+04:00",
      "nurDatum": true,
@@ -7984,7 +8083,7 @@
    "id": "psac-2026",
    "rubrik": "soziales",
    "titel": "PSAC 2026: Erfolgsquote sinkt auf 74,22 Prozent",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-11T12:00:00+04:00",
    "aktualisiert": "2026-12-11T12:00:00+04:00",
    "ort": "Mauritius",
@@ -8090,7 +8189,7 @@
    "id": "amiante-ex-cha",
    "rubrik": "soziales",
    "titel": "Kabinett beschließt Hilfen für Asbest in ehemaligen CHA- und EDC-Häusern",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-11T12:00:00+04:00",
    "aktualisiert": "2026-12-11T12:00:00+04:00",
    "ort": "Mauritius",
@@ -8319,10 +8418,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-14T11:40:00+04:00",
-  "de": "Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen; der Wirbelsturm Bertrand liegt rund 600 Kilometer nordöstlich der Insel. Die Regierung prüft laut Bericht, Regen künstlich anzuregen, weil die Trockenheit anhält. Die Vorschläge zur Paar-Rente sind noch nicht von der Regierung gebilligt.",
-  "fr": "L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, où le cyclone Bertrand se trouve à environ 600 km au nord-est. Selon un article de presse, le gouvernement étudie l’ensemencement des nuages face à la sécheresse. Les propositions sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
-  "en": "The class I cyclone warning remains in force for Rodrigues, where cyclone Bertrand is about 600 km north-east. According to a press report, the government is looking at cloud seeding because of the ongoing drought. The government has not yet approved the proposals on the couple's pension."
+  "zeit": "2026-12-14T15:50:00+04:00",
+  "de": "Bis zum 13. Dezember sind auf Mauritius 150 Verkehrstote gezählt worden. Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen, während der Wirbelsturm Bertrand näher kommt. Die Regierung prüft laut Bericht künstlichen Regen gegen die anhaltende Trockenheit.",
+  "fr": "Au 13 décembre, 150 décès sur les routes de Maurice ont été recensés cette année. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, où Bertrand se rapproche. Selon un article de presse, le gouvernement étudie l’ensemencement des nuages face à la sécheresse.",
+  "en": "By 13 December, 150 road deaths had been recorded on Mauritian roads this year. The class I cyclone warning remains in force for Rodrigues as cyclone Bertrand approaches. According to a press report, the government is looking at cloud seeding because of the drought."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
