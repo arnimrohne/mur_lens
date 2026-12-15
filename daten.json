@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-15T06:10:00+04:00",
- "laeufe": 108,
+ "stand": "2026-12-15T10:10:00+04:00",
+ "laeufe": 109,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -576,13 +576,62 @@
   {
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
-   "titel": "Zyklonalarm Klasse I für Rodrigues bleibt bestehen",
+   "titel": "Zyklon Bertrand abgeschwächt, Alarm für Rodrigues bleibt",
    "status": "aktiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
-   "aktualisiert": "2026-12-14T10:10:00+04:00",
+   "aktualisiert": "2026-12-15T04:10:00+04:00",
    "gewicht": 3,
    "ort": "Rodrigues",
    "updates": [
+    {
+     "zeit": "2026-12-15T04:10:00+04:00",
+     "nurDatum": false,
+     "titel": "Zyklon Bertrand abgeschwächt, Alarm für Rodrigues bleibt",
+     "text": "Für Rodrigues gilt weiter die Zyklonwarnung der Klasse I. Der Wetterdienst hat das fünfte Bulletin am Dienstag um 4.10 Uhr herausgegeben.\n\nBertrand hat sich über Nacht zu einem tropischen Sturm abgeschwächt. Um 4 Uhr lag er rund 435 Kilometer ostnordöstlich von Rodrigues und bewegte sich mit etwa 20 Kilometern pro Stunde nach Süden. Eine Kursänderung nach Westen könnte das Zentrum näher an die Insel bringen.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/rodrigues-lavertissement-de-cyclone-de-classe-i-maintenu"
+      }
+     ],
+     "ort": "Rodrigues",
+     "i18n": {
+      "fr": {
+       "titel": "Cyclone Bertrand affaibli, l’alerte reste en vigueur pour Rodrigues",
+       "text": "L’avertissement de classe I reste en vigueur à Rodrigues, selon le cinquième bulletin de mardi à 4 h 10. Au cours de la nuit, Bertrand s’est affaibli en cyclone tropical.\n\nÀ 4 heures, il se trouvait à environ 435 km à l’est-nord-est de l’île et se déplaçait vers le sud à environ 20 km/h. Une déviation vers l’ouest pourrait rapprocher son centre de Rodrigues."
+      },
+      "en": {
+       "titel": "Cyclone Bertrand weakens, alert stays in force for Rodrigues",
+       "text": "The class I warning remains in force for Rodrigues, according to the fifth bulletin issued on Tuesday at 4.10 am. Overnight, Bertrand weakened to a tropical cyclone.\n\nAt 4 am it was about 435 km east-north-east of the island, moving south at about 20 km/h. A westward change of track could bring its centre closer to Rodrigues."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen. Der Wirbelsturm Bertrand hat sich über Nacht abgeschwächt. Um 4 Uhr lag er rund 435 Kilometer ostnordöstlich der Insel. Er zieht nun mit etwa 20 Kilometern pro Stunde nach Süden. Eine Kursänderung nach Westen könnte ihn näher an die Insel bringen. Zuvor hatte man Böen bis 100 Kilometer pro Stunde erwartet.",
+       "stichpunkte": [
+        "Zyklonwarnung Klasse I für Rodrigues bleibt",
+        "Bertrand über Nacht abgeschwächt",
+        "Rund 435 km ostnordöstlich der Insel"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’avertissement de cyclone de classe un reste en vigueur à Rodrigues. Bertrand s’est affaibli en cyclone tropical pendant la nuit. À quatre heures, il se trouvait à environ quatre cent trente-cinq kilomètres à l’est-nord-est de l’île. Il se dirige vers le sud. Une déviation vers l’ouest pourrait le rapprocher. Auparavant, des rafales jusqu’à cent kilomètres par heure étaient attendues.",
+       "stichpunkte": [
+        "Avertissement de cyclone classe I maintenu",
+        "Bertrand affaibli en cyclone tropical",
+        "Environ 435 km à l’est-nord-est"
+       ]
+      },
+      "en": {
+       "sprechtext": "The class one cyclone warning remains in force for Rodrigues. Bertrand weakened to a tropical cyclone overnight. At four am it was about four hundred and thirty-five kilometres east-north-east of the island, moving south. A change of track to the west could bring it closer. Earlier, gusts of up to one hundred kilometres an hour had been expected.",
+       "stichpunkte": [
+        "Class I cyclone warning remains for Rodrigues",
+        "Bertrand weakened overnight",
+        "About 435 km east-north-east"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-14T10:10:00+04:00",
      "nurDatum": false,
@@ -8467,6 +8516,67 @@
      }
     }
    ]
+  },
+  {
+   "id": "fischereiabkommen-eu",
+   "rubrik": "wirtschaft",
+   "titel": "EU darf vier Jahre lang Thunfisch in mauritischen Gewässern fangen",
+   "status": "aktiv",
+   "erstellt": "2026-12-15T07:00:00+04:00",
+   "aktualisiert": "2026-12-15T07:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-15T07:00:00+04:00",
+     "nurDatum": false,
+     "titel": "EU darf vier Jahre lang Thunfisch in mauritischen Gewässern fangen",
+     "text": "Mauritius und die Europäische Union haben ein Fischereiabkommen und ein Umsetzungsprotokoll unterzeichnet. Es erlaubt europäischen Schiffen vier Jahre lang, jährlich rund 4.000 Tonnen Tropenthunfisch in mauritischen Gewässern zu fangen.\n\nDie EU zahlt dafür 700.000 Euro pro Jahr, davon 500.000 Euro für nachhaltige Fischerei und Entwicklung, auch für lokale Fischergemeinden. Hinzu kommen Gebühren der Reeder von schätzungsweise 340.000 Euro jährlich.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/accord-de-peche-maurice-accorde-aux-europeens-quatre-ans-dacces-ses-eaux"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Pêche : l’UE obtient quatre ans d’accès aux eaux mauriciennes pour le thon",
+       "text": "Maurice et l’Union européenne ont signé un accord de partenariat de pêche et son protocole de mise en œuvre. Il permet aux navires européens de capturer chaque année environ 4 000 tonnes de thons tropicaux pendant quatre ans.\n\nL’UE versera 700 000 euros par an, dont 500 000 euros pour la pêche durable et l’économie bleue, notamment au profit des pêcheurs locaux. S’y ajoutent les redevances des armateurs, estimées à 340 000 euros par an."
+      },
+      "en": {
+       "titel": "Fishing: EU gets four years of access to Mauritian tuna waters",
+       "text": "Mauritius and the European Union have signed a sustainable fisheries partnership agreement and its implementing protocol. It allows European vessels to catch about 4,000 tonnes of tropical tuna a year in Mauritian waters for four years.\n\nThe EU will pay 700,000 euros a year, of which 500,000 euros go to sustainable fisheries and the blue economy, including support for local fishing communities. Shipowners will also pay fees, estimated at 340,000 euros a year."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius und die Europäische Union haben ein neues Fischereiabkommen unterzeichnet. Vier Jahre lang dürfen europäische Schiffe jedes Jahr rund 4.000 Tonnen Tropenthunfisch in mauritischen Gewässern fangen. Die EU zahlt dafür 700.000 Euro im Jahr. Davon gehen 500.000 Euro an nachhaltige Fischerei und an lokale Fischergemeinden. Hinzu kommen Gebühren der Reeder.",
+       "stichpunkte": [
+        "EU-Fischereiabkommen unterzeichnet",
+        "Rund 4.000 Tonnen Thunfisch pro Jahr",
+        "EU zahlt 700.000 Euro jährlich"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice et l’Union européenne ont signé un nouvel accord de pêche. Pendant quatre ans, les navires européens pourront capturer chaque année environ quatre mille tonnes de thon tropical dans les eaux mauriciennes. L’UE versera sept cent mille euros par an. Cinq cent mille euros iront à la pêche durable et aux pêcheurs locaux. S’y ajoutent les redevances des armateurs.",
+       "stichpunkte": [
+        "Accord de pêche signé avec l’UE",
+        "Environ 4 000 tonnes de thon par an",
+        "L’UE verse 700 000 euros par an"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius and the European Union have signed a new fisheries agreement. For four years, European vessels may catch about four thousand tonnes of tropical tuna a year in Mauritian waters. The EU will pay seven hundred thousand euros a year. Five hundred thousand euros go to sustainable fisheries and local fishing communities. Shipowners will also pay fees.",
+       "stichpunkte": [
+        "EU fisheries agreement signed",
+        "About 4,000 tonnes of tuna a year",
+        "EU pays 700,000 euros a year"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -8518,10 +8628,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-15T06:10:00+04:00",
-  "de": "Bei Polizeikontrollen vom 11. bis 14. Dezember sind 1.759 Verstöße festgestellt worden. Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen, während der Wirbelsturm Bertrand näher kommt. Die Beschäftigten von World Knits warten weiter auf ihre Löhne.",
-  "fr": "Lors de contrôles de police du 11 au 14 décembre, 1 759 infractions ont été relevées. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, alors que Bertrand se rapproche. Les salariés de World Knits attendent toujours leurs salaires.",
-  "en": "Police checks from 11 to 14 December recorded 1,759 offences. The class I cyclone warning remains in force for Rodrigues as Bertrand approaches. Workers at World Knits are still waiting for their wages."
+  "zeit": "2026-12-15T10:10:00+04:00",
+  "de": "Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen, der Wirbelsturm Bertrand hat sich aber abgeschwächt. Mauritius und die EU haben ein Fischereiabkommen unterzeichnet, das europäischen Schiffen vier Jahre lang Thunfischfang in mauritischen Gewässern erlaubt. Die Vorschläge zur Paar-Rente sind von der Regierung noch nicht gebilligt.",
+  "fr": "L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, mais Bertrand s’est affaibli. Maurice et l’UE ont signé un accord de pêche permettant aux navires européens de pêcher du thon pendant quatre ans. Les propositions sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
+  "en": "The class I cyclone warning remains in force for Rodrigues, though Bertrand has weakened. Mauritius and the EU have signed a fisheries agreement allowing European vessels to fish tuna in Mauritian waters for four years. The government has not yet approved the proposals on the couple's pension."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
