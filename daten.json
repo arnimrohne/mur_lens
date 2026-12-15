@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-15T17:40:00+04:00",
- "laeufe": 112,
+ "stand": "2026-12-15T21:40:00+04:00",
+ "laeufe": 113,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -5204,12 +5204,61 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Expertenkommission empfiehlt halbierte Paar-Rente, Regierung hat noch nicht zugestimmt",
+   "titel": "Regierung verwirft 25-Prozent-Kürzung für Paar-Renten",
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-12-12T08:00:00+04:00",
+   "aktualisiert": "2026-12-15T12:00:00+04:00",
    "warTop": true,
    "updates": [
+    {
+     "zeit": "2026-12-15T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Regierung verwirft 25-Prozent-Kürzung für Paar-Renten",
+     "text": "Die Regierung hat den Vorschlag des Expertenkomitees zur Rentenreform zurückgewiesen, die Pension für Paare um 25 Prozent zu kürzen. Das erklärte Minister Ashok Subron am Dienstag bei einer Pressekonferenz.\n\nLaut Minister soll die neue State Age Pension am 31. Dezember 2026 erstmals ausgezahlt werden. Wer will, kann sie ab 60 Jahren beziehen. Rund 18.000 Menschen sollen ab Januar 2027 davon profitieren.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/pension-de-vieillesse-le-gouvernement-ecarte-une-baisse-de-25-pour-les-couples"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Le gouvernement écarte la baisse de 25 % des pensions de couples",
+       "text": "Le gouvernement a rejeté la proposition du comité d’experts sur la réforme des pensions de réduire de 25 % la pension des couples. Le ministre Ashok Subron l’a annoncé mardi lors d’une conférence de presse.\n\nSelon le ministre, la nouvelle State Age Pension doit être versée pour la première fois le 31 décembre 2026. Elle pourra être perçue dès 60 ans. Plus de 18 000 personnes devraient en bénéficier à partir de janvier 2027."
+      },
+      "en": {
+       "titel": "Government rules out 25% cut to couples' pensions",
+       "text": "The government has rejected the expert committee's pension reform proposal to cut couples' pensions by 25 percent. Minister Ashok Subron announced this on Tuesday at a press conference.\n\nAccording to the minister, the new State Age Pension is due to be paid for the first time on 31 December 2026. It can be drawn from the age of 60. More than 18,000 people are expected to benefit from January 2027."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung hat die Empfehlung eines Expertenkomitees verworfen, die Pension für Paare um 25 Prozent zu kürzen. Das hat Minister Ashok Subron am Dienstag erklärt. Zuvor hatte das Komitee vorgeschlagen, Paar-Renten auf das 1,5-fache einer Einzelrente zu begrenzen. Die neue State Age Pension soll am 31. Dezember erstmals ausgezahlt werden. Wer will, kann sie ab 60 Jahren beziehen.",
+       "stichpunkte": [
+        "Keine 25-Prozent-Kürzung für Paar-Renten",
+        "Minister Subron: Empfehlung nicht übernommen",
+        "Neue State Age Pension ab 31. Dezember"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement a écarté la recommandation d’un comité d’experts de réduire de vingt-cinq pour cent la pension des couples. Le ministre Ashok Subron l’a annoncé mardi. Auparavant, le comité avait proposé de limiter la pension de couple à une fois et demie celle d’une personne seule. La nouvelle State Age Pension doit être versée pour la première fois le trente et un décembre. Elle pourra être perçue dès soixante ans.",
+       "stichpunkte": [
+        "Pas de baisse de 25 % pour les couples",
+        "Ministre Ashok Subron : recommandation écartée",
+        "Premier versement le 31 décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government has rejected the expert committee's proposal to cut couples' pensions by 25 percent. Minister Ashok Subron announced this on Tuesday. Earlier, the committee had proposed capping couples' pensions at one and a half times a single pension. The new State Age Pension is due to be paid for the first time on the thirty-first of December. It can be drawn from the age of sixty.",
+       "stichpunkte": [
+        "No 25% cut for couples' pensions",
+        "Minister Ashok Subron: proposal rejected",
+        "First payment of new pension on 31 December"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-12T08:00:00+04:00",
      "nurDatum": false,
@@ -8628,10 +8677,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-15T17:40:00+04:00",
-  "de": "Für Rodrigues gilt weiter die Zyklonwarnung der Klasse I, der Wirbelsturm Bertrand hat sich aber abgeschwächt. Mauritius und die EU haben ein Fischereiabkommen unterzeichnet, das europäischen Schiffen vier Jahre lang Thunfischfang in mauritischen Gewässern erlaubt. Die Vorschläge zur Paar-Rente sind von der Regierung noch nicht gebilligt.",
-  "fr": "L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, mais Bertrand s’est affaibli. Maurice et l’UE ont signé un accord de pêche permettant aux navires européens de pêcher du thon pendant quatre ans. Les propositions sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
-  "en": "The class I cyclone warning remains in force for Rodrigues, though Bertrand has weakened. Mauritius and the EU have signed a fisheries agreement allowing European vessels to fish tuna in Mauritian waters for four years. The government has not yet approved the proposals on the couple's pension."
+  "zeit": "2026-12-15T21:40:00+04:00",
+  "de": "Die Regierung hat laut Minister Ashok Subron die vorgeschlagene 25-Prozent-Kürzung für Paar-Renten verworfen. Die neue State Age Pension soll am 31. Dezember erstmals ausgezahlt werden. Für Rodrigues ist der Zyklon Bertrand nach Angaben des Wetterdienstes weiter in der Nähe, die Warnung der Klasse I gilt noch.",
+  "fr": "Selon le ministre Ashok Subron, le gouvernement a écarté la baisse proposée de 25 % des pensions de couples. La nouvelle State Age Pension doit être versée pour la première fois le 31 décembre. Le cyclone Bertrand reste proche de Rodrigues, où l’avertissement de classe I est toujours en vigueur.",
+  "en": "According to minister Ashok Subron, the government has rejected the proposed 25 percent cut to couples' pensions. The new State Age Pension is due to be paid for the first time on 31 December. Cyclone Bertrand remains near Rodrigues, where the class I warning is still in force."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
