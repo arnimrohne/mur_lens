@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-14T21:35:00+04:00",
- "laeufe": 107,
+ "stand": "2026-12-15T06:10:00+04:00",
+ "laeufe": 108,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -7246,7 +7246,7 @@
   {
    "id": "national-crime-agency",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 4,
    "titel": "Parlament verabschiedet NCA-Gesetze, Verfassungsänderung mit 58 Stimmen",
    "erstellt": "2026-12-02T12:00:00+04:00",
@@ -8518,7 +8518,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-14T21:35:00+04:00",
+  "zeit": "2026-12-15T06:10:00+04:00",
   "de": "Bei Polizeikontrollen vom 11. bis 14. Dezember sind 1.759 Verstöße festgestellt worden. Für Rodrigues bleibt die Zyklonwarnung der Klasse I bestehen, während der Wirbelsturm Bertrand näher kommt. Die Beschäftigten von World Knits warten weiter auf ihre Löhne.",
   "fr": "Lors de contrôles de police du 11 au 14 décembre, 1 759 infractions ont été relevées. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, alors que Bertrand se rapproche. Les salariés de World Knits attendent toujours leurs salaires.",
   "en": "Police checks from 11 to 14 December recorded 1,759 offences. The class I cyclone warning remains in force for Rodrigues as Bertrand approaches. Workers at World Knits are still waiting for their wages."
