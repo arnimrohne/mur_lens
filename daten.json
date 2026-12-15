@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-15T11:40:00+04:00",
- "laeufe": 110,
+ "stand": "2026-12-15T15:50:00+04:00",
+ "laeufe": 111,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -6150,7 +6150,7 @@
    "id": "devisen-zufluesse",
    "rubrik": "wirtschaft",
    "titel": "Bank of Mauritius verkaufte Devisen für 235 Millionen US-Dollar",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
    "aktualisiert": "2026-12-12T12:00:00+04:00",
    "warTop": false,
@@ -8628,7 +8628,7 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-15T11:40:00+04:00",
+  "zeit": "2026-12-15T15:50:00+04:00",
   "de": "Für Rodrigues gilt weiter die Zyklonwarnung der Klasse I, der Wirbelsturm Bertrand hat sich aber abgeschwächt. Mauritius und die EU haben ein Fischereiabkommen unterzeichnet, das europäischen Schiffen vier Jahre lang Thunfischfang in mauritischen Gewässern erlaubt. Die Vorschläge zur Paar-Rente sind von der Regierung noch nicht gebilligt.",
   "fr": "L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, mais Bertrand s’est affaibli. Maurice et l’UE ont signé un accord de pêche permettant aux navires européens de pêcher du thon pendant quatre ans. Les propositions sur la pension de couple n’ont pas encore été approuvées par le gouvernement.",
   "en": "The class I cyclone warning remains in force for Rodrigues, though Bertrand has weakened. Mauritius and the EU have signed a fisheries agreement allowing European vessels to fish tuna in Mauritian waters for four years. The government has not yet approved the proposals on the couple's pension."
