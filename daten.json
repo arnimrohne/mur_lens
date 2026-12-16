@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-16T06:10:00+04:00",
- "laeufe": 114,
+ "stand": "2026-12-16T10:10:00+04:00",
+ "laeufe": 115,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -8626,6 +8626,128 @@
      }
     }
    ]
+  },
+  {
+   "id": "13-monatsgehalt",
+   "rubrik": "soziales",
+   "titel": "13. Monatsgehalt: 75 Prozent bis fünf Werktage vor Weihnachten fällig",
+   "status": "aktiv",
+   "erstellt": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-16T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "13. Monatsgehalt: 75 Prozent bis fünf Werktage vor Weihnachten fällig",
+     "text": "Arbeitgeber müssen 75 Prozent des 13. Monatsgehalts spätestens fünf Werktage vor Weihnachten zahlen. Betroffen sind Beschäftigte, deren Grundgehalt monatlich 100.000 Rupien nicht übersteigt. Die restlichen 25 Prozent sind bis zum letzten Werktag des Jahres fällig.\n\nDas Arbeitsministerium erinnert an beide Fristen. Eine Gewerkschaft meldet bislang keine besonderen Beschwerden. Ein Arbeitgeberverband bittet die Regierung, Firmen mit Finanzproblemen den Zugang zu Bankkrediten zu erleichtern.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/13e-mois-75-du-boni-doit-etre-verse-au-plus-tard-cinq-jours-ouvrables-avant-noel"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "13e mois : 75 % à verser au plus tard cinq jours ouvrables avant Noël",
+       "text": "Les employeurs doivent verser 75 % du 13e mois au plus tard cinq jours ouvrables avant Noël. Sont concernés les salariés dont le salaire de base mensuel ne dépasse pas Rs 100 000. Les 25 % restants sont dus au plus tard le dernier jour ouvrable de l’année.\n\nLe ministère du Travail rappelle ces deux échéances. Un syndicat ne signale pour l’instant aucune revendication particulière. Une organisation patronale demande un accès facilité au crédit bancaire pour les entreprises en difficulté."
+      },
+      "en": {
+       "titel": "13th month pay: 75% due at least five working days before Christmas",
+       "text": "Employers must pay 75% of the 13th month salary at least five working days before Christmas. It applies to employees whose basic monthly salary does not exceed Rs 100,000. The remaining 25% is due by the last working day of the year.\n\nThe labour ministry reminds employers of both deadlines. One union reports no specific complaints so far. An employers' body asks for easier access to bank credit for firms in financial difficulty."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Arbeitgeber müssen 75 Prozent des 13. Monatsgehalts spätestens fünf Werktage vor Weihnachten zahlen. Das betrifft Beschäftigte mit einem Grundgehalt bis 100.000 Rupien im Monat. Die restlichen 25 Prozent sind bis zum letzten Werktag des Jahres fällig. Das Arbeitsministerium erinnert an beide Fristen.",
+       "stichpunkte": [
+        "75 Prozent des 13. Monatsgehalts vor Weihnachten",
+        "Grundgehalt bis 100.000 Rupien im Monat",
+        "Restliche 25 Prozent bis Jahresende"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les employeurs doivent verser soixante-quinze pour cent du treizième mois au plus tard cinq jours ouvrables avant Noël. Cela concerne les salariés dont le salaire de base mensuel ne dépasse pas cent mille roupies. Les vingt-cinq pour cent restants sont dus au plus tard le dernier jour ouvrable de l’année. Le ministère du Travail rappelle ces deux échéances.",
+       "stichpunkte": [
+        "75 % du 13e mois avant Noël",
+        "Salaire de base jusqu’à Rs 100 000",
+        "25 % restants avant la fin de l’année"
+       ]
+      },
+      "en": {
+       "sprechtext": "Employers must pay seventy-five percent of the thirteenth month salary at least five working days before Christmas. This applies to employees whose basic monthly salary is up to one hundred thousand rupees. The remaining twenty-five percent is due by the last working day of the year. The labour ministry reminds employers of both deadlines.",
+       "stichpunkte": [
+        "75% of 13th month pay before Christmas",
+        "Basic salary up to Rs 100,000",
+        "Remaining 25% due by year end"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "botschafter-aethiopien",
+   "rubrik": "politik",
+   "titel": "Botschafter in Äthiopien nach Audit zurückgerufen",
+   "status": "aktiv",
+   "erstellt": "2026-12-16T10:00:00+04:00",
+   "aktualisiert": "2026-12-16T10:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-16T10:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Botschafter in Äthiopien nach Audit zurückgerufen",
+     "text": "Der Botschafter Mauritius in Äthiopien wird nach einem internen Audit zurückgerufen. Laut Bericht besteht der Verdacht, dass er seine diplomatischen Vorrechte für Einkäufe in Dubai genutzt und Unregelmäßigkeiten bei den Finanzen verursacht hat.\n\nDer Außenminister hat die Rückkehr angeordnet; der Diplomat wird für Mittwochnachmittag erwartet. Die Vorwürfe sind bislang nicht bewiesen.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/soupcons-dirregularites-financieres-lambassadeur-indrajeet-babooa-rappele-au-pays"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Ambassadeur en Éthiopie rappelé après un audit",
+       "text": "L’ambassadeur de Maurice en Éthiopie est rappelé après un audit interne. Selon le rapport, il est soupçonné d’avoir utilisé ses privilèges diplomatiques pour des achats à Dubaï et d’avoir causé des irrégularités financières.\n\nLe ministre des Affaires étrangères a ordonné son retour ; le diplomate est attendu mercredi après-midi. Les accusations ne sont pas encore prouvées."
+      },
+      "en": {
+       "titel": "Ambassador to Ethiopia recalled after audit",
+       "text": "Mauritius' ambassador to Ethiopia is being recalled after an internal audit. According to the report, he is suspected of using diplomatic privileges for purchases in Dubai and of causing financial irregularities.\n\nThe foreign minister ordered his return; the diplomat is expected on Wednesday afternoon. The allegations have not yet been proven."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Botschafter Mauritius in Äthiopien wird nach einem internen Audit zurückgerufen. Laut Bericht besteht der Verdacht, dass er diplomatische Vorrechte für Einkäufe in Dubai genutzt hat. Der Außenminister hat die Rückkehr angeordnet. Die Vorwürfe sind bislang nicht bewiesen.",
+       "stichpunkte": [
+        "Botschafter in Äthiopien wird zurückgerufen",
+        "Verdacht auf Missbrauch diplomatischer Vorrechte",
+        "Vorwürfe bislang nicht bewiesen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’ambassadeur de Maurice en Éthiopie est rappelé après un audit interne. Selon le rapport, il est soupçonné d’avoir utilisé ses privilèges diplomatiques pour des achats à Dubaï. Le ministre des Affaires étrangères a ordonné son retour. Les accusations ne sont pas encore prouvées.",
+       "stichpunkte": [
+        "Ambassadeur en Éthiopie rappelé",
+        "Soupçons d’usage abusif de privilèges",
+        "Accusations non encore prouvées"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius' ambassador to Ethiopia is being recalled after an internal audit. According to the report, he is suspected of using diplomatic privileges for purchases in Dubai. The foreign minister has ordered his return. The allegations have not yet been proven.",
+       "stichpunkte": [
+        "Ambassador to Ethiopia recalled",
+        "Suspected misuse of diplomatic privileges",
+        "Allegations not yet proven"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -8677,10 +8799,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-16T06:10:00+04:00",
-  "de": "Die Regierung hat laut Minister Ashok Subron die vorgeschlagene 25-Prozent-Kürzung für Paar-Renten verworfen. Die neue State Age Pension soll am 31. Dezember erstmals ausgezahlt werden. Für Rodrigues gilt noch die Zyklonwarnung der Klasse I, der Wirbelsturm Bertrand hat sich abgeschwächt.",
-  "fr": "Selon le ministre Ashok Subron, le gouvernement a écarté la baisse proposée de 25 % des pensions de couples. La nouvelle State Age Pension doit être versée pour la première fois le 31 décembre. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues, où Bertrand s’est affaibli.",
-  "en": "According to minister Ashok Subron, the government has rejected the proposed 25 percent cut to couples' pensions. The new State Age Pension is due to be paid for the first time on 31 December. The class I cyclone warning remains in force for Rodrigues, where Bertrand has weakened."
+  "zeit": "2026-12-16T10:10:00+04:00",
+  "de": "Das 13. Monatsgehalt ist fällig: 75 Prozent spätestens fünf Werktage vor Weihnachten. Der Botschafter Mauritius in Äthiopien wird nach einem internen Audit zurückgerufen. Die Regierung hat laut Minister Ashok Subron die vorgeschlagene 25-Prozent-Kürzung für Paar-Renten verworfen.",
+  "fr": "Le 13e mois doit être versé à hauteur de 75 % au plus tard cinq jours ouvrables avant Noël. L’ambassadeur de Maurice en Éthiopie est rappelé après un audit interne. Selon le ministre Ashok Subron, le gouvernement a écarté la baisse proposée de 25 % des pensions de couples.",
+  "en": "The 13th month pay is due: 75% at least five working days before Christmas. Mauritius' ambassador to Ethiopia is being recalled after an internal audit. According to minister Ashok Subron, the government has rejected the proposed 25 percent cut to couples' pensions."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
