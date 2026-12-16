@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-16T11:40:00+04:00",
- "laeufe": 116,
+ "stand": "2026-12-16T15:50:00+04:00",
+ "laeufe": 117,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -1782,7 +1782,7 @@
    "aktualisiert": "2026-12-13T12:00:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "USA wollen Chagos-Gespräche mit London erst 2027 fortsetzen",
    "updates": [
     {
@@ -8797,6 +8797,170 @@
      }
     }
    ]
+  },
+  {
+   "id": "sozialwohnungen",
+   "rubrik": "soziales",
+   "titel": "Über 2.700 Sozialwohnungen fertiggestellt, Ziel 5.400 bis Februar",
+   "status": "aktiv",
+   "erstellt": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-16T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Über 2.700 Sozialwohnungen fertiggestellt, Ziel 5.400 bis Februar",
+     "text": "Mehr als 2.700 Sozialwohnungen sind laut Wohnungsminister Shakeel Mohamed bereits fertiggestellt. Bis Ende Februar 2027 sollen es 5.400 sein.\n\nAm 11. Dezember waren die Arbeiten auf 13 von 35 Baustellen der NSLD abgeschlossen. Bereits 2.366 Wohnungen wurden vergeben, die Angebotsschreiben sind versandt.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/logements-sociaux-2-700-unites-achevees-cap-sur-5-400-dici-fevrier-2027"
+      }
+     ],
+     "ort": "Mauritius",
+     "grafik": {
+      "art": "balken",
+      "einheit": "Wohnungen",
+      "titel": {
+       "de": "Sozialwohnungen",
+       "fr": "Logements sociaux",
+       "en": "Social housing"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "2.700+",
+        "fr": "2 700+",
+        "en": "2,700+"
+       },
+       "text": {
+        "de": "bereits fertiggestellt",
+        "fr": "déjà achevés",
+        "en": "already completed"
+       }
+      },
+      "werte": [
+       {
+        "wert": 2700,
+        "hervor": true,
+        "label": {
+         "de": "fertiggestellt (mehr als)",
+         "fr": "achevés (plus de)",
+         "en": "completed (more than)"
+        }
+       },
+       {
+        "wert": 5400,
+        "label": {
+         "de": "Ziel bis Ende Februar 2027",
+         "fr": "objectif fin février 2027",
+         "en": "target by end February 2027"
+        }
+       }
+      ],
+      "max": 6000,
+      "quelle": "Ministerium für Wohnungsbau und Landbesitz (laut Defimedia)"
+     },
+     "i18n": {
+      "fr": {
+       "titel": "Plus de 2 700 logements sociaux achevés, objectif 5 400 en février",
+       "text": "Plus de 2 700 logements sociaux sont déjà achevés. L’objectif est d’atteindre 5 400 unités d’ici fin février 2027, a indiqué le ministre du Logement.\n\nAu 11 décembre, les travaux étaient terminés sur 13 des 35 sites de la NSLD. 2 366 logements ont déjà été attribués, les lettres d’offre ayant été envoyées."
+      },
+      "en": {
+       "titel": "Over 2,700 social housing units completed, target 5,400 by February",
+       "text": "More than 2,700 social housing units are already completed. The target is 5,400 by the end of February 2027, the housing minister said.\n\nAs of 11 December, work was finished on 13 of the 35 NSLD sites. A total of 2,366 units have been allocated, with offer letters sent."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mehr als 2.700 Sozialwohnungen sind fertiggestellt. Bis Ende Februar 2027 sollen es 5.400 sein, so Wohnungsminister Shakeel Mohamed. Am 11. Dezember waren die Arbeiten auf 13 von 35 Baustellen der NSLD abgeschlossen. 2.366 Wohnungen wurden bereits vergeben.",
+       "stichpunkte": [
+        "Mehr als 2.700 Sozialwohnungen fertig",
+        "Ziel: 5.400 bis Ende Februar 2027",
+        "2.366 Wohnungen bereits vergeben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Plus de deux mille sept cents logements sociaux sont achevés. L’objectif est d’atteindre cinq mille quatre cents d’ici fin février deux mille vingt-sept, selon le ministre du Logement. Au onze décembre, les travaux étaient terminés sur treize des trente-cinq sites. Deux mille trois cent soixante-six logements ont déjà été attribués.",
+       "stichpunkte": [
+        "Plus de 2 700 logements sociaux achevés",
+        "Objectif : 5 400 d’ici fin février 2027",
+        "2 366 logements déjà attribués"
+       ]
+      },
+      "en": {
+       "sprechtext": "More than two thousand seven hundred social housing units are completed. The target is five thousand four hundred by the end of February two thousand and twenty-seven, the housing minister said. As of the eleventh of December, work was finished on thirteen of the thirty-five sites. Two thousand three hundred and sixty-six units have already been allocated.",
+       "stichpunkte": [
+        "Over 2,700 social housing units completed",
+        "Target: 5,400 by end February 2027",
+        "2,366 units already allocated"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "blaue-wirtschaft",
+   "rubrik": "wirtschaft",
+   "titel": "Nationale Strategie für die blaue Wirtschaft 2026–2035 vorgestellt",
+   "status": "aktiv",
+   "erstellt": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-16T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Nationale Strategie für die blaue Wirtschaft 2026–2035 vorgestellt",
+     "text": "Die Regierung hat die nationale Strategie für die blaue Wirtschaft 2026 bis 2035 vorgestellt. Ziel ist, den Ozean als Wachstumsmotor zu nutzen und zugleich die Meeresressourcen zu schützen. Laut Agrarminister Arvin Boolell baut sie auf den Ozean-Assisen auf.\n\nDer Minister betont, dass alle Beteiligten einbezogen werden sollen, von den Fischern bis zu den Investoren. Die Lagunen sind bereits stark überfischt.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/economie-bleue-une-strategie-nationale-pour-les-dix-prochaines-annees"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Stratégie nationale pour l’économie bleue 2026-2035 lancée",
+       "text": "La stratégie nationale pour l’économie bleue 2026-2035 a été lancée. Elle vise à faire de l’océan un moteur de croissance tout en préservant les ressources marines. Selon le ministre Arvin Boolell, elle prolonge les Assises de l’océan.\n\nLe ministre insiste sur la participation de tous les acteurs, des pêcheurs aux investisseurs. Les lagons sont déjà surexploités."
+      },
+      "en": {
+       "titel": "National blue economy strategy 2026-2035 launched",
+       "text": "The national blue economy strategy for 2026 to 2035 has been launched. It aims to make the ocean a driver of growth while protecting marine resources. According to minister Arvin Boolell, it follows on from the Ocean Assises.\n\nThe minister stresses that all stakeholders, from fishers to investors, must be involved. The lagoons are already overexploited."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung hat eine nationale Strategie für die blaue Wirtschaft für die Jahre 2026 bis 2035 vorgestellt. Der Ozean soll Wachstum bringen, ohne die Meeresressourcen zu erschöpfen. Agrarminister Arvin Boolell verweist auf die Ozean-Assisen als Grundlage. Die Lagunen sind bereits stark überfischt.",
+       "stichpunkte": [
+        "Strategie blaue Wirtschaft 2026 bis 2035",
+        "Ozean als Wachstumsmotor, Ressourcen schützen",
+        "Lagunen bereits stark überfischt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La stratégie nationale pour l’économie bleue, couvrant deux mille vingt-six à deux mille trente-cinq, a été lancée. Elle doit faire de l’océan un moteur de croissance sans épuiser les ressources marines. Le ministre Arvin Boolell cite les Assises de l’océan comme base. Les lagons sont déjà surexploités.",
+       "stichpunkte": [
+        "Stratégie économie bleue 2026-2035",
+        "Océan moteur de croissance, ressources protégées",
+        "Lagons déjà surexploités"
+       ]
+      },
+      "en": {
+       "sprechtext": "A national strategy for the blue economy from two thousand twenty-six to two thousand thirty-five has been launched. It aims to make the ocean a driver of growth without exhausting marine resources. Minister Arvin Boolell points to the Ocean Assises as its basis. The lagoons are already heavily overfished.",
+       "stichpunkte": [
+        "Blue economy strategy 2026 to 2035",
+        "Ocean as growth driver, resources protected",
+        "Lagoons already heavily overfished"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -8848,10 +9012,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-16T11:40:00+04:00",
-  "de": "Laut Minister Ashok Subron sind eine 25-Prozent-Kürzung für Paar-Renten und das Means-Testing bei der neuen Altersrente vom Tisch. Der mauritische Botschafter in Äthiopien wird nach einem internen Audit zurückgerufen. Für das 13. Monatsgehalt gilt: 75 Prozent spätestens fünf Werktage vor Weihnachten.",
-  "fr": "Selon le ministre Ashok Subron, la baisse de 25 % des pensions de couples et le means testing de la nouvelle pension sont écartés. L’ambassadeur de Maurice en Éthiopie est rappelé après un audit interne. Le 13e mois doit être versé à hauteur de 75 % au plus tard cinq jours ouvrables avant Noël.",
-  "en": "According to minister Ashok Subron, the 25 percent cut to couples' pensions and means testing for the new pension are ruled out. Mauritius' ambassador to Ethiopia is being recalled after an internal audit. For the 13th month pay, 75% is due at least five working days before Christmas."
+  "zeit": "2026-12-16T15:50:00+04:00",
+  "de": "Mauritius hat eine nationale Strategie für die blaue Wirtschaft 2026 bis 2035 vorgestellt. Mehr als 2.700 Sozialwohnungen sind laut Wohnungsminister fertiggestellt, das Ziel liegt bei 5.400 bis Ende Februar. Die Vorschläge zur Paar-Rente sind weiter nicht von der Regierung gebilligt worden; das Means-Testing ist laut Minister vom Tisch.",
+  "fr": "La stratégie nationale pour l’économie bleue 2026-2035 a été lancée. Plus de 2 700 logements sociaux sont achevés, l’objectif étant de 5 400 d’ici fin février. Selon le ministre Ashok Subron, le means testing de la future pension est écarté.",
+  "en": "A national blue economy strategy for 2026 to 2035 has been launched. More than 2,700 social housing units are completed, with a target of 5,400 by the end of February. According to minister Ashok Subron, means testing for the future pension has been ruled out."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
