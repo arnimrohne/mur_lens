@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-16T10:10:00+04:00",
- "laeufe": 115,
+ "stand": "2026-12-16T11:40:00+04:00",
+ "laeufe": 116,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -5204,12 +5204,61 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Regierung verwirft 25-Prozent-Kürzung für Paar-Renten",
+   "titel": "Keine Means-Testing-Prüfung bei der neuen Altersrente",
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-15T12:00:00+04:00",
    "warTop": true,
    "updates": [
+    {
+     "zeit": "2026-12-15T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Keine Means-Testing-Prüfung bei der neuen Altersrente",
+     "text": "Die Sorge, dass die Rente wegen des Einkommens des Partners gekürzt wird, ist laut Minister Ashok Subron für künftige Bezieher der State Age Pension vom Tisch. Die Regierung verfolgt den Mechanismus des Means-Testing nicht weiter; er hätte die Rente älterer Paare um bis zu 25 Prozent kürzen können.\n\nDer Minister unterschied dabei ausdrücklich zwischen Empfehlungen des Expertenkomitees und tatsächlichen Regierungsentscheidungen. Die neue Rente soll am 1. Januar 2027 in Kraft treten.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/ashok-subron-le-gouvernement-na-pas-accepte-le-means-testing"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Pas de means testing pour la future State Age Pension",
+       "text": "Le ministre Ashok Subron indique que le gouvernement n’appliquera pas le mécanisme de means testing. Celui-ci aurait pu réduire de 25 % la pension combinée des couples âgés.\n\nLe ministre distingue les recommandations du comité d’experts des décisions effectivement prises. La nouvelle pension doit entrer en vigueur le 1er janvier 2027."
+      },
+      "en": {
+       "titel": "No means testing for the new State Age Pension",
+       "text": "Minister Ashok Subron says the government will not pursue the means-testing mechanism. It could have cut the combined pension of older couples by up to 25 percent.\n\nThe minister distinguished between the expert committee's recommendations and decisions actually taken. The new pension is due to take effect on 1 January 2027."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Sorge um Kürzungen wegen des Einkommens des Partners ist vom Tisch. Minister Subron erklärt, die Regierung verfolge das Means-Testing nicht weiter. Dieses Modell hätte die Rente älterer Paare um bis zu 25 Prozent kürzen können. Die neue Rente soll am 1. Januar 2027 in Kraft treten. Zuvor hatte die Regierung bereits die 25-Prozent-Kürzung für Paare verworfen.",
+       "stichpunkte": [
+        "Means-Testing für Renten vom Tisch",
+        "Kürzung für Paare um bis zu 25 Prozent entfällt",
+        "Neue Rente ab 1. Januar 2027"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La crainte d’une pension réduite à cause des revenus du conjoint est écartée. Le ministre Ashok Subron indique que le gouvernement ne donnera pas suite au means testing. Ce mécanisme aurait pu réduire de vingt-cinq pour cent la pension des couples âgés. La nouvelle pension doit entrer en vigueur le premier janvier deux mille vingt-sept.",
+       "stichpunkte": [
+        "Pas de means testing pour la pension",
+        "Baisse jusqu’à 25 % pour les couples écartée",
+        "Nouvelle pension dès le 1er janvier 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "The fear of a reduced pension because of a partner's income is ruled out. Minister Ashok Subron says the government will not pursue means testing. That mechanism could have cut the combined pension of older couples by up to 25 percent. The new pension is due to take effect on the first of January, two thousand and twenty-seven.",
+       "stichpunkte": [
+        "No means testing for pensions",
+        "Cut of up to 25% for couples ruled out",
+        "New pension from 1 January 2027"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-15T12:00:00+04:00",
      "nurDatum": true,
@@ -8799,10 +8848,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-16T10:10:00+04:00",
-  "de": "Das 13. Monatsgehalt ist fällig: 75 Prozent spätestens fünf Werktage vor Weihnachten. Der Botschafter Mauritius in Äthiopien wird nach einem internen Audit zurückgerufen. Die Regierung hat laut Minister Ashok Subron die vorgeschlagene 25-Prozent-Kürzung für Paar-Renten verworfen.",
-  "fr": "Le 13e mois doit être versé à hauteur de 75 % au plus tard cinq jours ouvrables avant Noël. L’ambassadeur de Maurice en Éthiopie est rappelé après un audit interne. Selon le ministre Ashok Subron, le gouvernement a écarté la baisse proposée de 25 % des pensions de couples.",
-  "en": "The 13th month pay is due: 75% at least five working days before Christmas. Mauritius' ambassador to Ethiopia is being recalled after an internal audit. According to minister Ashok Subron, the government has rejected the proposed 25 percent cut to couples' pensions."
+  "zeit": "2026-12-16T11:40:00+04:00",
+  "de": "Laut Minister Ashok Subron sind eine 25-Prozent-Kürzung für Paar-Renten und das Means-Testing bei der neuen Altersrente vom Tisch. Der mauritische Botschafter in Äthiopien wird nach einem internen Audit zurückgerufen. Für das 13. Monatsgehalt gilt: 75 Prozent spätestens fünf Werktage vor Weihnachten.",
+  "fr": "Selon le ministre Ashok Subron, la baisse de 25 % des pensions de couples et le means testing de la nouvelle pension sont écartés. L’ambassadeur de Maurice en Éthiopie est rappelé après un audit interne. Le 13e mois doit être versé à hauteur de 75 % au plus tard cinq jours ouvrables avant Noël.",
+  "en": "According to minister Ashok Subron, the 25 percent cut to couples' pensions and means testing for the new pension are ruled out. Mauritius' ambassador to Ethiopia is being recalled after an internal audit. For the 13th month pay, 75% is due at least five working days before Christmas."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-09T21:35:00+04:00",
