@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-16T17:20:00+04:00",
- "laeufe": 118,
+ "stand": "2026-12-16T21:35:00+04:00",
+ "laeufe": 119,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -9018,183 +9018,212 @@
   "en": "A national blue economy strategy for 2026 to 2035 has been launched. More than 2,700 social housing units are completed, with a target of 5,400 by the end of February. According to minister Ashok Subron, the 25 percent cut to couples' pensions and means testing have been ruled out."
  },
  "wochenrueckblick": {
-  "zeit": "2026-12-09T21:35:00+04:00",
+  "zeit": "2026-12-16T21:35:00+04:00",
   "einleitung": {
-   "de": "Die Wasserlage bleibt angespannt, die Inflation im Jahresvergleich liegt bei 6,5 Prozent. Der Staat muss laut Regierung künftig mehr Zinsen zahlen, und das Stromnetz war am Montag auf gelber Alarmstufe.",
-   "fr": "La situation hydrique reste tendue et l’inflation sur un an atteint 6,5 %. Selon le gouvernement, les intérêts de la dette publique vont augmenter, et le réseau électrique était en alerte jaune lundi.",
-   "en": "Water supply remains tight and year-on-year inflation is 6.5%. According to the government, state interest payments will rise, and the power grid was on yellow alert on Monday."
+   "de": "Die Regierung hat die 25-Prozent-Kürzung für Paar-Renten und das Means-Testing verworfen. Die Chagos-Gespräche mit den USA verschieben sich laut Bericht auf 2027. Zudem gibt es ein neues Fischereiabkommen mit der EU, Fortschritte beim Wohnungsbau und einen Botschafter, der zurückgerufen wird.",
+   "fr": "Le gouvernement a écarté la baisse de 25 % des pensions de couples et le means testing. Selon un article de presse, les discussions sur les Chagos avec les États-Unis sont reportées à 2027. Un accord de pêche avec l’UE et des progrès dans le logement social complètent l’actualité.",
+   "en": "The government has rejected the 25 percent cut to couples' pensions and means testing. According to a press report, Chagos talks with the United States are postponed to 2027. A fisheries deal with the EU and progress in social housing complete the week."
   },
   "themen": [
    {
-    "id": "wasserkrise",
+    "id": "rentenreform",
     "sendung": {
      "de": {
-      "sprechtext": "Die Wasserlage auf Mauritius bleibt angespannt. Am 4. Dezember waren die sieben wichtigsten Reservoirs zu 42,9 Prozent gefüllt, vor einem Jahr waren es 66,8 Prozent. Nach dem jüngsten Regen hat sich die Lage nur wenig verbessert. Die Wasserbehörde sieht vorerst keinen Anlass für neue Einschränkungen. Mare-aux-Vacoas bleibt unter besonderer Beobachtung.",
+      "sprechtext": "Bei der Rentenreform gab es die wichtigste Wende der Woche. Eine Expertenkommission hatte vorgeschlagen, die Pension für Paare um 25 Prozent zu kürzen. Die Regierung hat diese Empfehlung verworfen, wie Minister Ashok Subron am Dienstag mitteilte. Auch das Means-Testing soll nicht kommen. Die neue State Age Pension soll am 1. Januar 2027 in Kraft treten, die erste Auszahlung ist für den 31. Dezember vorgesehen.",
       "stichpunkte": [
-       "Reservoirs am 4. Dezember bei 42,9 %",
-       "Vor einem Jahr waren es 66,8 %",
-       "Keine neuen Einschränkungen geplant"
+       "25-Prozent-Kürzung für Paar-Renten verworfen",
+       "Means-Testing vom Tisch laut Minister",
+       "Neue State Age Pension ab 1. Januar 2027"
       ]
      },
      "fr": {
-      "sprechtext": "Les sept principaux réservoirs étaient remplis à 42,9 pour cent le 4 décembre, contre 66,8 pour cent un an plus tôt. Malgré les dernières pluies, la situation s’est peu améliorée. La CWA n’envisage pas, pour l’instant, de nouvelles restrictions. Mare-aux-Vacoas reste sous surveillance particulière.",
+      "sprechtext": "Dans la réforme des pensions, la semaine a apporté un tournant. Un comité d’experts proposait de réduire de vingt-cinq pour cent la pension des couples. Le gouvernement a écarté cette recommandation, selon le ministre Ashok Subron. Le means testing n’est pas non plus retenu. La nouvelle pension doit entrer en vigueur le premier janvier.",
       "stichpunkte": [
-       "Réservoirs à 42,9 % le 4 décembre",
-       "Contre 66,8 % un an plus tôt",
-       "Pas de nouvelles restrictions prévues"
+       "Baisse de 25 % des couples écartée",
+       "Means testing écarté selon le ministre",
+       "Nouvelle pension dès le 1er janvier 2027"
       ]
      },
      "en": {
-      "sprechtext": "The seven main reservoirs were 42.9 per cent full on 4 December, compared with 66.8 per cent a year earlier. Despite recent rain, the situation has improved only slightly. The water authority sees no reason for new restrictions for now. Mare-aux-Vacoas remains under close watch.",
+      "sprechtext": "The pension reform had the week's biggest turn. An expert committee had proposed a twenty-five percent cut to couples' pensions. The government has rejected that recommendation, minister Ashok Subron said on Tuesday. Means testing is also not going ahead. The new State Age Pension is due to take effect on the first of January, two thousand and twenty-seven.",
       "stichpunkte": [
-       "Reservoirs at 42.9% on 4 December",
-       "Compared with 66.8% a year earlier",
-       "No new restrictions planned"
+       "25% cut for couples' pensions rejected",
+       "No means testing, according to the minister",
+       "New State Age Pension from 1 January 2027"
       ]
      }
     }
    },
    {
-    "id": "inflation-zinsen",
+    "id": "chagos",
     "sendung": {
      "de": {
-      "sprechtext": "Die Inflation auf Mauritius ist im November weiter gestiegen. Laut Statistics Mauritius liegt die Teuerung im Jahresvergleich bei 6,5 Prozent, im November 2025 waren es 4,0 Prozent. Der Preisindex stieg gegenüber Oktober um 0,3 Prozent. Den stärksten Anstieg gab es bei Bier und bei den Zinsen für Immobilienkredite.",
+      "sprechtext": "Beim Chagos-Abkommen gibt es eine Verzögerung. Laut einem Medienbericht wollen die USA die Gespräche mit Großbritannien über das Abkommen, zu dem auch Diego Garcia gehört, erst im Jahr 2027 fortsetzen. Außenminister Rubio wollte am 9. Dezember nicht sagen, ob Washington den Vertrag ablehnt. Zuvor war das Gesetz im britischen Oberhaus bereits auf 2027 verschoben worden.",
       "stichpunkte": [
-       "Inflation im November: 6,5 Prozent",
-       "Preisanstieg vor allem bei Bier",
-       "Zinsen für Immobilienkredite steigen"
+       "USA wollen Gespräche erst 2027 fortsetzen",
+       "Rubio legt sich nicht auf Position fest",
+       "Britisches Gesetz im Oberhaus auf 2027 verschoben"
       ]
      },
      "fr": {
-      "sprechtext": "L’inflation a encore progressé à Maurice en novembre. Selon Statistics Mauritius, elle atteint 6,5 pour cent sur un an, contre 4,0 pour cent en novembre 2025. L’indice a augmenté de 0,3 pour cent par rapport à octobre. La bière et les taux des prêts immobiliers ont le plus pesé.",
+      "sprechtext": "Pour l’accord sur les Chagos, il y a un retard. Selon un article de presse, les États-Unis veulent reprendre les discussions avec le Royaume-Uni seulement en deux mille vingt-sept. Le secrétaire d’État Rubio n’a pas voulu dire, le neuf décembre, si Washington rejette le traité. Auparavant, la loi avait déjà été reportée à deux mille vingt-sept à la Chambre des lords.",
       "stichpunkte": [
-       "Inflation de 6,5 % sur un an en novembre",
-       "Hausse surtout due à la bière",
-       "Taux des prêts immobiliers en hausse"
+       "Les États-Unis reportent les discussions à 2027",
+       "Rubio ne précise pas la position américaine",
+       "Loi britannique reportée à 2027"
       ]
      },
      "en": {
-      "sprechtext": "Inflation in Mauritius rose again in November. According to Statistics Mauritius, it stands at 6.5 per cent year on year, compared with 4.0 per cent in November 2025. The price index rose 0.3 per cent from October. Beer and mortgage rates saw the biggest increases.",
+      "sprechtext": "The Chagos agreement faces a delay. According to a press report, the United States wants to resume talks with Britain only in two thousand and twenty-seven. On the ninth of December, Secretary of State Rubio declined to say whether Washington rejects the treaty. Earlier, the bill had already been delayed until two thousand and twenty-seven in the House of Lords.",
       "stichpunkte": [
-       "Inflation 6.5% year on year in November",
-       "Beer the main price driver",
-       "Mortgage rates pushing prices up"
+       "US to resume talks only in 2027",
+       "Rubio does not state US position",
+       "UK bill delayed to 2027"
       ]
      }
     }
    },
    {
-    "id": "staatsschulden",
+    "id": "wolkenimpfung-trockenheit",
     "sendung": {
      "de": {
-      "sprechtext": "Der Staat muss künftig mehr Zinsen zahlen. Premierminister Ramgoolam hat im Parlament Zinszahlungen von 30,1 Milliarden Rupien für 2026/27 und 32,6 Milliarden Rupien für 2027/28 genannt. Die Schuldenquote liegt laut vorläufigen Zahlen bei 81,9 Prozent des Bruttoinlandsprodukts.",
+      "sprechtext": "Gegen die anhaltende Trockenheit prüft die Regierung, Regen künstlich anzuregen. Das Verfahren heißt Wolkenimpfung. Laut Bericht hat das Premierministeramt angeordnet, es einzuleiten. Neue Machbarkeitsstudien mit ausländischen Experten sollen bald beginnen. Die Methode funktioniert nur bei bestimmten Wolken, und ihre Wirksamkeit ist umstritten.",
       "stichpunkte": [
-       "Zinszahlungen steigen auf 32,6 Mrd. Rupien",
-       "Prognose 2027/28 im Parlament genannt",
-       "Schuldenquote bei 81,9 Prozent des BIP"
+       "Regierung prüft Wolkenimpfung gegen Trockenheit",
+       "Machbarkeitsstudien mit ausländischen Experten",
+       "Wirksamkeit bei Wolken umstritten"
       ]
      },
      "fr": {
-      "sprechtext": "Le coût du service de la dette publique va continuer d’augmenter. Le Premier ministre Navin Ramgoolam a évoqué mardi à l’Assemblée nationale 30,1 milliards de roupies d’intérêts en 2026-2027, puis 32,6 milliards en 2027-2028. Selon Statistics Mauritius, la dette représente 81,9 pour cent du PIB.",
+      "sprechtext": "Face à la sécheresse, le gouvernement étudie l’ensemencement des nuages pour provoquer des pluies. De nouvelles études de faisabilité, avec des experts étrangers, doivent bientôt commencer. La méthode ne fonctionne qu’avec certains nuages, et son efficacité fait débat.",
       "stichpunkte": [
-       "Intérêts à 32,6 milliards de roupies",
-       "Projection 2027-2028 au Parlement",
-       "Dette à 81,9 % du PIB"
+       "Le gouvernement étudie l’ensemencement des nuages",
+       "Études de faisabilité avec experts étrangers",
+       "Efficacité contestée selon les nuages"
       ]
      },
      "en": {
-      "sprechtext": "Government interest payments will keep rising. Prime Minister Navin Ramgoolam told parliament on Tuesday that they are projected at 30.1 billion rupees in 2026/27 and 32.6 billion in 2027/28. Statistics Mauritius puts debt at 81.9 per cent of GDP.",
+      "sprechtext": "Against the lasting drought, the government is looking at cloud seeding to make rain fall. New feasibility studies with foreign experts are expected to start soon. The method only works with certain clouds, and its effectiveness is disputed.",
       "stichpunkte": [
-       "Interest payments rise to Rs 32.6 bn",
-       "2027/28 projection given in parliament",
-       "Debt at 81.9% of GDP"
+       "Government looks at cloud seeding for drought",
+       "Feasibility studies with foreign experts",
+       "Effectiveness disputed"
       ]
      }
     }
    },
    {
-    "id": "stromnetz-alarmstufe",
+    "id": "fischereiabkommen-eu",
     "sendung": {
      "de": {
-      "sprechtext": "Das Stromnetz Mauritius stand am Montagabend unter gelber Alarmstufe. Der staatliche Versorger CEB erwartete einen Spitzenverbrauch von 525 bis 530 Megawatt, die Reserve lag nur bei 16,2 Megawatt. Betriebe mit mehr als 200 Kilowatt sollten ihre Last senken. Die Bevölkerung wurde gebeten, zwischen 18 und 21 Uhr Strom zu sparen.",
+      "sprechtext": "Mauritius und die Europäische Union haben ein neues Fischereiabkommen unterzeichnet. Vier Jahre lang dürfen europäische Schiffe jährlich rund 4.000 Tonnen Tropenthunfisch in mauritischen Gewässern fangen. Die EU zahlt dafür 700.000 Euro im Jahr, davon 500.000 Euro für nachhaltige Fischerei und lokale Fischergemeinden. Hinzu kommen Gebühren der Reeder.",
       "stichpunkte": [
-       "Gelbe Alarmstufe im Stromnetz",
-       "Spitzenverbrauch 525 bis 530 Megawatt",
-       "Reserve nur 16,2 Megawatt"
+       "EU-Fischereiabkommen unterzeichnet",
+       "Rund 4.000 Tonnen Thunfisch pro Jahr",
+       "EU zahlt 700.000 Euro jährlich"
       ]
      },
      "fr": {
-      "sprechtext": "Le réseau électrique mauricien a été placé en alerte jaune lundi soir. Le CEB attendait une consommation de pointe entre 525 et 530 mégawatts, avec une réserve de seulement 16,2 mégawatts. Les entreprises de plus de 200 kilowatts devaient réduire leur charge. La population était invitée à modérer sa consommation entre 18 et 21 heures.",
+      "sprechtext": "Maurice et l’Union européenne ont signé un nouvel accord de pêche. Pendant quatre ans, les navires européens pourront capturer environ quatre mille tonnes de thon tropical par an dans les eaux mauriciennes. L’UE versera sept cent mille euros par an. Cinq cent mille euros iront à la pêche durable et aux pêcheurs locaux.",
       "stichpunkte": [
-       "Alerte jaune sur le réseau",
-       "Pointe attendue de 525 à 530 MW",
-       "Réserve limitée à 16,2 MW"
+       "Accord de pêche signé avec l’UE",
+       "Environ 4 000 tonnes de thon par an",
+       "L’UE verse 700 000 euros par an"
       ]
      },
      "en": {
-      "sprechtext": "The power grid was on yellow alert on Monday evening. The CEB expected peak demand of 525 to 530 megawatts, with a reserve of only 16.2 megawatts. Businesses above 200 kilowatts were asked to cut their load. The public was asked to save electricity between 6 and 9 pm.",
+      "sprechtext": "Mauritius and the European Union have signed a new fisheries agreement. For four years, European vessels may catch about four thousand tonnes of tropical tuna a year in Mauritian waters. The EU will pay seven hundred thousand euros a year. Five hundred thousand euros go to sustainable fisheries and local communities.",
       "stichpunkte": [
-       "Yellow alert on the power grid",
-       "Peak demand 525 to 530 MW",
-       "Reserve margin only 16.2 MW"
+       "EU fisheries agreement signed",
+       "About 4,000 tonnes of tuna a year",
+       "EU pays 700,000 euros a year"
       ]
      }
     }
    },
    {
-    "id": "finanzstabilitaet-notenbank",
+    "id": "13-monatsgehalt",
     "sendung": {
      "de": {
-      "sprechtext": "Die Banque de Maurice sieht das Finanzsystem im ersten Halbjahr 2026 als widerstandsfähig. Trotz Nahostkonflikt, höherer Energiekosten und steigender Inflation hat es gehalten. Schwachstellen gibt es bei einzelnen Haushalten und in bestimmten Wirtschaftsbereichen. Das Wirtschaftswachstum lag im zweiten Quartal bei 3,0 Prozent.",
+      "sprechtext": "Für das 13. Monatsgehalt gilt eine klare Frist. Arbeitgeber müssen 75 Prozent spätestens fünf Werktage vor Weihnachten zahlen. Betroffen sind Beschäftigte mit einem Grundgehalt bis 100.000 Rupien im Monat. Die restlichen 25 Prozent sind bis zum letzten Werktag des Jahres fällig. Das Arbeitsministerium erinnert an beide Termine.",
       "stichpunkte": [
-       "Finanzsystem im ersten Halbjahr stabil",
-       "Schwachstellen bei einzelnen Haushalten",
-       "Wachstum im zweiten Quartal 3,0 Prozent"
+       "75 Prozent vor Weihnachten fällig",
+       "Grundgehalt bis 100.000 Rupien im Monat",
+       "Restliche 25 Prozent bis Jahresende"
       ]
      },
      "fr": {
-      "sprechtext": "La Banque de Maurice juge le système financier résistant au premier semestre 2026. Malgré le conflit au Moyen-Orient, la hausse de l’énergie et de l’inflation, il a tenu. Des fragilités subsistent chez certains ménages et dans certains secteurs. La croissance a atteint 3,0 pour cent au deuxième trimestre.",
+      "sprechtext": "Pour le treizième mois, une échéance est fixée. Les employeurs doivent verser soixante-quinze pour cent au plus tard cinq jours ouvrables avant Noël. Cela concerne les salariés dont le salaire de base ne dépasse pas cent mille roupies par mois. Les vingt-cinq pour cent restants sont dus avant la fin de l’année.",
       "stichpunkte": [
-       "Système financier résistant au premier semestre",
-       "Fragilités chez certains ménages",
-       "Croissance de 3,0 % au deuxième trimestre"
+       "75 % du 13e mois avant Noël",
+       "Salaire de base jusqu’à Rs 100 000",
+       "25 % restants avant la fin de l’année"
       ]
      },
      "en": {
-      "sprechtext": "The Bank of Mauritius considers the financial system resilient in the first half of 2026. Despite the Middle East conflict, higher energy costs and inflation, it held up. Some households and sectors show weak spots. Growth reached 3.0 per cent in the second quarter.",
+      "sprechtext": "For the thirteenth month salary there is a clear deadline. Employers must pay seventy-five percent at least five working days before Christmas. It applies to employees with a basic salary of up to one hundred thousand rupees a month. The remaining twenty-five percent is due by the last working day of the year.",
       "stichpunkte": [
-       "Financial system resilient in first half",
-       "Weak spots among some households",
-       "Growth 3.0% in second quarter"
+       "75% due before Christmas",
+       "Basic salary up to Rs 100,000 a month",
+       "Remaining 25% due by year end"
       ]
      }
     }
    },
    {
-    "id": "kabinett-4-dezember",
+    "id": "botschafter-aethiopien",
     "sendung": {
      "de": {
-      "sprechtext": "Die Regierung hat eine Just Transition Commission eingesetzt, die einen gerechten Übergang zu einer nachhaltigen Wirtschaft begleiten soll. Laut Regierung übernimmt David Sauvage den Vorsitz für sechs Monate ohne Vergütung. Das Kabinett hatte die Einsetzung am 4. Dezember gebilligt.",
+      "sprechtext": "Der Botschafter Mauritius in Äthiopien wird nach einem internen Audit zurückgerufen. Laut Bericht besteht der Verdacht, dass er diplomatische Vorrechte für Einkäufe in Dubai genutzt hat. Der Außenminister hat die Rückkehr angeordnet, der Diplomat wird am Mittwochnachmittag erwartet. Die Vorwürfe sind bislang nicht bewiesen.",
       "stichpunkte": [
-       "David Sauvage leitet die Kommission",
-       "Sechs Monate ehrenamtlich",
-       "Kabinett billigte Einsetzung am 4. Dezember"
+       "Botschafter in Äthiopien wird zurückgerufen",
+       "Verdacht auf Missbrauch diplomatischer Vorrechte",
+       "Vorwürfe bislang nicht bewiesen"
       ]
      },
      "fr": {
-      "sprechtext": "Le gouvernement a mis en place une Just Transition Commission pour accompagner une transition juste. Selon le gouvernement, David Sauvage en assure la présidence pendant six mois à titre bénévole. Le Cabinet avait approuvé la mise en place de la commission le 4 décembre.",
+      "sprechtext": "L’ambassadeur de Maurice en Éthiopie est rappelé après un audit interne. Selon le rapport, il est soupçonné d’avoir utilisé ses privilèges diplomatiques pour des achats à Dubaï. Le ministre des Affaires étrangères a ordonné son retour. Les accusations ne sont pas encore prouvées.",
       "stichpunkte": [
-       "David Sauvage préside la commission",
-       "Six mois à titre bénévole",
-       "Cabinet approuvé le 4 décembre"
+       "Ambassadeur en Éthiopie rappelé",
+       "Soupçons d’usage abusif de privilèges",
+       "Accusations non encore prouvées"
       ]
      },
      "en": {
-      "sprechtext": "The government has set up a Just Transition Commission to guide a fair transition. According to the government, David Sauvage will chair it for six months on a voluntary basis. The Cabinet had approved setting up the commission on 4 December.",
+      "sprechtext": "Mauritius' ambassador to Ethiopia is being recalled after an internal audit. According to the report, he is suspected of using diplomatic privileges for purchases in Dubai. The foreign minister has ordered his return. The allegations have not yet been proven.",
       "stichpunkte": [
-       "David Sauvage chairs the commission",
-       "Six months on a voluntary basis",
-       "Cabinet approved setup on 4 December"
+       "Ambassador to Ethiopia recalled",
+       "Suspected misuse of diplomatic privileges",
+       "Allegations not yet proven"
+      ]
+     }
+    }
+   },
+   {
+    "id": "sozialwohnungen",
+    "sendung": {
+     "de": {
+      "sprechtext": "Beim Wohnungsbau gibt es Fortschritte. Laut Wohnungsminister Shakeel Mohamed sind mehr als 2.700 Sozialwohnungen fertiggestellt. Bis Ende Februar 2027 sollen es 5.400 sein. Am 11. Dezember waren die Arbeiten auf 13 von 35 Baustellen abgeschlossen. Bereits 2.366 Wohnungen wurden vergeben.",
+      "stichpunkte": [
+       "Mehr als 2.700 Sozialwohnungen fertig",
+       "Ziel: 5.400 bis Ende Februar 2027",
+       "2.366 Wohnungen bereits vergeben"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Dans le logement social, des progrès sont visibles. Selon le ministre Shakeel Mohamed, plus de deux mille sept cents logements sont achevés. L’objectif est de cinq mille quatre cents d’ici fin février. Au onze décembre, les travaux étaient terminés sur treize des trente-cinq sites. Deux mille trois cent soixante-six logements ont déjà été attribués.",
+      "stichpunkte": [
+       "Plus de 2 700 logements achevés",
+       "Objectif : 5 400 d’ici fin février 2027",
+       "2 366 logements déjà attribués"
+      ]
+     },
+     "en": {
+      "sprechtext": "Progress is visible in social housing. According to housing minister Shakeel Mohamed, more than two thousand seven hundred units are completed. The target is five thousand four hundred by the end of February. As of the eleventh of December, work was finished on thirteen of the thirty-five sites. Two thousand three hundred and sixty-six units have been allocated.",
+      "stichpunkte": [
+       "Over 2,700 social housing units completed",
+       "Target: 5,400 by end February 2027",
+       "2,366 units already allocated"
       ]
      }
     }
@@ -9204,49 +9233,41 @@
    {
     "id": "wetter-montag-gewitter",
     "text": {
-     "de": "Mehrere Vorwarnungen vor starkem Regen und Gewittern, am Dienstag hat die Notfallstelle NEOC auf Stufe 2 erhöht.",
-     "fr": "Plusieurs veilles pour fortes pluies et orages, mardi le NEOC est passé au niveau 2.",
-     "en": "Several heavy rain watches with thunderstorms; on Tuesday the NEOC moved to level 2."
+     "de": "Zyklon Bertrand hat sich über Nacht abgeschwächt, für Rodrigues gilt weiter die Warnung der Klasse I.",
+     "fr": "Le cyclone Bertrand s’est affaibli dans la nuit ; l’avertissement de classe I reste en vigueur à Rodrigues.",
+     "en": "Cyclone Bertrand weakened overnight; the class I warning remains in force for Rodrigues."
     }
    },
    {
-    "id": "devisenreserven-bom",
+    "id": "world-knits",
     "text": {
-     "de": "Die Devisenreserven stiegen Ende November auf 517,9 Milliarden Rupien, nach 469,1 Milliarden im Oktober.",
-     "fr": "Les réserves de change ont atteint 517,9 milliards de roupies fin novembre, contre 469,1 milliards en octobre.",
-     "en": "Foreign reserves reached Rs 517.9 billion at the end of November, up from Rs 469.1 billion in October."
+     "de": "Beschäftigte von World Knits warten weiter auf ihre Löhne; der Arbeitsminister ruft die Anteilseigner zur Zahlung auf.",
+     "fr": "Les salariés de World Knits attendent toujours leurs salaires ; le ministre appelle les actionnaires à payer.",
+     "en": "World Knits workers are still waiting for wages; the labour minister calls on shareholders to pay."
     }
    },
    {
-    "id": "air-mauritius-flugplan",
+    "id": "haushaltsschulden",
     "text": {
-     "de": "Air Mauritius hat Änderungen am Flugplan angekündigt, ein Flug fällt aus.",
-     "fr": "Air Mauritius a annoncé des changements d’horaires et l’annulation d’un vol.",
-     "en": "Air Mauritius announced timetable changes and the cancellation of one flight."
+     "de": "Die Schulden der Haushalte liegen bei 308,1 Milliarden Rupien; die Notenbank testet die Banken.",
+     "fr": "L’endettement des ménages atteint Rs 308,1 milliards ; la banque centrale teste les banques.",
+     "en": "Household debt stands at Rs 308.1 billion; the central bank is stress-testing banks."
     }
    },
    {
-    "id": "coeur-de-ville-flacq",
+    "id": "verkehrstote-punktesystem",
     "text": {
-     "de": "Das Einkaufszentrum Cœur de Ville in Flacq hat eine neue Aile mit elf Geschäften eröffnet.",
-     "fr": "Le centre Cœur de Ville à Flacq a inauguré une nouvelle aile avec onze boutiques.",
-     "en": "The Cœur de Ville shopping centre in Flacq opened a new wing with eleven shops."
+     "de": "150 Verkehrstote bis 13. Dezember; Polizeikontrollen stellten 1.759 Verstöße in vier Tagen fest.",
+     "fr": "150 décès sur les routes au 13 décembre ; 1 759 infractions relevées lors de contrôles en quatre jours.",
+     "en": "150 road deaths by 13 December; police checks recorded 1,759 offences in four days."
     }
    },
    {
-    "id": "night-market-champ-de-mars",
+    "id": "blaue-wirtschaft",
     "text": {
-     "de": "Für den Night Market am Champ de Mars wurden 320 von 642 Händlern ausgelost, er öffnet am 18. Dezember.",
-     "fr": "Le Night Market du Champ-de-Mars a retenu 320 marchands sur 642, ouverture le 18 décembre.",
-     "en": "The Champ de Mars Night Market selected 320 of 642 traders; it opens on 18 December."
-    }
-   },
-   {
-    "id": "muttermord-urteil",
-    "text": {
-     "de": "Ein Gericht hat einen Mann wegen Mordes an seiner Mutter zu 30 Jahren Haft verurteilt.",
-     "fr": "Un tribunal a condamné un homme à 30 ans de prison pour le meurtre de sa mère.",
-     "en": "A court sentenced a man to 30 years in prison for the murder of his mother."
+     "de": "Die nationale Strategie für die blaue Wirtschaft 2026 bis 2035 wurde vorgestellt.",
+     "fr": "La stratégie nationale pour l’économie bleue 2026-2035 a été lancée.",
+     "en": "The national blue economy strategy 2026 to 2035 has been launched."
     }
    }
   ]
