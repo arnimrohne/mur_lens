@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-16T21:35:00+04:00",
- "laeufe": 119,
+ "stand": "2026-12-17T06:10:00+04:00",
+ "laeufe": 120,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4518,12 +4518,61 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Lohnkompensation 2027: Vorschläge bis 4. Dezember, Inflation auf 4,7 Prozent geschätzt",
-   "status": "archiv",
+   "titel": "Lohnkompensation 2027: Betrag wird am Freitag bekannt",
+   "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-11-30T12:00:00+04:00",
+   "aktualisiert": "2026-12-16T12:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-16T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Lohnkompensation 2027: Betrag wird am Freitag bekannt",
+     "text": "Im tripartiten Ausschuss unter Vorsitz von Premierminister Navin Ramgoolam wurde am Mittwoch über die Lohnkompensation 2027 beraten. Der Premierminister hat angekündigt, dass der Betrag am Freitag bekannt gegeben wird.\n\nDie Gewerkschaft CTSP zeigt sich enttäuscht: Die Diskussion sei nicht ergiebig gewesen. Sie verlangt, dass das Statistikamt den Warenkorb überarbeitet, der der Inflationsberechnung zugrunde liegt.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/reunion-tripartite-sur-la-compensation-salariale-2027-la-ctsp-se-dit-decue"
+      }
+     ],
+     "ort": "Port-Louis",
+     "i18n": {
+      "fr": {
+       "titel": "Compensation salariale 2027 : le montant sera connu vendredi",
+       "text": "Le comité tripartite a discuté mercredi de la compensation salariale 2027 sous la présidence du Premier ministre. Celui-ci a annoncé que le montant sera communiqué vendredi.\n\nLa CTSP se dit déçue : selon elle, les discussions n’ont pas permis un véritable échange. Le syndicat demande une révision du panier de consommation par le Bureau des statistiques."
+      },
+      "en": {
+       "titel": "2027 wage compensation: amount to be announced on Friday",
+       "text": "The tripartite committee discussed the 2027 wage compensation on Wednesday under the chairmanship of the Prime Minister. He announced that the amount will be communicated on Friday.\n\nThe CTSP union says it is disappointed: in its view the talks did not allow a real exchange. It calls for a revision of the consumption basket used by the Statistics Bureau."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei der Lohnkompensation für 2027 gibt es eine Zwischenetappe. Der tripartite Ausschuss hat am Mittwoch unter Premierminister Ramgoolam getagt. Der Betrag soll am Freitag bekannt gegeben werden. Die Gewerkschaft CTSP zeigt sich enttäuscht und fordert eine Überarbeitung des Warenkorbs beim Statistikamt. Zuvor war die Lohnkompensation bereits Thema im November.",
+       "stichpunkte": [
+        "Lohnkompensation 2027: Betrag am Freitag",
+        "CTSP enttäuscht von den Gesprächen",
+        "Forderung nach neuem Warenkorb"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour la compensation salariale de deux mille vingt-sept, une étape intermédiaire a eu lieu. Le comité tripartite s’est réuni mercredi sous la présidence du Premier ministre. Le montant doit être annoncé vendredi. La CTSP se dit déçue et demande une révision du panier de consommation par le Bureau des statistiques.",
+       "stichpunkte": [
+        "Compensation salariale 2027 : montant vendredi",
+        "La CTSP déçue des échanges",
+        "Demande de révision du panier"
+       ]
+      },
+      "en": {
+       "sprechtext": "For the 2027 wage compensation, there is an intermediate step. The tripartite committee met on Wednesday under Prime Minister Ramgoolam. The amount is due to be announced on Friday. The union CTSP says it is disappointed and calls for a revision of the consumption basket by the Statistics Bureau.",
+       "stichpunkte": [
+        "2027 wage compensation: amount Friday",
+        "CTSP disappointed by the talks",
+        "Demand to revise the basket"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-11-30T12:00:00+04:00",
      "nurDatum": true,
@@ -4821,7 +4870,8 @@
      }
     }
    ],
-   "gewicht": 5
+   "gewicht": 5,
+   "ort": "Port-Louis"
   },
   {
    "id": "my-t-tempo",
@@ -9012,10 +9062,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-16T21:35:00+04:00",
-  "de": "Die Regierung hat die 25-Prozent-Kürzung für Paar-Renten und das Means-Testing laut Minister Ashok Subron verworfen. Die Chagos-Gespräche mit den USA sollen sich laut Bericht auf 2027 verschieben. Zudem wurde ein Botschafter nach einem internen Audit zurückgerufen.",
-  "fr": "Selon le ministre Ashok Subron, le gouvernement a écarté la baisse de 25 % des pensions de couples et le means testing. Selon un article de presse, les discussions sur les Chagos avec les États-Unis sont reportées à 2027. L’ambassadeur de Maurice en Éthiopie est rappelé après un audit.",
-  "en": "According to minister Ashok Subron, the government has rejected the 25 percent cut to couples' pensions and means testing. According to a press report, Chagos talks with the United States are postponed to 2027. Mauritius' ambassador to Ethiopia is being recalled after an audit."
+  "zeit": "2026-12-17T06:10:00+04:00",
+  "de": "Die Lohnkompensation 2027 soll am Freitag bekannt gegeben werden; die Gewerkschaft CTSP zeigt sich nach der tripartiten Sitzung enttäuscht. Für Rodrigues gilt weiter die Zyklonwarnung der Klasse I. Laut Minister Ashok Subron sind die 25-Prozent-Kürzung für Paar-Renten und das Means-Testing vom Tisch.",
+  "fr": "Le montant de la compensation salariale 2027 doit être annoncé vendredi ; la CTSP se dit déçue après le comité tripartite. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues. Selon le ministre Ashok Subron, la baisse de 25 % des pensions de couples est écartée.",
+  "en": "The 2027 wage compensation amount is due to be announced on Friday; the CTSP union is disappointed after the tripartite meeting. The class I cyclone warning remains in force for Rodrigues. According to minister Ashok Subron, the 25 percent cut to couples' pensions is ruled out."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
