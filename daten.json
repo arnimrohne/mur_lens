@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-17T17:20:00+04:00",
- "laeufe": 124,
+ "stand": "2026-12-17T21:40:00+04:00",
+ "laeufe": 125,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4703,12 +4703,60 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Privatwirtschaft will Lohnkompensation nur bis 50.000 Rupien",
+   "titel": "Lohnkompensation: Betrag kommt am Freitag ins Kabinett",
    "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-12-17T09:30:00+04:00",
+   "aktualisiert": "2026-12-17T20:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-17T20:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Lohnkompensation: Betrag kommt am Freitag ins Kabinett",
+     "text": "Nach der zweiten Runde der tripartiten Gespräche am Mittwoch soll der Betrag der Lohnkompensation auf der Kabinettssitzung am Freitag behandelt werden. Das hat Premierminister Navin Ramgoolam mitgeteilt. Gewerkschaften und Business Mauritius hatten am Mittwoch über die Zahlung verhandelt. Arbeitsminister Reza Uteem sprach davon, eine vernünftige und akzeptable Kompensation erreichen zu wollen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/tripartites-apres-le-2e-round-du-mercredi-16-decembre-le-quantum-de-la-compensation-a-lagenda-du-cabinet-de-demain/725914/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Compensation salariale : le montant ira au Conseil des ministres vendredi",
+       "text": "Après le deuxième round tripartite de mercredi, le montant de la compensation salariale doit être discuté lors du Conseil des ministres de vendredi, a annoncé le Premier ministre Navin Ramgoolam. Syndicats et Business Mauritius avaient négocié mercredi. Le ministre Reza Uteem veut parvenir à une compensation raisonnable et acceptable."
+      },
+      "en": {
+       "titel": "Wage compensation: amount to go to Cabinet on Friday",
+       "text": "After the second round of tripartite talks on Wednesday, the amount of the wage compensation is to be discussed at Friday’s Cabinet meeting, Prime Minister Navin Ramgoolam announced. Unions and Business Mauritius held talks on Wednesday. Labour Minister Reza Uteem said he wants a reasonable and acceptable compensation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Kabinett berät am Freitag über die Höhe der Lohnkompensation 2027. Premierminister Navin Ramgoolam hat das angekündigt. Grundlage sind die Gespräche von Gewerkschaften und Business Mauritius vom Mittwoch. Arbeitsminister Reza Uteem will eine vernünftige und akzeptable Lösung erreichen. Zuvor hatte die Privatwirtschaft eine Obergrenze von 50.000 Rupien vorgeschlagen.",
+       "stichpunkte": [
+        "Kabinett berät Lohnkompensation am Freitag",
+        "Gespräche von Gewerkschaften und Wirtschaft am Mittwoch",
+        "Zuvor: Vorschlag einer Obergrenze bei 50.000 Rupien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Conseil des ministres examinera vendredi le montant de la compensation salariale 2027, a annoncé le Premier ministre. Les discussions entre syndicats et Business Mauritius de mercredi servent de base. Le ministre Reza Uteem veut une solution raisonnable et acceptable. Auparavant, le secteur privé avait proposé un plafond de 50 000 roupies.",
+       "stichpunkte": [
+        "Conseil des ministres vendredi sur la compensation",
+        "Négociations syndicats et patronat mercredi",
+        "Auparavant : plafond proposé à 50 000 roupies"
+       ]
+      },
+      "en": {
+       "sprechtext": "Cabinet will discuss the amount of the 2027 wage compensation on Friday, the Prime Minister has announced. Talks between unions and Business Mauritius on Wednesday form the basis. Labour Minister Reza Uteem wants a reasonable and acceptable outcome. Earlier, the private sector had proposed a cap of 50,000 rupees.",
+       "stichpunkte": [
+        "Cabinet to discuss wage compensation on Friday",
+        "Unions and business talked on Wednesday",
+        "Earlier: cap of Rs 50,000 proposed"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-17T09:30:00+04:00",
      "nurDatum": false,
@@ -8613,13 +8661,61 @@
   {
    "id": "psac-2026",
    "rubrik": "soziales",
-   "titel": "PSAC 2026: Erfolgsquote sinkt auf 74,22 Prozent",
-   "status": "archiv",
+   "titel": "PSAC 2026: Rodrigues vor Mauritius bei Bestehensquote",
+   "status": "aktiv",
    "erstellt": "2026-12-11T12:00:00+04:00",
-   "aktualisiert": "2026-12-11T12:00:00+04:00",
+   "aktualisiert": "2026-12-17T18:15:00+04:00",
    "ort": "Mauritius",
-   "gewicht": 4,
+   "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-17T18:15:00+04:00",
+     "nurDatum": false,
+     "titel": "PSAC 2026: Rodrigues vor Mauritius bei Bestehensquote",
+     "text": "Bei den PSAC-Prüfungen 2026 hat Rodrigues mit 81,71 Prozent eine höhere Bestehensquote erreicht als Mauritius mit 73,68 Prozent. Die Bildungsverantwortlichen wollen diese Ergebnisse halten und auch schwächere Schüler stärker fördern. Die Meldung stützt sich auf Berichte von Le Mauricien.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/psac-2026-rodrigues-face-au-defi-de-consolider-ses-performances/725900/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "PSAC 2026 : Rodrigues devant Maurice pour la réussite",
+       "text": "Aux examens PSAC 2026, Rodrigues affiche un taux de réussite de 81,71 %, contre 73,68 % pour Maurice. Les responsables éducatifs veulent consolider ces résultats et soutenir davantage les élèves en difficulté. L’information repose sur les reportages du Mauricien."
+      },
+      "en": {
+       "titel": "PSAC 2026: Rodrigues ahead of Mauritius on pass rate",
+       "text": "In the 2026 PSAC exams, Rodrigues reached a pass rate of 81.71 per cent, compared with 73.68 per cent for Mauritius. Education officials want to sustain these results and support students who are struggling. The report is based on coverage by Le Mauricien."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei den PSAC-Prüfungen 2026 hat Rodrigues eine Bestehensquote von 81,71 Prozent erreicht. Mauritius kommt auf 73,68 Prozent. Die Bildungsverantwortlichen wollen die guten Ergebnisse halten und Schüler, die Schwierigkeiten haben, nicht zurücklassen.",
+       "stichpunkte": [
+        "PSAC 2026: Rodrigues bei 81,71 Prozent bestanden",
+        "Mauritius bei 73,68 Prozent",
+        "Bildung soll die Ergebnisse festigen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Aux examens PSAC 2026, Rodrigues atteint un taux de réussite de 81,71 pour cent. Maurice affiche 73,68 pour cent. Les responsables de l’éducation veulent consolider ces résultats et ne laisser aucun élève de côté.",
+       "stichpunkte": [
+        "PSAC 2026 : Rodrigues à 81,71 % de réussite",
+        "Maurice à 73,68 %",
+        "Consolider les résultats scolaires"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the 2026 PSAC exams, Rodrigues reached a pass rate of 81.71 per cent. Mauritius scored 73.68 per cent. Education officials want to sustain these results and leave no student behind.",
+       "stichpunkte": [
+        "PSAC 2026: Rodrigues at 81.71 per cent passed",
+        "Mauritius at 73.68 per cent",
+        "Consolidate school results"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-11T12:00:00+04:00",
      "nurDatum": true,
@@ -9763,10 +9859,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-17T17:20:00+04:00",
-  "de": "Die Regionalversammlung von Rodrigues ist aufgelöst; die Wahl soll am 7. Februar 2027 stattfinden. Das Handelsdefizit stieg im Oktober auf rund 32,67 Milliarden Rupien. In der Dreamer-Affäre wurde die Menge in Grand-Gaube auf 181,5 Kilo korrigiert.",
-  "fr": "L’Assemblée régionale de Rodrigues a été dissoute, et les élections sont fixées au 7 février 2027. Le déficit commercial a atteint environ 32,67 milliards de roupies en octobre. Dans l’affaire Dreamer, la saisie à Grand-Gaube a été portée à 181,5 kilos.",
-  "en": "Rodrigues’ regional assembly has been dissolved, with elections set for 7 February 2027. The trade deficit rose to about Rs 32.67 billion in October. In the Dreamer affair, the Grand-Gaube seizure was revised to 181.5 kg."
+  "zeit": "2026-12-17T21:40:00+04:00",
+  "de": "Die Lohnkompensation 2027 wird am Freitag im Kabinett behandelt; die Privatwirtschaft hatte eine Obergrenze vorgeschlagen. Bei den PSAC-Prüfungen erreichte Rodrigues 81,71 Prozent Bestehensquote, Mauritius 73,68 Prozent. Rodrigues wählt eine neue Regionalversammlung am 7. Februar 2027.",
+  "fr": "La compensation salariale 2027 sera examinée vendredi par le Conseil des ministres ; le secteur privé avait proposé un plafond. Aux PSAC, Rodrigues atteint 81,71 % de réussite contre 73,68 % pour Maurice. L’Assemblée régionale de Rodrigues a été dissoute, avec des élections fixées au 7 février 2027.",
+  "en": "The 2027 wage compensation will be discussed by Cabinet on Friday; the private sector had proposed a cap. In the PSAC exams, Rodrigues reached a 81.71 per cent pass rate against 73.68 per cent for Mauritius. Rodrigues’ regional assembly has been dissolved, with elections set for 7 February 2027."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
