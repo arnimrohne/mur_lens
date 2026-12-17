@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-17T11:36:00+04:00",
- "laeufe": 122,
+ "stand": "2026-12-17T15:50:00+04:00",
+ "laeufe": 123,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4517,7 +4517,7 @@
    "aktualisiert": "2026-12-14T12:00:00+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "World Knits: Beschäftigte warten weiter auf Löhne",
    "updates": [
     {
@@ -8044,7 +8044,7 @@
   {
    "id": "verkehrstote-punktesystem",
    "rubrik": "alltag",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "1.759 Verkehrsverstöße in vier Tagen bei Polizeikontrollen",
    "erstellt": "2026-12-04T12:00:00+04:00",
@@ -8819,13 +8819,61 @@
   {
    "id": "fischereiabkommen-eu",
    "rubrik": "wirtschaft",
-   "titel": "EU darf vier Jahre lang Thunfisch in mauritischen Gewässern fangen",
+   "titel": "EU-Thunfischquote um 27 Prozent gesenkt",
    "status": "aktiv",
    "erstellt": "2026-12-15T07:00:00+04:00",
-   "aktualisiert": "2026-12-15T07:00:00+04:00",
+   "aktualisiert": "2026-12-17T12:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-17T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "EU-Thunfischquote um 27 Prozent gesenkt",
+     "text": "Die EU und Mauritius haben ein neues Fischereiabkommen für 2026 bis 2030 geschlossen. Europäische Thunfischboote dürfen künftig jährlich 4.000 Tonnen tropischen Thun fangen, rund 27 Prozent weniger als bisher. Die EU zahlt insgesamt 2,8 Millionen Euro über die Laufzeit. Das Abkommen soll am 21. Dezember vorläufig in Kraft treten, bis beide Seiten es endgültig ratifiziert haben.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/peche-au-thon-lue-et-maurice-signent-un-nouvel-accord-reduisant-les-quotas-de-27"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Thon : quota de l’UE réduit de 27 %",
+       "text": "L’UE et Maurice ont conclu un nouvel accord de pêche couvrant 2026 à 2030. Les thoniers européens pourront capturer 4 000 tonnes de thon tropical par an, soit environ 27 % de moins que dans le partenariat précédent. La contribution de l’Union européenne s’élève à 2,8 millions d’euros sur la durée. L’accord entrera provisoirement en vigueur le 21 décembre, avant sa ratification définitive."
+      },
+      "en": {
+       "titel": "EU tuna quota cut by 27 per cent",
+       "text": "The EU and Mauritius have concluded a new fisheries agreement covering 2026 to 2030. European tuna vessels may catch 4,000 tonnes of tropical tuna a year, about 27 per cent less than under the previous partnership. The EU contribution totals EUR 2.8 million over the term. The agreement will apply provisionally from 21 December, before final ratification by both sides."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die EU und Mauritius haben ein neues Fischereiabkommen für die Jahre 2026 bis 2030 geschlossen. Europäische Thunfischboote dürfen künftig 4.000 Tonnen Thun pro Jahr fangen. Das sind 27 Prozent weniger als bisher. Die EU zahlt insgesamt 2,8 Millionen Euro. Das Abkommen soll am 21. Dezember vorläufig in Kraft treten.",
+       "stichpunkte": [
+        "Thunfischquote der EU um 27 Prozent gesenkt",
+        "4.000 Tonnen pro Jahr, 2026 bis 2030",
+        "EU zahlt insgesamt 2,8 Millionen Euro"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’UE et Maurice ont conclu un nouvel accord de pêche pour 2026 à 2030. Les thoniers européens pourront capturer 4 000 tonnes de thon par an, soit 27 pour cent de moins. La contribution de l’Union européenne s’élève à 2,8 millions d’euros. L’accord entrera provisoirement en vigueur le 21 décembre.",
+       "stichpunkte": [
+        "Quota de thon de l’UE réduit de 27 %",
+        "4 000 tonnes par an, de 2026 à 2030",
+        "L’UE verse 2,8 millions d’euros"
+       ]
+      },
+      "en": {
+       "sprechtext": "The EU and Mauritius have concluded a new fishing agreement for 2026 to 2030. European tuna boats may catch 4,000 tonnes of tuna a year, 27 per cent less than before. The EU contribution totals 2.8 million euros. The agreement will apply provisionally from December 21.",
+       "stichpunkte": [
+        "EU tuna quota cut by 27 per cent",
+        "4,000 tonnes a year, 2026 to 2030",
+        "EU pays 2.8 million euros in total"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-15T07:00:00+04:00",
      "nurDatum": false,
@@ -9166,13 +9214,61 @@
   {
    "id": "affaire-dreamer",
    "rubrik": "justiz",
-   "titel": "Dreamer-Affäre: 82,5 Kilo Cannabis in Wohnung gefunden",
+   "titel": "Dreamer-Affäre: Fund in Grand-Gaube auf 181,5 Kilo korrigiert",
    "status": "aktiv",
    "erstellt": "2026-12-16T18:00:00+04:00",
-   "aktualisiert": "2026-12-16T18:00:00+04:00",
-   "ort": "Mauritius",
+   "aktualisiert": "2026-12-17T12:46:00+04:00",
+   "ort": "Grand-Gaube",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-17T12:46:00+04:00",
+     "nurDatum": false,
+     "titel": "Dreamer-Affäre: Fund in Grand-Gaube auf 181,5 Kilo korrigiert",
+     "text": "Die ADSU hat die Menge des am Mittwoch in Grand-Gaube sichergestellten Cannabis mit 181,5 Kilo angegeben; der Marktwert liegt bei rund 272 Millionen Rupien. Die Wohnung in der Sinfat Road wurde mit Unterstützung weiterer Einheiten durchsucht. Zuvor waren Mengen von 82,5 bzw. 165 Kilo genannt worden. Ob der Fund zur Dreamer-Affäre gehört, ist weiterhin nicht bestätigt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/saisie-de-1815-kilos-de-cannabis-grand-gaube-la-valeur-marchande-estimee-rs-2722-millions"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Affaire Dreamer : la saisie corrigée à 181,5 kilos",
+       "text": "L’ADSU a revu le poids du cannabis saisi mercredi à Grand-Gaube : 181,5 kilos, pour une valeur marchande d’environ 272 millions de roupies. La fouille a eu lieu dans un appartement de Sinfat Road, avec l’appui d’autres unités. Des quantités de 82,5 puis 165 kilos avaient été annoncées auparavant. Un lien avec l’affaire Dreamer n’est toujours pas confirmé."
+      },
+      "en": {
+       "titel": "Dreamer affair: seizure revised to 181.5 kg",
+       "text": "The ADSU has put the cannabis seized on Wednesday in Grand-Gaube at 181.5 kg, with a market value of about Rs 272 million. The search took place in a flat on Sinfat Road with support from other units. Earlier figures of 82.5 kg and then 165 kg had been given. A link to the Dreamer affair is still not confirmed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Drogenfahnder haben am Mittwoch in Grand-Gaube in einer Wohnung 181,5 Kilo Cannabis gefunden. Die Menge wurde nach ersten, niedrigeren Angaben korrigiert. Der Marktwert liegt bei rund 272 Millionen Rupien. Ob der Fund zur Dreamer-Affäre gehört, ist noch nicht bestätigt.",
+       "stichpunkte": [
+        "181,5 Kilo Cannabis in Grand-Gaube sichergestellt",
+        "Marktwert rund 272 Millionen Rupien",
+        "Zusammenhang mit Dreamer-Affäre noch offen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les enquêteurs de l’ADSU ont saisi mercredi à Grand-Gaube 181,5 kilos de cannabis dans un appartement. Les premières estimations, plus basses, ont été corrigées. La valeur marchande est d’environ 272 millions de roupies. Un lien avec l’affaire Dreamer n’est pas encore confirmé. Auparavant, les chiffres annoncés étaient différents.",
+       "stichpunkte": [
+        "181,5 kilos de cannabis saisis à Grand-Gaube",
+        "Valeur marchande d’environ 272 millions de roupies",
+        "Lien avec l’affaire Dreamer non confirmé"
+       ]
+      },
+      "en": {
+       "sprechtext": "Investigators seized 181.5 kilos of cannabis in a flat in Grand-Gaube on Wednesday. The earlier, lower figures have been corrected. The market value is about Rs 272 million. A link to the Dreamer affair has not yet been confirmed. Earlier reports gave different amounts.",
+       "stichpunkte": [
+        "181.5 kg of cannabis seized in Grand-Gaube",
+        "Market value about Rs 272 million",
+        "Link to Dreamer affair not yet confirmed"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-16T18:00:00+04:00",
      "nurDatum": false,
@@ -9349,6 +9445,126 @@
      }
     }
    ]
+  },
+  {
+   "id": "tamarind-falls-pumpstopp",
+   "rubrik": "umwelt",
+   "titel": "Tamarind Falls: Wasserpumpen nach Algenbefund gestoppt",
+   "status": "aktiv",
+   "erstellt": "2026-12-17T12:00:00+04:00",
+   "aktualisiert": "2026-12-17T12:00:00+04:00",
+   "ort": "Black River",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-17T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Tamarind Falls: Wasserpumpen nach Algenbefund gestoppt",
+     "text": "Die CWA hat das Pumpen von Tamarind Falls zur Aufbereitungsanlage La Marie vorübergehend eingestellt. Grund ist grünlich verfärbtes Wasser, das auf Algen hinweist. Die beiden Pumpen sind vom Netz; zugleich werden Proben analysiert, um die Wasserqualität zu prüfen. Das Pumpen sollte die Wasserversorgung verstärken.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/eau-verdatre-tamarind-falls-la-cwa-suspend-le-pompage-vers-la-marie"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Tamarind Falls : pompage suspendu après une eau verdâtre",
+       "text": "La CWA a suspendu temporairement le pompage de Tamarind Falls vers la station de La Marie. Le directeur général explique que l’eau est devenue verdâtre, un signe d’algues. Les deux pompes sont mises hors réseau, et des analyses doivent confirmer que l’eau ne présente aucun risque. Ce transfert devait renforcer l’approvisionnement."
+      },
+      "en": {
+       "titel": "Tamarind Falls: pumping halted after water turns green",
+       "text": "The CWA has temporarily suspended pumping from Tamarind Falls to the La Marie treatment plant. The water has turned greenish, which points to algae. Both pumps are out of the network, and tests will check that the water is safe. The transfer was meant to strengthen supply."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Wasserbehörde CWA hat das Pumpen von Tamarind Falls zur Anlage La Marie vorübergehend gestoppt. Das Wasser ist grünlich geworden, was auf Algen hindeutet. Beide Pumpen sind deshalb außer Betrieb. Proben sollen klären, ob das Wasser unbedenklich ist. Das Pumpen sollte eigentlich die Versorgung verstärken.",
+       "stichpunkte": [
+        "CWA stoppt Pumpen in Tamarind Falls",
+        "Wasser grünlich, Verdacht auf Algen",
+        "Proben sollen Wasserqualität klären"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La CWA a suspendu temporairement le pompage de Tamarind Falls vers La Marie. L’eau est devenue verdâtre, ce qui indique la présence d’algues. Les deux pompes sont à l’arrêt. Des analyses doivent établir si l’eau présente un risque. Ce transfert devait renforcer l’approvisionnement.",
+       "stichpunkte": [
+        "Pompage à Tamarind Falls suspendu",
+        "Eau verdâtre, présence d’algues probable",
+        "Analyses en cours sur la qualité de l’eau"
+       ]
+      },
+      "en": {
+       "sprechtext": "The water authority CWA has temporarily stopped pumping from Tamarind Falls to the La Marie plant. The water has turned greenish, which points to algae. Both pumps are out of service. Tests will show whether the water is safe. The transfer was meant to strengthen supply.",
+       "stichpunkte": [
+        "CWA halts pumping at Tamarind Falls",
+        "Water green, algae suspected",
+        "Tests to check water quality"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "nce-2026-ergebnisse",
+   "rubrik": "alltag",
+   "titel": "NCE 2026: Bestehensquote bei 70,2 Prozent",
+   "status": "aktiv",
+   "erstellt": "2026-12-17T12:00:00+04:00",
+   "aktualisiert": "2026-12-17T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-17T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "NCE 2026: Bestehensquote bei 70,2 Prozent",
+     "text": "Die Bestehensquote der NCE-Prüfungen 2026 liegt bei 70,2 Prozent und damit leicht unter dem Vorjahreswert von 70,43 Prozent. Insgesamt waren 13.307 Kandidaten angemeldet. Die Ergebnisse entscheiden über den Übergang in Grade 10 und die Aufnahme an den Akademien. Bekanntgegeben hat sie der Leiter des Prüfungsamts MES.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/nce-2026-un-taux-de-reussite-de-702"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "NCE 2026 : taux de réussite de 70,2 %",
+       "text": "Le taux de réussite au NCE 2026 s’établit à 70,2 %, contre 70,43 % en 2025. 13 307 candidats étaient inscrits. Les résultats déterminent le passage en Grade 10 et l’admission dans les académies. Ils ont été dévoilés par le directeur du Mauritius Examinations Syndicate."
+      },
+      "en": {
+       "titel": "NCE 2026: pass rate at 70.2 per cent",
+       "text": "The pass rate for the NCE 2026 exams is 70.2 per cent, slightly below 70.43 per cent in 2025. A total of 13,307 candidates were registered. The results decide progression to Grade 10 and admission to the academies. They were announced by the head of the Mauritius Examinations Syndicate."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Bestehensquote bei den NCE-Prüfungen 2026 liegt bei 70,2 Prozent. Im Vorjahr waren es 70,43 Prozent. Insgesamt waren 13.307 Kandidaten angemeldet. Die Ergebnisse entscheiden über den Wechsel in Grade 10 und die Aufnahme an den Akademien.",
+       "stichpunkte": [
+        "NCE 2026: 70,2 Prozent bestanden",
+        "Vorjahr: 70,43 Prozent",
+        "13.307 Kandidaten angemeldet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le taux de réussite au NCE 2026 atteint 70,2 pour cent, contre 70,43 pour cent l’an dernier. 13 307 candidats étaient inscrits. Les résultats déterminent le passage en Grade 10 et l’admission dans les académies.",
+       "stichpunkte": [
+        "NCE 2026 : 70,2 % de réussite",
+        "Année précédente : 70,43 %",
+        "13 307 candidats inscrits"
+       ]
+      },
+      "en": {
+       "sprechtext": "The pass rate for the NCE 2026 exams is 70.2 per cent. Last year it was 70.43 per cent. A total of 13,307 candidates were registered. The results decide progression to Grade 10 and admission to the academies.",
+       "stichpunkte": [
+        "NCE 2026: 70.2 per cent passed",
+        "Last year: 70.43 per cent",
+        "13,307 candidates registered"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -9400,10 +9616,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-17T11:36:00+04:00",
-  "de": "Die Lohnkompensation 2027 soll am Freitag bekannt werden; die Privatwirtschaft schlägt eine Obergrenze vor. In der Dreamer-Affäre wurden rund 82,5 Kilo Cannabis entdeckt. Mauritius bereitet ein mögliches Schiedsverfahren zu den Chagos-Inseln vor.",
-  "fr": "Le montant de la compensation salariale 2027 doit être annoncé vendredi ; le secteur privé propose un plafond. Dans l’affaire Dreamer, environ 82,5 kilos de cannabis ont été saisis. Maurice prépare une éventuelle procédure d’arbitrage sur les Chagos.",
-  "en": "The 2027 wage compensation amount is due to be announced on Friday, with the private sector proposing a cap. In the Dreamer affair, about 82.5 kg of cannabis was found. Mauritius is preparing a possible arbitration case over the Chagos Archipelago."
+  "zeit": "2026-12-17T15:50:00+04:00",
+  "de": "In der Dreamer-Affäre wurde die sichergestellte Cannabismenge in Grand-Gaube auf 181,5 Kilo korrigiert. Die CWA hat das Pumpen von Tamarind Falls wegen grünen Wassers gestoppt. Die EU und Mauritius haben ein neues Fischereiabkommen mit 27 Prozent weniger Thunfischquote geschlossen.",
+  "fr": "Dans l’affaire Dreamer, la saisie à Grand-Gaube a été corrigée à 181,5 kilos. La CWA a suspendu le pompage de Tamarind Falls à cause d’une eau verdâtre. L’UE et Maurice ont conclu un accord de pêche avec un quota de thon réduit de 27 %.",
+  "en": "In the Dreamer affair, the cannabis seized in Grand-Gaube has been revised to 181.5 kg. The CWA has halted pumping at Tamarind Falls because the water has turned green. The EU and Mauritius have concluded a fisheries agreement with a tuna quota cut by 27 per cent."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
