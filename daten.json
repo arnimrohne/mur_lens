@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-17T06:10:00+04:00",
- "laeufe": 120,
+ "stand": "2026-12-17T10:10:00+04:00",
+ "laeufe": 121,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4518,12 +4518,61 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Lohnkompensation 2027: Betrag wird am Freitag bekannt",
+   "titel": "Privatwirtschaft will Lohnkompensation nur bis 50.000 Rupien",
    "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-17T09:30:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-17T09:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Privatwirtschaft will Lohnkompensation nur bis 50.000 Rupien",
+     "text": "Der private Sektor schlägt vor, die Lohnkompensation nur Beschäftigten mit einem Monatsgehalt bis 50.000 Rupien zu gewähren. Der Gewerkschafter Reaz Chuttoo kritisiert den Vorschlag scharf.\n\nChuttoo warnt, die untere Mittelschicht werde dadurch weiter an Kaufkraft verlieren. Die Beschäftigten hätten in den letzten zwei Jahren keinerlei Kompensation erhalten.",
+     "quellen": [
+      {
+       "name": "Defimedia",
+       "url": "https://defimedia.info/compensation-salariale-la-proposition-dun-plafond-de-rs-50-000-passe-mal"
+      }
+     ],
+     "ort": "Port-Louis",
+     "i18n": {
+      "fr": {
+       "titel": "Compensation salariale : le secteur privé propose un plafond de Rs 50 000",
+       "text": "Le secteur privé propose de n’accorder la compensation salariale qu’aux salariés gagnant jusqu’à Rs 50 000 par mois. Le syndicaliste Reaz Chuttoo critique vivement cette proposition.\n\nSelon lui, la classe moyenne inférieure perdra encore du pouvoir d’achat. Les salariés n’ont reçu aucune compensation depuis deux ans."
+      },
+      "en": {
+       "titel": "Wage compensation: private sector proposes Rs 50,000 cap",
+       "text": "The private sector proposes to grant wage compensation only to employees earning up to Rs 50,000 a month. Union leader Reaz Chuttoo sharply criticises the proposal.\n\nHe warns that the lower middle class will lose further purchasing power. Employees have received no compensation for two years."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei der Lohnkompensation 2027 gibt es neuen Streit. Der private Sektor schlägt vor, nur Beschäftigte mit einem Monatsgehalt bis 50.000 Rupien zu berücksichtigen. Gewerkschafter Reaz Chuttoo kritisiert das scharf. Er warnt vor weiterem Kaufkraftverlust der unteren Mittelschicht. Der Betrag soll am Freitag bekannt gegeben werden.",
+       "stichpunkte": [
+        "Privatwirtschaft: Obergrenze 50.000 Rupien",
+        "Gewerkschaft kritisiert Vorschlag scharf",
+        "Betrag am Freitag erwartet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour la compensation salariale, un nouveau débat s’ouvre. Le secteur privé propose de ne retenir que les salariés gagnant jusqu’à cinquante mille roupies par mois. Le syndicaliste Reaz Chuttoo critique vivement cette proposition. Selon lui, la classe moyenne inférieure perdra encore du pouvoir d’achat. Le montant doit être annoncé vendredi.",
+       "stichpunkte": [
+        "Secteur privé : plafond de Rs 50 000",
+        "Syndicat critique vivement la proposition",
+        "Montant attendu vendredi"
+       ]
+      },
+      "en": {
+       "sprechtext": "There is a new dispute over the 2027 wage compensation. The private sector proposes to include only employees earning up to fifty thousand rupees a month. Union leader Reaz Chuttoo sharply criticises this. He warns that the lower middle class will lose more purchasing power. The amount is due to be announced on Friday.",
+       "stichpunkte": [
+        "Private sector: cap at Rs 50,000",
+        "Union sharply criticises the proposal",
+        "Amount expected Friday"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-16T12:00:00+04:00",
      "nurDatum": true,
@@ -8546,7 +8595,7 @@
    "id": "haushaltsschulden",
    "rubrik": "wirtschaft",
    "titel": "Haushaltsschulden auf Mauritius bei 308 Milliarden Rupien",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-14T08:00:00+04:00",
    "aktualisiert": "2026-12-14T08:00:00+04:00",
    "ort": "Mauritius",
@@ -8607,7 +8656,7 @@
    "id": "wolkenimpfung-trockenheit",
    "rubrik": "umwelt",
    "titel": "Regierung prüft künstliche Regenerzeugung gegen Trockenheit",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-14T09:00:00+04:00",
    "aktualisiert": "2026-12-14T09:00:00+04:00",
    "ort": "Mauritius",
@@ -9062,10 +9111,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-17T06:10:00+04:00",
-  "de": "Die Lohnkompensation 2027 soll am Freitag bekannt gegeben werden; die Gewerkschaft CTSP zeigt sich nach der tripartiten Sitzung enttäuscht. Für Rodrigues gilt weiter die Zyklonwarnung der Klasse I. Laut Minister Ashok Subron sind die 25-Prozent-Kürzung für Paar-Renten und das Means-Testing vom Tisch.",
-  "fr": "Le montant de la compensation salariale 2027 doit être annoncé vendredi ; la CTSP se dit déçue après le comité tripartite. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues. Selon le ministre Ashok Subron, la baisse de 25 % des pensions de couples est écartée.",
-  "en": "The 2027 wage compensation amount is due to be announced on Friday; the CTSP union is disappointed after the tripartite meeting. The class I cyclone warning remains in force for Rodrigues. According to minister Ashok Subron, the 25 percent cut to couples' pensions is ruled out."
+  "zeit": "2026-12-17T10:10:00+04:00",
+  "de": "Die Privatwirtschaft schlägt vor, die Lohnkompensation 2027 nur Beschäftigten mit einem Monatsgehalt bis 50.000 Rupien zu gewähren; die Gewerkschaft kritisiert das scharf. Der Betrag soll am Freitag bekannt gegeben werden. Für Rodrigues gilt weiter die Zyklonwarnung der Klasse I.",
+  "fr": "Le secteur privé propose de limiter la compensation salariale 2027 aux salariés gagnant jusqu’à Rs 50 000 ; le syndicat la critique vivement. Le montant doit être annoncé vendredi. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues.",
+  "en": "The private sector proposes limiting the 2027 wage compensation to employees earning up to Rs 50,000 a month; the union sharply criticises this. The amount is due to be announced on Friday. The class I cyclone warning remains in force for Rodrigues."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
