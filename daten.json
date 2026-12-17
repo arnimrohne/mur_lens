@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-17T10:10:00+04:00",
- "laeufe": 121,
+ "stand": "2026-12-17T11:36:00+04:00",
+ "laeufe": 122,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -396,13 +396,64 @@
   {
    "id": "finanzstabilitaet-notenbank",
    "rubrik": "wirtschaft",
-   "titel": "Banque de Maurice: Finanzsystem widerstandsfähig, aber Schwachstellen bei Haushalten",
-   "status": "archiv",
+   "titel": "Haushaltsschulden erreichen 308,1 Milliarden Rupien",
+   "status": "aktiv",
    "erstellt": "2026-12-08T12:00:00+04:00",
-   "aktualisiert": "2026-12-08T12:00:00+04:00",
+   "aktualisiert": "2026-12-16T12:00:00+04:00",
    "gewicht": 4,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-16T12:00:00+04:00",
+     "nurDatum": true,
+     "zeitText": "ca. 16.12.",
+     "titel": "Haushaltsschulden erreichen 308,1 Milliarden Rupien",
+     "text": "Die Banque de Maurice hat neue Stresstests für die Banken veröffentlicht. Demnach könnten die Institute Verluste von bis zu 4,4 Milliarden Rupien auffangen. Die Schulden der Haushalte liegen bei 308,1 Milliarden Rupien, rund 36,7 Prozent der Wirtschaftsleistung. Haushalte müssen 19,1 Prozent ihres Einkommens für Rückzahlungen aufwenden. Die Kredite an Haushalte stiegen im ersten Halbjahr 2026 um 11,2 Prozent, vor allem durch Wohnungsbaukredite.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/bom-tests-lenders-against-3-crises-as-household-debt-reaches-rs-308-1-billion/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Dette des ménages à Rs 308,1 milliards",
+       "zeitText": "vers le 16/12",
+       "text": "La Banque de Maurice a publié de nouveaux tests de résistance pour les banques. Selon ces tests, les établissements pourraient absorber des pertes allant jusqu’à 4,4 milliards de roupies. La dette des ménages atteint 308,1 milliards de roupies, soit environ 36,7 % du produit intérieur brut. Les ménages consacrent 19,1 % de leur revenu au remboursement. Les crédits aux ménages ont progressé de 11,2 % au premier semestre 2026, surtout grâce aux prêts immobiliers."
+      },
+      "en": {
+       "titel": "Household debt reaches Rs 308.1 billion",
+       "zeitText": "c. 16 Dec",
+       "text": "The Bank of Mauritius has published new stress tests for the banks. According to these, lenders could absorb losses of up to Rs 4.4 billion. Household debt stands at Rs 308.1 billion, around 36.7 per cent of GDP. Households spend 19.1 per cent of their income on repayments. Bank credit to households rose by 11.2 per cent in the first half of 2026, mainly for housing loans."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Notenbank hat Stresstests für die Banken veröffentlicht. Die Institute könnten Verluste von bis zu 4,4 Milliarden Rupien verkraften. Die Schulden der Haushalte liegen bei 308,1 Milliarden Rupien, das sind 36,7 Prozent der Wirtschaftsleistung. Haushalte müssen inzwischen 19,1 Prozent ihres Einkommens für Rückzahlungen aufwenden. Bereits im Dezember hatte die Notenbank ihren Bericht zur Finanzstabilität vorgelegt.",
+       "stichpunkte": [
+        "Banken könnten Verluste bis 4,4 Mrd Rupien auffangen",
+        "Haushaltsschulden bei 308,1 Mrd Rupien",
+        "Rückzahlungen binden 19,1 Prozent des Einkommens"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice a publié des tests de résistance pour les banques. Les établissements pourraient absorber des pertes allant jusqu’à 4,4 milliards de roupies. La dette des ménages atteint 308,1 milliards de roupies, soit 36,7 pour cent du produit intérieur brut. Les ménages consacrent 19,1 pour cent de leur revenu au remboursement. Auparavant, la banque centrale avait publié son rapport sur la stabilité financière.",
+       "stichpunkte": [
+        "Banques capables d’absorber 4,4 Md de roupies de pertes",
+        "Dette des ménages à 308,1 Md de roupies",
+        "Remboursements : 19,1 % du revenu"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Bank of Mauritius has published stress tests for the banks. Lenders could absorb losses of up to Rs 4.4 billion. Household debt stands at Rs 308.1 billion, which is 36.7 per cent of GDP. Households now spend 19.1 per cent of their income on repayments. Earlier this month, the central bank had published its financial stability report.",
+       "stichpunkte": [
+        "Banks could absorb up to Rs 4.4 bn in losses",
+        "Household debt at Rs 308.1 bn",
+        "Repayments take 19.1 per cent of income"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-08T12:00:00+04:00",
      "nurDatum": false,
@@ -1779,12 +1830,63 @@
   },
   {
    "id": "chagos",
-   "aktualisiert": "2026-12-13T12:00:00+04:00",
+   "aktualisiert": "2026-12-16T12:00:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "archiv",
-   "titel": "USA wollen Chagos-Gespräche mit London erst 2027 fortsetzen",
+   "status": "aktiv",
+   "titel": "Mauritius bereitet Schiedsverfahren gegen Großbritannien vor",
    "updates": [
+    {
+     "zeit": "2026-12-16T12:00:00+04:00",
+     "nurDatum": true,
+     "zeitText": "ca. 16.12.",
+     "titel": "Mauritius bereitet Schiedsverfahren gegen Großbritannien vor",
+     "text": "Mauritius erwägt ein neues internationales Schiedsverfahren gegen Großbritannien über die Chagos-Inseln, falls die Gespräche bis Jahresende keine Fortschritte bringen. Laut Medienberichten wird dafür ein Fahrplan nach dem UN-Seerechtsübereinkommen vorbereitet. Eine britische Delegation soll Ende Dezember nach Mauritius kommen. Premierminister Navin Ramgoolam hatte den Jahresende-Termin im November angekündigt.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/mauritius-plans-fresh-legal-action-against-uk-over-stalled-2025-chagos-deal/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Maurice prépare une procédure d’arbitrage contre le Royaume-Uni",
+       "zeitText": "vers le 16/12",
+       "text": "Maurice envisage une nouvelle procédure d’arbitrage internationale contre le Royaume-Uni au sujet des Chagos, si les négociations n’avancent pas d’ici la fin de l’année. Selon la presse, une feuille de route fondée sur la Convention des Nations unies sur le droit de la mer est en préparation. Une délégation britannique doit arriver à Maurice vers la fin décembre. Le Premier ministre Navin Ramgoolam avait annoncé cette échéance en novembre."
+      },
+      "en": {
+       "titel": "Mauritius prepares arbitration case against the UK",
+       "zeitText": "c. 16 Dec",
+       "text": "Mauritius is considering a new international arbitration case against the United Kingdom over the Chagos Archipelago if talks fail to make progress by the end of the year. According to the press, a roadmap based on the UN Convention on the Law of the Sea is being prepared. A British delegation is expected in Mauritius toward the end of December. Prime Minister Navin Ramgoolam announced this deadline in November."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius bereitet ein neues Schiedsverfahren gegen Großbritannien vor, falls die Chagos-Gespräche scheitern. Laut Medienberichten wird ein Fahrplan nach dem Seerechtsübereinkommen der Vereinten Nationen erarbeitet. Eine britische Delegation soll Ende Dezember nach Mauritius kommen. Premierminister Navin Ramgoolam hatte das Jahresende als Frist gesetzt. Zuvor hatten die USA die Gespräche auf 2027 verschoben.",
+       "stichpunkte": [
+        "Fahrplan bis Jahresende geplant",
+        "Schiedsverfahren nach UN-Seerecht möglich",
+        "Britische Delegation Ende Dezember erwartet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice prépare une nouvelle procédure d’arbitrage contre le Royaume-Uni au sujet des Chagos, si les négociations échouent d’ici la fin de l’année. Selon la presse, une feuille de route est en préparation sur la base de la Convention des Nations unies sur le droit de la mer. Une délégation britannique doit arriver vers la fin décembre. Auparavant, les États-Unis avaient repoussé la reprise des discussions à 2027.",
+       "stichpunkte": [
+        "Feuille de route à établir d’ici fin décembre",
+        "Arbitrage possible selon la Convention de l’ONU",
+        "Délégation britannique attendue fin décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is preparing a new international arbitration case against the United Kingdom over the Chagos Archipelago if talks fail by the end of the year. According to press reports, a legal roadmap under the UN Convention on the Law of the Sea is being drafted. A British delegation is expected in Mauritius toward the end of December. Earlier, the United States had postponed the talks until 2027.",
+       "stichpunkte": [
+        "Roadmap due by end of December",
+        "Arbitration possible under UN Law of the Sea",
+        "British delegation expected late December"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-13T12:00:00+04:00",
      "nurDatum": true,
@@ -9060,6 +9162,193 @@
      }
     }
    ]
+  },
+  {
+   "id": "affaire-dreamer",
+   "rubrik": "justiz",
+   "titel": "Dreamer-Affäre: 82,5 Kilo Cannabis in Wohnung gefunden",
+   "status": "aktiv",
+   "erstellt": "2026-12-16T18:00:00+04:00",
+   "aktualisiert": "2026-12-16T18:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-16T18:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Dreamer-Affäre: 82,5 Kilo Cannabis in Wohnung gefunden",
+     "text": "Die Drogenfahnder der ADSU haben am Mittwoch in einer Wohnung in Le Coral rund 82,5 Kilo Cannabis entdeckt. Der Marktwert wird auf 250 Millionen Rupien geschätzt. Die Ermittler prüfen, ob die Ware zum mutmaßlichen Netzwerk der Dreamer-Affäre gehört; das ist noch nicht bestätigt. Gesucht wird ein Mann, der an der Lagerung beteiligt gewesen sein soll. Bereits zuvor hatte Défi Media über rund 165 Kilo Cannabis in Grand-Gaube berichtet, die ebenfalls mit der Affäre in Verbindung gebracht werden.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/affaire-dreamer-825-kilos-de-cannabis-saisis-dans-le-nord-rs-250-millions-evaporees-pour-le-trafic/"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/soupcons-de-connexion-avec-laffaire-dreamer-pres-de-165-kilos-de-cannabis-saisis-grand-gaube"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Affaire Dreamer : 82,5 kilos de cannabis saisis dans un appartement",
+       "text": "L’ADSU a découvert mercredi environ 82,5 kilos de cannabis dans un appartement à Le Coral, d’une valeur marchande estimée à 250 millions de roupies. Les enquêteurs vérifient un lien possible avec le réseau présumé de l’affaire Dreamer, qui n’est pas encore confirmé. Un homme soupçonné d’avoir participé au stockage est recherché. Selon Défi Media, environ 165 kilos avaient déjà été saisis à Grand-Gaube, également soupçonnés d’un lien avec l’affaire."
+      },
+      "en": {
+       "titel": "Dreamer affair: 82.5 kg of cannabis found in flat",
+       "text": "The ADSU found about 82.5 kg of cannabis in a flat in Le Coral on Wednesday, worth an estimated Rs 250 million. Investigators are checking whether it is linked to the alleged Dreamer network, which is not yet confirmed. A man suspected of helping with storage is being sought. Défi Media had already reported about 165 kg seized in Grand-Gaube, also suspected of a link to the affair."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Drogenfahnder haben am Mittwoch in einer Wohnung in Le Coral rund 82,5 Kilo Cannabis gefunden. Der Marktwert liegt bei etwa 250 Millionen Rupien. Die Ermittler prüfen, ob die Ware zum mutmaßlichen Netzwerk der Dreamer-Affäre gehört. Das ist noch nicht bestätigt. Gesucht wird ein Mann, der an der Lagerung beteiligt gewesen sein soll. Zuvor wurden in Grand-Gaube bereits rund 165 Kilo beschlagnahmt, auch dort mit möglicher Verbindung zur Affäre.",
+       "stichpunkte": [
+        "82,5 Kilo Cannabis in Le Coral sichergestellt",
+        "Marktwert rund 250 Millionen Rupien",
+        "Mögliche Verbindung zur Dreamer-Affäre, noch offen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les enquêteurs de l’ADSU ont découvert mercredi environ 82,5 kilos de cannabis dans un appartement à Le Coral. La valeur marchande est estimée à 250 millions de roupies. Un lien avec le réseau présumé de l’affaire Dreamer est examiné, mais n’est pas confirmé. Un homme est recherché. Auparavant, environ 165 kilos avaient déjà été saisis à Grand-Gaube, avec un lien possible.",
+       "stichpunkte": [
+        "82,5 kilos de cannabis saisis à Le Coral",
+        "Valeur estimée à 250 millions de roupies",
+        "Lien possible avec l’affaire Dreamer, non confirmé"
+       ]
+      },
+      "en": {
+       "sprechtext": "Investigators from the ADSU found about 82.5 kilos of cannabis in a flat in Le Coral on Wednesday. The estimated value is Rs 250 million. Officers are checking whether it is linked to the alleged Dreamer network, which has not been confirmed. One man is being sought. Earlier, about 165 kilos were seized in Grand-Gaube, with a possible link as well.",
+       "stichpunkte": [
+        "82.5 kg of cannabis seized in Le Coral",
+        "Estimated value Rs 250 million",
+        "Possible link to Dreamer affair, unconfirmed"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "vermisstensuche-touristin",
+   "rubrik": "justiz",
+   "titel": "Vermisste Französin: Suche in der Lagune bisher ohne Ergebnis",
+   "status": "aktiv",
+   "erstellt": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-16T12:00:00+04:00",
+     "nurDatum": true,
+     "zeitText": "ca. 16.12.",
+     "titel": "Vermisste Französin: Suche in der Lagune bisher ohne Ergebnis",
+     "text": "Die 77 Jahre alte Französin Marie Ducournau wird seit dem 28. November vermisst. Sie war zum Urlaub nach Mauritius gekommen und wohnte in einem Hotel im Norden. Videoaufnahmen zeigen, dass sie am Nachmittag des 28. November allein zum Baden in die Lagune ging. Spürhunde sollen die Ermittler dorthin geführt haben. Trotz mindestens fünf Überflügen und Tauchaktionen wurde sie bisher nicht gefunden. Laut Défi Media gilt ein Verschwinden auf dem Meer weiterhin als wahrscheinlichste Erklärung.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/la-touriste-francaise-marie-ducournau-introuvable-la-these-dune-disparition-en-mer-reste-privilegiee"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Touriste française disparue : recherches restées vaines dans le lagon",
+       "zeitText": "vers le 16/12",
+       "text": "La touriste française Marie Ducournau, âgée de 77 ans, est portée disparue depuis le 28 novembre. Elle séjournait à Maurice dans un hôtel du Nord. Selon les images de vidéosurveillance, elle s’est rendue seule dans le lagon pour se baigner l’après-midi. Malgré au moins cinq survols et des plongées, aucune trace n’a été retrouvée. Selon Défi Media, la piste d’une disparition en mer reste la plus probable."
+      },
+      "en": {
+       "titel": "Missing French tourist: lagoon search yields nothing so far",
+       "zeitText": "c. 16 Dec",
+       "text": "The French tourist Marie Ducournau, 77, has been missing since November 28. She was on holiday in Mauritius and stayed at a hotel in the north. Surveillance footage shows that she went alone into the lagoon to swim that afternoon. Despite at least five overflights and dives, no trace has been found. According to Défi Media, a disappearance at sea remains the most likely explanation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die 77-jährige Französin Marie Ducournau wird seit dem 28. November vermisst. Sie war zum Urlaub auf Mauritius und wohnte in einem Hotel im Norden. Am Nachmittag ging sie allein zum Baden in die Lagune. Trotz mehrerer Überflüge und Tauchaktionen fehlt bisher jede Spur. Die Ermittler halten ein Verschwinden auf dem Meer weiterhin für am wahrscheinlichsten.",
+       "stichpunkte": [
+        "77-jährige Französin seit 28. November vermisst",
+        "Suche in der Lagune bisher ohne Ergebnis",
+        "Verschwinden auf dem Meer gilt als wahrscheinlichste Erklärung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La touriste française Marie Ducournau, âgée de 77 ans, est portée disparue depuis le 28 novembre. Elle séjournait à Maurice dans un hôtel du Nord. Dans l’après-midi, elle est allée seule se baigner dans le lagon. Malgré plusieurs survols et des plongées, aucune trace n’a été trouvée. La piste d’une disparition en mer reste la plus probable.",
+       "stichpunkte": [
+        "Touriste française de 77 ans disparue depuis le 28 novembre",
+        "Recherches dans le lagon sans résultat à ce jour",
+        "Disparition en mer jugée la piste la plus probable"
+       ]
+      },
+      "en": {
+       "sprechtext": "The French tourist Marie Ducournau, 77, has been missing since November 28. She was staying at a hotel in the north of Mauritius. In the afternoon she went alone to swim in the lagoon. Despite several overflights and dives, no trace has been found. Investigators still consider a disappearance at sea the most likely explanation.",
+       "stichpunkte": [
+        "French tourist, 77, missing since November 28",
+        "No trace found despite lagoon search and dives",
+        "Disappearance at sea considered most likely"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "todesfall-vallee-osterlog",
+   "rubrik": "justiz",
+   "titel": "Tödlicher Angriff: vierter Verdächtiger in Haft",
+   "status": "aktiv",
+   "erstellt": "2026-12-15T12:00:00+04:00",
+   "aktualisiert": "2026-12-15T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-15T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Tödlicher Angriff: vierter Verdächtiger in Haft",
+     "text": "Bei einem Angriff am Samstag, dem 12. Dezember, nahe der Vallée d’Osterlog kam ein 32 Jahre alter Mann ums Leben. Die Polizei hat inzwischen vier Verdächtige in Untersuchungshaft genommen; sie sind vorläufig wegen Mordes angeklagt. Den vierten Verdächtigen nahm die Polizei am Dienstag fest.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/agression-mortelle-de-chiranjeevi-ramadoo-un-sabre-de-samourai-au-coeur-des-investigations-sur-mayur"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Agression mortelle : un quatrième suspect en détention",
+       "text": "Lors d’une agression survenue samedi 12 décembre près de la Vallée d’Osterlog, un homme de 32 ans a perdu la vie. La police a depuis arrêté quatre suspects, placés en détention et inculpés provisoirement de meurtre. Le quatrième suspect a été arrêté mardi."
+      },
+      "en": {
+       "titel": "Fatal attack: fourth suspect in custody",
+       "text": "A 32-year-old man died in an attack on Saturday, December 12, near the Vallée d’Osterlog. Police have since arrested four suspects, who are in custody and provisionally charged with murder. The fourth suspect was arrested on Tuesday."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei einem tödlichen Angriff am Samstag, dem 12. Dezember, nahe der Vallée d’Osterlog ist ein 32 Jahre alter Mann gestorben. Die Polizei hat inzwischen vier Verdächtige festgenommen. Sie sitzen in Untersuchungshaft und sind vorläufig wegen Mordes angeklagt. Den vierten Verdächtigen nahm die Polizei am Dienstag fest.",
+       "stichpunkte": [
+        "Tödlicher Angriff am 12. Dezember",
+        "Vier Verdächtige in Untersuchungshaft",
+        "Vorläufige Anklage wegen Mordes"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Lors d’une agression mortelle samedi 12 décembre, près de la Vallée d’Osterlog, un homme de 32 ans a perdu la vie. La police a depuis arrêté quatre suspects. Ils sont en détention et inculpés provisoirement de meurtre. Le quatrième suspect a été arrêté mardi.",
+       "stichpunkte": [
+        "Agression mortelle le 12 décembre",
+        "Quatre suspects en détention",
+        "Inculpation provisoire pour meurtre"
+       ]
+      },
+      "en": {
+       "sprechtext": "A 32-year-old man died in a fatal attack on Saturday, December 12, near the Vallée d’Osterlog. Police have since arrested four suspects. They are in custody on provisional murder charges. The fourth suspect was arrested on Tuesday.",
+       "stichpunkte": [
+        "Fatal attack on December 12",
+        "Four suspects in custody",
+        "Provisional murder charges"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -9111,10 +9400,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-17T10:10:00+04:00",
-  "de": "Die Privatwirtschaft schlägt vor, die Lohnkompensation 2027 nur Beschäftigten mit einem Monatsgehalt bis 50.000 Rupien zu gewähren; die Gewerkschaft kritisiert das scharf. Der Betrag soll am Freitag bekannt gegeben werden. Für Rodrigues gilt weiter die Zyklonwarnung der Klasse I.",
-  "fr": "Le secteur privé propose de limiter la compensation salariale 2027 aux salariés gagnant jusqu’à Rs 50 000 ; le syndicat la critique vivement. Le montant doit être annoncé vendredi. L’avertissement de cyclone de classe I reste en vigueur à Rodrigues.",
-  "en": "The private sector proposes limiting the 2027 wage compensation to employees earning up to Rs 50,000 a month; the union sharply criticises this. The amount is due to be announced on Friday. The class I cyclone warning remains in force for Rodrigues."
+  "zeit": "2026-12-17T11:36:00+04:00",
+  "de": "Die Lohnkompensation 2027 soll am Freitag bekannt werden; die Privatwirtschaft schlägt eine Obergrenze vor. In der Dreamer-Affäre wurden rund 82,5 Kilo Cannabis entdeckt. Mauritius bereitet ein mögliches Schiedsverfahren zu den Chagos-Inseln vor.",
+  "fr": "Le montant de la compensation salariale 2027 doit être annoncé vendredi ; le secteur privé propose un plafond. Dans l’affaire Dreamer, environ 82,5 kilos de cannabis ont été saisis. Maurice prépare une éventuelle procédure d’arbitrage sur les Chagos.",
+  "en": "The 2027 wage compensation amount is due to be announced on Friday, with the private sector proposing a cap. In the Dreamer affair, about 82.5 kg of cannabis was found. Mauritius is preparing a possible arbitration case over the Chagos Archipelago."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
