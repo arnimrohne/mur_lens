@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-17T15:50:00+04:00",
- "laeufe": 123,
+ "stand": "2026-12-17T17:20:00+04:00",
+ "laeufe": 124,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -2616,12 +2616,93 @@
   },
   {
    "id": "handelsdefizit",
-   "aktualisiert": "2026-11-24T12:00:00+04:00",
+   "aktualisiert": "2026-12-17T12:00:00+04:00",
    "erstellt": "2026-11-24T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "archiv",
-   "titel": "Handelsdefizit wächst um 28,5 %",
+   "status": "aktiv",
+   "titel": "Handelsdefizit im Oktober auf 32,67 Milliarden Rupien gestiegen",
    "updates": [
+    {
+     "zeit": "2026-12-17T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Handelsdefizit im Oktober auf 32,67 Milliarden Rupien gestiegen",
+     "text": "Das sichtbare Handelsdefizit Mauritius’ erreichte im Oktober 2026 rund 32,67 Milliarden Rupien. Das sind 66,1 Prozent mehr als im September und 49,4 Prozent mehr als im Oktober 2025. Die Importrechnung stieg vor allem wegen Treibstoffen sowie Einkäufen aus Spanien, Indien und China. Grundlage ist die Außenhandelsstatistik vom 16. Dezember.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/commerce-exterieur-le-deficit-mauricien-senvole-a-rs-3267-milliards-en-octobre-2026/"
+      }
+     ],
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mio. Rs",
+       "fr": "millions de Rs",
+       "en": "Rs million"
+      },
+      "titel": {
+       "de": "Handelsdefizit",
+       "fr": "Déficit commercial",
+       "en": "Trade deficit"
+      },
+      "werte": [
+       {
+        "wert": 19666,
+        "label": {
+         "de": "September 2026",
+         "fr": "septembre 2026",
+         "en": "September 2026"
+        }
+       },
+       {
+        "wert": 32672,
+        "hervor": true,
+        "label": {
+         "de": "Oktober 2026",
+         "fr": "octobre 2026",
+         "en": "October 2026"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     },
+     "i18n": {
+      "fr": {
+       "titel": "Déficit commercial : 32,67 milliards de roupies en octobre",
+       "text": "Le déficit commercial visible de Maurice a atteint environ 32,67 milliards de roupies en octobre 2026. C’est 66,1 % de plus qu’en septembre et 49,4 % de plus qu’un an plus tôt. La hausse des importations tient surtout aux carburants et aux achats en Espagne, en Inde et en Chine. La base est le rapport statistique du commerce extérieur publié le 16 décembre."
+      },
+      "en": {
+       "titel": "Trade deficit rises to Rs 32.67 billion in October",
+       "text": "Mauritius’ visible trade deficit reached about Rs 32.67 billion in October 2026. That is 66.1 per cent higher than in September and 49.4 per cent higher than a year earlier. The rise in imports was driven mainly by fuel and purchases from Spain, India and China. The basis is the external trade statistics published on 16 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Handelsdefizit Mauritius’ ist im Oktober 2026 stark gestiegen, auf rund 32,67 Milliarden Rupien. Gegenüber September sind das 66,1 Prozent mehr. Im Vergleich zum Oktober des Vorjahres beträgt das Plus 49,4 Prozent. Hauptgründe sind Treibstoffe sowie Einkäufe aus Spanien, Indien und China.",
+       "stichpunkte": [
+        "Handelsdefizit Oktober: 32,67 Mrd Rupien",
+        "Plus 66,1 Prozent gegenüber September",
+        "Treibstoffe treiben die Importe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le déficit commercial de Maurice a fortement augmenté en octobre 2026, pour atteindre environ 32,67 milliards de roupies. Par rapport à septembre, la hausse est de 66,1 pour cent. Sur un an, elle atteint 49,4 pour cent. Les carburants et les achats en Espagne, en Inde et en Chine en sont les principales causes.",
+       "stichpunkte": [
+        "Déficit commercial d’octobre : 32,67 Md de roupies",
+        "Hausse de 66,1 % par rapport à septembre",
+        "Carburants et importations en cause"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius’ trade deficit rose sharply in October 2026, to about Rs 32.67 billion. Compared with September, that is 66.1 per cent more. Compared with a year earlier, the increase is 49.4 per cent. Fuel and purchases from Spain, India and China are the main drivers.",
+       "stichpunkte": [
+        "October trade deficit: Rs 32.67 bn",
+        "Up 66.1 per cent on September",
+        "Fuel and imports drive the rise"
+       ]
+      }
+     }
+    },
     {
      "i18n": {
       "en": {
@@ -2644,7 +2725,9 @@
      "titel": "Handelsdefizit wächst um 28,5 %",
      "zeit": "2026-11-24T12:00:00+04:00"
     }
-   ]
+   ],
+   "ort": "Mauritius",
+   "gewicht": 4
   },
   {
    "id": "holy-trinity",
@@ -9565,6 +9648,70 @@
      }
     }
    ]
+  },
+  {
+   "id": "rodrigues-regionalwahl-2027",
+   "rubrik": "politik",
+   "titel": "Rodrigues: Regionalversammlung aufgelöst, Wahl am 7. Februar 2027",
+   "status": "aktiv",
+   "erstellt": "2026-12-17T17:14:00+04:00",
+   "aktualisiert": "2026-12-17T17:14:00+04:00",
+   "ort": "Rodrigues",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-17T17:14:00+04:00",
+     "nurDatum": false,
+     "titel": "Rodrigues: Regionalversammlung aufgelöst, Wahl am 7. Februar 2027",
+     "text": "Die Regionalversammlung von Rodrigues ist mit sofortiger Wirkung aufgellöst worden. Die Entscheidung erfolgte am Donnerstag auf Rat des Premierministers. Laut Mitteilung des Premierministeramts sollen die Regionalwahlen am 7. Februar 2027 stattfinden. Eine frühere Meldung hatte für die Ausschreibung der Wahl den 16. Januar 2027 genannt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rodrigues-les-elections-regionales-fixees-au-7-fevrier-2027"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rodrigues-lassemblee-regionale-dissoute-les-writs-elections-fixes-au-16-janvier-2027"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rodrigues : assemblée régionale dissoute, élections le 7 février 2027",
+       "text": "L’Assemblée régionale de Rodrigues a été dissoute avec effet immédiat, sur avis du Premier ministre. Selon le bureau du Premier ministre, les élections régionales auront lieu le 7 février 2027. Un article antérieur indiquait le 16 janvier 2027 pour les Writs of Election."
+      },
+      "en": {
+       "titel": "Rodrigues: regional assembly dissolved, election set for 7 February 2027",
+       "text": "The Rodrigues Regional Assembly has been dissolved with immediate effect, on the advice of the Prime Minister. According to the Prime Minister’s office, the regional elections will take place on 7 February 2027. An earlier report had given 16 January 2027 for the writs of election."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regionalversammlung von Rodrigues ist aufgelöst worden. Die Entscheidung gilt sofort. Die Regionalwahlen sollen am 7. Februar 2027 stattfinden. Eine frühere Meldung hatte für die Ausschreibung den 16. Januar 2027 genannt.",
+       "stichpunkte": [
+        "Regionalversammlung Rodrigues aufgelöst",
+        "Regionalwahl am 7. Februar 2027",
+        "Ausschreibung zuvor mit 16. Januar genannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’Assemblée régionale de Rodrigues a été dissoute avec effet immédiat. Les élections régionales auront lieu le 7 février 2027, selon le bureau du Premier ministre. Un article antérieur avait indiqué le 16 janvier 2027 pour les Writs of Election.",
+       "stichpunkte": [
+        "Assemblée régionale de Rodrigues dissoute",
+        "Élections régionales le 7 février 2027",
+        "Writs of Election : date antérieure du 16 janvier"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Rodrigues Regional Assembly has been dissolved with immediate effect. The regional elections will take place on February 7, 2027, according to the Prime Minister’s office. An earlier report had given January 16, 2027 for the writs of election.",
+       "stichpunkte": [
+        "Rodrigues regional assembly dissolved",
+        "Regional elections on February 7, 2027",
+        "Writs of election: earlier date January 16"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -9616,10 +9763,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-17T15:50:00+04:00",
-  "de": "In der Dreamer-Affäre wurde die sichergestellte Cannabismenge in Grand-Gaube auf 181,5 Kilo korrigiert. Die CWA hat das Pumpen von Tamarind Falls wegen grünen Wassers gestoppt. Die EU und Mauritius haben ein neues Fischereiabkommen mit 27 Prozent weniger Thunfischquote geschlossen.",
-  "fr": "Dans l’affaire Dreamer, la saisie à Grand-Gaube a été corrigée à 181,5 kilos. La CWA a suspendu le pompage de Tamarind Falls à cause d’une eau verdâtre. L’UE et Maurice ont conclu un accord de pêche avec un quota de thon réduit de 27 %.",
-  "en": "In the Dreamer affair, the cannabis seized in Grand-Gaube has been revised to 181.5 kg. The CWA has halted pumping at Tamarind Falls because the water has turned green. The EU and Mauritius have concluded a fisheries agreement with a tuna quota cut by 27 per cent."
+  "zeit": "2026-12-17T17:20:00+04:00",
+  "de": "Die Regionalversammlung von Rodrigues ist aufgelöst; die Wahl soll am 7. Februar 2027 stattfinden. Das Handelsdefizit stieg im Oktober auf rund 32,67 Milliarden Rupien. In der Dreamer-Affäre wurde die Menge in Grand-Gaube auf 181,5 Kilo korrigiert.",
+  "fr": "L’Assemblée régionale de Rodrigues a été dissoute, et les élections sont fixées au 7 février 2027. Le déficit commercial a atteint environ 32,67 milliards de roupies en octobre. Dans l’affaire Dreamer, la saisie à Grand-Gaube a été portée à 181,5 kilos.",
+  "en": "Rodrigues’ regional assembly has been dissolved, with elections set for 7 February 2027. The trade deficit rose to about Rs 32.67 billion in October. In the Dreamer affair, the Grand-Gaube seizure was revised to 181.5 kg."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
