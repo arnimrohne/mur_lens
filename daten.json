@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-18T15:50:00+04:00",
- "laeufe": 129,
+ "stand": "2026-12-18T17:20:00+04:00",
+ "laeufe": 130,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4799,12 +4799,60 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Lohnkompensation: 835 Rupien im Gespräch, Streit um Obergrenze",
+   "titel": "Lohnkompensation: 1.000 Rupien für alle Beschäftigten ab Januar 2027",
    "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-12-18T11:00:00+04:00",
+   "aktualisiert": "2026-12-18T12:56:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-18T12:56:00+04:00",
+     "nurDatum": false,
+     "titel": "Lohnkompensation: 1.000 Rupien für alle Beschäftigten ab Januar 2027",
+     "text": "Der Premierminister hat im Parlament angekündigt, dass alle Beschäftigten im öffentlichen und privaten Sektor ab Januar 2027 eine Lohnkompensation von 1.000 Rupien erhalten. Das Kabinett hat die Maßnahme am Freitag gebilligt. Angaben zur Umsetzung liegen noch nicht vor. Die Meldung stützt sich auf eine Quelle; weitere Medien haben die Zahl bis zur Erstellung nicht bestätigt.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/employees-across-public-and-private-sectors-to-receive-rs-1000-salary-compensation/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Compensation salariale : 1 000 roupies pour tous les salariés dès janvier 2027",
+       "text": "Le Premier ministre a annoncé à l’Assemblée nationale que tous les salariés des secteurs public et privé recevront une compensation salariale de 1 000 roupies à partir de janvier 2027. Le Conseil des ministres a approuvé la mesure vendredi. Les modalités de mise en œuvre ne sont pas encore précisées. L’information repose sur une seule source à ce stade."
+      },
+      "en": {
+       "titel": "Wage compensation: Rs 1,000 for all employees from January 2027",
+       "text": "The Prime Minister announced in the National Assembly that all employees in the public and private sectors will receive a wage compensation of Rs 1,000 from January 2027. Cabinet approved the measure on Friday. Implementation details have not yet been given. So far the report rests on a single source."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Alle Beschäftigten im öffentlichen und privaten Sektor sollen ab Januar 2027 eine Lohnkompensation von 1.000 Rupien erhalten. Das hat Premierminister Navin Ramgoolam im Parlament angekündigt. Das Kabinett hat die Maßnahme am Freitag gebilligt. Zur Umsetzung gibt es bisher keine Details.",
+       "stichpunkte": [
+        "1.000 Rupien für alle Beschäftigten",
+        "Gilt ab Januar 2027, öffentlich und privat",
+        "Umsetzung noch nicht geklärt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Tous les salariés des secteurs public et privé doivent recevoir une compensation de 1 000 roupies à partir de janvier 2027. Le Premier ministre l’a annoncé à l’Assemblée nationale, et le Conseil des ministres a approuvé la mesure vendredi. Les modalités ne sont pas encore connues.",
+       "stichpunkte": [
+        "1 000 roupies pour tous les salariés",
+        "Effet dès janvier 2027, public et privé",
+        "Modalités de mise en œuvre non précisées"
+       ]
+      },
+      "en": {
+       "sprechtext": "All employees in the public and private sectors are to receive a wage compensation of Rs 1,000 from January 2027. The Prime Minister announced this in the National Assembly, and Cabinet approved it on Friday. Implementation details are not yet known.",
+       "stichpunkte": [
+        "Rs 1,000 for all employees",
+        "Effective January 2027, public and private",
+        "Implementation details still unclear"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-18T11:00:00+04:00",
      "nurDatum": false,
@@ -10269,10 +10317,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-18T15:50:00+04:00",
-  "de": "Die Exporte Mauritius’ lagen laut ION News 34,1 Prozent über dem Vorjahreswert. Mauritius plant eine neue Agentur für Industrie und Export. Die Lohnkompensation 2027 ist weiterhin umstritten.",
-  "fr": "Selon ION News, les exportations de Maurice ont progressé de 34,1 % sur un an. Maurice prévoit une nouvelle agence pour l’industrie et les exportations. La compensation salariale 2027 reste disputée.",
-  "en": "According to ION News, Mauritius’ exports rose 34.1 per cent year on year. Mauritius plans a new agency for industry and exports. The 2027 wage compensation remains contested."
+  "zeit": "2026-12-18T17:20:00+04:00",
+  "de": "Das Kabinett hat die Lohnkompensation gebilligt: Alle Beschäftigten sollen ab Januar 2027 1.000 Rupien erhalten, so der Premierminister. Die Exporte lagen laut ION News 34,1 Prozent über dem Vorjahr. Mauritius plant eine neue Agentur für Industrie und Export.",
+  "fr": "Le Conseil des ministres a approuvé la compensation salariale : tous les salariés doivent recevoir 1 000 roupies dès janvier 2027, selon le Premier ministre. Selon ION News, les exportations ont progressé de 34,1 % sur un an. Maurice prévoit une nouvelle agence pour l’industrie et les exportations.",
+  "en": "Cabinet has approved the wage compensation: all employees are to receive Rs 1,000 from January 2027, according to the Prime Minister. According to ION News, exports rose 34.1 per cent year on year. Mauritius plans a new agency for industry and exports."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
