@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-18T06:05:00+04:00",
- "laeufe": 126,
+ "stand": "2026-12-18T09:35:00+04:00",
+ "laeufe": 127,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4597,12 +4597,60 @@
   },
   {
    "id": "world-knits",
-   "aktualisiert": "2026-12-14T12:00:00+04:00",
+   "aktualisiert": "2026-12-18T09:30:00+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
-   "status": "archiv",
-   "titel": "World Knits: Beschäftigte warten weiter auf Löhne",
+   "status": "aktiv",
+   "titel": "World Knits: Beschäftigte bitten Premierminister um Treffen",
    "updates": [
+    {
+     "zeit": "2026-12-18T09:30:00+04:00",
+     "nurDatum": false,
+     "titel": "World Knits: Beschäftigte bitten Premierminister um Treffen",
+     "text": "Die Vertreter der Beschäftigten von World Knits haben um ein Treffen mit Premierminister Navin Ramgoolam gebeten. Die Arbeiter warten weiter auf ihre Löhne. Bereits am 14. Dezember hatte der Arbeitsminister Beschäftigte der Firmen World Knits und Kline Textile empfangen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/travail-et-relations-industrielles-les-employes-de-world-knits-sollicitent-une-rencontre-avec-navin-ramgoolam/725927/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "World Knits : les employés demandent à rencontrer le Premier ministre",
+       "text": "Les représentants des employés de World Knits demandent une rencontre avec le Premier ministre Navin Ramgoolam. Les salariés attendent toujours le paiement de leurs salaires. Le ministre du Travail avait déjà reçu des employés de World Knits et de Kline Textile le 14 décembre."
+      },
+      "en": {
+       "titel": "World Knits: workers ask to meet the Prime Minister",
+       "text": "Representatives of World Knits employees have asked to meet Prime Minister Navin Ramgoolam. Workers are still waiting for their wages. The Labour Minister had already received employees of World Knits and Kline Textile on 14 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Beschäftigten der Textilfirma World Knits bitten Premierminister Navin Ramgoolam um ein Treffen. Sie warten weiterhin auf ihre Löhne. Bereits am 14. Dezember hatte der Arbeitsminister Vertreter der Beschäftigten empfangen. Eine Lösung steht noch aus.",
+       "stichpunkte": [
+        "World Knits: Beschäftigte fordern Treffen mit Premierminister",
+        "Löhne weiterhin nicht ausgezahlt",
+        "Zuvor: Gespräch mit Arbeitsminister am 14. Dezember"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les employés de World Knits demandent une rencontre avec le Premier ministre Navin Ramgoolam. Ils attendent toujours le versement de leurs salaires. Auparavant, le ministre du Travail avait reçu des représentants des employés le 14 décembre.",
+       "stichpunkte": [
+        "World Knits : demande de rencontre avec le Premier ministre",
+        "Salaires toujours impayés",
+        "Auparavant : rencontre avec le ministre du Travail"
+       ]
+      },
+      "en": {
+       "sprechtext": "Employees of World Knits have asked Prime Minister Navin Ramgoolam for a meeting. They are still waiting for their wages. Earlier, on December 14, the Labour Minister had received employee representatives.",
+       "stichpunkte": [
+        "World Knits: workers ask to meet the Prime Minister",
+        "Wages still unpaid",
+        "Earlier: meeting with Labour Minister"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-14T12:00:00+04:00",
      "nurDatum": true,
@@ -9905,6 +9953,66 @@
      }
     }
    ]
+  },
+  {
+   "id": "cert-mu-betrugswarnung",
+   "rubrik": "alltag",
+   "titel": "CERT-MU warnt vor Betrug zur Festtagszeit",
+   "status": "aktiv",
+   "erstellt": "2026-12-15T12:00:00+04:00",
+   "aktualisiert": "2026-12-15T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-15T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "CERT-MU warnt vor Betrug zur Festtagszeit",
+     "text": "Die Cybersicherheitsbehörde CERT-MU warnt vor einer Welle von Online-Betrug vor Weihnachten und Neujahr. Betrüger nutzen Social Media, WhatsApp, SMS, E-Mails und Anrufe, um Bank- und Persönlichkeitsdaten abzugreifen. Auch KI-gestützte Fälschungen wie Deepfakes kommen vor. Die Behörde rät, Links nicht vorschnell anzuklicken und keine Überweisungen aufgrund unbekannter Nachrichten zu tätigen.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/mauritius-cert-mu-issues-high-level-festive-season-scam-alert/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "CERT-MU met en garde contre les arnaques des fêtes",
+       "text": "La CERT-MU alerte sur une hausse des arnaques en ligne avant Noël et le Nouvel An. Les escrocs utilisent réseaux sociaux, WhatsApp, SMS, courriels et appels pour obtenir des données bancaires et personnelles. Des faux créés par l’intelligence artificielle, notamment des deepfakes, sont également signalés. L’agence conseille de ne pas cliquer trop vite sur les liens ni d’effectuer de virements sur la base de messages inconnus."
+      },
+      "en": {
+       "titel": "CERT-MU warns of festive-season scams",
+       "text": "The Computer Emergency Response Team, CERT-MU, warns of a surge in online scams before Christmas and New Year. Fraudsters use social media, WhatsApp, SMS, email and phone calls to obtain bank and personal details. AI-generated fakes, including deepfakes, are also being used. The agency advises against clicking links hastily or making transfers based on unknown messages."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Cybersicherheitsbehörde CERT-MU warnt vor Online-Betrug in der Festtagszeit. Betrüger nutzen soziale Netzwerke, WhatsApp, SMS, E-Mails und Anrufe, um Bank- und Persönlichkeitsdaten zu erbeuten. Auch Fälschungen mit künstlicher Intelligenz kommen vor. Die Behörde rät, Links nicht vorschnell anzuklicken und keine Überweisungen zu tätigen.",
+       "stichpunkte": [
+        "CERT-MU warnt vor Festtags-Betrug",
+        "Angriffe über WhatsApp, SMS, E-Mail und Anrufe",
+        "Vorsicht bei Links und Überweisungen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La CERT-MU met en garde contre les arnaques en ligne pendant les fêtes. Les escrocs utilisent les réseaux sociaux, WhatsApp, les SMS, les courriels et les appels pour obtenir des données bancaires. Les faux générés par l’intelligence artificielle sont également en hausse. L’agence conseille la prudence avec les liens et les virements.",
+       "stichpunkte": [
+        "CERT-MU : alerte aux arnaques des fêtes",
+        "WhatsApp, SMS, courriels et appels utilisés",
+        "Prudence avec liens et virements"
+       ]
+      },
+      "en": {
+       "sprechtext": "The cyber agency CERT-MU warns of online scams during the festive season. Fraudsters use social media, WhatsApp, SMS, email and phone calls to obtain bank and personal data. AI-generated fakes are also used. The agency advises caution with links and transfers.",
+       "stichpunkte": [
+        "CERT-MU warns of festive-season scams",
+        "Attacks via WhatsApp, SMS, email and calls",
+        "Caution with links and transfers"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -9956,10 +10064,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-18T06:05:00+04:00",
-  "de": "Die Erzeugerpreise der Industrie stiegen im dritten Quartal um 1,6 Prozent, vor allem bei Fisch und Nudeln. Die Lohnkompensation 2027 wird am Freitag im Kabinett behandelt. Rodrigues wählt eine neue Regionalversammlung am 7. Februar 2027.",
-  "fr": "Les prix à la production de l’industrie ont progressé de 1,6 % au troisième trimestre, surtout pour le poisson et les pâtes. La compensation salariale 2027 sera examinée vendredi par le Conseil des ministres. Les élections régionales de Rodrigues sont fixées au 7 février 2027.",
-  "en": "Manufacturing producer prices rose 1.6 per cent in the third quarter, mainly for fish and pasta. Cabinet will discuss the 2027 wage compensation on Friday. Rodrigues’ regional elections are set for 7 February 2027."
+  "zeit": "2026-12-18T09:35:00+04:00",
+  "de": "Die World-Knits-Beschäftigten bitten Premierminister Ramgoolam um ein Treffen, die Löhne sind weiterhin offen. Die Lohnkompensation 2027 wird heute im Kabinett behandelt. Die Cybersicherheitsbehörde CERT-MU warnt vor Betrug in der Festtagszeit.",
+  "fr": "Les employés de World Knits demandent une rencontre avec le Premier ministre, leurs salaires restent impayés. La compensation salariale 2027 est examinée aujourd’hui par le Conseil des ministres. La CERT-MU met en garde contre les arnaques pendant les fêtes.",
+  "en": "World Knits workers have asked the Prime Minister for a meeting, and their wages remain unpaid. Cabinet is discussing the 2027 wage compensation today. CERT-MU warns of scams during the festive season."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
