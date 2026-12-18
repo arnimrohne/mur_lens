@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-17T21:40:00+04:00",
- "laeufe": 125,
+ "stand": "2026-12-18T06:05:00+04:00",
+ "laeufe": 126,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -628,7 +628,7 @@
    "id": "wetter-montag-gewitter",
    "rubrik": "umwelt",
    "titel": "Zyklon Bertrand abgeschwächt, Alarm für Rodrigues bleibt",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-07T06:00:00+04:00",
    "aktualisiert": "2026-12-15T04:10:00+04:00",
    "gewicht": 3,
@@ -9808,6 +9808,103 @@
      }
     }
    ]
+  },
+  {
+   "id": "erzeugerpreise-industrie",
+   "rubrik": "wirtschaft",
+   "titel": "Erzeugerpreise im dritten Quartal um 1,6 Prozent gestiegen",
+   "status": "aktiv",
+   "erstellt": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-16T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Erzeugerpreise im dritten Quartal um 1,6 Prozent gestiegen",
+     "text": "Der Index der Erzeugerpreise im verarbeitenden Gewerbe stieg zwischen Juli und September 2026 um 1,6 Prozent. Besonders teurer wurden verarbeiteter Fisch mit plus 10 Prozent und Nudeln mit plus 8,1 Prozent. Die Zahlen zeigen die Preise, die Fabriken erhalten, nicht die Preise im Laden. Sie geben aber einen Hinweis auf die Inflation.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/hausse-des-prix-a-la-production-poisson-10-et-pates-81/"
+      }
+     ],
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Preisänderung Juli bis September 2026",
+       "fr": "Variation des prix juillet à septembre 2026",
+       "en": "Price change July to September 2026"
+      },
+      "werte": [
+       {
+        "wert": 10.0,
+        "hervor": true,
+        "label": {
+         "de": "Fisch, Crustacés, Mollusques",
+         "fr": "Poisson et crustacés",
+         "en": "Fish and shellfish"
+        }
+       },
+       {
+        "wert": 8.1,
+        "label": {
+         "de": "Teigwaren",
+         "fr": "Pâtes alimentaires",
+         "en": "Pasta"
+        }
+       },
+       {
+        "wert": 1.6,
+        "label": {
+         "de": "Gesamtindex",
+         "fr": "Indice global",
+         "en": "Overall index"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     },
+     "i18n": {
+      "fr": {
+       "titel": "Prix à la production : hausse de 1,6 % au troisième trimestre",
+       "text": "L’indice des prix à la production de l’industrie manufacturière a progressé de 1,6 % entre juillet et septembre 2026. Le poisson transformé (+10 %) et les pâtes (+8,1 %) ont particulièrement renchéri. Ces chiffres mesurent les prix sortie usine, et non les prix payés en magasin, mais ils indiquent une tendance de l’inflation."
+      },
+      "en": {
+       "titel": "Producer prices up 1.6 per cent in the third quarter",
+       "text": "The producer price index for manufacturing rose 1.6 per cent between July and September 2026. Processed fish (up 10 per cent) and pasta (up 8.1 per cent) became notably more expensive. The figures measure factory-gate prices rather than shop prices, but they point to inflation trends."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Erzeugerpreise der Industrie sind zwischen Juli und September 2026 um 1,6 Prozent gestiegen. Das meldet Statistics Mauritius. Besonders teurer wurden verarbeiteter Fisch mit plus 10 Prozent und Nudeln mit plus 8,1 Prozent. Diese Zahlen zeigen die Preise ab Fabrik, nicht im Laden, geben aber Hinweise auf die Inflation.",
+       "stichpunkte": [
+        "Erzeugerpreise im dritten Quartal plus 1,6 Prozent",
+        "Fisch plus 10 Prozent, Nudeln plus 8,1 Prozent",
+        "Preise ab Fabrik, Hinweis auf Inflation"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les prix à la production de l’industrie ont augmenté de 1,6 pour cent entre juillet et septembre 2026, selon Statistics Mauritius. Le poisson transformé a renchéri de 10 pour cent, et les pâtes de 8,1 pour cent. Ces chiffres concernent les prix sortie usine, pas les prix en magasin, mais ils donnent une indication sur l’inflation.",
+       "stichpunkte": [
+        "Prix à la production : +1,6 % au troisième trimestre",
+        "Poisson +10 %, pâtes +8,1 %",
+        "Prix sortie usine, indication sur l’inflation"
+       ]
+      },
+      "en": {
+       "sprechtext": "Producer prices in manufacturing rose 1.6 per cent between July and September 2026, according to Statistics Mauritius. Processed fish became 10 per cent dearer, and pasta 8.1 per cent. These figures measure factory-gate prices, not shop prices, but they indicate inflation trends.",
+       "stichpunkte": [
+        "Producer prices up 1.6 per cent in Q3",
+        "Fish up 10 per cent, pasta up 8.1 per cent",
+        "Factory-gate prices, a sign of inflation"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -9859,10 +9956,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-17T21:40:00+04:00",
-  "de": "Die Lohnkompensation 2027 wird am Freitag im Kabinett behandelt; die Privatwirtschaft hatte eine Obergrenze vorgeschlagen. Bei den PSAC-Prüfungen erreichte Rodrigues 81,71 Prozent Bestehensquote, Mauritius 73,68 Prozent. Rodrigues wählt eine neue Regionalversammlung am 7. Februar 2027.",
-  "fr": "La compensation salariale 2027 sera examinée vendredi par le Conseil des ministres ; le secteur privé avait proposé un plafond. Aux PSAC, Rodrigues atteint 81,71 % de réussite contre 73,68 % pour Maurice. L’Assemblée régionale de Rodrigues a été dissoute, avec des élections fixées au 7 février 2027.",
-  "en": "The 2027 wage compensation will be discussed by Cabinet on Friday; the private sector had proposed a cap. In the PSAC exams, Rodrigues reached a 81.71 per cent pass rate against 73.68 per cent for Mauritius. Rodrigues’ regional assembly has been dissolved, with elections set for 7 February 2027."
+  "zeit": "2026-12-18T06:05:00+04:00",
+  "de": "Die Erzeugerpreise der Industrie stiegen im dritten Quartal um 1,6 Prozent, vor allem bei Fisch und Nudeln. Die Lohnkompensation 2027 wird am Freitag im Kabinett behandelt. Rodrigues wählt eine neue Regionalversammlung am 7. Februar 2027.",
+  "fr": "Les prix à la production de l’industrie ont progressé de 1,6 % au troisième trimestre, surtout pour le poisson et les pâtes. La compensation salariale 2027 sera examinée vendredi par le Conseil des ministres. Les élections régionales de Rodrigues sont fixées au 7 février 2027.",
+  "en": "Manufacturing producer prices rose 1.6 per cent in the third quarter, mainly for fish and pasta. Cabinet will discuss the 2027 wage compensation on Friday. Rodrigues’ regional elections are set for 7 February 2027."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
