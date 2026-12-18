@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-18T09:35:00+04:00",
- "laeufe": 127,
+ "stand": "2026-12-18T11:35:00+04:00",
+ "laeufe": 128,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4751,12 +4751,60 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Lohnkompensation: Betrag kommt am Freitag ins Kabinett",
+   "titel": "Lohnkompensation: 835 Rupien im Gespräch, Streit um Obergrenze",
    "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-12-17T20:00:00+04:00",
+   "aktualisiert": "2026-12-18T11:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-18T11:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Lohnkompensation: 835 Rupien im Gespräch, Streit um Obergrenze",
+     "text": "Vor der Kabinettssitzung am Freitag steht ein Betrag von 835 Rupien im Raum; offen ist, ob er auf 850 Rupien gerundet wird. Ein Wirtschaftsbeobachter fordert, über die offizielle Inflationsrate von 4,7 Prozent hinauszugehen. Die Arbeitgeber wollen die Obergrenze von 50.000 Rupien beibehalten. Die Gewerkschaft CTSP verlangt ihre Abschaffung, die NTUC eine Anhebung auf 70.000 Rupien mit degressiver Staffelung.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rs-835-ou-davantage-compensation-salariale-2027-quoi-les-salaries-peuvent-ils-sattendre"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Compensation salariale : 835 roupies envisagées, débat sur le plafond",
+       "text": "Un montant de 835 roupies est évoqué avant le Conseil des ministres de vendredi ; reste à savoir s’il sera arrondi à 850 roupies. Un observateur économique juge que l’inflation officielle de 4,7 % sous-estime la hausse ressentie. Le patronat veut garder le plafond de 50 000 roupies, la CTSP demande sa suppression, et la NTUC propose de le relever à 70 000 roupies avec une compensation dégressive."
+      },
+      "en": {
+       "titel": "Wage compensation: Rs 835 under discussion, cap debate continues",
+       "text": "An amount of Rs 835 is under discussion ahead of Friday’s Cabinet meeting; it is unclear whether it will be rounded up to Rs 850. An economic observer argues the official inflation rate of 4.7 per cent understates price rises. Employers want to keep the Rs 50,000 cap, the CTSP wants it removed, and the NTUC proposes raising it to Rs 70,000 with a tapered compensation above that."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Vor der Kabinettssitzung am Freitag steht bei der Lohnkompensation ein Betrag von 835 Rupien im Raum. Offen ist, ob er auf 850 Rupien gerundet wird. Die Arbeitgeber wollen die Obergrenze von 50.000 Rupien beibehalten. Die Gewerkschaft CTSP verlangt deren Abschaffung, die NTUC eine Anhebung auf 70.000 Rupien. Zuvor war am Mittwoch über die Gespräche berichtet worden.",
+       "stichpunkte": [
+        "Betrag von 835 Rupien im Gespräch",
+        "Streit um die Obergrenze von 50.000 Rupien",
+        "CTSP und NTUC fordern Änderungen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Avant le Conseil des ministres de vendredi, un montant de 835 roupies est évoqué pour la compensation salariale. Il reste à savoir s’il sera arrondi à 850 roupies. Le patronat veut garder le plafond de 50 000 roupies, la CTSP demande sa suppression, et la NTUC propose 70 000 roupies. Auparavant, les discussions de mercredi avaient été rapportées.",
+       "stichpunkte": [
+        "835 roupies envisagées pour la compensation",
+        "Débat sur le plafond de 50 000 roupies",
+        "CTSP et NTUC demandent des changements"
+       ]
+      },
+      "en": {
+       "sprechtext": "Ahead of Friday’s Cabinet meeting, an amount of Rs 835 is under discussion for wage compensation. It is unclear whether it will be rounded up to Rs 850. Employers want to keep the Rs 50,000 cap, the CTSP wants it removed, and the NTUC proposes Rs 70,000. Earlier, Wednesday’s talks had been reported.",
+       "stichpunkte": [
+        "Rs 835 under discussion for compensation",
+        "Dispute over the Rs 50,000 cap",
+        "CTSP and NTUC call for changes"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-17T20:00:00+04:00",
      "nurDatum": false,
@@ -7307,12 +7355,60 @@
   {
    "id": "muelldeponie-mare-chicose",
    "rubrik": "umwelt",
-   "status": "archiv",
+   "status": "aktiv",
    "gewicht": 3,
-   "titel": "Deponie Mare-Chicose erneut gestört",
+   "titel": "Mülldeponie Mare-Chicose: Vertrag mit Betreiber vor der Kündigung",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-02T16:00:00+04:00",
+   "aktualisiert": "2026-12-18T10:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-18T10:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Mülldeponie Mare-Chicose: Vertrag mit Betreiber vor der Kündigung",
+     "text": "Das Umweltministerium hat laut Recherchen von Défi Media seit Mitte Oktober Schritte zur Auflösung des Vertrags mit dem Betreiber Sotravic/Strata eingeleitet. Der Vertrag sollte bis 2034 laufen. Ein Gutachten des Beratungsunternehmens COWI-Luxconsult nennt sieben vertragliche Verstöße. Zur Sicherung des Betriebs bis Ende Dezember sind rund 40 Millionen Rupien vorgesehen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/centre-denfouissement-de-mare-chicose-vers-la-resiliation-du-contrat-de-sotravicstrata"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Décharge de Mare-Chicose : vers la résiliation du contrat",
+       "text": "Selon nos informations, le ministère de l’Environnement a engagé depuis mi-octobre des démarches pour résilier le contrat avec Sotravic/Strata, initialement prévu jusqu’en 2034. Un rapport du cabinet COWI-Luxconsult relève sept manquements contractuels majeurs. Environ 40 millions de roupies sont prévus pour maintenir l’exploitation jusqu’à fin décembre."
+      },
+      "en": {
+       "titel": "Mare-Chicose landfill: contract termination in view",
+       "text": "According to reports, the Ministry of Environment has been taking steps since mid-October to terminate the contract with operator Sotravic/Strata, which was due to run until 2034. A report by COWI-Luxconsult lists seven major contract breaches. Around Rs 40 million is planned to keep operations running until the end of December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Umweltministerium will den Vertrag für die Mülldeponie Mare-Chicose mit dem Betreiber Sotravic und Strata auflösen. Der Vertrag sollte bis 2034 laufen. Ein Gutachten nennt sieben Vertragsverstöße. Rund 40 Millionen Rupien sollen den Betrieb bis Ende Dezember sichern.",
+       "stichpunkte": [
+        "Kündigung des Deponievertrags wird vorbereitet",
+        "Gutachten nennt sieben Vertragsverstöße",
+        "Rund 40 Millionen Rupien für den Betrieb"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le ministère de l’Environnement prépare la résiliation du contrat de la décharge de Mare-Chicose avec Sotravic et Strata. Le contrat devait courir jusqu’en 2034. Un rapport relève sept manquements contractuels. Environ 40 millions de roupies sont prévus pour l’exploitation jusqu’à fin décembre.",
+       "stichpunkte": [
+        "Résiliation du contrat de la décharge en préparation",
+        "Rapport : sept manquements contractuels",
+        "Environ 40 millions de roupies pour l’exploitation"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Ministry of Environment is preparing to terminate the contract for the Mare-Chicose landfill with operator Sotravic and Strata. The contract was due to run until 2034. A report lists seven breaches. About Rs 40 million is planned to keep operations going until the end of December.",
+       "stichpunkte": [
+        "Landfill contract termination in preparation",
+        "Report lists seven contract breaches",
+        "About Rs 40 million for operations"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-02T16:00:00+04:00",
      "titel": "Deponie Mare-Chicose erneut gestört",
@@ -7412,7 +7508,8 @@
       }
      }
     }
-   ]
+   ],
+   "ort": "Mauritius"
   },
   {
    "id": "aerzte-unbezahlter-urlaub",
@@ -10064,10 +10161,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-18T09:35:00+04:00",
-  "de": "Die World-Knits-Beschäftigten bitten Premierminister Ramgoolam um ein Treffen, die Löhne sind weiterhin offen. Die Lohnkompensation 2027 wird heute im Kabinett behandelt. Die Cybersicherheitsbehörde CERT-MU warnt vor Betrug in der Festtagszeit.",
-  "fr": "Les employés de World Knits demandent une rencontre avec le Premier ministre, leurs salaires restent impayés. La compensation salariale 2027 est examinée aujourd’hui par le Conseil des ministres. La CERT-MU met en garde contre les arnaques pendant les fêtes.",
-  "en": "World Knits workers have asked the Prime Minister for a meeting, and their wages remain unpaid. Cabinet is discussing the 2027 wage compensation today. CERT-MU warns of scams during the festive season."
+  "zeit": "2026-12-18T11:35:00+04:00",
+  "de": "Vor der Kabinettssitzung am Freitag steht bei der Lohnkompensation ein Betrag von 835 Rupien im Raum; die Obergrenze bleibt umstritten. Das Umweltministerium bereitet die Kündigung des Vertrags für die Mülldeponie Mare-Chicose vor. Die World-Knits-Beschäftigten bitten den Premierminister um ein Treffen.",
+  "fr": "Avant le Conseil des ministres de vendredi, un montant de 835 roupies est évoqué pour la compensation salariale ; le plafond reste contesté. Le ministère de l’Environnement prépare la résiliation du contrat de la décharge de Mare-Chicose. Les employés de World Knits demandent une rencontre avec le Premier ministre.",
+  "en": "Ahead of Friday’s Cabinet meeting, an amount of Rs 835 is under discussion for wage compensation, and the cap remains disputed. The Ministry of Environment is preparing to terminate the Mare-Chicose landfill contract. World Knits workers have asked the Prime Minister for a meeting."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
