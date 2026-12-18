@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-18T11:35:00+04:00",
- "laeufe": 128,
+ "stand": "2026-12-18T15:50:00+04:00",
+ "laeufe": 129,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -2616,12 +2616,60 @@
   },
   {
    "id": "handelsdefizit",
-   "aktualisiert": "2026-12-17T12:00:00+04:00",
+   "aktualisiert": "2026-12-18T11:40:00+04:00",
    "erstellt": "2026-11-24T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Handelsdefizit im Oktober auf 32,67 Milliarden Rupien gestiegen",
+   "titel": "Exporte steigen um 34,1 Prozent gegenüber dem Vorjahr",
    "updates": [
+    {
+     "zeit": "2026-12-18T11:40:00+04:00",
+     "nurDatum": false,
+     "titel": "Exporte steigen um 34,1 Prozent gegenüber dem Vorjahr",
+     "text": "Die Ausfuhren Mauritius’ sind laut ION News um 34,1 Prozent höher als ein Jahr zuvor. Die Meldung steht im Kontext des Handelsdefizits, das im Oktober stark gestiegen ist. Genauere Monatsangaben liegen in der verlinkten Meldung vor.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/exportations-en-hausse-de-341-sur-un-an/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Exportations en hausse de 34,1 % sur un an",
+       "text": "Selon ION News, les exportations de Maurice ont progressé de 34,1 % par rapport à un an plus tôt. Cette information s’inscrit dans le contexte du déficit commercial, qui s’est fortement creusé en octobre. Les chiffres mensuels détaillés figurent dans l’article source."
+      },
+      "en": {
+       "titel": "Exports up 34.1 per cent year on year",
+       "text": "According to ION News, Mauritius’ exports are 34.1 per cent higher than a year earlier. The figure sits alongside the trade deficit, which widened sharply in October. Detailed monthly figures are in the source article."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Exporte Mauritius’ liegen laut ION News 34,1 Prozent über dem Vorjahreswert. Das steht im Zusammenhang mit dem Handelsdefizit, das im Oktober stark gestiegen ist. Die detaillierten Monatszahlen stehen in der Quelle.",
+       "stichpunkte": [
+        "Exporte plus 34,1 Prozent zum Vorjahr",
+        "Zusammenhang mit dem Handelsdefizit",
+        "Detailzahlen in der Quelle"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Selon ION News, les exportations de Maurice ont progressé de 34,1 pour cent sur un an. Cette hausse s’inscrit dans le contexte d’un déficit commercial qui s’est fortement creusé en octobre. Les chiffres mensuels détaillés figurent dans l’article source.",
+       "stichpunkte": [
+        "Exportations +34,1 % sur un an",
+        "Lien avec le déficit commercial",
+        "Détails mensuels dans la source"
+       ]
+      },
+      "en": {
+       "sprechtext": "According to ION News, Mauritius’ exports are 34.1 per cent higher than a year earlier. This sits alongside the trade deficit, which widened sharply in October. Detailed monthly figures are in the source.",
+       "stichpunkte": [
+        "Exports up 34.1 per cent on the year",
+        "Linked to the trade deficit",
+        "Detailed figures in the source"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-17T12:00:00+04:00",
      "nurDatum": true,
@@ -9714,7 +9762,7 @@
    "id": "todesfall-vallee-osterlog",
    "rubrik": "justiz",
    "titel": "Tödlicher Angriff: vierter Verdächtiger in Haft",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-15T12:00:00+04:00",
    "aktualisiert": "2026-12-15T12:00:00+04:00",
    "ort": "Mauritius",
@@ -10055,7 +10103,7 @@
    "id": "cert-mu-betrugswarnung",
    "rubrik": "alltag",
    "titel": "CERT-MU warnt vor Betrug zur Festtagszeit",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-15T12:00:00+04:00",
    "aktualisiert": "2026-12-15T12:00:00+04:00",
    "ort": "Mauritius",
@@ -10105,6 +10153,66 @@
         "CERT-MU warns of festive-season scams",
         "Attacks via WhatsApp, SMS, email and calls",
         "Caution with links and transfers"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "mieda-industrie-agentur",
+   "rubrik": "wirtschaft",
+   "titel": "Neue Agentur für Industrie und Export geplant",
+   "status": "aktiv",
+   "erstellt": "2026-12-17T20:00:00+04:00",
+   "aktualisiert": "2026-12-17T20:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-17T20:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Neue Agentur für Industrie und Export geplant",
+     "text": "Mauritius richtet laut Industrieminister Aadil Ameer Meea eine neue staatliche Agentur für Industrie- und Exportentwicklung (MIEDA) ein. Sie soll das schwächelnde verarbeitende Gewerbe beleben, Exporte stärken und produktive Investitionen anziehen. Die Agentur ist im Haushalt 2026/2027 vorgesehen. Unternehmer kritisieren, dass die kleinen und mittleren Betriebe stärker berücksichtigt werden müssten.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/mauritius-unveils-2027-industrial-overhaul-as-new-agency-targets-crucial-export-growth/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nouvelle agence pour l’industrie et les exportations prévue",
+       "text": "Selon le ministre de l’Industrie, Aadil Ameer Meea, Maurice va créer une nouvelle agence publique de développement de l’industrie et des exportations (MIEDA). Elle doit relancer le secteur manufacturier, renforcer les exportations et attirer des investissements productifs. L’agence figure dans le budget 2026-2027. Des entrepreneurs estiment que les PME doivent être davantage prises en compte."
+      },
+      "en": {
+       "titel": "New industry and export agency planned",
+       "text": "According to Industry Minister Aadil Ameer Meea, Mauritius is setting up a new state body, the Mauritius Industry and Export Development Agency (MIEDA). It aims to revive manufacturing, boost exports and attract productive investment. The agency is part of the 2026–2027 Budget. Business leaders argue that small and medium-sized enterprises need more attention."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius richtet eine neue staatliche Agentur für Industrie und Export ein. Laut Industrieminister Aadil Ameer Meea soll sie das verarbeitende Gewerbe beleben und die Exporte stärken. Die Agentur ist im Haushalt 2026/2027 vorgesehen. Unternehmer fordern, die kleinen und mittleren Betriebe stärker einzubeziehen.",
+       "stichpunkte": [
+        "Neue Agentur MIEDA für Industrie und Export",
+        "Ziel: Exporte stärken, Industrie beleben",
+        "Kritik: kleine und mittlere Betriebe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice crée une nouvelle agence publique pour l’industrie et les exportations. Selon le ministre Aadil Ameer Meea, elle doit relancer le secteur manufacturier et renforcer les exportations. Elle figure dans le budget 2026-2027. Des entrepreneurs demandent davantage de place pour les PME.",
+       "stichpunkte": [
+        "Nouvelle agence MIEDA pour l’industrie",
+        "Objectif : relancer exportations et industrie",
+        "Critique : prise en compte des PME"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is setting up a new state agency for industry and exports. According to Industry Minister Aadil Ameer Meea, it should revive manufacturing and strengthen exports. It is part of the 2026-2027 budget. Business leaders call for more attention to small and medium-sized enterprises.",
+       "stichpunkte": [
+        "New agency MIEDA for industry and exports",
+        "Goal: revive manufacturing, boost exports",
+        "Criticism: SMEs need more attention"
        ]
       }
      }
@@ -10161,10 +10269,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-18T11:35:00+04:00",
-  "de": "Vor der Kabinettssitzung am Freitag steht bei der Lohnkompensation ein Betrag von 835 Rupien im Raum; die Obergrenze bleibt umstritten. Das Umweltministerium bereitet die Kündigung des Vertrags für die Mülldeponie Mare-Chicose vor. Die World-Knits-Beschäftigten bitten den Premierminister um ein Treffen.",
-  "fr": "Avant le Conseil des ministres de vendredi, un montant de 835 roupies est évoqué pour la compensation salariale ; le plafond reste contesté. Le ministère de l’Environnement prépare la résiliation du contrat de la décharge de Mare-Chicose. Les employés de World Knits demandent une rencontre avec le Premier ministre.",
-  "en": "Ahead of Friday’s Cabinet meeting, an amount of Rs 835 is under discussion for wage compensation, and the cap remains disputed. The Ministry of Environment is preparing to terminate the Mare-Chicose landfill contract. World Knits workers have asked the Prime Minister for a meeting."
+  "zeit": "2026-12-18T15:50:00+04:00",
+  "de": "Die Exporte Mauritius’ lagen laut ION News 34,1 Prozent über dem Vorjahreswert. Mauritius plant eine neue Agentur für Industrie und Export. Die Lohnkompensation 2027 ist weiterhin umstritten.",
+  "fr": "Selon ION News, les exportations de Maurice ont progressé de 34,1 % sur un an. Maurice prévoit une nouvelle agence pour l’industrie et les exportations. La compensation salariale 2027 reste disputée.",
+  "en": "According to ION News, Mauritius’ exports rose 34.1 per cent year on year. Mauritius plans a new agency for industry and exports. The 2027 wage compensation remains contested."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-16T21:35:00+04:00",
