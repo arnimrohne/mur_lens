@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-19T09:35:00+04:00",
- "laeufe": 133,
+ "stand": "2026-12-19T11:35:00+04:00",
+ "laeufe": 134,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4799,12 +4799,60 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Lohnkompensation: 1.000 Rupien für alle Beschäftigten ab Januar 2027",
+   "titel": "Gewerkschaft warnt: Kompensation von 1.000 Rupien reicht für Mindestlohn nicht",
    "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-12-18T12:56:00+04:00",
+   "aktualisiert": "2026-12-19T11:30:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-19T11:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Gewerkschaft warnt: Kompensation von 1.000 Rupien reicht für Mindestlohn nicht",
+     "text": "Die Gewerkschaft CTSP warnt, dass die Lohnkompensation von 1.000 Rupien die Kaufkraft der niedrigsten Einkommen nicht sichert. Sie verweist auf die angekündigte Streichung der CSG-Zulage im Juni 2027. Nach ihrer Rechnung könnte ein Mindestlohnempfänger monatlich rund 1.255 Rupien verlieren. Die Gewerkschaft nennt rund 132.600 betroffene Beschäftigte. Die Angaben stammen aus einer Mitteilung der CTSP vom 18. Dezember.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/compensation-salariale-2027-la-ctsp-alerte-sur-une-perte-potentielle-de-rs-1-255-par-mois-pour-les-salaries-au-salaire-minimum/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Compensation salariale : la CTSP craint une perte pour les salariés au salaire minimum",
+       "text": "La CTSP estime que la compensation de 1 000 roupies ne suffira pas à préserver le pouvoir d’achat des plus modestes. Elle souligne la suppression annoncée de l’allocation CSG en juin 2027. Selon son calcul, un salarié au salaire minimum pourrait perdre environ 1 255 roupies par mois. La confédération évoque 132 600 personnes concernées. Ces chiffres proviennent d’un communiqué du 18 décembre."
+      },
+      "en": {
+       "titel": "Wage compensation: CTSP warns minimum-wage earners could lose out",
+       "text": "The CTSP says the Rs 1,000 wage compensation will not protect the purchasing power of the lowest earners. It points to the announced end of the CSG allowance in June 2027. By its calculation, a minimum-wage earner could lose about Rs 1,255 a month. The union cites around 132,600 affected workers. The figures come from a CTSP statement of 18 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Gewerkschaft CTSP warnt, dass die Lohnkompensation von 1.000 Rupien für Mindestlohnempfänger nicht reicht. Grund ist die angekündigte Streichung der CSG-Zulage im Juni 2027. Nach Rechnung der Gewerkschaft könnten Betroffene rund 1.255 Rupien im Monat verlieren. Sie nennt etwa 132.600 Beschäftigte.",
+       "stichpunkte": [
+        "CTSP: 1.000 Rupien reichen für Mindestlohn nicht",
+        "Streichung der CSG-Zulage ab Juni 2027",
+        "Mögliches Minus von 1.255 Rupien im Monat"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La CTSP avertit que la compensation de 1 000 roupies ne suffira pas aux salariés au salaire minimum. Elle pointe la suppression annoncée de l’allocation CSG en juin 2027. Selon son calcul, ces salariés pourraient perdre environ 1 255 roupies par mois. Le syndicat parle de 132 600 personnes concernées.",
+       "stichpunkte": [
+        "CTSP : 1 000 roupies insuffisantes au salaire minimum",
+        "Suppression de l’allocation CSG en juin 2027",
+        "Perte possible d’environ 1 255 roupies par mois"
+       ]
+      },
+      "en": {
+       "sprechtext": "The union CTSP warns that the Rs 1,000 compensation will not be enough for minimum-wage earners. The reason is the announced end of the CSG allowance in June 2027. By the union’s calculation, affected workers could lose about Rs 1,255 a month. It cites around 132,600 workers.",
+       "stichpunkte": [
+        "CTSP: Rs 1,000 not enough at minimum wage",
+        "CSG allowance ends June 2027",
+        "Possible loss of Rs 1,255 a month"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-18T12:56:00+04:00",
      "nurDatum": false,
@@ -9410,7 +9458,7 @@
    "id": "botschafter-aethiopien",
    "rubrik": "politik",
    "titel": "Botschafter in Äthiopien nach Audit zurückgerufen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-16T10:00:00+04:00",
    "aktualisiert": "2026-12-16T10:00:00+04:00",
    "ort": "Mauritius",
@@ -10317,10 +10365,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-19T09:35:00+04:00",
-  "de": "Die Lohnkompensation 2027 wurde vom Kabinett gebilligt: Laut Premierminister sollen alle Beschäftigten ab Januar 1.000 Rupien erhalten. Neue Meldungen sind seit Freitagmittag in den Feeds nicht erschienen.",
-  "fr": "Le Conseil des ministres a approuvé la compensation salariale : selon le Premier ministre, tous les salariés doivent recevoir 1 000 roupies dès janvier. Aucune nouvelle dépêche n’est parue dans les flux depuis vendredi midi.",
-  "en": "Cabinet has approved the wage compensation: according to the Prime Minister, all employees are to receive Rs 1,000 from January. No new items have appeared in the feeds since Friday noon."
+  "zeit": "2026-12-19T11:35:00+04:00",
+  "de": "Die Gewerkschaft CTSP warnt, dass die Lohnkompensation von 1.000 Rupien Mindestlohnempfänger nicht schützt, weil die CSG-Zulage im Juni 2027 wegfällt. Das Kabinett hat die Kompensation am Freitag gebilligt. Sonst gab es seit gestern keine neuen Meldungen.",
+  "fr": "Le syndicat CTSP met en garde : la compensation de 1 000 roupies ne protégera pas les salariés au salaire minimum, en raison de la suppression de l’allocation CSG en juin 2027. Le Conseil des ministres a approuvé la mesure vendredi. Rien de nouveau par ailleurs depuis hier.",
+  "en": "The union CTSP warns that the Rs 1,000 compensation will not protect minimum-wage earners, because the CSG allowance ends in June 2027. Cabinet approved the measure on Friday. Nothing else new since yesterday."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
