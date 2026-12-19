@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-19T11:35:00+04:00",
- "laeufe": 134,
+ "stand": "2026-12-19T15:50:00+04:00",
+ "laeufe": 135,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -397,7 +397,7 @@
    "id": "finanzstabilitaet-notenbank",
    "rubrik": "wirtschaft",
    "titel": "Haushaltsschulden erreichen 308,1 Milliarden Rupien",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-08T12:00:00+04:00",
    "aktualisiert": "2026-12-16T12:00:00+04:00",
    "gewicht": 4,
@@ -1833,7 +1833,7 @@
    "aktualisiert": "2026-12-16T12:00:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Mauritius bereitet Schiedsverfahren gegen Großbritannien vor",
    "updates": [
     {
@@ -9397,7 +9397,7 @@
    "id": "13-monatsgehalt",
    "rubrik": "soziales",
    "titel": "13. Monatsgehalt: 75 Prozent bis fünf Werktage vor Weihnachten fällig",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
    "aktualisiert": "2026-12-16T12:00:00+04:00",
    "ort": "Mauritius",
@@ -9519,7 +9519,7 @@
    "id": "sozialwohnungen",
    "rubrik": "soziales",
    "titel": "Über 2.700 Sozialwohnungen fertiggestellt, Ziel 5.400 bis Februar",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
    "aktualisiert": "2026-12-16T12:00:00+04:00",
    "ort": "Mauritius",
@@ -9622,7 +9622,7 @@
    "id": "blaue-wirtschaft",
    "rubrik": "wirtschaft",
    "titel": "Nationale Strategie für die blaue Wirtschaft 2026–2035 vorgestellt",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
    "aktualisiert": "2026-12-16T12:00:00+04:00",
    "ort": "Mauritius",
@@ -9795,7 +9795,7 @@
    "id": "vermisstensuche-touristin",
    "rubrik": "justiz",
    "titel": "Vermisste Französin: Suche in der Lagune bisher ohne Ergebnis",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
    "aktualisiert": "2026-12-16T12:00:00+04:00",
    "ort": "Mauritius",
@@ -10102,7 +10102,7 @@
    "id": "erzeugerpreise-industrie",
    "rubrik": "wirtschaft",
    "titel": "Erzeugerpreise im dritten Quartal um 1,6 Prozent gestiegen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
    "aktualisiert": "2026-12-16T12:00:00+04:00",
    "ort": "Mauritius",
@@ -10314,6 +10314,126 @@
      }
     }
    ]
+  },
+  {
+   "id": "drogenfund-port-louis-see",
+   "rubrik": "justiz",
+   "titel": "Größter Drogenfund auf See: 360 Kilo Crystal Meth nach Port-Louis gebracht",
+   "status": "aktiv",
+   "erstellt": "2026-12-19T10:30:00+04:00",
+   "aktualisiert": "2026-12-19T10:30:00+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-19T10:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Größter Drogenfund auf See: 360 Kilo Crystal Meth nach Port-Louis gebracht",
+     "text": "Ein Schiff mit rund 360 Kilo mutmaßlichem Crystal Meth ist am Samstagvormittag in den Hafen von Port-Louis geschleppt worden. Der geschätzte Straßenwert liegt bei rund 5,4 Milliarden Rupien. Die Sicherstellung erfolgte am Mittwoch in einer gemeinsamen Operation von Küstenwache und indischer Marine. Der Premierminister hat den Einsatz am Freitag im Parlament bekannt gegeben. Laut Regierung ist es die bisher größte Drogensicherstellung auf See.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/mauritian-authorities-tow-dhow-carrying-360kg-of-crystal-meth-worth-rs-5-4-billion/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plus grande saisie en mer : 360 kilos de crystal meth amenés à Port-Louis",
+       "text": "Un boutre transportant environ 360 kilos de méthamphétamine cristalline présumée a été remorqué samedi matin jusqu’au port de Port-Louis. La valeur de rue est estimée à 5,4 milliards de roupies. La saisie a eu lieu mercredi, lors d’une opération conjointe des garde-côtes et de la marine indienne. Le Premier ministre l’a annoncée vendredi au Parlement. Selon le gouvernement, c’est la plus importante saisie en mer jamais réalisée."
+      },
+      "en": {
+       "titel": "Largest sea seizure: 360 kg of crystal meth brought to Port Louis",
+       "text": "A dhow carrying about 360 kg of suspected crystal methamphetamine was towed into Port Louis harbour on Saturday morning. The estimated street value is Rs 5.4 billion. The seizure took place on Wednesday in a joint operation by the Coast Guard and the Indian Navy. The Prime Minister announced it to Parliament on Friday. According to the government, it is the largest maritime drug seizure in the country’s history."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Samstagvormittag ist ein Schiff mit rund 360 Kilo mutmaßlichem Crystal Meth im Hafen von Port-Louis angekommen. Der Straßenwert wird auf rund 5,4 Milliarden Rupien geschätzt. Die Sicherstellung gelang am Mittwoch mit der Küstenwache und der indischen Marine. Laut Regierung ist es der bisher größte Drogenfund auf See.",
+       "stichpunkte": [
+        "360 Kilo Crystal Meth in Port-Louis",
+        "Straßenwert rund 5,4 Milliarden Rupien",
+        "Größter Drogenfund auf See laut Regierung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Samedi matin, un boutre transportant environ 360 kilos de méthamphétamine cristalline présumée est arrivé au port de Port-Louis. La valeur de rue est estimée à 5,4 milliards de roupies. La saisie a eu lieu mercredi, avec les garde-côtes et la marine indienne. Selon le gouvernement, c’est la plus grande saisie en mer du pays.",
+       "stichpunkte": [
+        "360 kilos de crystal meth à Port-Louis",
+        "Valeur de rue d’environ 5,4 milliards de roupies",
+        "Plus grande saisie en mer selon le gouvernement"
+       ]
+      },
+      "en": {
+       "sprechtext": "On Saturday morning, a dhow carrying about 360 kilos of suspected crystal meth arrived in Port Louis harbour. The street value is estimated at Rs 5.4 billion. The seizure took place on Wednesday with the Coast Guard and the Indian Navy. According to the government, it is the largest maritime seizure in the country.",
+       "stichpunkte": [
+        "360 kg of crystal meth in Port Louis",
+        "Street value about Rs 5.4 billion",
+        "Largest sea seizure, says government"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "prosumer-lizenzbefreiung",
+   "rubrik": "wirtschaft",
+   "titel": "Kleine Solaranlagen bis 2.000 kW ohne Lizenz möglich",
+   "status": "aktiv",
+   "erstellt": "2026-12-18T12:00:00+04:00",
+   "aktualisiert": "2026-12-18T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-18T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Kleine Solaranlagen bis 2.000 kW ohne Lizenz möglich",
+     "text": "Das Kabinett hat am Freitag drei Verordnungen gebilligt. Danach können Betreiber von Anlagen mit bis zu 2.000 kW Leistung für erneuerbare Energie ohne Jahresgebühr eine Lizenzbefreiung erhalten. Statt eines vollen Genehmigungsverfahrens genügt die Registrierung bei der Utility Regulatory Authority. Die Regierung will damit dezentrale Stromerzeugung fördern.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/mauritius-exempts-2000-kw-renewable-energy-prosumers-from-licences-as-capacity-rises-33/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Petites installations solaires jusqu’à 2 000 kW : licence supprimée",
+       "text": "Le Conseil des ministres a approuvé vendredi trois règlements. Les producteurs-consommateurs dont l’installation renouvelable ne dépasse pas 2 000 kW peuvent obtenir une dispense de licence, sans redevance annuelle. Ils doivent seulement s’enregistrer auprès de l’Utility Regulatory Authority. Le gouvernement veut ainsi encourager la production décentralisée."
+      },
+      "en": {
+       "titel": "Renewable installations up to 2,000 kW exempt from licence",
+       "text": "Cabinet approved three regulations on Friday. Renewable energy prosumers with installations of up to 2,000 kW can obtain a licence exemption with no annual fee. Instead of full licensing, they only need to register with the Utility Regulatory Authority. The government aims to encourage decentralised power generation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Betreiber kleiner Ökostromanlagen bis 2.000 Kilowatt brauchen keine volle Lizenz mehr. Das Kabinett hat dazu am Freitag drei Verordnungen gebilligt. Sie müssen sich nur bei der Utility Regulatory Authority registrieren und zahlen keine Jahresgebühr. Die Regierung will dezentrale Stromerzeugung fördern.",
+       "stichpunkte": [
+        "Anlagen bis 2.000 kW ohne volle Lizenz",
+        "Nur Registrierung bei der URA nötig",
+        "Keine Jahresgebühr, Förderung dezentraler Erzeugung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les petits producteurs d’énergie renouvelable jusqu’à 2 000 kW n’auront plus besoin d’une licence complète. Le Conseil des ministres a approuvé trois règlements vendredi. Ils doivent seulement s’enregistrer auprès de l’Utility Regulatory Authority, sans redevance annuelle. Le gouvernement veut encourager la production décentralisée.",
+       "stichpunkte": [
+        "Installations jusqu’à 2 000 kW sans licence complète",
+        "Simple enregistrement auprès de l’URA",
+        "Aucune redevance annuelle"
+       ]
+      },
+      "en": {
+       "sprechtext": "Renewable energy producers with installations up to 2,000 kilowatts will no longer need a full licence. Cabinet approved three regulations on Friday. They only need to register with the Utility Regulatory Authority and pay no annual fee. The government wants to encourage decentralised generation.",
+       "stichpunkte": [
+        "Installations up to 2,000 kW without full licence",
+        "Registration with URA only",
+        "No annual fee, decentralised generation"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -10365,10 +10485,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-19T11:35:00+04:00",
-  "de": "Die Gewerkschaft CTSP warnt, dass die Lohnkompensation von 1.000 Rupien Mindestlohnempfänger nicht schützt, weil die CSG-Zulage im Juni 2027 wegfällt. Das Kabinett hat die Kompensation am Freitag gebilligt. Sonst gab es seit gestern keine neuen Meldungen.",
-  "fr": "Le syndicat CTSP met en garde : la compensation de 1 000 roupies ne protégera pas les salariés au salaire minimum, en raison de la suppression de l’allocation CSG en juin 2027. Le Conseil des ministres a approuvé la mesure vendredi. Rien de nouveau par ailleurs depuis hier.",
-  "en": "The union CTSP warns that the Rs 1,000 compensation will not protect minimum-wage earners, because the CSG allowance ends in June 2027. Cabinet approved the measure on Friday. Nothing else new since yesterday."
+  "zeit": "2026-12-19T15:50:00+04:00",
+  "de": "Am Samstagvormittag ist ein Schiff mit rund 360 Kilo mutmaßlichem Crystal Meth in Port-Louis angekommen; der Straßenwert liegt bei rund 5,4 Milliarden Rupien. Das Kabinett hat am Freitag Erleichterungen für kleine Ökostromanlagen gebilligt. Die Lohnkompensation 2027 bleibt umstritten.",
+  "fr": "Samedi matin, un boutre transportant environ 360 kilos de crystal meth présumée est arrivé à Port-Louis ; la valeur de rue est estimée à 5,4 milliards de roupies. Le Conseil des ministres a approuvé vendredi un allègement pour les petites installations renouvelables. La compensation salariale 2027 reste contestée.",
+  "en": "On Saturday morning, a dhow carrying about 360 kg of suspected crystal meth reached Port Louis, with a street value of about Rs 5.4 billion. Cabinet approved easier rules for small renewable installations on Friday. The 2027 wage compensation remains contested."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
