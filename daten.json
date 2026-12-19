@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-19T06:05:00+04:00",
- "laeufe": 132,
+ "stand": "2026-12-19T09:35:00+04:00",
+ "laeufe": 133,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -10317,10 +10317,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-19T06:05:00+04:00",
-  "de": "Die Lohnkompensation 2027 wurde vom Kabinett gebilligt: Laut Premierminister sollen alle Beschäftigten ab Januar 1.000 Rupien erhalten. Die Exporte lagen laut ION News im Oktober 34,1 Prozent über dem Vorjahr. Neue Meldungen in den letzten Stunden gab es kaum.",
-  "fr": "Le Conseil des ministres a approuvé la compensation salariale : tous les salariés doivent recevoir 1 000 roupies dès janvier, selon le Premier ministre. Selon ION News, les exportations ont progressé de 34,1 % sur un an. Peu de nouvelles nouvelles dans les dernières heures.",
-  "en": "Cabinet has approved the wage compensation: according to the Prime Minister, all employees are to receive Rs 1,000 from January. According to ION News, exports rose 34.1 per cent year on year. Few new reports have come in over the last few hours."
+  "zeit": "2026-12-19T09:35:00+04:00",
+  "de": "Die Lohnkompensation 2027 wurde vom Kabinett gebilligt: Laut Premierminister sollen alle Beschäftigten ab Januar 1.000 Rupien erhalten. Neue Meldungen sind seit Freitagmittag in den Feeds nicht erschienen.",
+  "fr": "Le Conseil des ministres a approuvé la compensation salariale : selon le Premier ministre, tous les salariés doivent recevoir 1 000 roupies dès janvier. Aucune nouvelle dépêche n’est parue dans les flux depuis vendredi midi.",
+  "en": "Cabinet has approved the wage compensation: according to the Prime Minister, all employees are to receive Rs 1,000 from January. No new items have appeared in the feeds since Friday noon."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
