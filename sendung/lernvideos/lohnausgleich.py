@@ -418,7 +418,7 @@ SZENEN = [
     Szene(2, 'Der Lohnausgleich soll die Teuerung ausgleichen. Er ist kein Lohnabschluss im üblichen Sinn. Der '
              'Arbeitsminister spricht von einem Ausgleich für verlorene Kaufkraft, nicht von einer Gehaltsrevision.',
           'Défi Media', szene_02),
-    Szene(3, 'Das Verfahren wiederholt sich jedes Jahr. Ende November nennt das Statistikamt die Inflationsrate. Dann '
+    Szene(3, 'Das Verfahren wiederholt sich jedes Jahr. Ende November nennt das Statistikamt die Teuerungsrate. Dann '
              'reichen Gewerkschaften und Arbeitgeber ihre Vorschläge ein. Im Dezember tagen alle drei Seiten unter '
              'Vorsitz des Premierministers. Am Ende entscheidet der Ministerrat, und der Betrag gilt ab Januar.',
           'Dossier', szene_03),
