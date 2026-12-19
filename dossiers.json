@@ -4564,7 +4564,19 @@
      "name": "Défi Media (12.12.2025)",
      "url": "https://defimedia.info/compensation-salariale-verdict-attendu-ce-vendredi"
     }
-   ]
+   ],
+   "video": {
+    "youtube": {
+     "de": "dSlx5TF3N6o",
+     "en": "grRL2TH2q9w",
+     "fr": "0mgNYsrh5gE"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-lohnausgleich-de.jpg",
+     "en": "/bilder/lernvideo-lohnausgleich-en.jpg",
+     "fr": "/bilder/lernvideo-lohnausgleich-fr.jpg"
+    }
+   }
   }
  ],
  "vorschlaege": []
