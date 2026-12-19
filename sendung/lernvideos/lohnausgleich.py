@@ -203,7 +203,7 @@ def szene_03(t: float, s: Szene) -> Image.Image:
 
 def szene_04(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    fragen = (('Die Zahl', 'Welche Inflationszahl gilt?'), ('Die Form', 'Fester Betrag oder Prozentsatz?'),
+    fragen = (('Die Zahl', 'Welche Zahl gilt für die Teuerung?'), ('Die Form', 'Fester Betrag oder Prozentsatz?'),
               ('Die Grenze', 'Bis zu welchem Gehalt wird gezahlt?'))
     b, abstand = 500, 50
     x0 = (B - (3 * b + 2 * abstand)) / 2
@@ -422,12 +422,12 @@ SZENEN = [
              'reichen Gewerkschaften und Arbeitgeber ihre Vorschläge ein. Im Dezember tagen alle drei Seiten unter '
              'Vorsitz des Premierministers. Am Ende entscheidet der Ministerrat, und der Betrag gilt ab Januar.',
           'Dossier', szene_03),
-    Szene(4, 'Gestritten wird jedes Jahr über drei Fragen. Welche Inflationszahl gilt? Fester Betrag oder '
+    Szene(4, 'Gestritten wird jedes Jahr über drei Fragen. Welche Zahl gilt für die Teuerung? Fester Betrag oder '
              'Prozentsatz? Und bis zu welchem Gehalt wird gezahlt?', 'Dossier', szene_04, pause_nach=1.4),
     # --- Rückblick
-    Szene(5, '2023 gab es pauschal 1.000 Rupien im Monat. 2024 waren es zehn Prozent des Grundgehalts, höchstens '
-             '2.000 Rupien. 2025 folgten 610 Rupien und 2026 dann 635 Rupien, jeweils nur bis zu einem Grundgehalt '
-             'von 50.000 Rupien.', "ION News, Le Mauricien, L'Express", szene_05),
+    Szene(5, 'Ein Blick zurück, in Rupien pro Monat. 2023 gab es pauschal 1.000. 2024 waren es zehn Prozent des '
+             'Grundgehalts, höchstens 2.000. 2025 folgten 610 und 2026 dann 635, jeweils nur bis zu einem '
+             'Grundgehalt von 50.000 Rupien.', "ION News, Le Mauricien, L'Express", szene_05),
     Szene(6, 'Den Ausgleich für 2026 erhielten 409.400 Beschäftigte, das sind 88 Prozent der Arbeitnehmer. Er kostete '
              'Staat und Betriebe rund 3,38 Milliarden Rupien im Jahr.', "L'Express", szene_06, pause_nach=1.4),
     # --- Die Runde für 2027
@@ -439,7 +439,7 @@ SZENEN = [
           'Défi Media', szene_08),
     Szene(9, 'Neu ist: Der Ausgleich gilt für alle Beschäftigten, im öffentlichen und im privaten Sektor, ohne '
              'Gehaltsgrenze. Die Vorschläge der Privatwirtschaft wurden nicht übernommen.', 'Défi Media', szene_09),
-    Szene(10, 'Begünstigt sind rund 469.600 Beschäftigte. Die Kosten liegen bei 6,4 Milliarden Rupien im Jahr, davon '
+    Szene(10, 'Den Ausgleich erhalten rund 469.600 Beschäftigte. Die Kosten liegen bei 6,4 Milliarden im Jahr, davon '
               '4,6 Milliarden in der Privatwirtschaft.', 'Défi Media', szene_10),
     Szene(11, 'Auch die Grundrenten steigen zum 1. Januar, um 4,7 Prozent. Das sind gerundet 735 Rupien im Monat für '
               'mehr als 320.000 Empfänger.', 'Défi Media', szene_11, pause_nach=1.4),
@@ -447,7 +447,7 @@ SZENEN = [
     Szene(12, 'Die Reaktionen fallen unterschiedlich aus. Die Handelskammer hält den Betrag für eine erhebliche Last, '
               'vor allem für kleine und mittlere Betriebe, und fordert eine befristete Hilfe. Der Gewerkschaftsbund '
               'CTSP begrüßt, dass auch höhere Gehälter den Ausgleich erhalten.', 'Défi Media, ION News', szene_12),
-    Szene(13, 'Die CTSP warnt aber. Fällt die CSG-Zulage im Juni 2027 wie angekündigt weg, könnten Beschäftigte mit '
+    Szene(13, 'Die CTSP hat aber eine Warnung. Fällt die CSG-Zulage im Juni 2027 wie angekündigt weg, könnten Beschäftigte mit '
               'Mindestlohn trotz der 1.000 Rupien rund 1.255 Rupien im Monat verlieren.', 'ION News', szene_13,
           pause_nach=1.4),
     Szene(14, 'Bekommen kleine Betriebe Hilfe vom Staat? Was geschieht mit der CSG-Zulage? Und bleibt es auch künftig '
@@ -465,9 +465,9 @@ TEXT_EN: dict[int, str] = {1: 'From January 2027, all employees in Mauritius wil
     'chairmanship of the Prime Minister. In the end the Cabinet decides, and the amount applies from January.',
  4: 'Every year, the dispute is about three questions. Which inflation figure applies? A fixed amount or a '
     'percentage? And up to what salary is it paid?',
- 5: 'In 2023, there was a flat 1,000 rupees a month. In 2024, it was ten per cent of basic pay, with a maximum of '
-    '2,000 rupees. In 2025 came 610 rupees and in 2026 then 635 rupees, each time only up to a basic salary of '
-    '50,000 rupees.',
+ 5: 'A look back, in rupees a month. In 2023, there was a flat 1,000. In 2024, it was ten per cent of basic pay, '
+    'with a maximum of 2,000. In 2025 came 610 and in 2026 then 635, each time only up to a basic salary of 50,000 '
+    'rupees.',
  6: 'The compensation for 2026 went to 409,400 employees, which is 88 per cent of all employees. It cost the state '
     'and businesses around 3.38 billion rupees a year.',
  7: 'In the round for 2027, inflation was put at 4.7 per cent. The unions doubted the figure and demanded 1,200 to '
@@ -480,7 +480,7 @@ TEXT_EN: dict[int, str] = {1: 'From January 2027, all employees in Mauritius wil
      'private sector.',
  11: 'Basic pensions will also rise on 1 January, by 4.7 per cent. That is a rounded 735 rupees a month for more '
      'than 320,000 recipients.',
- 12: 'Reactions differ. The chamber of commerce considers the amount a substantial burden, especially for small and '
+ 12: 'The reactions are mixed. The chamber of commerce considers the amount a substantial burden, especially for small and '
      'medium-sized businesses, and calls for temporary support. The trade union confederation CTSP welcomes the fact '
      'that higher salaries also receive the compensation.',
  13: 'But the CTSP has a warning. If the CSG allowance is removed in June 2027 as announced, minimum-wage earners '
@@ -501,9 +501,9 @@ TEXT_FR: dict[int, str] = {1: 'À partir de janvier 2027, tous les salariés de 
     'de janvier.',
  4: "Chaque année, le débat porte sur trois questions. Quel taux d'inflation retenir ? Un montant fixe ou un "
     "pourcentage ? Et jusqu'à quel salaire la compensation est-elle versée ?",
- 5: "En 2023, il y a eu 1 000 roupies forfaitaires par mois. En 2024, c'était dix pour cent du salaire de base, avec "
-    'un maximum de 2 000 roupies. En 2025 ont suivi 610 roupies, puis 635 roupies en 2026, à chaque fois seulement '
-    "jusqu'à un salaire de base de 50 000 roupies.",
+ 5: "Un retour en arrière, en roupies par mois. En 2023, il y a eu 1 000 forfaitaires. En 2024, c'était dix pour "
+    'cent du salaire de base, avec un maximum de 2 000. En 2025 ont suivi 610, puis 635 en 2026, à chaque fois '
+    "seulement jusqu'à un salaire de base de 50 000 roupies.",
  6: 'La compensation pour 2026 a été versée à 409 400 salariés, soit 88 pour cent des employés. Elle a coûté à '
     "l'État et aux entreprises environ 3,38 milliards de roupies par an.",
  7: "Pour 2027, l'inflation a été estimée à 4,7 pour cent. Les syndicats ont contesté ce chiffre et réclamé 1 200 à "
@@ -554,7 +554,7 @@ UI_EN: dict[str, str] = {'Lohnausgleich 2027': 'Salary compensation 2027',
  'JANUAR': 'JANUARY',
  'Drei Streitfragen': 'Three points of dispute',
  'Die Zahl': 'The figure',
- 'Welche Inflationszahl gilt?': 'Which inflation figure applies?',
+ 'Welche Zahl gilt für die Teuerung?': 'Which inflation figure applies?',
  'Die Form': 'The form',
  'Fester Betrag oder Prozentsatz?': 'A fixed amount or a percentage?',
  'Die Grenze': 'The ceiling',
@@ -646,7 +646,7 @@ UI_FR: dict[str, str] = {'Lohnausgleich 2027': 'Compensation salariale 2027',
  'JANUAR': 'JANVIER',
  'Drei Streitfragen': 'Trois points de désaccord',
  'Die Zahl': 'Le chiffre',
- 'Welche Inflationszahl gilt?': "Quel taux d'inflation retenir ?",
+ 'Welche Zahl gilt für die Teuerung?': "Quel taux d'inflation retenir ?",
  'Die Form': 'La forme',
  'Fester Betrag oder Prozentsatz?': 'Un montant fixe ou un pourcentage ?',
  'Die Grenze': 'Le plafond',
