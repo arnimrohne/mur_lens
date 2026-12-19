@@ -26,20 +26,20 @@ DOSSIER_URL = 'https://gazet.morisyen.de/dossier/lohnausgleich'
 # Einsatzzeiten der Grafiken je Szene (Sekunden ab Szenenbeginn, an der deutschen Tonspur); lernvideo.T bildet sie über
 # ANKER auf EN/FR ab.
 CUES: dict[int, list[float]] = {
-    1: [0.5, 2.0, 4.0, 8.0, 12.0],
-    2: [0.5, 1.5, 4.0, 7.0],
-    3: [0.5, 3.0, 6.0, 9.0, 13.0, 16.0],
-    4: [0.5, 3.0, 5.0, 7.0],
-    5: [0.5, 0.8, 4.0, 8.0, 10.0, 12.0],
-    6: [0.5, 2.0, 5.0, 7.0],
-    7: [0.5, 5.0, 10.0],
-    8: [0.5, 2.0, 6.0, 9.0],
-    9: [0.5, 3.0, 4.5, 6.0, 8.0],
-    10: [0.5, 1.5, 4.0, 7.0],
-    11: [0.5, 3.0, 5.0, 8.0],
-    12: [0.5, 3.0, 11.0],
-    13: [0.5, 2.0, 7.0, 9.0],
-    15: [0.5, 3.8, 0.9, 5.6],
+    1: [0.5, 5.2, 7.8, 11.4, 15.2],
+    2: [0.5, 1.7, 4.0, 7.2],
+    3: [0.5, 3.3, 7.6, 12.2, 17.0, 19.3],
+    4: [0.5, 3.9, 6.4, 9.5],
+    5: [0.5, 3.7, 7.6, 13.6, 16.5, 18.9],
+    6: [0.5, 3.7, 6.6, 11.5],
+    7: [0.5, 7.4, 14.6],
+    8: [0.5, 4.2, 10.0, 12.0],
+    9: [0.5, 4.3, 5.4, 6.8, 8.7],
+    10: [0.5, 0.9, 6.6, 9.5],
+    11: [0.5, 3.3, 6.6, 9.7],
+    12: [0.5, 3.9, 11.8],
+    13: [0.5, 3.9, 9.9, 12.1],
+    15: [0.5, 3.7, 0.9, 4.6],
 }
 
 
@@ -528,7 +528,17 @@ TEXT_FR: dict[int, str] = {1: 'À partir de janvier 2027, tous les salariés de 
 
 TEXTE: dict[str, dict[int, str]] = {'en': TEXT_EN, 'fr': TEXT_FR}
 # Wort-Anker je Szene (deutsches, englisches, französisches Wort); siehe lernvideos/strom.py
-ANKER: dict[int, list[tuple[str, str, str]]] = {}
+ANKER: dict[int, list[tuple[str, str, str]]] = {
+    1: [('1', 'one', '1000')],
+    5: [('folgten', 'came', 'suivi'), ('2026', '2026', '635'), ('jeweils', 'each', 'chaque')],
+    6: [('409', '409', '409'), ('88', '88', '88'), ('rund', 'around', 'environ')],
+    8: [('835', '835', '835'), ('1000', '1000', '1000')],
+    9: [('öffentlichen', 'public', 'public'), ('privaten', 'private', 'privé'), ('Gehaltsgrenze', 'salary', 'plafond')],
+    10: [('Milliarden', 'billion', 'milliards'), ('4', '4', '4')],
+    11: [('4', '4', '4'), ('735', '735', '735'), ('320', '320', '320')],
+    13: [('CSG', 'CSG', 'allocation'), ('Mindestlohn', 'minimum', 'minimum'), ('1255', '1', '1255')],
+    15: [('Dossier', 'explainer', 'dossier')],
+}
 
 UI_EN: dict[str, str] = {'Lohnausgleich 2027': 'Salary compensation 2027',
  'für alle': 'for all',
@@ -646,7 +656,7 @@ UI_FR: dict[str, str] = {'Lohnausgleich 2027': 'Compensation salariale 2027',
  'JANUAR': 'JANVIER',
  'Drei Streitfragen': 'Trois points de désaccord',
  'Die Zahl': 'Le chiffre',
- 'Welche Zahl gilt für die Teuerung?': "Quel taux d'inflation retenir ?",
+ 'Welche Zahl gilt für die Teuerung?': "Quel taux d'inflation ?",
  'Die Form': 'La forme',
  'Fester Betrag oder Prozentsatz?': 'Un montant fixe ou un pourcentage ?',
  'Die Grenze': 'Le plafond',
