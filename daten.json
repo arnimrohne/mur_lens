@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-19T17:20:00+04:00",
- "laeufe": 136,
+ "stand": "2026-12-19T21:35:00+04:00",
+ "laeufe": 137,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -8832,12 +8832,60 @@
   {
    "id": "dorfratswahlen",
    "rubrik": "politik",
-   "status": "archiv",
+   "status": "aktiv",
    "gewicht": 4,
-   "titel": "Dorfratswahlen könnten bis August 2027 verschoben werden",
+   "titel": "Dorfratswahlen auf 22. August 2027 verschoben, zehn neue Dorfräte",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-04T12:00:00+04:00",
+   "aktualisiert": "2026-12-19T15:56:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-19T15:56:00+04:00",
+     "nurDatum": false,
+     "titel": "Dorfratswahlen auf 22. August 2027 verschoben, zehn neue Dorfräte",
+     "text": "Das Parlament hat am Donnerstag eine Änderung des Local Government Act gebilligt. Danach finden die Dorfratswahlen am 22. August 2027 statt. Zugleich sollen zehn neue Dorfräte entstehen, sodass die Zahl von 130 auf 140 steigt. Die Wahllisten und Wahlbezirke müssen dafür neu erstellt werden. Der Minister Ranjiv Woochit hat die Änderungen angekündigt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/elections-villageoises-renvoyees-au-22-aout-2027-creation-de-10-nouveaux-conseils-de-village/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Élections villageoises reportées au 22 août 2027, dix nouveaux conseils",
+       "text": "Le Parlement a adopté jeudi un amendement au Local Government Act. Les élections villageoises sont reportées au 22 août 2027. Dix nouveaux Conseils de village doivent être créés, ce qui porterait leur nombre de 130 à 140. Les délimitations, les listes électorales et les centres de vote doivent être révisés. Le ministre Ranjiv Woochit a annoncé ces changements."
+      },
+      "en": {
+       "titel": "Village council elections moved to 22 August 2027, ten new councils",
+       "text": "Parliament adopted an amendment to the Local Government Act on Thursday. Village council elections are postponed to 22 August 2027. Ten new village councils are to be created, raising the number from 130 to 140. Boundaries, electoral rolls and polling centres must be revised. Minister Ranjiv Woochit announced the changes."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Dorfratswahlen auf Mauritius sind auf den 22. August 2027 verschoben. Das hat das Parlament am Donnerstag mit einer Gesetzesänderung beschlossen. Außerdem sollen zehn neue Dorfräte entstehen, so dass es 140 statt 130 gibt. Dafür müssen Wahlbezirke und Wählerlisten neu erstellt werden. Zuvor war die Wahl für Dezember geplant.",
+       "stichpunkte": [
+        "Dorfratswahlen am 22. August 2027",
+        "Zehn neue Dorfräte, insgesamt 140",
+        "Wählerlisten und Bezirke werden neu erstellt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les élections villageoises à Maurice sont reportées au 22 août 2027. Le Parlement a adopté jeudi un amendement en ce sens. Dix nouveaux Conseils de village doivent être créés, pour un total de 140 au lieu de 130. Les délimitations et les listes électorales doivent être révisées.",
+       "stichpunkte": [
+        "Élections villageoises le 22 août 2027",
+        "Dix nouveaux conseils, 140 au total",
+        "Listes électorales et délimitations révisées"
+       ]
+      },
+      "en": {
+       "sprechtext": "Village council elections in Mauritius are postponed to August 22, 2027. Parliament adopted an amendment on Thursday. Ten new village councils are to be created, making 140 instead of 130. Boundaries and electoral rolls must be revised.",
+       "stichpunkte": [
+        "Village elections on August 22, 2027",
+        "Ten new councils, 140 in total",
+        "Electoral rolls and boundaries revised"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-04T12:00:00+04:00",
      "nurDatum": true,
@@ -8886,7 +8934,9 @@
       }
      }
     }
-   ]
+   ],
+   "ort": "Mauritius",
+   "dossier": "dorfratswahlen"
   },
   {
    "id": "pflegeheime-regeln",
@@ -10485,10 +10535,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-19T17:20:00+04:00",
-  "de": "Am Samstagvormittag ist ein Schiff mit rund 360 Kilo mutmaßlichem Crystal Meth in Port-Louis angekommen; der Straßenwert liegt bei rund 5,4 Milliarden Rupien. Das Kabinett hat Erleichterungen für kleine Ökostromanlagen gebilligt. Neue Meldungen gab es seitdem kaum.",
-  "fr": "Samedi matin, un boutre transportant environ 360 kilos de crystal meth présumée est arrivé à Port-Louis ; la valeur de rue est estimée à 5,4 milliards de roupies. Le Conseil des ministres a approuvé un allègement pour les petites installations renouvelables. Peu de nouveautés depuis.",
-  "en": "On Saturday morning, a dhow carrying about 360 kg of suspected crystal meth reached Port Louis, with a street value of about Rs 5.4 billion. Cabinet approved easier rules for small renewable installations. Little new has been reported since."
+  "zeit": "2026-12-19T21:35:00+04:00",
+  "de": "Das Parlament hat die Dorfratswahlen auf den 22. August 2027 verschoben und zehn neue Dorfräte beschlossen. Die Lohnkompensation 2027 bleibt nach Angaben der Gewerkschaft für Mindestlohnempfänger unzureichend. Ein Drogenfund mit 360 Kilo Crystal Meth wurde in Port-Louis an Land gebracht.",
+  "fr": "Le Parlement a reporté les élections villageoises au 22 août 2027 et voté la création de dix nouveaux conseils. Selon le syndicat CTSP, la compensation salariale de 1 000 roupies ne suffit pas aux salariés au salaire minimum. À Port-Louis, un bateau avec environ 360 kilos de crystal meth présumée a été amené à quai.",
+  "en": "Parliament has postponed village council elections to 22 August 2027 and approved ten new councils. According to the CTSP union, the Rs 1,000 wage compensation is not enough for minimum-wage earners. A boat carrying about 360 kg of suspected crystal meth was brought into Port Louis."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
