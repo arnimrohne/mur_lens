@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 20.327891156462584,
+  "saetze": [
+   [
+    0.5,
+    6.8854875283446715,
+    "Ab Januar 2027 bekommen alle Beschäftigten auf Mauritius 1.000 Rupien mehr im Monat."
+   ],
+   [
+    7.685487528344671,
+    10.529931972789115,
+    "Das hat die Regierung am 18. Dezember beschlossen."
+   ],
+   [
+    11.329931972789115,
+    14.336916099773243,
+    "Was ist dieser Lohnausgleich, und wie kommt er zustande?"
+   ],
+   [
+    15.136916099773241,
+    18.927936507936508,
+    "Stand: 19. Dezember 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 20.327891156462584,
+  "dauer": 13.441859410430839,
+  "saetze": [
+   [
+    0.5,
+    3.1238548752834463,
+    "Der Lohnausgleich soll die Teuerung ausgleichen."
+   ],
+   [
+    3.9238548752834466,
+    6.30390022675737,
+    "Er ist kein Lohnabschluss im üblichen Sinn."
+   ],
+   [
+    7.10390022675737,
+    12.641859410430838,
+    "Der Arbeitsminister spricht von einem Ausgleich für verlorene Kaufkraft, nicht von einer Gehaltsrevision."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 33.76975056689342,
+  "dauer": 21.601496598639454,
+  "saetze": [
+   [
+    0.5,
+    2.554965986394558,
+    "Das Verfahren wiederholt sich jedes Jahr."
+   ],
+   [
+    3.354965986394558,
+    6.872789115646259,
+    "Ende November nennt das Statistikamt die Teuerungsrate."
+   ],
+   [
+    7.672789115646259,
+    11.109342403628117,
+    "Dann reichen Gewerkschaften und Arbeitgeber ihre Vorschläge ein."
+   ],
+   [
+    11.909342403628118,
+    16.146984126984126,
+    "Im Dezember tagen alle drei Seiten unter Vorsitz des Premierministers."
+   ],
+   [
+    16.946984126984127,
+    20.801496598639453,
+    "Am Ende entscheidet der Ministerrat, und der Betrag gilt ab Januar."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 55.37124716553288,
+  "dauer": 12.670748299319728,
+  "saetze": [
+   [
+    0.5,
+    2.891655328798186,
+    "Gestritten wird jedes Jahr über drei Fragen."
+   ],
+   [
+    3.691655328798186,
+    5.595691609977324,
+    "Welche Zahl gilt für die Teuerung?"
+   ],
+   [
+    6.395691609977324,
+    8.473877551020408,
+    "Fester Betrag oder Prozentsatz?"
+   ],
+   [
+    9.273877551020409,
+    11.27079365079365,
+    "Und bis zu welchem Gehalt wird gezahlt?"
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 68.04199546485262,
+  "dauer": 23.657551020408164,
+  "saetze": [
+   [
+    0.5,
+    2.810385487528345,
+    "Ein Blick zurück, in Rupien pro Monat."
+   ],
+   [
+    3.6103854875283448,
+    6.582539682539683,
+    "2023 gab es pauschal 1.000."
+   ],
+   [
+    7.382539682539683,
+    12.514149659863945,
+    "2024 waren es zehn Prozent des Grundgehalts, höchstens 2.000."
+   ],
+   [
+    13.314149659863945,
+    22.857551020408163,
+    "2025 folgten 610 und 2026 dann 635, jeweils nur bis zu einem Grundgehalt von 50.000 Rupien."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 91.69954648526078,
+  "dauer": 15.540589569160998,
+  "saetze": [
+   [
+    0.5,
+    8.696643990929704,
+    "Den Ausgleich für 2026 erhielten 409.400 Beschäftigte, das sind 88 Prozent der Arbeitnehmer."
+   ],
+   [
+    9.496643990929705,
+    14.14063492063492,
+    "Er kostete Staat und Betriebe rund 3,38 Milliarden Rupien im Jahr."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 107.24013605442178,
+  "dauer": 20.756145124716554,
+  "saetze": [
+   [
+    0.5,
+    6.351428571428571,
+    "In der Runde für 2027 wurde die Inflation mit 4,7 Prozent veranschlagt."
+   ],
+   [
+    7.151428571428571,
+    13.734285714285713,
+    "Die Gewerkschaften bezweifelten die Zahl und forderten 1.200 bis 1.700 Rupien im Monat."
+   ],
+   [
+    14.534285714285714,
+    19.956145124716553,
+    "Die Arbeitgeber mahnten zur Mäßigung und wollten die Grenze von 50.000 Rupien behalten."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 127.99628117913834,
+  "dauer": 19.07269841269841,
+  "saetze": [
+   [
+    0.5,
+    6.572018140589569,
+    "Bei 4,7 Prozent Inflation hätte der Ausgleich rund 835 Rupien betragen."
+   ],
+   [
+    7.372018140589569,
+    11.110430839002268,
+    "Die Regierung ging darüber hinaus und legte 1.000 Rupien fest."
+   ],
+   [
+    11.910430839002268,
+    18.27269841269841,
+    "Das entspricht 5,6 Prozent des Mindestlohns von 17.745 Rupien."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 147.06897959183672,
+  "dauer": 12.230068027210883,
+  "saetze": [
+   [
+    0.5,
+    7.657913832199546,
+    "Neu ist: Der Ausgleich gilt für alle Beschäftigten, im öffentlichen und im privaten Sektor, ohne Gehaltsgrenze."
+   ],
+   [
+    8.457913832199546,
+    11.430068027210883,
+    "Die Vorschläge der Privatwirtschaft wurden nicht übernommen."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 159.29904761904763,
+  "dauer": 13.129478458049887,
+  "saetze": [
+   [
+    0.5,
+    5.492290249433107,
+    "Den Ausgleich erhalten rund 469.600 Beschäftigte."
+   ],
+   [
+    6.2922902494331066,
+    12.329478458049886,
+    "Die Kosten liegen bei 6,4 Milliarden im Jahr, davon 4,6 Milliarden in der Privatwirtschaft."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 172.4285260770975,
+  "dauer": 13.160544217687075,
+  "saetze": [
+   [
+    0.5,
+    4.749251700680272,
+    "Auch die Grundrenten steigen zum 1. Januar, um 4,7 Prozent."
+   ],
+   [
+    5.549251700680272,
+    11.760589569160997,
+    "Das sind gerundet 735 Rupien im Monat für mehr als 320.000 Empfänger."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 185.5890702947846,
+  "dauer": 17.981360544217686,
+  "saetze": [
+   [
+    0.5,
+    2.961315192743764,
+    "Die Reaktionen fallen unterschiedlich aus."
+   ],
+   [
+    3.7613151927437642,
+    10.994331065759637,
+    "Die Handelskammer hält den Betrag für eine erhebliche Last, vor allem für kleine und mittlere Betriebe, und fordert eine befristete Hilfe."
+   ],
+   [
+    11.794331065759637,
+    17.181360544217686,
+    "Der Gewerkschaftsbund CTSP begrüßt, dass auch höhere Gehälter den Ausgleich erhalten."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 203.57043083900226,
+  "dauer": 16.817687074829934,
+  "saetze": [
+   [
+    0.5,
+    2.6014058956916095,
+    "Die CTSP hat aber eine Warnung."
+   ],
+   [
+    3.40140589569161,
+    15.417732426303854,
+    "Fällt die CSG-Zulage im Juni 2027 wie angekündigt weg, könnten Beschäftigte mit Mindestlohn trotz der 1.000 Rupien rund 1.255 Rupien im Monat verlieren."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 220.38811791383222,
+  "dauer": 11.905578231292518,
+  "saetze": [
+   [
+    0.5,
+    2.8684353741496595,
+    "Bekommen kleine Betriebe Hilfe vom Staat?"
+   ],
+   [
+    3.66843537414966,
+    5.990430839002268,
+    "Was geschieht mit der CSG-Zulage?"
+   ],
+   [
+    6.790430839002267,
+    10.50562358276644,
+    "Und bleibt es auch künftig bei einem Ausgleich ohne Gehaltsgrenze?"
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 232.29369614512473,
+  "dauer": 8.839818594104308,
+  "saetze": [
+   [
+    0.5,
+    6.339818594104308,
+    "Alle Zahlen, Quellen und neue Meldungen finden Sie im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]
