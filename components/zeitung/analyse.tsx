@@ -1,7 +1,8 @@
 'use client';
 
 import { Analytics } from '@vercel/analytics/next';
-import { useEffect } from 'react';
+import { usePathname } from 'next/navigation';
+import { useEffect, useRef } from 'react';
 
 /** Früher: Einwilligung zu Google Analytics im localStorage. */
 const ALTER_SCHLUESSEL = 'gazet-analyse';
@@ -33,5 +34,28 @@ function raeumeGoogleAnalyticsAuf(): void {
  */
 export function Analyse() {
   useEffect(raeumeGoogleAnalyticsAuf, []);
+  useEigeneZaehlung();
   return <Analytics />;
+}
+
+/**
+ * Eigene Zählung je Seitenaufruf (Tageszähler auf unserem Server, siehe /api/zaehler).
+ * Gesendet werden nur Pfad und verweisende Seite; nichts wird auf dem Gerät gespeichert.
+ */
+function useEigeneZaehlung() {
+  const pfad = usePathname();
+  const erster = useRef(true);
+  useEffect(() => {
+    // Beim ersten Aufruf zählt die verweisende Seite; danach ist es ein Wechsel innerhalb der Gazet.
+    const r = erster.current ? document.referrer : window.location.origin;
+    erster.current = false;
+    const daten = JSON.stringify({ p: window.location.pathname, r });
+    try {
+      if (!navigator.sendBeacon?.('/api/zaehler', daten)) {
+        void fetch('/api/zaehler', { method: 'POST', body: daten, keepalive: true }).catch(() => undefined);
+      }
+    } catch {
+      // Zählen ist nie wichtiger als die Seite.
+    }
+  }, [pfad]);
 }
