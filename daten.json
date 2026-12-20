@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-20T06:05:00+04:00",
- "laeufe": 138,
+ "stand": "2026-12-20T09:35:00+04:00",
+ "laeufe": 139,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -9967,13 +9967,61 @@
   {
    "id": "tamarind-falls-pumpstopp",
    "rubrik": "umwelt",
-   "titel": "Tamarind Falls: Wasserpumpen nach Algenbefund gestoppt",
+   "titel": "Tamarind Falls: Fragen zu Algen und Aufbereitung in La Marie",
    "status": "aktiv",
    "erstellt": "2026-12-17T12:00:00+04:00",
-   "aktualisiert": "2026-12-17T12:00:00+04:00",
+   "aktualisiert": "2026-12-20T03:12:00+04:00",
    "ort": "Black River",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-20T03:12:00+04:00",
+     "nurDatum": false,
+     "titel": "Tamarind Falls: Fragen zu Algen und Aufbereitung in La Marie",
+     "text": "Nach der Pumpenabschaltung wird das Wasser von Tamarind Falls nun möglicherweise mit Cyanobakterien in Verbindung gebracht. Die CWA führt die Verfärbung auf Algen zurück. Laut Quellen innerhalb der Behörde war das Wasser aber schon vor Projektbeginn grünlich. Ein Fachmann bezweifelt, dass die Anlage La Marie Giftstoffe aus Cyanobakterien entfernen kann. Die Angaben sind bisher nicht unabhängig überprüft.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/cwa-cyanobacteries-dans-leau-de-tamarind-falls/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Tamarind Falls : questions sur les algues et le traitement à La Marie",
+       "text": "Après l’arrêt du pompage, la présence de cyanobactéries est évoquée. La CWA attribue la couleur de l’eau aux algues, mais des sources internes affirment que l’eau était déjà verte avant le lancement du projet. Un spécialiste doute que la station de La Marie puisse éliminer les toxines de cyanobactéries. Ces informations n’ont pas encore été vérifiées de manière indépendante."
+      },
+      "en": {
+       "titel": "Tamarind Falls: questions over algae and treatment at La Marie",
+       "text": "After pumping was halted, cyanobacteria are now being discussed as a possible cause. The CWA attributes the colour to algae, but internal sources say the water was already green before the project began. A specialist doubts that the La Marie plant can remove cyanobacterial toxins. These claims have not yet been independently verified."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Beim Wasser von Tamarind Falls wird nun über Cyanobakterien diskutiert. Die CWA führt die Verfärbung auf Algen zurück. Quellen innerhalb der Behörde sagen, das Wasser sei schon vor Projektbeginn grünlich gewesen. Ein Fachmann bezweifelt, dass die Anlage La Marie Giftstoffe entfernen kann. Die Angaben sind noch nicht unabhängig geprüft.",
+       "stichpunkte": [
+        "Verdacht auf Cyanobakterien in Tamarind Falls",
+        "CWA sieht Algen, Quellen widersprechen",
+        "Zweifel an der Aufbereitung in La Marie"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Il est désormais question de cyanobactéries dans l’eau de Tamarind Falls. La CWA attribue la couleur de l’eau aux algues. Des sources internes affirment que l’eau était déjà verte avant le projet. Un spécialiste doute que la station de La Marie puisse éliminer les toxines. Ces informations n’ont pas encore été vérifiées.",
+       "stichpunkte": [
+        "Cyanobactéries suspectées à Tamarind Falls",
+        "La CWA évoque des algues, des sources contestent",
+        "Doutes sur le traitement à La Marie"
+       ]
+      },
+      "en": {
+       "sprechtext": "Cyanobacteria are now being discussed in the water from Tamarind Falls. The CWA attributes the colour to algae. Internal sources say the water was already green before the project. A specialist doubts that the La Marie plant can remove toxins. These claims have not yet been independently checked.",
+       "stichpunkte": [
+        "Cyanobacteria suspected in Tamarind Falls",
+        "CWA cites algae, sources dispute it",
+        "Doubts about treatment at La Marie"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-17T12:00:00+04:00",
      "nurDatum": true,
@@ -10595,10 +10643,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-20T06:05:00+04:00",
-  "de": "Die Regierung richtet eine Task Force für Cybersicherheit und künstliche Intelligenz ein. Die Lohnkompensation 2027 bleibt umstritten: Die Gewerkschaft CTSP warnt, dass 1.000 Rupien für Mindestlohnempfänger nicht reichen. Neue Meldungen gab es sonst kaum.",
-  "fr": "Le gouvernement met en place une Task Force sur la cybersécurité et l’intelligence artificielle. La compensation salariale 2027 reste contestée : la CTSP estime que 1 000 roupies ne suffisent pas aux salariés au salaire minimum. Peu de nouveautés par ailleurs.",
-  "en": "The government is setting up a task force on cybersecurity and artificial intelligence. The 2027 wage compensation remains contested, with the CTSP saying Rs 1,000 is not enough for minimum-wage earners. Little else is new."
+  "zeit": "2026-12-20T09:35:00+04:00",
+  "de": "Bei Tamarind Falls wird über Cyanobakterien im Wasser diskutiert; die CWA hat das Pumpen gestoppt. Die Regierung richtet eine Task Force für Cybersicherheit und künstliche Intelligenz ein. Die Lohnkompensation 2027 bleibt umstritten.",
+  "fr": "L’eau de Tamarind Falls fait l’objet de débats sur d’éventuelles cyanobactéries ; la CWA a arrêté le pompage. Le gouvernement met en place une Task Force sur la cybersécurité et l’intelligence artificielle. La compensation salariale 2027 reste contestée.",
+  "en": "Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. The government is setting up a task force on cybersecurity and artificial intelligence. The 2027 wage compensation remains contested."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
