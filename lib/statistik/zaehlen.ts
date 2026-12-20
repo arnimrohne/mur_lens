@@ -62,6 +62,13 @@ const QUELLEN: [RegExp, string][] = [
   [/(^|\.)(chatgpt\.com|openai\.com|claude\.ai|perplexity\.ai)$/, 'KI-Assistenten'],
 ];
 
+/** Kennzeichen ?via=… in Links aus eigenen Kanälen; nur bekannte Werte, sonst nichts. */
+const VIA: Record<string, string> = { whatsapp: 'WhatsApp', newsletter: 'Newsletter' };
+
+export function herkunftAusVia(via: unknown): string | undefined {
+  return typeof via === 'string' ? VIA[via.toLowerCase()] : undefined;
+}
+
 /** Herkunft aus dem Referrer: bekannte Dienste mit Namen, sonst der Hostname, ohne Referrer „direkt“. */
 export function herkunft(referrer: string, eigenerHost: string): { herkunft: string; intern: boolean } {
   let host = '';

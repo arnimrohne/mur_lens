@@ -1,6 +1,6 @@
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import type { Sprache } from '@/lib/zeitung/types';
-import { YOUTUBE_KANAL } from '@/lib/zeitung/seite';
+import { WHATSAPP_KANAL, YOUTUBE_KANAL } from '@/lib/zeitung/seite';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 
 interface FussLinksProps {
@@ -19,9 +19,26 @@ export function YouTubeSymbol() {
   );
 }
 
+/** Der Kanal ist deutschsprachig; auf FR/EN steht das dabei. */
+/** Schlichte Sprechblase in WhatsApp-Grün (kein Markenlogo nachgebaut). */
+function WhatsAppSymbol() {
+  return (
+    <svg className="gz-yt-symbol" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z" fill="#25D366" />
+      <path d="M8 9.2c0-.6.5-1.2 1-1.2h.6c.3 0 .5.2.6.4l.7 1.6c.1.3 0 .6-.2.8l-.5.5c.6 1.2 1.5 2.1 2.7 2.7l.5-.5c.2-.2.5-.3.8-.2l1.6.7c.2.1.4.3.4.6v.6c0 .6-.6 1-1.2 1C11.2 16.2 8 13 8 9.2z" fill="#FFFFFF" />
+    </svg>
+  );
+}
+
+const WHATSAPP_TEXT: Record<Sprache, string> = {
+  de: 'WhatsApp-Kanal',
+  fr: 'Chaîne WhatsApp (en allemand)',
+  en: 'WhatsApp channel (in German)',
+};
+
 const SO_ARBEITEN_WIR: Record<Sprache, string> = { de: 'So arbeiten wir', fr: 'Notre méthode', en: 'How we work' };
 
-/** Fußzeilen-Links: Impressum, Datenschutz, Nutzungsbedingungen, YouTube-Kanal, Newsletter. */
+/** Fußzeilen-Links: Impressum, Datenschutz, Nutzungsbedingungen, YouTube- und WhatsApp-Kanal, Newsletter. */
 export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLinksProps) {
   return (
     <p className="gz-fuss-links">
@@ -34,6 +51,12 @@ export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLin
         <a className="gz-yt-link" href={YOUTUBE_KANAL} rel="noopener">
           <YouTubeSymbol />
           {texte.youtube}
+        </a>
+      )}
+      {WHATSAPP_KANAL && (
+        <a className="gz-yt-link" href={WHATSAPP_KANAL} rel="noopener">
+          <WhatsAppSymbol />
+          {WHATSAPP_TEXT[sprache]}
         </a>
       )}
     </p>
