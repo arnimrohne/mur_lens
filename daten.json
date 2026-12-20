@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-20T15:50:00+04:00",
- "laeufe": 141,
+ "stand": "2026-12-20T17:20:00+04:00",
+ "laeufe": 142,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -10136,7 +10136,7 @@
    "id": "rodrigues-regionalwahl-2027",
    "rubrik": "politik",
    "titel": "Rodrigues: Regionalversammlung aufgelöst, Wahl am 7. Februar 2027",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-17T17:14:00+04:00",
    "aktualisiert": "2026-12-17T17:14:00+04:00",
    "ort": "Rodrigues",
@@ -10592,6 +10592,66 @@
      }
     }
    ]
+  },
+  {
+   "id": "hitzewelle-dezember-2026",
+   "rubrik": "umwelt",
+   "titel": "Hitzewelle ab Montag: Gesundheitsministerium ruft zur Vorsicht auf",
+   "status": "aktiv",
+   "erstellt": "2026-12-20T12:28:00+04:00",
+   "aktualisiert": "2026-12-20T12:28:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-20T12:28:00+04:00",
+     "nurDatum": false,
+     "titel": "Hitzewelle ab Montag: Gesundheitsministerium ruft zur Vorsicht auf",
+     "text": "Ab Montag, dem 21. Dezember, soll eine heiße und feuchte Phase mit Höchstwerten bis 36 Grad an der Küste folgen. Nachts werden rund 27 Grad erwartet. Das Gesundheitsministerium empfiehlt, regelmäßig zu trinken, körperliche Anstrengung in der Mittagshitze zu meiden und Kinder, Ältere sowie Schwangere besonders zu schützen. Bei Hitzeerschöpfung soll man sich an medizinische Hilfe wenden.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/forte-chaleur-des-lundi-le-ministere-de-la-sante-appelle-a-la-vigilance/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Forte chaleur dès lundi : le ministère de la Santé appelle à la vigilance",
+       "text": "À partir de lundi 21 décembre, un épisode chaud et humide est attendu, avec des maximales pouvant atteindre 36 °C sur le littoral et des minimales autour de 27 °C. Le ministère de la Santé recommande de boire régulièrement, d’éviter les efforts aux heures chaudes et de protéger les enfants, les personnes âgées et les femmes enceintes. En cas d’épuisement, il faut consulter."
+      },
+      "en": {
+       "titel": "Heatwave from Monday: Health Ministry urges caution",
+       "text": "From Monday 21 December a hot, humid spell is expected, with maxima up to 36 °C on the coast and minima around 27 °C. The Health Ministry advises regular drinking, avoiding exertion in the hottest hours and protecting children, older people and pregnant women. Anyone with heat exhaustion should seek medical help."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ab Montag, dem 21. Dezember, wird es in Mauritius heiß und feucht. An der Küste sind bis 36 Grad möglich, nachts rund 27 Grad. Das Gesundheitsministerium rät, viel zu trinken und in der Mittagshitze nicht zu arbeiten. Kinder, Ältere und Schwangere sollen besonders geschützt werden.",
+       "stichpunkte": [
+        "Hitze ab Montag, 21. Dezember",
+        "Bis 36 Grad an der Küste",
+        "Ministerium: viel trinken, Risikogruppen schützen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À partir de lundi 21 décembre, un épisode chaud et humide touche Maurice. Le littoral pourrait atteindre 36 degrés, avec environ 27 degrés la nuit. Le ministère de la Santé conseille de boire régulièrement et de protéger les enfants, les personnes âgées et les femmes enceintes.",
+       "stichpunkte": [
+        "Chaleur à partir du lundi 21 décembre",
+        "Jusqu’à 36 degrés sur le littoral",
+        "Hydratation et protection des publics fragiles"
+       ]
+      },
+      "en": {
+       "sprechtext": "From Monday, December 21, a hot and humid spell reaches Mauritius. The coast could reach 36 degrees, with about 27 at night. The Health Ministry advises drinking regularly and protecting children, older people and pregnant women.",
+       "stichpunkte": [
+        "Heat from Monday, December 21",
+        "Up to 36 degrees on the coast",
+        "Hydration and protection for vulnerable groups"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -10643,10 +10703,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-20T15:50:00+04:00",
-  "de": "Bei Tamarind Falls wird über Cyanobakterien im Wasser diskutiert; die CWA hat das Pumpen gestoppt. Die Regierung richtet eine Task Force für Cybersicherheit und künstliche Intelligenz ein. Neue Meldungen aus Mauritius gab es seit dem Morgen nicht.",
-  "fr": "L’eau de Tamarind Falls fait l’objet de débats sur d’éventuelles cyanobactéries ; la CWA a arrêté le pompage. Le gouvernement met en place une Task Force sur la cybersécurité et l’intelligence artificielle. Pas de nouvelles locales depuis le matin.",
-  "en": "Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. The government is setting up a task force on cybersecurity and artificial intelligence. No new local reports since the morning."
+  "zeit": "2026-12-20T17:20:00+04:00",
+  "de": "Ab Montag wird eine heiße Phase mit bis zu 36 Grad an der Küste erwartet; das Gesundheitsministerium ruft zur Vorsicht auf. Bei Tamarind Falls wird über Cyanobakterien diskutiert, die CWA hat das Pumpen gestoppt. Die Regierung richtet eine Task Force für Cybersicherheit und künstliche Intelligenz ein.",
+  "fr": "Une période chaude est attendue à partir de lundi, avec jusqu’à 36 °C sur le littoral ; le ministère de la Santé appelle à la vigilance. L’eau de Tamarind Falls fait débat, la CWA a arrêté le pompage. Le gouvernement met en place une Task Force sur la cybersécurité et l’IA.",
+  "en": "A hot spell is expected from Monday, with up to 36 °C on the coast, and the Health Ministry urges caution. Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. The government is setting up a task force on cybersecurity and AI."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
