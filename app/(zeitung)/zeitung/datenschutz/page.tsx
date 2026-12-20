@@ -49,7 +49,8 @@ export default function DatenschutzSeite() {
         Damit wir die Entwicklung der Leserzahlen über längere Zeit verfolgen können, zählen wir Seitenaufrufe
         zusätzlich selbst. Beim Aufruf einer Seite sendet Ihr Browser die Adresse der Seite und der verweisenden
         Seite an unseren Server. Daraus werden ausschließlich Tagessummen gebildet: Anzahl der Aufrufe je Seite,
-        Art der Herkunft (zum Beispiel Suchmaschine, soziales Netzwerk oder direkter Aufruf), Land, Gerätetyp
+        Art der Herkunft (zum Beispiel Suchmaschine, soziales Netzwerk oder direkter Aufruf), Land, ungefähre
+        Stadt (von unserem Hoster aus der IP-Adresse abgeleitet, die IP-Adresse selbst wird nicht gespeichert), Gerätetyp
         (Handy, Tablet, Computer) und Sprachfassung. IP-Adressen, vollständige Browserkennungen oder sonstige
         Merkmale, die einzelne Personen wiedererkennbar machen, werden nicht gespeichert; es werden keine Cookies
         gesetzt und nichts auf Ihrem Gerät gespeichert.

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { abTag, alsCsv, rangliste, verlauf } from '@/lib/statistik/auswertung';
 import type { TagesZahlen } from '@/lib/statistik/speicher';
-import { felder, geraet, herkunft, istBot, mauritiusTag, seiteUndSprache } from '@/lib/statistik/zaehlen';
+import { felder, geraet, herkunft, istBot, mauritiusTag, seiteUndSprache, stadt } from '@/lib/statistik/zaehlen';
 
 describe('zählen', () => {
   it('normalisiert Pfade und Sprache, Unbekanntes wird „andere“', () => {
@@ -28,17 +28,25 @@ describe('zählen', () => {
     expect(mauritiusTag(Date.parse('2026-12-20T21:00:00Z'))).toBe('2026-12-21');
   });
 
-  it('Herkunft und Land nur bei Besuchen', () => {
-    const basis = { tag: '2026-12-20', seite: '/', herkunft: 'Google', land: 'DE', geraet: 'Handy', sprache: 'de' };
+  it('Stadt aus dem Vercel-Kopf', () => {
+    expect(stadt('MU', 'Port%20Louis')).toBe('MU|Port Louis');
+    expect(stadt('DE', 'M%C3%BCnchen')).toBe('DE|München');
+    expect(stadt('DE', null)).toBe('DE|?');
+    expect(stadt('FR', '%E0%A4%A')).toBe('FR|?');
+    expect(stadt('FR', 'a%7Cb%3Ac')).toBe('FR|abc');
+  });
+
+  it('Herkunft, Land und Stadt nur bei Besuchen', () => {
+    const basis = { tag: '2026-12-20', seite: '/', herkunft: 'Google', land: 'DE', stadt: 'DE|Berlin', geraet: 'Handy', sprache: 'de' };
     expect(felder({ ...basis, besuch: false })).not.toContain('herkunft:Google');
-    expect(felder({ ...basis, besuch: true })).toEqual(expect.arrayContaining(['besuche', 'herkunft:Google', 'land:DE']));
+    expect(felder({ ...basis, besuch: true })).toEqual(expect.arrayContaining(['besuche', 'herkunft:Google', 'land:DE', 'stadt:DE|Berlin']));
   });
 });
 
 describe('auswertung', () => {
   const tag = (t: string, aufrufe: number, seiten: Record<string, number>): TagesZahlen => ({
     tag: t, aufrufe, besuche: Math.floor(aufrufe / 2),
-    merkmale: { seite: seiten, herkunft: {}, land: {}, geraet: {}, sprache: {} },
+    merkmale: { seite: seiten, herkunft: {}, land: {}, stadt: {}, geraet: {}, sprache: {} },
   });
   const tage = [tag('2026-11-30', 4, { '/': 4 }), tag('2026-12-19', 10, { '/': 6, '/thema/a': 4 })];
 

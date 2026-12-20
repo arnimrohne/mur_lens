@@ -65,6 +65,12 @@ function Verlauf({ punkte }: { punkte: Punkt[] }) {
   );
 }
 
+function stadtName(wert: string): string {
+  const [code, name] = wert.split('|');
+  const landName = code === '??' ? 'unbekannt' : LAENDER.of(code) ?? code;
+  return !name || name === '?' ? `unbekannt (${landName})` : `${name} (${landName})`;
+}
+
 function Liste({ titel, eintraege, name }: { titel: string; eintraege: [string, number][]; name?: (wert: string) => string }) {
   const gesamt = eintraege.reduce((s, [, n]) => s + n, 0) || 1;
   const max = eintraege[0]?.[1] || 1;
@@ -112,7 +118,7 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
       <h1>Statistik</h1>
       <p className="gz-statistik-hinweis">
         Eigene Zählung ohne Cookies, Stand {heute} (Tage nach Mauritius-Zeit). Ein Besuch = Aufruf von außerhalb der
-        Gazet; Herkunft und Land werden nur für Besuche gezählt.
+        Gazet; Herkunft, Land und Stadt werden nur für Besuche gezählt. Die Stadt ist ungefähr (bei Handys oft der Sitz des Mobilfunkanbieters).
       </p>
       {!verbunden && <p className="gz-statistik-leer">Die Datenbank ist noch nicht verbunden (Upstash in Vercel).</p>}
 
@@ -141,6 +147,7 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
         <Liste titel="Meistgelesen" eintraege={rangliste(tage, 'seite', 20)} name={seitenName} />
         <Liste titel="Herkunft" eintraege={rangliste(tage, 'herkunft')} />
         <Liste titel="Länder" eintraege={rangliste(tage, 'land')} name={(c) => (c === '??' ? 'unbekannt' : LAENDER.of(c) ?? c)} />
+        <Liste titel="Städte" eintraege={rangliste(tage, 'stadt', 20)} name={stadtName} />
         <Liste titel="Geräte" eintraege={rangliste(tage, 'geraet')} />
         <Liste titel="Sprachen" eintraege={rangliste(tage, 'sprache')} name={(s) => SPRACHEN[s] ?? s} />
       </div>
