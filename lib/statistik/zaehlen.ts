@@ -1,10 +1,10 @@
 /**
  * Eigene Reichweitenmessung ohne Cookies: Jeder Seitenaufruf erhöht nur Tageszähler
- * (Seite, Herkunft, Land, Gerät, Sprache). Keine IP-Adresse, keine Kennung, nichts auf dem Gerät.
+ * (Seite, Herkunft, Land, Stadt, Gerät, Sprache). Keine IP-Adresse, keine Kennung, nichts auf dem Gerät.
  */
 
-export type Merkmal = 'seite' | 'herkunft' | 'land' | 'geraet' | 'sprache';
-export const MERKMALE: Merkmal[] = ['seite', 'herkunft', 'land', 'geraet', 'sprache'];
+export type Merkmal = 'seite' | 'herkunft' | 'land' | 'stadt' | 'geraet' | 'sprache';
+export const MERKMALE: Merkmal[] = ['seite', 'herkunft', 'land', 'stadt', 'geraet', 'sprache'];
 
 export interface Aufruf {
   tag: string;
@@ -13,6 +13,8 @@ export interface Aufruf {
   seite: string;
   herkunft: string;
   land: string;
+  /** „DE|Berlin“; ungefähr, aus der IP-Adresse von Vercel ermittelt (die IP selbst wird nicht gespeichert). */
+  stadt: string;
   geraet: string;
   sprache: string;
 }
@@ -90,9 +92,21 @@ export function land(code: string | null): string {
   return code && /^[A-Z]{2}$/.test(code) ? code : '??';
 }
 
+/** Stadt aus dem Vercel-Kopf (URL-kodiert) als „LAND|Stadt“; unbekannt = „LAND|?“. */
+export function stadt(landCode: string, kopf: string | null): string {
+  let name = '';
+  try {
+    name = decodeURIComponent(kopf ?? '');
+  } catch {
+    name = '';
+  }
+  name = name.replace(/[\u0000-\u001f|:]/g, '').trim().slice(0, 60);
+  return `${landCode}|${name || '?'}`;
+}
+
 /** Felder, die für einen Aufruf im Tages-Hash hochgezählt werden. */
 export function felder(a: Aufruf): string[] {
   const liste = ['aufrufe', `seite:${a.seite}`, `sprache:${a.sprache}`, `geraet:${a.geraet}`];
-  if (a.besuch) liste.push('besuche', `herkunft:${a.herkunft}`, `land:${a.land}`);
+  if (a.besuch) liste.push('besuche', `herkunft:${a.herkunft}`, `land:${a.land}`, `stadt:${a.stadt}`);
   return liste;
 }

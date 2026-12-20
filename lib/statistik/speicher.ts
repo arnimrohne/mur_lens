@@ -36,7 +36,7 @@ export interface TagesZahlen {
 }
 
 function leer(tag: string): TagesZahlen {
-  return { tag, aufrufe: 0, besuche: 0, merkmale: { seite: {}, herkunft: {}, land: {}, geraet: {}, sprache: {} } };
+  return { tag, aufrufe: 0, besuche: 0, merkmale: { seite: {}, herkunft: {}, land: {}, stadt: {}, geraet: {}, sprache: {} } };
 }
 
 /** Alle Tage ab `ab` (JJJJ-MM-TT, leer = alle), aufsteigend. */

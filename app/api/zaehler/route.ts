@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 
 import { zaehleAufruf } from '@/lib/statistik/speicher';
-import { geraet, herkunft, istBot, land, mauritiusTag, seiteUndSprache } from '@/lib/statistik/zaehlen';
+import { geraet, herkunft, istBot, land, mauritiusTag, stadt, seiteUndSprache } from '@/lib/statistik/zaehlen';
 import { SEITEN_HOST } from '@/lib/zeitung/seite';
 
 export const dynamic = 'force-dynamic';
@@ -19,13 +19,15 @@ export async function POST(anfrage: Request): Promise<Response> {
     const pfad = typeof roh.p === 'string' ? roh.p : '/';
     const { seite, sprache } = seiteUndSprache(pfad);
     const quelle = herkunft(typeof roh.r === 'string' ? roh.r : '', SEITEN_HOST);
+    const landCode = land(anfrage.headers.get('x-vercel-ip-country'));
     await zaehleAufruf({
       tag: mauritiusTag(Date.now()),
       besuch: !quelle.intern,
       seite,
       sprache,
       herkunft: quelle.herkunft,
-      land: land(anfrage.headers.get('x-vercel-ip-country')),
+      land: landCode,
+      stadt: stadt(landCode, anfrage.headers.get('x-vercel-ip-city')),
       geraet: geraet(ua),
     });
   } catch (fehler) {
