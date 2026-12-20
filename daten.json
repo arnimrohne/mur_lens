@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-20T17:20:00+04:00",
- "laeufe": 142,
+ "stand": "2026-12-20T21:40:00+04:00",
+ "laeufe": 143,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -9001,7 +9001,7 @@
    "id": "psac-2026",
    "rubrik": "soziales",
    "titel": "PSAC 2026: Rodrigues vor Mauritius bei Bestehensquote",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-11T12:00:00+04:00",
    "aktualisiert": "2026-12-17T18:15:00+04:00",
    "ort": "Mauritius",
@@ -10357,7 +10357,7 @@
    "id": "mieda-industrie-agentur",
    "rubrik": "wirtschaft",
    "titel": "Neue Agentur für Industrie und Export geplant",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-17T20:00:00+04:00",
    "aktualisiert": "2026-12-17T20:00:00+04:00",
    "ort": "Mauritius",
@@ -10703,10 +10703,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-20T17:20:00+04:00",
-  "de": "Ab Montag wird eine heiße Phase mit bis zu 36 Grad an der Küste erwartet; das Gesundheitsministerium ruft zur Vorsicht auf. Bei Tamarind Falls wird über Cyanobakterien diskutiert, die CWA hat das Pumpen gestoppt. Die Regierung richtet eine Task Force für Cybersicherheit und künstliche Intelligenz ein.",
-  "fr": "Une période chaude est attendue à partir de lundi, avec jusqu’à 36 °C sur le littoral ; le ministère de la Santé appelle à la vigilance. L’eau de Tamarind Falls fait débat, la CWA a arrêté le pompage. Le gouvernement met en place une Task Force sur la cybersécurité et l’IA.",
-  "en": "A hot spell is expected from Monday, with up to 36 °C on the coast, and the Health Ministry urges caution. Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. The government is setting up a task force on cybersecurity and AI."
+  "zeit": "2026-12-20T21:40:00+04:00",
+  "de": "Ab Montag wird eine heiße Phase mit bis zu 36 Grad an der Küste erwartet; das Gesundheitsministerium ruft zur Vorsicht auf. Bei Tamarind Falls wird über Cyanobakterien diskutiert, die CWA hat das Pumpen gestoppt. Neue Meldungen aus Mauritius gab es seit Nachmittag kaum.",
+  "fr": "Une période chaude est attendue à partir de lundi, avec jusqu’à 36 °C sur le littoral ; le ministère de la Santé appelle à la vigilance. L’eau de Tamarind Falls fait débat, la CWA a arrêté le pompage. Peu de nouvelles locales depuis l’après-midi.",
+  "en": "A hot spell is expected from Monday, with up to 36 °C on the coast, and the Health Ministry urges caution. Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. Few new local reports since the afternoon."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
