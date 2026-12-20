@@ -1,6 +1,5 @@
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import type { Sprache } from '@/lib/zeitung/types';
-import { ZustimmungLink } from './analyse';
 import { YOUTUBE_KANAL } from '@/lib/zeitung/seite';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 
@@ -30,7 +29,6 @@ export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLin
       <a href="/impressum">{texte.impressum}</a>
       <a href="/datenschutz">{texte.datenschutz}</a>
       <a href="/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
-      <ZustimmungLink text={texte.analyseEinstellungen} />
       {newsletter && <a href={mitSprache('/newsletter', sprache)}>Newsletter</a>}
       {YOUTUBE_KANAL && (
         <a className="gz-yt-link" href={YOUTUBE_KANAL} rel="noopener">
