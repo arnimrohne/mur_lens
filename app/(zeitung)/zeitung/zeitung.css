@@ -546,6 +546,16 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-erklaer-spur { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(240px, calc((100% - 48px) / 4)); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 6px; }
 .gz-erklaer-spur::-webkit-scrollbar { display: none; }
 @media (max-width: 760px) { .gz-erklaer-spur { grid-auto-columns: 78%; } }
+.gz-erklaer-steuerung { display: none; }
+@media (min-width: 761px) {
+  .gz-erklaer-steuerung { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 10px; }
+  .gz-erklaer-spur { scrollbar-width: thin; scrollbar-color: var(--line) transparent; padding-bottom: 10px; }
+  .gz-erklaer-spur::-webkit-scrollbar { display: block; height: 6px; }
+  .gz-erklaer-spur::-webkit-scrollbar-thumb { background: var(--line); border-radius: 3px; }
+}
+.gz-erklaer-knopf { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--paper); color: var(--fg); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.gz-erklaer-knopf:hover { border-color: var(--fg); }
+.gz-erklaer-knopf:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 .gazet a.gz-erklaer-karte { scroll-snap-align: start; display: flex; flex-direction: column; gap: 8px; color: var(--fg); text-decoration: none; }
 .gz-erklaer-bild { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: var(--band); }
 .gz-erklaer-bild img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
