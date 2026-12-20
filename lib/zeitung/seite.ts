@@ -7,6 +7,9 @@ export const SEITEN_URL = 'https://gazet.morisyen.de';
 export const SEITEN_HOST = 'gazet.morisyen.de';
 
 /** YouTube-Kanal mit der täglichen Sendung (leer = Link wird nicht angezeigt). */
+/** Öffentlicher WhatsApp-Kanal (Deutsch). */
+export const WHATSAPP_KANAL = 'https://whatsapp.com/channel/0029VbELJQ0LdQelC923gM2C';
+
 export const YOUTUBE_KANAL = 'https://www.youtube.com/channel/UCzsMl1rAgzyy3y2eb04BZPg';
 
 /** Playlist der täglichen Sendung je Sprache. */

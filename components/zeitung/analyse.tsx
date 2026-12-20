@@ -48,8 +48,10 @@ function useEigeneZaehlung() {
   useEffect(() => {
     // Beim ersten Aufruf zählt die verweisende Seite; danach ist es ein Wechsel innerhalb der Gazet.
     const r = erster.current ? document.referrer : window.location.origin;
+    // Links aus eigenen Kanälen tragen ?via=… (z. B. WhatsApp-Apps senden keinen Referrer).
+    const v = erster.current ? new URLSearchParams(window.location.search).get('via') ?? '' : '';
     erster.current = false;
-    const daten = JSON.stringify({ p: window.location.pathname, r });
+    const daten = JSON.stringify({ p: window.location.pathname, r, v });
     try {
       if (!navigator.sendBeacon?.('/api/zaehler', daten)) {
         void fetch('/api/zaehler', { method: 'POST', body: daten, keepalive: true }).catch(() => undefined);

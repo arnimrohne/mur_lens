@@ -14,8 +14,8 @@ const ZEITUNG_PFAD = '/zeitung';
  * Alle anderen Hosts (MUR Lens) bleiben unverändert.
  */
 export function middleware(anfrage: NextRequest): NextResponse {
-  // Statistik nur mit Passwort (auf jedem Host, auch unter /zeitung/statistik).
-  if (/^\/(zeitung\/)?statistik(\/|$)/.test(anfrage.nextUrl.pathname)) {
+  // Statistik und Kanal-Beitrag nur mit Passwort (auf jedem Host, auch unter /zeitung/…).
+  if (/^\/(zeitung\/)?(statistik|kanal)(\/|$)/.test(anfrage.nextUrl.pathname)) {
     const gesperrt = statistikGesperrt(anfrage);
     if (gesperrt) return gesperrt;
   }
