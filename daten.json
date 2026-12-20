@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-20T13:20:00+04:00",
- "laeufe": 140,
+ "stand": "2026-12-20T15:50:00+04:00",
+ "laeufe": 141,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -10643,10 +10643,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-20T13:20:00+04:00",
-  "de": "Bei Tamarind Falls wird über Cyanobakterien im Wasser diskutiert; die CWA hat das Pumpen gestoppt. Die Regierung richtet eine Task Force für Cybersicherheit und künstliche Intelligenz ein. Neue Meldungen aus Mauritius gab es seit dem Morgen kaum.",
-  "fr": "L’eau de Tamarind Falls fait l’objet de débats sur d’éventuelles cyanobactéries ; la CWA a arrêté le pompage. Le gouvernement met en place une Task Force sur la cybersécurité et l’intelligence artificielle. Peu de nouvelles locales depuis le matin.",
-  "en": "Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. The government is setting up a task force on cybersecurity and artificial intelligence. Few new local reports since the morning."
+  "zeit": "2026-12-20T15:50:00+04:00",
+  "de": "Bei Tamarind Falls wird über Cyanobakterien im Wasser diskutiert; die CWA hat das Pumpen gestoppt. Die Regierung richtet eine Task Force für Cybersicherheit und künstliche Intelligenz ein. Neue Meldungen aus Mauritius gab es seit dem Morgen nicht.",
+  "fr": "L’eau de Tamarind Falls fait l’objet de débats sur d’éventuelles cyanobactéries ; la CWA a arrêté le pompage. Le gouvernement met en place une Task Force sur la cybersécurité et l’intelligence artificielle. Pas de nouvelles locales depuis le matin.",
+  "en": "Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. The government is setting up a task force on cybersecurity and artificial intelligence. No new local reports since the morning."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
