@@ -1,0 +1,65 @@
+import { Redis } from '@upstash/redis';
+
+import { felder, MERKMALE } from './zaehlen';
+import type { Aufruf, Merkmal } from './zaehlen';
+
+/** Ein Hash je Mauritius-Tag, dazu die Menge aller Tage mit Zahlen. */
+const TAG_SCHLUESSEL = (tag: string) => `gazet:statistik:tag:${tag}`;
+const TAGE = 'gazet:statistik:tage';
+
+let verbindung: Redis | null | undefined;
+
+/** Upstash über die Vercel-Integration (KV_REST_API_…) oder direkt (UPSTASH_REDIS_REST_…); fehlt beides: keine Statistik. */
+export function datenbank(): Redis | null {
+  if (verbindung !== undefined) return verbindung;
+  const url = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
+  const token = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
+  verbindung = url && token ? new Redis({ url, token }) : null;
+  return verbindung;
+}
+
+export async function zaehleAufruf(aufruf: Aufruf): Promise<void> {
+  const db = datenbank();
+  if (!db) return;
+  const p = db.pipeline();
+  for (const feld of felder(aufruf)) p.hincrby(TAG_SCHLUESSEL(aufruf.tag), feld, 1);
+  p.sadd(TAGE, aufruf.tag);
+  await p.exec();
+}
+
+export interface TagesZahlen {
+  tag: string;
+  aufrufe: number;
+  besuche: number;
+  /** Je Merkmal: Wert → Anzahl. */
+  merkmale: Record<Merkmal, Record<string, number>>;
+}
+
+function leer(tag: string): TagesZahlen {
+  return { tag, aufrufe: 0, besuche: 0, merkmale: { seite: {}, herkunft: {}, land: {}, geraet: {}, sprache: {} } };
+}
+
+/** Alle Tage ab `ab` (JJJJ-MM-TT, leer = alle), aufsteigend. */
+export async function ladeTage(ab = ''): Promise<TagesZahlen[]> {
+  const db = datenbank();
+  if (!db) return [];
+  const tage = ((await db.smembers(TAGE)) as string[]).filter((t) => t >= ab).sort();
+  if (tage.length === 0) return [];
+  const p = db.pipeline();
+  for (const tag of tage) p.hgetall(TAG_SCHLUESSEL(tag));
+  const hashes = (await p.exec()) as (Record<string, unknown> | null)[];
+  return tage.map((tag, i) => {
+    const z = leer(tag);
+    for (const [feld, wert] of Object.entries(hashes[i] ?? {})) {
+      const n = Number(wert) || 0;
+      if (feld === 'aufrufe') z.aufrufe = n;
+      else if (feld === 'besuche') z.besuche = n;
+      else {
+        const trenner = feld.indexOf(':');
+        const merkmal = feld.slice(0, trenner) as Merkmal;
+        if (MERKMALE.includes(merkmal)) z.merkmale[merkmal][feld.slice(trenner + 1)] = n;
+      }
+    }
+    return z;
+  });
+}

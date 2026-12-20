@@ -14,6 +14,12 @@ const ZEITUNG_PFAD = '/zeitung';
  * Alle anderen Hosts (MUR Lens) bleiben unverändert.
  */
 export function middleware(anfrage: NextRequest): NextResponse {
+  // Statistik nur mit Passwort (auf jedem Host, auch unter /zeitung/statistik).
+  if (/^\/(zeitung\/)?statistik(\/|$)/.test(anfrage.nextUrl.pathname)) {
+    const gesperrt = statistikGesperrt(anfrage);
+    if (gesperrt) return gesperrt;
+  }
+
   const host = (anfrage.headers.get('host') ?? '').split(':')[0].toLowerCase();
   if (host !== SEITEN_HOST) return NextResponse.next();
 
@@ -31,6 +37,25 @@ export function middleware(anfrage: NextRequest): NextResponse {
   const ziel = anfrage.nextUrl.clone();
   ziel.pathname = pathname === '/' ? ZEITUNG_PFAD : `${ZEITUNG_PFAD}${pathname}`;
   return NextResponse.rewrite(ziel);
+}
+
+/** Basic-Auth mit STATISTIK_PASSWORT (Benutzername beliebig); ohne Passwort gibt es die Seite nicht. */
+function statistikGesperrt(anfrage: NextRequest): NextResponse | null {
+  const passwort = process.env.STATISTIK_PASSWORT;
+  if (!passwort) return new NextResponse('Nicht gefunden', { status: 404 });
+  const kopf = anfrage.headers.get('authorization') ?? '';
+  if (kopf.startsWith('Basic ')) {
+    try {
+      const klar = atob(kopf.slice(6));
+      if (klar.slice(klar.indexOf(':') + 1) === passwort) return null;
+    } catch {
+      // ungültige Kodierung: wie falsches Passwort
+    }
+  }
+  return new NextResponse('Anmeldung erforderlich', {
+    status: 401,
+    headers: { 'WWW-Authenticate': 'Basic realm="Gazet Morisyen Statistik", charset="UTF-8"', 'Cache-Control': 'no-store' },
+  });
 }
 
 export const config = {

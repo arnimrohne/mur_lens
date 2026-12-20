@@ -43,6 +43,22 @@ export default function DatenschutzSeite() {
         (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy
         Framework bzw. von Standardvertragsklauseln. Google Analytics setzen wir nicht mehr ein.
       </p>
+
+      <h2 id="statistik">Eigene Zugriffsstatistik (ohne Cookies)</h2>
+      <p>
+        Damit wir die Entwicklung der Leserzahlen über längere Zeit verfolgen können, zählen wir Seitenaufrufe
+        zusätzlich selbst. Beim Aufruf einer Seite sendet Ihr Browser die Adresse der Seite und der verweisenden
+        Seite an unseren Server. Daraus werden ausschließlich Tagessummen gebildet: Anzahl der Aufrufe je Seite,
+        Art der Herkunft (zum Beispiel Suchmaschine, soziales Netzwerk oder direkter Aufruf), Land, Gerätetyp
+        (Handy, Tablet, Computer) und Sprachfassung. IP-Adressen, vollständige Browserkennungen oder sonstige
+        Merkmale, die einzelne Personen wiedererkennbar machen, werden nicht gespeichert; es werden keine Cookies
+        gesetzt und nichts auf Ihrem Gerät gespeichert.
+      </p>
+      <p>
+        Die Tagessummen werden bei Upstash, Inc. (Rechenzentrum Frankfurt am Main) als Auftragsverarbeiter
+        gespeichert. Rechtsgrundlage ist unser berechtigtes Interesse an einer bedarfsgerechten Gestaltung des
+        Angebots (Art. 6 Abs. 1 lit. f DSGVO).
+      </p>
       <p>
         Diese Website setzt keine Cookies und verwendet keine Werbedienste. Schriftarten werden
         von unserem eigenen Server geladen, nicht von Google.
