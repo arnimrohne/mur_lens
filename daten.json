@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-19T21:35:00+04:00",
- "laeufe": 137,
+ "stand": "2026-12-20T06:05:00+04:00",
+ "laeufe": 138,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -10484,6 +10484,66 @@
      }
     }
    ]
+  },
+  {
+   "id": "cyber-task-force",
+   "rubrik": "politik",
+   "titel": "Regierung richtet Task Force für Cybersicherheit und KI ein",
+   "status": "aktiv",
+   "erstellt": "2026-12-18T12:00:00+04:00",
+   "aktualisiert": "2026-12-18T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-18T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Regierung richtet Task Force für Cybersicherheit und KI ein",
+     "text": "Das Kabinett hat am Freitag die wachsende Bedrohung durch Cyberangriffe zur Kenntnis genommen. Das Ministerium für Informationstechnologie soll eine Task Force mit den Verantwortlichen für kritische Infrastrukturen einrichten. Sie soll beratend arbeiten, Empfehlungen geben und den Einsatz künstlicher Intelligenz regeln. Gegebenenfalls sind auch Gesetzesänderungen vorgesehen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/cybersecurite-et-ia-maurice-met-sur-pied-une-task-force-pour-proteger-ses-infrastructures-critiques/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Cybersécurité : une Task Force pour les infrastructures critiques",
+       "text": "Le Conseil des ministres de vendredi a pris acte de la hausse des cybermenaces. Le ministère des Technologies de l’information va créer une Task Force réunissant les acteurs des infrastructures critiques. Elle aura un rôle consultatif, encadrera l’usage de l’intelligence artificielle et pourra proposer des amendements législatifs."
+      },
+      "en": {
+       "titel": "Cybersecurity: government sets up task force for critical infrastructure",
+       "text": "At Friday’s Cabinet meeting the government noted the rise in cyber threats. The Ministry of Information Technology is to set up a task force of key critical-infrastructure stakeholders. It will be advisory, oversee the use of artificial intelligence and may propose legal amendments."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung richtet eine Task Force für Cybersicherheit ein. Sie soll wichtige Betreiber kritischer Infrastrukturen zusammenbringen. Das Kabinett hat das am Freitag beschlossen. Die Gruppe berät zunächst und soll auch den Einsatz von künstlicher Intelligenz regeln.",
+       "stichpunkte": [
+        "Task Force für Cybersicherheit geplant",
+        "Betreiber kritischer Infrastrukturen eingebunden",
+        "Regeln für künstliche Intelligenz im Blick"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement met en place une Task Force sur la cybersécurité. Elle réunira les acteurs des infrastructures critiques. Le Conseil des ministres l’a décidé vendredi. Ce groupe aura d’abord un rôle consultatif et encadrera aussi l’usage de l’intelligence artificielle.",
+       "stichpunkte": [
+        "Task Force cybersécurité annoncée",
+        "Acteurs des infrastructures critiques réunis",
+        "Cadre pour l’intelligence artificielle"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government is setting up a task force on cybersecurity. It will bring together operators of critical infrastructure. Cabinet decided this on Friday. The group will first advise and will also oversee the use of artificial intelligence.",
+       "stichpunkte": [
+        "Cybersecurity task force planned",
+        "Critical infrastructure operators involved",
+        "Framework for artificial intelligence"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -10535,10 +10595,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-19T21:35:00+04:00",
-  "de": "Das Parlament hat die Dorfratswahlen auf den 22. August 2027 verschoben und zehn neue Dorfräte beschlossen. Die Lohnkompensation 2027 bleibt nach Angaben der Gewerkschaft für Mindestlohnempfänger unzureichend. Ein Drogenfund mit 360 Kilo Crystal Meth wurde in Port-Louis an Land gebracht.",
-  "fr": "Le Parlement a reporté les élections villageoises au 22 août 2027 et voté la création de dix nouveaux conseils. Selon le syndicat CTSP, la compensation salariale de 1 000 roupies ne suffit pas aux salariés au salaire minimum. À Port-Louis, un bateau avec environ 360 kilos de crystal meth présumée a été amené à quai.",
-  "en": "Parliament has postponed village council elections to 22 August 2027 and approved ten new councils. According to the CTSP union, the Rs 1,000 wage compensation is not enough for minimum-wage earners. A boat carrying about 360 kg of suspected crystal meth was brought into Port Louis."
+  "zeit": "2026-12-20T06:05:00+04:00",
+  "de": "Die Regierung richtet eine Task Force für Cybersicherheit und künstliche Intelligenz ein. Die Lohnkompensation 2027 bleibt umstritten: Die Gewerkschaft CTSP warnt, dass 1.000 Rupien für Mindestlohnempfänger nicht reichen. Neue Meldungen gab es sonst kaum.",
+  "fr": "Le gouvernement met en place une Task Force sur la cybersécurité et l’intelligence artificielle. La compensation salariale 2027 reste contestée : la CTSP estime que 1 000 roupies ne suffisent pas aux salariés au salaire minimum. Peu de nouveautés par ailleurs.",
+  "en": "The government is setting up a task force on cybersecurity and artificial intelligence. The 2027 wage compensation remains contested, with the CTSP saying Rs 1,000 is not enough for minimum-wage earners. Little else is new."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
