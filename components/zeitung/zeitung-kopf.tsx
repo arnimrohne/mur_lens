@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import { tagLang, zeitKurz } from '@/lib/zeitung/sprache';
 import { SEITEN_NAME } from '@/lib/zeitung/seite';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
@@ -26,13 +27,14 @@ export function ZeitungKopf({ stand, sprache, texte, waehleSprache, hauptTitel =
 
   return (
     <header className="gz-kopf">
-      <div className="gz-marke-kopf">
+      {/* Großes Logo mit Namen führt immer zur Startseite (das kleine Logo in der Rubrikleiste springt nach oben). */}
+      <a className="gz-marke-kopf" href={mitSprache('/', sprache)}>
         <Image className="gz-logo" src={LOGO_PFAD} alt="" width={256} height={256} priority />
         <Marke className="gz-kopf-titel">
           {SEITEN_NAME}
           <small>{texte.untertitel}</small>
         </Marke>
-      </div>
+      </a>
       <div className="gz-kopf-rechts">
         <div className="gz-sprachen" role="group" aria-label="Sprache / Langue / Language">
           {SPRACHEN.map((kuerzel) => (
