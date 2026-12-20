@@ -1,17 +1,17 @@
 /**
- * Beitrag für den WhatsApp-Kanal: die wichtigsten Themen des Tages mit je einem Satz und Link.
+ * Beitrag für die Kanäle: die wichtigsten Themen des Tages mit je einem Satz und Link.
  * WhatsApp bietet für Kanäle keine Schnittstelle; der Text wird auf /kanal kopiert und von Hand gepostet.
+ * Telegram bekommt denselben Beitrag automatisch über den Bot (HTML-Format).
  */
 
 import { istAktiv, istImTopBereich } from './ausgabe';
-import { SEITEN_URL } from './seite';
+import { SEITEN_NAME, SEITEN_URL } from './seite';
 import { mitSprache } from './sprach-pfade';
 import { meldungText, tagLang } from './sprache';
 import { themaPfad } from './teilen';
 import type { RubrikId, Sprache, Thema, ZeitungDaten } from './types';
 
-/** Merkmal in den Links, damit die eigene Statistik Besucher aus dem Kanal als „WhatsApp“ zählt. */
-export const KANAL_VIA = 'whatsapp';
+export type KanalFormat = 'whatsapp' | 'telegram';
 export const KANAL_ANZAHL = 3;
 const TEXT_MAX = 240;
 
@@ -31,10 +31,12 @@ const TEXTE: Record<Sprache, { einleitung: string; alle: string }> = {
   en: { einleitung: 'Today’s top stories from Mauritius:', alle: 'All news, explainers and the show:' },
 };
 
-/** Öffentliche Adresse mit Kanal-Merkmal. */
-export function kanalLink(pfad: string, sprache: Sprache): string {
-  return `${SEITEN_URL}${mitSprache(pfad, sprache)}?via=${KANAL_VIA}`;
+/** Öffentliche Adresse mit Kanal-Merkmal (?via=…), damit die eigene Statistik die Herkunft erkennt. */
+export function kanalLink(pfad: string, sprache: Sprache, format: KanalFormat = 'whatsapp'): string {
+  return `${SEITEN_URL}${mitSprache(pfad, sprache)}?via=${format}`;
 }
+
+const maskiereHtml = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 /** Erster Satz (ein Punkt nach einer Zahl wie in „26. November“ beendet keinen Satz), höchstens TEXT_MAX Zeichen. */
 export function ersterSatz(text: string): string {
@@ -56,25 +58,33 @@ export function kanalThemen(daten: ZeitungDaten, jetzt: number, anzahl = KANAL_A
   return [...top, ...aktiv, ...rest].slice(0, anzahl);
 }
 
-/** Fertiger Beitragstext im WhatsApp-Format (*fett*). */
-export function kanalBeitrag(daten: ZeitungDaten, sprache: Sprache, jetzt: number): { text: string; themen: Thema[] } {
+/** Fertiger Beitragstext: WhatsApp mit *fett*, Telegram als HTML mit <b>. */
+export function kanalBeitrag(
+  daten: ZeitungDaten,
+  sprache: Sprache,
+  jetzt: number,
+  format: KanalFormat = 'whatsapp',
+): { text: string; themen: Thema[] } {
   const themen = kanalThemen(daten, jetzt);
   const t = TEXTE[sprache];
-  const zeilen = [`*Gazet Morisyen* · ${tagLang(jetzt, sprache)}`, ''];
+  const roh = format === 'telegram' ? maskiereHtml : (x: string) => x;
+  const fett = (x: string) => (format === 'telegram' ? `<b>${maskiereHtml(x)}</b>` : `*${x}*`);
+  const link = (pfad: string) => kanalLink(pfad, sprache, format);
+  const zeilen = [`${fett(SEITEN_NAME)} · ${tagLang(jetzt, sprache)}`, ''];
   if (daten.ticker) {
     const stufe = daten.ticker.warnstufe ? ` – ${daten.ticker.warnstufe[sprache] || daten.ticker.warnstufe.de}` : '';
-    zeilen.push(`⚠️ *${daten.ticker.anlass[sprache] || daten.ticker.anlass.de}${stufe}*`, kanalLink('/', sprache), '');
+    zeilen.push(`⚠️ ${fett(`${daten.ticker.anlass[sprache] || daten.ticker.anlass.de}${stufe}`)}`, link('/'), '');
   }
-  zeilen.push(t.einleitung, '');
+  zeilen.push(roh(t.einleitung), '');
   for (const thema of themen) {
     const meldung = thema.updates[0];
     zeilen.push(
-      `${SYMBOL[thema.rubrik] ?? '▪️'} *${meldungText(meldung, 'titel', sprache) || thema.titel}*`,
-      ersterSatz(meldungText(meldung, 'text', sprache)),
-      kanalLink(themaPfad(thema.id), sprache),
+      `${SYMBOL[thema.rubrik] ?? '▪️'} ${fett(meldungText(meldung, 'titel', sprache) || thema.titel)}`,
+      roh(ersterSatz(meldungText(meldung, 'text', sprache))),
+      link(themaPfad(thema.id)),
       '',
     );
   }
-  zeilen.push(t.alle, kanalLink('/', sprache));
+  zeilen.push(roh(t.alle), link('/'));
   return { text: zeilen.join('\n'), themen };
 }

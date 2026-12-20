@@ -47,3 +47,13 @@ describe('WhatsApp-Kanal', () => {
     expect(herkunftAusVia(5)).toBeUndefined();
   });
 });
+
+describe('Telegram-Format', () => {
+  it('HTML-fett, maskiert, via=telegram', () => {
+    const mitZeichen: ZeitungDaten = { ...daten, themen: [thema('x', '2026-12-20T07:00:00Z', { top: true, updates: [{ zeit: '2026-12-20T07:00:00Z', nurDatum: false, titel: 'A & B <neu>', text: 'Preis < 5 Rs.', quellen: [], i18n: {} }] })] };
+    const { text } = kanalBeitrag(mitZeichen, 'de', jetzt, 'telegram');
+    expect(text.startsWith('<b>Gazet Morisyen</b> · ')).toBe(true);
+    expect(text).toContain('<b>A &amp; B &lt;neu&gt;</b>\nPreis &lt; 5 Rs.\nhttps://gazet.morisyen.de/thema/x?via=telegram');
+    expect(herkunftAusVia('telegram')).toBe('Telegram');
+  });
+});

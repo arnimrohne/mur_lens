@@ -101,6 +101,15 @@ export default function DatenschutzSeite() {
         „?via=whatsapp“; er dient nur dazu, in unserer eigenen Zugriffsstatistik die Herkunft „WhatsApp“ zu zählen.
       </p>
 
+      <h2 id="telegram">Telegram-Kanal</h2>
+      <p>
+        Dieselben Beiträge erscheinen automatisch in unserem öffentlichen Telegram-Kanal. Auf dieser Website ist der
+        Kanal nur verlinkt; es werden keine Inhalte oder Skripte von Telegram geladen. Erst wenn Sie dem Link folgen,
+        gelten die Datenschutzbestimmungen von Telegram (Telegram Messenger Inc.). Als Betreiber eines Kanals sehen wir
+        nur zusammengefasste Zahlen wie die Anzahl der Abonnenten. Links aus dem Kanal tragen den Zusatz
+        „?via=telegram“ für unsere eigene Zugriffsstatistik.
+      </p>
+
       <h2>Externe Links und Videos</h2>
       <p>
         Quellen und Videos sind als einfache Links eingebunden. Erst wenn Sie einen Link anklicken,
