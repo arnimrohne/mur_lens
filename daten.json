@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-21T09:35:00+04:00",
- "laeufe": 145,
+ "stand": "2026-12-21T13:20:00+04:00",
+ "laeufe": 146,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -2619,7 +2619,7 @@
    "aktualisiert": "2026-12-18T11:40:00+04:00",
    "erstellt": "2026-11-24T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Exporte steigen um 34,1 Prozent gegenüber dem Vorjahr",
    "updates": [
     {
@@ -7499,7 +7499,7 @@
   {
    "id": "muelldeponie-mare-chicose",
    "rubrik": "umwelt",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Mülldeponie Mare-Chicose: Vertrag mit Betreiber vor der Kündigung",
    "erstellt": "2026-12-01T12:00:00+04:00",
@@ -10477,7 +10477,7 @@
    "id": "prosumer-lizenzbefreiung",
    "rubrik": "wirtschaft",
    "titel": "Kleine Solaranlagen bis 2.000 kW ohne Lizenz möglich",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-18T12:00:00+04:00",
    "aktualisiert": "2026-12-18T12:00:00+04:00",
    "ort": "Mauritius",
@@ -10537,7 +10537,7 @@
    "id": "cyber-task-force",
    "rubrik": "politik",
    "titel": "Regierung richtet Task Force für Cybersicherheit und KI ein",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-18T12:00:00+04:00",
    "aktualisiert": "2026-12-18T12:00:00+04:00",
    "ort": "Mauritius",
@@ -10763,10 +10763,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-21T09:35:00+04:00",
-  "de": "31 von 34 staatlichen Kultur-Institutionen haben ihre Jahresabschlüsse nicht eingereicht, wie der Kulturminister im Parlament sagte. Die Lohnkompensation 2027 wird ab Januar 1.000 Rupien betragen, so der Premierminister. Bei Tamarind Falls wird über Cyanobakterien diskutiert.",
-  "fr": "Selon le ministre de la Culture, 31 des 34 organismes de son ministère n’ont pas déposé leurs comptes. La compensation salariale 2027 sera de 1 000 roupies dès janvier, selon le Premier ministre. L’eau de Tamarind Falls fait débat.",
-  "en": "According to the Culture Minister, 31 of 34 bodies under his ministry have not filed their accounts. The 2027 wage compensation will be Rs 1,000 from January, according to the Prime Minister. Tamarind Falls water is under debate."
+  "zeit": "2026-12-21T13:20:00+04:00",
+  "de": "Laut Kulturminister haben 31 von 34 staatlichen Kultur-Institutionen ihre Jahresabschlüsse nicht eingereicht. Die Lohnkompensation 2027 soll ab Januar 1.000 Rupien betragen, so der Premierminister. Ab Montag wird in Mauritius eine heiße, feuchte Phase mit bis zu 36 Grad an der Küste erwartet.",
+  "fr": "Selon le ministre de la Culture, 31 des 34 organismes de son ministère n’ont pas déposé leurs comptes. La compensation salariale 2027 serait de 1 000 roupies dès janvier, selon le Premier ministre. Une période chaude et humide est attendue à partir de lundi, avec jusqu’à 36 °C sur le littoral.",
+  "en": "According to the Culture Minister, 31 of 34 bodies under his ministry have not filed their accounts. The 2027 wage compensation is to be Rs 1,000 from January, according to the Prime Minister. A hot, humid spell with up to 36 °C on the coast is expected from Monday."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
