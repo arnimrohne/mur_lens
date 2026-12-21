@@ -17,6 +17,8 @@ from lernvideo import B, HELL, L, ROT, Szene, WASSER, ueberschrift, runde_box, t
 import erzeuge_sendung as es
 
 MINT_PIL = (140, 235, 190)
+MINT = (0.55, 0.92, 0.75)
+ROT_PIL = (255, 120, 128)
 
 STAMM = 'lernvideo-gesundheit'
 STAND_DATUM = dt.date(2026, 12, 21)
@@ -163,6 +165,84 @@ def szene_05(t: float, s: Szene) -> Image.Image:
     return bild
 
 
+def wz_fb(s: Szene, wort: str, fallback: float, vor: float = 0.25) -> float:
+    """Wie wz, nimmt aber fallback, wenn das Wort nicht erkannt wurde."""
+    try:
+        return wz(s, wort, vor)
+    except KeyError:
+        return fallback
+
+
+def szene_06(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    auf = phase(t, wz(s, 'Rupi'), 0.6)
+    c.set_source_rgba(1, 1, 1, 0.08 * auf)
+    runde_box(c, 180, 300, 700, 360, 24)
+    c.fill()
+    c.set_source_rgba(*MINT, 0.9 * auf)
+    runde_box(c, 180, 300, 700, 10, 5)
+    c.fill()
+    bild = zu_pil(fl)
+    text(bild, (530, 420), zahl_de(1.5 * auf, 1) + ' Mrd.', es.titel_schrift(120), MINT_PIL, 'ma', auf)
+    text(bild, (530, 580), L('Rupien'), es.titel_schrift(48), es.WEISS, 'ma', auf)
+    zeilen = [('Modernisierung', wz(s, 'Modern')), ('Ausbau', wz(s, 'Ausbau')),
+              ('SSRN-Krankenhaus', wz_fb(s, 'SSR', 8.0))]
+    for k, (wort, zeit) in enumerate(zeilen):
+        p = phase(t, zeit, 0.5)
+        text(bild, (1000, 380 + k * 120), L(wort), es.titel_schrift(56), es.WEISS, 'la', p)
+        c2 = ImageDraw.Draw(bild)
+        c2.ellipse((940, 400 + k * 120, 960, 420 + k * 120), fill=MINT_PIL) if p > 0.5 else None
+    lv.rahmen(bild, s.quelle, '')
+    return bild
+
+
+def szene_07(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    orte = [('Curepipe', wz(s, 'Pläne')), ('Coromandel', wz(s, 'Pläne', 2.8))]
+    bestaetigt = wz_fb(s, 'bestätig', 7.0)
+    for i, (_, zeit) in enumerate(orte):
+        p = phase(t, zeit, 0.6)
+        c.set_source_rgba(1, 1, 1, 0.1 * p)
+        runde_box(c, 260 + i * 600, 380, 520, 260, 20)
+        c.fill()
+    bild = zu_pil(fl)
+    ueberschrift(bild, L('Private Klinikprojekte'), t)
+    for i, (ort, zeit) in enumerate(orte):
+        p = phase(t, zeit, 0.6)
+        text(bild, (520 + i * 600, 440), L(ort), es.titel_schrift(56), es.WEISS, 'ma', p)
+        text(bild, (520 + i * 600, 530), L('Pläne geplant'), es.text_schrift(36), es.HELLBLAU, 'ma', p)
+    q = phase(t, bestaetigt, 0.6)
+    text(bild, (B / 2, 760), L('Baufortschritt: nicht bestätigt'), es.titel_schrift(52), ROT_PIL, 'ma', q)
+    text(bild, (B / 2, 800), '?', es.titel_schrift(90), ROT_PIL, 'ma', q)
+    lv.rahmen(bild, s.quelle, '')
+    return bild
+
+
+def szene_08(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    p = phase(t, wz(s, 'Wartezeiten'), 0.6)
+    keine = phase(t, wz(s, 'Zahlen', 0.3), 0.6)
+    c.set_source_rgba(1, 1, 1, 0.1 * p)
+    runde_box(c, 380, 330, 1160, 420, 24)
+    c.fill()
+    bild = zu_pil(fl)
+    text(bild, (B / 2, 380), L('Wartezeit für Operationen'), es.titel_schrift(60), es.WEISS, 'ma', p)
+    text(bild, (B / 2, 455), '?', es.titel_schrift(130), ROT_PIL, 'ma', p)
+    text(bild, (B / 2, 610), L('keine aktuellen Zahlen'), es.titel_schrift(52), MINT_PIL, 'ma', keine)
+    lv.rahmen(bild, s.quelle, '')
+    return bild
+
+
+def szene_09(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    p = phase(t, 0.5, 0.6)
+    bild = zu_pil(fl)
+    text(bild, (B / 2, 400), L('Mehr im Dossier'), es.titel_schrift(72), es.WEISS, 'ma', p)
+    text(bild, (B / 2, 520), 'gazet.morisyen.de', es.titel_schrift(64), MINT_PIL, 'ma', p)
+    lv.rahmen(bild, s.quelle, '')
+    return bild
+
+
 SZENEN = [
     Szene(1, 'Die meisten Menschen auf Mauritius gehen zuerst ins staatliche Krankenhaus. Die Grundversorgung ist '
              'für sie weitgehend kostenlos.', 'Dossier', szene_01),
@@ -175,12 +255,12 @@ SZENEN = [
     Szene(5, 'Für kostenlose Gesundheitsversorgung sieht der Haushalt 2026 bis 2027 rund 19,8 Milliarden Rupien vor. '
              'Im Haushalt davor waren es 18,5 Milliarden.', 'UN-Policy-Brief', szene_05),
     Szene(6, 'Rund 1,5 Milliarden Rupien fließen in Modernisierung und Ausbau. Darin enthalten ist der Neubau des '
-             'SSRN-Krankenhauses.', 'EY-Synopsis', szene_platzhalter),
+             'SSRN-Krankenhauses.', 'EY-Synopsis', szene_06),
     Szene(7, 'Private Kliniken haben eigene Pläne, etwa in Curepipe und Coromandel. Wie weit diese Projekte sind, ist '
-             'bisher nicht bestätigt.', 'Trade.gov', szene_platzhalter),
+             'bisher nicht bestätigt.', 'Trade.gov', szene_07),
     Szene(8, 'Offen bleibt, wie lang die Wartezeiten für Operationen sind. Dazu gibt es bisher keine aktuellen Zahlen.',
-          'offen', szene_platzhalter, pause_nach=1.4),
-    Szene(9, 'Mehr dazu gibt es im Dossier auf gazet punkt morisyen punkt D E.', 'Dossier', szene_platzhalter),
+          'offen', szene_08, pause_nach=1.4),
+    Szene(9, 'Mehr dazu gibt es im Dossier auf gazet punkt morisyen punkt D E.', 'Dossier', szene_09),
 ]
 
 TEXTE: dict[str, dict[int, str]] = {
