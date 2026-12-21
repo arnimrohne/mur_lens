@@ -44,5 +44,21 @@ SZENEN = [
     Szene(9, 'Mehr dazu gibt es im Dossier auf gazet punkt morisyen punkt D E.', 'Dossier', szene_platzhalter),
 ]
 
-TEXTE: dict[str, dict[int, str]] = {}
+TEXTE: dict[str, dict[int, str]] = {
+    'en': {
+        1: 'Most people in Mauritius go to a state hospital first. Basic care is largely free for them.',
+        2: 'If you can afford a private clinic, you have an alternative. If not, you depend on state facilities. '
+           'As of: end of December 2026.',
+        3: 'The system is organised in tiers. There are health centres and Area Health Centres. Above them are '
+           'regional and district hospitals, as well as specialist clinics.',
+        4: 'In June 2024, 3,604 beds were available. In June 2025, there were 3,831.',
+        5: 'For free healthcare, the 2026 to 2027 budget provides about 19.8 billion rupees. The budget before had '
+           '18.5 billion.',
+        6: 'About 1.5 billion rupees go into modernisation and expansion. This includes the new SSRN Hospital.',
+        7: 'Private clinics have their own plans, for example in Curepipe and Coromandel. How far these projects are '
+           'has not yet been confirmed.',
+        8: 'What remains open is how long the waiting times for surgery are. There are no current figures yet.',
+        9: 'More on this is available in the dossier at gazet.morisyen.de.',
+    },
+}
 ANKER: dict[int, list[tuple[str, str, str]]] = {}

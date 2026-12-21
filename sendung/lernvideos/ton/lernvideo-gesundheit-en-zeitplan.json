@@ -1,0 +1,160 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 7.568299319727891,
+  "saetze": [
+   [
+    0.5,
+    3.7856235827664397,
+    "Most people in Mauritius go to a state hospital first."
+   ],
+   [
+    4.5856235827664396,
+    6.768299319727891,
+    "Basic care is largely free for them."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 7.568299319727891,
+  "dauer": 13.235283446712018,
+  "saetze": [
+   [
+    0.5,
+    4.017823129251701,
+    "If you can afford a private clinic, you have an alternative."
+   ],
+   [
+    4.817823129251701,
+    7.662267573696146,
+    "If not, you depend on state facilities."
+   ],
+   [
+    8.462267573696145,
+    11.835328798185941,
+    "As of: end of December 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 20.80358276643991,
+  "dauer": 12.75687074829932,
+  "saetze": [
+   [
+    0.5,
+    2.6362358276643993,
+    "The system is organised in tiers."
+   ],
+   [
+    3.436235827664399,
+    6.373560090702948,
+    "There are health centres and Area Health Centres."
+   ],
+   [
+    7.1735600907029475,
+    11.95687074829932,
+    "Above them are regional and district hospitals, as well as specialist clinics."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 33.56045351473923,
+  "dauer": 13.001768707482993,
+  "saetze": [
+   [
+    0.5,
+    6.3165986394557825,
+    "In June 2024, 3,604 beds were available."
+   ],
+   [
+    7.116598639455782,
+    12.201768707482993,
+    "In June 2025, there were 3,831."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 46.562222222222225,
+  "dauer": 11.42281179138322,
+  "saetze": [
+   [
+    0.5,
+    7.1525170068027215,
+    "For free healthcare, the 2026 to 2027 budget provides about 19.8 billion rupees."
+   ],
+   [
+    7.952517006802721,
+    10.622811791383219,
+    "The budget before had 18.5 billion."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 57.98503401360544,
+  "dauer": 9.112426303854875,
+  "saetze": [
+   [
+    0.5,
+    5.016281179138322,
+    "About 1.5 billion rupees go into modernisation and expansion."
+   ],
+   [
+    5.816281179138322,
+    8.312426303854874,
+    "This includes the new SSRN Hospital."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 67.09746031746032,
+  "dauer": 10.35469387755102,
+  "saetze": [
+   [
+    0.5,
+    5.492290249433107,
+    "Private clinics have their own plans, for example in Curepipe and Coromandel."
+   ],
+   [
+    6.2922902494331066,
+    9.554693877551019,
+    "How far these projects are has not yet been confirmed."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 77.45215419501133,
+  "dauer": 8.504943310657596,
+  "saetze": [
+   [
+    0.5,
+    4.621541950113379,
+    "What remains open is how long the waiting times for surgery are."
+   ],
+   [
+    5.421541950113379,
+    7.104988662131519,
+    "There are no current figures yet."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 85.95709750566894,
+  "dauer": 5.978820861678004,
+  "saetze": [
+   [
+    0.5,
+    5.1788208616780045,
+    "More on this is available in the dossier at gazet.morisyen.de."
+   ]
+  ]
+ }
+]
