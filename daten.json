@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-20T21:40:00+04:00",
- "laeufe": 143,
+ "stand": "2026-12-21T06:05:00+04:00",
+ "laeufe": 144,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -10703,10 +10703,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-20T21:40:00+04:00",
-  "de": "Ab Montag wird eine heiße Phase mit bis zu 36 Grad an der Küste erwartet; das Gesundheitsministerium ruft zur Vorsicht auf. Bei Tamarind Falls wird über Cyanobakterien diskutiert, die CWA hat das Pumpen gestoppt. Neue Meldungen aus Mauritius gab es seit Nachmittag kaum.",
-  "fr": "Une période chaude est attendue à partir de lundi, avec jusqu’à 36 °C sur le littoral ; le ministère de la Santé appelle à la vigilance. L’eau de Tamarind Falls fait débat, la CWA a arrêté le pompage. Peu de nouvelles locales depuis l’après-midi.",
-  "en": "A hot spell is expected from Monday, with up to 36 °C on the coast, and the Health Ministry urges caution. Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. Few new local reports since the afternoon."
+  "zeit": "2026-12-21T06:05:00+04:00",
+  "de": "Ab heute bis Montag wird eine heiße, feuchte Phase mit bis zu 36 Grad an der Küste erwartet; das Gesundheitsministerium ruft zur Vorsicht auf. Bei Tamarind Falls wird über Cyanobakterien diskutiert, die CWA hat das Pumpen gestoppt. Neue Meldungen mit überregionaler Bedeutung gab es seit gestern kaum.",
+  "fr": "Une période chaude et humide est attendue à partir de lundi, avec jusqu’à 36 °C sur le littoral ; le ministère de la Santé appelle à la vigilance. L’eau de Tamarind Falls fait débat, la CWA a arrêté le pompage. Peu de nouvelles d’intérêt national depuis hier.",
+  "en": "A hot, humid spell is expected from Monday, with up to 36 °C on the coast, and the Health Ministry urges caution. Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. Little nationally significant news since yesterday."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
