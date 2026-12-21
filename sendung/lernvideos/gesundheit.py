@@ -11,7 +11,9 @@ from pathlib import Path
 from PIL import Image
 
 import lernvideo as lv
-from lernvideo import B, HELL, L, Szene, WASSER, ueberschrift, runde_box, text, zu_pil, leinwand, phase
+from PIL import ImageDraw
+
+from lernvideo import B, HELL, L, ROT, Szene, WASSER, ueberschrift, runde_box, text, zahl_de, zu_pil, leinwand, phase
 import erzeuge_sendung as es
 
 MINT_PIL = (140, 235, 190)
@@ -27,11 +29,27 @@ def szene_platzhalter(t: float, s: Szene) -> Image.Image:
     return zu_pil(fl)
 
 
-# ----------------------------------------------------------------- Szenen (Pilot 1–5)
+# ----------------------------------------------------------------- Szenen 1–5 (Pilot), Zeiten an den Wörtern
+
+def wz(s: Szene, wort: str, vor: float = 0.25) -> float:
+    """Zeit des ersten Wortes in der Szene, das wort enthält (Sekunden ab Szenenbeginn), leicht vorgezogen."""
+    for zeit, w in lv.worte_laden('de').get(s.nr, []):
+        if wort.lower() in w.lower():
+            return max(0.0, zeit - vor)
+    raise KeyError(f'Szene {s.nr}: Wort „{wort}“ nicht gefunden')
+
+
+def saeule(c, xm: float, basis: float, hoehe: float, p: float, farbe) -> None:
+    breite = 200
+    h = hoehe * p
+    c.set_source_rgba(*farbe, 0.95 if p > 0 else 0)
+    runde_box(c, xm - breite / 2, basis - h, breite, h + 0.01, 10)
+    c.fill()
+
 
 def szene_01(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    auf = phase(t, s.satz_start(0), 0.7)
+    auf = phase(t, 0.0, 0.7)
     punkt = lv.insel_pfad(c, 230, 260, 520)
     c.set_source_rgba(1, 1, 1, 0.12 * auf)
     c.fill_preserve()
@@ -41,38 +59,55 @@ def szene_01(t: float, s: Szene) -> Image.Image:
     c.new_path()
     bild = zu_pil(fl)
     text(bild, (1000, 330), L('Staatliches Krankenhaus'), es.titel_schrift(64), es.WEISS, 'la',
-         phase(t, s.satz_start(0), 0.5))
+         phase(t, wz(s, 'Krankenhaus'), 0.5))
     text(bild, (1000, 430), L('Grundversorgung'), es.titel_schrift(64), MINT_PIL, 'la',
-         phase(t, s.satz_start(0) + 0.8, 0.5))
+         phase(t, wz(s, 'Grundversorgung'), 0.5))
     text(bild, (1000, 530), L('weitgehend kostenlos'), es.titel_schrift(64), MINT_PIL, 'la',
-         phase(t, s.satz_start(1), 0.5))
+         phase(t, wz(s, 'kostenlos'), 0.5))
     lv.rahmen(bild, s.quelle, '')
     return bild
 
 
 def szene_02(t: float, s: Szene) -> Image.Image:
-    return lv.karten(t, s, [
-        ('Privatklinik', 'Für Menschen mit eigenem Budget oder Versicherung'),
-        ('Staatliche Einrichtung', 'Für die Grundversorgung der Mehrheit'),
-    ], 'Zwei Wege')
+    fl, c = leinwand()
+    karten = [(wz(s, 'Privat'), 'Privatklinik', 'Für Menschen mit eigenem Budget oder Versicherung'),
+              (wz(s, 'staatlichen'), 'Staatliche Einrichtung', 'Für die Grundversorgung der Mehrheit')]
+    for i, (zeit, _, _) in enumerate(karten):
+        p = phase(t, zeit, 0.5)
+        c.set_source_rgba(1, 1, 1, 0.1 * p)
+        runde_box(c, 300 + i * 540, 300 + 40 * (1 - p), 480, 460, 20)
+        c.fill()
+        c.set_source_rgba(*WASSER, p)
+        runde_box(c, 300 + i * 540, 300 + 40 * (1 - p), 480, 12, 6)
+        c.fill()
+    bild = zu_pil(fl)
+    ueberschrift(bild, L('Zwei Wege'), t)
+    z = ImageDraw.Draw(bild)
+    for i, (zeit, kopf, zeile) in enumerate(karten):
+        p = phase(t, zeit, 0.5)
+        x = 300 + i * 540 + 240
+        text(bild, (x, 360), L(kopf), es.titel_schrift(44), anker='ma', deckkraft=p)
+        for k, zl in enumerate(es.umbrechen(z, L(zeile), es.text_schrift(34), 420)):
+            text(bild, (x, 450 + k * 46), zl, es.text_schrift(34), es.HELLBLAU, 'ma', p)
+    lv.rahmen(bild, s.quelle, '')
+    return bild
 
 
 def szene_03(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    ebenen = [
-        ('Gesundheitszentren', 0), ('Area Health Centres', 0),
-        ('Regional- und Bezirkskrankenhäuser', 2), ('Fachkliniken', 2),
-    ]
-    for i, (_, satz) in enumerate(ebenen):
-        p = phase(t, s.satz_start(satz) + 0.3 * (i % 2), 0.6)
+    ebenen = [('Gesundheitszentren', 'Gesundheitszentren'), ('Area Health Centres', 'Health'),
+              ('Regional- und Bezirkskrankenhäuser', 'Darüber'), ('Fachkliniken', 'Fachkliniken')]
+    zeiten = [wz(s, 'Gesundheitszentren'), wz(s, 'Gesundheitszentren'), wz(s, 'Darüber'), wz(s, 'Darüber', 0.0)]
+    for i in range(4):
+        p = phase(t, zeiten[i], 0.6)
         y = 760 - i * 150
         c.set_source_rgba(*(WASSER if i < 2 else HELL), 0.35 * p)
         runde_box(c, 380 + i * 60, y, 1160 - i * 120, 110, 16)
         c.fill()
     bild = zu_pil(fl)
-    ueberschrift(bild, L('Das System ist gestuft'), t)
-    for i, (name, satz) in enumerate(ebenen):
-        p = phase(t, s.satz_start(satz) + 0.3 * (i % 2), 0.6)
+    ueberschrift(bild, L('Das System ist in Stufen aufgebaut'), t)
+    for i, (name, _) in enumerate(ebenen):
+        p = phase(t, zeiten[i], 0.6)
         y = 760 - i * 150
         text(bild, (B / 2, y + 55), L(name), es.titel_schrift(48), es.WEISS, 'mm', p)
     lv.rahmen(bild, s.quelle, '')
@@ -81,10 +116,23 @@ def szene_03(t: float, s: Szene) -> Image.Image:
 
 def szene_04(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    werte = [('Juni 2024', 3604, False), ('Juni 2025', 3831, True)]
-    lage = lv.balken(c, werte, t, s.satz_start(1), 4000, x0=520, x1=1400, basis=820, hoehe=520)
+    basis, hoehe, maximum = 820, 520, 4000
+    saeulen = [(wz(s, '3604'), 'Juni 2024', 3604, False, 700), (wz(s, '3831'), 'Juni 2025', 3831, True, 1200)]
+    for zeit, _, wert, hervor, xm in saeulen:
+        p = phase(t, zeit, 0.9)
+        saeule(c, xm, basis, hoehe * wert / maximum, p, ROT if hervor else WASSER)
+    c.set_source_rgba(1, 1, 1, 0.6)
+    c.set_line_width(3)
+    c.move_to(520, basis)
+    c.line_to(1400, basis)
+    c.stroke()
     bild = zu_pil(fl)
-    lv.balken_texte(bild, werte, lage, '', 0, basis=820)
+    for zeit, label, wert, hervor, xm in saeulen:
+        p = phase(t, zeit, 0.9)
+        kopf = (255, 120, 128) if hervor else es.WEISS
+        text(bild, (xm, basis - hoehe * wert / maximum - 74), zahl_de(wert * p, 0), es.titel_schrift(56), kopf,
+             'ma', min(1.0, p * 2))
+        text(bild, (xm, basis + 22), L(label), es.mono(26, True), es.HELLBLAU, 'ma', min(1.0, p * 2))
     ueberschrift(bild, L('Verfügbare Betten'), t)
     lv.rahmen(bild, s.quelle, '')
     return bild
@@ -92,10 +140,24 @@ def szene_04(t: float, s: Szene) -> Image.Image:
 
 def szene_05(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    werte = [('Haushalt 2025/26', 18.5, False), ('Haushalt 2026/27', 19.8, True)]
-    lage = lv.balken(c, werte, t, s.satz_start(0), 25, x0=520, x1=1400, basis=820, hoehe=520)
+    basis, hoehe, maximum = 820, 520, 25
+    saeulen = [(wz(s, 'davor'), 'Haushalt 2025/26', 18.5, False, 700),
+               (wz(s, 'rund'), 'Haushalt 2026/27', 19.8, True, 1200)]
+    for zeit, _, wert, hervor, xm in saeulen:
+        p = phase(t, zeit, 0.9)
+        saeule(c, xm, basis, hoehe * wert / maximum, p, ROT if hervor else WASSER)
+    c.set_source_rgba(1, 1, 1, 0.6)
+    c.set_line_width(3)
+    c.move_to(520, basis)
+    c.line_to(1400, basis)
+    c.stroke()
     bild = zu_pil(fl)
-    lv.balken_texte(bild, werte, lage, ' Mrd.', 1, basis=820)
+    for zeit, label, wert, hervor, xm in saeulen:
+        p = phase(t, zeit, 0.9)
+        kopf = (255, 120, 128) if hervor else es.WEISS
+        text(bild, (xm, basis - hoehe * wert / maximum - 74), zahl_de(wert * p, 1) + ' Mrd.', es.titel_schrift(56),
+             kopf, 'ma', min(1.0, p * 2))
+        text(bild, (xm, basis + 22), L(label), es.mono(26, True), es.HELLBLAU, 'ma', min(1.0, p * 2))
     ueberschrift(bild, L('Kostenlose Gesundheitsversorgung'), t)
     lv.rahmen(bild, s.quelle, '')
     return bild
