@@ -11,7 +11,10 @@ from pathlib import Path
 from PIL import Image
 
 import lernvideo as lv
-from lernvideo import Szene, zu_pil, leinwand
+from lernvideo import B, HELL, L, Szene, WASSER, ueberschrift, runde_box, text, zu_pil, leinwand, phase
+import erzeuge_sendung as es
+
+MINT_PIL = (140, 235, 190)
 
 STAMM = 'lernvideo-gesundheit'
 STAND_DATUM = dt.date(2026, 12, 21)
@@ -24,17 +27,91 @@ def szene_platzhalter(t: float, s: Szene) -> Image.Image:
     return zu_pil(fl)
 
 
+# ----------------------------------------------------------------- Szenen (Pilot 1–5)
+
+def szene_01(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    auf = phase(t, s.satz_start(0), 0.7)
+    punkt = lv.insel_pfad(c, 230, 260, 520)
+    c.set_source_rgba(1, 1, 1, 0.12 * auf)
+    c.fill_preserve()
+    c.set_source_rgba(*HELL, 0.5 * auf)
+    c.set_line_width(3)
+    c.stroke()
+    c.new_path()
+    bild = zu_pil(fl)
+    text(bild, (1000, 330), L('Staatliches Krankenhaus'), es.titel_schrift(64), es.WEISS, 'la',
+         phase(t, s.satz_start(0), 0.5))
+    text(bild, (1000, 430), L('Grundversorgung'), es.titel_schrift(64), MINT_PIL, 'la',
+         phase(t, s.satz_start(0) + 0.8, 0.5))
+    text(bild, (1000, 530), L('weitgehend kostenlos'), es.titel_schrift(64), MINT_PIL, 'la',
+         phase(t, s.satz_start(1), 0.5))
+    lv.rahmen(bild, s.quelle, '')
+    return bild
+
+
+def szene_02(t: float, s: Szene) -> Image.Image:
+    return lv.karten(t, s, [
+        ('Privatklinik', 'Für Menschen mit eigenem Budget oder Versicherung'),
+        ('Staatliche Einrichtung', 'Für die Grundversorgung der Mehrheit'),
+    ], 'Zwei Wege')
+
+
+def szene_03(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    ebenen = [
+        ('Gesundheitszentren', 0), ('Area Health Centres', 0),
+        ('Regional- und Bezirkskrankenhäuser', 2), ('Fachkliniken', 2),
+    ]
+    for i, (_, satz) in enumerate(ebenen):
+        p = phase(t, s.satz_start(satz) + 0.3 * (i % 2), 0.6)
+        y = 760 - i * 150
+        c.set_source_rgba(*(WASSER if i < 2 else HELL), 0.35 * p)
+        runde_box(c, 380 + i * 60, y, 1160 - i * 120, 110, 16)
+        c.fill()
+    bild = zu_pil(fl)
+    ueberschrift(bild, L('Das System ist gestuft'), t)
+    for i, (name, satz) in enumerate(ebenen):
+        p = phase(t, s.satz_start(satz) + 0.3 * (i % 2), 0.6)
+        y = 760 - i * 150
+        text(bild, (B / 2, y + 55), L(name), es.titel_schrift(48), es.WEISS, 'mm', p)
+    lv.rahmen(bild, s.quelle, '')
+    return bild
+
+
+def szene_04(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    werte = [('Juni 2024', 3604, False), ('Juni 2025', 3831, True)]
+    lage = lv.balken(c, werte, t, s.satz_start(1), 4000, x0=520, x1=1400, basis=820, hoehe=520)
+    bild = zu_pil(fl)
+    lv.balken_texte(bild, werte, lage, '', 0, basis=820)
+    ueberschrift(bild, L('Verfügbare Betten'), t)
+    lv.rahmen(bild, s.quelle, '')
+    return bild
+
+
+def szene_05(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    werte = [('Haushalt 2025/26', 18.5, False), ('Haushalt 2026/27', 19.8, True)]
+    lage = lv.balken(c, werte, t, s.satz_start(0), 25, x0=520, x1=1400, basis=820, hoehe=520)
+    bild = zu_pil(fl)
+    lv.balken_texte(bild, werte, lage, ' Mrd.', 1, basis=820)
+    ueberschrift(bild, L('Kostenlose Gesundheitsversorgung'), t)
+    lv.rahmen(bild, s.quelle, '')
+    return bild
+
+
 SZENEN = [
     Szene(1, 'Die meisten Menschen auf Mauritius gehen zuerst ins staatliche Krankenhaus. Die Grundversorgung ist '
-             'für sie weitgehend kostenlos.', 'Dossier', szene_platzhalter),
+             'für sie weitgehend kostenlos.', 'Dossier', szene_01),
     Szene(2, 'Wer sich eine Privatklinik leisten kann, hat eine Alternative. Wer nicht, ist auf die staatlichen '
-             'Einrichtungen angewiesen. Stand: Ende Dezember 2026.', 'Dossier', szene_platzhalter, pause_nach=1.4),
+             'Einrichtungen angewiesen. Stand: Ende Dezember 2026.', 'Dossier', szene_02, pause_nach=1.4),
     Szene(3, 'Das System ist in Stufen aufgebaut. Es gibt Gesundheitszentren und Area Health Centres. Darüber stehen Regional- '
-             'und Bezirkskrankenhäuser sowie Fachkliniken.', 'Jahresbericht 2024/25', szene_platzhalter),
+             'und Bezirkskrankenhäuser sowie Fachkliniken.', 'Jahresbericht 2024/25', szene_03),
     Szene(4, 'Im Juni 2024 standen 3.604 Betten zur Verfügung. Im Juni 2025 waren es 3.831.',
-          'Jahresbericht 2024/25', szene_platzhalter),
+          'Jahresbericht 2024/25', szene_04),
     Szene(5, 'Für kostenlose Gesundheitsversorgung sieht der Haushalt 2026 bis 2027 rund 19,8 Milliarden Rupien vor. '
-             'Im Haushalt davor waren es 18,5 Milliarden.', 'UN-Policy-Brief', szene_platzhalter),
+             'Im Haushalt davor waren es 18,5 Milliarden.', 'UN-Policy-Brief', szene_05),
     Szene(6, 'Rund 1,5 Milliarden Rupien fließen in Modernisierung und Ausbau. Darin enthalten ist der Neubau des '
              'SSRN-Krankenhauses.', 'EY-Synopsis', szene_platzhalter),
     Szene(7, 'Private Kliniken haben eigene Pläne, etwa in Curepipe und Coromandel. Wie weit diese Projekte sind, ist '
