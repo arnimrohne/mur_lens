@@ -8,12 +8,13 @@ from __future__ import annotations
 import datetime as dt
 from pathlib import Path
 
+import cairo
 from PIL import Image
 
 import lernvideo as lv
 from PIL import ImageDraw
 
-from lernvideo import B, HELL, L, ROT, Szene, WASSER, ueberschrift, runde_box, text, zahl_de, zu_pil, leinwand, phase
+from lernvideo import B, HELL, L, NAVY, ROT, Szene, WASSER, ueberschrift, runde_box, text, zahl_de, zu_pil, leinwand, phase
 import erzeuge_sendung as es
 
 MINT_PIL = (140, 235, 190)
@@ -337,3 +338,36 @@ TEXTE: dict[str, dict[int, str]] = {
     },
 }
 ANKER: dict[int, list[tuple[str, str, str]]] = {}
+
+
+# ----------------------------------------------------------------- Vorschaubild, Quellen, YouTube
+
+def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
+    """Vorschaubild-Grafik: vier Ebenen übereinander und ein Kreuz (Gesundheitssystem in Stufen)."""
+    fl = cairo.ImageSurface(cairo.FORMAT_ARGB32, breite, hoehe)
+    c = cairo.Context(fl)
+    c.set_source_rgb(*NAVY)
+    c.paint()
+    x0 = breite - 520
+    for i, (farbe, b) in enumerate([(WASSER, 420), (WASSER, 360), (HELL, 300), (HELL, 240)]):
+        y = 340 + i * 90
+        c.set_source_rgba(*farbe, 0.45 if i < 2 else 0.25)
+        runde_box(c, x0 + (420 - b) / 2, y, b, 70, 18)
+        c.fill()
+    # rotes Kreuz über der untersten Ebene
+    c.set_source_rgb(*ROT)
+    c.rectangle(x0 + 180, 60, 60, 220)
+    c.rectangle(x0 + 100, 120, 220, 60)
+    c.fill()
+    bild = Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
+    return bild
+
+
+VORSCHAU = {
+    'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Wie funktioniert', 'die Gesundheit', 'auf Mauritius?'],
+           'zahl': '3.831', 'zahl_text': 'Betten, Juni 2025', 'stand': 'STAND: DEZ. 2026', 'foto': ''},
+}
+VORSCHAU['en'] = {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['How does', 'healthcare work', 'in Mauritius?'],
+                  'zahl': '3,831', 'zahl_text': 'beds, June 2025', 'stand': 'AS OF DEC 2026', 'foto': ''}
+VORSCHAU['fr'] = {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Le système', 'de santé à', 'Maurice ?'],
+                  'zahl': '3 831', 'zahl_text': 'lits, juin 2025', 'stand': 'SITUATION : DÉC. 2026', 'foto': ''}
