@@ -29,7 +29,7 @@ SZENEN = [
              'für sie weitgehend kostenlos.', 'Dossier', szene_platzhalter),
     Szene(2, 'Wer sich eine Privatklinik leisten kann, hat eine Alternative. Wer nicht, ist auf die staatlichen '
              'Einrichtungen angewiesen. Stand: Ende Dezember 2026.', 'Dossier', szene_platzhalter, pause_nach=1.4),
-    Szene(3, 'Das System ist gestuft. Es gibt Gesundheitszentren und Area Health Centres. Darüber stehen Regional- '
+    Szene(3, 'Das System ist in Stufen aufgebaut. Es gibt Gesundheitszentren und Area Health Centres. Darüber stehen Regional- '
              'und Bezirkskrankenhäuser sowie Fachkliniken.', 'Jahresbericht 2024/25', szene_platzhalter),
     Szene(4, 'Im Juni 2024 standen 3.604 Betten zur Verfügung. Im Juni 2025 waren es 3.831.',
           'Jahresbericht 2024/25', szene_platzhalter),
