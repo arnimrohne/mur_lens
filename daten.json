@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-21T13:20:00+04:00",
- "laeufe": 146,
+ "stand": "2026-12-21T17:20:00+04:00",
+ "laeufe": 147,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -1830,12 +1830,60 @@
   },
   {
    "id": "chagos",
-   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-21T12:59:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "archiv",
-   "titel": "Mauritius bereitet Schiedsverfahren gegen Großbritannien vor",
+   "status": "aktiv",
+   "titel": "Malediven beanspruchen Chagos mit Dokument aus dem 16. Jahrhundert",
    "updates": [
+    {
+     "zeit": "2026-12-21T12:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Malediven beanspruchen Chagos mit Dokument aus dem 16. Jahrhundert",
+     "text": "Die Malediven berufen sich auf ein Archivdokument aus der Zeit der portugiesischen Monarchie aus dem 16. Jahrhundert. Darin wird ein Gebietsanspruch des Sultans Hassan IX. auf die Inseln Pullobay erwähnt, den alten Namen des Chagos-Archipels. Die Regierung der Malediven spricht von historischen Belegen. Die Meldung folgt zwei Tage nach der Ankündigung von Premierminister Ramgoolam, Gespräche mit Großbritannien zeitlich zu planen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/deux-jours-apres-lannonce-de-ramgoolam-une-lettre-royale-de-1560-relance-les-pretentions-des-maldives-sur-les-chagos"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chagos : les Maldives avancent un document du XVIe siècle",
+       "text": "Les Maldives s’appuient sur un document d’archives de la monarchie portugaise du XVIe siècle. Il évoque une prétention territoriale du sultan Hassan IX sur les îles de Pullobay, ancien nom de l’archipel des Chagos. Le gouvernement maldivien affirme disposer de preuves historiques. Cette information intervient deux jours après l’annonce faite par le Premier ministre Ramgoolam d’un calendrier de discussions avec le Royaume-Uni."
+      },
+      "en": {
+       "titel": "Chagos: Maldives cite a 16th-century document",
+       "text": "The Maldives relies on an archive document from the Portuguese monarchy of the 16th century. It refers to a territorial claim by Sultan Hassan IX over the islands of Pullobay, the former name of the Chagos archipelago. The Maldivian government says it holds historical evidence. This comes two days after Prime Minister Ramgoolam announced a schedule of talks with the United Kingdom."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Malediven melden einen eigenen Anspruch auf den Chagos-Archipel an. Sie stützen sich auf ein Dokument aus dem 16. Jahrhundert. Darin geht es um den Sultan Hassan IX. und die Inseln Pullobay. Das kommt zwei Tage nach der Ankündigung von Premierminister Ramgoolam, dass Gespräche mit Großbritannien geplant sind.",
+       "stichpunkte": [
+        "Malediven melden Anspruch auf Chagos an",
+        "Stützen sich auf Dokument aus dem 16. Jahrhundert",
+        "Kommt nach Ankündigung neuer Gespräche"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les Maldives revendiquent à leur tour l’archipel des Chagos. Elles s’appuient sur un document du XVIe siècle concernant le sultan Hassan IX et les îles de Pullobay. Cette annonce suit de deux jours celle du Premier ministre sur un calendrier de discussions avec le Royaume-Uni.",
+       "stichpunkte": [
+        "Les Maldives revendiquent les Chagos",
+        "Document du XVIe siècle invoqué",
+        "Suit l’annonce d’un calendrier de discussions"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Maldives now claim the Chagos archipelago as well. They cite a 16th-century document about Sultan Hassan IX and the islands of Pullobay. This comes two days after the Prime Minister announced a schedule of talks with the United Kingdom.",
+       "stichpunkte": [
+        "Maldives now claim the Chagos",
+        "16th-century document cited",
+        "Follows announced talks schedule"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-16T12:00:00+04:00",
      "nurDatum": true,
@@ -10416,13 +10464,61 @@
   {
    "id": "drogenfund-port-louis-see",
    "rubrik": "justiz",
-   "titel": "Größter Drogenfund auf See: 360 Kilo Crystal Meth nach Port-Louis gebracht",
+   "titel": "Drogenfund auf See: Gewicht bei 331,87 Kilo, Wert 4,98 Milliarden Rupien",
    "status": "aktiv",
    "erstellt": "2026-12-19T10:30:00+04:00",
-   "aktualisiert": "2026-12-19T10:30:00+04:00",
+   "aktualisiert": "2026-12-21T11:15:00+04:00",
    "ort": "Port-Louis",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-21T11:15:00+04:00",
+     "nurDatum": false,
+     "titel": "Drogenfund auf See: Gewicht bei 331,87 Kilo, Wert 4,98 Milliarden Rupien",
+     "text": "Bei der Wiegung in Port-Louis ergab sich für die Ladung ein Gewicht von 331,87 Kilo statt der zuerst genannten 360 Kilo. Der Marktwert wird nun auf 4,98 Milliarden Rupien geschätzt. Laut Défi Media soll der Unterschied durch Wasser in den Verpackungen zu erklären sein. Neun Besatzungsmitglieder sind vorläufig wegen Verschwörung angeklagt. Die Anti-Drogen-Einheit ADSU prüft eine Verbindung zu einem Netzwerk im Nahen Osten.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/saisie-record-de-33187-kg-de-crystal-meth-ladsu-sur-la-piste-dune-filiere-liee-au-moyen-orient"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Saisie en mer : 331,87 kilos après pesage, valeur de 4,98 milliards",
+       "text": "Après pesage à Port-Louis, la cargaison pèse 331,87 kilos et non 360 kilos comme annoncé au départ. La valeur marchande est estimée à 4,98 milliards de roupies. Selon Défi Media, l’écart s’expliquerait par de l’eau présente dans les emballages. Neuf membres d’équipage sont provisoirement inculpés de complot. L’ADSU examine un lien avec un réseau lié au Moyen-Orient."
+      },
+      "en": {
+       "titel": "Sea seizure: 331.87 kg after weighing, value Rs 4.98 billion",
+       "text": "After weighing in Port Louis, the cargo weighs 331.87 kg rather than the 360 kg first announced. Its market value is estimated at Rs 4.98 billion. According to Défi Media, the difference is explained by water in the packaging. Nine crew members are provisionally charged with conspiracy. The ADSU is examining a link to a Middle Eastern network."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Drogenladung vom Schiff ist nach der Wiegung nur noch 331,87 Kilo schwer, nicht 360 Kilo. Der Marktwert liegt nun bei rund 4,98 Milliarden Rupien. Neun Besatzungsmitglieder sind vorläufig wegen Verschwörung angeklagt. Die Drogenfahnder prüfen eine Verbindung in den Nahen Osten.",
+       "stichpunkte": [
+        "331,87 Kilo statt 360 Kilo gewogen",
+        "Marktwert nun rund 4,98 Milliarden Rupien",
+        "Neun Angeklagte, Verbindung in den Nahen Osten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après pesage, la cargaison saisie en mer pèse 331,87 kilos et non 360 kilos. Sa valeur est estimée à 4,98 milliards de roupies. Neuf membres d’équipage sont provisoirement inculpés de complot. L’ADSU examine un lien avec le Moyen-Orient.",
+       "stichpunkte": [
+        "331,87 kilos pesés au lieu de 360",
+        "Valeur d’environ 4,98 milliards de roupies",
+        "Neuf inculpés, lien avec le Moyen-Orient examiné"
+       ]
+      },
+      "en": {
+       "sprechtext": "After weighing, the cargo seized at sea weighs 331.87 kilos, not 360. Its value is estimated at Rs 4.98 billion. Nine crew members are provisionally charged with conspiracy. The ADSU is examining a link to the Middle East.",
+       "stichpunkte": [
+        "331.87 kg weighed instead of 360",
+        "Value about Rs 4.98 billion",
+        "Nine charged, Middle East link examined"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-19T10:30:00+04:00",
      "nurDatum": false,
@@ -10763,10 +10859,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-21T13:20:00+04:00",
-  "de": "Laut Kulturminister haben 31 von 34 staatlichen Kultur-Institutionen ihre Jahresabschlüsse nicht eingereicht. Die Lohnkompensation 2027 soll ab Januar 1.000 Rupien betragen, so der Premierminister. Ab Montag wird in Mauritius eine heiße, feuchte Phase mit bis zu 36 Grad an der Küste erwartet.",
-  "fr": "Selon le ministre de la Culture, 31 des 34 organismes de son ministère n’ont pas déposé leurs comptes. La compensation salariale 2027 serait de 1 000 roupies dès janvier, selon le Premier ministre. Une période chaude et humide est attendue à partir de lundi, avec jusqu’à 36 °C sur le littoral.",
-  "en": "According to the Culture Minister, 31 of 34 bodies under his ministry have not filed their accounts. The 2027 wage compensation is to be Rs 1,000 from January, according to the Prime Minister. A hot, humid spell with up to 36 °C on the coast is expected from Monday."
+  "zeit": "2026-12-21T17:20:00+04:00",
+  "de": "Die Drogenladung vom Schiff wiegt nach der Wiegung 331,87 Kilo, der Wert liegt bei rund 4,98 Milliarden Rupien. Die Malediven melden einen eigenen Anspruch auf den Chagos-Archipel an. Laut Kulturminister haben 31 von 34 Kultur-Institutionen ihre Abschlüsse nicht eingereicht.",
+  "fr": "Après pesage, la cargaison saisie en mer pèse 331,87 kilos, valeur d’environ 4,98 milliards de roupies. Les Maldives revendiquent à leur tour l’archipel des Chagos. Selon le ministre de la Culture, 31 des 34 organismes de son ministère n’ont pas déposé leurs comptes.",
+  "en": "After weighing, the cargo seized at sea is 331.87 kg, worth about Rs 4.98 billion. The Maldives now claim the Chagos archipelago. According to the Culture Minister, 31 of 34 bodies under his ministry have not filed their accounts."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
