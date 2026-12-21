@@ -24,6 +24,7 @@ ROT_PIL = (255, 120, 128)
 STAMM = 'lernvideo-gesundheit'
 STAND_DATUM = dt.date(2026, 12, 21)
 DOSSIER_URL = 'https://gazet.morisyen.de/dossier/gesundheit'
+FOTO_SEITE = ''
 
 
 def szene_platzhalter(t: float, s: Szene) -> Image.Image:
@@ -371,3 +372,64 @@ VORSCHAU['en'] = {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['How does', 'hea
                   'zahl': '3,831', 'zahl_text': 'beds, June 2025', 'stand': 'AS OF DEC 2026', 'foto': ''}
 VORSCHAU['fr'] = {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Le système', 'de santé à', 'Maurice ?'],
                   'zahl': '3 831', 'zahl_text': 'lits, juin 2025', 'stand': 'SITUATION : DÉC. 2026', 'foto': ''}
+
+
+QUELLEN = [
+    ('Ministry of Health and Wellness – Annual Report 2024–25',
+     'https://health.govmu.org/health/wp-content/uploads/2025/10/Final-MOHW-Annual-Report-on-Performance-FY-2024-2025.pdf'),
+    ('Ministry of Health – Government Health Services Statistics 2023',
+     'https://health.govmu.org/health/wp-content/uploads/2025/04/Government-Health-Services-Statistics-Report-2023.pdf'),
+    ('UN Policy Brief – Budget 2026–2027 Mauritius',
+     'https://mauritius.un.org/sites/default/files/2026-09/UN%20Policy%20Brief%202026%202027%20Budget%20Mauritius%20Version%20Final_0.pdf'),
+    ('EY Mauritius – Budget 2026/27 Synopsis',
+     'https://www.ey.com/content/dam/ey-unified-site/ey-com/en-mu/documents/ey-mauritius-budget-2026-27-synopsis.pdf'),
+]
+
+YOUTUBE = {
+    'de': {
+        'datei': 'lernvideo-gesundheit',
+        'titel': 'Wie funktioniert die Gesundheitsversorgung auf Mauritius? (Dez. 2026) | Gazet Morisyen erklärt',
+        'text': ('Die meisten Menschen auf Mauritius gehen zuerst ins staatliche Krankenhaus. Wir erklären, wie das '
+                 'Gesundheitssystem aufgebaut ist, wie viele Betten zur Verfügung stehen, was der Staat für kostenlose '
+                 'Versorgung ausgibt und welche Fragen offen sind, etwa die Wartezeiten für Operationen.\n\n'
+                 'Stand: Ende Dezember 2026. Alle Zahlen, Quellen und neue Meldungen im Dossier:\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Quellen',
+        'foto': '',
+        'ki': ('Hinweis: Die Sprecherstimme ist synthetisch (Piper, Stimme „Thorsten“). Grafiken und Animationen: '
+               'Gazet Morisyen.'),
+        'tags': ['Mauritius', 'Gesundheit', 'Krankenhaus', 'Betten', 'Gesundheitssystem', 'Erklärvideo',
+                 'Gazet Morisyen'],
+        'untertitel': 'Deutsch',
+    },
+    'en': {
+        'datei': 'lernvideo-gesundheit-en',
+        'titel': 'How does healthcare work in Mauritius? (Dec 2026) | Gazet Morisyen explains',
+        'text': ('Most people in Mauritius go to a state hospital first. We explain how the health system is organised, '
+                 'how many beds are available, what the state spends on free care, and which questions remain open, '
+                 'such as waiting times for surgery.\n\n'
+                 'As of: end of December 2026. All figures, sources and new reports are in the dossier:\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': '',
+        'ki': ('Note: The narrator voice is synthetic (Piper, voice “Thorsten”); the English narration uses the voice '
+               '“Cori”. Graphics and animations: Gazet Morisyen.'),
+        'tags': ['Mauritius', 'healthcare', 'hospital', 'beds', 'health system', 'explainer', 'Gazet Morisyen'],
+        'untertitel': 'English',
+    },
+    'fr': {
+        'datei': 'lernvideo-gesundheit-fr',
+        'titel': 'Comment fonctionne le système de santé à Maurice ? (déc. 2026) | Gazet Morisyen explique',
+        'text': ("La plupart des habitants de Maurice se rendent d'abord à l'hôpital public. Nous expliquons comment le "
+                 "système de santé est organisé, combien de lits sont disponibles, ce que l'État consacre aux soins "
+                 "gratuits et quelles questions restent ouvertes, comme les délais d'attente pour les opérations.\n\n"
+                 'Situation au : fin décembre 2026. Tous les chiffres, sources et nouvelles informations sont dans le '
+                 f'dossier :\n{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': '',
+        'ki': ('Remarque : la voix du narrateur est synthétique (Piper, voix « SIWIS »). Graphismes et animations : '
+               'Gazet Morisyen.'),
+        'tags': ['Maurice', 'santé', 'hôpital', 'lits', 'système de santé', 'explication', 'Gazet Morisyen'],
+        'untertitel': 'Français',
+    },
+}
