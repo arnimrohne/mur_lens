@@ -1,0 +1,160 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 9.147256235827664,
+  "saetze": [
+   [
+    0.5,
+    4.772471655328799,
+    "Die meisten Menschen auf Mauritius gehen zuerst ins staatliche Krankenhaus."
+   ],
+   [
+    5.5724716553287985,
+    8.347256235827663,
+    "Die Grundversorgung ist für sie weitgehend kostenlos."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 9.147256235827664,
+  "dauer": 13.3978231292517,
+  "saetze": [
+   [
+    0.5,
+    3.8204535147392296,
+    "Wer sich eine Privatklinik leisten kann, hat eine Alternative."
+   ],
+   [
+    4.620453514739229,
+    7.557777777777779,
+    "Wer nicht, ist auf die staatlichen Einrichtungen angewiesen."
+   ],
+   [
+    8.357777777777779,
+    11.997868480725623,
+    "Stand: Ende Dezember 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 22.545079365079363,
+  "dauer": 12.64077097505669,
+  "saetze": [
+   [
+    0.5,
+    2.659455782312925,
+    "Das System ist in Stufen aufgebaut."
+   ],
+   [
+    3.4594557823129253,
+    6.640589569160998,
+    "Es gibt Gesundheitszentren und Area Health Centres."
+   ],
+   [
+    7.440589569160998,
+    11.840770975056689,
+    "Darüber stehen Regional- und Bezirkskrankenhäuser sowie Fachkliniken."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 35.18585034013606,
+  "dauer": 11.77111111111111,
+  "saetze": [
+   [
+    0.5,
+    5.643219954648527,
+    "Im Juni 2024 standen 3.604 Betten zur Verfügung."
+   ],
+   [
+    6.4432199546485265,
+    10.97111111111111,
+    "Im Juni 2025 waren es 3.831."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 46.95696145124717,
+  "dauer": 14.32530612244898,
+  "saetze": [
+   [
+    0.5,
+    9.28875283446712,
+    "Für kostenlose Gesundheitsversorgung sieht der Haushalt 2026 bis 2027 rund 19,8 Milliarden Rupien vor."
+   ],
+   [
+    10.08875283446712,
+    13.52530612244898,
+    "Im Haushalt davor waren es 18,5 Milliarden."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 61.282267573696146,
+  "dauer": 10.842312925170068,
+  "saetze": [
+   [
+    0.5,
+    5.248480725623583,
+    "Rund 1,5 Milliarden Rupien fließen in Modernisierung und Ausbau."
+   ],
+   [
+    6.048480725623583,
+    10.042312925170068,
+    "Darin enthalten ist der Neubau des SSRN-Krankenhauses."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 72.12458049886621,
+  "dauer": 9.460725623582766,
+  "saetze": [
+   [
+    0.5,
+    4.784081632653061,
+    "Private Kliniken haben eigene Pläne, etwa in Curepipe und Coromandel."
+   ],
+   [
+    5.584081632653061,
+    8.660725623582765,
+    "Wie weit diese Projekte sind, ist bisher nicht bestätigt."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 81.58530612244898,
+  "dauer": 8.63265306122449,
+  "saetze": [
+   [
+    0.5,
+    3.797233560090703,
+    "Offen bleibt, wie lang die Wartezeiten für Operationen sind."
+   ],
+   [
+    4.597233560090703,
+    7.232698412698412,
+    "Dazu gibt es bisher keine aktuellen Zahlen."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 90.21795918367347,
+  "dauer": 5.340272108843537,
+  "saetze": [
+   [
+    0.5,
+    4.540272108843538,
+    "Mehr dazu gibt es im Dossier auf gazet punkt morisyen punkt D E."
+   ]
+  ]
+ }
+]
