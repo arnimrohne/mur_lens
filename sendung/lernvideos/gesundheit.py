@@ -37,7 +37,7 @@ def wz(s: Szene, wort: str, vor: float = 0.25) -> float:
     """Zeit des ersten Wortes in der Szene, das wort enthält (Sekunden ab Szenenbeginn), leicht vorgezogen."""
     for zeit, w in lv.worte_laden('de').get(s.nr, []):
         if wort.lower() in w.lower():
-            return max(0.0, zeit - vor)
+            return lv.T(s, max(0.0, zeit - vor))
     raise KeyError(f'Szene {s.nr}: Wort „{wort}“ nicht gefunden')
 
 
@@ -157,7 +157,7 @@ def szene_05(t: float, s: Szene) -> Image.Image:
     for zeit, label, wert, hervor, xm in saeulen:
         p = phase(t, zeit, 0.9)
         kopf = (255, 120, 128) if hervor else es.WEISS
-        text(bild, (xm, basis - hoehe * wert / maximum - 74), zahl_de(wert * p, 1) + ' Mrd.', es.titel_schrift(56),
+        text(bild, (xm, basis - hoehe * wert / maximum - 74), zahl_de(wert * p, 1) + ' ' + L('Mrd.'), es.titel_schrift(56),
              kopf, 'ma', min(1.0, p * 2))
         text(bild, (xm, basis + 22), L(label), es.mono(26, True), es.HELLBLAU, 'ma', min(1.0, p * 2))
     ueberschrift(bild, L('Kostenlose Gesundheitsversorgung'), t)
@@ -183,7 +183,7 @@ def szene_06(t: float, s: Szene) -> Image.Image:
     runde_box(c, 180, 300, 700, 10, 5)
     c.fill()
     bild = zu_pil(fl)
-    text(bild, (530, 420), zahl_de(1.5 * auf, 1) + ' Mrd.', es.titel_schrift(120), MINT_PIL, 'ma', auf)
+    text(bild, (530, 420), zahl_de(1.5 * auf, 1) + ' ' + L('Mrd.'), es.titel_schrift(120), MINT_PIL, 'ma', auf)
     text(bild, (530, 580), L('Rupien'), es.titel_schrift(48), es.WEISS, 'ma', auf)
     zeilen = [('Modernisierung', wz(s, 'Modern')), ('Ausbau', wz(s, 'Ausbau')),
               ('SSRN-Krankenhaus', wz_fb(s, 'SSR', 8.0))]
@@ -210,7 +210,7 @@ def szene_07(t: float, s: Szene) -> Image.Image:
     for i, (ort, zeit) in enumerate(orte):
         p = phase(t, zeit, 0.6)
         text(bild, (520 + i * 600, 440), L(ort), es.titel_schrift(56), es.WEISS, 'ma', p)
-        text(bild, (520 + i * 600, 530), L('Pläne geplant'), es.text_schrift(36), es.HELLBLAU, 'ma', p)
+        text(bild, (520 + i * 600, 530), L('in Planung'), es.text_schrift(36), es.HELLBLAU, 'ma', p)
     q = phase(t, bestaetigt, 0.6)
     text(bild, (B / 2, 760), L('Baufortschritt: nicht bestätigt'), es.titel_schrift(52), ROT_PIL, 'ma', q)
     text(bild, (B / 2, 800), '?', es.titel_schrift(90), ROT_PIL, 'ma', q)
@@ -262,6 +262,44 @@ SZENEN = [
           'offen', szene_08, pause_nach=1.4),
     Szene(9, 'Mehr dazu gibt es im Dossier auf gazet punkt morisyen punkt D E.', 'Dossier', szene_09),
 ]
+
+UI = {
+    'en': {
+        'Staatliches Krankenhaus': 'State hospital', 'Grundversorgung': 'Basic care',
+        'weitgehend kostenlos': 'largely free', 'Zwei Wege': 'Two options', 'Privatklinik': 'Private clinic',
+        'Für Menschen mit eigenem Budget oder Versicherung': 'For people with their own budget or insurance',
+        'Staatliche Einrichtung': 'Public facility', 'Für die Grundversorgung der Mehrheit': 'For basic care for most people',
+        'Das System ist in Stufen aufgebaut': 'The system is organised in tiers',
+        'Gesundheitszentren': 'Health centres', 'Regional- und Bezirkskrankenhäuser': 'Regional and district hospitals',
+        'Fachkliniken': 'Specialist clinics', 'Verfügbare Betten': 'Available beds', 'Juni 2024': 'June 2024',
+        'Juni 2025': 'June 2025', 'Haushalt 2025/26': 'Budget 2025/26', 'Haushalt 2026/27': 'Budget 2026/27',
+        'Kostenlose Gesundheitsversorgung': 'Free healthcare', 'Mrd.': 'bn', 'Rupien': 'rupees',
+        'Modernisierung': 'Modernisation', 'Ausbau': 'Expansion', 'SSRN-Krankenhaus': 'SSRN Hospital',
+        'Private Klinikprojekte': 'Private clinic projects', 'in Planung': 'in planning',
+        'Baufortschritt: nicht bestätigt': 'Progress: not confirmed', 'Wartezeit für Operationen': 'Surgery waiting times',
+        'keine aktuellen Zahlen': 'no current figures', 'Mehr im Dossier': 'More in the dossier',
+        'Dossier': 'Dossier', 'Jahresbericht 2024/25': 'Annual report 2024/25', 'UN-Policy-Brief': 'UN policy brief',
+        'EY-Synopsis': 'EY synopsis', 'Trade.gov': 'Trade.gov', 'offen': 'open question',
+    },
+    'fr': {
+        'Staatliches Krankenhaus': 'Hôpital public', 'Grundversorgung': 'Soins de base',
+        'weitgehend kostenlos': 'en grande partie gratuits', 'Zwei Wege': 'Deux options',
+        'Privatklinik': 'Clinique privée',
+        'Für Menschen mit eigenem Budget oder Versicherung': 'Pour les personnes disposant d’un budget ou d’une assurance',
+        'Staatliche Einrichtung': 'Établissement public', 'Für die Grundversorgung der Mehrheit': 'Pour les soins de base de la majorité',
+        'Das System ist in Stufen aufgebaut': 'Le système est organisé à plusieurs niveaux',
+        'Gesundheitszentren': 'Centres de santé', 'Regional- und Bezirkskrankenhäuser': 'Hôpitaux régionaux et de district',
+        'Fachkliniken': 'Cliniques spécialisées', 'Verfügbare Betten': 'Lits disponibles', 'Juni 2024': 'juin 2024',
+        'Juni 2025': 'juin 2025', 'Haushalt 2025/26': 'Budget 2025/26', 'Haushalt 2026/27': 'Budget 2026/27',
+        'Kostenlose Gesundheitsversorgung': 'Soins de santé gratuits', 'Mrd.': 'Md', 'Rupien': 'roupies',
+        'Modernisierung': 'Modernisation', 'Ausbau': 'Développement', 'SSRN-Krankenhaus': 'Hôpital SSRN',
+        'Private Klinikprojekte': 'Projets de cliniques privées', 'in Planung': 'en projet',
+        'Baufortschritt: nicht bestätigt': 'Avancement : non confirmé', 'Wartezeit für Operationen': 'Délais d’attente pour les opérations',
+        'keine aktuellen Zahlen': 'pas de chiffres actuels', 'Mehr im Dossier': 'Plus dans le dossier',
+        'Dossier': 'Dossier', 'Jahresbericht 2024/25': 'Rapport annuel 2024/25', 'UN-Policy-Brief': 'Note politique de l’ONU',
+        'EY-Synopsis': 'Synthèse EY', 'Trade.gov': 'Trade.gov', 'offen': 'question ouverte',
+    },
+}
 
 TEXTE: dict[str, dict[int, str]] = {
     'en': {
