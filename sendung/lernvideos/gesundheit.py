@@ -60,5 +60,23 @@ TEXTE: dict[str, dict[int, str]] = {
         8: 'What remains open is how long the waiting times for surgery are. There are no current figures yet.',
         9: 'More on this is available in the dossier at gazet.morisyen.de.',
     },
+    'fr': {
+        1: "La plupart des habitants de Maurice se rendent d'abord à l'hôpital public. Les soins de base y sont en "
+           "grande partie gratuits.",
+        2: "Si l'on peut payer une clinique privée, on a une alternative. Sinon, on dépend des établissements publics. "
+           "État : fin décembre 2026.",
+        3: "Le système est organisé à plusieurs niveaux. Il y a des centres de santé et des Area Health Centres. "
+           "Au-dessus se trouvent les hôpitaux régionaux et de district, ainsi que les cliniques spécialisées.",
+        4: "En juin 2024, 3 604 lits étaient disponibles. En juin 2025, il y en avait 3 831.",
+        5: "Pour les soins de santé gratuits, le budget 2026-2027 prévoit environ 19,8 milliards de roupies. Le budget "
+           "précédent prévoyait 18,5 milliards.",
+        6: "Environ 1,5 milliard de roupies sont consacrés à la modernisation et au développement. Cela comprend le "
+           "nouvel hôpital SSRN.",
+        7: "Les cliniques privées ont leurs propres projets, par exemple à Curepipe et à Coromandel. L'avancement de "
+           "ces projets n'est pas encore confirmé.",
+        8: "Reste ouverte la question de la durée des délais d'attente pour les opérations. Il n'existe pas encore de "
+           "chiffres actuels.",
+        9: "Plus d'informations sont disponibles dans le dossier sur gazet.morisyen.de.",
+    },
 }
 ANKER: dict[int, list[tuple[str, str, str]]] = {}

@@ -1,0 +1,160 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 8.450657596371881,
+  "saetze": [
+   [
+    0.5,
+    3.7740136054421773,
+    "La plupart des habitants de Maurice se rendent d'abord à l'hôpital public."
+   ],
+   [
+    4.574013605442177,
+    7.6506575963718815,
+    "Les soins de base y sont en grande partie gratuits."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 8.450657596371881,
+  "dauer": 12.863764172335602,
+  "saetze": [
+   [
+    0.5,
+    4.133922902494331,
+    "Si l'on peut payer une clinique privée, on a une alternative."
+   ],
+   [
+    4.933922902494331,
+    7.488117913832199,
+    "Sinon, on dépend des établissements publics."
+   ],
+   [
+    8.288117913832199,
+    11.463809523809523,
+    "État : fin décembre 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 21.314421768707483,
+  "dauer": 14.335827664399092,
+  "saetze": [
+   [
+    0.5,
+    3.042585034013605,
+    "Le système est organisé à plusieurs niveaux."
+   ],
+   [
+    3.8425850340136054,
+    7.639047619047619,
+    "Il y a des centres de santé et des Area Health Centres."
+   ],
+   [
+    8.439047619047619,
+    13.535827664399092,
+    "Au-dessus se trouvent les hôpitaux régionaux et de district, ainsi que les cliniques spécialisées."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 35.65024943310657,
+  "dauer": 11.028072562358277,
+  "saetze": [
+   [
+    0.5,
+    5.2949206349206355,
+    "En juin 2024, 3 604 lits étaient disponibles."
+   ],
+   [
+    6.094920634920635,
+    10.228072562358276,
+    "En juin 2025, il y en avait 3 831."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 46.678321995464856,
+  "dauer": 13.245578231292518,
+  "saetze": [
+   [
+    0.5,
+    7.733015873015874,
+    "Pour les soins de santé gratuits, le budget 2026-2027 prévoit environ 19,8 milliards de roupies."
+   ],
+   [
+    8.533015873015874,
+    12.445578231292517,
+    "Le budget précédent prévoyait 18,5 milliards."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 59.92390022675737,
+  "dauer": 11.132562358276644,
+  "saetze": [
+   [
+    0.5,
+    6.3165986394557825,
+    "Environ 1,5 milliard de roupies sont consacrés à la modernisation et au développement."
+   ],
+   [
+    7.116598639455782,
+    10.332562358276643,
+    "Cela comprend le nouvel hôpital SSRN."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 71.05646258503401,
+  "dauer": 10.70299319727891,
+  "saetze": [
+   [
+    0.5,
+    6.037959183673469,
+    "Les cliniques privées ont leurs propres projets, par exemple à Curepipe et à Coromandel."
+   ],
+   [
+    6.837959183673469,
+    9.90299319727891,
+    "L'avancement de ces projets n'est pas encore confirmé."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 81.75945578231293,
+  "dauer": 9.131882086167801,
+  "saetze": [
+   [
+    0.5,
+    4.215192743764172,
+    "Reste ouverte la question de la durée des délais d'attente pour les opérations."
+   ],
+   [
+    5.015192743764172,
+    7.7319274376417235,
+    "Il n'existe pas encore de chiffres actuels."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 90.89133786848073,
+  "dauer": 5.618911564625851,
+  "saetze": [
+   [
+    0.5,
+    4.818911564625851,
+    "Plus d'informations sont disponibles dans le dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]
