@@ -4577,6 +4577,191 @@
      "fr": "/bilder/lernvideo-lohnausgleich-fr.jpg"
     }
    }
+  },
+  {
+   "id": "gesundheit",
+   "rubrik": "soziales",
+   "stand": "2026-12-21T21:40:00+04:00",
+   "titel": {
+    "de": "Gesundheitsversorgung auf Mauritius",
+    "fr": "Le système de santé à Maurice",
+    "en": "Healthcare in Mauritius"
+   },
+   "kurz": {
+    "de": "Die medizinische Grundversorgung ist auf Mauritius für die Bevölkerung weitgehend kostenlos. Staatliche Krankenhäuser, Gesundheitszentren und Fachkliniken tragen den größten Teil. Daneben gibt es private Kliniken, die sich vor allem Menschen mit Zusatzversicherung oder eigenem Budget leisten. Der Staat erhöht die Mittel, neue Kliniken sind geplant, doch Betten und Personal bleiben knapp.",
+    "fr": "À Maurice, les soins de base sont en grande partie gratuits pour la population. Les hôpitaux publics, les centres de santé et les cliniques spécialisées de l'État assurent l'essentiel. Les cliniques privées complètent l'offre, surtout pour les personnes disposant d'une assurance ou d'un budget propre. L'État augmente ses moyens et prévoit de nouveaux établissements, mais les lits et le personnel restent insuffisants.",
+    "en": "Basic medical care is largely free for the population in Mauritius. State hospitals, health centres and specialised clinics provide most of it. Private clinics serve mainly people with private insurance or their own budget. The state is increasing its funding and plans new facilities, but beds and staff remain scarce."
+   },
+   "warum": {
+    "de": "Gesundheit betrifft alle Haushalte. Wer keine Privatklinik bezahlen kann, ist auf die staatlichen Einrichtungen angewiesen. Dort sind Wartezeiten und volle Stationen ein wiederkehrendes Thema. Die Entscheidungen über Betten, Personal und Neubauten fallen deshalb auf jeden Einzelnen durch.",
+    "fr": "La santé concerne tous les ménages. Ceux qui ne peuvent pas payer une clinique privée dépendent des établissements publics, où les délais d'attente et les services saturés reviennent régulièrement. Les décisions sur les lits, le personnel et les nouveaux bâtiments touchent donc chacun.",
+    "en": "Health affects every household. Those who cannot pay for a private clinic depend on public facilities, where waiting times and full wards are a recurring issue. Decisions about beds, staff and new buildings therefore affect everyone."
+   },
+   "entwicklung": {
+    "de": "Das öffentliche System gliedert sich in Gesundheitszentren, Area Health Centres, Regional- und Bezirkskrankenhäuser sowie spezialisierte Kliniken. Laut Gesundheitsministerium standen im Juni 2025 insgesamt 3.831 Betten zur Verfügung, im Juni 2024 waren es 3.604.\n\nZum Haushalt 2026/27 gibt der Staat rund 19,8 Milliarden Rupien für kostenlose Gesundheitsversorgung aus. Dazu kommen laut Haushaltsübersicht rund 1,5 Milliarden Rupien für die Modernisierung und den Ausbau der Infrastruktur, einschließlich des Neubaus des SSRN-Krankenhauses.",
+    "fr": "Le système public se compose de centres de santé, de Area Health Centres, d'hôpitaux régionaux et de district, et de cliniques spécialisées. Selon le ministère de la Santé, 3 831 lits étaient disponibles en juin 2025, contre 3 604 en juin 2024.\n\nPour le budget 2026-2027, l'État consacre environ 19,8 milliards de roupies aux soins de santé gratuits. S'y ajoutent environ 1,5 milliard de roupies pour moderniser et étendre les infrastructures, y compris la construction du nouvel hôpital SSRN.",
+    "en": "The public system consists of health centres, Area Health Centres, regional and district hospitals, and specialised clinics. According to the Ministry of Health, 3,831 beds were available in June 2025, up from 3,604 in June 2024.\n\nFor the 2026-27 budget, the state allocates about Rs 19.8 billion to free healthcare. A further Rs 1.5 billion is planned to modernise and expand infrastructure, including construction of the new SSRN Hospital."
+   },
+   "chronik": [
+    {
+     "datum": "2024",
+     "text": {
+      "de": "Im Juni 2024 stehen 3.604 Betten in staatlichen Einrichtungen zur Verfügung.",
+      "fr": "En juin 2024, 3 604 lits sont disponibles dans les établissements publics.",
+      "en": "In June 2024, 3,604 beds are available in public facilities."
+     },
+     "quelle": "https://health.govmu.org/health/wp-content/uploads/2025/10/Final-MOHW-Annual-Report-on-Performance-FY-2024-2025.pdf"
+    },
+    {
+     "datum": "2025",
+     "text": {
+      "de": "Im Juni 2025 steigt die Zahl der verfügbaren Betten auf 3.831, die Zahl der Stationen auf 176.",
+      "fr": "En juin 2025, le nombre de lits disponibles passe à 3 831 et celui des services à 176.",
+      "en": "In June 2025, available beds rise to 3,831 and wards to 176."
+     },
+     "quelle": "https://health.govmu.org/health/wp-content/uploads/2025/10/Final-MOHW-Annual-Report-on-Performance-FY-2024-2025.pdf"
+    },
+    {
+     "datum": "2026",
+     "text": {
+      "de": "Der Haushalt 2026/27 sieht rund 19,8 Milliarden Rupien für kostenlose Gesundheitsversorgung vor.",
+      "fr": "Le budget 2026-2027 prévoit environ 19,8 milliards de roupies pour les soins gratuits.",
+      "en": "The 2026-27 budget provides about Rs 19.8 billion for free healthcare."
+     },
+     "quelle": "https://mauritius.un.org/sites/default/files/2026-09/UN%20Policy%20Brief%202026%202027%20Budget%20Mauritius%20Version%20Final_0.pdf"
+    }
+   ],
+   "akteure": [
+    {
+     "name": {
+      "de": "Ministry of Health and Wellness",
+      "fr": "Ministry of Health and Wellness",
+      "en": "Ministry of Health and Wellness"
+     },
+     "position": {
+      "de": "Verantwortlich für öffentliche Krankenhäuser, Gesundheitszentren und Vorsorge. Veröffentlicht die Bettenzahlen in seinem Jahresbericht.",
+      "fr": "Responsable des hôpitaux publics, des centres de santé et de la prévention. Publie les chiffres des lits dans son rapport annuel.",
+      "en": "Responsible for public hospitals, health centres and preventive care. Publishes bed numbers in its annual report."
+     }
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "3.831 Betten",
+      "fr": "3 831 lits",
+      "en": "3,831 beds"
+     },
+     "text": {
+      "de": "verfügbar in staatlichen Einrichtungen, Stand Juni 2025",
+      "fr": "disponibles dans les établissements publics, juin 2025",
+      "en": "available in public facilities, June 2025"
+     },
+     "quelle": "https://health.govmu.org/health/wp-content/uploads/2025/10/Final-MOHW-Annual-Report-on-Performance-FY-2024-2025.pdf"
+    },
+    {
+     "wert": {
+      "de": "Rs 19,8 Mrd.",
+      "fr": "Rs 19,8 Md",
+      "en": "Rs 19.8 bn"
+     },
+     "text": {
+      "de": "für kostenlose Gesundheitsversorgung im Haushalt 2026/27",
+      "fr": "pour les soins gratuits dans le budget 2026-2027",
+      "en": "for free healthcare in the 2026-27 budget"
+     },
+     "quelle": "https://mauritius.un.org/sites/default/files/2026-09/UN%20Policy%20Brief%202026%202027%20Budget%20Mauritius%20Version%20Final_0.pdf"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Betten",
+      "fr": "lits",
+      "en": "beds"
+     },
+     "titel": {
+      "de": "Verfügbare Betten in staatlichen Einrichtungen",
+      "fr": "Lits disponibles dans les établissements publics",
+      "en": "Available beds in public facilities"
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "3.831",
+       "fr": "3 831",
+       "en": "3,831"
+      },
+      "text": {
+       "de": "im Juni 2025",
+       "fr": "en juin 2025",
+       "en": "in June 2025"
+      }
+     },
+     "werte": [
+      {
+       "wert": 3604,
+       "label": {
+        "de": "Juni 2024",
+        "fr": "juin 2024",
+        "en": "June 2024"
+       }
+      },
+      {
+       "wert": 3831,
+       "hervor": true,
+       "label": {
+        "de": "Juni 2025",
+        "fr": "juin 2025",
+        "en": "June 2025"
+       }
+      }
+     ],
+     "quelle": "Ministry of Health and Wellness"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Wie lang sind die Wartezeiten für Operationen in staatlichen Krankenhäusern? Dafür habe ich bisher keine aktuellen Zahlen gefunden.",
+     "fr": "Quels sont les délais d'attente pour les opérations dans les hôpitaux publics ? Je n'ai pas trouvé de chiffres récents.",
+     "en": "How long are waiting times for surgery in public hospitals? I have not found recent figures."
+    },
+    {
+     "de": "Wann wird das neue SSRN-Krankenhaus fertig, und was kostet es?",
+     "fr": "Quand le nouvel hôpital SSRN sera-t-il achevé, et combien coûtera-t-il ?",
+     "en": "When will the new SSRN Hospital be completed, and what will it cost?"
+    }
+   ],
+   "themen": [],
+   "stichworte": [
+    "Gesundheit",
+    "Krankenhaus",
+    "Betten",
+    "Ministry of Health",
+    "SSRN",
+    "Area Health Centre",
+    "santé",
+    "hôpital",
+    "health"
+   ],
+   "quellen": [
+    {
+     "name": "Ministry of Health and Wellness – Annual Report 2024-2025",
+     "url": "https://health.govmu.org/health/wp-content/uploads/2025/10/Final-MOHW-Annual-Report-on-Performance-FY-2024-2025.pdf"
+    },
+    {
+     "name": "Ministry of Health – Government Health Services Statistics 2023",
+     "url": "https://health.govmu.org/health/wp-content/uploads/2025/04/Government-Health-Services-Statistics-Report-2023.pdf"
+    },
+    {
+     "name": "UN Policy Brief – Budget 2026-2027 Mauritius",
+     "url": "https://mauritius.un.org/sites/default/files/2026-09/UN%20Policy%20Brief%202026%202027%20Budget%20Mauritius%20Version%20Final_0.pdf"
+    },
+    {
+     "name": "EY Mauritius – Budget 2026/27 Synopsis",
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-mu/documents/ey-mauritius-budget-2026-27-synopsis.pdf"
+    }
+   ]
   }
  ],
  "vorschlaege": []
