@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-21T06:05:00+04:00",
- "laeufe": 144,
+ "stand": "2026-12-21T09:35:00+04:00",
+ "laeufe": 145,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4648,7 +4648,7 @@
    "aktualisiert": "2026-12-18T09:30:00+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "World Knits: Beschäftigte bitten Premierminister um Treffen",
    "updates": [
     {
@@ -10652,6 +10652,66 @@
      }
     }
    ]
+  },
+  {
+   "id": "kultur-jahresabschluesse",
+   "rubrik": "politik",
+   "titel": "31 von 34 Kultur-Institutionen legen keine Jahresabschlüsse vor",
+   "status": "aktiv",
+   "erstellt": "2026-12-21T04:55:00+04:00",
+   "aktualisiert": "2026-12-21T04:55:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-21T04:55:00+04:00",
+     "nurDatum": false,
+     "titel": "31 von 34 Kultur-Institutionen legen keine Jahresabschlüsse vor",
+     "text": "Laut Kulturminister Mahen Gondeea haben 31 der 34 staatlichen Körperschaften seines Ministeriums ihre Jahresabschlüsse nicht eingereicht; einige sind mehr als sieben Jahre im Rückstand. Alle 34 erhalten öffentliche Mittel. Gondeea führt die meisten fehlenden Abschlüsse auf Zeit vor November 2024 zurück. Die Angaben stammen aus einer schriftlichen Antwort im Parlament auf eine Anfrage des Abgeordneten Raveen Jugurnauth.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/31-of-34-culture-parastatals-miss-filing-deadlines-as-public-subsidies-continue/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "31 organismes culturels sur 34 n’ont pas déposé leurs comptes",
+       "text": "Selon le ministre des Arts et de la Culture, Mahen Gondeea, 31 des 34 organismes parapublics de son ministère n’ont pas soumis leurs états financiers, certains avec plus de sept ans de retard. Ces organismes sont tous financés par des fonds publics. Le ministre attribue la plupart des retards à la période antérieure à novembre 2024. Ces chiffres proviennent d’une réponse écrite au Parlement."
+      },
+      "en": {
+       "titel": "31 of 34 culture bodies have not filed their accounts",
+       "text": "According to Arts and Culture Minister Mahen Gondeea, 31 of the 34 parastatal bodies under his ministry have not submitted their financial statements, some more than seven years overdue. All 34 receive public money. The minister attributes most delays to the period before November 2024. The figures come from a written parliamentary reply."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "31 von 34 staatlichen Kultur-Institutionen haben ihre Jahresabschlüsse nicht eingereicht. Das sagt Kulturminister Mahen Gondeea im Parlament. Einige Abschlüsse fehlen seit mehr als sieben Jahren. Alle 34 Einrichtungen erhalten öffentliche Gelder. Der Minister führt die meisten Rückstände auf die Zeit vor November 2024 zurück.",
+       "stichpunkte": [
+        "31 von 34 Kultur-Institutionen ohne Abschluss",
+        "Rückstände teils über sieben Jahre",
+        "Alle erhalten öffentliche Gelder"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Trente et un des trente-quatre organismes parapublics du ministère des Arts et de la Culture n’ont pas déposé leurs états financiers. Certains accusent plus de sept ans de retard. Tous reçoivent des fonds publics. Le ministre Mahen Gondeea attribue la plupart des retards à la période antérieure à novembre 2024.",
+       "stichpunkte": [
+        "31 organismes sur 34 sans états financiers",
+        "Retards parfois supérieurs à sept ans",
+        "Tous financés par des fonds publics"
+       ]
+      },
+      "en": {
+       "sprechtext": "Thirty-one of the 34 parastatal bodies under the Ministry of Arts and Culture have not filed their financial statements. Some are more than seven years overdue. All 34 receive public money. The minister says most delays date from before November 2024.",
+       "stichpunkte": [
+        "31 of 34 culture bodies without accounts",
+        "Delays of more than seven years",
+        "All receive public money"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -10703,10 +10763,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-21T06:05:00+04:00",
-  "de": "Ab heute bis Montag wird eine heiße, feuchte Phase mit bis zu 36 Grad an der Küste erwartet; das Gesundheitsministerium ruft zur Vorsicht auf. Bei Tamarind Falls wird über Cyanobakterien diskutiert, die CWA hat das Pumpen gestoppt. Neue Meldungen mit überregionaler Bedeutung gab es seit gestern kaum.",
-  "fr": "Une période chaude et humide est attendue à partir de lundi, avec jusqu’à 36 °C sur le littoral ; le ministère de la Santé appelle à la vigilance. L’eau de Tamarind Falls fait débat, la CWA a arrêté le pompage. Peu de nouvelles d’intérêt national depuis hier.",
-  "en": "A hot, humid spell is expected from Monday, with up to 36 °C on the coast, and the Health Ministry urges caution. Cyanobacteria in the water at Tamarind Falls are being debated; the CWA has halted pumping. Little nationally significant news since yesterday."
+  "zeit": "2026-12-21T09:35:00+04:00",
+  "de": "31 von 34 staatlichen Kultur-Institutionen haben ihre Jahresabschlüsse nicht eingereicht, wie der Kulturminister im Parlament sagte. Die Lohnkompensation 2027 wird ab Januar 1.000 Rupien betragen, so der Premierminister. Bei Tamarind Falls wird über Cyanobakterien diskutiert.",
+  "fr": "Selon le ministre de la Culture, 31 des 34 organismes de son ministère n’ont pas déposé leurs comptes. La compensation salariale 2027 sera de 1 000 roupies dès janvier, selon le Premier ministre. L’eau de Tamarind Falls fait débat.",
+  "en": "According to the Culture Minister, 31 of 34 bodies under his ministry have not filed their accounts. The 2027 wage compensation will be Rs 1,000 from January, according to the Prime Minister. Tamarind Falls water is under debate."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
