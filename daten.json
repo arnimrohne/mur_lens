@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-21T21:35:00+04:00",
- "laeufe": 148,
+ "stand": "2026-12-22T06:10:00+04:00",
+ "laeufe": 149,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -10692,13 +10692,62 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Hitzewelle ab Montag: Gesundheitsministerium ruft zur Vorsicht auf",
+   "titel": "35 Grad am Champ-de-Mars: heißester Tag des Jahres bisher",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-20T12:28:00+04:00",
-   "ort": "Mauritius",
+   "aktualisiert": "2026-12-22T06:05:00+04:00",
+   "ort": "Port-Louis",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-22T06:05:00+04:00",
+     "nurDatum": false,
+     "titel": "35 Grad am Champ-de-Mars: heißester Tag des Jahres bisher",
+     "text": "Am Montag, dem 21. Dezember, wurden am Champ-de-Mars in Port Louis 35 Grad gemessen. Es ist die höchste Temperatur auf Mauritius seit Jahresbeginn. Die Wetterstation in Vacoas erwartet, dass die Hitze bis zum Ende der Woche anhält. Auch Bell-Village und Albion meldeten 33 Grad. Ursache ist eine warme, feuchte Luftmasse über der Region.\n\nDie Sommersonnenwende fällt auf Dienstag, den 22. Dezember, um 00:50 Uhr.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-maurice-suffoque-sous-35-degc-la-chaleur-persiste-jusqua-la-fin-de-la-semaine"
+      }
+     ],
+     "ort": "Port-Louis",
+     "i18n": {
+      "fr": {
+       "titel": "35 °C au Champ-de-Mars : la journée la plus chaude de l’année jusqu’ici",
+       "text": "Lundi 21 décembre, 35 °C ont été relevés au Champ-de-Mars, à Port-Louis. C’est la température la plus élevée à Maurice depuis le début de l’année. La station de Vacoas prévoit que la chaleur durera jusqu’à la fin de la semaine. Bell-Village et Albion ont enregistré 33 °C. La cause est une masse d’air chaud et humide sur la région.\n\nLe solstice d’été tombe mardi 22 décembre à 00 h 50."
+      },
+      "en": {
+       "titel": "35°C at Champ-de-Mars: hottest day of the year so far",
+       "text": "On Monday 21 December, 35°C was recorded at Champ-de-Mars in Port Louis. It is the highest temperature in Mauritius since the start of the year. The Vacoas station expects the heat to last until the end of the week. Bell-Village and Albion recorded 33°C. The cause is a warm, humid air mass over the region.\n\nThe summer solstice falls on Tuesday 22 December at 00:50."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Montag wurden am Champ-de-Mars in Port Louis 35 Grad gemessen. Das ist die höchste Temperatur auf Mauritius in diesem Jahr. Die Wetterstation in Vacoas rechnet damit, dass die Hitze bis zum Ende der Woche anhält.",
+       "stichpunkte": [
+        "35 Grad am Champ-de-Mars, Port Louis",
+        "Höchster Wert des Jahres 2026",
+        "Hitze bis Wochenende"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Lundi, 35 degrés ont été relevés au Champ-de-Mars, à Port-Louis. C’est la température la plus élevée de l’année à Maurice. La station de Vacoas prévoit que la chaleur durera jusqu’à la fin de la semaine.",
+       "stichpunkte": [
+        "35 °C au Champ-de-Mars, Port-Louis",
+        "Plus haute température de l’année",
+        "Chaleur jusqu’à la fin de la semaine"
+       ]
+      },
+      "en": {
+       "sprechtext": "On Monday, 35 degrees were recorded at Champ-de-Mars in Port Louis. It is the highest temperature in Mauritius this year. The Vacoas station expects the heat to last until the end of the week.",
+       "stichpunkte": [
+        "35°C at Champ-de-Mars, Port Louis",
+        "Highest reading of 2026 so far",
+        "Heat until the weekend"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-20T12:28:00+04:00",
      "nurDatum": false,
@@ -10859,10 +10908,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-21T21:35:00+04:00",
-  "de": "Nach der Wiegung wiegt die Drogenladung vom Schiff 331,87 Kilo, der Wert liegt bei rund 4,98 Milliarden Rupien. Die Malediven melden einen eigenen Anspruch auf den Chagos-Archipel an. Es herrschen starke Hitze und Schwüle; das Gesundheitsministerium ruft zur Vorsicht auf.",
-  "fr": "Après pesage, la cargaison saisie en mer pèse 331,87 kilos, valeur d’environ 4,98 milliards de roupies. Les Maldives revendiquent à leur tour l’archipel des Chagos. Une forte chaleur s’installe ; le ministère de la Santé appelle à la vigilance.",
-  "en": "After weighing, the cargo seized at sea is 331.87 kg, worth about Rs 4.98 billion. The Maldives now claim the Chagos archipelago. Strong heat and humidity prevail; the Health Ministry urges caution."
+  "zeit": "2026-12-22T06:10:00+04:00",
+  "de": "Am Champ-de-Mars in Port Louis wurden 35 Grad gemessen, der höchste Wert des Jahres. Die Hitze soll bis zum Wochenende anhalten. Die Drogenladung im Hafen wiegt 331,87 Kilo.",
+  "fr": "Le Champ-de-Mars, à Port-Louis, a enregistré 35 °C, la valeur la plus élevée de l’année. La chaleur devrait durer jusqu’au week-end. La cargaison de drogue au port pèse 331,87 kilos.",
+  "en": "Champ-de-Mars in Port Louis recorded 35°C, the highest reading this year. The heat is expected to last until the weekend. The drug cargo in the port weighs 331.87 kilos."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
