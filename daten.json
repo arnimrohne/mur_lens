@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-22T06:10:00+04:00",
- "laeufe": 149,
+ "stand": "2026-12-22T09:50:00+04:00",
+ "laeufe": 150,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -10857,6 +10857,73 @@
      }
     }
    ]
+  },
+  {
+   "id": "wasserrohrbruch-la-ferme",
+   "rubrik": "umwelt",
+   "titel": "Rohrbruch bei La Ferme: Wasserversorgung im Westen gestört",
+   "status": "aktiv",
+   "erstellt": "2026-12-22T06:50:00+04:00",
+   "aktualisiert": "2026-12-22T06:50:00+04:00",
+   "warTop": false,
+   "ort": "La Ferme",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-22T06:50:00+04:00",
+     "nurDatum": false,
+     "titel": "Rohrbruch bei La Ferme: Wasserversorgung im Westen gestört",
+     "text": "Ein Leck an einer 600-Millimeter-Stahlleitung nahe dem Stausee La Ferme stört die Wasserversorgung im Westen der Insel. Betroffen sind unter anderem Albion, Pointe-aux-Sables, Gros-Cailloux, Petite-Rivière und Coromandel. Die Reparatur sollte am Dienstag um 7 Uhr beginnen und am Nachmittag abgeschlossen sein. Der Montagabend konnte nicht genutzt werden, weil die Baustelle schwer zugänglich war. Nach Angaben der CWA sind die Teams bereits im Einsatz.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/fuite-deau-la-ferme-cinq-regions-concernees-par-des-perturbations"
+      },
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/water-supply-disruptions-hit-5-western-districts-after-la-ferme-main-bursts/"
+      }
+     ],
+     "ort": "La Ferme",
+     "i18n": {
+      "fr": {
+       "titel": "Fuite à La Ferme : la distribution d’eau perturbée dans l’ouest",
+       "text": "Une fuite sur une conduite d’acier de 600 millimètres, près du réservoir de La Ferme, perturbe l’approvisionnement en eau de l’ouest de l’île. Albion, Pointe-aux-Sables, Gros-Cailloux, Petite-Rivière et Coromandel sont concernés. Les réparations doivent commencer mardi à 7 heures et se terminer dans l’après-midi. La CWA indique que ses équipes sont déjà mobilisées."
+      },
+      "en": {
+       "titel": "La Ferme leak disrupts water supply in the west",
+       "text": "A leak on a 600 mm steel main near the La Ferme reservoir is disrupting water supply in the west of the island. Albion, Pointe-aux-Sables, Gros-Cailloux, Petite-Rivière and Coromandel are among the affected areas. Repairs are due to start on Tuesday at 7 am and should finish in the afternoon. The CWA says its crews are already on site."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Westen der Insel gibt es Probleme mit dem Wasser. Ein Leck an einer großen Leitung bei La Ferme stört die Versorgung in mehreren Orten, darunter Albion und Coromandel. Die Reparatur soll am Dienstag ab 7 Uhr beginnen und am Nachmittag abgeschlossen sein.",
+       "stichpunkte": [
+        "Leck an 600-mm-Leitung bei La Ferme",
+        "Albion, Coromandel und weitere Orte betroffen",
+        "Reparatur ab Dienstag, 7 Uhr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À l'ouest de l'île, l'eau manque par endroits. Une fuite sur une grande conduite près de La Ferme perturbe l'approvisionnement, notamment à Albion et à Coromandel. Les réparations doivent commencer mardi à 7 heures et se terminer dans l'après-midi.",
+       "stichpunkte": [
+        "Fuite sur une conduite de 600 mm à La Ferme",
+        "Albion, Coromandel et autres localités touchées",
+        "Réparations dès mardi 7 heures"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the west of the island there are water problems. A leak on a large main near La Ferme disrupts supply in several places, including Albion and Coromandel. Repairs should start on Tuesday at 7 am and finish in the afternoon.",
+       "stichpunkte": [
+        "Leak on 600 mm main at La Ferme",
+        "Albion, Coromandel and other places affected",
+        "Repairs from Tuesday 7 am"
+       ]
+      }
+     }
+    }
+   ],
+   "dossier": "wasserversorgung"
   }
  ],
  "videos": [
@@ -10908,10 +10975,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-22T06:10:00+04:00",
-  "de": "Am Champ-de-Mars in Port Louis wurden 35 Grad gemessen, der höchste Wert des Jahres. Die Hitze soll bis zum Wochenende anhalten. Die Drogenladung im Hafen wiegt 331,87 Kilo.",
-  "fr": "Le Champ-de-Mars, à Port-Louis, a enregistré 35 °C, la valeur la plus élevée de l’année. La chaleur devrait durer jusqu’au week-end. La cargaison de drogue au port pèse 331,87 kilos.",
-  "en": "Champ-de-Mars in Port Louis recorded 35°C, the highest reading this year. The heat is expected to last until the weekend. The drug cargo in the port weighs 331.87 kilos."
+  "zeit": "2026-12-22T09:50:00+04:00",
+  "de": "Ein Leck an einer großen Wasserleitung bei La Ferme stört die Versorgung im Westen der Insel. Die Reparatur soll am Dienstag ab 7 Uhr beginnen. Die Hitze hält an, mit bis zu 36 Grad an der Küste.",
+  "fr": "Une fuite sur une grande conduite près de La Ferme perturbe l'eau dans l'ouest de l'île. Les réparations doivent commencer mardi à 7 heures. La chaleur persiste, jusqu'à 36 °C sur le littoral.",
+  "en": "A leak on a large main near La Ferme disrupts water supply in the west of the island. Repairs are due to start on Tuesday at 7 am. The heat continues, with up to 36°C on the coast."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
