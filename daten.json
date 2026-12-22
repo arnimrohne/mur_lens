@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-22T17:30:00+04:00",
- "laeufe": 153,
+ "stand": "2026-12-22T21:45:00+04:00",
+ "laeufe": 154,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4192,12 +4192,61 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-22T16:55:00+04:00",
+   "aktualisiert": "2026-12-22T20:30:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Mare-aux-Vacoas nur noch zu 30 Prozent gefüllt",
+   "titel": "Ramgoolam: Dürre ist ernst, Wasserabgabe könnte eingeschränkt werden",
    "updates": [
+    {
+     "zeit": "2026-12-22T20:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Ramgoolam: Dürre ist ernst, Wasserabgabe könnte eingeschränkt werden",
+     "text": "Ministerpräsident Navin Ramgoolam bezeichnet die Lage als ernst. Der Regen bleibe aus, Wetterprognosen seien pessimistisch und Niederschlag werde frühestens Mitte Januar erwartet. Die CWA hat nach eigenen Angaben 13 Bohrungen in Betrieb genommen und 23 Tankwagen eingesetzt. Der Regierungschef schließt nicht aus, die Bedingungen der Wasserabgabe zu ändern. Er ruft Haushalte, Büros und Hotels zum Sparen auf und warnt vor Beschädigungen an Rohrleitungen, die nach dem Gesetz bestraft werden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/secheresse-une-telle-situation-pourrait-nous-contraindre-revoir-les-conditions-de-distribution-de"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Ramgoolam : la sécheresse est grave, la distribution d’eau pourrait être revue",
+       "text": "Le Premier ministre Navin Ramgoolam qualifie la situation de grave. Les pluies manquent, et les prévisions ne prévoient de pluie qu'à la mi-janvier. La CWA a mobilisé 13 forages et 23 camions-citernes. Le chef du gouvernement n'exclut pas de revoir les conditions de distribution de l'eau. Il appelle les ménages, bureaux et hôtels à économiser l'eau et menace de sanctions les dégradations de canalisations."
+      },
+      "en": {
+       "titel": "Ramgoolam: drought is serious, water distribution could be revised",
+       "text": "Prime Minister Navin Ramgoolam calls the situation serious. Rain is still absent, and forecasts only expect rain in mid-January. The CWA has put 13 boreholes and 23 water tankers into use. The Prime Minister does not rule out changing the conditions of water distribution. He calls on households, offices and hotels to save water, and warns that damage to pipes is punishable by law."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Dürre in Mauritius ist nach Angaben des Premierministers ernst. Der Regen bleibt aus, frühestens Mitte Januar wird wieder Regen erwartet. Die Regierung schließt nicht aus, die Wasserabgabe einzuschränken, und ruft zum Sparen auf.",
+       "stichpunkte": [
+        "Premierminister: Dürre ist ernst",
+        "Regen frühestens Mitte Januar",
+        "Wasserabgabe könnte eingeschränkt werden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Premier ministre juge la sécheresse grave à Maurice. Il ne pleuvra pas avant la mi-janvier au plus tôt. Le gouvernement n'exclut pas de restreindre la distribution d'eau et appelle à économiser.",
+       "stichpunkte": [
+        "Le Premier ministre : sécheresse grave",
+        "Pluie au plus tôt mi-janvier",
+        "Distribution d’eau possiblement réduite"
+       ]
+      },
+      "en": {
+       "sprechtext": "According to the Prime Minister, the drought in Mauritius is serious. Rain is still absent, and not expected before mid-January at the earliest. The government does not rule out restricting water distribution and calls on people to save.",
+       "stichpunkte": [
+        "Prime Minister: drought is serious",
+        "Rain not expected before mid-January",
+        "Water supply could be restricted"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-22T16:55:00+04:00",
      "nurDatum": false,
@@ -4783,7 +4832,7 @@
    "topSeit": "2026-11-27T13:50:00+04:00",
    "dossier": "wasserversorgung",
    "gewicht": 5,
-   "ort": "Mare-aux-Vacoas"
+   "ort": "Mauritius"
   },
   {
    "id": "wirtschaftsstandort",
@@ -11221,10 +11270,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-22T17:30:00+04:00",
-  "de": "Der Stausee Mare-aux-Vacoas ist nur noch zu 30 Prozent gefüllt. Die Gewerkschaft CTSP lehnt weiter die Einbindung zweier Rentenfonds ab. Die CWA vermutet nach dem Leck bei La Ferme einen Eingriff an einer Vorrichtung.",
-  "fr": "Le réservoir de Mare-aux-Vacoas n'est plus rempli qu'à 30 %. Le CTSP reste opposé à l'intégration de deux fonds de retraite. La CWA soupçonne une manipulation à l'origine de la fuite de La Ferme.",
-  "en": "The Mare-aux-Vacoas reservoir is only 30% full. The CTSP still opposes folding two pension funds into the new scheme. The CWA suspects tampering behind the La Ferme leak."
+  "zeit": "2026-12-22T21:45:00+04:00",
+  "de": "Premierminister Ramgoolam bezeichnet die Dürre als ernst und schließt Einschränkungen bei der Wasserabgabe nicht aus. Der Stausee Mare-aux-Vacoas ist nur noch zu 30 Prozent gefüllt.",
+  "fr": "Le Premier ministre Ramgoolam juge la sécheresse grave et n'exclut pas de restreindre la distribution d'eau. Le réservoir de Mare-aux-Vacoas n'est plus rempli qu'à 30 %.",
+  "en": "Prime Minister Ramgoolam calls the drought serious and does not rule out restricting water distribution. The Mare-aux-Vacoas reservoir is only 30% full."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
