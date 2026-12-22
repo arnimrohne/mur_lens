@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-import { abTag, rangliste, verlauf } from '@/lib/statistik/auswertung';
+import { bereich, istDatum, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
 import type { Punkt, Zeitraum } from '@/lib/statistik/auswertung';
 import { datenbank, ladeTage } from '@/lib/statistik/speicher';
 import { mauritiusTag } from '@/lib/statistik/zaehlen';
@@ -15,10 +15,18 @@ export const metadata: Metadata = {
 };
 
 const ZEITRAEUME: { wert: Zeitraum; text: string }[] = [
+  { wert: 'tag', text: 'Heute' },
+  { wert: 'woche', text: '7 Tage' },
   { wert: '30', text: '30 Tage' },
   { wert: '365', text: '12 Monate' },
   { wert: 'alle', text: 'Alles' },
 ];
+
+/** Datum für die Anzeige, z. B. 21.12.2026. */
+function datumText(tag: string): string {
+  const [j, m, t] = tag.split('-');
+  return `${Number(t)}.${Number(m)}.${j}`;
+}
 
 const zahl = (n: number) => n.toLocaleString('de-DE');
 const LAENDER = new Intl.DisplayNames(['de'], { type: 'region' });
@@ -94,12 +102,19 @@ function Liste({ titel, eintraege, name }: { titel: string; eintraege: [string, 
   );
 }
 
-export default async function Statistik({ searchParams }: { searchParams: Promise<{ zeitraum?: string }> }) {
-  const gewaehlt = (await searchParams).zeitraum;
-  const zeitraum: Zeitraum = gewaehlt === '365' || gewaehlt === 'alle' ? gewaehlt : '30';
+export default async function Statistik({ searchParams }: { searchParams: Promise<{ zeitraum?: string; von?: string; bis?: string }> }) {
+  const { zeitraum: gewaehlt, von: vonParam, bis: bisParam } = await searchParams;
   const heute = mauritiusTag(Date.now());
+  const eigen = istDatum(vonParam) && istDatum(bisParam);
+  const zeitraum: Zeitraum = eigen
+    ? 'eigen'
+    : (ZEITRAEUME.map((z) => z.wert) as string[]).includes(gewaehlt ?? '') ? (gewaehlt as Zeitraum) : '30';
+  const b = bereich(zeitraum, heute, vonParam, bisParam);
   const verbunden = datenbank() !== null;
-  const [tage, daten, dossiers] = await Promise.all([ladeTage(abTag(zeitraum, heute)), ladeZeitung(), ladeDossiers()]);
+  const [alle, daten, dossiers] = await Promise.all([ladeTage(b.von), ladeZeitung(), ladeDossiers()]);
+  const tage = alle.filter((t) => t.tag <= b.bis);
+  const punkte = verlauf(tage, b);
+  const taegig = punkte[0]?.schluessel.length === 10;
 
   const titel = new Map<string, string>();
   for (const t of daten.themen) titel.set(`/thema/${t.id}`, t.updates[0]?.titel ?? t.id);
@@ -110,7 +125,8 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
 
   const aufrufe = tage.reduce((s, t) => s + t.aufrufe, 0);
   const besuche = tage.reduce((s, t) => s + t.besuche, 0);
-  const anzahlTage = zeitraum === '30' ? 30 : Math.max(1, tage.length);
+  const anzahlTage = b.von === '' ? Math.max(1, tage.length) : tageZwischen(b.von, b.bis);
+  const csvQuery = b.von === '' ? `?bis=${b.bis}` : `?von=${b.von}&bis=${b.bis}`;
 
   return (
     <main className="gz-rahmen gz-statistik">
@@ -126,8 +142,18 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
         {ZEITRAEUME.map((z) => (
           <a key={z.wert} href={`?zeitraum=${z.wert}`} aria-current={z.wert === zeitraum ? 'page' : undefined}>{z.text}</a>
         ))}
-        <a className="gz-statistik-csv" href="/statistik/export.csv">CSV herunterladen</a>
+        <a className="gz-statistik-csv" href={`/statistik/export.csv${csvQuery}`}>CSV herunterladen</a>
       </nav>
+
+      <form className="gz-statistik-filter" method="get" aria-label="Zeitbereich wählen">
+        <label>Von <input type="date" name="von" defaultValue={b.von} max={heute} /></label>
+        <label>Bis <input type="date" name="bis" defaultValue={b.bis} max={heute} /></label>
+        <button type="submit">Anzeigen</button>
+      </form>
+      <p className="gz-statistik-hinweis">
+        Gewählt: {b.von === '' ? 'alles bis' : `${datumText(b.von)} bis`} {datumText(b.bis)}
+        {' '}({b.von === '' ? `${tage.length} Tage mit Daten` : `${tageZwischen(b.von, b.bis)} Tage`}).
+      </p>
 
       <div className="gz-statistik-summen">
         <div><strong>{zahl(aufrufe)}</strong><span>Aufrufe</span></div>
@@ -136,8 +162,8 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
       </div>
 
       <section>
-        <h2>Verlauf {zeitraum === '30' ? 'pro Tag' : 'pro Monat'}</h2>
-        <Verlauf punkte={verlauf(tage, zeitraum, heute)} />
+        <h2>Verlauf {taegig ? 'pro Tag' : 'pro Monat'}</h2>
+        <Verlauf punkte={punkte} />
         <p className="gz-statistik-legende">
           <span className="gz-statistik-punkt gz-statistik-aufrufe" /> Aufrufe <span className="gz-statistik-punkt gz-statistik-besuche" /> Besuche
         </p>

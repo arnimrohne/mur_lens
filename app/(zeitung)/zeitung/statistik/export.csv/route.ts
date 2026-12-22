@@ -1,11 +1,19 @@
-import { alsCsv } from '@/lib/statistik/auswertung';
+import { alsCsv, bereich, istDatum } from '@/lib/statistik/auswertung';
 import { ladeTage } from '@/lib/statistik/speicher';
+import { mauritiusTag } from '@/lib/statistik/zaehlen';
 
 export const dynamic = 'force-dynamic';
 
-/** Alle Tageszahlen als CSV (Passwortschutz in der Middleware). */
-export async function GET(): Promise<Response> {
-  const csv = alsCsv(await ladeTage());
+/** Tageszahlen als CSV, optional für einen Zeitbereich (?von=JJJJ-MM-TT&bis=JJJJ-MM-TT; Passwortschutz in der Middleware). */
+export async function GET(request: Request): Promise<Response> {
+  const url = new URL(request.url);
+  const von = url.searchParams.get('von') ?? undefined;
+  const bis = url.searchParams.get('bis') ?? undefined;
+  const heute = mauritiusTag(Date.now());
+  const zeitraum = istDatum(von) && istDatum(bis) ? 'eigen' : 'alle';
+  const b = bereich(zeitraum, heute, von, bis);
+  const tage = (await ladeTage(b.von)).filter((t) => t.tag <= b.bis);
+  const csv = alsCsv(tage);
   return new Response(`\uFEFF${csv}`, {
     headers: {
       'Content-Type': 'text/csv; charset=utf-8',

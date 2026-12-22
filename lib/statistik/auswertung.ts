@@ -1,7 +1,15 @@
 import type { TagesZahlen } from './speicher';
 import type { Merkmal } from './zaehlen';
 
-export type Zeitraum = '30' | '365' | 'alle';
+/** Voreinstellungen plus frei gewählter Bereich („eigen“). */
+export type Zeitraum = 'tag' | 'woche' | '30' | '365' | 'alle' | 'eigen';
+
+export interface Bereich {
+  /** Erster Tag (JJJJ-MM-TT); leer = ohne Beginn. */
+  von: string;
+  /** Letzter Tag (JJJJ-MM-TT), einschließlich. */
+  bis: string;
+}
 
 export interface Punkt {
   /** Tag (JJJJ-MM-TT) oder Monat (JJJJ-MM). */
@@ -10,20 +18,63 @@ export interface Punkt {
   besuche: number;
 }
 
-/** Erster Tag des Zeitraums (leer = alle). */
-export function abTag(zeitraum: Zeitraum, heute: string): string {
-  if (zeitraum === 'alle') return '';
-  const tage = zeitraum === '30' ? 29 : 364;
-  return new Date(Date.parse(`${heute}T00:00:00Z`) - tage * 864e5).toISOString().slice(0, 10);
+const TAG_MS = 864e5;
+/** Bis zu dieser Zahl an Tagen gibt es einen Punkt je Tag, sonst je Monat. */
+const MAX_TAGE_JE_TAG = 62;
+
+const DATUM = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Gültiges Datum im Format JJJJ-MM-TT (keine Überläufe wie 2026-02-31). */
+export function istDatum(s: string | undefined): s is string {
+  if (!s || !DATUM.test(s)) return false;
+  return new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s;
 }
 
-/** 30 Tage: ein Punkt je Tag (fehlende Tage mit 0); länger: ein Punkt je Monat. */
-export function verlauf(tage: TagesZahlen[], zeitraum: Zeitraum, heute: string): Punkt[] {
-  if (zeitraum === '30') {
+/** Verschiebt einen Tag (JJJJ-MM-TT) um n Tage. */
+export function addTage(tag: string, n: number): string {
+  return new Date(Date.parse(`${tag}T00:00:00Z`) + n * TAG_MS).toISOString().slice(0, 10);
+}
+
+/** Anzahl Tage von `von` bis `bis`, beide eingeschlossen. */
+export function tageZwischen(von: string, bis: string): number {
+  return Math.round((Date.parse(`${bis}T00:00:00Z`) - Date.parse(`${von}T00:00:00Z`)) / TAG_MS) + 1;
+}
+
+/**
+ * Der gewählte Zeitraum. „eigen“ braucht zwei gültige Tage (die Reihenfolge wird getauscht, falls nötig);
+ * fehlt etwas, gilt der Vorgabewert „30“.
+ */
+export function bereich(zeitraum: Zeitraum, heute: string, von?: string, bis?: string): Bereich {
+  switch (zeitraum) {
+    case 'tag':
+      return { von: heute, bis: heute };
+    case 'woche':
+      return { von: addTage(heute, -6), bis: heute };
+    case '365':
+      return { von: addTage(heute, -364), bis: heute };
+    case 'alle':
+      return { von: '', bis: heute };
+    case 'eigen':
+      if (istDatum(von) && istDatum(bis)) {
+        return von <= bis ? { von, bis } : { von: bis, bis: von };
+      }
+      return { von: addTage(heute, -29), bis: heute };
+    default:
+      return { von: addTage(heute, -29), bis: heute };
+  }
+}
+
+/** Erster Tag des Zeitraums (leer = alle). */
+export function abTag(zeitraum: Zeitraum, heute: string, von?: string, bis?: string): string {
+  return bereich(zeitraum, heute, von, bis).von;
+}
+
+/** Verlauf: ein Punkt je Tag (fehlende Tage mit 0) bis 62 Tage, sonst ein Punkt je Monat. */
+export function verlauf(tage: TagesZahlen[], b: Bereich): Punkt[] {
+  if (b.von !== '' && tageZwischen(b.von, b.bis) <= MAX_TAGE_JE_TAG) {
     const nachTag = new Map(tage.map((t) => [t.tag, t]));
-    const start = Date.parse(`${abTag('30', heute)}T00:00:00Z`);
-    return Array.from({ length: 30 }, (_, i) => {
-      const tag = new Date(start + i * 864e5).toISOString().slice(0, 10);
+    return Array.from({ length: tageZwischen(b.von, b.bis) }, (_, i) => {
+      const tag = addTage(b.von, i);
       const t = nachTag.get(tag);
       return { schluessel: tag, aufrufe: t?.aufrufe ?? 0, besuche: t?.besuche ?? 0 };
     });
@@ -36,7 +87,7 @@ export function verlauf(tage: TagesZahlen[], zeitraum: Zeitraum, heute: string):
     p.besuche += t.besuche;
     monate.set(m, p);
   }
-  return [...monate.values()].sort((a, b) => a.schluessel.localeCompare(b.schluessel));
+  return [...monate.values()].sort((a, b2) => a.schluessel.localeCompare(b2.schluessel));
 }
 
 /** Summe je Wert eines Merkmals über alle Tage, absteigend. */
