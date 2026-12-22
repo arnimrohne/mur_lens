@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-22T11:40:00+04:00",
- "laeufe": 151,
+ "stand": "2026-12-22T16:00:00+04:00",
+ "laeufe": 152,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -567,13 +567,62 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "CEB ruft gelbe Alarmstufe für das Stromnetz aus",
-   "status": "archiv",
+   "titel": "CEB erneut auf gelbe Alarmstufe: Reserve im Stromnetz knapp",
+   "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-07T18:00:00+04:00",
-   "gewicht": 4,
+   "aktualisiert": "2026-12-22T14:20:00+04:00",
+   "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-22T14:20:00+04:00",
+     "nurDatum": false,
+     "titel": "CEB erneut auf gelbe Alarmstufe: Reserve im Stromnetz knapp",
+     "text": "Der Stromversorger CEB hat das Netz am Dienstag, dem 22. Dezember, wieder auf gelbe Alarmstufe gesetzt. Es ist der vierte gelbe Alarm innerhalb eines Monats, zuvor am 20. November, 2. und 7. Dezember. Die Bevölkerung soll zwischen 18 und 21 Uhr Strom sparen und Klimaanlagen auf 24 bis 26 Grad einstellen. Die Produktionsreserve liegt bei gelb zwischen 15 und 30 Megawatt. Der Energieminister rechnet im Sommer 2026/27 mit einem Spitzenbedarf von 600 bis 610 Megawatt, die Erzeugung lag Ende Oktober bei rund 620 Megawatt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/la-ceb-passe-en-alerte-jaune-ce-mardi-cest-la-quatrieme-fois-en-un-mois/"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "CEB de nouveau en alerte jaune : réserve électrique serrée",
+       "text": "Le CEB a placé le réseau en alerte jaune mardi 22 décembre, pour la quatrième fois en un mois, après les 20 novembre, 2 et 7 décembre. Il demande d'économiser l'électricité entre 18 h et 21 h et de régler les climatiseurs entre 24 et 26 °C. En alerte jaune, la réserve de production se situe entre 15 et 30 mégawatts. Le ministre de l'Énergie prévoit une demande maximale de 600 à 610 mégawatts pour l'été 2026-2027, pour une capacité d'environ 620 mégawatts fin octobre."
+      },
+      "en": {
+       "titel": "CEB back on yellow alert: power reserve tight again",
+       "text": "The CEB put the grid on yellow alert on Tuesday 22 December, the fourth time in a month, after 20 November and 2 and 7 December. It asks people to save electricity between 6 pm and 9 pm and to set air conditioners to 24 to 26 degrees. On yellow alert, the production reserve is between 15 and 30 megawatts. The energy minister expects peak demand of 600 to 610 megawatts for summer 2026-2027, against capacity of about 620 megawatts at the end of October."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Stromversorger CEB hat das Netz am Dienstag wieder auf gelbe Alarmstufe gesetzt. Es ist der vierte gelbe Alarm in einem Monat. Die Bevölkerung soll zwischen 18 und 21 Uhr Strom sparen. Der Energieminister erwartet im Sommer einen Spitzenbedarf von 600 bis 610 Megawatt.",
+       "stichpunkte": [
+        "CEB: vierter gelber Alarm in einem Monat",
+        "Stromsparen zwischen 18 und 21 Uhr",
+        "Spitzenbedarf 600 bis 610 Megawatt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le CEB a de nouveau placé le réseau en alerte jaune mardi. C'est la quatrième fois en un mois. La population est invitée à économiser l'électricité entre 18 h et 21 h. Le ministre de l'Énergie prévoit une demande maximale de 600 à 610 mégawatts cet été.",
+       "stichpunkte": [
+        "CEB : quatrième alerte jaune en un mois",
+        "Économiser entre 18 h et 21 h",
+        "Demande maximale 600 à 610 MW"
+       ]
+      },
+      "en": {
+       "sprechtext": "The CEB has put the grid back on yellow alert on Tuesday. It is the fourth time in a month. People are asked to save electricity between 6 pm and 9 pm. The energy minister expects peak demand of 600 to 610 megawatts this summer.",
+       "stichpunkte": [
+        "CEB: fourth yellow alert in a month",
+        "Save electricity 6 pm to 9 pm",
+        "Peak demand 600 to 610 MW"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-07T18:00:00+04:00",
      "nurDatum": false,
@@ -11024,10 +11073,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-22T11:40:00+04:00",
-  "de": "Präsident Gokhool sagt, dass für eine Einigung zu den Chagos-Inseln alle Anstrengungen laufen. Der Stromverbrauch erreichte am Montagabend 578,3 Megawatt. Die Hitze hält an, bis zu 36 Grad an der Küste.",
-  "fr": "Le président Gokhool affirme que tous les efforts se poursuivent pour un accord sur les Chagos. La demande d'électricité a atteint 578,3 MW lundi soir. La chaleur persiste, jusqu'à 36 °C sur le littoral.",
-  "en": "President Gokhool says all efforts continue for an agreement on the Chagos Islands. Electricity demand reached 578.3 MW on Monday evening. The heat continues, with up to 36°C on the coast."
+  "zeit": "2026-12-22T16:00:00+04:00",
+  "de": "Der Stromversorger CEB hat das Netz erneut auf gelbe Alarmstufe gesetzt und bittet um Stromsparen zwischen 18 und 21 Uhr. Präsident Gokhool sagt, dass für eine Einigung zu den Chagos-Inseln alle Anstrengungen laufen.",
+  "fr": "Le CEB a de nouveau placé le réseau en alerte jaune et demande d'économiser l'électricité entre 18 h et 21 h. Le président Gokhool affirme que tous les efforts se poursuivent pour un accord sur les Chagos.",
+  "en": "The CEB has put the grid back on yellow alert and asks people to save electricity between 6 pm and 9 pm. President Gokhool says all efforts continue for an agreement on the Chagos Islands."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
