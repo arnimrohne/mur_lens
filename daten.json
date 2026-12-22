@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-22T16:00:00+04:00",
- "laeufe": 152,
+ "stand": "2026-12-22T17:30:00+04:00",
+ "laeufe": 153,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -4192,12 +4192,61 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-05T12:00:00+04:00",
+   "aktualisiert": "2026-12-22T16:55:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
-   "status": "archiv",
-   "titel": "Leichte Entspannung bei zwei Reservoirs trotz Regen",
+   "status": "aktiv",
+   "titel": "Mare-aux-Vacoas nur noch zu 30 Prozent gefüllt",
    "updates": [
+    {
+     "zeit": "2026-12-22T16:55:00+04:00",
+     "nurDatum": false,
+     "titel": "Mare-aux-Vacoas nur noch zu 30 Prozent gefüllt",
+     "text": "Der Stausee Mare-aux-Vacoas ist nach Angaben der Water Resources Commission nur noch zu 30 Prozent gefüllt. Der Direktor der Kommission, Lormus Juggoo, ruft zum Wassersparen auf. Die Lage sei nicht normal, die weiteren Maßnahmen legt ein Krisenkomitee fest.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reserves-deau-mare-aux-vacoas-seulement-30-de-sa-capacite"
+      }
+     ],
+     "ort": "Mare-aux-Vacoas",
+     "i18n": {
+      "fr": {
+       "titel": "Mare-aux-Vacoas rempli à seulement 30 %",
+       "text": "Le réservoir de Mare-aux-Vacoas n'est plus rempli qu'à 30 % de sa capacité. Le directeur de la Water Resources Commission, Lormus Juggoo, appelle à limiter la consommation. Il estime que le pays n'est pas dans une situation normale. Les prochaines mesures seront fixées par un comité de crise."
+      },
+      "en": {
+       "titel": "Mare-aux-Vacoas reservoir only 30% full",
+       "text": "The Mare-aux-Vacoas reservoir is now only 30% full. The director of the Water Resources Commission, Lormus Juggoo, calls on people to limit consumption. He says the country is not in a normal situation. Further measures will be set by a crisis committee."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Stausee Mare-aux-Vacoas ist nur noch zu 30 Prozent gefüllt. Die Water Resources Commission bittet darum, Wasser zu sparen. Welche Maßnahmen folgen, legt ein Krisenkomitee fest.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas nur noch 30 Prozent",
+        "Aufruf zum Wassersparen",
+        "Krisenkomitee entscheidet über Maßnahmen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le réservoir de Mare-aux-Vacoas n'est plus rempli qu'à 30 %. La Water Resources Commission appelle à économiser l'eau. Un comité de crise définira les prochaines mesures.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas à 30 % seulement",
+        "Appel à économiser l’eau",
+        "Un comité de crise décide"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Mare-aux-Vacoas reservoir is only 30 percent full. The Water Resources Commission asks people to save water. A crisis committee will decide on further steps.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas only 30 percent full",
+        "Call to save water",
+        "Crisis committee decides next steps"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-05T12:00:00+04:00",
      "nurDatum": true,
@@ -4733,7 +4782,8 @@
    "warTop": true,
    "topSeit": "2026-11-27T13:50:00+04:00",
    "dossier": "wasserversorgung",
-   "gewicht": 5
+   "gewicht": 5,
+   "ort": "Mare-aux-Vacoas"
   },
   {
    "id": "wirtschaftsstandort",
@@ -5925,9 +5975,58 @@
    "titel": "Keine Means-Testing-Prüfung bei der neuen Altersrente",
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-12-15T12:00:00+04:00",
+   "aktualisiert": "2026-12-22T16:55:00+04:00",
    "warTop": true,
    "updates": [
+    {
+     "zeit": "2026-12-22T16:55:00+04:00",
+     "nurDatum": false,
+     "titel": "Gewerkschaft CTSP lehnt Einbindung der Rentenfonds ab",
+     "text": "Die Gewerkschaftsvereinigung CTSP bleibt bei ihrem Nein zur Einbindung des Portable Retirement Gratuity Fund und des National Savings Fund in den neuen nationalen Rentenfonds. Nach Angaben des CTSP-Präsidenten Reaz Chuttoo könnten die Garantien für Beschäftigte im Ruhestand dadurch geschwächt werden. Das neue Rentensystem soll am 1. Juli 2027 in Kraft treten. Die Position wurde im Gespräch mit Sozialminister Ashok Subron bekräftigt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reforme-des-retraites-la-ctsp-soppose-lintegration-du-prgf-et-du-nsf"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Le CTSP rejette l’intégration des fonds de retraite",
+       "text": "Le CTSP reste opposé à l'intégration du Portable Retirement Gratuity Fund et du National Savings Fund dans le futur fonds national de retraite. Selon son président Reaz Chuttoo, les garanties des travailleurs au moment de la retraite pourraient être affaiblies. Le nouveau régime doit entrer en vigueur le 1er juillet 2027. Le CTSP a réaffirmé sa position auprès du ministre Ashok Subron."
+      },
+      "en": {
+       "titel": "CTSP rejects folding retirement funds into the new scheme",
+       "text": "The CTSP remains opposed to merging the Portable Retirement Gratuity Fund and the National Savings Fund into the national pension fund. Its president, Reaz Chuttoo, says workers' retirement guarantees could be weakened. The new scheme is due to take effect on 1 July 2027. The CTSP reaffirmed its position with minister Ashok Subron."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Gewerkschaft CTSP lehnt es weiter ab, zwei bestehende Fonds in den neuen nationalen Rentenfonds einzubinden. Ihr Präsident fürchtet, dass die Garantien für Beschäftigte im Ruhestand geschwächt werden. Das neue System soll am 1. Juli 2027 starten.",
+       "stichpunkte": [
+        "CTSP lehnt Einbindung zweier Fonds ab",
+        "Sorge um Garantien im Ruhestand",
+        "Start des neuen Systems: 1. Juli 2027"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La centrale syndicale CTSP reste opposée à l’intégration de deux fonds existants dans le nouveau fonds national de retraite. Son président craint un affaiblissement des garanties des travailleurs à la retraite. Le nouveau régime doit entrer en vigueur le 1er juillet 2027.",
+       "stichpunkte": [
+        "Le CTSP rejette l’intégration de deux fonds",
+        "Inquiétude sur les garanties de retraite",
+        "Entrée en vigueur : 1er juillet 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "The union federation CTSP still opposes folding two existing funds into the new national pension fund. Its president fears that retirement guarantees for workers could be weakened. The new system is due to start on 1 July 2027.",
+       "stichpunkte": [
+        "CTSP opposes merging two funds",
+        "Concern over retirement guarantees",
+        "New system starts 1 July 2027"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-15T12:00:00+04:00",
      "nurDatum": true,
@@ -10959,14 +11058,63 @@
   {
    "id": "wasserrohrbruch-la-ferme",
    "rubrik": "umwelt",
-   "titel": "Rohrbruch bei La Ferme: Wasserversorgung im Westen gestört",
+   "titel": "Leck bei La Ferme: CWA vermutet Eingriff an einer Vorrichtung",
    "status": "aktiv",
    "erstellt": "2026-12-22T06:50:00+04:00",
-   "aktualisiert": "2026-12-22T06:50:00+04:00",
+   "aktualisiert": "2026-12-22T16:55:00+04:00",
    "warTop": false,
    "ort": "La Ferme",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-22T16:55:00+04:00",
+     "nurDatum": false,
+     "titel": "Leck bei La Ferme: CWA vermutet Eingriff an einer Vorrichtung",
+     "text": "Die CWA geht nach eigenen Angaben von einem Eingriff an einer Vorrichtung aus, der das Leck ausgelöst haben könnte. Der Vorfall wurde der Polizei gemeldet. Die Reparaturen laufen, damit die Versorgung in Albion, Pointe-aux-Sables, Gros-Cailloux, Petite-Rivière und Coromandel wieder anläuft.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/fuite-deau-dans-louest-une-manipulation-presumee-de-vanne-dans-le-viseur-de-la-cwa/"
+      }
+     ],
+     "ort": "La Ferme",
+     "i18n": {
+      "fr": {
+       "titel": "Fuite à La Ferme : la CWA soupçonne une manipulation",
+       "text": "La CWA soupçonne une manipulation d'une vanne à l'origine de la fuite. L'incident a été signalé à la police. Les réparations sont en cours, afin de rétablir la distribution dans les localités touchées, dont Albion, Pointe-aux-Sables, Gros-Cailloux, Petite-Rivière et Coromandel."
+      },
+      "en": {
+       "titel": "La Ferme leak: CWA suspects valve tampering",
+       "text": "The CWA suspects that a valve was tampered with, which may have caused the leak. The incident has been reported to the police. Repairs are under way to restore supply in the affected areas, including Albion, Pointe-aux-Sables, Gros-Cailloux, Petite-Rivière and Coromandel."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die CWA vermutet, dass an einer Vorrichtung manipuliert wurde und dadurch das Leck entstanden ist. Der Vorfall wurde der Polizei gemeldet. Die Reparaturen laufen.",
+       "stichpunkte": [
+        "CWA vermutet Eingriff an einer Vorrichtung",
+        "Vorfall bei der Polizei gemeldet",
+        "Reparaturen laufen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La CWA soupçonne une manipulation à l’origine de la fuite. L’incident a été signalé à la police. Les réparations sont en cours.",
+       "stichpunkte": [
+        "La CWA soupçonne une manipulation",
+        "Incident signalé à la police",
+        "Réparations en cours"
+       ]
+      },
+      "en": {
+       "sprechtext": "The CWA suspects tampering as the cause of the leak. The incident has been reported to the police. Repairs are under way.",
+       "stichpunkte": [
+        "CWA suspects valve tampering",
+        "Incident reported to police",
+        "Repairs under way"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-22T06:50:00+04:00",
      "nurDatum": false,
@@ -11073,10 +11221,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-22T16:00:00+04:00",
-  "de": "Der Stromversorger CEB hat das Netz erneut auf gelbe Alarmstufe gesetzt und bittet um Stromsparen zwischen 18 und 21 Uhr. Präsident Gokhool sagt, dass für eine Einigung zu den Chagos-Inseln alle Anstrengungen laufen.",
-  "fr": "Le CEB a de nouveau placé le réseau en alerte jaune et demande d'économiser l'électricité entre 18 h et 21 h. Le président Gokhool affirme que tous les efforts se poursuivent pour un accord sur les Chagos.",
-  "en": "The CEB has put the grid back on yellow alert and asks people to save electricity between 6 pm and 9 pm. President Gokhool says all efforts continue for an agreement on the Chagos Islands."
+  "zeit": "2026-12-22T17:30:00+04:00",
+  "de": "Der Stausee Mare-aux-Vacoas ist nur noch zu 30 Prozent gefüllt. Die Gewerkschaft CTSP lehnt weiter die Einbindung zweier Rentenfonds ab. Die CWA vermutet nach dem Leck bei La Ferme einen Eingriff an einer Vorrichtung.",
+  "fr": "Le réservoir de Mare-aux-Vacoas n'est plus rempli qu'à 30 %. Le CTSP reste opposé à l'intégration de deux fonds de retraite. La CWA soupçonne une manipulation à l'origine de la fuite de La Ferme.",
+  "en": "The Mare-aux-Vacoas reservoir is only 30% full. The CTSP still opposes folding two pension funds into the new scheme. The CWA suspects tampering behind the La Ferme leak."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
