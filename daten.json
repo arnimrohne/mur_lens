@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-22T09:50:00+04:00",
- "laeufe": 150,
+ "stand": "2026-12-22T11:40:00+04:00",
+ "laeufe": 151,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -1830,12 +1830,61 @@
   },
   {
    "id": "chagos",
-   "aktualisiert": "2026-12-21T12:59:00+04:00",
+   "aktualisiert": "2026-12-22T10:50:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
    "status": "aktiv",
-   "titel": "Malediven beanspruchen Chagos mit Dokument aus dem 16. Jahrhundert",
+   "titel": "Staatspräsident Gokhool: Bemühungen um eine Einigung zu Chagos laufen",
    "updates": [
+    {
+     "zeit": "2026-12-22T10:50:00+04:00",
+     "nurDatum": false,
+     "titel": "Staatspräsident Gokhool: Bemühungen um eine Einigung zu Chagos laufen",
+     "text": "Staatspräsident Dharam Gokhool sagt in einem Interview mit der indischen Agentur ANI, dass alle Anstrengungen für eine für Mauritius, Großbritannien und die USA akzeptable Lösung unternommen werden. Premierminister Navin Ramgoolam hatte eine Fahrplan-Vereinbarung mit London genannt, die innerhalb von zwei Monaten zu einer Lösung führen soll. Großbritannien und die USA wollen sich Mitte Januar 2027 treffen. Eine mauritische Delegation soll Ende Januar nach London reisen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/dossier-chagos-dharam-gokhool-tous-les-efforts-deployes-pour-un-accord-satisfaisant"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Chagos : le président Gokhool assure que les efforts continuent",
+       "text": "Le président Dharam Gokhool affirme, dans un entretien avec l'agence indienne ANI, que tous les efforts sont déployés pour un accord satisfaisant pour Maurice, le Royaume-Uni et les États-Unis. Le Premier ministre Navin Ramgoolam avait annoncé une feuille de route avec Londres, censée aboutir en deux mois. Le Royaume-Uni et les États-Unis doivent se rencontrer à la mi-janvier 2027. Une délégation mauricienne doit se rendre à Londres fin janvier."
+      },
+      "en": {
+       "titel": "Chagos: President Gokhool says efforts to reach a deal continue",
+       "text": "President Dharam Gokhool told the Indian news agency ANI that all efforts are being made for an agreement that is satisfactory for Mauritius, the United Kingdom and the United States. Prime Minister Navin Ramgoolam had announced a roadmap with London, meant to lead to a solution within two months. The UK and the US are due to meet in mid-January 2027. A Mauritian delegation is expected in London at the end of January."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Präsident Gokhool sagt, dass alle Anstrengungen für eine Einigung zu den Chagos-Inseln laufen. Premierminister Ramgoolam hatte eine Fahrplan-Vereinbarung mit London genannt, die binnen zwei Monaten zu einer Lösung führen soll. Mitte Januar treffen sich Großbritannien und die USA, Ende Januar reist eine mauritische Delegation nach London.",
+       "stichpunkte": [
+        "Gokhool: Bemühungen um Einigung laufen",
+        "Fahrplan mit London, zwei Monate",
+        "Treffen im Januar 2027"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le président Gokhool affirme que tous les efforts se poursuivent pour un accord sur les Chagos. Le Premier ministre Ramgoolam avait annoncé une feuille de route avec Londres, censée aboutir en deux mois. Le Royaume-Uni et les États-Unis se réunissent mi-janvier, une délégation mauricienne se rend à Londres fin janvier.",
+       "stichpunkte": [
+        "Gokhool : les efforts se poursuivent",
+        "Feuille de route avec Londres, deux mois",
+        "Rencontre en janvier 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "President Gokhool says all efforts continue for an agreement on the Chagos Islands. Prime Minister Ramgoolam had announced a roadmap with London, meant to lead to a solution within two months. The UK and the US meet in mid-January, and a Mauritian delegation travels to London at the end of January.",
+       "stichpunkte": [
+        "Gokhool: efforts to reach a deal continue",
+        "Roadmap with London, two months",
+        "Meeting in January 2027"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-21T12:59:00+04:00",
      "nurDatum": false,
@@ -10975,10 +11024,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-22T09:50:00+04:00",
-  "de": "Ein Leck an einer großen Wasserleitung bei La Ferme stört die Versorgung im Westen der Insel. Die Reparatur soll am Dienstag ab 7 Uhr beginnen. Die Hitze hält an, mit bis zu 36 Grad an der Küste.",
-  "fr": "Une fuite sur une grande conduite près de La Ferme perturbe l'eau dans l'ouest de l'île. Les réparations doivent commencer mardi à 7 heures. La chaleur persiste, jusqu'à 36 °C sur le littoral.",
-  "en": "A leak on a large main near La Ferme disrupts water supply in the west of the island. Repairs are due to start on Tuesday at 7 am. The heat continues, with up to 36°C on the coast."
+  "zeit": "2026-12-22T11:40:00+04:00",
+  "de": "Präsident Gokhool sagt, dass für eine Einigung zu den Chagos-Inseln alle Anstrengungen laufen. Der Stromverbrauch erreichte am Montagabend 578,3 Megawatt. Die Hitze hält an, bis zu 36 Grad an der Küste.",
+  "fr": "Le président Gokhool affirme que tous les efforts se poursuivent pour un accord sur les Chagos. La demande d'électricité a atteint 578,3 MW lundi soir. La chaleur persiste, jusqu'à 36 °C sur le littoral.",
+  "en": "President Gokhool says all efforts continue for an agreement on the Chagos Islands. Electricity demand reached 578.3 MW on Monday evening. The heat continues, with up to 36°C on the coast."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
