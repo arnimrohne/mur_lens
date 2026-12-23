@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-22T21:45:00+04:00",
- "laeufe": 154,
+ "stand": "2026-12-23T06:20:00+04:00",
+ "laeufe": 155,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -11219,6 +11219,68 @@
     }
    ],
    "dossier": "wasserversorgung"
+  },
+  {
+   "id": "starlink-mauritius",
+   "rubrik": "wirtschaft",
+   "titel": "Starlink im Gespräch mit der Regulierungsbehörde ICTA",
+   "status": "aktiv",
+   "erstellt": "2026-12-22T21:59:00+04:00",
+   "aktualisiert": "2026-12-22T21:59:00+04:00",
+   "warTop": false,
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-22T21:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Starlink im Gespräch mit der Regulierungsbehörde ICTA",
+     "text": "Der Satellitenbetreiber Starlink verhandelt nach Angaben der ICTA über die Bedingungen für künftige Dienste auf Mauritius. Ein Lizenzantrag ist noch nicht gestellt, ein Starttermin steht nicht fest. Verlangt werden eine lokale Infrastruktur, registrierte Adressen auf Mauritius und die Identifikation der Abonnenten. Internetdienste für Privatkunden sollen über einen lizenzierten Anbieter laufen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/internet-satellitaire-starlink-actuellement-en-discussion-avec-licta"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Starlink en discussion avec l’ICTA",
+       "text": "Starlink discute avec l'ICTA des conditions réglementaires de ses futurs services à Maurice. Aucune demande de licence n'a encore été déposée et aucune date de lancement n'est fixée. Sont notamment exigés une infrastructure locale, des adresses IP enregistrées à Maurice et l'identification des abonnés. Les abonnements destinés au public devront passer par un fournisseur d'accès licencié."
+      },
+      "en": {
+       "titel": "Starlink in talks with regulator ICTA",
+       "text": "Starlink is in talks with the ICTA on the conditions for its future services in Mauritius. No licence application has been filed yet, and no launch date is set. Requirements include local infrastructure, IP addresses registered in Mauritius and subscriber identification. Retail internet subscriptions must go through a licensed internet provider."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Satellitenbetreiber Starlink spricht mit der Regulierungsbehörde ICTA über Dienste auf Mauritius. Einen Lizenzantrag gibt es noch nicht, einen Starttermin ebenfalls nicht. Verlangt werden unter anderem eine lokale Infrastruktur und die Identifikation der Abonnenten.",
+       "stichpunkte": [
+        "Starlink im Gespräch mit der ICTA",
+        "Noch kein Lizenzantrag, kein Starttermin",
+        "Lokale Infrastruktur und Abonnenten-Identifikation"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Starlink discute avec l'autorité de régulation ICTA de ses services à Maurice. Aucune demande de licence n'a encore été déposée, et aucune date de lancement n'est fixée. Une infrastructure locale et l'identification des abonnés sont notamment exigées.",
+       "stichpunkte": [
+        "Starlink en discussion avec l’ICTA",
+        "Pas encore de demande de licence",
+        "Infrastructure locale et identification"
+       ]
+      },
+      "en": {
+       "sprechtext": "Satellite operator Starlink is in talks with the regulator ICTA about services in Mauritius. No licence application has been filed yet, and no launch date is set. Local infrastructure and subscriber identification are among the requirements.",
+       "stichpunkte": [
+        "Starlink in talks with ICTA",
+        "No licence application or launch date yet",
+        "Local infrastructure and subscriber ID"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -11270,10 +11332,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-22T21:45:00+04:00",
-  "de": "Premierminister Ramgoolam bezeichnet die Dürre als ernst und schließt Einschränkungen bei der Wasserabgabe nicht aus. Der Stausee Mare-aux-Vacoas ist nur noch zu 30 Prozent gefüllt.",
-  "fr": "Le Premier ministre Ramgoolam juge la sécheresse grave et n'exclut pas de restreindre la distribution d'eau. Le réservoir de Mare-aux-Vacoas n'est plus rempli qu'à 30 %.",
-  "en": "Prime Minister Ramgoolam calls the drought serious and does not rule out restricting water distribution. The Mare-aux-Vacoas reservoir is only 30% full."
+  "zeit": "2026-12-23T06:20:00+04:00",
+  "de": "Die Dürre hält an: Premierminister Ramgoolam bezeichnet die Lage als ernst, Regen wird frühestens Mitte Januar erwartet. Die Regulierungsbehörde ICTA spricht mit Starlink über mögliche Dienste auf Mauritius.",
+  "fr": "La sécheresse persiste : le Premier ministre Ramgoolam juge la situation grave, et la pluie n'est pas attendue avant la mi-janvier. L'ICTA discute avec Starlink de services possibles à Maurice.",
+  "en": "The drought continues: Prime Minister Ramgoolam calls the situation serious, and rain is not expected before mid-January. The regulator ICTA is in talks with Starlink about possible services in Mauritius."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
