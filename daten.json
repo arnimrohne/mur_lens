@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-23T15:45:00+04:00",
- "laeufe": 158,
+ "stand": "2026-12-23T17:30:00+04:00",
+ "laeufe": 159,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -567,13 +567,62 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Stromnachfrage erreicht Rekord von 606 Megawatt, Blackout knapp vermieden",
+   "titel": "CEB erwartet am Mittwochabend neue Nachfragespitze",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-23T07:50:00+04:00",
+   "aktualisiert": "2026-12-23T16:45:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-23T16:45:00+04:00",
+     "nurDatum": false,
+     "titel": "CEB erwartet am Mittwochabend neue Nachfragespitze",
+     "text": "Nach dem historischen Wert von 606 Megawatt am Dienstagabend rechnet der CEB mit einem weiteren Anstieg der Nachfrage am Mittwochabend. Der Versorger bittet die Verbraucher, zwischen 18 und 22 Uhr Strom zu sparen. Die Ankündigung kommt von der Kommunikationsverantwortlichen Thierry Ramasawmy.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/alerte-jaune-au-ceb-un-nouveau-pic-de-consommation-attendu-ce-soir"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Le CEB attend un nouveau pic de demande mercredi soir",
+       "text": "Après le niveau historique de 606 mégawatts mardi soir, le CEB s'attend à une nouvelle hausse de la demande. Il demande aux consommateurs de réduire leur consommation entre 18 h et 22 h. Le message est porté par Thierry Ramasawmy, responsable de la communication."
+      },
+      "en": {
+       "titel": "CEB expects new demand peak on Wednesday evening",
+       "text": "After a historic 606 megawatts on Tuesday evening, the CEB expects demand to rise again. It asks consumers to cut consumption between 6 pm and 10 pm. The message comes from communications head Thierry Ramasawmy."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der CEB rechnet am Mittwochabend mit einer neuen Nachfragespitze. Am Dienstag wurden 606 Megawatt gemessen, ein historischer Wert. Der Versorger bittet, zwischen 18 und 22 Uhr Strom zu sparen.",
+       "stichpunkte": [
+        "Neue Nachfragespitze am Mittwochabend",
+        "Dienstag: historische 606 Megawatt",
+        "Stromsparen von 18 bis 22 Uhr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le CEB attend un nouveau pic de demande mercredi soir. Mardi, la consommation a atteint un niveau historique de 606 mégawatts. Le fournisseur demande d'économiser l'électricité entre 18 h et 22 h.",
+       "stichpunkte": [
+        "Nouveau pic attendu mercredi soir",
+        "Mardi : niveau historique de 606 MW",
+        "Économiser de 18 h à 22 h"
+       ]
+      },
+      "en": {
+       "sprechtext": "The CEB expects a new demand peak on Wednesday evening. On Tuesday, consumption reached a historic 606 megawatts. The utility asks people to save electricity between 6 pm and 10 pm.",
+       "stichpunkte": [
+        "New peak expected Wednesday evening",
+        "Tuesday: historic 606 MW",
+        "Save electricity 6 pm to 10 pm"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T07:50:00+04:00",
      "nurDatum": false,
@@ -11538,10 +11587,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-23T15:45:00+04:00",
-  "de": "Statistics Mauritius hält an 3 Prozent Wachstum für 2026 fest und hebt die Schätzung für 2025 auf 3,8 Prozent an. Die Dürre hält an, Regen wird frühestens Mitte Januar erwartet.",
-  "fr": "Statistics Mauritius maintient une croissance de 3 % pour 2026 et relève l'estimation pour 2025 à 3,8 %. La sécheresse persiste, avec de la pluie attendue au plus tôt à la mi-janvier.",
-  "en": "Statistics Mauritius keeps its 3% growth forecast for 2026 and raises the 2025 estimate to 3.8%. The drought continues, with rain not expected before mid-January."
+  "zeit": "2026-12-23T17:30:00+04:00",
+  "de": "Der CEB erwartet für Mittwochabend einen neuen Nachfrage-Höchststand nach 606 Megawatt am Dienstag und bittet um Stromsparen zwischen 18 und 22 Uhr. Die Behörden rechnen außerdem mit Hitze bis Samstag.",
+  "fr": "Le CEB attend un nouveau pic de demande mercredi soir, après 606 mégawatts mardi, et demande d'économiser entre 18 h et 22 h. Des fortes chaleurs sont attendues jusqu'à samedi.",
+  "en": "The CEB expects a new demand peak on Wednesday evening after 606 megawatts on Tuesday, and asks people to save between 6 pm and 10 pm. Strong heat is expected until Saturday."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
