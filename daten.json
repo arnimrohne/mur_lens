@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-23T06:20:00+04:00",
- "laeufe": 155,
+ "stand": "2026-12-23T07:55:00+04:00",
+ "laeufe": 156,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -567,13 +567,62 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "CEB erneut auf gelbe Alarmstufe: Reserve im Stromnetz knapp",
+   "titel": "Stromnachfrage erreicht Rekord von 606 Megawatt, Blackout knapp vermieden",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-22T14:20:00+04:00",
+   "aktualisiert": "2026-12-23T07:50:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-23T07:50:00+04:00",
+     "nurDatum": false,
+     "titel": "Stromnachfrage erreicht Rekord von 606 Megawatt, Blackout knapp vermieden",
+     "text": "Die Stromnachfrage erreichte am Dienstagabend nach Angaben des CEB einen Rekordwert von 606 Megawatt. Die Reserve war mit 9 Megawatt sehr knapp, zusätzlich fiel ein Motor im Kraftwerk Fort-George aus. Der CEB griff auf Energiespeicher zurück. Ein Blackout wurde vermieden. Der Versorger bittet, zwischen 18 und 22 Uhr Strom zu sparen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/electricite-un-record-de-606-megawatts-enregistre-mardi-soir"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "La demande d’électricité atteint un record de 606 mégawatts, blackout évité de justesse",
+       "text": "Lundi soir, la demande d'électricité a atteint un record de 606 mégawatts selon le CEB. La marge de réserve n'était que de 9 mégawatts, et un moteur de la centrale de Fort-George est tombé en panne. Le CEB a fait appel aux sites de stockage d'énergie. Le blackout a été évité. Le fournisseur demande d'économiser l'électricité entre 18 h et 22 h."
+      },
+      "en": {
+       "titel": "Electricity demand hits record 606 MW, blackout narrowly avoided",
+       "text": "According to the CEB, electricity demand reached a record 606 megawatts on Tuesday evening. The reserve margin was only 9 megawatts, and an engine at the Fort-George plant had failed. The CEB drew on energy storage sites. A blackout was avoided. The utility asks people to save electricity between 6 pm and 10 pm."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Stromverbrauch hat am Dienstagabend mit 606 Megawatt einen Rekord erreicht. Die Reserve war nur neun Megawatt groß, weil ein Motor im Kraftwerk Fort-George ausfiel. Ein Blackout wurde knapp vermieden. Der CEB bittet, zwischen 18 und 22 Uhr Strom zu sparen.",
+       "stichpunkte": [
+        "Rekord: 606 Megawatt Stromnachfrage",
+        "Reserve nur neun Megawatt",
+        "Blackout knapp vermieden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La demande d'électricité a atteint un record de 606 mégawatts mardi soir. La réserve n'était que de neuf mégawatts, après la panne d'un moteur à Fort-George. Le blackout a été évité de justesse. Le CEB demande d'économiser l'électricité entre 18 h et 22 h.",
+       "stichpunkte": [
+        "Record : 606 MW de demande",
+        "Réserve de seulement 9 MW",
+        "Blackout évité de justesse"
+       ]
+      },
+      "en": {
+       "sprechtext": "Electricity demand reached a record 606 megawatts on Tuesday evening. The reserve was only nine megawatts, after an engine failed at the Fort-George plant. A blackout was narrowly avoided. The CEB asks people to save electricity between 6 pm and 10 pm.",
+       "stichpunkte": [
+        "Record: 606 MW demand",
+        "Reserve of only 9 MW",
+        "Blackout narrowly avoided"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-22T14:20:00+04:00",
      "nurDatum": false,
@@ -11332,10 +11381,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-23T06:20:00+04:00",
-  "de": "Die Dürre hält an: Premierminister Ramgoolam bezeichnet die Lage als ernst, Regen wird frühestens Mitte Januar erwartet. Die Regulierungsbehörde ICTA spricht mit Starlink über mögliche Dienste auf Mauritius.",
-  "fr": "La sécheresse persiste : le Premier ministre Ramgoolam juge la situation grave, et la pluie n'est pas attendue avant la mi-janvier. L'ICTA discute avec Starlink de services possibles à Maurice.",
-  "en": "The drought continues: Prime Minister Ramgoolam calls the situation serious, and rain is not expected before mid-January. The regulator ICTA is in talks with Starlink about possible services in Mauritius."
+  "zeit": "2026-12-23T07:55:00+04:00",
+  "de": "Die Stromnachfrage erreichte am Dienstagabend einen Rekord von 606 Megawatt, ein Blackout wurde knapp vermieden. Die Dürre hält an, Regen ist frühestens Mitte Januar zu erwarten.",
+  "fr": "La demande d'électricité a atteint un record de 606 mégawatts mardi soir, et le blackout a été évité de justesse. La sécheresse persiste, avec une pluie attendue au plus tôt à la mi-janvier.",
+  "en": "Electricity demand hit a record 606 megawatts on Tuesday evening, and a blackout was narrowly avoided. The drought continues, with rain not expected before mid-January."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
