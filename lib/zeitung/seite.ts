@@ -10,6 +10,9 @@ export const SEITEN_HOST = 'gazet.morisyen.de';
 /** Öffentlicher WhatsApp-Kanal (Deutsch). */
 export const WHATSAPP_KANAL = 'https://whatsapp.com/channel/0029VbELJQ0LdQelC923gM2C';
 
+/** Öffentlicher Telegram-Kanal (Deutsch). */
+export const TELEGRAM_KANAL_LINK: string = 'https://t.me/gazetmorisyn';
+
 export const YOUTUBE_KANAL = 'https://www.youtube.com/channel/UCzsMl1rAgzyy3y2eb04BZPg';
 
 /** Playlist der täglichen Sendung je Sprache. */
