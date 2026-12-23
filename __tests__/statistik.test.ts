@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { abTag, alsCsv, rangliste, verlauf } from '@/lib/statistik/auswertung';
+import { abTag, alsCsv, bereich, istDatum, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
 import type { TagesZahlen } from '@/lib/statistik/speicher';
 import { felder, geraet, herkunft, istBot, mauritiusTag, seiteUndSprache, stadt } from '@/lib/statistik/zaehlen';
 
@@ -51,12 +51,30 @@ describe('auswertung', () => {
   const tage = [tag('2026-11-30', 4, { '/': 4 }), tag('2026-12-19', 10, { '/': 6, '/thema/a': 4 })];
 
   it('30 Tage mit Lücken, längere Zeiträume je Monat', () => {
-    const p = verlauf(tage, '30', '2026-12-20');
+    const p = verlauf(tage, bereich('30', '2026-12-20'));
     expect(p).toHaveLength(30);
     expect(p.at(-1)?.schluessel).toBe('2026-12-20');
     expect(p.find((x) => x.schluessel === '2026-12-19')?.aufrufe).toBe(10);
-    expect(verlauf(tage, 'alle', '2026-12-20').map((x) => x.schluessel)).toEqual(['2026-11', '2026-12']);
+    expect(verlauf(tage, bereich('alle', '2026-12-20')).map((x) => x.schluessel)).toEqual(['2026-11', '2026-12']);
     expect(abTag('30', '2026-12-20')).toBe('2026-11-21');
+  });
+
+  it('Tag, Woche und eigener Bereich', () => {
+    expect(bereich('tag', '2026-12-20')).toEqual({ von: '2026-12-20', bis: '2026-12-20' });
+    expect(bereich('woche', '2026-12-20')).toEqual({ von: '2026-12-14', bis: '2026-12-20' });
+    // eigener Bereich: Reihenfolge wird getauscht, ungültige Daten fallen auf 30 Tage zurück
+    expect(bereich('eigen', '2026-12-20', '2026-12-19', '2026-12-01')).toEqual({ von: '2026-12-01', bis: '2026-12-19' });
+    expect(bereich('eigen', '2026-12-20', '2026-02-31', '2026-12-01')).toEqual(bereich('30', '2026-12-20'));
+    expect(istDatum('2026-02-31')).toBe(false);
+    expect(tageZwischen('2026-12-01', '2026-12-19')).toBe(19);
+  });
+
+  it('Verlauf je Tag bei kurzen Bereichen, je Monat bei langen', () => {
+    const kurz = verlauf(tage, bereich('eigen', '2026-12-20', '2026-12-18', '2026-12-20'));
+    expect(kurz.map((x) => x.schluessel)).toEqual(['2026-12-18', '2026-12-19', '2026-12-20']);
+    expect(kurz[1].aufrufe).toBe(10);
+    const lang = verlauf(tage, bereich('eigen', '2026-12-20', '2026-10-01', '2026-12-20'));
+    expect(lang.map((x) => x.schluessel)).toEqual(['2026-11', '2026-12']);
   });
 
   it('Rangliste und CSV', () => {
