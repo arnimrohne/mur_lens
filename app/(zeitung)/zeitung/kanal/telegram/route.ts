@@ -19,5 +19,7 @@ export async function POST(anfrage: Request): Promise<NextResponse> {
   }
   const zurueck = new URL(pfad, eigen);
   zurueck.searchParams.set('telegram', status);
+  // Antwort von Telegram (enthält nie das Token) zur Fehlersuche anzeigen.
+  if (!ergebnis.gesendet && ergebnis.grund === 'fehler') zurueck.searchParams.set('meldung', ergebnis.meldung.slice(0, 200));
   return NextResponse.redirect(zurueck, 303);
 }
