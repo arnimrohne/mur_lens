@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-23T07:55:00+04:00",
- "laeufe": 156,
+ "stand": "2026-12-23T11:45:00+04:00",
+ "laeufe": 157,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -11330,6 +11330,68 @@
      }
     }
    ]
+  },
+  {
+   "id": "flug-usbekistan-mauritius",
+   "rubrik": "wirtschaft",
+   "titel": "Erste Direktverbindung Usbekistan–Mauritius ab 26. Dezember",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T11:35:00+04:00",
+   "aktualisiert": "2026-12-23T11:35:00+04:00",
+   "warTop": false,
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-23T11:35:00+04:00",
+     "nurDatum": false,
+     "titel": "Erste Direktverbindung Usbekistan–Mauritius ab 26. Dezember",
+     "text": "Zwischen Taschkent und Mauritius startet eine direkte Flugverbindung. Nach Angaben des usbekischen Tourismuskomitees fliegt die Uzbekistan Airways zunächst viermal zwischen Dezember und Januar 2027. Ab Juni 2027 ist eine wöchentliche Verbindung geplant. Details zu Zeiten und Flugzeugen fehlen noch.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/tourisme-ouzbekistan-maurice-une-premiere-liaison-aerienne-directe-lancee-le-26-decembre"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "Première liaison aérienne directe Ouzbékistan–Maurice dès le 26 décembre",
+       "text": "Une liaison aérienne directe est lancée entre Tachkent et Maurice. Selon le Comité du tourisme ouzbek, Uzbekistan Airways effectuera d'abord quatre rotations entre décembre et janvier 2027. Une liaison hebdomadaire est prévue à partir de juin 2027. Les horaires et les appareils ne sont pas encore connus."
+      },
+      "en": {
+       "titel": "First direct Uzbekistan–Mauritius flight from 26 December",
+       "text": "A direct flight route between Tashkent and Mauritius starts. According to the Uzbek tourism committee, Uzbekistan Airways will first operate four rotations between December and January 2027. A weekly service is planned from June 2027. Schedules and aircraft details are not yet known."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ab dem 26. Dezember gibt es eine direkte Flugverbindung zwischen Taschkent in Usbekistan und Mauritius. Zunächst sind vier Flüge bis Januar 2027 geplant. Ab Juni 2027 soll die Verbindung wöchentlich fliegen.",
+       "stichpunkte": [
+        "Direktflug Taschkent–Mauritius",
+        "Ab 26. Dezember, vier Flüge bis Januar",
+        "Wöchentlich ab Juni 2027"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une liaison aérienne directe relie Tachkent à Maurice à partir du 26 décembre. Quatre vols sont prévus jusqu'en janvier 2027. Une liaison hebdomadaire doit suivre à partir de juin 2027.",
+       "stichpunkte": [
+        "Vol direct Tachkent–Maurice",
+        "Dès le 26 décembre, quatre vols",
+        "Hebdomadaire à partir de juin 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "A direct flight connects Tashkent and Mauritius from 26 December. Four flights are planned until January 2027. A weekly service is due to follow from June 2027.",
+       "stichpunkte": [
+        "Direct flight Tashkent–Mauritius",
+        "From 26 December, four flights",
+        "Weekly from June 2027"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -11381,10 +11443,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-23T07:55:00+04:00",
-  "de": "Die Stromnachfrage erreichte am Dienstagabend einen Rekord von 606 Megawatt, ein Blackout wurde knapp vermieden. Die Dürre hält an, Regen ist frühestens Mitte Januar zu erwarten.",
-  "fr": "La demande d'électricité a atteint un record de 606 mégawatts mardi soir, et le blackout a été évité de justesse. La sécheresse persiste, avec une pluie attendue au plus tôt à la mi-janvier.",
-  "en": "Electricity demand hit a record 606 megawatts on Tuesday evening, and a blackout was narrowly avoided. The drought continues, with rain not expected before mid-January."
+  "zeit": "2026-12-23T11:45:00+04:00",
+  "de": "Die Dürre hält an, der Regen wird frühestens Mitte Januar erwartet. Ab dem 26. Dezember gibt es eine Direktverbindung zwischen Taschkent und Mauritius.",
+  "fr": "La sécheresse persiste, avec de la pluie attendue au plus tôt à la mi-janvier. Une liaison directe relie Tachkent et Maurice à partir du 26 décembre.",
+  "en": "The drought continues, with rain not expected before mid-January. A direct route between Tashkent and Mauritius starts on 26 December."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
