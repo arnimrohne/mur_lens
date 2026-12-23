@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-23T17:30:00+04:00",
- "laeufe": 159,
+ "stand": "2026-12-23T19:45:00+04:00",
+ "laeufe": 160,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -11536,6 +11536,68 @@
      }
     }
    ]
+  },
+  {
+   "id": "geld-im-umlauf",
+   "rubrik": "wirtschaft",
+   "titel": "Bargeld im Umlauf erreicht Rekord von 73,87 Milliarden Rupien",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T19:30:00+04:00",
+   "aktualisiert": "2026-12-23T19:30:00+04:00",
+   "warTop": false,
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-23T19:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Bargeld im Umlauf erreicht Rekord von 73,87 Milliarden Rupien",
+     "text": "Die Summe der Banknoten und Münzen im Umlauf stieg im November 2026 auf 73,87 Milliarden Rupien. Das ist ein Plus von 6,1 Milliarden oder neun Prozent gegenüber dem Vorjahr. Die 1.000-Rupien-Scheine machen mit 48,57 Milliarden den größten Anteil aus.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/monnaie-en-circulation-maurice-fait-tourner-rs-7387-milliards-en-billets-et-pieces"
+      }
+     ],
+     "ort": "Mauritius",
+     "i18n": {
+      "fr": {
+       "titel": "La monnaie en circulation atteint un record de 73,87 milliards de roupies",
+       "text": "Le total des billets et pièces en circulation a atteint 73,87 milliards de roupies en novembre 2026. C'est une hausse de 6,1 milliards, soit 9 % sur un an. Les billets de 1 000 roupies représentent la plus grande part, avec 48,57 milliards."
+      },
+      "en": {
+       "titel": "Currency in circulation reaches record Rs 73.87 billion",
+       "text": "Banknotes and coins in circulation rose to Rs 73.87 billion in November 2026. That is an increase of Rs 6.1 billion, or 9 percent, over a year. Rs 1,000 notes make up the largest share, at Rs 48.57 billion."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im November 2026 war so viel Bargeld im Umlauf wie nie zuvor: 73,87 Milliarden Rupien. Das sind neun Prozent mehr als ein Jahr zuvor. Den größten Anteil haben die Scheine zu 1.000 Rupien.",
+       "stichpunkte": [
+        "Bargeld im Umlauf: 73,87 Milliarden Rupien",
+        "Plus von neun Prozent in einem Jahr",
+        "Größter Anteil: 1.000-Rupien-Scheine"
+       ]
+      },
+      "fr": {
+       "sprechtext": "En novembre 2026, la monnaie en circulation a atteint un record de 73,87 milliards de roupies. C'est une hausse de neuf pour cent sur un an. Les billets de 1 000 roupies en représentent la plus grande part.",
+       "stichpunkte": [
+        "Monnaie en circulation : 73,87 milliards",
+        "Hausse de 9 % sur un an",
+        "Billets de 1 000 roupies en tête"
+       ]
+      },
+      "en": {
+       "sprechtext": "In November 2026, the amount of cash in circulation reached a record 73.87 billion rupees. That is nine percent more than a year earlier. Notes of one thousand rupees make up the largest share.",
+       "stichpunkte": [
+        "Cash in circulation: Rs 73.87 billion",
+        "Up nine percent in a year",
+        "Largest share: Rs 1,000 notes"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -11587,10 +11649,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-23T17:30:00+04:00",
-  "de": "Der CEB erwartet für Mittwochabend einen neuen Nachfrage-Höchststand nach 606 Megawatt am Dienstag und bittet um Stromsparen zwischen 18 und 22 Uhr. Die Dürre hält an, Regen wird frühestens Mitte Januar erwartet.",
-  "fr": "Le CEB attend un nouveau pic de demande mercredi soir, après 606 mégawatts mardi, et demande d'économiser entre 18 h et 22 h. La sécheresse persiste, avec de la pluie attendue au plus tôt à la mi-janvier.",
-  "en": "The CEB expects a new demand peak on Wednesday evening after 606 megawatts on Tuesday, and asks people to save between 6 pm and 10 pm. The drought continues, with rain not expected before mid-January."
+  "zeit": "2026-12-23T19:45:00+04:00",
+  "de": "Das Bargeld im Umlauf erreichte im November einen Rekord von 73,87 Milliarden Rupien. Der CEB erwartet für Mittwochabend eine neue Nachfragespitze und bittet um Stromsparen.",
+  "fr": "La monnaie en circulation a atteint un record de 73,87 milliards de roupies en novembre. Le CEB attend un nouveau pic de demande mercredi soir et demande d'économiser l'électricité.",
+  "en": "Cash in circulation reached a record Rs 73.87 billion in November. The CEB expects a new demand peak on Wednesday evening and asks people to save electricity."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
