@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-23T11:45:00+04:00",
- "laeufe": 157,
+ "stand": "2026-12-23T15:45:00+04:00",
+ "laeufe": 158,
  "topics": [
   {
    "id": "cyberkriminalitaet-statistik",
@@ -11392,6 +11392,101 @@
      }
     }
    ]
+  },
+  {
+   "id": "wachstum-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Statistics Mauritius hält an 3 Prozent Wachstum für 2026 fest",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T15:35:00+04:00",
+   "aktualisiert": "2026-12-23T15:35:00+04:00",
+   "warTop": false,
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-23T15:35:00+04:00",
+     "nurDatum": false,
+     "titel": "Statistics Mauritius hält an 3 Prozent Wachstum für 2026 fest",
+     "text": "Das Statistikamt Statistics Mauritius rechnet weiter mit 3 Prozent Wachstum für 2026. Für 2025 wurde die Schätzung von 3,5 auf 3,8 Prozent angehoben. Erwartet werden 1.495.000 Touristen für 2026, nach 1.436.250 im Vorjahr. Die Wirtschaft entwickelt sich nach Angaben des Amts uneinheitlich: Manche Branchen zeigen Stärke, andere kommen kaum voran.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/previsions-croissance-statistics-mauritius-maintient-le-cap-des-3-pour-2026"
+      }
+     ],
+     "ort": "Mauritius",
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Touristen",
+       "fr": "touristes",
+       "en": "tourists"
+      },
+      "titel": {
+       "de": "Touristenankünfte",
+       "fr": "Arrivées touristiques",
+       "en": "Tourist arrivals"
+      },
+      "werte": [
+       {
+        "wert": 1436250,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       },
+       {
+        "wert": 1495000,
+        "hervor": true,
+        "label": {
+         "de": "2026 (Prognose)",
+         "fr": "2026 (prévision)",
+         "en": "2026 (forecast)"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius (über Défi Media)"
+     },
+     "i18n": {
+      "fr": {
+       "titel": "Statistics Mauritius maintient une croissance de 3 % pour 2026",
+       "text": "Le bureau de statistiques Statistics Mauritius prévoit toujours une croissance de 3 % pour 2026. Pour 2025, l'estimation passe de 3,5 % à 3,8 %. Les arrivées touristiques devraient atteindre 1 495 000 en 2026, contre 1 436 250 l'année précédente. L'économie avance de façon inégale selon les secteurs."
+      },
+      "en": {
+       "titel": "Statistics Mauritius keeps 3% growth forecast for 2026",
+       "text": "Statistics Mauritius still expects 3% growth for 2026. The 2025 estimate has been raised from 3.5% to 3.8%. Tourist arrivals are expected to reach 1,495,000 in 2026, compared with 1,436,250 a year earlier. According to the bureau, the economy is developing unevenly across sectors."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Statistikamt Statistics Mauritius erwartet für 2026 weiter drei Prozent Wachstum. Für 2025 wurde die Schätzung auf 3,8 Prozent angehoben. Die Zahl der Touristen soll auf knapp 1,5 Millionen steigen. Die Wirtschaft wächst allerdings nicht in allen Branchen gleich schnell.",
+       "stichpunkte": [
+        "Wachstum 2026 bleibt bei 3 Prozent",
+        "2025 nach oben korrigiert auf 3,8 Prozent",
+        "Prognose: 1.495.000 Touristen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le bureau Statistics Mauritius maintient une croissance de 3 % pour 2026. Pour 2025, elle est revue à la hausse, à 3,8 %. Près de 1,5 million de touristes sont attendus. Les secteurs ne progressent pas tous au même rythme.",
+       "stichpunkte": [
+        "Croissance 2026 maintenue à 3 %",
+        "2025 révisée à 3,8 %",
+        "Prévision : 1 495 000 touristes"
+       ]
+      },
+      "en": {
+       "sprechtext": "Statistics Mauritius still expects three percent growth for 2026. The 2025 estimate has been raised to 3.8 percent. Close to 1.5 million tourists are expected. Not all sectors are growing at the same pace.",
+       "stichpunkte": [
+        "2026 growth held at 3%",
+        "2025 revised up to 3.8%",
+        "Forecast: 1,495,000 tourists"
+       ]
+      }
+     }
+    }
+   ]
   }
  ],
  "videos": [
@@ -11443,10 +11538,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-23T11:45:00+04:00",
-  "de": "Die Dürre hält an, der Regen wird frühestens Mitte Januar erwartet. Ab dem 26. Dezember gibt es eine Direktverbindung zwischen Taschkent und Mauritius.",
-  "fr": "La sécheresse persiste, avec de la pluie attendue au plus tôt à la mi-janvier. Une liaison directe relie Tachkent et Maurice à partir du 26 décembre.",
-  "en": "The drought continues, with rain not expected before mid-January. A direct route between Tashkent and Mauritius starts on 26 December."
+  "zeit": "2026-12-23T15:45:00+04:00",
+  "de": "Statistics Mauritius hält an 3 Prozent Wachstum für 2026 fest und hebt die Schätzung für 2025 auf 3,8 Prozent an. Die Dürre hält an, Regen wird frühestens Mitte Januar erwartet.",
+  "fr": "Statistics Mauritius maintient une croissance de 3 % pour 2026 et relève l'estimation pour 2025 à 3,8 %. La sécheresse persiste, avec de la pluie attendue au plus tôt à la mi-janvier.",
+  "en": "Statistics Mauritius keeps its 3% growth forecast for 2026 and raises the 2025 estimate to 3.8%. The drought continues, with rain not expected before mid-January."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
