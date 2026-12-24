@@ -1,8 +1,140 @@
 {
  "schema": 1,
- "stand": "2026-12-24T09:37:00+04:00",
- "laeufe": 162,
+ "stand": "2026-12-24T11:38:00+04:00",
+ "laeufe": 163,
  "topics": [
+  {
+   "id": "makler-registrierung-2027",
+   "rubrik": "wirtschaft",
+   "titel": "Immobilienmakler müssen sich bis 31. Januar 2027 registrieren",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T11:12:00+04:00",
+   "aktualisiert": "2026-12-24T11:12:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-24T11:12:00+04:00",
+     "nurDatum": false,
+     "titel": "Immobilienmakler müssen sich bis 31. Januar 2027 registrieren",
+     "text": "Immobilienmakler, Bauträger und Landentwickler auf Mauritius müssen sich bis zum 31. Januar 2027 registrieren. Daran erinnert die Aufsichtsbehörde REAA. Der Antrag läuft online über das Lizenzsystem NELS. Wer ohne Registrierung arbeitet, riskiert bis zu 100.000 Rupien Geldstrafe und bis zu zwei Jahre Haft.\n\nWer kauft oder verkauft, sollte sich die Bescheinigung zeigen lassen und im öffentlichen Register auf der Website der Behörde nachsehen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/immobilier-enregistrement-obligatoire-aupres-de-la-reaa-avant-le-31-janvier-2027/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Immobilier : enregistrement obligatoire avant le 31 janvier 2027",
+       "text": "À Maurice, les agents immobiliers, les promoteurs immobiliers et les promoteurs fonciers doivent s’enregistrer avant le 31 janvier 2027, rappelle l’autorité du secteur, la REAA. La demande se fait en ligne via le système de licences NELS. Exercer sans enregistrement peut coûter jusqu’à Rs 100 000 d’amende et deux ans de prison.\n\nAcheteurs et vendeurs sont invités à demander le certificat et à consulter le registre public sur le site de l’autorité."
+      },
+      "en": {
+       "titel": "Estate agents must register by 31 January 2027",
+       "text": "Estate agents, property developers and land promoters in Mauritius must register by 31 January 2027, the sector’s regulator REAA has reminded them. Applications are made online through the licensing system NELS. Working without registration can bring a fine of up to Rs 100,000 and up to two years in prison.\n\nBuyers and sellers are advised to ask for the certificate and check the public register on the authority’s website."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Immobilienmakler und Bauträger auf Mauritius müssen sich bis zum 31. Januar 2027 registrieren. Daran erinnert die Aufsichtsbehörde. Wer ohne Registrierung arbeitet, riskiert eine Geldstrafe von bis zu 100.000 Rupien und bis zu zwei Jahre Haft. Käufer sollten sich die Bescheinigung zeigen lassen.",
+       "stichpunkte": [
+        "Frist: 31. Januar 2027, Antrag online",
+        "Strafe: bis 100.000 Rupien, bis zu zwei Jahre Haft",
+        "Tipp für Käufer: Bescheinigung zeigen lassen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les agents et promoteurs immobiliers de Maurice doivent s’enregistrer avant le 31 janvier 2027. L’autorité du secteur le rappelle. Sans enregistrement, ils risquent jusqu’à 100 000 roupies d’amende et deux ans de prison. Les acheteurs sont invités à demander le certificat.",
+       "stichpunkte": [
+        "Date limite : 31 janvier 2027, demande en ligne",
+        "Jusqu’à Rs 100 000 d’amende et deux ans de prison",
+        "Conseil aux acheteurs : demander le certificat"
+       ]
+      },
+      "en": {
+       "sprechtext": "Estate agents and property developers in Mauritius must register by 31 January 2027. The regulator has issued a reminder. Anyone working without registration risks a fine of up to 100,000 rupees and up to two years in prison. Buyers are advised to ask for the certificate.",
+       "stichpunkte": [
+        "Deadline: 31 January 2027, apply online",
+        "Up to Rs 100,000 fine and two years in prison",
+        "Tip for buyers: ask to see the certificate"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "arbeitslosigkeit-q3-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Arbeitslosenquote sinkt auf 5,3 Prozent, bei Jüngeren bleibt sie hoch",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T11:25:00+04:00",
+   "aktualisiert": "2026-12-24T11:25:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-24T11:25:00+04:00",
+     "nurDatum": false,
+     "titel": "Arbeitslosenquote sinkt auf 5,3 Prozent, bei Jüngeren bleibt sie hoch",
+     "text": "Von Juli bis September 2026 lag die Arbeitslosenquote auf Mauritius bei 5,3 Prozent, nach 5,6 Prozent ein Jahr zuvor. Laut Statistics Mauritius waren 30.900 Menschen ohne Arbeit. Mehr Arbeitsplätze stecken nicht dahinter: Die Zahl der Beschäftigten sank im selben Zeitraum um 6.000 auf 550.400.\n\nBei den 16- bis 24-Jährigen liegt die Quote bei 19 Prozent, vor einem Jahr waren es 17,1 Prozent. Frauen sind mit 6,7 Prozent häufiger arbeitslos als Männer mit 4,3 Prozent.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/3%e1%b5%89-trimestre-2026-le-chomage-recule-a-53-mais-linsertion-des-jeunes-reste-un-defi/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le chômage recule à 5,3 %, mais reste élevé chez les jeunes",
+       "text": "De juillet à septembre 2026, le taux de chômage à Maurice s’est établi à 5,3 %, contre 5,6 % un an plus tôt. Selon Statistics Mauritius, 30 900 personnes étaient sans emploi. Cette baisse ne vient pas de créations d’emplois : le nombre de personnes en emploi a reculé de 6 000 sur la même période, à 550 400.\n\nChez les 16-24 ans, le taux atteint 19 %, contre 17,1 % un an auparavant. Les femmes (6,7 %) sont plus touchées que les hommes (4,3 %)."
+      },
+      "en": {
+       "titel": "Unemployment falls to 5.3% but stays high among young people",
+       "text": "From July to September 2026, the unemployment rate in Mauritius was 5.3%, down from 5.6% a year earlier. According to Statistics Mauritius, 30,900 people were out of work. New jobs are not the reason: the number of people in work fell by 6,000 over the same period to 550,400.\n\nAmong 16 to 24-year-olds the rate is 19%, up from 17.1% a year ago. Women (6.7%) are more affected than men (4.3%)."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Arbeitslosenquote auf Mauritius ist auf 5,3 Prozent gesunken. Das meldet das Statistikamt für die Monate Juli bis September. Vor einem Jahr waren es 5,6 Prozent. Gleichzeitig haben aber auch weniger Menschen eine Arbeit. Bei den 16- bis 24-Jährigen liegt die Quote bei 19 Prozent.",
+       "stichpunkte": [
+        "Quote: 5,3 Prozent, 30.900 Menschen ohne Arbeit",
+        "6.000 Beschäftigte weniger als vor einem Jahr",
+        "16 bis 24 Jahre: 19 Prozent arbeitslos"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le taux de chômage à Maurice a reculé à 5,3 pour cent. C’est ce qu’indique l’office des statistiques pour les mois de juillet à septembre. Il était de 5,6 pour cent un an plus tôt. Mais le nombre de personnes en emploi a lui aussi baissé. Chez les 16-24 ans, le taux atteint 19 pour cent.",
+       "stichpunkte": [
+        "Taux : 5,3 %, 30 900 personnes sans emploi",
+        "6 000 personnes en emploi de moins sur un an",
+        "16-24 ans : 19 % de chômage"
+       ]
+      },
+      "en": {
+       "sprechtext": "The unemployment rate in Mauritius has fallen to 5.3 percent. That is the figure from the statistics office for July to September. A year ago it was 5.6 percent. However, fewer people are in work as well. Among 16 to 24-year-olds, the rate is 19 percent.",
+       "stichpunkte": [
+        "Rate: 5.3%, 30,900 people out of work",
+        "6,000 fewer people in work than a year ago",
+        "Ages 16 to 24: 19% unemployed"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "5,3 %",
+       "fr": "5,3 %",
+       "en": "5.3%"
+      },
+      "text": {
+       "de": "Arbeitslosenquote auf Mauritius im 3. Quartal 2026",
+       "fr": "taux de chômage à Maurice au 3e trimestre 2026",
+       "en": "unemployment rate in Mauritius, third quarter of 2026"
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "kuestenradar-ueberwachung",
    "rubrik": "politik",
@@ -478,13 +610,61 @@
   {
    "id": "ceb-strategieplan-2035",
    "rubrik": "wirtschaft",
-   "titel": "Strom bis 2035: 60 Prozent sollen aus erneuerbaren Quellen kommen",
+   "titel": "CEB-Plan: Strombedarf wächst schneller als die Leistung",
    "status": "aktiv",
    "erstellt": "2026-12-23T13:39:00+04:00",
-   "aktualisiert": "2026-12-23T13:39:00+04:00",
+   "aktualisiert": "2026-12-24T11:05:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-24T11:05:00+04:00",
+     "nurDatum": false,
+     "titel": "CEB-Plan: Strombedarf wächst schneller als die Leistung",
+     "text": "Neue Einzelheiten aus dem Strategieplan des Stromversorgers CEB: Zusätzlicher Bedarf von rund 23 Megawatt kann derzeit nicht bedient werden, weil Kapazität fehlt. Bis 2029 soll die Spitzennachfrage auf 633,65 Megawatt steigen. Vorgesehen sind zwei neue Kraftwerkseinheiten mit je 40 Megawatt bis etwa 2029, Batteriespeicher und stärkere Leitungen.\n\nFür Haushalte wichtig: Schrittweise sollen Tarife kommen, die sich nach der Uhrzeit richten.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/plan-strategique-2026-2030-le-ceb-face-une-demande-qui-le-depasse"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plan du CEB : la demande progresse plus vite que les capacités",
+       "text": "De nouveaux détails du plan stratégique du CEB : environ 23 MW de demande supplémentaire ne peuvent pas être satisfaits pour l’instant, faute de capacité. La demande de pointe devrait atteindre 633,65 MW en 2029. Le plan prévoit deux unités de production de 40 MW chacune à l’horizon 2029, du stockage par batteries et un réseau renforcé.\n\nPour les ménages : des tarifs variant selon l’heure doivent être introduits progressivement."
+      },
+      "en": {
+       "titel": "CEB plan: electricity demand is outgrowing capacity",
+       "text": "New details from the strategic plan of electricity supplier CEB: about 23 MW of additional demand cannot be met at present because capacity is lacking. Peak demand is expected to reach 633.65 MW by 2029. The plan includes two new generating units of 40 MW each by around 2029, battery storage and stronger power lines.\n\nFor households: tariffs that vary by time of day are to be introduced gradually."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Strombedarf auf Mauritius wächst schneller als die verfügbare Leistung. Das zeigt der Strategieplan des Versorgers CEB. Rund 23 Megawatt zusätzlicher Bedarf können derzeit nicht bedient werden. Geplant sind zwei neue Kraftwerkseinheiten und Batteriespeicher. Außerdem sollen Stromtarife kommen, die sich nach der Uhrzeit richten.",
+       "stichpunkte": [
+        "23 Megawatt Bedarf derzeit nicht bedient",
+        "Geplant: zweimal 40 Megawatt bis etwa 2029",
+        "Tarife nach Uhrzeit sollen schrittweise kommen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, la demande d’électricité progresse plus vite que les capacités. C’est ce que montre le plan stratégique du CEB. Environ 23 mégawatts de demande supplémentaire ne peuvent pas être satisfaits pour l’instant. Deux nouvelles unités de production et des batteries sont prévues. Des tarifs variant selon l’heure doivent aussi être introduits.",
+       "stichpunkte": [
+        "23 MW de demande non satisfaits à ce jour",
+        "Prévu : deux unités de 40 MW à l’horizon 2029",
+        "Des tarifs selon l’heure, progressivement"
+       ]
+      },
+      "en": {
+       "sprechtext": "Electricity demand in Mauritius is growing faster than available capacity. That is shown by the strategic plan of the supplier CEB. About 23 megawatts of additional demand cannot be met at present. Two new generating units and battery storage are planned. Tariffs that vary by time of day are also to be introduced.",
+       "stichpunkte": [
+        "23 MW of demand cannot be met at present",
+        "Planned: two 40 MW units by around 2029",
+        "Time-of-day tariffs to be phased in"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T13:39:00+04:00",
      "nurDatum": false,
@@ -11813,7 +11993,7 @@
    "id": "drogenfund-port-louis-see",
    "rubrik": "justiz",
    "titel": "Drogenfund auf See: Gewicht bei 331,87 Kilo, Wert 4,98 Milliarden Rupien",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-19T10:30:00+04:00",
    "aktualisiert": "2026-12-21T11:15:00+04:00",
    "ort": "Port-Louis",
@@ -12118,13 +12298,77 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Heiligabend mit bis zu 37 Grad an der Küste",
+   "titel": "Auch Weihnachten bleibt heiß: bis zu 37 Grad, nachts Schauer",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-24T06:20:00+04:00",
+   "aktualisiert": "2026-12-24T11:00:00+04:00",
    "ort": "Port-Louis",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-24T11:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Auch Weihnachten bleibt heiß: bis zu 37 Grad, nachts Schauer",
+     "text": "Die Hitze hält über Weihnachten an. Für den 24. und 25. Dezember erwartet der Wetterdienst auf Mauritius Höchstwerte zwischen 30 und 37 Grad. Der erste Weihnachtstag wird tagsüber überwiegend schön, in der Nacht sind Schauer möglich. Auf Rodrigues werden 28 bis 31 Grad erreicht. Die drückend heißen Bedingungen dauern auf Mauritius bis Samstag, 26. Dezember.",
+     "quellen": [
+      {
+       "name": "Mauritius Meteorological Services",
+       "url": "https://metservice.intnet.mu/warning-bulletin-special-weather.php"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-jusqua-37-degc-attendus-maurice-pour-noel"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Noël sous la chaleur : jusqu’à 37 °C, averses la nuit",
+       "text": "La chaleur se maintient pour Noël. Pour les 24 et 25 décembre, les services météo prévoient à Maurice des maximales de 30 à 37 °C. Le jour de Noël sera plutôt beau, avec des averses attendues la nuit. À Rodrigues, il fera 28 à 31 °C. À Maurice, ces conditions étouffantes dureront jusqu’au samedi 26 décembre."
+      },
+      "en": {
+       "titel": "Christmas stays hot: up to 37°C, showers at night",
+       "text": "The heat will last through Christmas. For 24 and 25 December, the weather service expects highs of 30 to 37°C in Mauritius. Christmas Day will be mostly fair, with showers expected at night. Rodrigues will see 28 to 31°C. In Mauritius, the sweltering conditions will continue until Saturday 26 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Hitze bleibt über Weihnachten. Bis zu 37 Grad sind heute und morgen auf Mauritius möglich. Der erste Weihnachtstag wird überwiegend schön, in der Nacht kann es Schauer geben. Auf Rodrigues sind bis zu 31 Grad vorhergesagt. Die Hitze dauert bis Samstag an.",
+       "stichpunkte": [
+        "24. und 25. Dezember: bis zu 37 °C",
+        "Weihnachten: tagsüber schön, nachts Schauer",
+        "Hitze hält bis Samstag, 26. Dezember, an"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La chaleur se maintient pour Noël. Jusqu’à 37 degrés sont possibles aujourd’hui et demain à Maurice. Le jour de Noël sera plutôt beau, avec des averses la nuit. À Rodrigues, 31 degrés au plus sont prévus. Ces conditions dureront jusqu’à samedi.",
+       "stichpunkte": [
+        "24 et 25 décembre : jusqu’à 37 °C",
+        "Noël : beau la journée, averses la nuit",
+        "Chaleur jusqu’au samedi 26 décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The heat will last through Christmas. Up to 37 degrees are possible in Mauritius today and tomorrow. Christmas Day will be mostly fair, with showers at night. Rodrigues is forecast to reach up to 31 degrees. The conditions will continue until Saturday.",
+       "stichpunkte": [
+        "24 and 25 December: up to 37°C",
+        "Christmas: fair by day, showers at night",
+        "Heat continues until Saturday 26 December"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37 °C",
+       "fr": "37 °C",
+       "en": "37°C"
+      },
+      "text": {
+       "de": "sind laut Vorhersage am 24. und 25. Dezember möglich",
+       "fr": "possibles les 24 et 25 décembre, selon les prévisions",
+       "en": "possible on 24 and 25 December, according to the forecast"
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T06:20:00+04:00",
      "nurDatum": false,
@@ -12469,14 +12713,62 @@
   {
    "id": "wasserrohrbruch-la-ferme",
    "rubrik": "umwelt",
-   "titel": "Leck bei La Ferme: CWA vermutet Eingriff an einer Vorrichtung",
+   "titel": "Leck bei La Ferme: Landwirt bestreitet Eingriff an der Leitung",
    "status": "aktiv",
    "erstellt": "2026-12-22T06:50:00+04:00",
-   "aktualisiert": "2026-12-22T16:55:00+04:00",
+   "aktualisiert": "2026-12-24T11:30:00+04:00",
    "warTop": false,
    "ort": "La Ferme",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-24T11:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Leck bei La Ferme: Landwirt bestreitet Eingriff an der Leitung",
+     "text": "Nach einem Leck an einer Leitung am Stausee La Ferme hat die Polizei am Dienstag einen Landwirt befragt. Er bestreitet, ein Ventil der CWA betätigt zu haben. Er räumt aber ein, ausgetretenes Wasser für sein Feld genutzt zu haben. Dafür muss er sich verantworten. Nach der Befragung durfte er nach Hause.\n\nIn dem Fall geht es um Vorgänge am 11. und 12. Dezember. Ob sie mit dem Rohrbruch dieser Woche zusammenhängen, ist nicht bekannt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/fuite-au-reservoir-de-la-ferme-le-planteur-de-cresson-nie-toute-manipulation-de-la-vanne"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Fuite à La Ferme : un planteur nie avoir touché à la vanne",
+       "text": "Après une fuite sur un tuyau au réservoir de La Ferme, la police a interrogé mardi un planteur. Il nie avoir manipulé une vanne de la CWA, mais reconnaît avoir utilisé l’eau de la fuite pour arroser son champ. Il devra en répondre. Il a pu rentrer chez lui après son audition.\n\nL’affaire porte sur des faits des 11 et 12 décembre. On ignore s’ils sont liés à la rupture de conduite de cette semaine."
+      },
+      "en": {
+       "titel": "La Ferme leak: farmer denies tampering with the valve",
+       "text": "After a leak in a pipe at La Ferme reservoir, police questioned a farmer on Tuesday. The farmer denies operating a CWA valve but admits using leaked water on a field, and will have to answer for that. The farmer was allowed to go home after questioning.\n\nThe case concerns events on 11 and 12 December. It is not known whether they are linked to this week’s burst main."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach einem Leck am Stausee La Ferme hat die Polizei einen Landwirt befragt. Er bestreitet, ein Ventil betätigt zu haben. Er gibt aber zu, ausgetretenes Wasser für sein Feld genutzt zu haben. Es geht um Vorgänge vom 11. und 12. Dezember. Nach der Befragung durfte er nach Hause.",
+       "stichpunkte": [
+        "Landwirt bestreitet Eingriff an der Leitung",
+        "Nutzung des ausgetretenen Wassers eingeräumt",
+        "Es geht um den 11. und 12. Dezember"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après une fuite au réservoir de La Ferme, la police a interrogé un planteur. Il nie avoir manipulé une vanne. Il reconnaît toutefois avoir utilisé l’eau de la fuite pour son champ. Les faits remontent aux 11 et 12 décembre. Il a pu rentrer chez lui après son audition.",
+       "stichpunkte": [
+        "Le planteur nie toute manipulation",
+        "Il reconnaît avoir utilisé l’eau de la fuite",
+        "Les faits remontent aux 11 et 12 décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "After a leak at La Ferme reservoir, police have questioned a farmer. The farmer denies operating a valve, but admits using leaked water on a field. The case concerns events on 11 and 12 December. After questioning, the farmer was allowed to go home.",
+       "stichpunkte": [
+        "Farmer denies tampering with the pipe",
+        "Use of leaked water admitted",
+        "Case concerns 11 and 12 December"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-22T16:55:00+04:00",
      "nurDatum": false,
@@ -12709,14 +13001,62 @@
   {
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
-   "titel": "Investitionen: mehr Geld, aber real ein leichter Rückgang erwartet",
+   "titel": "Industrie wächst um 2 Prozent, Exportbetriebe verlieren 6,7 Prozent",
    "status": "aktiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
-   "aktualisiert": "2026-12-23T15:59:00+04:00",
+   "aktualisiert": "2026-12-24T11:17:00+04:00",
    "warTop": false,
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-24T11:17:00+04:00",
+     "nurDatum": false,
+     "titel": "Industrie wächst um 2 Prozent, Exportbetriebe verlieren 6,7 Prozent",
+     "text": "Die Industrieproduktion auf Mauritius lag im dritten Quartal 2026 um 2 Prozent höher als ein Jahr zuvor. Die Exportbetriebe schrumpften dagegen um 6,7 Prozent, sie hängen stark von Textil und Bekleidung ab. Betriebe, die für den heimischen Markt produzieren, glichen das aus. Die Zahlen von Statistics Mauritius sind vorläufig.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/industrie-une-hausse-annuelle-de-2-lexportation-decroche-de-67/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Industrie : +2 % sur un an, l’exportation recule de 6,7 %",
+       "text": "La production industrielle de Maurice a progressé de 2 % sur un an au troisième trimestre 2026. Les entreprises exportatrices, très dépendantes du textile et de l’habillement, ont en revanche reculé de 6,7 %. Celles qui produisent pour le marché local ont compensé. Ces chiffres de Statistics Mauritius sont provisoires."
+      },
+      "en": {
+       "titel": "Industry grows 2%, export manufacturers down 6.7%",
+       "text": "Industrial production in Mauritius was 2% higher in the third quarter of 2026 than a year earlier. Export manufacturers, which depend heavily on textiles and clothing, shrank by 6.7%. Companies producing for the domestic market made up for it. The figures from Statistics Mauritius are provisional."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Industrie auf Mauritius ist im dritten Quartal um 2 Prozent gewachsen. Verglichen wird mit dem Vorjahr. Die Exportbetriebe verloren aber 6,7 Prozent. Sie hängen stark von Textil und Bekleidung ab. Die Zahlen des Statistikamts sind vorläufig.",
+       "stichpunkte": [
+        "Industrieproduktion: plus 2 Prozent",
+        "Exportbetriebe: minus 6,7 Prozent",
+        "Heimischer Markt gleicht Verluste aus"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’industrie mauricienne a progressé de 2 pour cent sur un an au troisième trimestre. Mais les entreprises exportatrices ont reculé de 6,7 pour cent. Elles dépendent beaucoup du textile et de l’habillement. Ces chiffres de l’office des statistiques sont provisoires.",
+       "stichpunkte": [
+        "Production industrielle : +2 %",
+        "Entreprises exportatrices : -6,7 %",
+        "Le marché local compense les pertes"
+       ]
+      },
+      "en": {
+       "sprechtext": "Industry in Mauritius grew by 2 percent in the third quarter compared with a year earlier. But export manufacturers shrank by 6.7 percent. They depend heavily on textiles and clothing. The figures from the statistics office are provisional.",
+       "stichpunkte": [
+        "Industrial production: up 2%",
+        "Export manufacturers: down 6.7%",
+        "Domestic market makes up for the losses"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T15:59:00+04:00",
      "nurDatum": false,
@@ -13006,10 +13346,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-24T09:37:00+04:00",
-  "de": "In mehreren Regionen fiel am Mittwochabend der Strom aus. Laut CEB brannten Sicherungen an Transformatoren durch, gezielt abgeschaltet wurde nicht. Heute sind an der Küste bis zu 37 Grad möglich, und die Wasserreserven sinken weiter: La Ferme war am 22. Dezember nur noch zu 23,7 Prozent gefüllt.",
-  "fr": "Le courant a été coupé dans plusieurs régions mercredi soir. Selon le CEB, des fusibles ont sauté sur des transformateurs, sans délestage. Aujourd’hui, jusqu’à 37 °C sont possibles sur le littoral et les réserves d’eau continuent de baisser : La Ferme n’était plus rempli qu’à 23,7 % le 22 décembre.",
-  "en": "Power went out in several areas on Wednesday evening. According to the CEB, fuses blew at transformers; there was no deliberate load shedding. Up to 37°C is possible on the coast today, and water reserves continue to fall: La Ferme was only 23.7% full on 22 December."
+  "zeit": "2026-12-24T11:38:00+04:00",
+  "de": "Heiligabend und Weihnachten bleiben heiß: Bis zu 37 Grad sind möglich, die Wasserreserven sinken weiter. Die Arbeitslosenquote ist auf 5,3 Prozent gefallen, bei den Jüngeren bleibt sie mit 19 Prozent hoch. Der Stromversorger CEB kann zusätzlichen Bedarf von rund 23 Megawatt derzeit nicht bedienen.",
+  "fr": "La veille et le jour de Noël restent très chauds : jusqu’à 37 °C sont possibles, et les réserves d’eau continuent de baisser. Le chômage a reculé à 5,3 %, mais atteint toujours 19 % chez les jeunes. Le CEB ne peut pas répondre pour l’instant à environ 23 MW de demande supplémentaire.",
+  "en": "Christmas Eve and Christmas Day stay hot: up to 37°C is possible, and water reserves continue to fall. Unemployment is down to 5.3%, but remains high among young people at 19%. The electricity supplier CEB cannot currently meet about 23 MW of additional demand."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
