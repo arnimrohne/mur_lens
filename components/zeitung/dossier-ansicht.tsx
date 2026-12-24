@@ -70,7 +70,7 @@ function Rahmen({ stand, children }: { stand: string; children: (s: Sprache, t: 
       <main className="gz-rahmen gz-dossier-seite">{children(sprache, texte)}</main>
       <ShopBanner texte={texte} />
       <footer className="gz-rahmen gz-fuss">
-        <FussLinks texte={texte} />
+        <FussLinks texte={texte} sprache={sprache} />
       </footer>
     </>
   );

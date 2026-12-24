@@ -30,7 +30,7 @@ const SEITEN = [
   /^\/dossier\/[a-z0-9-]{1,80}$/,
   /^\/dossiers$/,
   /^\/newsletter(\/[a-z-]{1,30})?$/,
-  /^\/(zyklon|so-arbeiten-wir|impressum|datenschutz|nutzungsbedingungen)$/,
+  /^\/(zyklon|so-arbeiten-wir|presse|impressum|datenschutz|nutzungsbedingungen)$/,
 ];
 
 /** Pfad ohne Sprachpräfix; unbekannte Pfade werden zu „andere“ (keine beliebigen Schlüssel in der Datenbank). */
