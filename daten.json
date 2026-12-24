@@ -712,6 +712,18 @@
       ],
       "max": 620,
       "quelle": "CEB (Défi Media)"
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "606 MW",
+       "fr": "606 MW",
+       "en": "606 MW"
+      },
+      "text": {
+       "de": "Stromnachfrage, Rekord am 22. Dezember",
+       "fr": "demande d’électricité, record du 22 décembre",
+       "en": "electricity demand, record on 22 December"
+      }
      }
     },
     {
@@ -4476,6 +4488,18 @@
       ],
       "max": 100,
       "quelle": "Water Resources Commission (Défi Media)"
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "30 %",
+       "fr": "30 %",
+       "en": "30%"
+      },
+      "text": {
+       "de": "Füllstand im Stausee Mare-aux-Vacoas am 22. Dezember",
+       "fr": "remplissage du réservoir de Mare-aux-Vacoas au 22 décembre",
+       "en": "fill level of the Mare-aux-Vacoas reservoir on 22 December"
+      }
      }
     },
     {
@@ -11678,6 +11702,18 @@
         "Up nine percent in a year",
         "Largest share: Rs 1,000 notes"
        ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "73,87 Mrd. Rs",
+       "fr": "73,87 Mrd Rs",
+       "en": "Rs 73.87 bn"
+      },
+      "text": {
+       "de": "Bargeld im Umlauf im November, Rekord",
+       "fr": "de billets et pièces en circulation en novembre, un record",
+       "en": "cash in circulation in November, a record"
       }
      }
     }
