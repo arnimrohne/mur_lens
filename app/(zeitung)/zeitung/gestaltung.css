@@ -322,3 +322,4 @@
   .gz-shop-innen { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'marke' 'text' 'knopf'; row-gap: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .gazet .gz-nav-liste .gz-nav-logo { transition: none; } }
+@media (max-width: 359px) { .gazet a.gz-erklaer-karte { grid-template-columns: 96px minmax(0, 1fr); } .gz-erklaer-karte strong { font-size: 1rem; hyphens: auto; } }
