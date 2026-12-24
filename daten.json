@@ -1,8 +1,453 @@
 {
  "schema": 1,
- "stand": "2026-12-23T19:45:00+04:00",
- "laeufe": 160,
+ "stand": "2026-12-24T06:10:00+04:00",
+ "laeufe": 161,
  "topics": [
+  {
+   "id": "kuestenradar-ueberwachung",
+   "rubrik": "politik",
+   "titel": "Neues Radarsystem überwacht die Küsten von Mauritius",
+   "status": "aktiv",
+   "erstellt": "2026-12-22T12:00:00+04:00",
+   "aktualisiert": "2026-12-22T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-22T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Neues Radarsystem überwacht die Küsten von Mauritius",
+     "text": "Premierminister Navin Ramgoolam hat am 22. Dezember ein neues Radarsystem zur Küstenüberwachung eingeweiht. Es soll den Schiffsverkehr in den Gewässern von Mauritius besser sichtbar machen und ein größeres Gebiet abdecken. Die Küstenwache soll damit Bewegungen auf See leichter verfolgen können. Nach Ansicht des Regierungschefs kommt es vor allem auf die gewonnenen Daten an.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/coastal-surveillance-radar-system-navin-ramgoolam-un-pas-important-pour-renforcer-la-surveillance-de-nos-eaux-maritimes/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Un nouveau système de radars surveille les côtes mauriciennes",
+       "text": "Le Premier ministre Navin Ramgoolam a inauguré le 22 décembre un nouveau système de radars de surveillance côtière. Il doit rendre le trafic maritime plus visible dans les eaux mauriciennes et couvrir une zone plus étendue. Les garde-côtes pourront ainsi suivre plus facilement les mouvements en mer. Pour le chef du gouvernement, ce sont surtout les données recueillies qui comptent."
+      },
+      "en": {
+       "titel": "New radar system monitors the coasts of Mauritius",
+       "text": "Prime Minister Navin Ramgoolam inaugurated a new coastal surveillance radar system on 22 December. It is meant to make shipping in Mauritian waters more visible and cover a larger area. The coast guard should be able to track movements at sea more easily. In the Prime Minister’s view, what matters most is the data collected."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius überwacht seine Küsten jetzt mit einem neuen Radarsystem. Premierminister Navin Ramgoolam hat es am Dienstag eingeweiht. Es soll den Schiffsverkehr besser sichtbar machen und ein größeres Gebiet abdecken. Davon profitiert vor allem die Küstenwache.",
+       "stichpunkte": [
+        "Radarsystem am 22. Dezember eingeweiht",
+        "Schiffsverkehr soll besser sichtbar werden",
+        "Küstenwache kann Bewegungen leichter verfolgen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice surveille désormais ses côtes avec un nouveau système de radars. Le Premier ministre Navin Ramgoolam l’a inauguré mardi. Il doit rendre le trafic maritime plus visible et couvrir une zone plus étendue. Les garde-côtes en seront les premiers bénéficiaires.",
+       "stichpunkte": [
+        "Système inauguré le 22 décembre",
+        "Le trafic maritime doit être plus visible",
+        "Les garde-côtes suivront mieux les mouvements"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is now monitoring its coasts with a new radar system. Prime Minister Navin Ramgoolam inaugurated it on Tuesday. It is meant to make shipping more visible and cover a larger area. The coast guard in particular should benefit.",
+       "stichpunkte": [
+        "Radar system inaugurated on 22 December",
+        "Shipping should become more visible",
+        "Coast guard can track movements more easily"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "starkregen-rodrigues-dezember-2026",
+   "rubrik": "umwelt",
+   "titel": "Rodrigues: zwei Tage Starkregen nach langer Trockenheit",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T12:00:00+04:00",
+   "aktualisiert": "2026-12-23T12:00:00+04:00",
+   "ort": "Rodrigues",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-23T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Rodrigues: zwei Tage Starkregen nach langer Trockenheit",
+     "text": "Auf Rodrigues hat es am 21. und 22. Dezember kräftig geregnet. Nach Wochen mit Wassermangel fingen viele Haushalte den Regen in Tanks und Zisternen auf. Im Süden wurden mehrere Furten überflutet, die Behörden riefen zur Vorsicht auf. Betroffen waren unter anderem Rivière-Banane, Port-Sud-Est und Rivière-Coco.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/apres-des-semaines-dattente-rodrigues-subit-2-jours-de-pluies-intenses/726467/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rodrigues : deux jours de fortes pluies après la sécheresse",
+       "text": "De fortes pluies sont tombées sur Rodrigues les 21 et 22 décembre. Après des semaines de manque d’eau, de nombreux foyers ont recueilli la pluie dans des réservoirs et des citernes. Dans le Sud, plusieurs radiers ont été submergés et les autorités ont appelé à la prudence. Rivière-Banane, Port-Sud-Est et Rivière-Coco figurent parmi les régions touchées."
+      },
+      "en": {
+       "titel": "Rodrigues: two days of heavy rain after a long dry spell",
+       "text": "Heavy rain fell on Rodrigues on 21 and 22 December. After weeks of water shortages, many households collected the rain in tanks and cisterns. In the south, several fords were flooded and the authorities urged caution. Rivière-Banane, Port-Sud-Est and Rivière-Coco were among the areas affected."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach langer Trockenheit hat es auf Rodrigues zwei Tage lang kräftig geregnet. Viele Haushalte fingen das Wasser in Tanks und Zisternen auf. Im Süden der Insel wurden mehrere Furten überflutet. Die Behörden riefen dort zur Vorsicht auf.",
+       "stichpunkte": [
+        "Starkregen am 21. und 22. Dezember",
+        "Haushalte füllen Tanks und Zisternen",
+        "Mehrere Furten im Süden überflutet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après une longue sécheresse, il a beaucoup plu pendant deux jours à Rodrigues. De nombreux foyers ont recueilli l’eau dans des réservoirs et des citernes. Dans le sud de l’île, plusieurs radiers ont été submergés. Les autorités y ont appelé à la prudence.",
+       "stichpunkte": [
+        "Fortes pluies les 21 et 22 décembre",
+        "Les foyers remplissent réservoirs et citernes",
+        "Plusieurs radiers submergés dans le Sud"
+       ]
+      },
+      "en": {
+       "sprechtext": "After a long dry spell, Rodrigues has had two days of heavy rain. Many households collected the water in tanks and cisterns. In the south of the island, several fords were flooded. The authorities urged caution there.",
+       "stichpunkte": [
+        "Heavy rain on 21 and 22 December",
+        "Households fill tanks and cisterns",
+        "Several fords flooded in the south"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfandsystem-pet-flaschen",
+   "rubrik": "umwelt",
+   "titel": "Mauritius plant ab 2027 ein Pfandsystem für PET-Flaschen",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T08:23:18+04:00",
+   "aktualisiert": "2026-12-23T08:23:18+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-23T08:23:18+04:00",
+     "nurDatum": false,
+     "titel": "Mauritius plant ab 2027 ein Pfandsystem für PET-Flaschen",
+     "text": "Auf Mauritius könnte schon 2027 ein Pfandsystem für PET-Flaschen starten. Umweltminister Rajesh Bhagwan kündigte am 22. Dezember an, dass der rechtliche Rahmen dafür vorbereitet wird. Von den 168 Millionen Flaschen, die 2025 in den Handel kamen, wurde nur ein Viertel zurückgewonnen.\n\nGrundlage ist eine Studie mit der Indian Ocean Commission. Der endgültige Aktionsplan soll im Februar 2027 vorliegen.",
+     "quellen": [
+      {
+       "name": "newsmoris",
+       "url": "https://newsmoris.com/mauritius-plans-2027-bottle-deposit-scheme-after-168-million-pet-bottles-circulated/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Maurice prévoit une consigne pour les bouteilles PET dès 2027",
+       "text": "Un système de consigne pour les bouteilles PET pourrait être lancé à Maurice dès 2027. Le ministre de l’Environnement, Rajesh Bhagwan, a annoncé le 22 décembre que le cadre légal est en préparation. Sur les 168 millions de bouteilles mises sur le marché en 2025, un quart seulement a été récupéré.\n\nLe projet s’appuie sur une étude menée avec la Commission de l’océan Indien. Le plan d’action final est attendu en février 2027."
+      },
+      "en": {
+       "titel": "Mauritius plans a deposit scheme for PET bottles from 2027",
+       "text": "A deposit scheme for PET bottles could start in Mauritius as early as 2027. Environment Minister Rajesh Bhagwan announced on 22 December that the legal framework is being prepared. Of the 168 million bottles put on the market in 2025, only a quarter were recovered.\n\nThe project is based on a study with the Indian Ocean Commission. The final action plan is due in February 2027."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius will ein Pfand auf PET-Flaschen einführen, möglicherweise schon 2027. Umweltminister Rajesh Bhagwan lässt dafür den rechtlichen Rahmen vorbereiten. Im vergangenen Jahr kamen 168 Millionen Flaschen in den Handel, nur ein Viertel wurde zurückgewonnen. Der endgültige Plan soll im Februar vorliegen.",
+       "stichpunkte": [
+        "168 Mio. PET-Flaschen kamen 2025 in den Handel",
+        "Nur ein Viertel davon wurde zurückgewonnen",
+        "Aktionsplan soll im Februar 2027 vorliegen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice veut instaurer une consigne sur les bouteilles PET, peut-être dès 2027. Le ministre de l’Environnement, Rajesh Bhagwan, fait préparer le cadre légal. L’an dernier, 168 millions de bouteilles ont été mises sur le marché et un quart seulement a été récupéré. Le plan final est attendu en février.",
+       "stichpunkte": [
+        "168 millions de bouteilles PET sur le marché en 2025",
+        "Un quart seulement a été récupéré",
+        "Plan d’action attendu en février 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius wants to introduce a deposit on PET bottles, possibly as early as 2027. Environment Minister Rajesh Bhagwan is having the legal framework prepared. Last year 168 million bottles were put on the market and only a quarter were recovered. The final plan is due in February.",
+       "stichpunkte": [
+        "168 million PET bottles put on the market in 2025",
+        "Only a quarter of them were recovered",
+        "Action plan due in February 2027"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "168 Mio.",
+       "fr": "168 millions",
+       "en": "168 million"
+      },
+      "text": {
+       "de": "PET-Flaschen kamen 2025 auf Mauritius in den Handel",
+       "fr": "de bouteilles PET mises sur le marché à Maurice en 2025",
+       "en": "PET bottles were put on the market in Mauritius in 2025"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "schulstart-2027",
+   "rubrik": "soziales",
+   "titel": "Schulstart 2027: Ministerium gibt Schulen eine Prüfliste",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T11:55:00+04:00",
+   "aktualisiert": "2026-12-23T11:55:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-23T11:55:00+04:00",
+     "nurDatum": false,
+     "titel": "Schulstart 2027: Ministerium gibt Schulen eine Prüfliste",
+     "text": "Das Bildungsministerium bereitet den Schulbeginn im Januar 2027 mit einem eigenen Plan vor. Die Schulen sollen vorab klären, ob Schulbücher und Lehrkräfte bereitstehen und die Gebäude in gutem Zustand sind, auch mit Blick auf die Zyklonsaison. Dafür erhalten die Schulleitungen eine Prüfliste.\n\nBildungsminister Mahend Gungapersad nennt zwei Schwerpunkte für 2027: die Vorbeugung gegen Mobbing und einen besseren Zugang zum Fach Mathematik.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rentree-scolaire-2027-le-ministere-mise-sur-une-meilleure-preparation"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rentrée 2027 : le ministère fournit une liste de vérification aux écoles",
+       "text": "Le ministère de l’Éducation prépare la rentrée de janvier 2027 avec un plan spécifique. Les écoles doivent vérifier à l’avance que les manuels et les enseignants sont disponibles et que les bâtiments sont en bon état, y compris pour la saison cyclonique. Les chefs d’établissement recevront une liste de vérification.\n\nLe ministre Mahend Gungapersad cite deux priorités pour 2027 : la prévention du harcèlement et un meilleur accès aux mathématiques."
+      },
+      "en": {
+       "titel": "Start of school in 2027: ministry gives schools a checklist",
+       "text": "The education ministry is preparing for the start of school in January 2027 with a dedicated plan. Schools are to check in advance that textbooks and teachers are available and that buildings are in good condition, including for the cyclone season. Heads of school will receive a checklist.\n\nEducation Minister Mahend Gungapersad names two priorities for 2027: preventing bullying and making mathematics more accessible."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Bildungsministerium bereitet den Schulstart im Januar mit einem eigenen Plan vor. Die Schulen sollen früh klären, ob Bücher und Lehrkräfte da sind und die Gebäude auch einem Zyklon standhalten. Dafür bekommen die Schulleitungen eine Prüfliste. Schwerpunkte für 2027 sind der Kampf gegen Mobbing und ein besserer Zugang zur Mathematik.",
+       "stichpunkte": [
+        "Prüfliste für Bücher, Personal und Gebäude",
+        "Vorbereitung auch auf die Zyklonsaison",
+        "Schwerpunkte 2027: Mobbing und Mathematik"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le ministère de l’Éducation prépare la rentrée de janvier avec un plan spécifique. Les écoles doivent vérifier tôt que les manuels et les enseignants sont là et que les bâtiments sont prêts pour la saison cyclonique. Les chefs d’établissement recevront une liste de vérification. Les priorités pour 2027 sont la lutte contre le harcèlement et un meilleur accès aux mathématiques.",
+       "stichpunkte": [
+        "Liste de vérification : manuels, personnel, bâtiments",
+        "Préparation aussi pour la saison cyclonique",
+        "Priorités 2027 : harcèlement et mathématiques"
+       ]
+      },
+      "en": {
+       "sprechtext": "The education ministry is preparing for the start of school in January with a dedicated plan. Schools are to check early that books and teachers are in place and that buildings are ready for the cyclone season. Heads of school will receive a checklist. The priorities for 2027 are tackling bullying and making mathematics more accessible.",
+       "stichpunkte": [
+        "Checklist for books, staff and buildings",
+        "Preparation also covers the cyclone season",
+        "Priorities for 2027: bullying and mathematics"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ecstasy-warnung",
+   "rubrik": "justiz",
+   "titel": "Drogenbehörde warnt vor hoch konzentrierten Ecstasy-Tabletten",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T13:09:00+04:00",
+   "aktualisiert": "2026-12-23T13:09:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-23T13:09:00+04:00",
+     "nurDatum": false,
+     "titel": "Drogenbehörde warnt vor hoch konzentrierten Ecstasy-Tabletten",
+     "text": "Die nationale Drogenbehörde NADC warnt vor besonders stark konzentrierten Ecstasy-Tabletten, die auf Mauritius im Umlauf sind. Laboranalysen haben den Fund bestätigt. Laut Behörde kann der Konsum zu schweren Vergiftungen, Krämpfen und Herzproblemen führen und tödlich enden. Sie rät dringend von der Einnahme ab.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/drogue-la-nadc-met-en-garde-contre-de-lecstasy-forte-concentration"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "L’agence antidrogue alerte sur des comprimés d’ecstasy très concentrés",
+       "text": "La National Agency for Drug Control (NADC) alerte sur des comprimés d’ecstasy particulièrement concentrés qui circulent à Maurice. Des analyses de laboratoire l’ont confirmé. Selon l’agence, leur consommation peut entraîner une intoxication grave, des convulsions et des problèmes cardiaques, voire la mort. Elle déconseille fermement d’en prendre."
+      },
+      "en": {
+       "titel": "Drug agency warns of highly concentrated ecstasy tablets",
+       "text": "The National Agency for Drug Control (NADC) is warning of particularly concentrated ecstasy tablets circulating in Mauritius. Laboratory tests have confirmed this. According to the agency, taking them can cause severe poisoning, convulsions and heart problems, and can be fatal. It strongly advises against taking them."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sind besonders stark konzentrierte Ecstasy-Tabletten im Umlauf. Davor warnt die nationale Drogenbehörde nach Laboranalysen. Der Konsum kann zu schweren Vergiftungen, Krämpfen und Herzproblemen führen und tödlich enden. Die Behörde rät dringend davon ab.",
+       "stichpunkte": [
+        "Laboranalysen bestätigen hoch konzentrierte Tabletten",
+        "Gefahr von Vergiftung, Krämpfen und Herzproblemen",
+        "Behörde rät dringend von der Einnahme ab"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Des comprimés d’ecstasy particulièrement concentrés circulent à Maurice. C’est l’alerte lancée par l’agence nationale de lutte contre la drogue après des analyses de laboratoire. Leur consommation peut provoquer une intoxication grave, des convulsions et des problèmes cardiaques, voire la mort. L’agence les déconseille fermement.",
+       "stichpunkte": [
+        "Des analyses confirment des comprimés très concentrés",
+        "Risque d’intoxication, de convulsions, de troubles cardiaques",
+        "L’agence déconseille fermement d’en prendre"
+       ]
+      },
+      "en": {
+       "sprechtext": "Particularly concentrated ecstasy tablets are circulating in Mauritius. The national drug agency issued the warning after laboratory tests. Taking them can cause severe poisoning, convulsions and heart problems, and can be fatal. The agency strongly advises against it.",
+       "stichpunkte": [
+        "Lab tests confirm highly concentrated tablets",
+        "Risk of poisoning, convulsions and heart problems",
+        "Agency strongly advises against taking them"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "betrug-falsche-polizisten",
+   "rubrik": "justiz",
+   "titel": "Polizei warnt vor falschen Beamten, die Bußgelder eintreiben",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T14:43:00+04:00",
+   "aktualisiert": "2026-12-23T14:43:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-23T14:43:00+04:00",
+     "nurDatum": false,
+     "titel": "Polizei warnt vor falschen Beamten, die Bußgelder eintreiben",
+     "text": "Die Polizei warnt vor einer neuen Betrugsmasche. Unbekannte geben sich als Polizisten aus und behaupten, es gebe unbezahlte Bußgelder. Sie drohen mit einem Haftbefehl, falls nicht sofort gezahlt wird. Um glaubwürdig zu wirken, benutzen sie gefälschte Bußgeldbescheide und Haftbefehle.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/faux-policiers-fausses-contraventions-attention-cette-nouvelle-arnaque"
+      },
+      {
+       "name": "newsmoris",
+       "url": "https://newsmoris.com/police-warn-of-fake-officers-threatening-arrest-over-unpaid-fines/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La police met en garde contre de faux policiers réclamant des amendes",
+       "text": "La police met en garde contre une nouvelle escroquerie. Des inconnus se font passer pour des policiers et affirment que des contraventions sont impayées. Ils menacent d’un mandat d’arrêt si le paiement n’est pas immédiat. Pour paraître crédibles, ils utilisent de fausses contraventions et de faux mandats."
+      },
+      "en": {
+       "titel": "Police warn of fake officers demanding payment of fines",
+       "text": "Police are warning of a new scam. Fraudsters pose as police officers and claim that there are unpaid fines. They threaten arrest unless payment is made immediately. To appear credible, they use forged fines and arrest warrants."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius warnt vor Betrügern, die sich als Polizisten ausgeben. Sie behaupten, es gebe unbezahlte Bußgelder, und verlangen sofortige Zahlung. Andernfalls drohen sie mit einem Haftbefehl. Dafür benutzen sie gefälschte Dokumente.",
+       "stichpunkte": [
+        "Betrüger geben sich als Polizisten aus",
+        "Sie drohen mit Haftbefehl und verlangen sofortige Zahlung",
+        "Bußgeldbescheide und Haftbefehle sind gefälscht"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police mauricienne met en garde contre des escrocs qui se font passer pour des policiers. Ils affirment que des contraventions sont impayées et exigent un paiement immédiat. Sinon, ils menacent d’un mandat d’arrêt. Pour cela, ils utilisent de faux documents.",
+       "stichpunkte": [
+        "Des escrocs se font passer pour des policiers",
+        "Ils menacent d’un mandat et exigent un paiement immédiat",
+        "Contraventions et mandats sont des faux"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius are warning of fraudsters who pose as police officers. They claim there are unpaid fines and demand immediate payment. Otherwise they threaten arrest. To do this, they use forged documents.",
+       "stichpunkte": [
+        "Fraudsters pose as police officers",
+        "They threaten arrest and demand immediate payment",
+        "The fines and warrants are forged"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ceb-strategieplan-2035",
+   "rubrik": "wirtschaft",
+   "titel": "Strom bis 2035: 60 Prozent sollen aus erneuerbaren Quellen kommen",
+   "status": "aktiv",
+   "erstellt": "2026-12-23T13:39:00+04:00",
+   "aktualisiert": "2026-12-23T13:39:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-23T13:39:00+04:00",
+     "nurDatum": false,
+     "titel": "Strom bis 2035: 60 Prozent sollen aus erneuerbaren Quellen kommen",
+     "text": "Energieminister Patrick Assirvaden hat am Mittwoch zwei Pläne für den Stromversorger CEB vorgestellt: eine Strategie für 2026 bis 2030 und einen Ausbauplan bis 2035. Laut Regierung sollen bis 2035 60 Prozent des Stroms aus erneuerbaren Quellen stammen und die Treibhausgase um 40 Prozent sinken. Biomasse soll die Kohle schrittweise ersetzen. Der Ausbauplan soll jedes Jahr angepasst werden.\n\nWegen der Hitze rief der Minister dazu auf, zwischen 18 Uhr und 21:30 Uhr Strom zu sparen und Elektroautos außerhalb dieser Zeit zu laden. Nach Angaben von Défi Media führten überlastete Transformatoren bereits zu einzelnen Ausfällen.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3439"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/canicule-appel-a-reduire-la-consommation-electrique-entre-18-h-et-21-h-30/726528/"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reseau-electrique-sous-pression-patrick-assirvaden-appelle-reduire-la-consommation"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Électricité à l’horizon 2035 : 60 % d’énergies renouvelables visés",
+       "text": "Le ministre de l’Énergie, Patrick Assirvaden, a présenté mercredi deux plans pour le CEB : une stratégie pour 2026-2030 et un plan de développement jusqu’en 2035. Selon le gouvernement, 60 % de l’électricité devra provenir de sources renouvelables en 2035 et les gaz à effet de serre devront baisser de 40 %. La biomasse doit remplacer peu à peu le charbon. Le plan sera ajusté chaque année.\n\nEn raison de la chaleur, le ministre demande d’économiser l’électricité entre 18 h et 21 h 30 et de recharger les voitures électriques en dehors de cette tranche. Selon Défi Media, des transformateurs surchargés ont déjà provoqué des coupures isolées."
+      },
+      "en": {
+       "titel": "Electricity by 2035: 60% to come from renewable sources",
+       "text": "Energy Minister Patrick Assirvaden presented two plans for the electricity supplier CEB on Wednesday: a strategy for 2026 to 2030 and a development plan up to 2035. According to the government, 60% of electricity should come from renewable sources by 2035 and greenhouse gases should fall by 40%. Biomass is to replace coal step by step. The development plan is to be adjusted every year.\n\nBecause of the heat, the minister asked people to save electricity between 6 pm and 9:30 pm and to charge electric cars outside those hours. According to Défi Media, overloaded transformers have already caused isolated power cuts."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius will bis 2035 60 Prozent seines Stroms aus erneuerbaren Quellen gewinnen. Das sieht der neue Ausbauplan für den Stromversorger CEB vor, den Energieminister Patrick Assirvaden vorgestellt hat. Kohle soll schrittweise durch Biomasse ersetzt werden. Wegen der Hitze bittet der Minister außerdem, zwischen 18 Uhr und 21 Uhr 30 Strom zu sparen.",
+       "stichpunkte": [
+        "60 % erneuerbarer Strom bis 2035 geplant",
+        "Biomasse soll Kohle schrittweise ersetzen",
+        "Aufruf: Strom sparen von 18 Uhr bis 21:30 Uhr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice veut produire 60 pour cent de son électricité à partir de sources renouvelables d’ici 2035. C’est ce que prévoit le nouveau plan pour le CEB, présenté par le ministre de l’Énergie, Patrick Assirvaden. Le charbon doit être remplacé peu à peu par la biomasse. En raison de la chaleur, le ministre demande aussi d’économiser l’électricité entre 18 heures et 21 heures 30.",
+       "stichpunkte": [
+        "60 % d’électricité renouvelable visés en 2035",
+        "La biomasse doit remplacer peu à peu le charbon",
+        "Appel à économiser l’électricité de 18 h à 21 h 30"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius wants to generate 60 per cent of its electricity from renewable sources by 2035. That is the aim of the new plan for the electricity supplier CEB, presented by Energy Minister Patrick Assirvaden. Coal is to be replaced step by step with biomass. Because of the heat, the minister is also asking people to save electricity between 6 pm and 9.30 pm.",
+       "stichpunkte": [
+        "60% renewable electricity planned by 2035",
+        "Biomass to replace coal step by step",
+        "Appeal to save electricity from 6 pm to 9:30 pm"
+       ]
+      }
+     }
+    }
+   ],
+   "dossier": "energie-ceb"
+  },
   {
    "id": "cyberkriminalitaet-statistik",
    "rubrik": "justiz",
@@ -507,13 +952,61 @@
   {
    "id": "night-market-champ-de-mars",
    "rubrik": "alltag",
-   "titel": "320 Händler für den Night Market am Champ de Mars ausgelost",
-   "status": "archiv",
+   "titel": "Night Market: Händler in der Innenstadt klagen über weniger Kundschaft",
+   "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-07T18:00:00+04:00",
+   "aktualisiert": "2026-12-23T11:29:00+04:00",
    "gewicht": 2,
    "ort": "Champ-de-Mars",
    "updates": [
+    {
+     "zeit": "2026-12-23T11:29:00+04:00",
+     "nurDatum": false,
+     "titel": "Night Market: Händler in der Innenstadt klagen über weniger Kundschaft",
+     "text": "Der Nachtmarkt am Champ-de-Mars in Port-Louis läuft seit dem 18. Dezember mit rund 500 Ständen. Er ist bis zum 3. Januar täglich von 18 Uhr bis 1 Uhr geöffnet. Händler aus der Rue Desforges, aus Chinatown und den Nachbarstraßen klagen, dass ihnen dadurch Kundschaft fehlt. Ein Ladenbesitzer schätzt den Rückgang auf 40 bis 50 Prozent.\n\nDie Regierung sieht den Markt als Alternative zum bisherigen Jahresendmarkt in der Rue Desforges, über den es viele Beschwerden gab.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/night-market-au-champ-de-mars-les-commercants-du-centre-ville-se-sentent-leses"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Night Market : des commerçants du centre-ville se plaignent de perdre des clients",
+       "text": "Le marché nocturne du Champ-de-Mars à Port-Louis réunit quelque 500 stands depuis le 18 décembre. Il est ouvert chaque jour de 18 h à 1 h jusqu’au 3 janvier. Des commerçants de la rue Desforges, de Chinatown et des rues voisines se plaignent de perdre des clients. L’un d’eux estime la baisse à 40 à 50 %.\n\nLe gouvernement y voit une alternative à la foire de fin d’année de la rue Desforges, qui suscitait de nombreuses plaintes."
+      },
+      "en": {
+       "titel": "Night Market: city-centre traders complain of fewer customers",
+       "text": "The night market at the Champ-de-Mars in Port-Louis has been running since 18 December with around 500 stalls. It is open daily from 6 pm to 1 am until 3 January. Traders from Rue Desforges, Chinatown and nearby streets complain that they are losing customers. One shop owner puts the drop at 40 to 50%.\n\nThe government sees the market as an alternative to the previous year-end fair in Rue Desforges, which had drawn many complaints."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Nachtmarkt am Champ-de-Mars in Port-Louis zieht viele Menschen an, doch Händler in der Innenstadt klagen über weniger Kundschaft. Rund 500 Stände sind dort bis zum 3. Januar jeden Abend geöffnet. Die Regierung wollte damit den umstrittenen Markt in der Rue Desforges ersetzen. Zuvor waren die Plätze unter den Händlern ausgelost worden.",
+       "stichpunkte": [
+        "Rund 500 Stände, geöffnet bis zum 3. Januar",
+        "Händler in der Rue Desforges verlieren Kundschaft",
+        "Markt ersetzt die umstrittene Jahresend-Messe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le marché nocturne du Champ-de-Mars à Port-Louis attire du monde, mais des commerçants du centre-ville se plaignent de perdre des clients. Quelque 500 stands y sont ouverts chaque soir jusqu’au 3 janvier. Le gouvernement voulait ainsi remplacer la foire contestée de la rue Desforges. Auparavant, les emplacements avaient été tirés au sort.",
+       "stichpunkte": [
+        "Quelque 500 stands ouverts jusqu’au 3 janvier",
+        "Des commerçants de la rue Desforges perdent des clients",
+        "Le marché remplace la foire de fin d’année contestée"
+       ]
+      },
+      "en": {
+       "sprechtext": "The night market at the Champ-de-Mars in Port-Louis is drawing crowds, but city-centre traders complain of fewer customers. Around 500 stalls are open there every evening until 3 January. The government wanted it to replace the disputed fair in Rue Desforges. Earlier, the pitches had been allocated by lottery.",
+       "stichpunkte": [
+        "Around 500 stalls, open until 3 January",
+        "Rue Desforges traders are losing customers",
+        "Market replaces the disputed year-end fair"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-07T18:00:00+04:00",
      "nurDatum": false,
@@ -4344,12 +4837,117 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-22T20:30:00+04:00",
+   "aktualisiert": "2026-12-23T10:06:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Ramgoolam: Dürre ist ernst, Wasserabgabe könnte eingeschränkt werden",
+   "titel": "Reservoirs sinken schneller: La Ferme könnte Anfang Januar unter 20 Prozent fallen",
    "updates": [
+    {
+     "zeit": "2026-12-23T10:06:00+04:00",
+     "nurDatum": false,
+     "titel": "Reservoirs sinken schneller: La Ferme könnte Anfang Januar unter 20 Prozent fallen",
+     "text": "Die sieben Hauptreservoirs enthielten am 22. Dezember nur noch 37,93 Milliarden Liter Wasser. Ein Jahr zuvor waren es 61,1 Milliarden Liter. Der Verbrauch der Reserven beschleunigt sich: Zuletzt sanken sie im Schnitt um 227,5 Millionen Liter am Tag.\n\nAm wenigsten Wasser hat La Ferme mit einem Füllstand von 23,7 Prozent. Setzt sich der Trend fort, könnte dort zwischen dem 5. und 9. Januar die Marke von 20 Prozent erreicht werden. Die Water Resources Commission kündigt an, dass weitere Einschränkungen nötig werden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reservoirs-la-ferme-pourrait-atteindre-le-seuil-critique-des-debut-janvier"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les réservoirs baissent plus vite : La Ferme pourrait passer sous 20 % début janvier",
+       "text": "Les sept principaux réservoirs ne contenaient plus que 37,93 milliards de litres d’eau le 22 décembre. Un an plus tôt, ils en comptaient 61,1 milliards. La baisse s’accélère : elle atteint désormais 227,5 millions de litres par jour en moyenne.\n\nLa Ferme est le réservoir le plus bas, avec un taux de 23,7 %. Si la tendance se poursuit, le seuil de 20 % pourrait y être atteint entre le 5 et le 9 janvier. La Water Resources Commission annonce que de nouvelles restrictions seront nécessaires."
+      },
+      "en": {
+       "titel": "Reservoirs falling faster: La Ferme could drop below 20% in early January",
+       "text": "The seven main reservoirs held only 37.93 billion litres of water on 22 December. A year earlier the figure was 61.1 billion litres. The decline is accelerating: reserves have recently fallen by an average of 227.5 million litres a day.\n\nLa Ferme is the lowest, at 23.7% of capacity. If the trend continues, it could reach the 20% mark between 5 and 9 January. The Water Resources Commission says further restrictions will be needed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Wasserreserven auf Mauritius sinken immer schneller. Der Stausee La Ferme ist nur noch zu 23,7 Prozent gefüllt und könnte schon Anfang Januar unter 20 Prozent fallen. Die Water Resources Commission rechnet mit weiteren Einschränkungen und ruft zu sparsamem Umgang mit Trinkwasser auf. Zuvor hatte Premierminister Navin Ramgoolam die Lage als ernst bezeichnet und Regen frühestens für Mitte Januar erwartet.",
+       "stichpunkte": [
+        "La Ferme nur noch zu 23,7 % gefüllt",
+        "Marke von 20 % könnte dort vom 5. bis 9. Januar erreicht werden",
+        "Behörde kündigt weitere Einschränkungen an"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les réserves d’eau de Maurice baissent de plus en plus vite. Le réservoir de La Ferme n’est plus rempli qu’à 23,7 pour cent et pourrait passer sous les 20 pour cent dès le début de janvier. La Water Resources Commission s’attend à de nouvelles restrictions et appelle à économiser l’eau potable. Auparavant, le Premier ministre Navin Ramgoolam avait qualifié la situation de sérieuse et n’attendait pas de pluie avant la mi-janvier.",
+       "stichpunkte": [
+        "La Ferme rempli à 23,7 % seulement",
+        "Le seuil de 20 % possible entre le 5 et le 9 janvier",
+        "De nouvelles restrictions annoncées"
+       ]
+      },
+      "en": {
+       "sprechtext": "Water reserves in Mauritius are falling faster and faster. The La Ferme reservoir is only 23.7 per cent full and could drop below 20 per cent in early January. The Water Resources Commission expects further restrictions and asks people to use drinking water sparingly. Earlier, Prime Minister Navin Ramgoolam had called the situation serious and said rain was not expected before mid-January.",
+       "stichpunkte": [
+        "La Ferme only 23.7% full",
+        "20% mark could be reached there between 5 and 9 January",
+        "Authority says further restrictions are coming"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37,93 Mrd. l",
+       "fr": "37,93 Mrd l",
+       "en": "37.93 bn l"
+      },
+      "text": {
+       "de": "Wasser in den sieben Hauptreservoirs am 22. Dezember",
+       "fr": "d’eau dans les sept principaux réservoirs au 22 décembre",
+       "en": "of water in the seven main reservoirs on 22 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Liter",
+       "fr": "milliards de litres",
+       "en": "bn litres"
+      },
+      "titel": {
+       "de": "Wasser in den sieben Hauptreservoirs",
+       "fr": "Eau dans les sept principaux réservoirs",
+       "en": "Water in the seven main reservoirs"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "37,93 Mrd. l",
+        "fr": "37,93 Mrd l",
+        "en": "37.93 bn l"
+       },
+       "text": {
+        "de": "Wasser in den sieben Hauptreservoirs am 22. Dezember",
+        "fr": "d’eau dans les sept principaux réservoirs au 22 décembre",
+        "en": "of water in the seven main reservoirs on 22 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 61.1,
+        "label": {
+         "de": "22.12.2025",
+         "fr": "22 déc. 2025",
+         "en": "22 Dec 2025"
+        }
+       },
+       {
+        "wert": 37.93,
+        "hervor": true,
+        "label": {
+         "de": "22.12.2026",
+         "fr": "22 déc. 2026",
+         "en": "22 Dec 2026"
+        }
+       }
+      ],
+      "quelle": "Water Resources Commission (Défi Media)"
+     }
+    },
     {
      "zeit": "2026-12-22T20:30:00+04:00",
      "nurDatum": false,
@@ -4993,10 +5591,11 @@
     }
    ],
    "warTop": true,
-   "topSeit": "2026-11-27T13:50:00+04:00",
+   "topSeit": "2026-12-24T06:10:00+04:00",
    "dossier": "wasserversorgung",
    "gewicht": 5,
-   "ort": "Mauritius"
+   "ort": "Mauritius",
+   "top": true
   },
   {
    "id": "wirtschaftsstandort",
@@ -5054,12 +5653,68 @@
   },
   {
    "id": "world-knits",
-   "aktualisiert": "2026-12-18T09:30:00+04:00",
+   "aktualisiert": "2026-12-23T15:53:00+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
-   "status": "archiv",
-   "titel": "World Knits: Beschäftigte bitten Premierminister um Treffen",
+   "status": "aktiv",
+   "titel": "World Knits: Protest vor dem Arbeitsministerium, Spenden für Beschäftigte",
    "updates": [
+    {
+     "zeit": "2026-12-23T15:53:00+04:00",
+     "nurDatum": false,
+     "titel": "World Knits: Protest vor dem Arbeitsministerium, Spenden für Beschäftigte",
+     "text": "Beschäftigte des Textilunternehmens World Knits haben am Mittwoch vor dem Arbeitsministerium in Port-Louis protestiert. Sie warten nach eigenen Angaben seit rund sechs Monaten auf ihre Löhne. Betroffen sind 557 Menschen, die Firma steht seit dem 26. Mai unter Verwaltung.\n\nEin Spendenaufruf des Senders Radio Plus brachte mehr als eine Million Rupien ein. Der Anwalt der Beschäftigten fordert einen runden Tisch und will wissen, was mit den amerikanischen Investoren vereinbart wurde. Nach seinen Informationen könnte erst im Februar Klarheit über deren Pläne bestehen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/world-knits-rama-valayden-denonce-linaction-de-reza-uteem-et-reclame-une-table-ronde"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/world-knits-plus-de-rs-1-million-recoltees-grace-lelan-de-solidarite-sur-radio-plus"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/les-employes-de-world-knits-nou-pa-pou-kile-tan-ki-nou-pa-gagn-la-zistis"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "World Knits : manifestation devant le ministère du Travail, dons pour les employés",
+       "text": "Des employés de l’entreprise textile World Knits ont manifesté mercredi devant le ministère du Travail à Port-Louis. Ils disent attendre leurs salaires depuis environ six mois. 557 personnes sont concernées ; l’entreprise est sous administration depuis le 26 mai.\n\nUn appel aux dons de Radio Plus a permis de réunir plus d’un million de roupies. L’avocat des employés réclame une table ronde et veut connaître l’accord conclu avec les investisseurs américains. Selon ses informations, leurs projets pourraient n’être connus qu’en février."
+      },
+      "en": {
+       "titel": "World Knits: protest at the labour ministry, donations for workers",
+       "text": "Workers from the textile company World Knits protested outside the labour ministry in Port-Louis on Wednesday. They say they have been waiting for their wages for about six months. 557 people are affected; the company has been in administration since 26 May.\n\nA donation appeal by the broadcaster Radio Plus raised more than one million rupees. The workers’ lawyer is calling for round-table talks and wants to know what was agreed with the American investors. According to his information, their plans may not be clear until February."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Kurz vor Weihnachten haben Beschäftigte des Textilunternehmens World Knits vor dem Arbeitsministerium in Port-Louis protestiert. Die 557 Betroffenen warten nach eigenen Angaben seit rund sechs Monaten auf ihre Löhne. Ein Spendenaufruf im Radio brachte mehr als eine Million Rupien ein. Zuvor hatten die Beschäftigten um ein Treffen mit dem Premierminister gebeten.",
+       "stichpunkte": [
+        "557 Beschäftigte warten auf ihre Löhne",
+        "Mehr als 1 Million Rupien an Spenden gesammelt",
+        "Anwalt fordert einen runden Tisch"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À la veille de Noël, des employés de l’entreprise textile World Knits ont manifesté devant le ministère du Travail à Port-Louis. Les 557 personnes concernées disent attendre leurs salaires depuis environ six mois. Un appel aux dons à la radio a permis de réunir plus d’un million de roupies. Auparavant, les employés avaient demandé à rencontrer le Premier ministre.",
+       "stichpunkte": [
+        "557 employés attendent leurs salaires",
+        "Plus d’un million de roupies de dons",
+        "L’avocat réclame une table ronde"
+       ]
+      },
+      "en": {
+       "sprechtext": "Just before Christmas, workers from the textile company World Knits protested outside the labour ministry in Port-Louis. The 557 people affected say they have been waiting for their wages for about six months. A donation appeal on the radio raised more than one million rupees. Earlier, the workers had asked for a meeting with the Prime Minister.",
+       "stichpunkte": [
+        "557 workers waiting for their wages",
+        "More than Rs 1 million raised in donations",
+        "Lawyer calls for round-table talks"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-18T09:30:00+04:00",
      "nurDatum": false,
@@ -5209,7 +5864,7 @@
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
    "titel": "Gewerkschaft warnt: Kompensation von 1.000 Rupien reicht für Mindestlohn nicht",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
    "aktualisiert": "2026-12-19T11:30:00+04:00",
    "warTop": false,
@@ -6185,7 +6840,7 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Keine Means-Testing-Prüfung bei der neuen Altersrente",
+   "titel": "Gewerkschaft CTSP lehnt Einbindung der Rentenfonds ab",
    "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-22T16:55:00+04:00",
@@ -6675,7 +7330,6 @@
    ],
    "gewicht": 5,
    "ort": "Mauritius",
-   "top": true,
    "topSeit": "2026-12-12T21:40:00+04:00"
   },
   {
@@ -8922,12 +9576,90 @@
   {
    "id": "verkehrstote-punktesystem",
    "rubrik": "alltag",
-   "status": "archiv",
+   "status": "aktiv",
    "gewicht": 3,
-   "titel": "1.759 Verkehrsverstöße in vier Tagen bei Polizeikontrollen",
+   "titel": "153 Verkehrstote seit Jahresbeginn",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-14T12:00:00+04:00",
+   "aktualisiert": "2026-12-23T17:11:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-23T17:11:00+04:00",
+     "nurDatum": false,
+     "titel": "153 Verkehrstote seit Jahresbeginn",
+     "text": "Seit Anfang Januar sind auf den Straßen von Mauritius 153 Menschen ums Leben gekommen. Im gleichen Zeitraum des Vorjahres waren es 121. 71 der Opfer waren mit dem Motorrad unterwegs. Der jüngste tödliche Unfall ereignete sich am Mittwochmorgen bei Tamarina.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/accidents-de-la-route-153-morts-depuis-le-debut-de-lannee/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "153 morts sur les routes depuis le début de l’année",
+       "text": "Depuis le début de janvier, 153 personnes ont perdu la vie sur les routes mauriciennes. Elles étaient 121 sur la même période l’an dernier. 71 des victimes circulaient à moto. Le dernier accident mortel s’est produit mercredi matin près de Tamarina."
+      },
+      "en": {
+       "titel": "153 road deaths since the start of the year",
+       "text": "Since the start of January, 153 people have died on the roads of Mauritius. The figure for the same period last year was 121. 71 of the victims were travelling by motorcycle. The latest fatal accident happened on Wednesday morning near Tamarina."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf den Straßen von Mauritius sind in diesem Jahr bereits 153 Menschen gestorben. Fast die Hälfte von ihnen, nämlich 71, war mit dem Motorrad unterwegs. Der jüngste tödliche Unfall ereignete sich am Mittwochmorgen bei Tamarina. Zuvor hatte die Polizei bei Kontrollen innerhalb von vier Tagen 1.759 Verstöße festgestellt.",
+       "stichpunkte": [
+        "71 der Opfer waren mit dem Motorrad unterwegs",
+        "Jüngster tödlicher Unfall am Mittwoch bei Tamarina"
+       ]
+      },
+      "fr": {
+       "sprechtext": "153 personnes sont déjà mortes cette année sur les routes mauriciennes. Près de la moitié d’entre elles, soit 71, circulaient à moto. Le dernier accident mortel s’est produit mercredi matin près de Tamarina. Auparavant, la police avait relevé 1 759 infractions en quatre jours de contrôles.",
+       "stichpunkte": [
+        "71 des victimes circulaient à moto",
+        "Dernier accident mortel mercredi près de Tamarina"
+       ]
+      },
+      "en": {
+       "sprechtext": "153 people have already died on the roads of Mauritius this year. Almost half of them, 71, were travelling by motorcycle. The latest fatal accident happened on Wednesday morning near Tamarina. Earlier, police had recorded 1,759 offences during four days of checks.",
+       "stichpunkte": [
+        "71 of the victims were on motorcycles",
+        "Latest fatal accident on Wednesday near Tamarina"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Tote",
+       "fr": "morts",
+       "en": "deaths"
+      },
+      "titel": {
+       "de": "Verkehrstote vom 1. Januar bis 23. Dezember",
+       "fr": "Morts sur les routes du 1er janvier au 23 décembre",
+       "en": "Road deaths from 1 January to 23 December"
+      },
+      "werte": [
+       {
+        "wert": 121,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       },
+       {
+        "wert": 153,
+        "hervor": true,
+        "label": {
+         "de": "2026",
+         "fr": "2026",
+         "en": "2026"
+        }
+       }
+      ],
+      "quelle": "ION News"
+     }
+    },
     {
      "zeit": "2026-12-14T12:00:00+04:00",
      "nurDatum": true,
@@ -9290,7 +10022,7 @@
   {
    "id": "dorfratswahlen",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 4,
    "titel": "Dorfratswahlen auf 22. August 2027 verschoben, zehn neue Dorfräte",
    "erstellt": "2026-12-04T12:00:00+04:00",
@@ -10426,7 +11158,7 @@
    "id": "tamarind-falls-pumpstopp",
    "rubrik": "umwelt",
    "titel": "Tamarind Falls: Fragen zu Algen und Aufbereitung in La Marie",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-17T12:00:00+04:00",
    "aktualisiert": "2026-12-20T03:12:00+04:00",
    "ort": "Black River",
@@ -10982,13 +11714,90 @@
   {
    "id": "prosumer-lizenzbefreiung",
    "rubrik": "wirtschaft",
-   "titel": "Kleine Solaranlagen bis 2.000 kW ohne Lizenz möglich",
-   "status": "archiv",
+   "titel": "Erneuerbare Energie: Leistung in zwei Jahren von 420 auf 560 Megawatt gestiegen",
+   "status": "aktiv",
    "erstellt": "2026-12-18T12:00:00+04:00",
-   "aktualisiert": "2026-12-18T12:00:00+04:00",
+   "aktualisiert": "2026-12-23T12:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-23T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Erneuerbare Energie: Leistung in zwei Jahren von 420 auf 560 Megawatt gestiegen",
+     "text": "Die Leistung der Anlagen für erneuerbare Energie auf Mauritius ist laut Regierung in zwei Jahren um 33 Prozent gestiegen, von 420 auf 560 Megawatt.\n\nMit den drei geänderten Verordnungen werden auch die Übergangslizenzen für Stromanbieter um höchstens 24 Monate verlängert. Der CEB muss für jede seiner Leistungen eine dauerhafte Lizenz beantragen.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3436"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Renouvelables : la capacité passe de 420 à 560 MW en deux ans",
+       "text": "Selon le gouvernement, la capacité des installations d’énergie renouvelable à Maurice a augmenté de 33 % en deux ans, passant de 420 à 560 MW.\n\nLes trois règlements modifiés prolongent aussi les licences transitoires des opérateurs d’électricité de 24 mois au maximum. Le CEB devra demander une licence permanente pour chacun de ses services."
+      },
+      "en": {
+       "titel": "Renewable energy: capacity up from 420 to 560 MW in two years",
+       "text": "According to the government, the capacity of renewable energy installations in Mauritius has grown by 33% in two years, from 420 to 560 MW.\n\nThe three amended regulations also extend transitional licences for electricity operators by up to 24 months. The CEB will have to apply for a permanent licence for each of its services."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius hat seine Leistung aus erneuerbaren Energien laut Regierung in zwei Jahren um ein Drittel ausgebaut. Neue Regeln sollen den Ausbau weiter erleichtern. Der Stromversorger CEB muss künftig dauerhafte Lizenzen für seine Leistungen beantragen. Bereits am 18. Dezember hatte das Kabinett kleine Anlagen von der Lizenzpflicht befreit.",
+       "stichpunkte": [
+        "Plus 33 % in zwei Jahren laut Regierung",
+        "Übergangslizenzen um höchstens 24 Monate verlängert",
+        "CEB muss dauerhafte Lizenzen beantragen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Selon le gouvernement, Maurice a augmenté d’un tiers sa capacité en énergies renouvelables en deux ans. De nouvelles règles doivent faciliter la suite. Le CEB devra demander des licences permanentes pour ses services. Déjà le 18 décembre, le Conseil des ministres avait dispensé les petites installations de licence.",
+       "stichpunkte": [
+        "Plus 33 % en deux ans, selon le gouvernement",
+        "Licences transitoires prolongées de 24 mois maximum",
+        "Le CEB devra demander des licences permanentes"
+       ]
+      },
+      "en": {
+       "sprechtext": "According to the government, Mauritius has increased its renewable energy capacity by a third in two years. New rules are meant to make further expansion easier. The electricity supplier CEB will have to apply for permanent licences for its services. Already on 18 December, the cabinet had exempted small installations from the licence requirement.",
+       "stichpunkte": [
+        "Up 33% in two years, according to the government",
+        "Transitional licences extended by up to 24 months",
+        "CEB must apply for permanent licences"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "MW",
+      "titel": {
+       "de": "Leistung aus erneuerbaren Energien",
+       "fr": "Capacité en énergies renouvelables",
+       "en": "Renewable energy capacity"
+      },
+      "werte": [
+       {
+        "wert": 420,
+        "label": {
+         "de": "vor zwei Jahren",
+         "fr": "il y a deux ans",
+         "en": "two years ago"
+        }
+       },
+       {
+        "wert": 560,
+        "hervor": true,
+        "label": {
+         "de": "heute",
+         "fr": "aujourd’hui",
+         "en": "today"
+        }
+       }
+      ],
+      "quelle": "GIS (Regierung)"
+     }
+    },
     {
      "zeit": "2026-12-18T12:00:00+04:00",
      "nurDatum": true,
@@ -11037,7 +11846,8 @@
       }
      }
     }
-   ]
+   ],
+   "dossier": "energie-ceb"
   },
   {
    "id": "cyber-task-force",
@@ -11102,13 +11912,135 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "35 Grad am Champ-de-Mars: heißester Tag des Jahres bisher",
+   "titel": "36,9 Grad in Riche-Terre: Hitze hält bis Samstag an",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-22T06:05:00+04:00",
+   "aktualisiert": "2026-12-23T12:30:00+04:00",
    "ort": "Port-Louis",
-   "gewicht": 3,
+   "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-23T12:30:00+04:00",
+     "nurDatum": false,
+     "titel": "36,9 Grad in Riche-Terre: Hitze hält bis Samstag an",
+     "text": "In Riche-Terre wurden am Dienstag 36,9 Grad gemessen. In Port-Louis waren es 36 Grad, in Riche-en-Eau 35,2 und in Rivière-Noire 35 Grad. Nach Angaben des Wetterdienstes lagen die Höchstwerte seit dem 18. Dezember etwa 4 Grad über dem Mittel für Dezember.\n\nDie Hitze soll bis Samstag, den 26. Dezember, andauern. Der Wetterdienst rät, weiter alle nötigen Vorsichtsmaßnahmen zu treffen.",
+     "quellen": [
+      {
+       "name": "Mauritius Meteorological Services",
+       "url": "https://metservice.intnet.mu/warning-bulletin-special-weather.php"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-la-forte-chaleur-persiste-jusqua-369-degc-riche-terre"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "36,9 °C à Riche-Terre : la chaleur persiste jusqu’à samedi",
+       "text": "Le thermomètre a atteint 36,9 °C à Riche-Terre mardi. Il a fait 36 °C à Port-Louis, 35,2 °C à Riche-en-Eau et 35 °C à Rivière-Noire. Selon les services météo, les maximales relevées depuis le 18 décembre dépassent d’environ 4 °C la moyenne de décembre.\n\nLa chaleur devrait durer jusqu’au samedi 26 décembre. Les services météo recommandent de maintenir toutes les précautions utiles."
+      },
+      "en": {
+       "titel": "36.9°C at Riche-Terre: heat to last until Saturday",
+       "text": "Riche-Terre recorded 36.9°C on Tuesday. Port-Louis reached 36°C, Riche-en-Eau 35.2°C and Rivière-Noire 35°C. According to the weather service, maximum temperatures since 18 December have been about 4°C above the December average.\n\nThe heat is expected to last until Saturday 26 December. The weather service advises people to keep taking all necessary precautions."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius schwitzt weiter: In Riche-Terre stieg das Thermometer am Dienstag auf 36,9 Grad. Die Höchstwerte liegen damit rund vier Grad über dem Mittel für Dezember. Der Wetterdienst erwartet, dass die Hitze bis Samstag anhält, und rät weiter zur Vorsicht. Bereits am Montag waren am Champ-de-Mars in Port-Louis 35 Grad gemessen worden.",
+       "stichpunkte": [
+        "Rund 4 °C über dem Mittel für Dezember",
+        "Hitze soll bis Samstag, 26. Dezember, anhalten",
+        "Wetterdienst rät weiter zur Vorsicht"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La chaleur ne lâche pas Maurice : le thermomètre a atteint 36,9 degrés mardi à Riche-Terre. Les maximales dépassent ainsi d’environ quatre degrés la moyenne de décembre. Les services météo prévoient que la chaleur durera jusqu’à samedi et appellent toujours à la prudence. Déjà lundi, 35 degrés avaient été relevés au Champ-de-Mars à Port-Louis.",
+       "stichpunkte": [
+        "Environ 4 °C de plus que la moyenne de décembre",
+        "Chaleur attendue jusqu’au samedi 26 décembre",
+        "La météo appelle toujours à la prudence"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is still sweltering: temperatures reached 36.9 degrees at Riche-Terre on Tuesday. That puts maximum temperatures about four degrees above the December average. The weather service expects the heat to last until Saturday and continues to advise caution. Already on Monday, 35 degrees had been recorded at the Champ-de-Mars in Port-Louis.",
+       "stichpunkte": [
+        "About 4°C above the December average",
+        "Heat expected to last until Saturday 26 December",
+        "Weather service continues to advise caution"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "36,9 °C",
+       "fr": "36,9 °C",
+       "en": "36.9°C"
+      },
+      "text": {
+       "de": "höchste Temperatur der Hitzewelle, in Riche-Terre am 22. Dezember",
+       "fr": "maximum de la vague de chaleur, à Riche-Terre le 22 décembre",
+       "en": "peak of the heatwave, at Riche-Terre on 22 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "°C",
+      "titel": {
+       "de": "Höchstwerte am 22. Dezember",
+       "fr": "Maximales du 22 décembre",
+       "en": "Maximum temperatures on 22 December"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "36,9 °C",
+        "fr": "36,9 °C",
+        "en": "36.9°C"
+       },
+       "text": {
+        "de": "höchste Temperatur der Hitzewelle, in Riche-Terre am 22. Dezember",
+        "fr": "maximum de la vague de chaleur, à Riche-Terre le 22 décembre",
+        "en": "peak of the heatwave, at Riche-Terre on 22 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 36.9,
+        "hervor": true,
+        "label": {
+         "de": "Riche-Terre",
+         "fr": "Riche-Terre",
+         "en": "Riche-Terre"
+        }
+       },
+       {
+        "wert": 36,
+        "label": {
+         "de": "Port-Louis",
+         "fr": "Port-Louis",
+         "en": "Port-Louis"
+        }
+       },
+       {
+        "wert": 35.2,
+        "label": {
+         "de": "Riche-en-Eau",
+         "fr": "Riche-en-Eau",
+         "en": "Riche-en-Eau"
+        }
+       },
+       {
+        "wert": 35,
+        "label": {
+         "de": "Rivière-Noire",
+         "fr": "Rivière-Noire",
+         "en": "Rivière-Noire"
+        }
+       }
+      ],
+      "max": 40,
+      "quelle": "Mauritius Meteorological Services"
+     }
+    },
     {
      "zeit": "2026-12-22T06:05:00+04:00",
      "nurDatum": false,
@@ -11212,7 +12144,7 @@
    "id": "kultur-jahresabschluesse",
    "rubrik": "politik",
    "titel": "31 von 34 Kultur-Institutionen legen keine Jahresabschlüsse vor",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-21T04:55:00+04:00",
    "aktualisiert": "2026-12-21T04:55:00+04:00",
    "ort": "Mauritius",
@@ -11511,14 +12443,95 @@
   {
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
-   "titel": "Statistics Mauritius hält an 3 Prozent Wachstum für 2026 fest",
+   "titel": "Investitionen: mehr Geld, aber real ein leichter Rückgang erwartet",
    "status": "aktiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
-   "aktualisiert": "2026-12-23T15:35:00+04:00",
+   "aktualisiert": "2026-12-23T15:59:00+04:00",
    "warTop": false,
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-23T15:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Investitionen: mehr Geld, aber real ein leichter Rückgang erwartet",
+     "text": "Statistics Mauritius rechnet für 2026 mit Investitionen von 175,37 Milliarden Rupien, nach 168,27 Milliarden im Vorjahr. Real wird jedoch ein Rückgang um 0,5 Prozent erwartet, nach einem Plus von 1 Prozent im Jahr 2025.\n\nVerantwortlich ist vor allem der Staat: Die öffentlichen Investitionen sollen um 5,3 Prozent sinken. Private Investitionen wachsen laut Prognose um 0,6 Prozent.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/vers-plus-de-rs-175-milliards-dinvestissements-cette-annee"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Investissement : montant en hausse, mais léger recul réel attendu",
+       "text": "Statistics Mauritius prévoit 175,37 milliards de roupies d’investissements en 2026, contre 168,27 milliards un an plus tôt. En termes réels, un recul de 0,5 % est toutefois attendu, après une hausse de 1 % en 2025.\n\nLe secteur public en est la principale cause : ses investissements devraient baisser de 5,3 %. Ceux du secteur privé progresseraient de 0,6 %."
+      },
+      "en": {
+       "titel": "Investment: higher in cash terms, but slight real decline expected",
+       "text": "Statistics Mauritius expects investment of Rs 175.37 billion in 2026, up from Rs 168.27 billion the year before. In real terms, however, a fall of 0.5% is expected, after growth of 1% in 2025.\n\nThe public sector is the main reason: its investment is forecast to drop by 5.3%. Private investment is expected to grow by 0.6%."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Mauritius wird 2026 real etwas weniger investiert als im Vorjahr. Das Statistikamt rechnet mit einem Rückgang um 0,5 Prozent. Vor allem der Staat hält sich zurück, seine Investitionen sollen um 5,3 Prozent sinken. Bereits am Mittwoch hatte das Amt seine Wachstumsprognose von 3 Prozent bestätigt.",
+       "stichpunkte": [
+        "Real 0,5 % weniger Investitionen erwartet",
+        "Öffentliche Investitionen: minus 5,3 %",
+        "Private Investitionen: plus 0,6 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’investissement devrait légèrement reculer à Maurice en 2026, en termes réels. Statistics Mauritius prévoit une baisse de 0,5 pour cent. C’est surtout l’État qui freine : ses investissements devraient diminuer de 5,3 pour cent. Déjà mercredi, l’institut avait confirmé sa prévision de croissance de 3 pour cent.",
+       "stichpunkte": [
+        "Recul réel de 0,5 % attendu",
+        "Investissement public : moins 5,3 %",
+        "Investissement privé : plus 0,6 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "Investment in Mauritius is expected to dip slightly in 2026 in real terms. Statistics Mauritius forecasts a fall of 0.5 per cent. The state in particular is holding back, with its investment set to drop by 5.3 per cent. Already on Wednesday the office had confirmed its growth forecast of 3 per cent.",
+       "stichpunkte": [
+        "Real decline of 0.5% expected",
+        "Public investment: down 5.3%",
+        "Private investment: up 0.6%"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rs",
+       "fr": "Mrd Rs",
+       "en": "bn Rs"
+      },
+      "titel": {
+       "de": "Investitionen auf Mauritius",
+       "fr": "Investissement à Maurice",
+       "en": "Investment in Mauritius"
+      },
+      "werte": [
+       {
+        "wert": 168.27,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       },
+       {
+        "wert": 175.37,
+        "hervor": true,
+        "label": {
+         "de": "2026 (Prognose)",
+         "fr": "2026 (prévision)",
+         "en": "2026 (forecast)"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius (Défi Media)"
+     }
+    },
     {
      "zeit": "2026-12-23T15:35:00+04:00",
      "nurDatum": false,
@@ -11727,10 +12740,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-23T19:45:00+04:00",
-  "de": "Das Bargeld im Umlauf erreichte im November einen Rekord von 73,87 Milliarden Rupien. Der CEB erwartet für Mittwochabend eine neue Nachfragespitze und bittet um Stromsparen.",
-  "fr": "La monnaie en circulation a atteint un record de 73,87 milliards de roupies en novembre. Le CEB attend un nouveau pic de demande mercredi soir et demande d'économiser l'électricité.",
-  "en": "Cash in circulation reached a record Rs 73.87 billion in November. The CEB expects a new demand peak on Wednesday evening and asks people to save electricity."
+  "zeit": "2026-12-24T06:10:00+04:00",
+  "de": "Die Wasserreserven sinken immer schneller: Der Stausee La Ferme ist nur noch zu 23,7 Prozent gefüllt, weitere Einschränkungen sind absehbar. Die Hitze mit Werten bis 36,9 Grad soll bis Samstag anhalten, der Energieminister ruft am Abend zum Stromsparen auf. In Port-Louis protestierten Beschäftigte von World Knits, die seit Monaten auf ihre Löhne warten.",
+  "fr": "Les réserves d’eau baissent de plus en plus vite : La Ferme n’est plus rempli qu’à 23,7 % et de nouvelles restrictions se profilent. La chaleur, avec des pointes à 36,9 °C, devrait durer jusqu’à samedi ; le ministre de l’Énergie appelle à économiser l’électricité le soir. À Port-Louis, des employés de World Knits, qui attendent leurs salaires depuis des mois, ont manifesté.",
+  "en": "Water reserves are falling faster and faster: La Ferme is only 23.7% full and further restrictions are likely. The heat, with highs of up to 36.9°C, is expected to last until Saturday, and the energy minister is asking people to save electricity in the evening. In Port-Louis, World Knits workers who have been waiting months for their wages held a protest."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
