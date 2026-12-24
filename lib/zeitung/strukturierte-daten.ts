@@ -23,7 +23,7 @@ export const HERAUSGEBER = {
 };
 const HERAUSGEBER_VERWEIS = { '@id': `${SEITEN_URL}/#herausgeber` };
 
-const MAX_ARTIKEL = 30;
+const MAX_ARTIKEL = 15;
 
 function artikel(thema: Thema, sprache: Sprache) {
   const neueste = thema.updates[0];
