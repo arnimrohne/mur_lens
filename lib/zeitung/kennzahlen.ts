@@ -1,6 +1,6 @@
 /**
  * „Mauritius in Zahlen“: vier Kennzahl-Kacheln für die Startseite, nur aus vorhandenen, belegten Daten.
- *  1. aktuelle Kennzahlen aus Meldungen (update.grafik.kennzahl, höchstens 14 Tage alt)
+ *  1. aktuelle Kennzahlen aus Meldungen (update.kennzahl oder update.grafik.kennzahl, höchstens 7 Tage alt)
  *  2. der nächste gesetzliche Feiertag (Feiertags-Dossier)
  *  3. aufgefüllt mit Zahlen aus den Dossiers (täglich wechselnd)
  */
@@ -21,6 +21,9 @@ export interface Kennzahl {
 
 const TAG_MS = 86_400_000;
 const MAX = 4;
+/** So viele Zahlen kommen höchstens aus Meldungen, und so alt dürfen sie sein. */
+const MAX_AKTUELL = 3;
+const AKTUELL_TAGE = 7;
 
 function feiertagKachel(dossiers: Dossier[], jetzt: number): Kennzahl | undefined {
   const dossier = dossiers.find((d) => d.id === FEIERTAGE_DOSSIER);
@@ -47,12 +50,19 @@ function feiertagKachel(dossiers: Dossier[], jetzt: number): Kennzahl | undefine
 export function kennzahlen(daten: ZeitungDaten, dossiers: Dossier[], jetzt: number): Kennzahl[] {
   const liste: Kennzahl[] = [];
   // 1) aktuelle Kennzahlen aus Meldungen
-  for (const thema of [...daten.themen].sort((a, b) => Date.parse(b.aktualisiert) - Date.parse(a.aktualisiert))) {
-    if (jetzt - Date.parse(thema.aktualisiert) > 14 * TAG_MS) break;
-    const mit = thema.updates.find((u) => u.grafik?.kennzahl?.text);
-    const k = mit?.grafik?.kennzahl;
-    if (k?.text) liste.push({ wert: k.wert, text: k.text, pfad: themaPfad(thema.id), rubrik: thema.rubrik, art: 'aktuell' });
-    if (liste.length >= 2) break;
+  const aktuelle = daten.themen
+    .flatMap((thema) => {
+      // Je Thema nur die neueste Zahl; das eigene Feld geht vor der Zahl im Diagramm.
+      for (const u of thema.updates) {
+        const k = u.kennzahl ?? u.grafik?.kennzahl;
+        if (k?.text) return [{ thema, zeit: Date.parse(u.zeit), wert: k.wert, text: k.text }];
+      }
+      return [];
+    })
+    .filter((k) => jetzt - k.zeit <= AKTUELL_TAGE * TAG_MS)
+    .sort((a, b) => b.zeit - a.zeit);
+  for (const { thema, wert, text } of aktuelle.slice(0, MAX_AKTUELL)) {
+    liste.push({ wert, text, pfad: themaPfad(thema.id), rubrik: thema.rubrik, art: 'aktuell' });
   }
   // 2) nächster Feiertag
   const feiertag = feiertagKachel(dossiers, jetzt);

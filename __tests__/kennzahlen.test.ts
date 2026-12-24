@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { kennzahlen } from '@/lib/zeitung/kennzahlen';
+import { parseZeitungDaten } from '@/lib/zeitung/parse-daten';
 import type { Dossier, ZeitungDaten } from '@/lib/zeitung/types';
 
 const M = (de: string) => ({ de, fr: de, en: de });
@@ -26,10 +27,22 @@ describe('Mauritius in Zahlen', () => {
     expect(z.slice(2).every((k) => k.art === 'dossier')).toBe(true);
   });
 
-  it('ignoriert alte Kennzahlen (älter als 14 Tage)', () => {
+  it('ignoriert alte Kennzahlen (älter als 7 Tage), auch wenn das Thema neuer ist', () => {
     const daten = {
-      themen: [{ id: 'alt', rubrik: 'umwelt', aktualisiert: '2026-11-01T10:00:00+04:00', updates: [{ zeit: '2026-11-01T10:00:00+04:00', grafik: { kennzahl: { wert: M('1 %'), text: M('alt') } } }] }],
+      themen: [{ id: 'alt', rubrik: 'umwelt', aktualisiert: '2026-12-05T10:00:00+04:00', updates: [{ zeit: '2026-12-05T10:00:00+04:00' }, { zeit: '2026-11-01T10:00:00+04:00', grafik: { kennzahl: { wert: M('1 %'), text: M('alt') } } }] }],
     } as unknown as ZeitungDaten;
     expect(kennzahlen(daten, [], JETZT).some((k) => k.art === 'aktuell')).toBe(false);
+  });
+
+  it('nimmt Zahlen auch ohne Diagramm, neueste zuerst, je Thema eine und höchstens drei', () => {
+    const thema = (id: string, tag: number, extra: object = {}) => ({ id, rubrik: 'umwelt', updates: [{ zeit: `2026-12-0${tag}T10:00:00+04:00`, kennzahl: { wert: M(id), text: M('Text') }, ...extra }] });
+    const daten = { themen: [thema('a', 2), thema('b', 5, { grafik: { kennzahl: { wert: M('alt'), text: M('alt') } } }), thema('c', 3), thema('d', 4)] } as unknown as ZeitungDaten;
+    expect(kennzahlen(daten, [], JETZT).map((z) => z.wert.de)).toEqual(['b', 'd', 'c']);
+  });
+
+  it('verwirft Kennzahlen ohne Beschriftung', () => {
+    const roh = (kennzahl: unknown) => ({ topics: [{ id: 't', rubrik: 'umwelt', titel: 'T', updates: [{ zeit: '2026-12-05T10:00:00+04:00', titel: 'T', text: 'x', kennzahl }] }] });
+    expect(parseZeitungDaten(roh({ wert: M('30 %') })).themen[0].updates[0].kennzahl).toBeUndefined();
+    expect(parseZeitungDaten(roh({ wert: '30 %', text: { de: 'Füllstand' } })).themen[0].updates[0].kennzahl).toEqual({ wert: M('30 %'), text: M('Füllstand') });
   });
 });
