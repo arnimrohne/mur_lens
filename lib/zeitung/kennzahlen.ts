@@ -40,7 +40,8 @@ function feiertagKachel(dossiers: Dossier[], jetzt: number): Kennzahl | undefine
         : { de: `${tage} Tage`, fr: `${tage} jours`, en: `${tage} days` };
   return {
     wert,
-    text: { de: `bis ${feiertag.name.de}`, fr: `avant ${feiertag.name.fr}`, en: `until ${feiertag.name.en}` },
+    // „Morgen: Weihnachten“, aber „19 Tage bis Weihnachten“.
+    text: tage <= 1 ? feiertag.name : { de: `bis ${feiertag.name.de}`, fr: `avant ${feiertag.name.fr}`, en: `until ${feiertag.name.en}` },
     pfad: `${dossierPfad(FEIERTAGE_DOSSIER)}#${feiertagAnker(feiertag.id)}`,
     rubrik: 'feiertag',
     art: 'feiertag',
