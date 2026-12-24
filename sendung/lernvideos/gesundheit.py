@@ -414,7 +414,7 @@ QUELLEN = [
 YOUTUBE = {
     'de': {
         'datei': 'lernvideo-gesundheit',
-        'titel': 'Wie funktioniert die Gesundheitsversorgung auf Mauritius? (Dez. 2026) | Gazet Morisyen erklärt',
+        'titel': 'Gesundheitsversorgung auf Mauritius: Wie das System aufgebaut ist (Dez. 2026) | Gazet Morisyen erklärt',
         'text': ('Die meisten Menschen auf Mauritius gehen zuerst ins staatliche Krankenhaus. Wir erklären, wie das '
                  'Gesundheitssystem aufgebaut ist, wie viele Betten zur Verfügung stehen, was der Staat für kostenlose '
                  'Versorgung ausgibt und welche Fragen offen sind, etwa die Wartezeiten für Operationen.\n\n'
@@ -430,7 +430,7 @@ YOUTUBE = {
     },
     'en': {
         'datei': 'lernvideo-gesundheit-en',
-        'titel': 'How does healthcare work in Mauritius? (Dec 2026) | Gazet Morisyen explains',
+        'titel': 'Healthcare in Mauritius: how the system is organised (Dec 2026) | Gazet Morisyen explains',
         'text': ('Most people in Mauritius go to a state hospital first. We explain how the health system is organised, '
                  'how many beds are available, what the state spends on free care, and which questions remain open, '
                  'such as waiting times for surgery.\n\n'
@@ -444,7 +444,7 @@ YOUTUBE = {
     },
     'fr': {
         'datei': 'lernvideo-gesundheit-fr',
-        'titel': 'Comment fonctionne le système de santé à Maurice ? (déc. 2026) | Gazet Morisyen explique',
+        'titel': 'Santé à Maurice : comment le système est organisé (déc. 2026) | Gazet Morisyen explique',
         'text': ("La plupart des habitants de Maurice se rendent d'abord à l'hôpital public. Nous expliquons comment le "
                  "système de santé est organisé, combien de lits sont disponibles, ce que l'État consacre aux soins "
                  "gratuits et quelles questions restent ouvertes, comme les délais d'attente pour les opérations.\n\n"
