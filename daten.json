@@ -4447,48 +4447,6 @@
        ]
       }
      },
-     "grafik": {
-      "art": "balken",
-      "einheit": "%",
-      "titel": {
-       "de": "Stausee Mare-aux-Vacoas",
-       "fr": "Réservoir de Mare-aux-Vacoas",
-       "en": "Mare-aux-Vacoas reservoir"
-      },
-      "kennzahl": {
-       "wert": {
-        "de": "30 %",
-        "fr": "30 %",
-        "en": "30%"
-       },
-       "text": {
-        "de": "Füllstand im Stausee Mare-aux-Vacoas am 22. Dezember",
-        "fr": "remplissage du réservoir de Mare-aux-Vacoas au 22 décembre",
-        "en": "fill level of the Mare-aux-Vacoas reservoir on 22 December"
-       }
-      },
-      "werte": [
-       {
-        "wert": 30,
-        "hervor": true,
-        "label": {
-         "de": "gefüllt",
-         "fr": "rempli",
-         "en": "full"
-        }
-       },
-       {
-        "wert": 70,
-        "label": {
-         "de": "leer",
-         "fr": "vide",
-         "en": "empty"
-        }
-       }
-      ],
-      "max": 100,
-      "quelle": "Water Resources Commission (Défi Media)"
-     },
      "kennzahl": {
       "wert": {
        "de": "30 %",
