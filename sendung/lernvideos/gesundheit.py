@@ -1,6 +1,6 @@
 """
 Lernvideo „Wie funktioniert die Gesundheitsversorgung auf Mauritius?“ (Dossier gesundheit, Stand 21.12.2026).
-Vorerst nur der Sprechertext (DE) für die Tonprüfung; Bilder folgen nach Freigabe des Tons.
+Grundlage ist allein das Dossier.
 """
 
 from __future__ import annotations
@@ -16,6 +16,7 @@ from PIL import ImageDraw
 
 from lernvideo import B, HELL, L, NAVY, ROT, Szene, WASSER, ueberschrift, runde_box, text, zahl_de, zu_pil, leinwand, phase
 import erzeuge_sendung as es
+from lernvideos.strom import passend
 
 MINT_PIL = (140, 235, 190)
 MINT = (0.55, 0.92, 0.75)
@@ -137,6 +138,7 @@ def szene_04(t: float, s: Szene) -> Image.Image:
         text(bild, (xm, basis - hoehe * wert / maximum - 74), zahl_de(wert * p, 0), es.titel_schrift(56), kopf,
              'ma', min(1.0, p * 2))
         text(bild, (xm, basis + 22), L(label), es.mono(26, True), es.HELLBLAU, 'ma', min(1.0, p * 2))
+    text(bild, (B / 2, 900), L('176 Stationen'), es.titel_schrift(44), MINT_PIL, 'ma', phase(t, wz(s, '176'), 0.5))
     ueberschrift(bild, L('Verfügbare Betten'), t)
     lv.rahmen(bild, s.quelle, '')
     return bild
@@ -144,25 +146,18 @@ def szene_04(t: float, s: Szene) -> Image.Image:
 
 def szene_05(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    basis, hoehe, maximum = 820, 520, 25
-    saeulen = [(wz(s, 'davor'), 'Haushalt 2025/26', 18.5, False, 700),
-               (wz(s, 'rund'), 'Haushalt 2026/27', 19.8, True, 1200)]
-    for zeit, _, wert, hervor, xm in saeulen:
-        p = phase(t, zeit, 0.9)
-        saeule(c, xm, basis, hoehe * wert / maximum, p, ROT if hervor else WASSER)
-    c.set_source_rgba(1, 1, 1, 0.6)
-    c.set_line_width(3)
-    c.move_to(520, basis)
-    c.line_to(1400, basis)
-    c.stroke()
+    auf = phase(t, wz(s, 'rund'), 0.6)
+    c.set_source_rgba(1, 1, 1, 0.08 * auf)
+    runde_box(c, 460, 320, 1000, 400, 24)
+    c.fill()
+    c.set_source_rgba(*ROT, 0.9 * auf)
+    runde_box(c, 460, 320, 1000, 10, 5)
+    c.fill()
     bild = zu_pil(fl)
-    for zeit, label, wert, hervor, xm in saeulen:
-        p = phase(t, zeit, 0.9)
-        kopf = (255, 120, 128) if hervor else es.WEISS
-        text(bild, (xm, basis - hoehe * wert / maximum - 74), zahl_de(wert * p, 1) + ' ' + L('Mrd.'), es.titel_schrift(56),
-             kopf, 'ma', min(1.0, p * 2))
-        text(bild, (xm, basis + 22), L(label), es.mono(26, True), es.HELLBLAU, 'ma', min(1.0, p * 2))
     ueberschrift(bild, L('Kostenlose Gesundheitsversorgung'), t)
+    text(bild, (B / 2, 400), zahl_de(19.8 * auf, 1) + ' ' + L('Mrd.'), es.titel_schrift(130), ROT_PIL, 'ma', auf)
+    text(bild, (B / 2, 590), L('Rupien'), es.titel_schrift(48), es.WEISS, 'ma', auf)
+    text(bild, (B / 2, 780), L('Haushalt 2026/27'), es.mono(30, True), es.HELLBLAU, 'ma', phase(t, wz(s, 'Haushalt'), 0.5))
     lv.rahmen(bild, s.quelle, '')
     return bild
 
@@ -200,47 +195,68 @@ def szene_06(t: float, s: Szene) -> Image.Image:
 
 def szene_07(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    orte = [('Curepipe', wz(s, 'Pläne')), ('Coromandel', wz(s, 'Pläne', 2.8))]
-    bestaetigt = wz_fb(s, 'bestätig', 7.0)
-    for i, (_, zeit) in enumerate(orte):
-        p = phase(t, zeit, 0.6)
+    karten = [(wz(s, 'Betten'), 'Betten'), (wz(s, 'Personal'), 'Personal')]
+    for i, (zeit, _) in enumerate(karten):
+        p = phase(t, zeit, 0.5)
         c.set_source_rgba(1, 1, 1, 0.1 * p)
-        runde_box(c, 260 + i * 600, 380, 520, 260, 20)
+        runde_box(c, 300 + i * 700, 320, 620, 240, 20)
+        c.fill()
+        c.set_source_rgba(*ROT, p)
+        runde_box(c, 300 + i * 700, 320, 620, 12, 6)
         c.fill()
     bild = zu_pil(fl)
-    ueberschrift(bild, L('Private Klinikprojekte'), t)
-    for i, (ort, zeit) in enumerate(orte):
-        p = phase(t, zeit, 0.6)
-        text(bild, (520 + i * 600, 440), L(ort), es.titel_schrift(56), es.WEISS, 'ma', p)
-        text(bild, (520 + i * 600, 530), L('in Planung'), es.text_schrift(36), es.HELLBLAU, 'ma', p)
-    q = phase(t, bestaetigt, 0.6)
-    text(bild, (B / 2, 760), L('Baufortschritt: nicht bestätigt'), es.titel_schrift(52), ROT_PIL, 'ma', q)
-    text(bild, (B / 2, 800), '?', es.titel_schrift(90), ROT_PIL, 'ma', q)
+    ueberschrift(bild, L('Was knapp bleibt'), t)
+    for i, (zeit, wort) in enumerate(karten):
+        p = phase(t, zeit, 0.5)
+        text(bild, (610 + i * 700, 380), L(wort), es.titel_schrift(64), es.WEISS, 'ma', p)
+        text(bild, (610 + i * 700, 480), L('bleiben knapp'), es.text_schrift(36), es.HELLBLAU, 'ma', p)
+    text(bild, (B / 2, 660), L('Wartezeiten'), es.titel_schrift(52), ROT_PIL, 'ma', phase(t, wz(s, 'Wartezeiten'), 0.5))
+    text(bild, (B / 2, 760), L('Volle Stationen'), es.titel_schrift(52), ROT_PIL, 'ma', phase(t, wz(s, 'volle'), 0.5))
     lv.rahmen(bild, s.quelle, '')
     return bild
 
 
 def szene_08(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    p = phase(t, wz(s, 'Wartezeiten'), 0.6)
-    keine = phase(t, wz(s, 'Zahlen', 0.3), 0.6)
-    c.set_source_rgba(1, 1, 1, 0.1 * p)
-    runde_box(c, 380, 330, 1160, 420, 24)
-    c.fill()
+    fragen = [(wz(s, 'Wartezeiten'), 'Wartezeit für Operationen', 'keine aktuellen Zahlen'),
+              (wz(s, 'SSR', 1.2), 'Neues SSRN-Krankenhaus', 'Wann fertig? Was kostet es?')]
+    for i, (zeit, _, _) in enumerate(fragen):
+        p = phase(t, zeit, 0.6)
+        c.set_source_rgba(1, 1, 1, 0.1 * p)
+        runde_box(c, 240 + i * 740, 320, 700, 440, 24)
+        c.fill()
     bild = zu_pil(fl)
-    text(bild, (B / 2, 380), L('Wartezeit für Operationen'), es.titel_schrift(60), es.WEISS, 'ma', p)
-    text(bild, (B / 2, 455), '?', es.titel_schrift(130), ROT_PIL, 'ma', p)
-    text(bild, (B / 2, 610), L('keine aktuellen Zahlen'), es.titel_schrift(52), MINT_PIL, 'ma', keine)
+    ueberschrift(bild, L('Offen bleibt'), t)
+    z = ImageDraw.Draw(bild)
+    for i, (zeit, kopf, zeile) in enumerate(fragen):
+        p = phase(t, zeit, 0.6)
+        x = 590 + i * 740
+        text(bild, (x, 350), '?', es.titel_schrift(110), ROT_PIL, 'ma', p)
+        for k, zl in enumerate(es.umbrechen(z, L(kopf), es.titel_schrift(46), 620)):
+            text(bild, (x, 510 + k * 58), zl, es.titel_schrift(46), es.WEISS, 'ma', p)
+        text(bild, (x, 660), L(zeile), es.text_schrift(34), MINT_PIL, 'ma', p)
     lv.rahmen(bild, s.quelle, '')
     return bild
 
 
 def szene_09(t: float, s: Szene) -> Image.Image:
-    fl, c = leinwand()
-    p = phase(t, 0.5, 0.6)
+    fl, _c = leinwand()
     bild = zu_pil(fl)
-    text(bild, (B / 2, 400), L('Mehr im Dossier'), es.titel_schrift(72), es.WEISS, 'ma', p)
-    text(bild, (B / 2, 520), 'gazet.morisyen.de', es.titel_schrift(64), MINT_PIL, 'ma', p)
+    a = phase(t, 0.5, 0.6)
+    if a > 0:
+        logo = es.logo_weiss(150)
+        logo.putalpha(logo.getchannel('A').point(lambda v: round(v * a)))
+        bild.paste(logo, (260, 300), logo)
+    text(bild, (440, 330), 'gazet.morisyen.de', es.titel_schrift(96), deckkraft=a)
+    passend(bild, (444, 470), L('DOSSIER: GESUNDHEIT · STAND 21.12.2026'), 880, 30, es.HELLBLAU, 'la', a,
+            schrift=lambda g: es.mono(g, True))
+    passend(bild, (444, 530), L('Alle Zahlen, Quellen und neue Meldungen'), 880, 38, es.WEISS, 'la',
+            phase(t, lv.T(s, 0.9), 0.5), schrift=es.text_schrift)
+    q = phase(t, lv.T(s, 3.7), 0.5)
+    if q > 0:
+        qr = lv.qr_bild(300, DOSSIER_URL)
+        bild.paste(Image.blend(Image.new('RGB', qr.size, es.NAVY), qr, q), (1380, 280))
+        text(bild, (1530, 600), L('ZUM DOSSIER'), es.mono(26, True), es.HELLBLAU, 'ma', q)
     lv.rahmen(bild, s.quelle, '')
     return bild
 
@@ -250,19 +266,21 @@ SZENEN = [
              'für sie weitgehend kostenlos.', 'Dossier', szene_01),
     Szene(2, 'Wer sich eine Privatklinik leisten kann, hat eine Alternative. Wer nicht, ist auf die staatlichen '
              'Einrichtungen angewiesen. Stand: Ende Dezember 2026.', 'Dossier', szene_02, pause_nach=1.4),
-    Szene(3, 'Das System ist in Stufen aufgebaut. Es gibt Gesundheitszentren und Area Health Centres. Darüber stehen Regional- '
+    Szene(3, 'Das System ist in Stufen aufgebaut. Es gibt Gesundheitszentren und größere Gebietszentren. Darüber stehen Regional- '
              'und Bezirkskrankenhäuser sowie Fachkliniken.', 'Jahresbericht 2024/25', szene_03),
-    Szene(4, 'Im Juni 2024 standen 3.604 Betten zur Verfügung. Im Juni 2025 waren es 3.831.',
+    Szene(4, 'Im Juni 2024 standen 3.604 Betten zur Verfügung. Im Juni 2025 waren es 3.831, verteilt auf 176 Stationen.',
           'Jahresbericht 2024/25', szene_04),
-    Szene(5, 'Für kostenlose Gesundheitsversorgung sieht der Haushalt 2026 bis 2027 rund 19,8 Milliarden Rupien vor. '
-             'Im Haushalt davor waren es 18,5 Milliarden.', 'UN-Policy-Brief', szene_05),
+    Szene(5, 'Für kostenlose Gesundheitsversorgung sieht der Haushalt 2026 bis 2027 rund 19,8 Milliarden Rupien vor.',
+          'UN-Policy-Brief', szene_05),
     Szene(6, 'Rund 1,5 Milliarden Rupien fließen in Modernisierung und Ausbau. Darin enthalten ist der Neubau des '
              'SSRN-Krankenhauses.', 'EY-Synopsis', szene_06),
-    Szene(7, 'Private Kliniken haben eigene Pläne, etwa in Curepipe und Coromandel. Wie weit diese Projekte sind, ist '
-             'bisher nicht bestätigt.', 'Trade.gov', szene_07),
-    Szene(8, 'Offen bleibt, wie lang die Wartezeiten für Operationen sind. Dazu gibt es bisher keine aktuellen Zahlen.',
-          'offen', szene_08, pause_nach=1.4),
-    Szene(9, 'Mehr dazu gibt es im Dossier auf gazet punkt morisyen punkt D E.', 'Dossier', szene_09),
+    Szene(7, 'Trotzdem bleiben Betten und Personal knapp. Wartezeiten und volle Stationen sind in den staatlichen '
+             'Häusern ein wiederkehrendes Thema.', 'Dossier', szene_07),
+    Szene(8, 'Offen bleibt, wie lang die Wartezeiten für Operationen sind. Dazu gibt es bisher keine aktuellen Zahlen. '
+             'Offen ist auch, wann das neue SSRN-Krankenhaus fertig wird und was es kostet.',
+          'Dossier', szene_08, pause_nach=1.4),
+    Szene(9, 'Alle Zahlen, Quellen und neue Meldungen finden Sie im Dossier auf gazet.morisyen.de.', '', szene_09,
+          pause_nach=2.5),
 ]
 
 UI = {
@@ -273,12 +291,16 @@ UI = {
         'Staatliche Einrichtung': 'Public facility', 'Für die Grundversorgung der Mehrheit': 'For basic care for most people',
         'Das System ist in Stufen aufgebaut': 'The system is organised in tiers',
         'Gesundheitszentren': 'Health centres', 'Regional- und Bezirkskrankenhäuser': 'Regional and district hospitals',
-        'Fachkliniken': 'Specialist clinics', 'Verfügbare Betten': 'Available beds', 'Juni 2024': 'June 2024',
+        'Fachkliniken': 'Specialist clinics', 'Verfügbare Betten': 'Available beds', '176 Stationen': '176 wards', 'Juni 2024': 'June 2024',
         'Juni 2025': 'June 2025', 'Haushalt 2025/26': 'Budget 2025/26', 'Haushalt 2026/27': 'Budget 2026/27',
         'Kostenlose Gesundheitsversorgung': 'Free healthcare', 'Mrd.': 'bn', 'Rupien': 'rupees',
         'Modernisierung': 'Modernisation', 'Ausbau': 'Expansion', 'SSRN-Krankenhaus': 'SSRN Hospital',
-        'Private Klinikprojekte': 'Private clinic projects', 'in Planung': 'in planning',
-        'Baufortschritt: nicht bestätigt': 'Progress: not confirmed', 'Wartezeit für Operationen': 'Surgery waiting times',
+        'Was knapp bleibt': 'What remains scarce', 'Betten': 'Beds', 'Personal': 'Staff', 'bleiben knapp': 'remain scarce',
+        'Wartezeiten': 'Waiting times', 'Volle Stationen': 'Full wards', 'Offen bleibt': 'Still open',
+        'Neues SSRN-Krankenhaus': 'New SSRN Hospital', 'Wann fertig? Was kostet es?': 'Ready when? At what cost?',
+        'DOSSIER: GESUNDHEIT · STAND 21.12.2026': 'EXPLAINER: HEALTHCARE · AS OF 21 DEC 2026',
+        'Alle Zahlen, Quellen und neue Meldungen': 'All figures, sources and the latest news', 'ZUM DOSSIER': 'TO THE EXPLAINER',
+        'Wartezeit für Operationen': 'Surgery waiting times',
         'keine aktuellen Zahlen': 'no current figures', 'Mehr im Dossier': 'More in the dossier',
         'Dossier': 'Dossier', 'Jahresbericht 2024/25': 'Annual report 2024/25', 'UN-Policy-Brief': 'UN policy brief',
         'EY-Synopsis': 'EY synopsis', 'Trade.gov': 'Trade.gov', 'offen': 'open question',
@@ -291,12 +313,16 @@ UI = {
         'Staatliche Einrichtung': 'Établissement public', 'Für die Grundversorgung der Mehrheit': 'Pour les soins de base de la majorité',
         'Das System ist in Stufen aufgebaut': 'Le système est organisé à plusieurs niveaux',
         'Gesundheitszentren': 'Centres de santé', 'Regional- und Bezirkskrankenhäuser': 'Hôpitaux régionaux et de district',
-        'Fachkliniken': 'Cliniques spécialisées', 'Verfügbare Betten': 'Lits disponibles', 'Juni 2024': 'juin 2024',
+        'Fachkliniken': 'Cliniques spécialisées', 'Verfügbare Betten': 'Lits disponibles', '176 Stationen': '176 services', 'Juni 2024': 'juin 2024',
         'Juni 2025': 'juin 2025', 'Haushalt 2025/26': 'Budget 2025/26', 'Haushalt 2026/27': 'Budget 2026/27',
         'Kostenlose Gesundheitsversorgung': 'Soins de santé gratuits', 'Mrd.': 'Md', 'Rupien': 'roupies',
         'Modernisierung': 'Modernisation', 'Ausbau': 'Développement', 'SSRN-Krankenhaus': 'Hôpital SSRN',
-        'Private Klinikprojekte': 'Projets de cliniques privées', 'in Planung': 'en projet',
-        'Baufortschritt: nicht bestätigt': 'Avancement : non confirmé', 'Wartezeit für Operationen': 'Délais d’attente pour les opérations',
+        'Was knapp bleibt': 'Ce qui reste insuffisant', 'Betten': 'Lits', 'Personal': 'Personnel', 'bleiben knapp': 'restent insuffisants',
+        'Wartezeiten': "Délais d'attente", 'Volle Stationen': 'Services saturés', 'Offen bleibt': 'Ce qui reste ouvert',
+        'Neues SSRN-Krankenhaus': 'Nouvel hôpital SSRN', 'Wann fertig? Was kostet es?': 'Quand ? À quel coût ?',
+        'DOSSIER: GESUNDHEIT · STAND 21.12.2026': 'DOSSIER : SANTÉ · SITUATION AU 21.12.2026',
+        'Alle Zahlen, Quellen und neue Meldungen': 'Tous les chiffres, les sources et les dernières informations', 'ZUM DOSSIER': 'VERS LE DOSSIER',
+        'Wartezeit für Operationen': 'Attente pour les opérations',
         'keine aktuellen Zahlen': 'pas de chiffres actuels', 'Mehr im Dossier': 'Plus dans le dossier',
         'Dossier': 'Dossier', 'Jahresbericht 2024/25': 'Rapport annuel 2024/25', 'UN-Policy-Brief': 'Note politique de l’ONU',
         'EY-Synopsis': 'Synthèse EY', 'Trade.gov': 'Trade.gov', 'offen': 'question ouverte',
@@ -307,17 +333,17 @@ TEXTE: dict[str, dict[int, str]] = {
     'en': {
         1: 'Most people in Mauritius go to a state hospital first. Basic care is largely free for them.',
         2: 'If you can afford a private clinic, you have an alternative. If not, you depend on state facilities. '
-           'As of: end of December 2026.',
+           'As of the end of December 2026.',
         3: 'The system is organised in tiers. There are health centres and Area Health Centres. Above them are '
            'regional and district hospitals, as well as specialist clinics.',
-        4: 'In June 2024, 3,604 beds were available. In June 2025, there were 3,831.',
-        5: 'For free healthcare, the 2026 to 2027 budget provides about 19.8 billion rupees. The budget before had '
-           '18.5 billion.',
+        4: 'In June 2024, 3,604 beds were available. In June 2025, there were 3,831, spread across 176 wards.',
+        5: 'For free healthcare, the 2026 to 2027 budget provides about 19.8 billion rupees.',
         6: 'About 1.5 billion rupees go into modernisation and expansion. This includes the new SSRN Hospital.',
-        7: 'Private clinics have their own plans, for example in Curepipe and Coromandel. How far these projects are '
-           'has not yet been confirmed.',
-        8: 'What remains open is how long the waiting times for surgery are. There are no current figures yet.',
-        9: 'More on this is available in the dossier at gazet.morisyen.de.',
+        7: 'Even so, hospital beds and staff are still in short supply. Waiting times and full wards are a recurring issue in state '
+           'hospitals.',
+        8: 'What remains open is how long the waiting times for surgery are. There are no current figures yet. '
+           'It is also open when the new SSRN Hospital will be finished and what it will cost.',
+        9: 'You will find all figures, sources and the latest news in our explainer at gazet.morisyen.de.',
     },
     'fr': {
         1: "La plupart des habitants de Maurice se rendent d'abord à l'hôpital public. Les soins de base y sont en "
@@ -326,16 +352,16 @@ TEXTE: dict[str, dict[int, str]] = {
            "État : fin décembre 2026.",
         3: "Le système est organisé à plusieurs niveaux. Il y a des centres de santé et des Area Health Centres. "
            "Au-dessus se trouvent les hôpitaux régionaux et de district, ainsi que les cliniques spécialisées.",
-        4: "En juin 2024, 3 604 lits étaient disponibles. En juin 2025, il y en avait 3 831.",
-        5: "Pour les soins de santé gratuits, le budget 2026-2027 prévoit environ 19,8 milliards de roupies. Le budget "
-           "précédent prévoyait 18,5 milliards.",
+        4: "En juin 2024, il y avait 3 604 lits disponibles. En juin 2025, il y en avait 3 831, répartis dans 176 services.",
+        5: "Pour les soins de santé gratuits, le budget 2026-2027 prévoit environ 19,8 milliards de roupies.",
         6: "Environ 1,5 milliard de roupies sont consacrés à la modernisation et au développement. Cela comprend le "
            "nouvel hôpital SSRN.",
-        7: "Les cliniques privées ont leurs propres projets, par exemple à Curepipe et à Coromandel. L'avancement de "
-           "ces projets n'est pas encore confirmé.",
+        7: "Pourtant, le personnel et les lits restent insuffisants. Les délais d'attente et les services "
+           "saturés sont un sujet récurrent dans les hôpitaux publics.",
         8: "Reste ouverte la question de la durée des délais d'attente pour les opérations. Il n'existe pas encore de "
-           "chiffres actuels.",
-        9: "Plus d'informations sont disponibles dans le dossier sur gazet.morisyen.de.",
+           "chiffres actuels. On ignore aussi quand le nouvel hôpital SSRN sera terminé et ce qu'il coûtera.",
+        9: "Vous trouverez tous les chiffres, les sources et les dernières informations dans notre dossier sur "
+           "gazet.morisyen.de.",
     },
 }
 ANKER: dict[int, list[tuple[str, str, str]]] = {}
@@ -365,10 +391,10 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
 
 
 VORSCHAU = {
-    'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Wie funktioniert', 'die Gesundheit', 'auf Mauritius?'],
+    'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Gesundheits-', 'versorgung', 'auf Mauritius'],
            'zahl': '3.831', 'zahl_text': 'Betten, Juni 2025', 'stand': 'STAND: DEZ. 2026', 'foto': ''},
 }
-VORSCHAU['en'] = {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['How does', 'healthcare work', 'in Mauritius?'],
+VORSCHAU['en'] = {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['Healthcare', 'in Mauritius'],
                   'zahl': '3,831', 'zahl_text': 'beds, June 2025', 'stand': 'AS OF DEC 2026', 'foto': ''}
 VORSCHAU['fr'] = {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Le système', 'de santé à', 'Maurice ?'],
                   'zahl': '3 831', 'zahl_text': 'lits, juin 2025', 'stand': 'SITUATION : DÉC. 2026', 'foto': ''}
@@ -412,8 +438,7 @@ YOUTUBE = {
                  f'{DOSSIER_URL}'),
         'quellen': 'Sources',
         'foto': '',
-        'ki': ('Note: The narrator voice is synthetic (Piper, voice “Thorsten”); the English narration uses the voice '
-               '“Cori”. Graphics and animations: Gazet Morisyen.'),
+        'ki': ('Note: The narrator voice is synthetic (Piper, voice “Cori”). Graphics and animations: Gazet Morisyen.'),
         'tags': ['Mauritius', 'healthcare', 'hospital', 'beds', 'health system', 'explainer', 'Gazet Morisyen'],
         'untertitel': 'English',
     },
