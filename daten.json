@@ -1,8 +1,132 @@
 {
  "schema": 1,
- "stand": "2026-12-24T15:53:00+04:00",
- "laeufe": 164,
+ "stand": "2026-12-24T17:21:00+04:00",
+ "laeufe": 165,
  "topics": [
+  {
+   "id": "vermisste-arbeiterin-bangladesch",
+   "rubrik": "soziales",
+   "titel": "Vermisste Arbeitsmigrantin: Anwalt fordert intensivere Suche",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T12:00:00+04:00",
+   "aktualisiert": "2026-12-24T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-24T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Vermisste Arbeitsmigrantin: Anwalt fordert intensivere Suche",
+     "text": "Seit April wird auf Mauritius eine Frau aus Bangladesch vermisst. Der Anwalt Rama Valayden hat Premierminister Navin Ramgoolam in einem Brief vom 22. Dezember gebeten, die Suche auszuweiten. Er kritisiert, bisher sei zu wenig getan worden.\n\nGewerkschafter hätten ihm berichtet, die Frau könnte ausgebeutet worden sein. Er fordert, dass sie vor einer möglichen Abschiebung Anzeige erstatten kann.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/migrants-disparition-de-mounawwar-begum-valayden-interpelle-le-pm-et-reclame-des-recherches-etendues/726497/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Migrante disparue : un avocat réclame des recherches renforcées",
+       "text": "Une ressortissante bangladaise est portée disparue à Maurice depuis avril. Dans une lettre du 22 décembre, l’avocat Rama Valayden demande au Premier ministre, Navin Ramgoolam, d’étendre les recherches. Il estime que trop peu a été fait jusqu’ici.\n\nDes syndicalistes lui auraient rapporté que la jeune femme pourrait avoir été exploitée. Il demande qu’elle puisse porter plainte avant toute éventuelle expulsion."
+      },
+      "en": {
+       "titel": "Missing migrant worker: lawyer calls for wider search",
+       "text": "A woman from Bangladesh has been missing in Mauritius since April. In a letter dated 22 December, lawyer Rama Valayden asked Prime Minister Navin Ramgoolam to widen the search, saying too little has been done so far.\n\nTrade unionists are said to have told the lawyer that the woman may have been exploited. The letter asks that she be able to file a complaint before any possible deportation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Eine Frau aus Bangladesch wird auf Mauritius seit April vermisst. Ein Anwalt hat nun den Premierminister gebeten, die Suche auszuweiten. Aus seiner Sicht ist bisher zu wenig geschehen. Es gibt Hinweise, dass die Frau ausgebeutet worden sein könnte.",
+       "stichpunkte": [
+        "Frau seit April vermisst",
+        "Brief an den Premierminister vom 22. Dezember",
+        "Hinweise auf mögliche Ausbeutung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une femme originaire du Bangladesh est portée disparue à Maurice depuis avril. Un avocat demande au Premier ministre d’étendre les recherches. Selon lui, trop peu a été fait jusqu’ici. La jeune femme pourrait avoir été exploitée.",
+       "stichpunkte": [
+        "Disparue depuis avril",
+        "Lettre au Premier ministre du 22 décembre",
+        "Soupçons d’exploitation"
+       ]
+      },
+      "en": {
+       "sprechtext": "A woman from Bangladesh has been missing in Mauritius since April. A lawyer has now asked the prime minister to widen the search. In the lawyer’s view, too little has been done so far. There are indications that the woman may have been exploited.",
+       "stichpunkte": [
+        "Missing since April",
+        "Letter to the prime minister on 22 December",
+        "Possible exploitation suspected"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "resistente-keime-krankenhaus",
+   "rubrik": "soziales",
+   "titel": "Resistente Keime halten sich in Krankenhäusern über Jahre",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T17:00:00+04:00",
+   "aktualisiert": "2026-12-24T17:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-24T17:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Resistente Keime halten sich in Krankenhäusern über Jahre",
+     "text": "In mehreren Abteilungen öffentlicher Krankenhäuser auf Mauritius halten sich Keime, gegen die viele Medikamente nicht mehr wirken. Einige Ausbrüche dauern seit mehr als drei Jahren an. Das steht in einem neuen Leitfaden des Gesundheitsministeriums, der seit Anfang Dezember gilt. Er nennt auch Gründe: Es fehlen Personal und ein Computersystem für die Labore.\n\nÜberwacht werden vor allem Intensivstationen. Dort geht die Verbreitung einiger Keime laut Ministerium seit 2024 langsam zurück, genaue Zahlen nennt es nicht.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/sante-publique-lhopital-des-superbacteries-deviennent-endemiques"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Des germes résistants persistent depuis des années dans les hôpitaux",
+       "text": "Dans plusieurs services d’hôpitaux publics de Maurice, des germes contre lesquels de nombreux médicaments n’agissent plus se sont installés. Certaines flambées durent depuis plus de trois ans. C’est ce qu’indique un nouveau guide du ministère de la Santé, en vigueur depuis début décembre. Il évoque aussi des manques : personnel insuffisant et absence de système informatique pour les laboratoires.\n\nLa surveillance porte surtout sur les soins intensifs. Selon le ministère, certains germes y reculent lentement depuis 2024, mais aucun chiffre n’est donné."
+      },
+      "en": {
+       "titel": "Resistant germs have persisted in hospitals for years",
+       "text": "In several units of public hospitals in Mauritius, germs that many medicines no longer work against have become established. Some outbreaks have lasted more than three years. This is stated in a new health ministry guide in force since early December. It also points to shortcomings: too few staff and no computer system for the laboratories.\n\nMonitoring focuses on intensive care units. According to the ministry, some germs there have been slowly declining since 2024, but it gives no figures."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In öffentlichen Krankenhäusern auf Mauritius halten sich widerstandsfähige Keime über Jahre. Viele Medikamente wirken gegen sie nicht mehr. Das steht in einem neuen Leitfaden des Gesundheitsministeriums. Es fehlt an Personal und an einem Computersystem für die Labore. Auf Intensivstationen gehen einige Keime laut Ministerium langsam zurück.",
+       "stichpunkte": [
+        "Einige Ausbrüche dauern länger als 3 Jahre",
+        "Personal und Labor-Computersystem fehlen",
+        "Überwacht werden vor allem Intensivstationen",
+        "Laut Ministerium langsamer Rückgang seit 2024"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans les hôpitaux publics de Maurice, des germes résistants persistent depuis des années. De nombreux médicaments n’agissent plus contre eux. C’est ce qu’indique un nouveau guide du ministère de la Santé. Il manque du personnel et un système informatique pour les laboratoires. En soins intensifs, certains germes reculent lentement, selon le ministère.",
+       "stichpunkte": [
+        "Certaines flambées durent depuis plus de 3 ans",
+        "Manque de personnel et d’outil informatique",
+        "Surveillance centrée sur les soins intensifs",
+        "Lent recul depuis 2024, selon le ministère"
+       ]
+      },
+      "en": {
+       "sprechtext": "In public hospitals in Mauritius, resistant germs have persisted for years. Many medicines no longer work against them. This is stated in a new guide from the health ministry. Staff are lacking, as is a computer system for the laboratories. In intensive care, some germs are slowly declining, the ministry says.",
+       "stichpunkte": [
+        "Some outbreaks have lasted over 3 years",
+        "Staff and lab computer system lacking",
+        "Monitoring focuses on intensive care",
+        "Slow decline since 2024, ministry says"
+       ]
+      }
+     }
+    }
+   ],
+   "dossier": "gesundheit"
+  },
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
@@ -12360,13 +12484,61 @@
   {
    "id": "rodrigues-regionalwahl-2027",
    "rubrik": "politik",
-   "titel": "Rodrigues: Regionalversammlung aufgelöst, Wahl am 7. Februar 2027",
-   "status": "archiv",
+   "titel": "Rodrigues: Partei OPR tritt ohne Bündnis zur Regionalwahl an",
+   "status": "aktiv",
    "erstellt": "2026-12-17T17:14:00+04:00",
-   "aktualisiert": "2026-12-17T17:14:00+04:00",
+   "aktualisiert": "2026-12-24T12:00:00+04:00",
    "ort": "Rodrigues",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-24T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Rodrigues: Partei OPR tritt ohne Bündnis zur Regionalwahl an",
+     "text": "Die Partei OPR will bei der Regionalwahl auf Rodrigues ohne Bündnispartner antreten. Das kündigte ihr Vorsitzender Jean-Francisco François an. Ziel sei es, wieder die Führung der Regionalversammlung zu übernehmen. Das Wahlprogramm werde noch erarbeitet, Themen seien unter anderem Gesundheit, Wasser, Fischerei und Landwirtschaft.\n\nNach seinen Angaben schuldet die Regionalversammlung Baufirmen derzeit hohe Summen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/rodrigues-elections-regionales-jean-francisco-francois-opr-nous-irons-seuls-aux-elections/726590/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rodrigues : l’OPR ira seule aux élections régionales",
+       "text": "L’Organisation du Peuple de Rodrigues (OPR) se présentera sans alliance aux élections régionales, a annoncé son leader, Jean-Francisco François. Le parti veut reprendre la direction de l’Assemblée régionale. Son programme est en préparation et portera notamment sur la santé, l’eau, la pêche et l’agriculture.\n\nSelon lui, l’Assemblée régionale doit actuellement des sommes importantes à des entrepreneurs."
+      },
+      "en": {
+       "titel": "Rodrigues: OPR party to contest regional election alone",
+       "text": "The OPR party will contest the regional election in Rodrigues without an alliance, its leader Jean-Francisco François has announced. It wants to regain control of the Regional Assembly. The manifesto is still being drafted and will cover health, water, fishing and farming, among other things.\n\nAccording to the party leader, the Regional Assembly currently owes contractors large sums."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Partei OPR tritt bei der Regionalwahl auf Rodrigues allein an. Das hat ihr Vorsitzender angekündigt. Die Partei will wieder die Führung der Regionalversammlung übernehmen. Das Programm wird noch erarbeitet. Zuvor war die Regionalversammlung aufgelöst worden, gewählt wird am 7. Februar 2027.",
+       "stichpunkte": [
+        "OPR schließt Wahlbündnis aus",
+        "Ziel: Führung der Regionalversammlung",
+        "Themen: Gesundheit, Wasser, Fischerei"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’OPR ira seule aux élections régionales de Rodrigues. Son leader l’a annoncé. Le parti veut reprendre la direction de l’Assemblée régionale. Son programme est en préparation. Auparavant, l’Assemblée avait été dissoute, le scrutin aura lieu le 7 février 2027.",
+       "stichpunkte": [
+        "L’OPR exclut toute alliance électorale",
+        "Objectif : diriger l’Assemblée régionale",
+        "Thèmes : santé, eau, pêche"
+       ]
+      },
+      "en": {
+       "sprechtext": "The OPR party will contest the regional election in Rodrigues on its own. Its leader has announced this. The party wants to regain control of the Regional Assembly. Its manifesto is still being drafted. Earlier, the assembly had been dissolved; the vote is on 7 February 2027.",
+       "stichpunkte": [
+        "OPR rules out an electoral alliance",
+        "Aim: control of the Regional Assembly",
+        "Topics: health, water, fishing"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-17T17:14:00+04:00",
      "nurDatum": false,
@@ -13650,14 +13822,127 @@
   {
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
-   "titel": "Industrie wächst um 2 Prozent, Exportbetriebe verlieren 6,7 Prozent",
+   "titel": "Haushalte geben 2026 mehr aus, der Konsum wächst aber langsamer",
    "status": "aktiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
-   "aktualisiert": "2026-12-24T11:17:00+04:00",
+   "aktualisiert": "2026-12-24T16:00:00+04:00",
    "warTop": false,
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-24T16:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Haushalte geben 2026 mehr aus, der Konsum wächst aber langsamer",
+     "text": "Die privaten Haushalte auf Mauritius geben in diesem Jahr voraussichtlich 606,79 Milliarden Rupien aus. 2025 waren es 566,56 Milliarden, 2023 noch 489,25 Milliarden. Das Wachstum lässt jedoch nach: Für 2026 werden 2,3 Prozent erwartet, nach 2,7 Prozent im Vorjahr und 4,2 Prozent im Jahr 2024.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/consommation-des-menages-plus-de-rs-600-milliards-au-compteur-cette-annee"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les ménages dépensent plus en 2026, mais la hausse ralentit",
+       "text": "Les ménages mauriciens devraient dépenser Rs 606,79 milliards cette année. Le montant était de Rs 566,56 milliards en 2025 et de Rs 489,25 milliards en 2023. La croissance ralentit toutefois : 2,3 % sont attendus en 2026, après 2,7 % en 2025 et 4,2 % en 2024."
+      },
+      "en": {
+       "titel": "Households to spend more in 2026, but growth is slowing",
+       "text": "Households in Mauritius are expected to spend Rs 606.79 billion this year. The figure was Rs 566.56 billion in 2025 and Rs 489.25 billion in 2023. Growth is slowing, however: 2.3% is expected for 2026, after 2.7% in 2025 and 4.2% in 2024."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Haushalte auf Mauritius geben in diesem Jahr voraussichtlich gut 606 Milliarden Rupien aus. Das ist mehr als im Vorjahr. Der Konsum wächst aber langsamer. Erwartet werden 2,3 Prozent, nach 2,7 Prozent im Jahr 2025. Zuvor hatte das Statistikamt für die gesamte Wirtschaft 3 Prozent Wachstum im Jahr 2026 vorhergesagt.",
+       "stichpunkte": [
+        "Haushalte geben mehr Geld aus als 2025",
+        "Wachstum des Konsums: 2,3 % erwartet",
+        "Im Vorjahr waren es 2,7 %, 2024 noch 4,2 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les ménages mauriciens devraient dépenser plus de 606 milliards de roupies cette année. C’est plus que l’an dernier. Mais la consommation progresse moins vite. On attend 2,3 pour cent, après 2,7 pour cent en 2025. Auparavant, l’office des statistiques avait prévu une croissance économique de 3 pour cent pour 2026.",
+       "stichpunkte": [
+        "Les ménages dépensent plus qu’en 2025",
+        "Croissance de la consommation attendue : 2,3 %",
+        "Elle était de 2,7 % en 2025 et 4,2 % en 2024"
+       ]
+      },
+      "en": {
+       "sprechtext": "Households in Mauritius are expected to spend more than 606 billion rupees this year. That is more than last year. But consumption is growing more slowly. Growth of 2.3 per cent is expected, after 2.7 per cent in 2025. Earlier, the statistics office had forecast overall economic growth of 3 per cent for 2026.",
+       "stichpunkte": [
+        "Households spend more than in 2025",
+        "Consumption growth expected at 2.3%",
+        "It was 2.7% in 2025 and 4.2% in 2024"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "606,79 Mrd. Rs",
+       "fr": "606,79 Mrd Rs",
+       "en": "Rs 606.79 bn"
+      },
+      "text": {
+       "de": "geben die Haushalte auf Mauritius 2026 voraussichtlich aus",
+       "fr": "de dépenses des ménages attendues à Maurice en 2026",
+       "en": "is what households in Mauritius are expected to spend in 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rs",
+       "fr": "Mrd Rs",
+       "en": "Rs bn"
+      },
+      "titel": {
+       "de": "Ausgaben der Haushalte",
+       "fr": "Dépenses des ménages",
+       "en": "Household spending"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "606,79 Mrd. Rs",
+        "fr": "606,79 Mrd Rs",
+        "en": "Rs 606.79 bn"
+       },
+       "text": {
+        "de": "geben die Haushalte auf Mauritius 2026 voraussichtlich aus",
+        "fr": "de dépenses des ménages attendues à Maurice en 2026",
+        "en": "is what households in Mauritius are expected to spend in 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 606.79,
+        "hervor": true,
+        "label": {
+         "de": "2026 (Prognose)",
+         "fr": "2026 (prévision)",
+         "en": "2026 (forecast)"
+        }
+       },
+       {
+        "wert": 566.56,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       },
+       {
+        "wert": 489.25,
+        "label": {
+         "de": "2023",
+         "fr": "2023",
+         "en": "2023"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-24T11:17:00+04:00",
      "nurDatum": false,
@@ -13995,10 +14280,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-24T15:53:00+04:00",
-  "de": "An den Tamarind Falls wird wieder gepumpt, laut Ministerium hat sich die Wasserversorgung in Plaines Wilhems verbessert. Einen landesweiten Stromausfall hat es nach Angaben des Ministeriums nicht gegeben, einzelne Transformatoren waren überlastet. Ab dem 1. Januar gilt eine Steuer von 5 Prozent auf allgemeine Versicherungen.",
-  "fr": "Le pompage a repris à Tamarind Falls et, selon le ministère, l’alimentation en eau des Plaines Wilhems s’est améliorée. Le ministère dément tout black-out général : certains transformateurs étaient surchargés. À partir du 1er janvier, une taxe de 5 % s’applique aux assurances générales.",
-  "en": "Pumping has resumed at Tamarind Falls and, according to the ministry, water supply in Plaines Wilhems has improved. The ministry denies a nationwide blackout: individual transformers were overloaded. From 1 January, a 5% tax applies to general insurance."
+  "zeit": "2026-12-24T17:21:00+04:00",
+  "de": "In mehreren öffentlichen Krankenhäusern halten sich resistente Keime seit Jahren, wie aus einem Leitfaden des Gesundheitsministeriums hervorgeht. Die Wasserversorgung in Plaines Wilhems hat sich laut Ministerium verbessert, seit an den Tamarind Falls wieder gepumpt wird. Wegen der Hitze gilt weiter der Aufruf, zwischen 18 und 22 Uhr Strom zu sparen.",
+  "fr": "Dans plusieurs hôpitaux publics, des germes résistants persistent depuis des années, selon un guide du ministère de la Santé. L’alimentation en eau des Plaines Wilhems s’est améliorée depuis la reprise du pompage à Tamarind Falls, d’après le ministère de l’Énergie. En raison de la chaleur, il est toujours demandé de limiter la consommation d’électricité entre 18 h et 22 h.",
+  "en": "Resistant germs have persisted for years in several public hospitals, according to a health ministry guide. Water supply in Plaines Wilhems has improved since pumping resumed at Tamarind Falls, the energy ministry says. Because of the heat, people are still asked to save electricity between 6 pm and 10 pm."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
