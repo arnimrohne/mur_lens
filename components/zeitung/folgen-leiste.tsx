@@ -1,3 +1,4 @@
+import { feedPfad } from '@/lib/zeitung/feed';
 import { TELEGRAM_KANAL_LINK, WHATSAPP_KANAL, YOUTUBE_KANAL } from '@/lib/zeitung/seite';
 import type { Sprache } from '@/lib/zeitung/types';
 
@@ -14,6 +15,7 @@ export function FolgenLeiste({ sprache, newsletter }: { sprache: Sprache; newsle
       {TELEGRAM_KANAL_LINK && <a href={TELEGRAM_KANAL_LINK} rel="noopener">Telegram{NUR_DEUTSCH[sprache]}</a>}
       {YOUTUBE_KANAL && <a href={YOUTUBE_KANAL} rel="noopener">YouTube</a>}
       {newsletter && <a href="#newsletter">Newsletter</a>}
+      <a href={feedPfad(sprache)} type="application/rss+xml">RSS</a>
     </nav>
   );
 }
