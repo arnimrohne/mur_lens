@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import type { Thema, Ticker, ZeitungDaten } from '@/lib/zeitung/types';
-import { istZyklonTicker, zyklonThemen } from '@/lib/zeitung/zyklon';
+import { istZyklonSaison, istZyklonTicker, zyklonThemen } from '@/lib/zeitung/zyklon';
 
 const jetzt = Date.parse('2026-12-24T08:00:00Z');
 const thema = (id: string, titel: string, zeit: string, text = ''): Thema => ({
@@ -30,5 +30,16 @@ describe('Zyklon-Seite', () => {
     expect(istZyklonTicker(ticker('Zyklon Belal'))).toBe(true);
     expect(istZyklonTicker(ticker('Stromausfall'))).toBe(false);
     expect(istZyklonTicker(undefined)).toBe(false);
+  });
+});
+
+describe('Zyklonsaison', () => {
+  it('1. November bis 15. Mai, Datum in Mauritius', () => {
+
+    expect(istZyklonSaison(Date.parse('2026-12-24T08:00:00Z'))).toBe(true);
+    expect(istZyklonSaison(Date.parse('2026-05-15T19:00:00Z'))).toBe(true); // 23 Uhr in Mauritius
+    expect(istZyklonSaison(Date.parse('2026-05-15T21:00:00Z'))).toBe(false); // schon 16. Mai
+    expect(istZyklonSaison(Date.parse('2026-08-01T08:00:00Z'))).toBe(false);
+    expect(istZyklonSaison(Date.parse('2026-10-31T20:30:00Z'))).toBe(true); // 1. November 00:30
   });
 });

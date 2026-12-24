@@ -15,7 +15,7 @@ import { kennzahlen } from '@/lib/zeitung/kennzahlen';
 import { AnmeldeFormular } from '@/components/newsletter/anmelde-formular';
 import { ShopBanner } from './shop-banner';
 import { TickerBand } from './ticker-band';
-import { istZyklonTicker, ZYKLON_PFAD, ZYKLON_VERWEIS } from '@/lib/zeitung/zyklon';
+import { istZyklonSaison, istZyklonTicker, ZYKLON_NAV, ZYKLON_PFAD, ZYKLON_VERWEIS } from '@/lib/zeitung/zyklon';
 import { WetterLeiste } from './wetter-leiste';
 import { VideoAbschnitt } from './video-abschnitt';
 import { DossierKontext } from './dossier-kontext';
@@ -55,6 +55,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
   const kopfWetter = wetter && `Port-Louis ${Math.round(wetter.aktuell.temperatur)}°, ${texte.wetter.arten[wetter.aktuell.art]}`;
   const zahlen = useMemo(() => kennzahlen(daten, dossiers, jetzt), [daten, dossiers, jetzt]);
   const karte = useMemo(() => kartenMeldungen(daten, jetzt), [daten, jetzt]);
+  const zyklonLage = istZyklonTicker(daten.ticker);
 
   // Sobald der Kopf aus dem Bild ist, erscheint das Logo klein in der Rubrikleiste.
   const kopfRef = useRef<HTMLDivElement>(null);
@@ -109,10 +110,19 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
           <a className="gz-nav-logo" href="#" aria-label={SEITEN_NAME} tabIndex={kopfWeg ? 0 : -1} aria-hidden={!kopfWeg}>
             <Image className="gz-logo" src={LOGO_PFAD} alt="" width={64} height={64} />
           </a>
+          {zyklonLage && (
+            <a className="gz-nav-zyklon gz-nav-zyklon-warnung" href={mitSprache(ZYKLON_PFAD, sprache)}>
+              <span className="gz-ticker-punkt" aria-hidden="true" />
+              {ZYKLON_NAV[sprache]}
+            </a>
+          )}
           {ausgabe.rubriken.map((block) => navLink(block.rubrik, texte.rubriken[block.rubrik].kurz))}
           {daten.videos.length > 0 && navLink('videos', texte.videos)}
           {ausgabe.archiv.length > 0 && navLink('archiv', texte.archiv)}
           {dossiers.length > 0 && <a className="gz-nav-dossiers" href={mitSprache(DOSSIERS_PFAD, sprache)}>{texte.dossiers}</a>}
+          {!zyklonLage && istZyklonSaison(jetzt) && (
+            <a className="gz-nav-zyklon" href={mitSprache(ZYKLON_PFAD, sprache)}>{ZYKLON_NAV[sprache]}</a>
+          )}
         </div>
       </nav>
 
@@ -123,7 +133,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
             ticker={daten.ticker}
             sprache={sprache}
             texte={texte}
-            mehr={istZyklonTicker(daten.ticker) ? { href: mitSprache(ZYKLON_PFAD, sprache), text: ZYKLON_VERWEIS[sprache] } : undefined}
+            mehr={zyklonLage ? { href: mitSprache(ZYKLON_PFAD, sprache), text: ZYKLON_VERWEIS[sprache] } : undefined}
           />
         )}
         {topThemen.length === 0 && ausgabe.archiv.length === 0 && <p className="gz-notiz">{texte.leer}</p>}
