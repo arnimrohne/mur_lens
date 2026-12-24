@@ -45,4 +45,15 @@ describe('Mauritius in Zahlen', () => {
     expect(parseZeitungDaten(roh({ wert: M('30 %') })).themen[0].updates[0].kennzahl).toBeUndefined();
     expect(parseZeitungDaten(roh({ wert: '30 %', text: { de: 'Füllstand' } })).themen[0].updates[0].kennzahl).toEqual({ wert: M('30 %'), text: M('Füllstand') });
   });
+
+  it('nennt den Feiertag heute und morgen ohne „bis“', () => {
+    const feiertage = dossier('feiertage', [], {
+      feiertage: [{ id: 'weihnachten', name: { de: 'Weihnachten', fr: 'Noël', en: 'Christmas' } }],
+      termine: [{ datum: '2026-12-25', feiertag: 'weihnachten' }],
+    } as Partial<Dossier>);
+    const am = (tag: string) => kennzahlen({ themen: [] } as unknown as ZeitungDaten, [feiertage], Date.parse(`2026-12-${tag}T12:00:00+04:00`))[0];
+    expect(am('24')).toMatchObject({ wert: { de: 'Morgen' }, text: { de: 'Weihnachten', fr: 'Noël', en: 'Christmas' } });
+    expect(am('25')).toMatchObject({ wert: { de: 'Heute' }, text: { de: 'Weihnachten' } });
+    expect(am('23')).toMatchObject({ wert: { de: '2 Tage' }, text: { de: 'bis Weihnachten' } });
+  });
 });
