@@ -3,12 +3,13 @@
 import { useDossiers } from './dossier-kontext';
 import { InselKarte } from './insel-karte';
 import { MeldungFolie } from './meldung-folie';
-import { TeilenKnopf } from './teilen-knopf';
+import { TeilenLeiste } from './teilen-leiste';
 import { useWischStapel } from '@/hooks/use-wisch-stapel';
 import { istFrischAktualisiert, istNeu } from '@/lib/zeitung/ausgabe';
 import { dossierFuerThema, dossierZiel } from '@/lib/zeitung/dossiers';
 import { kartenort } from '@/lib/zeitung/karte';
 import { meldungText } from '@/lib/zeitung/sprache';
+import { themaPfad } from '@/lib/zeitung/teilen';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Meldung, Sprache, Thema } from '@/lib/zeitung/types';
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
@@ -48,7 +49,7 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
   return (
     <article className="gz-thema" id={`thema-${thema.id}`}>
       {oberzeile && <div className="gz-oberzeile">{oberzeile}</div>}
-      {ort && (
+      {liste && ort?.name && (
         <div className="gz-ortzeile">
           <InselKarte ort={ort} label={ortText} />
           <span aria-hidden="true">{ortText}</span>
@@ -96,6 +97,8 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
               texte={texte}
               marke={marke(thema, meldung, jetzt, texte)}
               topMarke={!oberzeile && thema.warTop && meldung === thema.updates[0] ? texte.aufmacher : undefined}
+              href={mitSprache(themaPfad(thema.id), sprache)}
+              ort={ort && (ort.name || ort.insel !== 'mauritius') ? (ort.name ?? inselName) : undefined}
             />
           ))}
         </div>
@@ -120,9 +123,7 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
         </>
       )}
       {!liste && dossierLink}
-      <div className="gz-aktionen">
-        <TeilenKnopf themaId={thema.id} titel={titel} texte={texte} />
-      </div>
+      {liste && <TeilenLeiste themaId={thema.id} titel={titel} sprache={sprache} texte={texte} />}
     </article>
   );
 }

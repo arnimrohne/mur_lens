@@ -39,7 +39,7 @@ export function ThemaAnsicht({ thema, stand, dossiers = [], verwandt = [] }: The
         <p className="gz-zurueck">
           <a href={mitSprache('/', sprache)}>{texte.zurAusgabe}</a>
         </p>
-        <section className="gz-aufmacher">
+        <section className={`gz-aufmacher gz-t-${thema.rubrik}`}>
           <ThemenKarte
             thema={thema}
             sprache={sprache}
@@ -54,7 +54,7 @@ export function ThemaAnsicht({ thema, stand, dossiers = [], verwandt = [] }: The
       <ShopBanner texte={texte} />
       <footer className="gz-rahmen gz-fuss">
         <p>{texte.fussnoten[1]}</p>
-        <FussLinks texte={texte} />
+        <FussLinks texte={texte} sprache={sprache} />
       </footer>
     </DossierKontext.Provider>
   );

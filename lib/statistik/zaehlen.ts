@@ -30,7 +30,7 @@ const SEITEN = [
   /^\/dossier\/[a-z0-9-]{1,80}$/,
   /^\/dossiers$/,
   /^\/newsletter(\/[a-z-]{1,30})?$/,
-  /^\/(so-arbeiten-wir|impressum|datenschutz|nutzungsbedingungen)$/,
+  /^\/(zyklon|so-arbeiten-wir|presse|impressum|datenschutz|nutzungsbedingungen)$/,
 ];
 
 /** Pfad ohne Sprachpräfix; unbekannte Pfade werden zu „andere“ (keine beliebigen Schlüssel in der Datenbank). */
@@ -63,7 +63,7 @@ const QUELLEN: [RegExp, string][] = [
 ];
 
 /** Kennzeichen ?via=… in Links aus eigenen Kanälen; nur bekannte Werte, sonst nichts. */
-const VIA: Record<string, string> = { whatsapp: 'WhatsApp', newsletter: 'Newsletter' };
+const VIA: Record<string, string> = { whatsapp: 'WhatsApp', telegram: 'Telegram', youtube: 'YouTube', rss: 'RSS', newsletter: 'Newsletter' };
 
 export function herkunftAusVia(via: unknown): string | undefined {
   return typeof via === 'string' ? VIA[via.toLowerCase()] : undefined;

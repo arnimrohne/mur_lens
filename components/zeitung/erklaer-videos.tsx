@@ -1,46 +1,48 @@
+'use client';
+
 import Image from 'next/image';
+import { useState } from 'react';
 
 import { dossierZiel } from '@/lib/zeitung/dossiers';
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import type { Dossier, Sprache } from '@/lib/zeitung/types';
 
 const TITEL: Record<Sprache, string> = { de: 'Gazet Morisyen erklärt', fr: 'Gazet Morisyen explique', en: 'Gazet Morisyen explains' };
-const UNTER: Record<Sprache, string> = {
-  de: 'Hintergründe in wenigen Minuten – als Video',
-  fr: "Le contexte en quelques minutes – en vidéo",
-  en: 'The background in a few minutes – on video',
+const ALLE: Record<Sprache, (n: number) => string> = {
+  de: (n) => `Alle ${n} Erklärvideos zeigen`,
+  fr: (n) => `Voir les ${n} vidéos`,
+  en: (n) => `Show all ${n} videos`,
 };
+const ZUERST = 3;
 
-/** Unsere Lernvideos als Leiste mit eigenen Vorschaubildern; Klick öffnet das Dossier beim Video. */
+/** Unsere Lernvideos als Liste neben der Sendung; Klick öffnet das Dossier beim Video. */
 export function ErklaerVideos({ dossiers, sprache }: { dossiers: Dossier[]; sprache: Sprache }) {
+  const [alle, setzeAlle] = useState(false);
   const mitVideo = dossiers
     .filter((d) => d.video?.youtube?.[sprache] || d.video?.youtube?.de)
     .sort((a, b) => Date.parse(b.stand) - Date.parse(a.stand));
   if (mitVideo.length === 0) return null;
   return (
     <section className="gz-erklaer" aria-labelledby="h-erklaer">
-      <div className="gz-erklaer-kopf">
-        <h2 id="h-erklaer" className="gz-abschnitt-titel">{TITEL[sprache]}</h2>
-        <span className="gz-erklaer-unter">{UNTER[sprache]}</span>
-      </div>
-      <div className="gz-erklaer-spur">
-        {mitVideo.map((d) => {
+      <h2 id="h-erklaer">{TITEL[sprache]}</h2>
+      <ul>
+        {(alle ? mitVideo : mitVideo.slice(0, ZUERST)).map((d) => {
           const bild = d.video?.vorschau?.[sprache] ?? d.video?.vorschau?.de;
           return (
-            <a key={d.id} className="gz-erklaer-karte" href={mitSprache(dossierZiel(d), sprache)}>
-              <span className="gz-erklaer-bild">
-                {bild ? (
-                  <Image src={bild} alt="" width={640} height={360} sizes="(max-width: 760px) 78vw, 340px" />
-                ) : (
-                  <span className={`gz-erklaer-platzhalter gz-farbe-${d.rubrik}`} />
-                )}
-                <span className="gz-play-gross" aria-hidden="true" />
-              </span>
-              <strong>{d.titel[sprache] || d.titel.de}</strong>
-            </a>
+            <li key={d.id}>
+              <a className="gz-erklaer-karte" href={mitSprache(dossierZiel(d), sprache)}>
+                <span className="gz-erklaer-bild">
+                  {bild && <Image src={bild} alt="" width={320} height={180} sizes="160px" />}
+                </span>
+                <strong>{d.titel[sprache] || d.titel.de}</strong>
+              </a>
+            </li>
           );
         })}
-      </div>
+      </ul>
+      {!alle && mitVideo.length > ZUERST && (
+        <button type="button" className="gz-textknopf" onClick={() => setzeAlle(true)}>{ALLE[sprache](mitVideo.length)}</button>
+      )}
     </section>
   );
 }

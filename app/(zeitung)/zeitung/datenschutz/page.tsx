@@ -56,6 +56,10 @@ export default function DatenschutzSeite() {
         gesetzt und nichts auf Ihrem Gerät gespeichert.
       </p>
       <p>
+        Links in unserem RSS-Feed, unseren Kanälen und YouTube-Beschreibungen tragen einen Zusatz wie
+        „?via=rss“; er dient nur dazu, die Herkunft eines Aufrufs in diesen Tagessummen zu zählen.
+      </p>
+      <p>
         Die Tagessummen werden bei Upstash, Inc. (Rechenzentrum Frankfurt am Main) als Auftragsverarbeiter
         gespeichert. Rechtsgrundlage ist unser berechtigtes Interesse an einer bedarfsgerechten Gestaltung des
         Angebots (Art. 6 Abs. 1 lit. f DSGVO).
@@ -99,6 +103,15 @@ export default function DatenschutzSeite() {
         Als Betreiber eines Kanals sehen wir weder Ihre Telefonnummer noch Ihren Namen; wir erhalten nur
         zusammengefasste Zahlen wie die Anzahl der Follower. Links aus dem Kanal tragen den Zusatz
         „?via=whatsapp“; er dient nur dazu, in unserer eigenen Zugriffsstatistik die Herkunft „WhatsApp“ zu zählen.
+      </p>
+
+      <h2 id="telegram">Telegram-Kanal</h2>
+      <p>
+        Dieselben Beiträge erscheinen automatisch in unserem öffentlichen Telegram-Kanal. Auf dieser Website ist der
+        Kanal nur verlinkt; es werden keine Inhalte oder Skripte von Telegram geladen. Erst wenn Sie dem Link folgen,
+        gelten die Datenschutzbestimmungen von Telegram (Telegram Messenger Inc.). Als Betreiber eines Kanals sehen wir
+        nur zusammengefasste Zahlen wie die Anzahl der Abonnenten. Links aus dem Kanal tragen den Zusatz
+        „?via=telegram“ für unsere eigene Zugriffsstatistik.
       </p>
 
       <h2>Externe Links und Videos</h2>

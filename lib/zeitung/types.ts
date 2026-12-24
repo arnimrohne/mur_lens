@@ -71,6 +71,8 @@ export interface Meldung {
   quellen: Quelle[];
   i18n: Partial<Record<Exclude<Sprache, 'de'>, MeldungUebersetzung>>;
   grafik?: Grafik;
+  /** Wichtigste belegte Zahl der Meldung für „Mauritius in Zahlen“ (auch ohne Balkendiagramm). */
+  kennzahl?: { wert: Mehrsprachig; text: Mehrsprachig };
 }
 
 export type ThemaStatus = 'aktiv' | 'archiv';

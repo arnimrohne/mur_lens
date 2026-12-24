@@ -5,6 +5,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 
 import { RubrikAbschnitt } from './rubrik-abschnitt';
 import { AktuelleSendung } from './aktuelle-sendung';
+import { Aufmacher } from './aufmacher';
+import { FolgenLeiste } from './folgen-leiste';
 import { ErklaerVideos } from './erklaer-videos';
 import { KennzahlLeiste } from './kennzahl-leiste';
 import { MeldungsKarte } from './meldungs-karte';
@@ -13,7 +15,7 @@ import { kennzahlen } from '@/lib/zeitung/kennzahlen';
 import { AnmeldeFormular } from '@/components/newsletter/anmelde-formular';
 import { ShopBanner } from './shop-banner';
 import { TickerBand } from './ticker-band';
-import { TopKacheln } from './top-kacheln';
+import { istZyklonTicker, ZYKLON_PFAD, ZYKLON_VERWEIS } from '@/lib/zeitung/zyklon';
 import { WetterLeiste } from './wetter-leiste';
 import { VideoAbschnitt } from './video-abschnitt';
 import { DossierKontext } from './dossier-kontext';
@@ -24,7 +26,7 @@ import { ZugeklapptesThema } from './zugeklapptes-thema';
 import { useAktiverAbschnitt } from '@/hooks/use-aktiver-abschnitt';
 import { useJetzt } from '@/hooks/use-jetzt';
 import { useZeitungSprache } from '@/hooks/use-zeitung-sprache';
-import { baueAusgabe } from '@/lib/zeitung/ausgabe';
+import { baueAusgabe, weitereThemen } from '@/lib/zeitung/ausgabe';
 import { DOSSIERS_PFAD } from '@/lib/zeitung/dossiers';
 import { SEITEN_NAME } from '@/lib/zeitung/seite';
 import { TEXTE } from '@/lib/zeitung/texte';
@@ -49,6 +51,8 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
   const ausgabe = useMemo(() => baueAusgabe(daten, jetzt, zeitzone), [daten, jetzt, zeitzone]);
   const texte = TEXTE[sprache];
   const { topThemen } = ausgabe;
+  const weitere = useMemo(() => weitereThemen(ausgabe, 4 - topThemen.length), [ausgabe, topThemen.length]);
+  const kopfWetter = wetter && `Port-Louis ${Math.round(wetter.aktuell.temperatur)}°, ${texte.wetter.arten[wetter.aktuell.art]}`;
   const zahlen = useMemo(() => kennzahlen(daten, dossiers, jetzt), [daten, dossiers, jetzt]);
   const karte = useMemo(() => kartenMeldungen(daten, jetzt), [daten, jetzt]);
 
@@ -97,7 +101,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
         <span /><span /><span /><span />
       </div>
       <div className="gz-rahmen" ref={kopfRef}>
-        <ZeitungKopf stand={daten.stand} sprache={sprache} texte={texte} waehleSprache={waehleSprache} hauptTitel />
+        <ZeitungKopf stand={daten.stand} sprache={sprache} texte={texte} waehleSprache={waehleSprache} hauptTitel heute={jetzt} wetter={kopfWetter} />
       </div>
 
       <nav className={kopfWeg ? 'gz-nav gz-nav-mit-logo' : 'gz-nav'} aria-label={texte.rubrikenLabel}>
@@ -112,19 +116,29 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
         </div>
       </nav>
 
-      <main className="gz-rahmen">
+      <main className="gz-rahmen gz-start">
         <FeiertagHinweis dossiers={dossiers} jetzt={jetzt} sprache={sprache} texte={texte} />
-        {daten.ticker && <TickerBand ticker={daten.ticker} sprache={sprache} texte={texte} />}
+        {daten.ticker && (
+          <TickerBand
+            ticker={daten.ticker}
+            sprache={sprache}
+            texte={texte}
+            mehr={istZyklonTicker(daten.ticker) ? { href: mitSprache(ZYKLON_PFAD, sprache), text: ZYKLON_VERWEIS[sprache] } : undefined}
+          />
+        )}
         {topThemen.length === 0 && ausgabe.archiv.length === 0 && <p className="gz-notiz">{texte.leer}</p>}
-        {topThemen.length > 0 && <TopKacheln themen={topThemen} sprache={sprache} texte={texte} />}
+        {topThemen.length > 0 && <Aufmacher themen={topThemen} weitere={weitere} sprache={sprache} texte={texte} />}
+        <FolgenLeiste sprache={sprache} newsletter={newsletterBereit} />
         <KennzahlLeiste zahlen={zahlen} sprache={sprache} />
-        {wetter && <WetterLeiste wetter={wetter} sprache={sprache} texte={texte} jetzt={jetzt} />}
-        <AktuelleSendung sendung={sendung} sprache={sprache} texte={texte} />
-        <ErklaerVideos dossiers={dossiers} sprache={sprache} />
-        <MeldungsKarte karte={karte} sprache={sprache} texte={texte} jetzt={jetzt} />
+        <MeldungsKarte karte={karte} sprache={sprache} texte={texte} />
+        <div className="gz-filme">
+          <AktuelleSendung sendung={sendung} sprache={sprache} texte={texte} />
+          <ErklaerVideos dossiers={dossiers} sprache={sprache} />
+        </div>
         {ausgabe.rubriken.map((block) => (
           <RubrikAbschnitt key={block.rubrik} block={block} sprache={sprache} texte={texte} jetzt={jetzt} />
         ))}
+        {wetter && <WetterLeiste wetter={wetter} sprache={sprache} texte={texte} jetzt={jetzt} />}
         <VideoAbschnitt videos={daten.videos} sprache={sprache} texte={texte} />
         {ausgabe.archiv.length > 0 && (
           <section className="gz-archiv" id="archiv">

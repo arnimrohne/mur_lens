@@ -1,6 +1,7 @@
+import { feedPfad } from '@/lib/zeitung/feed';
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import type { Sprache } from '@/lib/zeitung/types';
-import { WHATSAPP_KANAL, YOUTUBE_KANAL } from '@/lib/zeitung/seite';
+import { TELEGRAM_KANAL_LINK, WHATSAPP_KANAL, YOUTUBE_KANAL } from '@/lib/zeitung/seite';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 
 interface FussLinksProps {
@@ -30,23 +31,44 @@ function WhatsAppSymbol() {
   );
 }
 
+const TELEGRAM_TEXT: Record<Sprache, string> = {
+  de: 'Telegram-Kanal',
+  fr: 'Chaîne Telegram (en allemand)',
+  en: 'Telegram channel (in German)',
+};
+
+/** Schlichter Papierflieger im Telegram-Blau. */
+function TelegramSymbol() {
+  return (
+    <svg className="gz-yt-symbol" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <circle cx="12" cy="12" r="10" fill="#2AABEE" />
+      <path d="M6.2 11.6l9.9-3.9c.5-.2.9.1.8.7l-1.7 8c-.1.5-.5.7-.9.4l-2.6-1.9-1.3 1.2c-.1.1-.3.2-.5.2l.2-2.7 4.8-4.4c.2-.2 0-.3-.3-.1l-5.9 3.7-2.5-.8c-.6-.2-.6-.6 0-.9z" fill="#FFFFFF" />
+    </svg>
+  );
+}
+
 const WHATSAPP_TEXT: Record<Sprache, string> = {
   de: 'WhatsApp-Kanal',
   fr: 'Chaîne WhatsApp (en allemand)',
   en: 'WhatsApp channel (in German)',
 };
 
+const ZYKLON: Record<Sprache, string> = { de: 'Zyklon-Lage', fr: 'Cyclones', en: 'Cyclone watch' };
 const SO_ARBEITEN_WIR: Record<Sprache, string> = { de: 'So arbeiten wir', fr: 'Notre méthode', en: 'How we work' };
+const PRESSE: Record<Sprache, string> = { de: 'Presse', fr: 'Presse', en: 'Press' };
 
 /** Fußzeilen-Links: Impressum, Datenschutz, Nutzungsbedingungen, YouTube- und WhatsApp-Kanal, Newsletter. */
 export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLinksProps) {
   return (
     <p className="gz-fuss-links">
+      <a href={mitSprache('/zyklon', sprache)}>{ZYKLON[sprache]}</a>
       <a href={mitSprache('/so-arbeiten-wir', sprache)}>{SO_ARBEITEN_WIR[sprache]}</a>
+      <a href={mitSprache('/presse', sprache)}>{PRESSE[sprache]}</a>
       <a href="/impressum">{texte.impressum}</a>
       <a href="/datenschutz">{texte.datenschutz}</a>
       <a href="/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
       {newsletter && <a href={mitSprache('/newsletter', sprache)}>Newsletter</a>}
+      <a href={feedPfad(sprache)} type="application/rss+xml">RSS</a>
       {YOUTUBE_KANAL && (
         <a className="gz-yt-link" href={YOUTUBE_KANAL} rel="noopener">
           <YouTubeSymbol />
@@ -57,6 +79,12 @@ export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLin
         <a className="gz-yt-link" href={WHATSAPP_KANAL} rel="noopener">
           <WhatsAppSymbol />
           {WHATSAPP_TEXT[sprache]}
+        </a>
+      )}
+      {TELEGRAM_KANAL_LINK && (
+        <a className="gz-yt-link" href={TELEGRAM_KANAL_LINK} rel="noopener">
+          <TelegramSymbol />
+          {TELEGRAM_TEXT[sprache]}
         </a>
       )}
     </p>

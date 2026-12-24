@@ -45,6 +45,8 @@ export function sprachAlternativen(pfad: string, sprache: Sprache): NonNullable<
       en: mitSprache(pfad, 'en'),
       'x-default': mitSprache(pfad, 'de'),
     },
+    // RSS-Feed der Sprache, damit Feedreader ihn auf jeder Seite finden
+    types: { 'application/rss+xml': mitSprache('/feed.xml', sprache) },
   };
 }
 

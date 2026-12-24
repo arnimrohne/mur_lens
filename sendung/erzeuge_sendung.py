@@ -1556,6 +1556,166 @@ def abspann_video(sprache: str, tag: dt.date, ziel: Path) -> float:
     return dauer_von(ziel)
 
 
+# ----------------------------------------------------------------- Shorts (Hochformat, je ein Thema)
+
+SHORTS = True  # mit --ohne-shorts abschaltbar
+SHORTS_ANZAHL = 2  # Shorts je Sendung und Sprache (die ersten Themen der Sendung)
+SHORT_BREITE, SHORT_HOEHE = 1080, 1920
+SHORT_MAX_S = 170.0  # YouTube Shorts dürfen bis 3 Minuten lang sein
+SHORT_T = {
+    'de': {'mehr': 'Mehr dazu auf gazet.morisyen.de', 'sprechen': 'Mehr dazu auf gazet punkt morisyen punkt D E.',
+           'sendung': 'Ganze Sendung auf unserem Kanal', 'link': 'Zum Thema'},
+    'fr': {'mehr': 'Plus sur gazet.morisyen.de', 'sprechen': 'Plus de détails sur gazet point morisyen point D E.',
+           'sendung': 'Le journal complet sur notre chaîne', 'link': 'L’article'},
+    'en': {'mehr': 'More at gazet.morisyen.de', 'sprechen': 'More at gazet dot morisyen dot D E.',
+           'sendung': 'Full bulletin on our channel', 'link': 'Read more'},
+}
+
+
+def short_link(b: Beitrag, sprache: str) -> str:
+    praefix = '' if sprache == 'de' else f'/{sprache}'
+    return f'https://gazet.morisyen.de{praefix}/thema/{b.thema["id"]}?via=youtube'
+
+
+def bild_short(sprache: str, tag: dt.date, b: Beitrag, ziel: Path) -> None:
+    """Hochformat 1080×1920. Unten und rechts bleibt Platz für die Bedienelemente von YouTube Shorts."""
+    w, h, rand = SHORT_BREITE, SHORT_HOEHE, 70
+    innen = w - 2 * rand - 90  # rechts Platz für die Knöpfe (Like, Kommentar …)
+    bild = Image.new('RGB', (w, h), NAVY)
+    z = ImageDraw.Draw(bild)
+    for y in range(h):
+        t = y / h
+        z.line([0, y, w, y], fill=tuple(round(NAVY_HELL[i] + (NAVY_TIEF[i] - NAVY_HELL[i]) * t) for i in range(3)))
+    bild.paste(logo_weiss(1100, 0.05), (w - 760, 260), logo_weiss(1100, 0.05))
+    # Flaggenlinie oben
+    for i, farbe in enumerate(FLAGGE):
+        z.rectangle([round(i * w / 4), 0, round((i + 1) * w / 4), 12], fill=farbe)
+
+    # Kopf
+    bild.paste(logo_weiss(110), (rand, 90), logo_weiss(110))
+    z.text((rand + 135, 100), 'Gazet Morisyen', font=titel_schrift(48), fill=WEISS)
+    gesperrt(z, (rand + 137, 165), datum_anzeige(tag, sprache), mono(24, True), HELLBLAU, 0.08)
+
+    # Inhalt (Marken, Schlagzeile, Abbildung, Stichpunkte) auf eigener Ebene, dann senkrecht mittig setzen
+    oben_y, unten_y = 280, 1480  # darunter liegen Titel und Kanalname von YouTube
+    platz = unten_y - oben_y
+    ebene = Image.new('RGBA', (w, platz), (0, 0, 0, 0))
+    ze = ImageDraw.Draw(ebene)
+    y, x = 0, rand
+    if b.top:
+        x = marke(ze, (x, y), tx(sprache)['top'].upper(), ROT_TV, WEISS) + 12
+    rubrik = RUBRIKEN[sprache].get(b.thema.get('rubrik', ''), '')
+    if b.thema.get('ort'):
+        rubrik += f' · {b.thema["ort"]}'
+    if rubrik:
+        marke(ze, (x, y), kuerze_auf(ze, rubrik.upper(), mono(24, True), w - rand - x - 140),
+              SCHWARZ if b.top else ROT_TV, WEISS)
+    y = 80
+
+    titel = feld(b.update, 'titel', sprache)
+    for g in (88, 80, 72, 64, 58):
+        ft = titel_schrift(g)
+        zeilen = umbrechen(ze, titel, ft, innen)
+        if len(zeilen) <= 4:
+            break
+    zh = round(ft.size * 1.12)
+    for zeile in zeilen[:5]:
+        ze.text((rand, y), zeile, font=ft, fill=WEISS)
+        y += zh
+    y += 50
+
+    punkte = [p for p in (stichpunkte(b, sprache) or [kuerze(feld(b.update, 'text', sprache), 200)]) if p]
+
+    def punkte_hoehe(g: int) -> int:
+        fp = text_schrift(g)
+        return sum(len(umbrechen(ze, p, fp, innen - 56)) * round(g * 1.3) + round(g * 0.55) for p in punkte)
+
+    grafik = grafik_daten(b)
+    ort = None if grafik else kartenort(b)
+    abb = diagramm(grafik, sprache, 860, 620) if grafik else piktogramm(ort, sprache, 760, 600) if ort else None
+    if abb is not None and y + abb.height + 40 + punkte_hoehe(36) <= platz:
+        ebene.paste(abb, (rand + (innen - abb.width) // 2, y), abb)
+        y += abb.height + 40
+
+    g = next((g for g in (58, 54, 50, 46, 42, 38, 34) if y + punkte_hoehe(g) <= platz), 34)
+    fp, pzh = text_schrift(g), round(g * 1.3)
+    for p in punkte:
+        bl = umbrechen(ze, p, fp, innen - 56)
+        if y + len(bl) * pzh > platz:
+            break
+        q = round(g * 0.3)
+        my = y + round(pzh * 0.55)
+        ze.rectangle([rand, my - q // 2, rand + q, my + q // 2], fill=MINT)
+        for zeile in bl:
+            ze.text((rand + 56, y), zeile, font=fp, fill=WEISS)
+            y += pzh
+        y += round(g * 0.55)
+    versatz = oben_y + max(0, (platz - y) // 2)
+    bild.paste(ebene, (0, versatz), ebene)
+
+    # Website und Quellen (über dem Bereich, den YouTube überdeckt)
+    f = mono(34, True)
+    z.text((rand, 1530), SHORT_T[sprache]['mehr'].replace('gazet.morisyen.de', '').strip(), font=mono(26), fill=HELLBLAU)
+    z.text((rand, 1572), 'gazet.morisyen.de', font=f, fill=MINT)
+    quellen = [q.get('name', '') for q in b.update.get('quellen', []) if q.get('name')]
+    if quellen:
+        wort = tx(sprache)['quellen' if len(quellen) > 1 else 'quelle']
+        text = kuerze_auf(z, f'{wort}: ' + ' · '.join(dict.fromkeys(quellen)), mono(22), innen)
+        z.text((rand, 1630), text, font=mono(22), fill=HELLBLAU)
+    bild.save(ziel)
+
+
+def erzeuge_shorts(beitraege: list[Beitrag], sprache: str, tag: dt.date, sprecher: 'Sprecher', stimme_name: str,
+                   arbeit: Path, ausgabe: Path, stamm: str) -> list[str]:
+    """Shorts zu den ersten Themen der Sendung: Schlagzeile und Sprechertext, am Ende der Hinweis auf die Website."""
+    t, st = tx(sprache), SHORT_T[sprache]
+    fertig: list[str] = []
+    for b in beitraege:
+        if len(fertig) >= SHORTS_ANZAHL:
+            break
+        n = len(fertig) + 1
+        titel = feld(b.update, 'titel', sprache)
+        bild = arbeit / f'short-{n}.png'
+        ton = arbeit / f'short-{n}.wav'
+        bild_short(sprache, tag, b, bild)
+        dauer = sprecher.sprich(f'{titel.rstrip(".!?")}. {sprech_beitrag(b, sprache)} {st["sprechen"]}', ton)
+        if dauer > SHORT_MAX_S:
+            print(f'{sprache}: Short „{titel[:40]}“ zu lang ({dauer:.0f} s) – übersprungen', file=sys.stderr)
+            continue
+        name = f'{stamm}-short{n}'
+        ffmpeg('-loop', '1', '-framerate', '25', '-i', str(bild), '-i', str(ton),
+               '-c:v', 'libx264', '-tune', 'stillimage', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
+               '-r', '25', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2', '-shortest',
+               '-movflags', '+faststart', str(ausgabe / f'{name}.mp4'))
+        quellen = [f'• {q.get("name", "")}: {q.get("url", "")}' for q in b.update.get('quellen', [])]
+        beschreibung = '\n'.join([
+            kuerze(feld(b.update, 'text', sprache), 300),
+            '',
+            f'{st["link"]}: {short_link(b, sprache)}',
+            f'{st["sendung"]}.',
+            '',
+            *([f'{t["quellen"]}:', *quellen, ''] if quellen else []),
+            t['ki'].format(stimme=stimme_name),
+            t['impressum'],
+            '',
+            '#Shorts #Mauritius',
+        ])
+        ohne_klammern = str.maketrans({'<': '‹', '>': '›'})
+        kurz_titel = titel if len(titel) <= 88 else titel[:87].rsplit(' ', 1)[0] + '…'
+        (ausgabe / f'{name}-short.json').write_text(json.dumps({
+            'sprache': sprache,
+            'datum': tag.isoformat(),
+            'thema': b.thema['id'],
+            'video': f'{name}.mp4',
+            'titel': f'{kurz_titel} #Shorts'.translate(ohne_klammern)[:100],
+            'beschreibung': beschreibung.translate(ohne_klammern)[:4900],
+            'tags': ['Mauritius', 'Maurice', 'Shorts', 'Nachrichten', 'actualités', 'news', 'Gazet Morisyen'],
+        }, ensure_ascii=False, indent=1), encoding='utf-8')
+        print(f'{sprache}: Short {n} – {titel[:60]} ({dauer:.0f} s)', file=sys.stderr, flush=True)
+        fertig.append(name)
+    return fertig
+
+
 def zeitmarke(sekunden: float) -> str:
     s = int(sekunden)
     return f'{s // 60:02d}:{s % 60:02d}'
@@ -1707,8 +1867,10 @@ def erzeuge(daten: dict, sprache: str, stimmen: Path, ausgabe: Path, jetzt: dt.d
         'tags': ['Mauritius', 'Maurice', 'Nachrichten', 'actualités', 'news', 'Port-Louis', 'Rodrigues',
                  'Gazet Morisyen'],
     }, ensure_ascii=False, indent=1), encoding='utf-8')
+    shorts = erzeuge_shorts(beitraege, sprache, tag, sprecher, stimme_name, arbeit, ausgabe, stamm) if SHORTS else []
     shutil.rmtree(arbeit, ignore_errors=True)
-    return {'sprache': sprache, 'video': str(video), 'dauer_s': round(start, 1), 'themen': len(beitraege)}
+    return {'sprache': sprache, 'video': str(video), 'dauer_s': round(start, 1), 'themen': len(beitraege),
+            'shorts': len(shorts)}
 
 
 def main() -> int:
@@ -1720,9 +1882,11 @@ def main() -> int:
     p.add_argument('--jetzt', help='ISO-Zeit, Standard: jetzt')
     p.add_argument('--format', choices=['tag', 'woche'], default='tag',
                    help='tag = Tagesnachrichten (24 Stunden), woche = zweimal pro Woche (seit der letzten Sendung)')
+    p.add_argument('--ohne-shorts', action='store_true', help='keine Shorts (Hochformat) erzeugen')
     a = p.parse_args()
-    global FORMAT
+    global FORMAT, SHORTS
     FORMAT = a.format
+    SHORTS = not a.ohne_shorts
 
     daten = json.loads(a.daten.read_text(encoding='utf-8'))
     jetzt = iso(a.jetzt) if a.jetzt else dt.datetime.now(dt.timezone.utc)
