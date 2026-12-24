@@ -1,18 +1,66 @@
 {
  "schema": 1,
- "stand": "2026-12-24T06:10:00+04:00",
- "laeufe": 161,
+ "stand": "2026-12-24T09:37:00+04:00",
+ "laeufe": 162,
  "topics": [
   {
    "id": "kuestenradar-ueberwachung",
    "rubrik": "politik",
-   "titel": "Neues Radarsystem überwacht die Küsten von Mauritius",
+   "titel": "Küstenradar: sieben Stationen, bezahlt mit Hilfe aus Japan",
    "status": "aktiv",
    "erstellt": "2026-12-22T12:00:00+04:00",
-   "aktualisiert": "2026-12-22T12:00:00+04:00",
+   "aktualisiert": "2026-12-23T12:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-23T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Küstenradar: sieben Stationen, bezahlt mit Hilfe aus Japan",
+     "text": "Das neue Radarsystem hat sieben Stationen. Sie stehen auf Rodrigues, in Le Morne, Pointe-du-Diable, Gris-Gris, Grand-Gaube und Albion sowie auf Saint-Brandon. Japan unterstützt das Projekt mit 1,5 Milliarden Yen. Es ersetzt eine Anlage, die 2010 mit Hilfe Indiens gebaut wurde.\n\nPremierminister Navin Ramgoolam sieht im jüngsten Drogenfund auf See einen Erfolg der neuen Strukturen bei der Küstenwache. Zugleich mahnt er, dass Radarbilder allein nicht genügen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/zone-economique-exclusive-saisie-de-331-kilos-de-drogue-le-pm-les-retombees-de-la-mise-en-place-dune-structure/726493/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Radars côtiers : sept stations financées avec l’aide du Japon",
+       "text": "Le nouveau système compte sept stations radar : à Rodrigues, au Morne, à Pointe-du-Diable, à Gris-Gris, à Grand-Gaube, à Albion et à Saint-Brandon. Le Japon soutient le projet à hauteur de 1,5 milliard de yens. Il remplace une installation mise en place en 2010 avec l’aide de l’Inde.\n\nLe Premier ministre Navin Ramgoolam voit dans la récente saisie de drogue en mer un résultat de la nouvelle organisation des garde-côtes. Il prévient toutefois que les images radar ne suffisent pas à elles seules."
+      },
+      "en": {
+       "titel": "Coastal radar: seven stations, funded with help from Japan",
+       "text": "The new system has seven radar stations: on Rodrigues, at Le Morne, Pointe-du-Diable, Gris-Gris, Grand-Gaube and Albion, and on Saint-Brandon. Japan is supporting the project with 1.5 billion yen. It replaces an installation set up in 2010 with help from India.\n\nPrime Minister Navin Ramgoolam sees the recent drug seizure at sea as a result of the new structures in the coast guard. He also warns that radar images alone are not enough."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das neue Küstenradar von Mauritius besteht aus sieben Stationen, unter anderem auf Rodrigues und Saint-Brandon. Japan unterstützt das Projekt mit 1,5 Milliarden Yen. Es ersetzt eine Anlage aus dem Jahr 2010. Bereits am 22. Dezember hatte Premierminister Navin Ramgoolam das System eingeweiht.",
+       "stichpunkte": [
+        "7 Stationen, auch auf Rodrigues und Saint-Brandon",
+        "Japan gibt 1,5 Mrd. Yen dazu",
+        "Ersatz für eine Anlage von 2010"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le nouveau radar côtier de Maurice compte sept stations, notamment à Rodrigues et à Saint-Brandon. Le Japon soutient le projet à hauteur de 1,5 milliard de yens. Il remplace une installation de 2010. Déjà le 22 décembre, le Premier ministre Navin Ramgoolam avait inauguré le système.",
+       "stichpunkte": [
+        "7 stations, dont Rodrigues et Saint-Brandon",
+        "Le Japon apporte 1,5 milliard de yens",
+        "Remplace une installation de 2010"
+       ]
+      },
+      "en": {
+       "sprechtext": "The new coastal radar of Mauritius consists of seven stations, including on Rodrigues and Saint-Brandon. Japan is supporting the project with 1.5 billion yen. It replaces an installation from 2010. Already on 22 December, Prime Minister Navin Ramgoolam had inaugurated the system.",
+       "stichpunkte": [
+        "7 stations, including Rodrigues and Saint-Brandon",
+        "Japan contributes 1.5 billion yen",
+        "Replaces an installation from 2010"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-22T12:00:00+04:00",
      "nurDatum": true,
@@ -318,13 +366,61 @@
   {
    "id": "betrug-falsche-polizisten",
    "rubrik": "justiz",
-   "titel": "Polizei warnt vor falschen Beamten, die Bußgelder eintreiben",
+   "titel": "Falscher Polizist auf WhatsApp: 31-Jähriger festgenommen",
    "status": "aktiv",
    "erstellt": "2026-12-23T14:43:00+04:00",
-   "aktualisiert": "2026-12-23T14:43:00+04:00",
-   "ort": "Mauritius",
+   "aktualisiert": "2026-12-24T07:20:00+04:00",
+   "ort": "Beau-Bassin–Rose-Hill",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-24T07:20:00+04:00",
+     "nurDatum": false,
+     "titel": "Falscher Polizist auf WhatsApp: 31-Jähriger festgenommen",
+     "text": "Die Polizei hat am Donnerstag in Camp-Levieux einen 31-Jährigen festgenommen. Er soll sich auf WhatsApp als Polizist ausgegeben und Geld für erfundene Verkehrsstrafen verlangt haben. Dabei soll er gefälschte Haftbefehle verschickt haben. In einem Fall flossen 6.500 Rupien. Der Mann sollte noch am selben Tag einem Gericht vorgeführt werden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/camp-levieux-un-homme-arrete-pour-setre-fait-passer-pour-un-policier-sur-whatsapp"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Faux policier sur WhatsApp : un homme de 31 ans arrêté",
+       "text": "La police a arrêté jeudi à Camp-Levieux un homme de 31 ans. Il est soupçonné de s’être fait passer pour un policier sur WhatsApp et d’avoir réclamé de l’argent pour des amendes routières fictives. Il aurait envoyé de faux mandats d’arrêt. Dans un cas, 6 500 roupies ont été versées. L’homme devait comparaître le jour même devant un tribunal."
+      },
+      "en": {
+       "titel": "Fake police officer on WhatsApp: man, 31, arrested",
+       "text": "Police arrested a 31-year-old man in Camp-Levieux on Thursday. He is suspected of posing as a police officer on WhatsApp and demanding money for invented traffic fines. He is said to have sent forged arrest warrants. In one case, Rs 6,500 was paid. The man was due to appear in court the same day."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei hat in Camp-Levieux einen 31-Jährigen festgenommen, der sich auf WhatsApp als Polizist ausgegeben haben soll. Er soll Geld für erfundene Verkehrsstrafen verlangt haben. In einem Fall wurden 6.500 Rupien gezahlt. Bereits am Mittwoch hatte die Polizei vor dieser Masche gewarnt.",
+       "stichpunkte": [
+        "Festnahme am Donnerstag in Camp-Levieux",
+        "Verdacht: Geld für erfundene Verkehrsstrafen verlangt",
+        "Gefälschte Haftbefehle über WhatsApp verschickt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police a arrêté à Camp-Levieux un homme de 31 ans soupçonné de s’être fait passer pour un policier sur WhatsApp. Il aurait réclamé de l’argent pour des amendes routières fictives. Dans un cas, 6 500 roupies ont été versées. Déjà mercredi, la police avait mis en garde contre cette escroquerie.",
+       "stichpunkte": [
+        "Arrestation jeudi à Camp-Levieux",
+        "Soupçon : argent réclamé pour des amendes fictives",
+        "Faux mandats d’arrêt envoyés par WhatsApp"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Camp-Levieux have arrested a 31-year-old man suspected of posing as a police officer on WhatsApp. He is said to have demanded money for invented traffic fines. In one case, 6,500 rupees was paid. Already on Wednesday, police had warned of this scam.",
+       "stichpunkte": [
+        "Arrest on Thursday in Camp-Levieux",
+        "Suspected of demanding money for invented fines",
+        "Forged arrest warrants sent via WhatsApp"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T14:43:00+04:00",
      "nurDatum": false,
@@ -1060,13 +1156,73 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "CEB erwartet am Mittwochabend neue Nachfragespitze",
+   "titel": "Stromausfälle am Mittwochabend: CEB nennt durchgebrannte Sicherungen als Ursache",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-23T16:45:00+04:00",
+   "aktualisiert": "2026-12-24T07:50:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-24T07:50:00+04:00",
+     "nurDatum": false,
+     "titel": "Stromausfälle am Mittwochabend: CEB nennt durchgebrannte Sicherungen als Ursache",
+     "text": "In mehreren Teilen von Mauritius ist am Mittwochabend der Strom ausgefallen. Die Nachfrage erreichte dabei eine Spitze von 605,6 Megawatt. Der Versorger CEB betont, dass er den Strom nicht gezielt abgeschaltet hat. An einigen Transformatoren seien Sicherungen durchgebrannt. Wegen der Hitze bittet er weiter um sparsamen Verbrauch.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/coupures-delectricite-le-ceb-ecarte-tout-delestage-malgre-un-pic-de-6056-mw"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Coupures mercredi soir : le CEB évoque des fusibles qui ont sauté",
+       "text": "Le courant a été coupé dans plusieurs régions de Maurice mercredi soir, alors que la demande atteignait un pic de 605,6 MW. Le CEB souligne qu’il n’a procédé à aucun délestage : des fusibles ont sauté sur certains transformateurs. En raison de la chaleur, il demande toujours de limiter la consommation."
+      },
+      "en": {
+       "titel": "Power cuts on Wednesday evening: CEB blames blown fuses",
+       "text": "Power went out in several parts of Mauritius on Wednesday evening as demand reached a peak of 605.6 MW. The supplier CEB stresses that it did not switch off power deliberately: fuses had blown at some transformers. Because of the heat, it continues to ask people to limit their consumption."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In mehreren Teilen von Mauritius ist am Mittwochabend der Strom ausgefallen. Der Versorger CEB hat nach eigenen Angaben nicht gezielt abgeschaltet. An einigen Transformatoren seien Sicherungen durchgebrannt. Die Nachfrage lag am Abend bei 605,6 Megawatt. Bereits am Dienstag war ein Rekord von 606 Megawatt gemessen worden.",
+       "stichpunkte": [
+        "Ausfälle am Mittwochabend in mehreren Regionen",
+        "CEB: keine gezielten Abschaltungen",
+        "Durchgebrannte Sicherungen an Transformatoren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le courant a été coupé dans plusieurs régions de Maurice mercredi soir. Le CEB assure n’avoir procédé à aucun délestage. Des fusibles ont sauté sur certains transformateurs. La demande atteignait 605,6 mégawatts dans la soirée. Déjà mardi, un record de 606 mégawatts avait été enregistré.",
+       "stichpunkte": [
+        "Coupures mercredi soir dans plusieurs régions",
+        "CEB : aucun délestage",
+        "Des fusibles ont sauté sur des transformateurs"
+       ]
+      },
+      "en": {
+       "sprechtext": "Power went out in several parts of Mauritius on Wednesday evening. The supplier CEB says it did not switch off power deliberately. Fuses had blown at some transformers. Demand stood at 605.6 megawatts in the evening. Already on Tuesday, a record of 606 megawatts had been measured.",
+       "stichpunkte": [
+        "Power cuts on Wednesday evening in several areas",
+        "CEB: no deliberate load shedding",
+        "Blown fuses at transformers"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "605,6 MW",
+       "fr": "605,6 MW",
+       "en": "605.6 MW"
+      },
+      "text": {
+       "de": "Stromnachfrage auf Mauritius, Spitze am Abend des 23. Dezember",
+       "fr": "pic de la demande d’électricité à Maurice le soir du 23 décembre",
+       "en": "peak electricity demand in Mauritius on the evening of 23 December"
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T16:45:00+04:00",
      "nurDatum": false,
@@ -4805,12 +4961,60 @@
   },
   {
    "id": "vision-2050",
-   "aktualisiert": "2026-11-26T12:00:00+04:00",
+   "aktualisiert": "2026-12-24T09:37:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "archiv",
-   "titel": "„Mauritius Vision 2050“: Entwicklungsplan soll 2027 fertig sein",
+   "status": "aktiv",
+   "titel": "Zehn-Punkte-Plan soll Entwicklungsziele ab 2027 umsetzen",
    "updates": [
+    {
+     "zeit": "2026-12-24T09:37:00+04:00",
+     "nurDatum": false,
+     "titel": "Zehn-Punkte-Plan soll Entwicklungsziele ab 2027 umsetzen",
+     "text": "Das Ministerium für Finanzdienstleistungen und Wirtschaftsplanung hat einen Zehn-Punkte-Plan ausgearbeitet. Er soll die Ziele der „Vision 2050“ laut Regierung in konkrete Ergebnisse für Haushalte und Unternehmen übersetzen. Für jede Maßnahme werden Ziele für 2027 bis 2030, Projekte, Kosten und Zuständigkeiten festgelegt.\n\nDer Plan wird Teil des nationalen Entwicklungsplans 2035, der bereits vorbereitet wird. Welche zehn Punkte er enthält, geht aus der Mitteilung nicht hervor.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3448"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Un plan en dix points pour concrétiser le développement dès 2027",
+       "text": "Le ministère des Services financiers et de la Planification économique a élaboré un plan en dix points. Selon le gouvernement, il doit traduire les objectifs de la « Vision 2050 » en résultats concrets pour les ménages et les entreprises. Chaque mesure sera assortie d’objectifs pour 2027-2030, de projets, de coûts et de responsabilités.\n\nLe plan fera partie du plan national de développement 2035, déjà en préparation. Le communiqué ne détaille pas les dix points."
+      },
+      "en": {
+       "titel": "Ten-point plan to put development goals into practice from 2027",
+       "text": "The Ministry of Financial Services and Economic Planning has drawn up a ten-point plan. According to the government, it is meant to turn the goals of “Vision 2050” into tangible results for households and businesses. Each measure will be given targets for 2027 to 2030, projects, costs and responsibilities.\n\nThe plan will be part of the National Development Plan 2035, which is already being prepared. The statement does not say what the ten points are."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung von Mauritius will ihre langfristigen Entwicklungsziele mit einem Zehn-Punkte-Plan umsetzen. Er soll bis 2030 spürbare Ergebnisse für Haushalte und Unternehmen bringen. Jede Maßnahme bekommt Ziele, Kosten und Zuständigkeiten. Bisher war bekannt, dass der Entwicklungsplan im ersten Quartal 2027 fertig sein soll.",
+       "stichpunkte": [
+        "Zehn-Punkte-Plan mit Zielen für 2027 bis 2030",
+        "Kosten und Zuständigkeiten je Maßnahme",
+        "Teil des nationalen Entwicklungsplans 2035"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement mauricien veut concrétiser ses objectifs de développement à long terme avec un plan en dix points. Il doit apporter des résultats tangibles aux ménages et aux entreprises d’ici 2030. Chaque mesure aura des objectifs, des coûts et des responsables. Jusqu’ici, on savait que le plan de développement devait être prêt au premier trimestre 2027.",
+       "stichpunkte": [
+        "Dix points avec des objectifs pour 2027-2030",
+        "Coûts et responsabilités pour chaque mesure",
+        "Intégré au plan national de développement 2035"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government of Mauritius wants to put its long-term development goals into practice with a ten-point plan. It is meant to bring tangible results for households and businesses by 2030. Each measure will be given targets, costs and responsibilities. Previously, it was known that the development plan should be ready in the first quarter of 2027.",
+       "stichpunkte": [
+        "Ten-point plan with targets for 2027 to 2030",
+        "Costs and responsibilities for each measure",
+        "Part of the National Development Plan 2035"
+       ]
+      }
+     }
+    },
     {
      "i18n": {
       "en": {
@@ -4833,7 +5037,9 @@
      "titel": "„Mauritius Vision 2050“: Entwicklungsplan soll 2027 fertig sein",
      "zeit": "2026-11-26T12:00:00+04:00"
     }
-   ]
+   ],
+   "ort": "Mauritius",
+   "gewicht": 3
   },
   {
    "id": "wasserkrise",
@@ -11912,13 +12118,73 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "36,9 Grad in Riche-Terre: Hitze hält bis Samstag an",
+   "titel": "Heiligabend mit bis zu 37 Grad an der Küste",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-23T12:30:00+04:00",
+   "aktualisiert": "2026-12-24T06:20:00+04:00",
    "ort": "Port-Louis",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-24T06:20:00+04:00",
+     "nurDatum": false,
+     "titel": "Heiligabend mit bis zu 37 Grad an der Küste",
+     "text": "An der Küste von Mauritius können die Temperaturen am heutigen 24. Dezember auf 34 bis 37 Grad steigen. Im zentralen Hochland erwartet der Wetterdienst 29 bis 32 Grad. Das sind rund 4 Grad mehr als üblich. Auch nachts kühlt es an der Küste nur auf 25 bis 27 Grad ab.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-le-mercure-grimpera-jusqua-37-degc-ce-jeudi"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Veille de Noël : jusqu’à 37 °C sur le littoral",
+       "text": "Sur le littoral mauricien, les températures peuvent atteindre 34 à 37 °C ce 24 décembre. Sur le plateau central, les services météo prévoient 29 à 32 °C. C’est environ 4 °C de plus que la normale. La nuit, le littoral ne descendra pas sous 25 à 27 °C."
+      },
+      "en": {
+       "titel": "Christmas Eve: up to 37°C on the coast",
+       "text": "On the coast of Mauritius, temperatures could reach 34 to 37°C today, 24 December. On the central plateau, the weather service expects 29 to 32°C. That is about 4°C above normal. Even at night, the coast will only cool to 25 to 27°C."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Heiligabend wird auf Mauritius sehr heiß. An der Küste sind bis zu 37 Grad möglich, im Hochland bis zu 32 Grad. Das ist rund vier Grad wärmer als üblich. Auch nachts bleibt es an der Küste bei mindestens 25 Grad. Bereits am Dienstag waren in Riche-Terre 36,9 Grad gemessen worden.",
+       "stichpunkte": [
+        "Küste: 34 bis 37 °C, Hochland: 29 bis 32 °C",
+        "Rund 4 °C über den üblichen Werten",
+        "Nachts an der Küste 25 bis 27 °C"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La veille de Noël sera très chaude à Maurice. Jusqu’à 37 degrés sont possibles sur le littoral et 32 degrés sur le plateau central. C’est environ quatre degrés de plus que la normale. Même la nuit, le littoral gardera au moins 25 degrés. Déjà mardi, 36,9 degrés avaient été relevés à Riche-Terre.",
+       "stichpunkte": [
+        "Littoral : 34 à 37 °C, plateau : 29 à 32 °C",
+        "Environ 4 °C au-dessus de la normale",
+        "La nuit, 25 à 27 °C sur le littoral"
+       ]
+      },
+      "en": {
+       "sprechtext": "Christmas Eve will be very hot in Mauritius. Up to 37 degrees are possible on the coast and up to 32 degrees on the central plateau. That is about four degrees warmer than usual. Even at night, the coast will stay at 25 degrees or more. Already on Tuesday, 36.9 degrees had been measured at Riche-Terre.",
+       "stichpunkte": [
+        "Coast: 34 to 37°C, plateau: 29 to 32°C",
+        "About 4°C above normal",
+        "25 to 27°C on the coast at night"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37 °C",
+       "fr": "37 °C",
+       "en": "37°C"
+      },
+      "text": {
+       "de": "sind am 24. Dezember laut Vorhersage an der Küste möglich",
+       "fr": "possibles sur le littoral le 24 décembre, selon la météo",
+       "en": "possible on the coast on 24 December, according to the forecast"
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T12:30:00+04:00",
      "nurDatum": false,
@@ -12740,10 +13006,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-24T06:10:00+04:00",
-  "de": "Die Wasserreserven sinken immer schneller: Der Stausee La Ferme ist nur noch zu 23,7 Prozent gefüllt, weitere Einschränkungen sind absehbar. Die Hitze mit Werten bis 36,9 Grad soll bis Samstag anhalten, der Energieminister ruft am Abend zum Stromsparen auf. In Port-Louis protestierten Beschäftigte von World Knits, die seit Monaten auf ihre Löhne warten.",
-  "fr": "Les réserves d’eau baissent de plus en plus vite : La Ferme n’est plus rempli qu’à 23,7 % et de nouvelles restrictions se profilent. La chaleur, avec des pointes à 36,9 °C, devrait durer jusqu’à samedi ; le ministre de l’Énergie appelle à économiser l’électricité le soir. À Port-Louis, des employés de World Knits, qui attendent leurs salaires depuis des mois, ont manifesté.",
-  "en": "Water reserves are falling faster and faster: La Ferme is only 23.7% full and further restrictions are likely. The heat, with highs of up to 36.9°C, is expected to last until Saturday, and the energy minister is asking people to save electricity in the evening. In Port-Louis, World Knits workers who have been waiting months for their wages held a protest."
+  "zeit": "2026-12-24T09:37:00+04:00",
+  "de": "In mehreren Regionen fiel am Mittwochabend der Strom aus. Laut CEB brannten Sicherungen an Transformatoren durch, gezielt abgeschaltet wurde nicht. Heute sind an der Küste bis zu 37 Grad möglich, und die Wasserreserven sinken weiter: La Ferme war am 22. Dezember nur noch zu 23,7 Prozent gefüllt.",
+  "fr": "Le courant a été coupé dans plusieurs régions mercredi soir. Selon le CEB, des fusibles ont sauté sur des transformateurs, sans délestage. Aujourd’hui, jusqu’à 37 °C sont possibles sur le littoral et les réserves d’eau continuent de baisser : La Ferme n’était plus rempli qu’à 23,7 % le 22 décembre.",
+  "en": "Power went out in several areas on Wednesday evening. According to the CEB, fuses blew at transformers; there was no deliberate load shedding. Up to 37°C is possible on the coast today, and water reserves continue to fall: La Ferme was only 23.7% full on 22 December."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
