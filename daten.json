@@ -1,8 +1,257 @@
 {
  "schema": 1,
- "stand": "2026-12-24T17:21:00+04:00",
- "laeufe": 165,
+ "stand": "2026-12-24T21:36:00+04:00",
+ "laeufe": 166,
  "topics": [
+  {
+   "id": "strassen-curepipe",
+   "rubrik": "alltag",
+   "titel": "Curepipe: Fahrer klagen über Schlaglöcher und fehlende Gehwege",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T19:45:00+04:00",
+   "aktualisiert": "2026-12-24T19:45:00+04:00",
+   "ort": "Curepipe",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-24T19:45:00+04:00",
+     "nurDatum": false,
+     "titel": "Curepipe: Fahrer klagen über Schlaglöcher und fehlende Gehwege",
+     "text": "Zwei Berufsfahrer beklagen den Zustand der Straßen in Curepipe. Sie berichten von tiefen Schlaglöchern und von Autos, die an der Polizeiwache und an Fußgängerüberwegen die Sicht versperren. An der Straße Richtung Camp Caval und Robinson fehlten Gehwege, Fußgänger müssten auf der Fahrbahn laufen. ION News hat den Behörden angeboten, sich dazu zu äußern.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/curepipe-les-chauffeurs-tirent-la-sonnette-dalarme-face-a-la-degradation-des-routes/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Curepipe : des chauffeurs dénoncent nids-de-poule et trottoirs absents",
+       "text": "Deux chauffeurs professionnels se plaignent de l’état des routes à Curepipe. Ils parlent de nids-de-poule profonds et de voitures garées près du poste de police et des passages piétons, qui gênent la visibilité. Sur la route de Camp Caval et Robinson, l’absence de trottoirs obligerait les piétons à marcher sur la chaussée. ION News propose aux autorités un droit de réponse."
+      },
+      "en": {
+       "titel": "Curepipe: drivers complain of potholes and missing pavements",
+       "text": "Two professional drivers have complained about the state of the roads in Curepipe. They describe deep potholes and cars parked near the police station and pedestrian crossings that block the view. On the road towards Camp Caval and Robinson there are said to be no pavements, forcing pedestrians to walk in the road. ION News has offered the authorities a right of reply."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Curepipe beklagen Berufsfahrer den Zustand der Straßen. Sie berichten von tiefen Schlaglöchern. Geparkte Autos versperrten an Übergängen die Sicht. Auf der Straße nach Camp Caval fehlten Gehwege. Deshalb müssten Fußgänger auf der Fahrbahn laufen.",
+       "stichpunkte": [
+        "Tiefe Schlaglöcher gemeldet",
+        "Parkende Autos versperren die Sicht",
+        "Fußgänger müssen auf der Fahrbahn laufen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Curepipe, des chauffeurs professionnels dénoncent l’état des routes. Ils parlent de nids-de-poule profonds. Des voitures garées gêneraient la visibilité près des passages piétons. Sur la route de Camp Caval, il n’y aurait pas de trottoirs. Les piétons devraient donc marcher sur la chaussée.",
+       "stichpunkte": [
+        "Des nids-de-poule profonds signalés",
+        "Des voitures garées gênent la visibilité",
+        "Des piétons contraints de marcher sur la route"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Curepipe, professional drivers are complaining about the state of the roads. They describe deep potholes. Parked cars are said to block the view at crossings. On the road to Camp Caval there are reportedly no pavements. Pedestrians therefore have to walk in the road.",
+       "stichpunkte": [
+        "Deep potholes reported",
+        "Parked cars block the view",
+        "Pedestrians forced to walk in the road"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "feuerwerk-tierschutz-2026",
+   "rubrik": "alltag",
+   "titel": "Feuerwerk: Tierschützer raten, Haustiere im Haus zu lassen",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T18:36:00+04:00",
+   "aktualisiert": "2026-12-24T18:36:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-24T18:36:00+04:00",
+     "nurDatum": false,
+     "titel": "Feuerwerk: Tierschützer raten, Haustiere im Haus zu lassen",
+     "text": "Knaller und Feuerwerk können Tiere in Panik versetzen. Darauf weist die Organisation NouZanimo hin. Hunde und Katzen könnten weglaufen, sich verletzen oder überfahren werden, auch Vögel, Pferde und Rinder seien betroffen.\n\nIhr Rat: Haustiere in einem ruhigen Raum im Haus halten, bei ihnen bleiben und Musik oder Fernseher einschalten. Hunde sollten draußen nicht angebunden sein.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/petards-et-feux-dartifice-audrey-hardy-appelle-proteger-les-animaux"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Feux d’artifice : gardez vos animaux à l’intérieur, conseille une ONG",
+       "text": "Les pétards et les feux d’artifice peuvent paniquer les animaux, rappelle l’organisation NouZanimo. Chiens et chats risquent de s’enfuir, de se blesser ou d’être renversés ; oiseaux, chevaux et bovins souffrent aussi.\n\nSes conseils : garder les animaux dans une pièce calme, rester près d’eux et mettre de la musique ou la télévision. Les chiens ne devraient pas être attachés dehors."
+      },
+      "en": {
+       "titel": "Fireworks: keep pets indoors, animal charity advises",
+       "text": "Firecrackers and fireworks can cause panic in animals, the organisation NouZanimo warns. Dogs and cats may run away, injure themselves or be hit by cars, and birds, horses and cattle are affected too.\n\nIts advice: keep pets in a quiet room indoors, stay with them and turn on music or the television. Dogs should not be tied up outside."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Feuerwerk kann Tiere in Panik versetzen. Davor warnt die Tierschutzorganisation NouZanimo. Haustiere sollten im Haus bleiben, am besten in einem ruhigen Raum. Musik oder Fernsehen hilft, den Lärm zu überdecken. Hunde sollten draußen nicht angebunden sein.",
+       "stichpunkte": [
+        "Haustiere im Haus in einem ruhigen Raum halten",
+        "Musik oder Fernseher überdeckt den Lärm",
+        "Hunde draußen nicht anbinden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les feux d’artifice peuvent paniquer les animaux. L’organisation NouZanimo le rappelle. Mieux vaut garder ses animaux à l’intérieur, dans une pièce calme. La musique ou la télévision aide à couvrir le bruit. Les chiens ne devraient pas être attachés dehors.",
+       "stichpunkte": [
+        "Garder les animaux dans une pièce calme",
+        "Musique ou télévision pour couvrir le bruit",
+        "Ne pas attacher les chiens dehors"
+       ]
+      },
+      "en": {
+       "sprechtext": "Fireworks can cause panic in animals. The organisation NouZanimo is warning about this. Pets should stay indoors, ideally in a quiet room. Music or television helps to cover the noise. Dogs should not be tied up outside.",
+       "stichpunkte": [
+        "Keep pets indoors in a quiet room",
+        "Music or television covers the noise",
+        "Do not tie dogs up outside"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "weihnachtseinkaeufe-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Weihnachtseinkäufe: Bonus kurbelt den Handel an, viele achten auf den Preis",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T19:00:00+04:00",
+   "aktualisiert": "2026-12-24T19:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-24T19:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Weihnachtseinkäufe: Bonus kurbelt den Handel an, viele achten auf den Preis",
+     "text": "Zum Jahresende geben die Menschen auf Mauritius besonders viel Geld aus. 2025 entfielen 29 Prozent der jährlichen Ausgaben der Haushalte auf das vierte Quartal, im ersten waren es 22 Prozent. Ein Grund ist der Jahresbonus.\n\nNach Einschätzung des Ökonomen Imrith Ramtohul wählen die Käufer wegen steigender Preise aber genauer aus. Laut einem Verbraucherverband legen manche Familien 5 bis 15 Prozent ihres Lohns für Notfälle zurück.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/consommation-de-fin-dannee-le-boni-stimule-les-achats-mais-les-menages-restent-prudents"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Achats de Noël : le boni dope le commerce, mais les ménages restent prudents",
+       "text": "C’est en fin d’année que les Mauriciens dépensent le plus. En 2025, 29 % des dépenses annuelles des ménages ont eu lieu au quatrième trimestre, contre 22 % au premier. Le boni de fin d’année y contribue.\n\nSelon l’économiste Imrith Ramtohul, la hausse des prix rend toutefois les acheteurs plus sélectifs. D’après une association de consommateurs, certaines familles épargnent entre 5 % et 15 % de leur salaire pour les imprévus."
+      },
+      "en": {
+       "titel": "Christmas shopping: bonus boosts trade, but many watch prices",
+       "text": "People in Mauritius spend the most at the end of the year. In 2025, 29% of annual household spending fell in the fourth quarter, compared with 22% in the first. The year-end bonus is one reason.\n\nAccording to economist Imrith Ramtohul, however, rising prices are making shoppers more selective. A consumer association says some families set aside 5% to 15% of their pay for emergencies."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Jahresende wird auf Mauritius besonders viel eingekauft. Fast ein Drittel der Jahresausgaben fällt in die letzten drei Monate. Der Jahresbonus trägt dazu bei. Wegen steigender Preise achten viele Käufer aber genauer darauf, was sie kaufen.",
+       "stichpunkte": [
+        "Jahresbonus sorgt für mehr Einkäufe",
+        "Käufer wählen wegen hoher Preise genauer aus",
+        "Manche Familien sparen 5 bis 15 % vom Lohn"
+       ]
+      },
+      "fr": {
+       "sprechtext": "En fin d’année, les Mauriciens achètent davantage. Près d’un tiers des dépenses annuelles a lieu au cours des trois derniers mois. Le boni de fin d’année y contribue. Mais avec la hausse des prix, beaucoup choisissent leurs achats avec plus de soin.",
+       "stichpunkte": [
+        "Le boni de fin d’année stimule les achats",
+        "Les acheteurs sont plus sélectifs face aux prix",
+        "Certaines familles épargnent 5 à 15 % du salaire"
+       ]
+      },
+      "en": {
+       "sprechtext": "At the end of the year, people in Mauritius shop more. Nearly a third of annual spending falls in the last three months. The year-end bonus contributes to this. But with prices rising, many shoppers are choosing more carefully.",
+       "stichpunkte": [
+        "Year-end bonus boosts shopping",
+        "Shoppers more selective as prices rise",
+        "Some families save 5 to 15% of their pay"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "29 %",
+       "fr": "29 %",
+       "en": "29%"
+      },
+      "text": {
+       "de": "der Haushaltsausgaben 2025 fielen in die Monate Oktober bis Dezember",
+       "fr": "des dépenses des ménages en 2025 : part d’octobre à décembre",
+       "en": "of 2025 household spending fell between October and December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Ausgaben der Haushalte 2025 nach Quartal",
+       "fr": "Dépenses des ménages en 2025 par trimestre",
+       "en": "Household spending in 2025 by quarter"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "29 %",
+        "fr": "29 %",
+        "en": "29%"
+       },
+       "text": {
+        "de": "der Haushaltsausgaben 2025 fielen in die Monate Oktober bis Dezember",
+        "fr": "des dépenses des ménages en 2025 : part d’octobre à décembre",
+        "en": "of 2025 household spending fell between October and December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 22,
+        "label": {
+         "de": "1. Quartal",
+         "fr": "1er trimestre",
+         "en": "Q1"
+        }
+       },
+       {
+        "wert": 23,
+        "label": {
+         "de": "2. Quartal",
+         "fr": "2e trimestre",
+         "en": "Q2"
+        }
+       },
+       {
+        "wert": 25,
+        "label": {
+         "de": "3. Quartal",
+         "fr": "3e trimestre",
+         "en": "Q3"
+        }
+       },
+       {
+        "wert": 29,
+        "hervor": true,
+        "label": {
+         "de": "4. Quartal",
+         "fr": "4e trimestre",
+         "en": "Q4"
+        }
+       }
+      ],
+      "quelle": "Défi Media"
+     }
+    }
+   ]
+  },
   {
    "id": "vermisste-arbeiterin-bangladesch",
    "rubrik": "soziales",
@@ -66,13 +315,61 @@
   {
    "id": "resistente-keime-krankenhaus",
    "rubrik": "soziales",
-   "titel": "Resistente Keime halten sich in Krankenhäusern über Jahre",
+   "titel": "Resistente Keime: Verbände beklagen zu wenig Personal für die Reinigung",
    "status": "aktiv",
    "erstellt": "2026-12-24T17:00:00+04:00",
-   "aktualisiert": "2026-12-24T17:00:00+04:00",
+   "aktualisiert": "2026-12-24T18:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-24T18:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Resistente Keime: Verbände beklagen zu wenig Personal für die Reinigung",
+     "text": "Vertreter von Ärzten und Pflegekräften sehen Mängel bei der Hygiene in öffentlichen Krankenhäusern. Es gebe zu wenig Reinigungspersonal, und zu viele Besucher seien gleichzeitig in den Krankensälen. Der Ärzteverband MHOA fordert mehr Personal und höchstens ein bis zwei Besucher je Patient.\n\nDie Pflegegewerkschaft bezweifelt, dass die eingekauften Desinfektionsmittel stark genug sind. Sie verlangt regelmäßige Kontrollen und Schulungen. Eine Stellungnahme des Ministeriums dazu lag uns nicht vor.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/hygiene-et-desinfection-le-manque-de-moyens-decrie"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Germes résistants : des syndicats dénoncent le manque de personnel de nettoyage",
+       "text": "Des représentants des médecins et des infirmiers relèvent des lacunes d’hygiène dans les hôpitaux publics. Le personnel de nettoyage serait trop peu nombreux et les salles accueilleraient trop de visiteurs à la fois. L’association de médecins MHOA demande des recrutements et une limite d’un ou deux visiteurs par patient.\n\nLe syndicat des infirmiers doute que les désinfectants achetés soient assez puissants. Il réclame des contrôles et des formations régulières. Nous n’avions pas connaissance d’une réaction du ministère à ce sujet."
+      },
+      "en": {
+       "titel": "Resistant germs: unions say hospitals lack cleaning staff",
+       "text": "Representatives of doctors and nurses see shortcomings in hygiene at public hospitals. They say there are too few cleaners and too many visitors on the wards at once. The doctors’ association MHOA wants more staff and a limit of one or two visitors per patient.\n\nThe nurses’ union questions whether the disinfectants purchased are strong enough. It is calling for regular checks and training. We had no response from the ministry on these points."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ärzte und Pflegekräfte beklagen Mängel bei der Hygiene in öffentlichen Krankenhäusern. Es fehle an Reinigungspersonal. Der Ärzteverband will die Zahl der Besucher auf ein bis zwei je Patient begrenzen. Die Pflegegewerkschaft bezweifelt, dass die Desinfektionsmittel stark genug sind. Zuvor war bekannt geworden, dass sich resistente Keime in einigen Abteilungen seit Jahren halten.",
+       "stichpunkte": [
+        "Zu wenig Personal für die Reinigung",
+        "Forderung: höchstens 1 bis 2 Besucher je Patient",
+        "Zweifel an den Desinfektionsmitteln"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Médecins et infirmiers dénoncent des lacunes d’hygiène dans les hôpitaux publics. Le personnel de nettoyage manquerait. L’association de médecins veut limiter les visites à une ou deux personnes par patient. Le syndicat des infirmiers doute de l’efficacité des désinfectants. Auparavant, on avait appris que des germes résistants persistent depuis des années dans certains services.",
+       "stichpunkte": [
+        "Trop peu de personnel de nettoyage",
+        "Demande : 1 à 2 visiteurs au plus par patient",
+        "Des doutes sur les désinfectants"
+       ]
+      },
+      "en": {
+       "sprechtext": "Doctors and nurses are complaining about hygiene shortcomings in public hospitals. They say there are not enough cleaners. The doctors’ association wants to limit visits to one or two people per patient. The nurses’ union doubts that the disinfectants are strong enough. Earlier, it emerged that resistant germs have persisted in some units for years.",
+       "stichpunkte": [
+        "Too few cleaning staff",
+        "Call for no more than 1 to 2 visitors per patient",
+        "Doubts about disinfectants"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T17:00:00+04:00",
      "nurDatum": false,
@@ -14280,10 +14577,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-24T17:21:00+04:00",
-  "de": "In mehreren öffentlichen Krankenhäusern halten sich resistente Keime seit Jahren, wie aus einem Leitfaden des Gesundheitsministeriums hervorgeht. Die Wasserversorgung in Plaines Wilhems hat sich laut Ministerium verbessert, seit an den Tamarind Falls wieder gepumpt wird. Wegen der Hitze gilt weiter der Aufruf, zwischen 18 und 22 Uhr Strom zu sparen.",
-  "fr": "Dans plusieurs hôpitaux publics, des germes résistants persistent depuis des années, selon un guide du ministère de la Santé. L’alimentation en eau des Plaines Wilhems s’est améliorée depuis la reprise du pompage à Tamarind Falls, d’après le ministère de l’Énergie. En raison de la chaleur, il est toujours demandé de limiter la consommation d’électricité entre 18 h et 22 h.",
-  "en": "Resistant germs have persisted for years in several public hospitals, according to a health ministry guide. Water supply in Plaines Wilhems has improved since pumping resumed at Tamarind Falls, the energy ministry says. Because of the heat, people are still asked to save electricity between 6 pm and 10 pm."
+  "zeit": "2026-12-24T21:36:00+04:00",
+  "de": "Heiligabend und Weihnachten bleiben heiß, bis zu 37 Grad sind möglich. An den Tamarind Falls wird wieder Wasser gepumpt, die Versorgung in Plaines Wilhems hat sich laut Ministerium verbessert. In öffentlichen Krankenhäusern halten sich resistente Keime seit Jahren, Ärzte und Pflegekräfte fordern mehr Personal.",
+  "fr": "La veille et le jour de Noël restent très chauds, avec jusqu’à 37 °C possibles. Le pompage a repris à Tamarind Falls et l’alimentation en eau des Plaines Wilhems s’est améliorée, selon le ministère. Dans les hôpitaux publics, des germes résistants persistent depuis des années ; médecins et infirmiers réclament plus de personnel.",
+  "en": "Christmas Eve and Christmas Day stay hot, with up to 37°C possible. Pumping has resumed at Tamarind Falls and water supply in Plaines Wilhems has improved, according to the ministry. Resistant germs have persisted for years in public hospitals; doctors and nurses are calling for more staff."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
