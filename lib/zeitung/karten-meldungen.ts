@@ -87,3 +87,34 @@ export function auseinander(lagen: { x: number; y: number }[], abstand: number):
   }
   return p;
 }
+
+export type Seite = 'links' | 'rechts';
+
+/** Geschätzte Schriftmaße in Prozent der Kartenbreite (14 px auf einer Handy-Karte mit rund 260 px). */
+const ZEICHEN = 2.9;
+const ZEILE = 7;
+const ABSTAND = 7;
+
+/**
+ * Ortsnamen neben den Punkten: Westküste links (über dem Meer), sonst rechts. Überdeckt ein Name einen anderen
+ * oder einen Punkt, wechselt er die Seite; passt er nirgends, bleibt er weg (undefined). Der erste Punkt hat Vorrang.
+ */
+export function beschriftung(lagen: { x: number; y: number }[], namen: string[]): (Seite | undefined)[] {
+  const felder: { x1: number; x2: number; y: number }[] = [];
+  return lagen.map(({ x, y }, i) => {
+    const breite = namen[i].length * ZEICHEN;
+    const wahl: Seite[] = x < 45 ? ['links', 'rechts'] : ['rechts', 'links'];
+    for (const seite of wahl) {
+      const x1 = seite === 'links' ? x - ABSTAND - breite : x + ABSTAND;
+      const feld = { x1, x2: x1 + breite, y };
+      const frei =
+        felder.every((f) => Math.abs(f.y - y) >= ZEILE || f.x2 <= feld.x1 || f.x1 >= feld.x2) &&
+        lagen.every((l, j) => j === i || Math.abs(l.y - y) >= ZEILE || l.x + 4 <= feld.x1 || l.x - 4 >= feld.x2);
+      if (frei) {
+        felder.push(feld);
+        return seite;
+      }
+    }
+    return undefined;
+  });
+}

@@ -76,6 +76,11 @@ export function tagLang(zeitpunkt: number, sprache: Sprache): string {
   );
 }
 
+/** Tag und Monat, z. B. „22. Dezember“. */
+export function tagKurz(zeitpunkt: number, sprache: Sprache): string {
+  return format(sprache, { day: 'numeric', month: 'long' }).format(new Date(zeitpunkt));
+}
+
 /** Uhrzeit (HH:MM) in Ortszeit Mauritius. */
 export function uhrzeit(iso: string, sprache: Sprache): string {
   return format(sprache, { hour: '2-digit', minute: '2-digit' }).format(new Date(Date.parse(iso)));

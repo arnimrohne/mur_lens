@@ -9,11 +9,6 @@ import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import type { Sprache } from '@/lib/zeitung/types';
 
 const TITEL: Record<Sprache, string> = { de: 'Mauritius in Zahlen', fr: 'Maurice en chiffres', en: 'Mauritius in numbers' };
-const ART: Record<Kennzahl['art'], Record<Sprache, string>> = {
-  aktuell: { de: 'Aktuell', fr: 'Actualité', en: 'Latest' },
-  feiertag: { de: 'Nächster Feiertag', fr: 'Prochain jour férié', en: 'Next public holiday' },
-  dossier: { de: 'Hintergrund', fr: 'Contexte', en: 'Background' },
-};
 
 /** Erste Zahl in einem Text („42,9 %“, „2.150 km“) als Wert, Nachkommastellen und Teile davor/danach. */
 function zerlege(text: string, sprache: Sprache) {
@@ -68,16 +63,18 @@ export function KennzahlLeiste({ zahlen, sprache }: { zahlen: Kennzahl[]; sprach
   if (zahlen.length === 0) return null;
   return (
     <section className="gz-zahlen" aria-labelledby="h-zahlen">
-      <h2 id="h-zahlen" className="gz-abschnitt-titel">{TITEL[sprache]}</h2>
+      <h2 id="h-zahlen" className="gz-nur-vorlesen">{TITEL[sprache]}</h2>
       <div className="gz-zahlen-raster">
-        {zahlen.map((k) => (
-          <a key={k.pfad + k.wert.de} className={`gz-zahl gz-zahl-${k.rubrik}`} href={mitSprache(k.pfad, sprache)}>
-            <KennzahlSymbol art={kennzahlSymbol(k)} />
-            <span className="gz-zahl-art">{ART[k.art][sprache]}</span>
-            <strong className="gz-zahl-wert"><ZaehlWert text={k.wert[sprache] || k.wert.de} sprache={sprache} /></strong>
-            <span className="gz-zahl-text">{k.text[sprache] || k.text.de}</span>
-          </a>
-        ))}
+        {zahlen.map((k) => {
+          const symbol = kennzahlSymbol(k);
+          return (
+            <a key={k.pfad + k.wert.de} className={`gz-zahl gz-zahl-${symbol === 'strom' ? 'strom' : k.rubrik}`} href={mitSprache(k.pfad, sprache)}>
+              <KennzahlSymbol art={symbol} />
+              <strong className="gz-zahl-wert"><ZaehlWert text={k.wert[sprache] || k.wert.de} sprache={sprache} /></strong>
+              <span className="gz-zahl-text">{k.text[sprache] || k.text.de}</span>
+            </a>
+          );
+        })}
       </div>
     </section>
   );

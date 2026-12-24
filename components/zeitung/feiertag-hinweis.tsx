@@ -18,15 +18,15 @@ export function FeiertagHinweis({ dossiers, jetzt, sprache, texte }: FeiertagHin
   const { feiertag, termin, wann } = hinweis;
   const marke = wann === 'heute' ? texte.feiertagHeute : texte.feiertagMorgen;
   return (
-    <aside className={wann === 'heute' ? 'gz-feiertag' : 'gz-feiertag gz-feiertag-vortag'} aria-label={marke}>
-      <span className="gz-feiertag-marke">{marke}</span>
-      <strong className="gz-feiertag-name">
-        {feiertag.name[sprache]}
-        {termin.hinweis && <span className="gz-feiertag-zusatz"> · {termin.hinweis[sprache]}</span>}
-      </strong>
-      <p>{feiertag.text[sprache]}</p>
-      <p className="gz-feiertag-geschlossen">{wann === 'heute' ? texte.feiertagGeschlossen : texte.feiertagGeschlossenMorgen}</p>
-      <a href={`${mitSprache(dossierPfad(FEIERTAGE_DOSSIER), sprache)}#${feiertagAnker(feiertag.id)}`}>{texte.feiertagMehr} →</a>
+    <aside className="gz-feiertag" aria-label={marke}>
+      <p>
+        <strong>
+          {marke}{sprache === 'fr' ? '\u00a0: ' : ': '}{feiertag.name[sprache]}
+          {termin.hinweis && ` (${termin.hinweis[sprache]})`}.
+        </strong>{' '}
+        {wann === 'heute' ? texte.feiertagGeschlossen : texte.feiertagGeschlossenMorgen}{' '}
+        <a href={`${mitSprache(dossierPfad(FEIERTAGE_DOSSIER), sprache)}#${feiertagAnker(feiertag.id)}`}>{texte.feiertagMehr}</a>
+      </p>
     </aside>
   );
 }

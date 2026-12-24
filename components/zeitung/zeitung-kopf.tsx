@@ -19,9 +19,13 @@ interface ZeitungKopfProps {
   waehleSprache: (sprache: Sprache) => void;
   /** Nur auf der Startseite ist der Zeitungsname die Hauptüberschrift; auf Unterseiten ist es deren Titel. */
   hauptTitel?: boolean;
+  /** Heutiges Datum (Startseite); ohne Angabe gilt der Tag des Stands. */
+  heute?: number;
+  /** Kurzes Wetter neben dem Datum, z. B. „Port-Louis 27°, Heiter“. */
+  wetter?: string;
 }
 
-export function ZeitungKopf({ stand, sprache, texte, waehleSprache, hauptTitel = false }: ZeitungKopfProps) {
+export function ZeitungKopf({ stand, sprache, texte, waehleSprache, hauptTitel = false, heute, wetter }: ZeitungKopfProps) {
   const Marke = hauptTitel ? 'h1' : 'p';
   const standZeit = Date.parse(stand);
 
@@ -54,7 +58,8 @@ export function ZeitungKopf({ stand, sprache, texte, waehleSprache, hauptTitel =
             texte.keineAusgabe
           ) : (
             <>
-              <b>{tagLang(standZeit, sprache)}</b>
+              <b>{tagLang(heute ?? standZeit, sprache)}</b>
+              {wetter && <span className="gz-kopf-wetter">{wetter}</span>}
               <br />
               <time dateTime={stand}>{texte.stand(zeitKurz(standZeit, sprache))}</time>
             </>
