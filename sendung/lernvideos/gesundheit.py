@@ -414,7 +414,7 @@ QUELLEN = [
 YOUTUBE = {
     'de': {
         'datei': 'lernvideo-gesundheit',
-        'titel': 'Gesundheitsversorgung auf Mauritius: Wie das System aufgebaut ist (Dez. 2026) | Gazet Morisyen erklärt',
+        'titel': 'Gesundheit auf Mauritius: Wie das System aufgebaut ist (Dez. 2026) | Gazet Morisyen erklärt',
         'text': ('Die meisten Menschen auf Mauritius gehen zuerst ins staatliche Krankenhaus. Wir erklären, wie das '
                  'Gesundheitssystem aufgebaut ist, wie viele Betten zur Verfügung stehen, was der Staat für kostenlose '
                  'Versorgung ausgibt und welche Fragen offen sind, etwa die Wartezeiten für Operationen.\n\n'
