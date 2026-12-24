@@ -80,6 +80,9 @@
 .gz-feiertag strong { font-family: var(--f-display); font-weight: 600; color: var(--titel); }
 .gz-feiertag a { font-family: var(--f-display); font-weight: 600; text-decoration: none; }
 
+/* Live-Ticker (z. B. Zyklonwarnung) */
+.gz-start > .gz-ticker { margin: 24px 0 0; padding: 24px; border: 1px solid var(--red); }
+
 /* ---------- Aufmacher ---------- */
 .gz-start > .gz-auf { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 40px 88px; padding-top: 56px; }
 .gz-auf h3 { margin: 0; font-family: var(--f-display); color: var(--titel); }
@@ -263,6 +266,9 @@
 .gz-fuss-links { display: flex; flex-wrap: wrap; gap: 0 28px; align-items: center; }
 .gazet .gz-fuss-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .gazet .gz-fuss a { color: var(--tief-text); text-underline-offset: 4px; }
+
+/* Textseiten (Impressum, Datenschutz, Zyklon) bleiben schmal und gut lesbar */
+.gz-rahmen.gz-rechtstext, .gz-rechtstext { max-width: 47rem; }
 
 /* Themen- und Dossierseiten: dieselben Titel */
 .gz-oberzeile { font-weight: 600; color: var(--thema, var(--muted)); }

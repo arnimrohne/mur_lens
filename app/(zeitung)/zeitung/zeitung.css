@@ -269,6 +269,19 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-ticker-eintrag p { margin: 0; }
 .gz-ticker-mehr { margin-top: .5rem; }
 .gz-ticker-mehr summary { cursor: pointer; color: var(--muted); font-family: var(--f-display); font-size: .875rem; }
+/* Zyklon-Seite */
+.gz-ticker-verweis { margin: .6rem 0 0; font-family: var(--f-display); font-size: .875rem; }
+.gz-zyklon .gz-ticker { margin-top: .5rem; }
+.gz-zyklon-ruhig { padding: .8rem 1rem; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--green); }
+.gz-rechtstext ul.gz-zyklon-meldungen { list-style: none; padding: 0; }
+.gz-zyklon-meldungen li { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr); gap: .6rem; align-items: baseline; }
+.gz-zyklon-meldungen time { font-family: var(--f-display); font-size: .875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gz-zyklon-stufen { display: grid; gap: .5rem; margin: 0 0 1rem; }
+.gz-zyklon-stufen > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .8rem; align-items: baseline; padding: .55rem .8rem; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); }
+.gz-zyklon-stufen dt { font-family: var(--f-display); font-weight: 700; color: var(--red); }
+.gz-zyklon-stufen dd { margin: 0; }
+.gz-zyklon-klein { font-size: .875rem; color: var(--muted); }
+.gz-zyklon-hinweis { margin-top: 1.4rem; padding: .7rem .9rem; border-radius: var(--radius); background: var(--chip); font-family: var(--f-display); font-size: 1rem; }
 
 /* Lernvideo im Dossier: zuerst eigenes Vorschaubild, YouTube erst nach Klick */
 .gz-dossier-video-flaeche { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border-radius: var(--radius); overflow: hidden; background: var(--band); }
