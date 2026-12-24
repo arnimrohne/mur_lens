@@ -25,7 +25,7 @@ export const ZEITUNG_METADATEN: Metadata = {
   keywords: SUCHBEGRIFFE,
   applicationName: SEITEN_NAME,
   manifest: null,
-  alternates: { canonical: '/' },
+  alternates: { canonical: '/', types: { 'application/rss+xml': '/feed.xml' } },
   openGraph: {
     type: 'website',
     siteName: SEITEN_NAME,
