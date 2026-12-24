@@ -111,6 +111,14 @@ export function parseGrafik(wert: unknown): Grafik | undefined {
   };
 }
 
+/** Einzelne Kennzahl: braucht Wert und Beschriftung, sonst wird sie verworfen. */
+function parseKennzahl(roh: unknown): Meldung['kennzahl'] {
+  if (!istObjekt(roh)) return undefined;
+  const wert = mehrsprachig(roh.wert);
+  const beschriftung = mehrsprachig(roh.text);
+  return wert && beschriftung ? { wert, text: beschriftung } : undefined;
+}
+
 function parseMeldung(wert: unknown): Meldung | undefined {
   if (!istObjekt(wert) || !istGueltigeZeit(wert.zeit)) return undefined;
   const titel = text(wert.titel);
@@ -124,6 +132,7 @@ function parseMeldung(wert: unknown): Meldung | undefined {
     quellen: parseQuellen(wert.quellen),
     i18n: parseMeldungI18n(wert.i18n),
     grafik: parseGrafik(wert.grafik),
+    kennzahl: parseKennzahl(wert.kennzahl),
   };
 }
 
