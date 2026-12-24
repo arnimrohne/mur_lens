@@ -54,7 +54,7 @@ export function ThemaAnsicht({ thema, stand, dossiers = [], verwandt = [] }: The
       <ShopBanner texte={texte} />
       <footer className="gz-rahmen gz-fuss">
         <p>{texte.fussnoten[1]}</p>
-        <FussLinks texte={texte} />
+        <FussLinks texte={texte} sprache={sprache} />
       </footer>
     </DossierKontext.Provider>
   );

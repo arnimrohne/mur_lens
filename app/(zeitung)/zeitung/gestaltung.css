@@ -270,6 +270,22 @@
 /* Textseiten (Impressum, Datenschutz, Zyklon) bleiben schmal und gut lesbar */
 .gz-rahmen.gz-rechtstext, .gz-rechtstext { max-width: 47rem; }
 
+/* Pressebereich */
+.gz-textblock { padding: 24px; border-radius: var(--radius); background: var(--sand); }
+.gz-textblock p { margin: 0 0 8px; }
+.gz-presse-fakten { margin: 0; }
+.gz-presse-fakten div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 4px 24px; padding-block: 12px; border-top: 1px solid var(--line); }
+.gz-presse-fakten dt { font-family: var(--f-display); font-weight: 600; color: var(--titel); }
+.gz-presse-fakten dd { margin: 0; }
+.gz-presse-logos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-bottom: 16px; }
+.gz-presse-logos figure { margin: 0; }
+.gz-presse-flaeche { display: grid; place-items: center; padding: 32px; border-radius: var(--radius); }
+.gz-presse-flaeche img { width: 100%; max-width: 160px; height: auto; }
+.gz-presse-dunkel { background: #f4eee3; }
+.gz-presse-weiss { background: #0d203e; }
+.gz-presse-logos figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; font-family: var(--f-display); font-size: .875rem; }
+.gazet .gz-presse-logos a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 1rem; }
+
 /* Themen- und Dossierseiten: dieselben Titel */
 .gz-oberzeile { font-weight: 600; color: var(--thema, var(--muted)); }
 .gz-einzel h1.gz-folie-titel { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -.025em; }
@@ -302,6 +318,7 @@
   .gz-kopf .gz-kopf-titel small { display: none; }
   .gz-sprachen { gap: 0; }
   .gz-datumszeile { grid-column: 1 / -1; margin-top: 8px; text-align: left; }
+  .gz-presse-fakten div { grid-template-columns: minmax(0, 1fr); }
   .gz-nav-liste { gap: 24px; }
   .gazet .gz-nav-liste .gz-nav-logo { margin-right: -24px; }
   .gazet .gz-nav-mit-logo .gz-nav-logo { margin-right: 0; }
