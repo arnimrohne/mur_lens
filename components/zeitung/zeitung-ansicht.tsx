@@ -22,7 +22,7 @@ import { DossierKontext } from './dossier-kontext';
 import { FeiertagHinweis } from './feiertag-hinweis';
 import { FussLinks } from './fuss-links';
 import { LOGO_PFAD, ZeitungKopf } from './zeitung-kopf';
-import { ZugeklapptesThema } from './zugeklapptes-thema';
+import { ArchivEintrag } from './archiv-eintrag';
 import { useAktiverAbschnitt } from '@/hooks/use-aktiver-abschnitt';
 import { useJetzt } from '@/hooks/use-jetzt';
 import { useZeitungSprache } from '@/hooks/use-zeitung-sprache';
@@ -157,11 +157,11 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
                 <span>{texte.archiv}</span>
                 <span className="gz-anzahl">{texte.archivHinweis(ausgabe.archiv.length)}</span>
               </summary>
-              <div className="gz-zuliste">
+              <ul className="gz-zuliste gz-archiv-liste">
                 {ausgabe.archiv.map((thema) => (
-                  <ZugeklapptesThema key={thema.id} thema={thema} sprache={sprache} texte={texte} jetzt={jetzt} />
+                  <ArchivEintrag key={thema.id} thema={thema} sprache={sprache} texte={texte} />
                 ))}
-              </div>
+              </ul>
             </details>
           </section>
         )}

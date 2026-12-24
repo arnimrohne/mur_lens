@@ -222,6 +222,11 @@
 .gz-archiv .gz-zu summary { display: grid; padding-top: 16px; border-top: 0; }
 .gz-archiv .gz-zu summary > span:first-child { font-weight: 400; font-size: .875rem; line-height: 1.4; letter-spacing: 0; color: var(--muted); }
 .gz-archiv .gz-zu[open] > summary { margin-bottom: 0; }
+.gz-archiv-liste { list-style: none; margin: 0; padding: 0; }
+.gz-archiv-eintrag { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 4px 24px; align-items: baseline; padding-block: 16px; border-top: 1px solid var(--line); }
+.gz-archiv-eintrag .gz-zu-datum { font-family: var(--f-display); font-size: .875rem; line-height: 1.4; color: var(--muted); }
+.gazet .gz-archiv-eintrag a.gz-zu-titel { color: var(--titel); text-decoration: none; }
+.gazet .gz-archiv-eintrag a.gz-zu-titel:hover { color: var(--lagoon); text-decoration: underline; }
 
 /* Fremde Videos: ruhige Fläche in Tinte statt bunter Verläufe */
 .gz-video-flaeche { background: var(--band); }
@@ -341,6 +346,7 @@
   .gazet a.gz-erklaer-karte { grid-template-columns: 128px minmax(0, 1fr); gap: 16px; }
   .gz-spalte:first-child > :first-child .gz-folie-titel { font-size: 1.75rem; }
   .gz-zu summary { grid-template-columns: minmax(0, 1fr) auto; }
+  .gz-archiv-eintrag { grid-template-columns: minmax(0, 1fr); }
   .gz-start > .gz-wetter { margin-top: 64px; padding: 24px 16px; }
   .gz-newsletter { margin-top: 64px; padding: 24px 16px; }
   .gz-shop { margin-top: 64px; }
