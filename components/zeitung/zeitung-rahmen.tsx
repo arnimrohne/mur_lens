@@ -1,17 +1,17 @@
 import type { Metadata, Viewport } from 'next';
-import { Bricolage_Grotesque, IBM_Plex_Mono, Source_Serif_4 } from 'next/font/google';
+import { Bricolage_Grotesque, Source_Serif_4 } from 'next/font/google';
 
 import { Analyse } from '@/components/zeitung/analyse';
 import { impressumVollstaendig, SEITEN_BESCHREIBUNG, SEITEN_NAME, SEITEN_URL, SUCHBEGRIFFE } from '@/lib/zeitung/seite';
 
 import '@/app/globals.css';
 import '@/app/(zeitung)/zeitung/zeitung.css';
+import '@/app/(zeitung)/zeitung/gestaltung.css';
 
 // Schriften werden beim Build heruntergeladen und von der eigenen Domain
 // ausgeliefert: Besucher stellen keine Verbindung zu Google her.
-const display = Bricolage_Grotesque({ subsets: ['latin'], weight: ['500', '700', '800'], variable: '--font-gz-display' });
+const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-gz-display' });
 const body = Source_Serif_4({ subsets: ['latin'], weight: ['400', '600'], variable: '--font-gz-body' });
-const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-gz-mono' });
 
 const indexierbar = impressumVollstaendig();
 
@@ -67,7 +67,7 @@ export function ZeitungHtml({ lang, children }: { lang: string; children: React.
   return (
     <html lang={lang}>
       <body>
-        <div className={`gazet ${display.variable} ${body.variable} ${mono.variable}`}>
+        <div className={`gazet ${display.variable} ${body.variable}`}>
           {children}
           <Analyse />
         </div>

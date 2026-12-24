@@ -39,7 +39,7 @@ export function ThemaAnsicht({ thema, stand, dossiers = [], verwandt = [] }: The
         <p className="gz-zurueck">
           <a href={mitSprache('/', sprache)}>{texte.zurAusgabe}</a>
         </p>
-        <section className="gz-aufmacher">
+        <section className={`gz-aufmacher gz-t-${thema.rubrik}`}>
           <ThemenKarte
             thema={thema}
             sprache={sprache}
