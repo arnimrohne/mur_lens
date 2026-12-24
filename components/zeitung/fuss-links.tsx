@@ -20,9 +20,8 @@ export function YouTubeSymbol() {
   );
 }
 
-/** Der Kanal ist deutschsprachig; auf FR/EN steht das dabei. */
 /** Schlichte Sprechblase in WhatsApp-Grün (kein Markenlogo nachgebaut). */
-function WhatsAppSymbol() {
+export function WhatsAppSymbol() {
   return (
     <svg className="gz-yt-symbol" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
       <path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z" fill="#25D366" />
@@ -38,7 +37,7 @@ const TELEGRAM_TEXT: Record<Sprache, string> = {
 };
 
 /** Schlichter Papierflieger im Telegram-Blau. */
-function TelegramSymbol() {
+export function TelegramSymbol() {
   return (
     <svg className="gz-yt-symbol" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
       <circle cx="12" cy="12" r="10" fill="#2AABEE" />

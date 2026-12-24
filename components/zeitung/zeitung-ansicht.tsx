@@ -12,6 +12,7 @@ import { kartenMeldungen } from '@/lib/zeitung/karten-meldungen';
 import { kennzahlen } from '@/lib/zeitung/kennzahlen';
 import { AnmeldeFormular } from '@/components/newsletter/anmelde-formular';
 import { ShopBanner } from './shop-banner';
+import { FolgenLeiste } from './folgen-leiste';
 import { TickerBand } from './ticker-band';
 import { istZyklonTicker, ZYKLON_PFAD, ZYKLON_VERWEIS } from '@/lib/zeitung/zyklon';
 import { TopKacheln } from './top-kacheln';
@@ -134,6 +135,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
           <RubrikAbschnitt key={block.rubrik} block={block} sprache={sprache} texte={texte} jetzt={jetzt} />
         ))}
         <VideoAbschnitt videos={daten.videos} sprache={sprache} texte={texte} />
+        <FolgenLeiste sprache={sprache} newsletter={newsletterBereit} />
         {ausgabe.archiv.length > 0 && (
           <section className="gz-archiv" id="archiv">
             <details>

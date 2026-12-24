@@ -276,6 +276,19 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-fuss p { max-width: 70ch; margin: 0 0 .7em; }
 .gz-fuss-links { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
 .gz-yt-link { display: inline-flex; align-items: center; gap: 8px; }
+
+/* Folgen-Leiste: alle Kanäle an einer Stelle */
+.gz-folgen { margin: 2rem 0 1.5rem; padding: 1.2rem 1.2rem 1.3rem; border-radius: var(--radius); background: var(--band); color: var(--on-band); }
+.gz-folgen h2 { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: 1.35rem; }
+.gz-folgen-unter { margin: .3rem 0 1rem; color: var(--on-band-muted); font-size: .95rem; }
+.gz-folgen-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: .6rem; }
+.gazet a.gz-folgen-kachel { display: flex; align-items: center; gap: .75rem; height: 100%; padding: .7rem .85rem; border-radius: calc(var(--radius) - .2rem); background: var(--paper); color: var(--fg); text-decoration: none; border: 2px solid transparent; transition: border-color .15s ease, transform .15s ease; }
+.gazet a.gz-folgen-kachel:hover { border-color: var(--lagoon); transform: translateY(-1px); }
+.gazet a.gz-folgen-kachel:focus-visible { outline: 3px solid var(--on-band); outline-offset: 2px; }
+.gz-folgen-symbol { flex: none; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--chip); }
+.gz-folgen-kachel strong { display: block; font-family: var(--f-display); font-weight: 700; font-size: 1rem; }
+.gz-folgen-kachel small { display: block; font-family: var(--f-display); font-size: .8rem; line-height: 1.35; color: var(--muted); margin-top: 1px; }
+@media (prefers-reduced-motion: reduce) { .gazet a.gz-folgen-kachel { transition: none; } .gazet a.gz-folgen-kachel:hover { transform: none; } }
 .gz-yt-symbol { flex: none; }
 .gazet .gz-sendung-abo { display: flex; align-items: center; gap: 14px; margin: 4px 0 18px; padding: 14px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); color: var(--fg); text-decoration: none; }
 .gazet .gz-sendung-abo:hover { border-color: #ff0000; }
