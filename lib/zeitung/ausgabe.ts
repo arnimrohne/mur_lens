@@ -117,3 +117,16 @@ export function baueAusgabe(
 
   return { topThemen, rubriken, archiv };
 }
+
+/**
+ * Themen neben dem Aufmacher: aus jeder Rubrik das oberste, neueste zuerst, dann auffüllen.
+ * Sie bleiben zusätzlich in ihrer Rubrik stehen.
+ */
+export function weitereThemen(ausgabe: Ausgabe, anzahl: number): Thema[] {
+  if (anzahl <= 0) return [];
+  const neueste = (a: Thema, b: Thema) => Date.parse(b.aktualisiert) - Date.parse(a.aktualisiert);
+  const jeRubrik = ausgabe.rubriken.map((r) => [...r.heute, ...r.vortage]);
+  const erste = jeRubrik.flatMap((themen) => themen.slice(0, 1)).sort(neueste);
+  const rest = jeRubrik.flatMap((themen) => themen.slice(1)).sort(neueste);
+  return [...erste, ...rest].slice(0, anzahl);
+}

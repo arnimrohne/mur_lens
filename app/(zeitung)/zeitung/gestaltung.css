@@ -1,0 +1,331 @@
+/* Gestaltung nach dem Konzept vom Dezember 2026.
+   Größen: 60 / 40 / 32 / 20 / 18 / 16 / 14 px. Abstände: 88 / 40 / 24 / 12 px. Radien: 12 px (Flächen) und 8 px (Knöpfe).
+   Petrol nur für Links, Rot nur für „Neu“, Abspielen und den gewählten Ort; jede Rubrik hat ihre eigene Farbe. */
+
+.gazet {
+  --fg: #1d2838; --titel: #0d203e; --muted: #5b6474; --line: #e3dccf; --sand: #f4eee3;
+  --see: #d6e6e3; --see-text: #465469; --lagune-1: #c6dcd8; --lagune-2: #b3d1cb;
+  --land: #fdfaf5; --kueste: #8fb3ac; --hoehe: #e0d8c9; --punkt: #0d203e; --blatt: #fdfaf5; --auf-land: #0d203e;
+  --t-politik: #9b2743; --t-wirtschaft: #1f4fa3; --t-umwelt: #1c6e43; --t-justiz: #5f4b8b; --t-soziales: #a04c17; --t-sport: #0b6480; --t-alltag: #8c3a74;
+  --t-strom: #6b4c00;
+  --tief: #0d203e; --tief-text: #ffffff; --tief-leise: #c4d2e6;
+  --radius-knopf: 8px;
+}
+@media (prefers-color-scheme: dark) {
+  .gazet {
+    --fg: #e6ebf1; --titel: #ffffff; --muted: #a3aebb; --line: #2d3642; --sand: #1c232c;
+    --see: #0d203e; --see-text: #b4c2d6; --lagune-1: #17355a; --lagune-2: #1f4a6e;
+    --land: #f4eee3; --kueste: #f4eee3; --hoehe: #d8cfbd; --punkt: #0d203e; --blatt: #17305a; --auf-land: #0d203e;
+    --t-politik: #f0a3b4; --t-wirtschaft: #a9c4f5; --t-umwelt: #93d6ae; --t-justiz: #c9b8ef; --t-soziales: #f0b48c; --t-sport: #8fd0e6; --t-alltag: #eaa8d6;
+    --t-strom: #f0d27c;
+    --tief: #0a1830;
+  }
+}
+
+.gz-t-politik { --thema: var(--t-politik); }
+.gz-t-wirtschaft { --thema: var(--t-wirtschaft); }
+.gz-t-umwelt { --thema: var(--t-umwelt); }
+.gz-t-justiz { --thema: var(--t-justiz); }
+.gz-t-soziales { --thema: var(--t-soziales); }
+.gz-t-sport { --thema: var(--t-sport); }
+.gz-t-alltag { --thema: var(--t-alltag); }
+
+.gz-rahmen { max-width: 1264px; padding-left: max(32px, env(safe-area-inset-left, 0px)); padding-right: max(32px, env(safe-area-inset-right, 0px)); }
+.gz-flagge { display: grid; grid-template-columns: repeat(4, 1fr); height: 4px; }
+.gz-flagge span:nth-child(1) { background: var(--red); }
+.gz-flagge span:nth-child(2) { background: var(--blue); }
+.gz-flagge span:nth-child(3) { background: #e0a800; }
+.gz-flagge span:nth-child(4) { background: var(--green); }
+
+/* ---------- Kopf und Navigation ---------- */
+.gz-kopf { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; padding-block: 28px 20px; }
+.gazet a.gz-marke-kopf { display: flex; align-items: center; gap: 16px; min-width: 0; color: inherit; text-decoration: none; }
+.gz-marke-kopf .gz-logo { flex: none; width: 72px; height: auto; }
+.gz-kopf .gz-kopf-titel { margin: 0; font-family: var(--f-display); font-weight: 700; font-size: 2.5rem; line-height: 1.1; letter-spacing: -.02em; color: var(--titel); }
+.gz-kopf .gz-kopf-titel small { display: block; margin-top: 4px; font-family: var(--f-body); font-weight: 400; font-size: 1rem; letter-spacing: 0; color: var(--muted); }
+.gz-kopf-rechts { display: flex; flex-direction: column; align-items: flex-end; }
+.gz-sprachen { display: flex; gap: 4px; margin-right: -10px; }
+.gz-sprachen button { min-width: 40px; min-height: 44px; font-family: var(--f-display); font-size: .875rem; color: var(--muted); cursor: pointer; }
+.gz-sprachen button[aria-pressed='true'] { font-weight: 700; color: var(--titel); text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.gz-datumszeile { font-family: var(--f-display); font-size: .875rem; line-height: 1.45; color: var(--muted); text-align: right; }
+.gz-datumszeile b { font-weight: 600; color: var(--titel); }
+.gz-kopf-wetter { display: block; }
+.gz-kopf-wetter + br { display: none; }
+
+.gz-nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); box-shadow: 0 1px 0 var(--line), 0 -1px 0 var(--line); }
+.gz-nav-liste { display: flex; gap: 32px; overflow-x: auto; scrollbar-width: none; }
+.gz-nav-liste::-webkit-scrollbar { display: none; }
+.gazet .gz-nav-liste a { flex: none; padding-block: 12px; font-family: var(--f-display); font-weight: 500; font-size: 1rem; line-height: 24px; color: var(--titel); text-decoration: none; }
+.gazet .gz-nav-liste a:hover { color: var(--lagoon); }
+.gazet .gz-nav-liste a.gz-nav-aktiv { box-shadow: inset 0 -3px 0 var(--titel); }
+.gazet .gz-nav-liste .gz-nav-logo { width: 0; margin-right: -32px; padding: 0; align-self: center; opacity: 0; overflow: hidden; transition: width .2s ease, opacity .2s ease; }
+.gazet .gz-nav-mit-logo .gz-nav-logo { width: 32px; margin-right: 0; opacity: 1; }
+.gz-nav-logo .gz-logo { width: 32px; height: 32px; }
+
+/* ---------- Gemeinsame Bausteine ---------- */
+.gz-start > section, .gz-start > .gz-filme { padding-top: 88px; }
+.gz-titelzeile { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 32px; }
+.gz-titelzeile h2, .gz-rubrik-kopf h2, .gz-archiv summary > span:first-child { margin: 0; font-family: var(--f-display); font-weight: 700; font-size: 2rem; line-height: 1.15; letter-spacing: -.015em; color: var(--titel); }
+.gz-titelzeile > span, .gz-anzahl { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gazet .gz-titelzeile a, .gz-textknopf { font-family: var(--f-display); font-weight: 600; font-size: 1rem; color: var(--lagoon); text-decoration: none; }
+.gazet .gz-titelzeile a:hover, .gz-textknopf:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gz-textknopf { min-height: 44px; padding: 0; cursor: pointer; }
+.gz-abschnitt-titel { margin: 0 0 24px; font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; color: var(--titel); }
+.gz-themenzeile, .gz-stempel { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin-bottom: 8px; font-family: var(--f-display); font-size: .875rem; line-height: 20px; color: var(--muted); }
+.gz-themenzeile strong { font-weight: 600; color: var(--thema); }
+
+/* Feiertag: eine ruhige Zeile */
+.gz-feiertag { margin-top: 24px; padding: 16px 24px; border-radius: var(--radius); background: var(--sand); }
+.gz-feiertag p { margin: 0; font-size: 1rem; }
+.gz-feiertag strong { font-family: var(--f-display); font-weight: 600; color: var(--titel); }
+.gz-feiertag a { font-family: var(--f-display); font-weight: 600; text-decoration: none; }
+
+/* Live-Ticker (z. B. Zyklonwarnung) */
+.gz-start > .gz-ticker { margin: 24px 0 0; padding: 24px; border: 1px solid var(--red); }
+
+/* ---------- Aufmacher ---------- */
+.gz-start > .gz-auf { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 40px 88px; padding-top: 56px; }
+.gz-auf h3 { margin: 0; font-family: var(--f-display); color: var(--titel); }
+.gazet .gz-auf h3 a, .gazet .gz-folie-titel a { color: inherit; text-decoration: none; }
+.gazet .gz-auf h3 a:hover, .gazet .gz-folie-titel a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.gz-auf-haupt h3 { font-weight: 700; font-size: clamp(2.25rem, 4.6vw, 3.75rem); line-height: 1.04; letter-spacing: -.03em; text-wrap: balance; overflow-wrap: break-word; hyphens: manual; }
+.gz-auf-haupt > p { margin: 24px 0; max-width: 60ch; font-size: 1.25rem; line-height: 1.6; text-wrap: pretty; }
+.gz-auf-links { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+.gazet .gz-auf-links a { font-family: var(--f-display); font-weight: 600; font-size: 1rem; text-decoration: none; }
+.gazet .gz-auf-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gz-auf-neben article { padding-block: 24px; border-top: 1px solid var(--line); }
+.gz-auf-neben article:first-child { padding-top: 0; border-top: 0; }
+.gz-auf-neben h3 { font-weight: 600; font-size: 1.25rem; line-height: 1.4; letter-spacing: -.01em; text-wrap: pretty; }
+
+.gz-teilen-leiste { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-family: var(--f-display); font-size: 1rem; }
+.gz-teilen-leiste > span { color: var(--muted); }
+.gazet .gz-teilen-leiste a, .gz-teilen-leiste button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid color-mix(in srgb, var(--titel) 30%, var(--bg)); border-radius: var(--radius-knopf); font-weight: 600; font-size: 1rem; color: var(--titel); text-decoration: none; cursor: pointer; }
+.gazet .gz-teilen-leiste a:hover, .gz-teilen-leiste button:hover { border-color: var(--titel); }
+
+.gz-folgen { display: flex; flex-wrap: wrap; align-items: center; gap: 0 32px; margin-top: 56px; padding-block: 10px; border-block: 1px solid var(--line); font-family: var(--f-display); font-size: 1rem; }
+.gz-folgen span { color: var(--muted); }
+.gazet .gz-folgen a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--titel); text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.gazet .gz-folgen a:hover { text-decoration-color: currentColor; }
+
+/* ---------- Mauritius in Zahlen ---------- */
+.gz-start > .gz-zahlen { padding-top: 40px; }
+.gz-zahlen-raster { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.gazet a.gz-zahl { --k: var(--t-alltag); position: relative; display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 24px; border-radius: var(--radius); background: color-mix(in srgb, var(--k) 13%, var(--bg)); color: var(--fg); text-decoration: none; }
+.gazet a.gz-zahl-politik { --k: var(--t-politik); }
+.gazet a.gz-zahl-wirtschaft { --k: var(--t-wirtschaft); }
+.gazet a.gz-zahl-umwelt { --k: var(--t-umwelt); }
+.gazet a.gz-zahl-justiz { --k: var(--t-justiz); }
+.gazet a.gz-zahl-soziales { --k: var(--t-soziales); }
+.gazet a.gz-zahl-sport { --k: var(--t-sport); }
+.gazet a.gz-zahl-strom, .gazet a.gz-zahl-feiertag { --k: var(--t-strom); background: color-mix(in srgb, #e0a800 18%, var(--bg)); }
+.gz-zahl-symbol { position: absolute; top: 24px; right: 24px; box-sizing: border-box; width: 40px; height: 40px; padding: 9px; border-radius: 50%; background: var(--k); color: var(--bg); }
+.gz-zahl-wert { padding-right: 48px; font-family: var(--f-display); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.5rem); line-height: 1.15; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--k); overflow-wrap: anywhere; }
+.gz-zahl-text { font-size: 1rem; line-height: 1.5; text-wrap: pretty; }
+.gazet a.gz-zahl:hover .gz-zahl-text { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Wo es passiert: Farbband über die ganze Fensterbreite ---------- */
+.gz-start > .gz-mk { margin-top: 88px; padding-block: 80px; background: var(--see); box-shadow: 0 0 0 100vmax var(--see); clip-path: inset(0 -100vmax); color: var(--titel); }
+.gz-mk .gz-titelzeile > span { color: var(--see-text); }
+.gz-mk-raster { display: grid; grid-template-columns: minmax(0, 1fr) 140px minmax(0, 400px); gap: 56px; align-items: center; }
+.gz-mk-haupt { padding-inline: 88px 24px; }
+.gz-mk-insel { position: relative; width: 100%; max-width: 400px; margin-inline: auto; }
+.gz-mk-klein { width: 96px; }
+.gz-mk-insel svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.gz-mk-lagune { fill: var(--lagune-1); stroke: var(--lagune-1); stroke-linejoin: round; }
+.gz-mk-lagune-innen { fill: var(--lagune-2); stroke: var(--lagune-2); }
+.gz-mk-land { fill: var(--land); stroke: var(--kueste); stroke-linejoin: round; }
+.gz-mk-hoehen path { fill: none; stroke: var(--hoehe); }
+.gz-mk-punkt { --punktfarbe: var(--punkt); position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; padding: 0; font-family: var(--f-display); font-size: .875rem; cursor: pointer; }
+.gz-mk-klein .gz-mk-punkt { width: 72px; height: 56px; margin: -28px 0 0 -36px; }
+.gz-mk-kreis { position: absolute; left: 50%; top: 50%; display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 18px; height: 18px; transform: translate(-50%, -50%); border: 2px solid var(--land); border-radius: 50%; background: var(--punktfarbe); color: #fff; font-weight: 700; line-height: 1; }
+.gz-mk-mehrere .gz-mk-kreis { width: 32px; height: 32px; }
+.gz-mk-klein .gz-mk-mehrere .gz-mk-kreis { width: 26px; height: 26px; }
+.gz-mk-punkt:hover .gz-mk-kreis { box-shadow: 0 0 0 3px var(--punktfarbe); }
+.gz-mk-punkt[aria-pressed='true'] { --punktfarbe: #c8323c; z-index: 1; }
+.gz-mk-punkt[aria-pressed='true'] .gz-mk-kreis { box-shadow: 0 0 0 4px var(--punktfarbe); }
+.gz-mk-name { position: absolute; top: 50%; transform: translateY(-50%); font-weight: 600; line-height: 1; white-space: nowrap; color: var(--auf-land); text-shadow: 0 0 3px var(--land), 0 0 3px var(--land), 0 0 5px var(--land); }
+.gz-mk-links { right: 38px; }
+.gz-mk-rechts { left: 38px; }
+.gz-mk-mehrere .gz-mk-links { right: 48px; }
+.gz-mk-mehrere .gz-mk-rechts { left: 48px; }
+.gz-mk-punkt[aria-pressed='true'] .gz-mk-name { font-weight: 700; color: #a8232d; }
+@media (prefers-color-scheme: dark) {
+  .gz-mk-name, .gz-mk-punkt[aria-pressed='true'] .gz-mk-name { padding: 4px 6px; border-radius: 4px; background: var(--blatt); color: #fff; text-shadow: none; }
+  .gazet .gz-logo { padding: 4px; }
+}
+.gz-mk-nebeninseln { display: flex; flex-direction: column; gap: 40px; }
+.gz-mk-nebeninseln figure { margin: 0; text-align: center; }
+.gz-mk-nebeninseln figcaption { margin-top: 20px; font-family: var(--f-display); font-size: .875rem; line-height: 20px; }
+.gz-mk-nebeninseln strong { display: block; font-weight: 600; }
+.gz-mk-nebeninseln figcaption span { color: var(--see-text); }
+.gz-mk-liste { align-self: stretch; display: flex; flex-direction: column; min-height: 340px; padding: 32px; border-radius: var(--radius); background: var(--blatt); }
+.gz-mk-liste h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 0; padding-bottom: 16px; font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; }
+.gz-mk-liste small { flex: none; font-weight: 400; font-size: .875rem; color: var(--see-text); }
+.gz-mk-liste ul { list-style: none; margin: 0; padding: 0; }
+.gz-mk-liste li { padding-block: 16px; border-top: 1px solid color-mix(in srgb, var(--see-text) 28%, transparent); }
+.gz-mk-liste .gz-themenzeile { margin-bottom: 4px; color: var(--see-text); }
+.gazet .gz-mk-liste a { font-family: var(--f-display); font-weight: 600; font-size: 1.125rem; line-height: 1.35; color: var(--titel); text-decoration: none; }
+.gazet .gz-mk-liste a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gz-mk-liste > p { margin: auto 0 0; padding-top: 16px; font-size: 1rem; color: var(--see-text); }
+
+/* ---------- Sendung und Erklärvideos ---------- */
+.gz-filme { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.gz-filme > :only-child { grid-column: 1 / -1; }
+.gz-sendung .gz-dossier-video-hinweis { font-size: .875rem; }
+.gz-sendung-zeile { margin: 4px 0 0; font-size: .875rem; color: var(--muted); }
+.gz-erklaer h2 { margin: 6px 0 38px; font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; line-height: 1.4; color: var(--titel); }
+.gz-erklaer ul { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 24px; }
+.gazet a.gz-erklaer-karte { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 20px; align-items: center; color: var(--titel); text-decoration: none; }
+.gz-erklaer-bild { display: block; aspect-ratio: 16 / 9; border-radius: var(--radius-knopf); overflow: hidden; background: var(--band); }
+.gz-erklaer-bild img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.gz-erklaer-karte strong { font-family: var(--f-display); font-weight: 600; font-size: 1.125rem; line-height: 1.35; }
+.gazet a.gz-erklaer-karte:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Rubriken ---------- */
+.gz-rubrik, .gz-videos, .gz-archiv { scroll-margin-top: 40px; border-bottom: 0; padding-bottom: 0; }
+.gz-rubrik-kopf { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 32px; padding-top: 32px; border-top: 1px solid var(--line); }
+.gz-rubrik .gz-rubrik-kopf h2 { color: var(--thema); }
+.gz-raster { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px 72px; }
+.gz-spalte { display: flex; flex-direction: column; gap: 40px; min-width: 0; }
+.gz-raster > :only-child { grid-column: 1 / -1; }
+.gz-thema { min-width: 0; scroll-margin-top: 60px; }
+.gz-folie p { max-width: 62ch; margin: 0 0 12px; font-size: 1rem; line-height: 1.625; text-wrap: pretty; }
+.gz-folie-titel { margin: 0 0 12px; font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; line-height: 1.4; letter-spacing: -.012em; color: var(--titel); text-wrap: balance; }
+.gz-spalte:first-child > :first-child .gz-folie-titel { font-size: 2rem; line-height: 1.19; }
+.gz-spalte:first-child > :first-child .gz-folie p { font-size: 1.125rem; }
+.gz-stempel-ort { font-weight: 600; color: var(--thema, var(--muted)); }
+.gz-marke { padding: 0; border: 0; font-weight: 600; font-size: .875rem; }
+.gz-marke-neu, .gz-marke-top { color: var(--red); }
+.gz-marke-aktualisiert, .gz-marke-alt { color: var(--muted); }
+.gz-zu-titel .gz-marke { font-family: var(--f-display); font-weight: 600; vertical-align: baseline; }
+.gazet .gz-zu-titel .gz-marke-dossier:hover { background: none; color: var(--lagoon); text-decoration: underline; }
+.gz-meta, .gazet .gz-meta a { font-size: .875rem; color: var(--muted); }
+.gz-blaettern { display: flex; align-items: center; gap: 8px; margin: 12px 0 0 -12px; font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-blaettern button { font-family: system-ui, sans-serif; width: 44px; height: 44px; font-size: 1.25rem; color: var(--titel); cursor: pointer; }
+.gz-blaettern button:disabled { opacity: .3; cursor: default; }
+.gz-punkte { display: none; }
+.gz-dossier-link, .gz-dossier-link.gz-mit-video { margin-top: 16px; border: 0; background: var(--sand); padding: 12px 16px; }
+.gz-dossier-link.gz-mit-video .gz-dossier-marke, .gz-dossier-marke { color: var(--muted); }
+
+.gz-zuliste { margin-top: 0; border-top: 0; }
+.gz-raster + .gz-zuliste { margin-top: 40px; }
+.gz-zuliste-kopf { padding-block: 0 12px; font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-zu { border-top: 1px solid var(--line); border-bottom: 0; }
+.gz-zu summary { grid-template-columns: 13rem minmax(0, 1fr) auto; padding-block: 16px; }
+.gz-zu-titel { font-weight: 600; font-size: 1.125rem; color: var(--titel); }
+.gz-zu .gz-thema { padding-bottom: 32px; }
+.gz-archiv summary { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; padding-top: 32px; border-top: 1px solid var(--line); list-style: none; cursor: pointer; }
+.gz-archiv summary::-webkit-details-marker { display: none; }
+.gz-archiv details[open] > summary { margin-bottom: 24px; }
+.gz-archiv .gz-zu summary { display: grid; padding-top: 16px; border-top: 0; }
+.gz-archiv .gz-zu summary > span:first-child { font-weight: 400; font-size: .875rem; line-height: 1.4; letter-spacing: 0; color: var(--muted); }
+.gz-archiv .gz-zu[open] > summary { margin-bottom: 0; }
+
+/* Fremde Videos: ruhige Fläche in Tinte statt bunter Verläufe */
+.gz-video-flaeche { background: var(--band); }
+
+/* ---------- Wetter ---------- */
+.gz-start > .gz-wetter { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 24px 56px; align-items: center; margin-top: 88px; padding: 32px 40px; border-radius: var(--radius); background: var(--sand); }
+.gz-wetter h2 { margin: 0 0 12px; font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; color: var(--titel); }
+.gz-wetter-haupt { display: flex; align-items: center; gap: 12px; }
+.gz-wetter-temp { font-family: var(--f-display); font-weight: 700; font-size: 2.5rem; line-height: 1; color: var(--titel); font-variant-numeric: tabular-nums; }
+.gz-wetter-lage { display: grid; min-width: 0; font-size: .875rem; }
+.gz-wetter-lage strong { font-family: var(--f-display); font-weight: 600; font-size: 1rem; }
+.gz-wetter-lage span, .gz-wetter-sonne, .gz-wetter-quelle, .gz-wetter-band-kopf { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-wetter-sonne { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 12px; }
+.gz-wetter-band-rahmen { min-width: 0; }
+.gz-wetter-band-kopf { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; }
+.gz-wetter-band { list-style: none; display: flex; gap: 0; margin: 0; padding: 24px 0 8px; overflow-x: auto; scrollbar-width: thin; overscroll-behavior-x: contain; }
+.gz-wetter-band li { flex: 1 0 56px; display: flex; flex-direction: column; align-items: center; gap: 4px; font-family: var(--f-display); font-size: .875rem; font-variant-numeric: tabular-nums; color: var(--muted); }
+.gz-band-temp { font-weight: 700; font-size: 1.125rem; color: var(--titel); }
+.gz-band-regen { min-height: 1.4em; color: var(--t-wirtschaft); white-space: nowrap; }
+.gz-wetter-band li.gz-band-sonne { position: relative; flex: 0 0 2px; color: var(--t-strom); }
+.gz-wetter-band li.gz-band-sonne time { position: absolute; top: -22px; left: 50%; transform: translateX(-50%); line-height: 1; }
+.gz-band-linie { flex: 1; width: 0; border-left: 2px dotted currentColor; }
+.gz-wetter-quelle { margin: 4px 0 0; }
+.gazet .gz-wetter-quelle a { color: var(--muted); }
+
+/* ---------- Newsletter, Shop, Fuß ---------- */
+.gz-newsletter { margin-top: 88px; padding: 40px; border-radius: var(--radius); background: var(--sand); scroll-margin-top: 60px; }
+.gz-rechtstext .gz-newsletter { margin-top: 8px; padding: 0; background: none; }
+.gz-newsletter h2 { margin: 0 0 8px; font-family: var(--f-display); font-weight: 700; font-size: 2rem; line-height: 1.15; color: var(--titel); }
+.gz-newsletter > p { margin: 0 0 24px; }
+.gz-nl-knopf { border-radius: var(--radius-knopf); }
+.gz-shop { margin-top: 88px; }
+.gz-shop-innen { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'marke marke' 'text knopf'; gap: 8px 40px; align-items: center; padding-bottom: 56px; }
+.gz-shop-innen::before { content: ''; grid-column: 1 / -1; grid-row: 1; align-self: start; border-top: 1px solid var(--line); }
+.gz-shop-kennzeichnung { grid-area: marke; padding-top: 32px; font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-shop-text { grid-area: text; display: grid; gap: 4px; min-width: 0; }
+.gz-shop-text strong { font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; color: var(--titel); }
+.gazet .gz-shop-knopf { grid-area: knopf; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px; border: 1px solid color-mix(in srgb, var(--titel) 30%, var(--bg)); border-radius: var(--radius-knopf); font-family: var(--f-display); font-weight: 600; font-size: 1rem; color: var(--titel); text-decoration: none; }
+.gazet .gz-shop-knopf:hover { border-color: var(--titel); }
+
+.gz-fuss { padding-block: 64px; background: var(--tief); box-shadow: 0 0 0 100vmax var(--tief); clip-path: inset(0 -100vmax); font-size: 1rem; color: var(--tief-leise); }
+.gz-fuss p { max-width: 75ch; margin: 0 0 12px; }
+.gz-fuss .gz-fuss-links { max-width: none; margin-top: 32px; }
+.gz-fuss-links { display: flex; flex-wrap: wrap; gap: 0 28px; align-items: center; }
+.gazet .gz-fuss-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.gazet .gz-fuss a { color: var(--tief-text); text-underline-offset: 4px; }
+
+/* Textseiten (Impressum, Datenschutz, Zyklon) bleiben schmal und gut lesbar */
+.gz-rahmen.gz-rechtstext, .gz-rechtstext { max-width: 47rem; }
+
+/* Themen- und Dossierseiten: dieselben Titel */
+.gz-oberzeile { font-weight: 600; color: var(--thema, var(--muted)); }
+.gz-einzel h1.gz-folie-titel { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -.025em; }
+.gz-einzel h1.gz-folie-titel ~ p { font-size: 1.125rem; }
+.gz-verlauf-kopf, .gz-dossier-abschnitt h2 { font-weight: 700; font-size: 1.25rem; color: var(--titel); }
+.gz-dossier-h1 { font-weight: 700; letter-spacing: -.02em; color: var(--titel); }
+.gz-einzel .gz-thema { max-width: 800px; }
+.gz-einzel .gz-teilen-leiste { margin-top: 40px; }
+
+/* ---------- Schmale Bildschirme ---------- */
+@media (max-width: 1100px) {
+  .gz-mk-raster { grid-template-columns: minmax(0, 1fr) 140px; }
+  .gz-mk-liste { grid-column: 1 / -1; min-height: 0; }
+}
+@media (max-width: 960px) {
+  .gz-start > .gz-auf, .gz-filme, .gz-raster, .gz-start > .gz-wetter { grid-template-columns: minmax(0, 1fr); }
+  .gz-zahlen-raster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gz-filme { gap: 48px; }
+  .gz-erklaer h2 { margin: 0 0 24px; }
+  .gz-spalte { display: contents; }
+}
+@media (max-width: 600px) {
+  .gz-rahmen { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .gz-start > section, .gz-start > .gz-filme { padding-top: 64px; }
+  .gz-kopf { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 8px; padding-block: 12px; }
+  .gz-kopf-rechts { display: contents; }
+  .gazet a.gz-marke-kopf { gap: 10px; }
+  .gz-marke-kopf .gz-logo { width: 44px; }
+  .gz-kopf .gz-kopf-titel { font-size: 1.25rem; }
+  .gz-kopf .gz-kopf-titel small { display: none; }
+  .gz-sprachen { gap: 0; }
+  .gz-datumszeile { grid-column: 1 / -1; margin-top: 8px; text-align: left; }
+  .gz-nav-liste { gap: 24px; }
+  .gazet .gz-nav-liste .gz-nav-logo { margin-right: -24px; }
+  .gazet .gz-nav-mit-logo .gz-nav-logo { margin-right: 0; }
+  .gz-feiertag { padding: 16px; }
+  .gz-start > .gz-auf { padding-top: 40px; }
+  .gz-auf-haupt > p { font-size: 1.125rem; }
+  .gz-folgen { gap: 0 24px; margin-top: 40px; }
+  .gz-folgen span { flex-basis: 100%; padding-top: 8px; }
+  .gz-zahlen-raster { gap: 12px; }
+  .gazet a.gz-zahl { padding: 16px; }
+  .gz-zahl-symbol { top: 14px; right: 12px; width: 32px; height: 32px; padding: 7px; }
+  .gz-zahl-wert { padding-right: 32px; font-size: 1.25rem; line-height: 1.4; }
+  .gz-start > .gz-mk { margin-top: 64px; padding-block: 48px; }
+  .gz-mk-raster { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .gz-mk-haupt { padding-inline: 64px 24px; }
+  .gz-mk-nebeninseln { flex-direction: row; justify-content: space-around; }
+  .gz-mk-liste { padding: 24px; }
+  .gazet a.gz-erklaer-karte { grid-template-columns: 128px minmax(0, 1fr); gap: 16px; }
+  .gz-spalte:first-child > :first-child .gz-folie-titel { font-size: 1.75rem; }
+  .gz-zu summary { grid-template-columns: minmax(0, 1fr) auto; }
+  .gz-start > .gz-wetter { margin-top: 64px; padding: 24px 16px; }
+  .gz-newsletter { margin-top: 64px; padding: 24px 16px; }
+  .gz-shop { margin-top: 64px; }
+  .gz-shop-innen { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'marke' 'text' 'knopf'; row-gap: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .gazet .gz-nav-liste .gz-nav-logo { transition: none; } }
+@media (max-width: 359px) { .gazet a.gz-erklaer-karte { grid-template-columns: 96px minmax(0, 1fr); } .gz-erklaer-karte strong { font-size: 1rem; hyphens: auto; } }

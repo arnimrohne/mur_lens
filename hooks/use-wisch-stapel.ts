@@ -67,21 +67,35 @@ export function useWischStapel(anzahl: number): WischStapel {
           setzeHoehe(hoehe);
         };
       });
+    // Nur echte Eingaben zählen als Blättern: Beim Umsortieren der Seite setzt der Browser die Spur auch selbst zurück.
+    const beiEingabe = () => {
+      angefasst.current = true;
+    };
+    const beiRad = (ereignis: WheelEvent) => {
+      if (ereignis.shiftKey || Math.abs(ereignis.deltaX) > Math.abs(ereignis.deltaY)) beiEingabe();
+    };
     const beiScroll = () => {
       const neu = aktuellePosition();
+      if (!angefasst.current && neu !== anzahl - 1) {
+        zumNeuesten();
+        return;
+      }
       const hoehe = hoeheVon(neu);
       setzePosition(neu);
       setzeHoehe(hoehe);
-      if (neu !== anzahl - 1) angefasst.current = true;
     };
 
     // Der ResizeObserver meldet sich auch gleich nach dem Einhängen; das ersetzt den ersten Aufruf.
     const beobachter = new ResizeObserver(zumNeuesten);
     beobachter.observe(spur);
     spur.addEventListener('scroll', beiScroll, { passive: true });
+    spur.addEventListener('pointerdown', beiEingabe, { passive: true });
+    spur.addEventListener('wheel', beiRad, { passive: true });
     return () => {
       beobachter.disconnect();
       spur.removeEventListener('scroll', beiScroll);
+      spur.removeEventListener('pointerdown', beiEingabe);
+      spur.removeEventListener('wheel', beiRad);
     };
   }, [anzahl]);
 
