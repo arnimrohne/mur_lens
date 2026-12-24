@@ -1,3 +1,4 @@
+import { feedPfad } from '@/lib/zeitung/feed';
 import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import type { Sprache } from '@/lib/zeitung/types';
 import { TELEGRAM_KANAL_LINK, WHATSAPP_KANAL, YOUTUBE_KANAL } from '@/lib/zeitung/seite';
@@ -63,6 +64,7 @@ export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLin
       <a href="/datenschutz">{texte.datenschutz}</a>
       <a href="/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
       {newsletter && <a href={mitSprache('/newsletter', sprache)}>Newsletter</a>}
+      <a href={feedPfad(sprache)} type="application/rss+xml">RSS</a>
       {YOUTUBE_KANAL && (
         <a className="gz-yt-link" href={YOUTUBE_KANAL} rel="noopener">
           <YouTubeSymbol />

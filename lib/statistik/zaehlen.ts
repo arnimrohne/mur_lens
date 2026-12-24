@@ -63,7 +63,7 @@ const QUELLEN: [RegExp, string][] = [
 ];
 
 /** Kennzeichen ?via=… in Links aus eigenen Kanälen; nur bekannte Werte, sonst nichts. */
-const VIA: Record<string, string> = { whatsapp: 'WhatsApp', telegram: 'Telegram', youtube: 'YouTube', newsletter: 'Newsletter' };
+const VIA: Record<string, string> = { whatsapp: 'WhatsApp', telegram: 'Telegram', youtube: 'YouTube', rss: 'RSS', newsletter: 'Newsletter' };
 
 export function herkunftAusVia(via: unknown): string | undefined {
   return typeof via === 'string' ? VIA[via.toLowerCase()] : undefined;

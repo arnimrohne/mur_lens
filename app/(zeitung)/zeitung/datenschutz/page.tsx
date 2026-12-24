@@ -56,6 +56,10 @@ export default function DatenschutzSeite() {
         gesetzt und nichts auf Ihrem Gerät gespeichert.
       </p>
       <p>
+        Links in unserem RSS-Feed, unseren Kanälen und YouTube-Beschreibungen tragen einen Zusatz wie
+        „?via=rss“; er dient nur dazu, die Herkunft eines Aufrufs in diesen Tagessummen zu zählen.
+      </p>
+      <p>
         Die Tagessummen werden bei Upstash, Inc. (Rechenzentrum Frankfurt am Main) als Auftragsverarbeiter
         gespeichert. Rechtsgrundlage ist unser berechtigtes Interesse an einer bedarfsgerechten Gestaltung des
         Angebots (Art. 6 Abs. 1 lit. f DSGVO).
