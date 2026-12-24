@@ -28,6 +28,16 @@ und eine Textdatei mit Titel, Beschreibung (Kapitel und Quellen) und Tags für Y
 - **Wetter:** Zum Schluss die Vorhersage für Mauritius, Rodrigues und La Réunion (MET Norway, CC BY 4.0; `wetter.py`). Ist der Dienst nicht erreichbar, entfällt der Block.
 - **Schriften:** Bricolage Grotesque, Source Serif 4 und IBM Plex Mono, alle unter OFL (siehe `schriften/`).
 
+## Shorts
+
+Zu den ersten zwei Themen jeder Sendung entsteht in jeder Sprache ein Short (Hochformat 1080×1920, `SHORTS_ANZAHL`):
+Schlagzeile groß, Stichpunkte der Redaktion (sonst die ersten Sätze), Grafik oder Karte, wenn Platz ist.
+Unten und rechts bleibt Platz für die Bedienelemente von YouTube. Die Stimme liest Schlagzeile und Sprechertext
+der Sendung und endet mit „Mehr dazu auf gazet.morisyen.de“. Länger als 170 Sekunden wird übersprungen.
+Dateien: `…-short1.mp4` und `…-short1-short.json` (Titel mit #Shorts, Beschreibung mit Link `?via=youtube`,
+Quellen, KI-Hinweis). `youtube_upload.py` lädt sie nach den Sendungen hoch, ohne Playlist und Vorschaubild;
+das Ergebnis steht in `shorts-ergebnis.json`. Mit `--ohne-shorts` entfallen sie.
+
 ## Ablauf
 
 Der Workflow `.github/workflows/sendung.yml` läuft mittwochs und freitags um 18:15 UTC (22:15 Uhr Mauritius), gestartet von
