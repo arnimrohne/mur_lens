@@ -1,0 +1,160 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 8.706077097505668,
+  "saetze": [
+   [
+    0.5,
+    4.05265306122449,
+    "La plupart des habitants de Maurice se rendent d'abord à l'hôpital public."
+   ],
+   [
+    4.85265306122449,
+    7.906077097505668,
+    "Les soins de base y sont en grande partie gratuits."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 8.706077097505668,
+  "dauer": 12.712834467120182,
+  "saetze": [
+   [
+    0.5,
+    4.029433106575964,
+    "Si l'on peut payer une clinique privée, on a une alternative."
+   ],
+   [
+    4.829433106575964,
+    7.430068027210884,
+    "Sinon, on dépend des établissements publics."
+   ],
+   [
+    8.230068027210883,
+    11.312879818594103,
+    "État : fin décembre 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 21.41891156462585,
+  "dauer": 14.138458049886621,
+  "saetze": [
+   [
+    0.5,
+    2.9845351473922905,
+    "Le système est organisé à plusieurs niveaux."
+   ],
+   [
+    3.7845351473922904,
+    7.546167800453515,
+    "Il y a des centres de santé et des Area Health Centres."
+   ],
+   [
+    8.346167800453514,
+    13.33845804988662,
+    "Au-dessus se trouvent les hôpitaux régionaux et de district, ainsi que les cliniques spécialisées."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 35.557369614512474,
+  "dauer": 13.106258503401362,
+  "saetze": [
+   [
+    0.5,
+    4.946621315192744,
+    "En juin 2024, il y avait 3 604 lits disponibles."
+   ],
+   [
+    5.746621315192743,
+    12.306258503401361,
+    "En juin 2025, il y en avait 3 831, répartis dans 176 services."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 48.66362811791383,
+  "dauer": 8.67233560090703,
+  "saetze": [
+   [
+    0.5,
+    7.8723356009070296,
+    "Pour les soins de santé gratuits, le budget 2026-2027 prévoit environ 19,8 milliards de roupies."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 57.335963718820864,
+  "dauer": 11.109342403628117,
+  "saetze": [
+   [
+    0.5,
+    6.304988662131519,
+    "Environ 1,5 milliard de roupies sont consacrés à la modernisation et au développement."
+   ],
+   [
+    7.10498866213152,
+    10.309342403628117,
+    "Cela comprend le nouvel hôpital SSRN."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 68.44530612244897,
+  "dauer": 10.970022675736962,
+  "saetze": [
+   [
+    0.5,
+    3.9365532879818597,
+    "Pourtant, le personnel et les lits restent insuffisants."
+   ],
+   [
+    4.7365532879818595,
+    10.170022675736961,
+    "Les délais d'attente et les services saturés sont un sujet récurrent dans les hôpitaux publics."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 79.41532879818593,
+  "dauer": 14.645532879818594,
+  "saetze": [
+   [
+    0.5,
+    4.250022675736962,
+    "Reste ouverte la question de la durée des délais d'attente pour les opérations."
+   ],
+   [
+    5.050022675736962,
+    7.824807256235828,
+    "Il n'existe pas encore de chiffres actuels."
+   ],
+   [
+    8.624807256235828,
+    13.245578231292516,
+    "On ignore aussi quand le nouvel hôpital SSRN sera terminé et ce qu'il coûtera."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 94.06086167800451,
+  "dauer": 9.45514739229025,
+  "saetze": [
+   [
+    0.5,
+    6.955147392290249,
+    "Vous trouverez tous les chiffres, les sources et les dernières informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]
