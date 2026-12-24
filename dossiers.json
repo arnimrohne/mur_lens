@@ -4761,7 +4761,19 @@
      "name": "EY Mauritius – Budget 2026/27 Synopsis",
      "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-mu/documents/ey-mauritius-budget-2026-27-synopsis.pdf"
     }
-   ]
+   ],
+   "video": {
+    "youtube": {
+     "de": "hemj6_oH-Hk",
+     "en": "A1pQkgpKapU",
+     "fr": "tX2QfWxL10A"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-gesundheit-de.jpg",
+     "en": "/bilder/lernvideo-gesundheit-en.jpg",
+     "fr": "/bilder/lernvideo-gesundheit-fr.jpg"
+    }
+   }
   }
  ],
  "vorschlaege": []
