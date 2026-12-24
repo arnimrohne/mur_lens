@@ -26,6 +26,18 @@ function texteEinesThemas(thema: Thema): string {
   return [thema.titel, m.titel, m.text, ...i18n].join(' ');
 }
 
+/** Zyklonsaison im Südwesten des Indischen Ozeans: 1. November bis 15. Mai (Datum in Mauritius). */
+export function istZyklonSaison(zeitpunkt: number): boolean {
+  if (!Number.isFinite(zeitpunkt)) return false;
+  const teile = new Intl.DateTimeFormat('en-GB', { timeZone: 'Indian/Mauritius', month: 'numeric', day: 'numeric' }).formatToParts(new Date(zeitpunkt));
+  const monat = Number(teile.find((t) => t.type === 'month')?.value);
+  const tag = Number(teile.find((t) => t.type === 'day')?.value);
+  return monat >= 11 || monat <= 4 || (monat === 5 && tag <= 15);
+}
+
+/** Bezeichnung in der Rubriken-Leiste. */
+export const ZYKLON_NAV: Record<Sprache, string> = { de: 'Zyklon', fr: 'Cyclones', en: 'Cyclones' };
+
 /** Ob ein Ticker eine Zyklonlage betrifft (dann verweist er auf die Zyklon-Seite). */
 export function istZyklonTicker(ticker: Ticker | undefined): boolean {
   if (!ticker) return false;

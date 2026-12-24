@@ -58,6 +58,8 @@
 .gazet .gz-nav-liste a { flex: none; padding-block: 12px; font-family: var(--f-display); font-weight: 500; font-size: 1rem; line-height: 24px; color: var(--titel); text-decoration: none; }
 .gazet .gz-nav-liste a:hover { color: var(--lagoon); }
 .gazet .gz-nav-liste a.gz-nav-aktiv { box-shadow: inset 0 -3px 0 var(--titel); }
+.gazet .gz-nav-liste a.gz-nav-zyklon { display: inline-flex; align-items: center; gap: 8px; }
+.gazet .gz-nav-liste a.gz-nav-zyklon-warnung { color: var(--red); font-weight: 700; }
 .gazet .gz-nav-liste .gz-nav-logo { width: 0; margin-right: -32px; padding: 0; align-self: center; opacity: 0; overflow: hidden; transition: width .2s ease, opacity .2s ease; }
 .gazet .gz-nav-mit-logo .gz-nav-logo { width: 32px; margin-right: 0; opacity: 1; }
 .gz-nav-logo .gz-logo { width: 32px; height: 32px; }
