@@ -670,6 +670,48 @@
         "Blackout narrowly avoided"
        ]
       }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "MW",
+      "titel": {
+       "de": "Rekord am Dienstagabend",
+       "fr": "Record de mardi soir",
+       "en": "Tuesday evening record"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "606 MW",
+        "fr": "606 MW",
+        "en": "606 MW"
+       },
+       "text": {
+        "de": "Stromnachfrage, Rekord am 22. Dezember",
+        "fr": "demande d’électricité, record du 22 décembre",
+        "en": "electricity demand, record on 22 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 606,
+        "hervor": true,
+        "label": {
+         "de": "Nachfrage",
+         "fr": "demande",
+         "en": "demand"
+        }
+       },
+       {
+        "wert": 9,
+        "label": {
+         "de": "Reserve",
+         "fr": "réserve",
+         "en": "reserve"
+        }
+       }
+      ],
+      "max": 620,
+      "quelle": "CEB (Défi Media)"
      }
     },
     {
@@ -4392,6 +4434,48 @@
         "Crisis committee decides next steps"
        ]
       }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Stausee Mare-aux-Vacoas",
+       "fr": "Réservoir de Mare-aux-Vacoas",
+       "en": "Mare-aux-Vacoas reservoir"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "30 %",
+        "fr": "30 %",
+        "en": "30%"
+       },
+       "text": {
+        "de": "Füllstand im Stausee Mare-aux-Vacoas am 22. Dezember",
+        "fr": "remplissage du réservoir de Mare-aux-Vacoas au 22 décembre",
+        "en": "fill level of the Mare-aux-Vacoas reservoir on 22 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 30,
+        "hervor": true,
+        "label": {
+         "de": "gefüllt",
+         "fr": "rempli",
+         "en": "full"
+        }
+       },
+       {
+        "wert": 70,
+        "label": {
+         "de": "leer",
+         "fr": "vide",
+         "en": "empty"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "Water Resources Commission (Défi Media)"
      }
     },
     {
@@ -4620,9 +4704,9 @@
         "en": "42.9%"
        },
        "text": {
-        "de": "Füllstand am 3. Dezember",
-        "fr": "taux au 3 décembre",
-        "en": "level on 3 December"
+        "de": "Füllstand der sieben Hauptreservoirs am 3. Dezember",
+        "fr": "remplissage des sept principaux réservoirs au 3 décembre",
+        "en": "fill level of the seven main reservoirs on 3 December"
        }
       },
       "werte": [
@@ -9513,9 +9597,9 @@
         "en": "74.22%"
        },
        "text": {
-        "de": "Erfolgsquote 2026",
-        "fr": "taux de réussite 2026",
-        "en": "pass rate 2026"
+        "de": "haben den Grundschulabschluss PSAC 2026 im ersten Durchgang bestanden",
+        "fr": "de réussite au PSAC 2026 (fin du primaire), avant rattrapage",
+        "en": "passed the 2026 PSAC primary school exam, before resits"
        }
       },
       "werte": [
