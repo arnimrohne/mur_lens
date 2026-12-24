@@ -13,6 +13,7 @@ import { kennzahlen } from '@/lib/zeitung/kennzahlen';
 import { AnmeldeFormular } from '@/components/newsletter/anmelde-formular';
 import { ShopBanner } from './shop-banner';
 import { TickerBand } from './ticker-band';
+import { istZyklonTicker, ZYKLON_PFAD, ZYKLON_VERWEIS } from '@/lib/zeitung/zyklon';
 import { TopKacheln } from './top-kacheln';
 import { WetterLeiste } from './wetter-leiste';
 import { VideoAbschnitt } from './video-abschnitt';
@@ -114,7 +115,14 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
 
       <main className="gz-rahmen">
         <FeiertagHinweis dossiers={dossiers} jetzt={jetzt} sprache={sprache} texte={texte} />
-        {daten.ticker && <TickerBand ticker={daten.ticker} sprache={sprache} texte={texte} />}
+        {daten.ticker && (
+          <TickerBand
+            ticker={daten.ticker}
+            sprache={sprache}
+            texte={texte}
+            mehr={istZyklonTicker(daten.ticker) ? { href: mitSprache(ZYKLON_PFAD, sprache), text: ZYKLON_VERWEIS[sprache] } : undefined}
+          />
+        )}
         {topThemen.length === 0 && ausgabe.archiv.length === 0 && <p className="gz-notiz">{texte.leer}</p>}
         {topThemen.length > 0 && <TopKacheln themen={topThemen} sprache={sprache} texte={texte} />}
         <KennzahlLeiste zahlen={zahlen} sprache={sprache} />

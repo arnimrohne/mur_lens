@@ -53,12 +53,14 @@ const WHATSAPP_TEXT: Record<Sprache, string> = {
   en: 'WhatsApp channel (in German)',
 };
 
+const ZYKLON: Record<Sprache, string> = { de: 'Zyklon-Lage', fr: 'Cyclones', en: 'Cyclone watch' };
 const SO_ARBEITEN_WIR: Record<Sprache, string> = { de: 'So arbeiten wir', fr: 'Notre méthode', en: 'How we work' };
 
 /** Fußzeilen-Links: Impressum, Datenschutz, Nutzungsbedingungen, YouTube- und WhatsApp-Kanal, Newsletter. */
 export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLinksProps) {
   return (
     <p className="gz-fuss-links">
+      <a href={mitSprache('/zyklon', sprache)}>{ZYKLON[sprache]}</a>
       <a href={mitSprache('/so-arbeiten-wir', sprache)}>{SO_ARBEITEN_WIR[sprache]}</a>
       <a href="/impressum">{texte.impressum}</a>
       <a href="/datenschutz">{texte.datenschutz}</a>
