@@ -1,8 +1,484 @@
 {
  "schema": 1,
- "stand": "2026-12-24T11:38:00+04:00",
- "laeufe": 163,
+ "stand": "2026-12-24T15:53:00+04:00",
+ "laeufe": 164,
  "topics": [
+  {
+   "id": "polizei-feiertage-2026",
+   "rubrik": "alltag",
+   "titel": "Mehr Polizei an Stränden und in Einkaufszentren",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T12:39:00+04:00",
+   "aktualisiert": "2026-12-24T12:39:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-24T12:39:00+04:00",
+     "nurDatum": false,
+     "titel": "Mehr Polizei an Stränden und in Einkaufszentren",
+     "text": "Über die Feiertage zeigt die Polizei mehr Präsenz. Sie ist in Einkaufszentren, an Stränden sowie rund um Banken und Geldautomaten unterwegs, unterstützt von Spezialeinheiten und Küstenwache. Wer unter Alkohol oder Drogen fährt, muss nach Angaben der Polizei mit null Toleranz rechnen. Die Bevölkerung soll wachsam bleiben.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/securite-pendant-les-fetes-la-police-renforce-sa-presence-dans-les-lieux-tres-frequentes"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plus de policiers sur les plages et dans les centres commerciaux",
+       "text": "La police est plus présente pendant les fêtes. Elle patrouille dans les centres commerciaux, sur les plages et près des banques et des distributeurs, avec l’appui d’unités spéciales et des garde-côtes. Elle annonce une tolérance zéro pour la conduite sous l’effet de l’alcool ou de la drogue et invite chacun à la vigilance."
+      },
+      "en": {
+       "titel": "More police at beaches and shopping centres",
+       "text": "Police are stepping up their presence over the holidays. Officers are patrolling shopping centres, beaches and the areas around banks and cash machines, supported by special units and the coast guard. Police say there will be zero tolerance for driving under the influence of alcohol or drugs, and ask people to stay alert."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius ist über die Feiertage verstärkt unterwegs. Sie zeigt Präsenz in Einkaufszentren, an Stränden und rund um Geldautomaten. Bei Alkohol und Drogen am Steuer gilt null Toleranz. Alle sollen wachsam bleiben.",
+       "stichpunkte": [
+        "Präsenz an Stränden, Banken und in Einkaufszentren",
+        "Spezialeinheiten und Küstenwache helfen mit",
+        "Null Toleranz bei Alkohol und Drogen am Steuer"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police mauricienne renforce sa présence pendant les fêtes. Elle patrouille dans les centres commerciaux, sur les plages et près des distributeurs. Tolérance zéro pour l’alcool et la drogue au volant. Chacun est invité à rester vigilant.",
+       "stichpunkte": [
+        "Présence sur les plages et près des banques",
+        "Unités spéciales et garde-côtes mobilisés",
+        "Tolérance zéro : alcool et drogue au volant"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius are out in greater numbers over the holidays. They are present in shopping centres, on beaches and near cash machines. There is zero tolerance for drink and drug driving. Everyone is asked to stay alert.",
+       "stichpunkte": [
+        "Patrols at beaches, banks and shopping centres",
+        "Special units and coast guard assist",
+        "Zero tolerance for drink and drug driving"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "todesfall-gefaengnis-beau-bassin",
+   "rubrik": "justiz",
+   "titel": "Tod in der Haft: Familie fordert 100 Millionen Rupien vom Staat",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T13:00:00+04:00",
+   "aktualisiert": "2026-12-24T13:00:00+04:00",
+   "ort": "Beau-Bassin",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-24T13:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Tod in der Haft: Familie fordert 100 Millionen Rupien vom Staat",
+     "text": "Nach dem Tod eines Häftlings im Gefängnis von Beau-Bassin im Frühjahr 2026 verlangt die Familie 100 Millionen Rupien Schadenersatz vom Staat und mehreren Behörden. Laut Obduktion starb er an Schwellungen in Gehirn und Lunge, Hinweise auf Fremdeinwirkung wurden nicht festgestellt. Die Familie bezweifelt das und berichtet von sichtbaren Verletzungen. Wird nicht binnen eines Monats gezahlt, will sie vor den Obersten Gerichtshof ziehen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/deces-en-prison-la-mere-de-jeff-axel-perrine-reclame-rs-100-m"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Décès en prison : une famille réclame Rs 100 millions à l’État",
+       "text": "Après le décès d’un détenu à la prison de Beau-Bassin au printemps 2026, sa famille réclame Rs 100 millions à l’État et à plusieurs autorités. Selon l’autopsie, un œdème au cerveau et aux poumons a causé la mort, sans signe d’acte malveillant. La famille conteste ces conclusions et parle de blessures visibles. Sans paiement d’ici un mois, elle saisira la Cour suprême."
+      },
+      "en": {
+       "titel": "Death in custody: family demands Rs 100 million from the state",
+       "text": "After the death of an inmate at Beau-Bassin prison in spring 2026, the family is demanding Rs 100 million in damages from the state and several authorities. According to the post-mortem, swelling of the brain and lungs was the cause, with no sign of foul play. The family disputes this and speaks of visible injuries. If nothing is paid within a month, it plans to go to the Supreme Court."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach einem Todesfall im Gefängnis von Beau-Bassin fordert eine Familie 100 Millionen Rupien vom Staat. Laut Obduktion gab es keine Hinweise auf Fremdeinwirkung. Die Familie bezweifelt das und berichtet von sichtbaren Verletzungen. Sie setzt eine Frist von einem Monat. Danach will sie vor den Obersten Gerichtshof ziehen.",
+       "stichpunkte": [
+        "Forderung: 100 Millionen Rupien",
+        "Obduktion: keine Hinweise auf Fremdeinwirkung",
+        "Familie setzt Frist von einem Monat"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après un décès à la prison de Beau-Bassin, une famille réclame 100 millions de roupies à l’État. Selon l’autopsie, rien n’indique un acte malveillant. La famille en doute et parle de blessures visibles. Elle donne un mois aux autorités. Ensuite, elle saisira la Cour suprême.",
+       "stichpunkte": [
+        "Montant réclamé : Rs 100 millions",
+        "Autopsie : aucun signe d’acte malveillant",
+        "La famille fixe un délai d’un mois"
+       ]
+      },
+      "en": {
+       "sprechtext": "After a death at Beau-Bassin prison, a family is demanding 100 million rupees from the state. According to the post-mortem, there was no sign of foul play. The family doubts this and speaks of visible injuries. It has set a deadline of one month. After that, it plans to go to the Supreme Court.",
+       "stichpunkte": [
+        "Claim: Rs 100 million",
+        "Post-mortem: no sign of foul play",
+        "Family sets one-month deadline"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "padayachy-reise-dubai",
+   "rubrik": "justiz",
+   "titel": "Ex-Finanzminister Padayachy darf nach Dubai reisen",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T12:29:00+04:00",
+   "aktualisiert": "2026-12-24T12:29:00+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-24T12:29:00+04:00",
+     "nurDatum": false,
+     "titel": "Ex-Finanzminister Padayachy darf nach Dubai reisen",
+     "text": "Ein Gericht in Port-Louis erlaubt dem früheren Finanzminister Renganaden Padayachy eine Geschäftsreise nach Dubai. Seit April 2025 durfte er das Land nicht verlassen. Gegen ihn bestehen vorläufige Vorwürfe rund um die Notenbank-Tochter MIC, ein Prozess hat noch nicht begonnen. Die Polizei warnte vor Fluchtgefahr. Das Gericht verwies unter anderem darauf, dass die Ermittlungen abgeschlossen sind und er sich freiwillig gestellt hatte.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/sous-le-coup-dune-interdiction-de-voyager-renganaden-padayachy-autorise-se-rendre-dubai"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "L’ancien ministre Padayachy autorisé à se rendre à Dubaï",
+       "text": "Un tribunal de Port-Louis autorise l’ancien ministre des Finances Renganaden Padayachy à effectuer un voyage d’affaires à Dubaï. Il était interdit de sortie du territoire depuis avril 2025. Il fait l’objet d’accusations provisoires liées à la MIC, filiale de la Banque de Maurice ; aucun procès n’a encore débuté. La police craignait une fuite. Le tribunal a notamment retenu que l’enquête est terminée et qu’il s’était présenté volontairement."
+      },
+      "en": {
+       "titel": "Former finance minister Padayachy allowed to travel to Dubai",
+       "text": "A court in Port Louis has allowed former finance minister Renganaden Padayachy to make a business trip to Dubai. He had been barred from leaving the country since April 2025. He faces provisional charges linked to the central bank’s subsidiary MIC; no trial has begun. Police warned of a flight risk. The court noted, among other things, that the investigation is complete and that he had come forward voluntarily."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der frühere Finanzminister Padayachy darf nach Dubai reisen. Das hat ein Gericht in Port-Louis entschieden. Seit April 2025 durfte er das Land nicht verlassen. Gegen ihn bestehen vorläufige Vorwürfe, ein Prozess hat noch nicht begonnen. Die Polizei hatte sich gegen die Reise ausgesprochen.",
+       "stichpunkte": [
+        "Reiseverbot bestand seit April 2025",
+        "Polizei sah Fluchtgefahr",
+        "Gericht: Ermittlungen sind abgeschlossen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’ancien ministre des Finances Padayachy peut se rendre à Dubaï. Un tribunal de Port-Louis en a décidé ainsi. Il était interdit de voyage depuis avril 2025. Il fait l’objet d’accusations provisoires, aucun procès n’a commencé. La police s’était opposée à ce déplacement.",
+       "stichpunkte": [
+        "Interdiction de voyager depuis avril 2025",
+        "La police craignait une fuite",
+        "Tribunal : l’enquête est terminée"
+       ]
+      },
+      "en": {
+       "sprechtext": "Former finance minister Padayachy may travel to Dubai. A court in Port Louis has decided this. He had been barred from leaving the country since April 2025. He faces provisional charges, but no trial has begun. Police had opposed the trip.",
+       "stichpunkte": [
+        "Travel ban in place since April 2025",
+        "Police saw a flight risk",
+        "Court: investigation is complete"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "versicherungssteuer-2027",
+   "rubrik": "wirtschaft",
+   "titel": "Ab 1. Januar: 5 Prozent Steuer auf Versicherungen",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T12:00:00+04:00",
+   "aktualisiert": "2026-12-24T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 5,
+   "updates": [
+    {
+     "zeit": "2026-12-24T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Ab 1. Januar: 5 Prozent Steuer auf Versicherungen",
+     "text": "In einer Woche werden viele Versicherungen auf Mauritius teurer. Ab dem 1. Januar 2027 kommt auf allgemeine Versicherungen eine Steuer von 5 Prozent. Laut Défi Media gilt das für neue und verlängerte Verträge, etwa für Auto, Haus und Gesundheit.\n\nION News rechnete im Sommer vor: Wer ein Auto versichert, zahlt etwa 600 Rupien mehr im Jahr. Bei zwei Autos und einem Haus können es 2.000 bis 3.000 Rupien sein.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/taxe-de-5-sur-les-assurances-les-mauriciens-paieront-jusqua-rs-6000-de-plus-par"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/assurances-voiture-et-maison-prevoyez-rs-2-000-a-rs-4-000-de-plus-dans-votre-budget-en-2027/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Dès le 1er janvier : une taxe de 5 % sur les assurances",
+       "text": "Dans une semaine, de nombreuses assurances coûteront plus cher à Maurice. À partir du 1er janvier 2027, une taxe de 5 % s’applique aux assurances générales. Selon Défi Media, elle vise les nouveaux contrats et les renouvellements, par exemple pour l’auto, l’habitation et la santé.\n\nD’après des simulations publiées cet été par ION News, le surcoût serait d’environ Rs 600 par an pour une voiture, et de Rs 2 000 à Rs 3 000 pour deux voitures et une maison."
+      },
+      "en": {
+       "titel": "From 1 January: 5% tax on insurance",
+       "text": "Many insurance policies in Mauritius will cost more in a week’s time. From 1 January 2027, a 5% tax applies to general insurance. According to Défi Media, it covers new and renewed policies, for example for cars, homes and health.\n\nION News calculated in the summer that insuring one car would cost about Rs 600 more a year. For two cars and a house, it could be Rs 2,000 to Rs 3,000."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius werden viele Versicherungen teurer. Ab dem 1. Januar 2027 gilt eine Steuer von 5 Prozent. Sie betrifft neue und verlängerte Verträge, zum Beispiel für Auto und Haus. Für ein Auto kommen nach einer Beispielrechnung rund 600 Rupien im Jahr dazu.",
+       "stichpunkte": [
+        "Gilt ab 1. Januar 2027",
+        "Neue und verlängerte Verträge betroffen",
+        "Beispiel: rund Rs 600 mehr im Jahr für ein Auto"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, de nombreuses assurances vont coûter plus cher. Une taxe de 5 pour cent s’applique à partir du 1er janvier 2027. Elle concerne les nouveaux contrats et les renouvellements, par exemple pour l’auto et l’habitation. Pour une voiture, le surcoût serait d’environ 600 roupies par an.",
+       "stichpunkte": [
+        "En vigueur le 1er janvier 2027",
+        "Nouveaux contrats et renouvellements concernés",
+        "Exemple : environ Rs 600 de plus par an pour une auto"
+       ]
+      },
+      "en": {
+       "sprechtext": "Many insurance policies in Mauritius will become more expensive. A tax of 5 per cent applies from 1 January 2027. It covers new and renewed policies, for example for cars and homes. For one car, the extra cost is estimated at about 600 rupees a year.",
+       "stichpunkte": [
+        "Applies from 1 January 2027",
+        "New and renewed policies affected",
+        "Example: about Rs 600 more a year for a car"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "5 %",
+       "fr": "5 %",
+       "en": "5%"
+      },
+      "text": {
+       "de": "Steuer kommt ab 1. Januar 2027 auf allgemeine Versicherungen",
+       "fr": "de taxe sur les assurances générales dès le 1er janvier 2027",
+       "en": "tax on general insurance policies from 1 January 2027"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "metro-schwarzfahrer",
+   "rubrik": "alltag",
+   "titel": "Metro Express: mehr Kontrollen gegen Schwarzfahren",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T12:00:00+04:00",
+   "aktualisiert": "2026-12-24T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-24T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Metro Express: mehr Kontrollen gegen Schwarzfahren",
+     "text": "Der Metro Express geht stärker gegen Schwarzfahrer vor. Bei zwei Kontrollen am 15. und 22. Dezember in Curepipe und Port-Louis wurden laut Verkehrsminister Osman Mahomed 50 Fahrgäste ohne gültigen Fahrschein erwischt. Bezahlt werden kann unter anderem mit der ME Card für 100 Rupien, der Betrag ist als Guthaben nutzbar. Zu den Stoßzeiten sollen mehr Züge fahren.\n\nAn Heiligabend fährt die letzte Bahn erst um 0:30 Uhr. An Feiertagen bleibt die Linie 2 zwischen Rose-Hill und Réduit geschlossen.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3450"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/metro-express-des-horaires-prolonges-pour-les-fetes-de-fin-dannee/724779/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Metro Express : contrôles renforcés contre la fraude",
+       "text": "Metro Express renforce la lutte contre la fraude. Lors de deux contrôles, les 15 et 22 décembre à Curepipe et à Port-Louis, 50 passagers sans titre valable ont été repérés, selon le ministre des Transports, Osman Mahomed. On peut notamment payer avec la ME Card, vendue Rs 100 et créditée du même montant. Davantage de trains doivent circuler aux heures de pointe.\n\nLe 24 décembre, le dernier train part à 0 h 30. Les jours fériés, la ligne 2 entre Rose-Hill et Réduit reste fermée."
+      },
+      "en": {
+       "titel": "Metro Express: more checks on fare dodging",
+       "text": "Metro Express is stepping up action against fare dodgers. In two checks on 15 and 22 December in Curepipe and Port Louis, 50 passengers without a valid ticket were caught, according to transport minister Osman Mahomed. Payment options include the ME Card, which costs Rs 100 and carries the same amount in credit. More trains are to run at peak times.\n\nOn Christmas Eve the last train leaves at 12:30 am. On public holidays, line 2 between Rose Hill and Réduit stays closed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Metro Express kontrolliert häufiger, ob Fahrgäste bezahlt haben. Bei zwei Kontrollen in Curepipe und Port-Louis fielen 50 Menschen ohne gültigen Fahrschein auf. Zu den Stoßzeiten sollen mehr Züge fahren. An Heiligabend fährt die letzte Bahn erst um 0 Uhr 30.",
+       "stichpunkte": [
+        "50 Fahrgäste ohne Fahrschein bei 2 Kontrollen",
+        "Mehr Züge zu den Stoßzeiten geplant",
+        "Heiligabend: letzte Bahn um 0:30 Uhr",
+        "Linie 2 an Feiertagen geschlossen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Metro Express multiplie les contrôles des titres de transport. Lors de deux opérations à Curepipe et à Port-Louis, 50 passagers sans titre valable ont été repérés. Davantage de trains doivent circuler aux heures de pointe. Le 24 décembre, le dernier train part à 0 heure 30.",
+       "stichpunkte": [
+        "50 passagers sans titre lors de 2 contrôles",
+        "Plus de trains prévus aux heures de pointe",
+        "24 décembre : dernier train à 0 h 30",
+        "Ligne 2 fermée les jours fériés"
+       ]
+      },
+      "en": {
+       "sprechtext": "Metro Express is checking more often whether passengers have paid. In two checks in Curepipe and Port Louis, 50 people were found without a valid ticket. More trains are to run at peak times. On Christmas Eve, the last train leaves at half past midnight.",
+       "stichpunkte": [
+        "50 passengers without a ticket in 2 checks",
+        "More peak-time trains planned",
+        "Christmas Eve: last train at 12:30 am",
+        "Line 2 closed on public holidays"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "notenbank-bilanz-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Notenbank macht 5 Milliarden Rupien Gewinn, Tochter MIC bleibt ein Risiko",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T14:00:00+04:00",
+   "aktualisiert": "2026-12-24T14:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-24T14:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Notenbank macht 5 Milliarden Rupien Gewinn, Tochter MIC bleibt ein Risiko",
+     "text": "Die Bank of Mauritius hat im Geschäftsjahr bis Ende Juni 2026 einen Gewinn von 5 Milliarden Rupien gemacht, nach 1,6 Milliarden im Jahr davor. Der Anstieg liegt vor allem daran, dass sie weniger auf ihre Tochter MIC abschreiben musste: 0,8 statt 5,4 Milliarden Rupien.\n\nDie MIC wurde 2020 gegründet, um große Unternehmen in der Pandemie zu stützen. Ihr wichtigster Posten sind 49 Prozent an der Flughafen-Holding AHL. Der Wert wurde um 3,3 auf 18,3 Milliarden Rupien gesenkt. Weil AHL umgebaut oder aufgelöst werden soll, ist die weitere Entwicklung offen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/etats-financiers-la-mic-concentre-les-principales-fragilites-du-bilan-de-la-bom"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Banque de Maurice gagne Rs 5 milliards, la MIC reste un risque",
+       "text": "La Banque de Maurice a dégagé un bénéfice de Rs 5 milliards pour l’exercice clos fin juin 2026, contre Rs 1,6 milliard un an plus tôt. La hausse s’explique surtout par une dépréciation moins forte de sa filiale MIC : Rs 0,8 milliard au lieu de Rs 5,4 milliards.\n\nLa MIC a été créée en 2020 pour soutenir de grandes entreprises pendant la pandémie. Son principal actif est une part de 49 % dans Airport Holdings (AHL), dont la valeur a été réduite de Rs 3,3 milliards, à Rs 18,3 milliards. AHL devant être restructurée ou démantelée, la suite reste incertaine."
+      },
+      "en": {
+       "titel": "Central bank posts Rs 5 billion profit, subsidiary MIC remains a risk",
+       "text": "The Bank of Mauritius made a profit of Rs 5 billion in the financial year to the end of June 2026, up from Rs 1.6 billion the year before. The main reason is a smaller write-down on its subsidiary MIC: Rs 0.8 billion instead of Rs 5.4 billion.\n\nThe MIC was set up in 2020 to support large companies during the pandemic. Its biggest asset is a 49% stake in the airport group AHL, whose value was cut by Rs 3.3 billion to Rs 18.3 billion. As AHL is to be restructured or dismantled, the outlook is uncertain."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Notenbank von Mauritius hat 5 Milliarden Rupien Gewinn gemacht. Im Jahr davor waren es 1,6 Milliarden. Grund ist vor allem, dass sie weniger auf ihre Tochter MIC abschreiben musste. Diese hält Anteile an der Flughafen-Holding. Weil die Holding umgebaut werden soll, bleibt ein Risiko.",
+       "stichpunkte": [
+        "Weniger Abschreibungen auf die Tochter MIC",
+        "MIC hält 49 % an der Flughafen-Holding AHL",
+        "Umbau von AHL macht den Wert unsicher"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice a réalisé un bénéfice de 5 milliards de roupies. Un an plus tôt, il était de 1,6 milliard. La raison principale est une dépréciation moins forte de sa filiale MIC. Celle-ci détient une part du groupe aéroportuaire. Comme ce groupe doit être restructuré, un risque demeure.",
+       "stichpunkte": [
+        "Dépréciation moins forte de la filiale MIC",
+        "La MIC détient 49 % d’Airport Holdings",
+        "La restructuration d’AHL crée une incertitude"
+       ]
+      },
+      "en": {
+       "sprechtext": "The central bank of Mauritius has made a profit of 5 billion rupees. The year before, it was 1.6 billion. The main reason is a smaller write-down on its subsidiary MIC. The MIC owns a stake in the airport group. As that group is to be restructured, a risk remains.",
+       "stichpunkte": [
+        "Smaller write-down on subsidiary MIC",
+        "MIC holds 49% of airport group AHL",
+        "Restructuring of AHL creates uncertainty"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rs",
+       "fr": "Mrd Rs",
+       "en": "Rs bn"
+      },
+      "titel": {
+       "de": "Gewinn der Bank of Mauritius",
+       "fr": "Bénéfice de la Banque de Maurice",
+       "en": "Profit of the Bank of Mauritius"
+      },
+      "werte": [
+       {
+        "wert": 5.0,
+        "hervor": true,
+        "label": {
+         "de": "bis Juni 2026",
+         "fr": "à fin juin 2026",
+         "en": "to June 2026"
+        }
+       },
+       {
+        "wert": 1.6,
+        "label": {
+         "de": "Jahr davor",
+         "fr": "un an plus tôt",
+         "en": "year before"
+        }
+       }
+      ],
+      "quelle": "Bank of Mauritius"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loehne-la-tour-koenig",
+   "rubrik": "soziales",
+   "titel": "La Tour Koenig: Rund 500 Beschäftigte sollen auf Lohn und Bonus warten",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T14:28:00+04:00",
+   "aktualisiert": "2026-12-24T14:28:00+04:00",
+   "ort": "La Tour Koenig",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-24T14:28:00+04:00",
+     "nurDatum": false,
+     "titel": "La Tour Koenig: Rund 500 Beschäftigte sollen auf Lohn und Bonus warten",
+     "text": "Rund 500 Beschäftigte eines Unternehmens in La Tour Koenig haben nach Angaben des Anwalts Rama Valayden weder ihren Lohn noch den Jahresbonus erhalten. Er schrieb am Donnerstag an Arbeitsminister Reza Uteem und bat um schnelles Eingreifen. Nach seinen Informationen überlegen die Eigentümer, den Betrieb zu schließen. Eine Stellungnahme der Firma liegt in dem Bericht nicht vor.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/la-tour-koenig-quelque-500-employes-sans-salaire-ni-boni-de-fin-dannee-valayden-interpelle-uteem"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Tour Koenig : quelque 500 employés attendraient salaire et boni",
+       "text": "Quelque 500 employés d’une entreprise de La Tour Koenig n’auraient reçu ni leur salaire ni leur boni de fin d’année, selon l’avocat Rama Valayden. Il a écrit jeudi au ministre du Travail, Reza Uteem, pour demander une intervention rapide. D’après ses informations, les propriétaires envisageraient de fermer l’entreprise. L’article ne contient pas de réaction de la société."
+      },
+      "en": {
+       "titel": "La Tour Koenig: about 500 workers said to be waiting for wages and bonus",
+       "text": "About 500 employees of a company in La Tour Koenig have received neither their wages nor their year-end bonus, according to lawyer Rama Valayden. On Thursday the lawyer wrote to labour minister Reza Uteem asking for swift action and said the owners were reportedly considering closing the business. The report contains no response from the company."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In La Tour Koenig warten rund 500 Beschäftigte auf Lohn und Jahresbonus. Das sagt ihr Anwalt. Er hat den Arbeitsminister um schnelle Hilfe gebeten. Nach seinen Angaben erwägen die Eigentümer, den Betrieb zu schließen.",
+       "stichpunkte": [
+        "Rund 500 Beschäftigte betroffen",
+        "Anwalt schreibt an den Arbeitsminister",
+        "Mögliche Schließung des Betriebs"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À La Tour Koenig, quelque 500 employés attendraient leur salaire et leur boni de fin d’année. C’est ce qu’affirme leur avocat. Il a demandé au ministre du Travail d’intervenir rapidement. Selon lui, les propriétaires envisageraient de fermer l’entreprise.",
+       "stichpunkte": [
+        "Quelque 500 employés concernés",
+        "L’avocat écrit au ministre du Travail",
+        "Une fermeture serait envisagée"
+       ]
+      },
+      "en": {
+       "sprechtext": "In La Tour Koenig, about 500 workers are said to be waiting for their wages and year-end bonus. That is what their lawyer says. The labour minister has been asked to step in quickly. The owners are reportedly considering closing the business.",
+       "stichpunkte": [
+        "About 500 workers affected",
+        "Lawyer writes to the labour minister",
+        "Closure reportedly being considered"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "makler-registrierung-2027",
    "rubrik": "wirtschaft",
@@ -1336,13 +1812,68 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Stromausfälle am Mittwochabend: CEB nennt durchgebrannte Sicherungen als Ursache",
+   "titel": "Ministerium: kein landesweiter Stromausfall, CEB baut stärkere Transformatoren ein",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-24T07:50:00+04:00",
+   "aktualisiert": "2026-12-24T15:46:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-24T15:46:00+04:00",
+     "nurDatum": false,
+     "titel": "Ministerium: kein landesweiter Stromausfall, CEB baut stärkere Transformatoren ein",
+     "text": "Das Energieministerium widerspricht Berichten über einen landesweiten Stromausfall. Am Mittwochabend seien einzelne Transformatoren überlastet gewesen, weil sehr viel Strom verbraucht wurde. Der Versorger CEB ersetzt nun einige durch größere und stellt zusätzliche auf, wo das möglich ist.\n\nWer eine Klimaanlage oder andere starke Geräte neu angeschlossen hat, soll dem CEB die höhere Leistung melden. Zwischen 18 und 22 Uhr gilt weiter die Bitte, Strom zu sparen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/eau-et-electricite-le-ministere-fait-le-point-sur-lapprovisionnement-maurice"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/eau-et-electricite-reprise-du-pompage-a-tamarind-falls-appel-a-limiter-la-consommation-electrique-entre-18-h-et-22-h/726622/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le ministère dément tout black-out, le CEB renforce ses transformateurs",
+       "text": "Le ministère de l’Énergie dément tout black-out général. Mercredi soir, certains transformateurs ont été surchargés par une consommation très élevée. Le CEB en remplace par des modèles plus puissants et en ajoute là où c’est possible.\n\nLes abonnés qui ont installé un climatiseur ou un autre appareil puissant doivent mettre à jour la puissance déclarée. Entre 18 h et 22 h, il est toujours demandé de limiter la consommation."
+      },
+      "en": {
+       "titel": "Ministry denies nationwide blackout, CEB to fit larger transformers",
+       "text": "The energy ministry denies reports of a nationwide blackout. It says individual transformers were overloaded on Wednesday evening because consumption was very high. The supplier CEB is replacing some with larger ones and adding more where possible.\n\nCustomers who have installed air conditioning or other powerful appliances should update their declared load. People are still asked to save electricity between 6 pm and 10 pm."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Einen landesweiten Stromausfall hat es laut Energieministerium nicht gegeben. Am Mittwochabend waren demnach einzelne Transformatoren überlastet. Der Versorger CEB baut nun stärkere Geräte ein. Wer eine Klimaanlage neu angeschlossen hat, soll das melden. Zuvor hatte bereits der CEB gezielte Abschaltungen ausgeschlossen.",
+       "stichpunkte": [
+        "Ausfälle durch überlastete Transformatoren",
+        "CEB baut größere und zusätzliche Transformatoren ein",
+        "Neue Klimaanlagen dem CEB melden",
+        "Strom sparen zwischen 18 und 22 Uhr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Il n’y a pas eu de black-out général, assure le ministère de l’Énergie. Mercredi soir, certains transformateurs ont été surchargés. Le CEB installe désormais des équipements plus puissants. Ceux qui ont ajouté un climatiseur doivent le signaler. Auparavant, le CEB avait déjà exclu tout délestage.",
+       "stichpunkte": [
+        "Coupures dues à des transformateurs surchargés",
+        "Le CEB installe des transformateurs plus puissants",
+        "Nouveaux climatiseurs : à signaler au CEB",
+        "Limiter la consommation entre 18 h et 22 h"
+       ]
+      },
+      "en": {
+       "sprechtext": "There was no nationwide blackout, the energy ministry says. Individual transformers were overloaded on Wednesday evening. The supplier CEB is now fitting more powerful equipment. Anyone who has added air conditioning should report it. Earlier, the CEB had already ruled out deliberate power cuts.",
+       "stichpunkte": [
+        "Power cuts caused by overloaded transformers",
+        "CEB fitting larger and additional transformers",
+        "Report new air conditioners to the CEB",
+        "Save electricity between 6 pm and 10 pm"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T07:50:00+04:00",
      "nurDatum": false,
@@ -1652,7 +2183,8 @@
       }
      }
     }
-   ]
+   ],
+   "dossier": "energie-ceb"
   },
   {
    "id": "wetter-montag-gewitter",
@@ -6039,12 +6571,64 @@
   },
   {
    "id": "world-knits",
-   "aktualisiert": "2026-12-23T15:53:00+04:00",
+   "aktualisiert": "2026-12-24T12:54:00+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
    "status": "aktiv",
-   "titel": "World Knits: Protest vor dem Arbeitsministerium, Spenden für Beschäftigte",
+   "titel": "World Knits: Spendensammlung läuft bis 5. Januar, Genehmigung bis Montag erwartet",
    "updates": [
+    {
+     "zeit": "2026-12-24T12:54:00+04:00",
+     "nurDatum": false,
+     "titel": "World Knits: Spendensammlung läuft bis 5. Januar, Genehmigung bis Montag erwartet",
+     "text": "Die Spendensammlung für die Beschäftigten von World Knits soll offiziell genehmigt werden. Ein Gewerkschaftsvertreter wurde dazu am Donnerstag zur Kriminalpolizei CCID gebeten. Nach Angaben des Anwalts war es keine Vernehmung als Beschuldigter. Die Papiere sollen bis Montag, 28. Dezember, fertig sein. Gesammelt wird nun bis zum 5. Januar, ein Buchprüfer soll die Verteilung überwachen.\n\nDer Anwalt fordert außerdem, die Vereinbarung mit dem amerikanischen Käufer zu veröffentlichen. Industrieminister Aadil Ameer Meea hatte einen Verkauf für 10 Millionen Dollar angekündigt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/world-knits-ashraff-peerbaccus-convoque-la-ccid-la-collecte-de-fonds-devrait-etre-regularisee-lundi"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/world-knits-rama-valayden-repond-aadil-ameer-meea-et-reclame-la-publication-de-laccord-avec-le"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "World Knits : collecte prolongée jusqu’au 5 janvier, autorisation attendue lundi",
+       "text": "La collecte de fonds pour les employés de World Knits doit être officiellement autorisée. Un délégué syndical a été convoqué jeudi au CCID à ce sujet ; selon son avocat, il ne s’agissait pas d’un interrogatoire « under warning ». Les démarches devraient aboutir d’ici lundi 28 décembre. La collecte est prolongée jusqu’au 5 janvier et un comptable en suivra la répartition.\n\nL’avocat réclame aussi la publication de l’accord avec le repreneur américain. Le ministre de l’Industrie, Aadil Ameer Meea, avait annoncé un rachat pour 10 millions de dollars."
+      },
+      "en": {
+       "titel": "World Knits: fundraising runs to 5 January, permit expected by Monday",
+       "text": "The collection for World Knits workers is to receive official approval. A union representative was called to the CCID on Thursday about it; the lawyer says it was not an interview under caution. The paperwork should be completed by Monday 28 December. Fundraising will now run until 5 January, and an accountant is to monitor how the money is shared out.\n\nThe lawyer is also calling for the agreement with the American buyer to be published. Industry minister Aadil Ameer Meea had announced a sale for 10 million dollars."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für die Beschäftigten von World Knits wird bis zum 5. Januar Geld gesammelt. Bis Montag soll die Sammlung offiziell genehmigt sein. Ein Buchprüfer soll die Verteilung überwachen. Der Anwalt fordert, die Vereinbarung mit dem amerikanischen Käufer offenzulegen. Zuvor hatten Beschäftigte vor dem Arbeitsministerium protestiert. Sie warten seit rund sechs Monaten auf Lohn.",
+       "stichpunkte": [
+        "Sammlung verlängert bis 5. Januar",
+        "Genehmigung bis 28. Dezember erwartet",
+        "Anwalt: Vertrag mit Käufer veröffentlichen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une collecte en faveur des employés de World Knits se poursuit jusqu’au 5 janvier. Elle devrait être officiellement autorisée d’ici lundi. Un comptable suivra la répartition de l’argent. L’avocat demande que l’accord avec le repreneur américain soit rendu public. Auparavant, des employés avaient manifesté devant le ministère du Travail. Ils attendent leurs salaires depuis près de six mois.",
+       "stichpunkte": [
+        "Collecte prolongée jusqu’au 5 janvier",
+        "Autorisation attendue d’ici le 28 décembre",
+        "L’avocat veut la publication de l’accord"
+       ]
+      },
+      "en": {
+       "sprechtext": "Money is being collected for World Knits workers until 5 January. Official approval is expected by Monday. An accountant is to monitor how the funds are shared out. The lawyer wants the agreement with the American buyer made public. Earlier, workers had protested outside the labour ministry. They have been waiting about six months for their wages.",
+       "stichpunkte": [
+        "Collection extended to 5 January",
+        "Approval expected by 28 December",
+        "Lawyer: publish the deal with the buyer"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T15:53:00+04:00",
      "nurDatum": false,
@@ -11543,13 +12127,77 @@
   {
    "id": "tamarind-falls-pumpstopp",
    "rubrik": "umwelt",
-   "titel": "Tamarind Falls: Fragen zu Algen und Aufbereitung in La Marie",
-   "status": "archiv",
+   "titel": "Tamarind Falls: Pumpen laufen wieder, mehr Wasser für Plaines Wilhems",
+   "status": "aktiv",
    "erstellt": "2026-12-17T12:00:00+04:00",
-   "aktualisiert": "2026-12-20T03:12:00+04:00",
+   "aktualisiert": "2026-12-24T15:46:00+04:00",
    "ort": "Black River",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-24T15:46:00+04:00",
+     "nurDatum": false,
+     "titel": "Tamarind Falls: Pumpen laufen wieder, mehr Wasser für Plaines Wilhems",
+     "text": "Von Tamarind Falls fließt wieder Wasser zur Aufbereitungsanlage La Marie. Zwei Pumpen wurden am 22. und 23. Dezember weiter flussaufwärts aufgebaut. Laut Energieministerium liefern sie rund 11.000 Kubikmeter am Tag, vor dem Stopp waren es 13.000. Analysen hätten ergeben, dass das Wasser an der neuen Stelle nutzbar ist.\n\nDie Versorgung in Plaines Wilhems habe sich dadurch deutlich verbessert. Wegen der Dürre bleibt der Aufruf zum Wassersparen bestehen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/eau-et-electricite-le-ministere-fait-le-point-sur-lapprovisionnement-maurice"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/eau-et-electricite-reprise-du-pompage-a-tamarind-falls-appel-a-limiter-la-consommation-electrique-entre-18-h-et-22-h/726622/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Tamarind Falls : le pompage reprend, plus d’eau pour les Plaines Wilhems",
+       "text": "L’eau de Tamarind Falls alimente de nouveau la station de traitement de La Marie. Deux pompes ont été installées les 22 et 23 décembre, plus haut sur la rivière. Selon le ministère de l’Énergie, elles fournissent environ 11 000 m³ par jour, contre 13 000 avant l’arrêt. Des analyses auraient montré que l’eau y est exploitable.\n\nLa situation se serait nettement améliorée dans les Plaines Wilhems. En raison de la sécheresse, l’appel à économiser l’eau reste valable."
+      },
+      "en": {
+       "titel": "Tamarind Falls: pumping resumes, more water for Plaines Wilhems",
+       "text": "Water from Tamarind Falls is again reaching the La Marie treatment plant. Two pumps were installed further upstream on 22 and 23 December. According to the energy ministry they supply about 11,000 cubic metres a day, compared with 13,000 before the stoppage. Tests are said to have shown that water at the new spot can be used.\n\nThe ministry says supply in Plaines Wilhems has improved markedly. Because of the drought, the call to save water still stands."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Von Tamarind Falls wird wieder Wasser gepumpt. Zwei Pumpen stehen jetzt weiter flussaufwärts. Sie liefern laut Ministerium rund 11.000 Kubikmeter am Tag. Die Versorgung in Plaines Wilhems habe sich deutlich verbessert. Zuvor waren die Pumpen wegen grünlich verfärbten Wassers gestoppt worden.",
+       "stichpunkte": [
+        "Zwei Pumpen an neuer Stelle im Fluss",
+        "Wasser geht zur Aufbereitung nach La Marie",
+        "Lage in Plaines Wilhems laut Ministerium besser"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le pompage a repris à Tamarind Falls. Deux pompes ont été installées plus haut sur la rivière. Selon le ministère, elles fournissent environ 11 000 mètres cubes par jour. L’approvisionnement des Plaines Wilhems se serait nettement amélioré. Auparavant, le pompage avait été arrêté en raison d’une eau verdâtre.",
+       "stichpunkte": [
+        "Deux pompes à un nouvel emplacement",
+        "L’eau est traitée à La Marie",
+        "Amélioration dans les Plaines Wilhems, selon le ministère"
+       ]
+      },
+      "en": {
+       "sprechtext": "Pumping has resumed at Tamarind Falls. Two pumps now stand further upstream. According to the ministry, they supply about 11,000 cubic metres a day. Supply in Plaines Wilhems is said to have improved markedly. Earlier, pumping had been stopped because the water had turned greenish.",
+       "stichpunkte": [
+        "Two pumps at a new spot on the river",
+        "Water is treated at La Marie",
+        "Ministry: supply in Plaines Wilhems improved"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "11.000 m³",
+       "fr": "11 000 m³",
+       "en": "11,000 m³"
+      },
+      "text": {
+       "de": "Wasser am Tag kommen wieder von Tamarind Falls (24. Dezember)",
+       "fr": "d’eau par jour proviennent à nouveau de Tamarind Falls (24 décembre)",
+       "en": "of water a day are again coming from Tamarind Falls (24 December)"
+      }
+     }
+    },
     {
      "zeit": "2026-12-20T03:12:00+04:00",
      "nurDatum": false,
@@ -11646,7 +12294,8 @@
       }
      }
     }
-   ]
+   ],
+   "dossier": "wasserversorgung"
   },
   {
    "id": "nce-2026-ergebnisse",
@@ -13346,10 +13995,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-24T11:38:00+04:00",
-  "de": "Heiligabend und Weihnachten bleiben heiß: Bis zu 37 Grad sind möglich, die Wasserreserven sinken weiter. Die Arbeitslosenquote ist auf 5,3 Prozent gefallen, bei den Jüngeren bleibt sie mit 19 Prozent hoch. Der Stromversorger CEB kann zusätzlichen Bedarf von rund 23 Megawatt derzeit nicht bedienen.",
-  "fr": "La veille et le jour de Noël restent très chauds : jusqu’à 37 °C sont possibles, et les réserves d’eau continuent de baisser. Le chômage a reculé à 5,3 %, mais atteint toujours 19 % chez les jeunes. Le CEB ne peut pas répondre pour l’instant à environ 23 MW de demande supplémentaire.",
-  "en": "Christmas Eve and Christmas Day stay hot: up to 37°C is possible, and water reserves continue to fall. Unemployment is down to 5.3%, but remains high among young people at 19%. The electricity supplier CEB cannot currently meet about 23 MW of additional demand."
+  "zeit": "2026-12-24T15:53:00+04:00",
+  "de": "An den Tamarind Falls wird wieder gepumpt, laut Ministerium hat sich die Wasserversorgung in Plaines Wilhems verbessert. Einen landesweiten Stromausfall hat es nach Angaben des Ministeriums nicht gegeben, einzelne Transformatoren waren überlastet. Ab dem 1. Januar gilt eine Steuer von 5 Prozent auf allgemeine Versicherungen.",
+  "fr": "Le pompage a repris à Tamarind Falls et, selon le ministère, l’alimentation en eau des Plaines Wilhems s’est améliorée. Le ministère dément tout black-out général : certains transformateurs étaient surchargés. À partir du 1er janvier, une taxe de 5 % s’applique aux assurances générales.",
+  "en": "Pumping has resumed at Tamarind Falls and, according to the ministry, water supply in Plaines Wilhems has improved. The ministry denies a nationwide blackout: individual transformers were overloaded. From 1 January, a 5% tax applies to general insurance."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
