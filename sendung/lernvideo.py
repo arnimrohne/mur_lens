@@ -565,12 +565,13 @@ MONATE = ('Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August'
 
 
 def saetze_trennen(inhalt: str) -> list[str]:
-    """Trennt an Satzenden, aber nicht nach einem Datum wie „26. November“."""
+    """Trennt an Satzenden, aber nicht nach einem Datum wie „26. November“ oder „1. und 2. Januar“."""
     import re
 
     teile: list[str] = []
     for stueck in re.split(r'(?<=[.!?])\s+', inhalt):
-        if teile and re.search(r'\b\d{1,2}\.$', teile[-1]) and stueck.startswith(MONATE):
+        if teile and re.search(r'\b\d{1,2}\.$', teile[-1]) and (
+                stueck.startswith(MONATE) or re.match(r'(und|oder|bis)\s+((den|dem|am|zum)\s+)?\d{1,2}\.', stueck)):
             teile[-1] += ' ' + stueck
         elif stueck.strip():
             teile.append(stueck)
