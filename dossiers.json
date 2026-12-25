@@ -1621,14 +1621,14 @@
      },
      "quelle": "https://en.wikipedia.org/wiki/Culture_of_Mauritius",
      "hintergrund": {
-      "de": "Neujahr folgt dem gregorianischen Kalender und ist eines der wenigen Feste, die alle Gemeinschaften der Insel gemeinsam feiern. Mauritius gönnt sich dafür zwei Feiertage, den 1. und den 2. Januar.\n\nDer Jahreswechsel fällt in den Südsommer. Viele Familien verbringen die Silvesternacht zusammen, um Mitternacht gibt es überall auf der Insel Feuerwerk.",
-      "fr": "Le Nouvel An suit le calendrier grégorien et fait partie des rares fêtes célébrées ensemble par toutes les communautés de l'île. Maurice s'accorde pour cela deux jours fériés, le 1er et le 2 janvier.\n\nLe passage à la nouvelle année tombe en plein été austral. Beaucoup de familles passent la nuit du réveillon ensemble, et des feux d'artifice éclatent partout sur l'île à minuit.",
-      "en": "New Year follows the Gregorian calendar and is one of the few festivals celebrated together by all the island’s communities. Mauritius allows itself two public holidays for it, 1 and 2 January.\n\nThe new year falls in the southern summer. Many families spend New Year’s Eve together, and fireworks go off all over the island at midnight."
+      "de": "Neujahr folgt dem gregorianischen Kalender und ist eines der wenigen Feste, die alle Gemeinschaften der Insel gemeinsam feiern. Mauritius gönnt sich dafür zwei Feiertage, den 1. und den 2. Januar.\n\nDer Jahreswechsel fällt in den Südsommer. Viele Familien verbringen die Silvesternacht zusammen, um Mitternacht gibt es überall auf der Insel Feuerwerk.\n\nViele Familien verbringen den Jahreswechsel am Strand, etwa in Albion. Manche bauen ihr Zelt schon am 30. Dezember auf und bleiben mit Essen und Musik bis ins neue Jahr.",
+      "fr": "Le Nouvel An suit le calendrier grégorien et fait partie des rares fêtes célébrées ensemble par toutes les communautés de l'île. Maurice s'accorde pour cela deux jours fériés, le 1er et le 2 janvier.\n\nLe passage à la nouvelle année tombe en plein été austral. Beaucoup de familles passent la nuit du réveillon ensemble, et des feux d'artifice éclatent partout sur l'île à minuit.\n\nBeaucoup de familles passent le cap de la nouvelle année à la plage, par exemple à Albion. Certaines y plantent leur tente dès le 30 décembre et y restent, entre repas et musique, jusqu'à la nouvelle année.",
+      "en": "New Year follows the Gregorian calendar and is one of the few festivals celebrated together by all the island’s communities. Mauritius allows itself two public holidays for it, 1 and 2 January.\n\nThe new year falls in the southern summer. Many families spend New Year’s Eve together, and fireworks go off all over the island at midnight.\n\nMany families see in the new year on the beach, for example at Albion. Some pitch their tents as early as 30 December and stay into the new year with food and music."
      },
      "wo": {
-      "de": "In der Silvesternacht gibt es überall auf der Insel Feuerwerk, viele Hotels veranstalten eigene. Die Polizei ist in dieser Nacht verstärkt unterwegs.",
-      "fr": "La nuit du réveillon, des feux d'artifice éclatent partout sur l'île, et beaucoup d'hôtels organisent les leurs. La police renforce sa présence cette nuit-là.",
-      "en": "On New Year’s Eve there are fireworks all over the island, and many hotels hold their own. The police step up their presence that night."
+      "de": "In der Silvesternacht gibt es überall auf der Insel Feuerwerk, viele Hotels veranstalten eigene. In Grand-Baie sind Bars und Clubs voll, das Feuerwerk wird dort oft von Booten abgeschossen. Von der Citadelle (Fort Adélaïde) über Port-Louis sieht man mehrere Feuerwerke gleichzeitig. Die Polizei ist in dieser Nacht verstärkt unterwegs. Die Feuerwehr hatte zum Jahreswechsel 2025/26 mehr als 250 Kräfte im Einsatz, vor allem in der Nähe der Hotels mit Feuerwerk.",
+      "fr": "La nuit du réveillon, des feux d'artifice éclatent partout sur l'île, et beaucoup d'hôtels organisent les leurs. À Grand-Baie, bars et boîtes de nuit affichent complet, et les feux y sont souvent tirés depuis des bateaux. Depuis la Citadelle (Fort Adélaïde), au-dessus de Port-Louis, on voit plusieurs feux d'artifice à la fois. La police renforce sa présence cette nuit-là. Pour le passage à 2026, les pompiers avaient mobilisé plus de 250 hommes, notamment près des hôtels tirant des feux d'artifice.",
+      "en": "On New Year’s Eve there are fireworks all over the island, and many hotels hold their own. In Grand Baie bars and clubs are full, and the fireworks there are often launched from boats. From the Citadel (Fort Adélaïde) above Port Louis you can see several displays at once. The police step up their presence that night. For the turn of 2026 the fire service had more than 250 firefighters on duty, especially near hotels with fireworks."
      },
      "quellen": [
       {
@@ -1638,6 +1638,10 @@
       {
        "name": "allAfrica – Sicherheit",
        "url": "https://fr.allafrica.com/stories/202512290350.html"
+      },
+      {
+       "name": "allAfrica / L'Express – Strand",
+       "url": "https://fr.allafrica.com/stories/202601010113.html"
       }
      ]
     },
