@@ -1,8 +1,84 @@
 {
  "schema": 1,
- "stand": "2026-12-24T21:36:00+04:00",
- "laeufe": 166,
+ "stand": "2026-12-25T06:06:00+04:00",
+ "laeufe": 167,
  "topics": [
+  {
+   "id": "casela-gepard-angriff",
+   "rubrik": "alltag",
+   "titel": "Nach Gepardenangriff im Casela-Park: Aktivitäten für drei Monate gestoppt",
+   "status": "aktiv",
+   "erstellt": "2026-12-24T22:05:00+04:00",
+   "aktualisiert": "2026-12-24T22:05:00+04:00",
+   "ort": "Cascavelle",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-24T22:05:00+04:00",
+     "nurDatum": false,
+     "titel": "Nach Gepardenangriff im Casela-Park: Aktivitäten für drei Monate gestoppt",
+     "text": "Einen Monat nach einem Gepardenangriff im Tierpark Casela verlässt die verletzte Urlauberin aus Indien Mauritius. Sie war am 23. November bei einer Begegnung mit den Raubkatzen in einem Gehege angegriffen worden und lag 19 Tage in einer Klinik. Auch ihr Mann wurde verletzt. Der Park hat nach eigenen Angaben alle Behandlungskosten bezahlt.\n\nDie Tourismusbehörde hat mehrere Aktivitäten des Parks für zunächst drei Monate ausgesetzt. Die Polizei prüft, ob die Sicherheitsregeln eingehalten wurden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/attaquee-par-un-guepard-casela-entre-soulagement-et-inquietude-la-touriste-indienne-se-confie"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/casela-attaquee-par-un-guepard-la-touriste-indienne-brise-le-silence-apres-19-jours-en-clinique/725978/"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/attaque-au-casela-nature-parks-la-touriste-le-guepard-ma-mordue-au-bras-droit-et-ma-attaquee-la"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Attaque d’un guépard à Casela : des activités suspendues pour trois mois",
+       "text": "Un mois après l’attaque d’un guépard au parc de Casela, la touriste indienne blessée quitte Maurice. Le 23 novembre, elle avait été attaquée dans un enclos lors d’une activité de rencontre avec les félins et avait passé 19 jours en clinique. Son mari a également été blessé. Le parc dit avoir payé tous les frais médicaux.\n\nLa Tourism Authority a suspendu plusieurs activités du parc pour une période initiale de trois mois. La police cherche à savoir si les règles de sécurité ont été respectées."
+      },
+      "en": {
+       "titel": "Casela cheetah attack: activities suspended for three months",
+       "text": "A month after a cheetah attack at Casela Nature Parks, the injured tourist from India is leaving Mauritius. She was attacked in an enclosure on 23 November during an encounter with the big cats and spent 19 days in a clinic. Her husband was also hurt. The park says it has paid all medical costs.\n\nThe Tourism Authority has suspended several of the park’s activities for an initial three months. Police are looking into whether safety rules were followed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Tierpark Casela bleiben mehrere Aktivitäten vorerst gestoppt. Grund ist ein Gepardenangriff vom 23. November. Eine Urlauberin aus Indien wurde dabei schwer verletzt und lag 19 Tage in einer Klinik. Jetzt reist sie nach Hause. Die Polizei prüft, ob die Sicherheitsregeln eingehalten wurden.",
+       "stichpunkte": [
+        "Angriff am 23. November in einem Gehege",
+        "Mehrere Aktivitäten für 3 Monate ausgesetzt",
+        "Park bezahlt nach eigenen Angaben die Behandlung",
+        "Polizei prüft die Sicherheitsregeln"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Au parc de Casela, plusieurs activités restent suspendues. En cause, l’attaque d’un guépard le 23 novembre. Une touriste indienne avait été gravement blessée et avait passé 19 jours en clinique. Elle rentre maintenant chez elle. La police vérifie si les règles de sécurité ont été respectées.",
+       "stichpunkte": [
+        "Attaque le 23 novembre dans un enclos",
+        "Plusieurs activités suspendues pour 3 mois",
+        "Le parc dit avoir payé les soins",
+        "La police examine les règles de sécurité"
+       ]
+      },
+      "en": {
+       "sprechtext": "At Casela Nature Parks, several activities remain suspended. The reason is a cheetah attack on 23 November. A tourist from India was badly injured and spent 19 days in a clinic. She is now going home. Police are checking whether safety rules were followed.",
+       "stichpunkte": [
+        "Attack on 23 November in an enclosure",
+        "Several activities suspended for 3 months",
+        "Park says it paid the medical costs",
+        "Police examining safety rules"
+       ]
+      }
+     }
+    }
+   ],
+   "koordinaten": {
+    "insel": "mauritius",
+    "lat": -20.291,
+    "lon": 57.404
+   }
+  },
   {
    "id": "strassen-curepipe",
    "rubrik": "alltag",
@@ -963,13 +1039,118 @@
   {
    "id": "arbeitslosigkeit-q3-2026",
    "rubrik": "wirtschaft",
-   "titel": "Arbeitslosenquote sinkt auf 5,3 Prozent, bei Jüngeren bleibt sie hoch",
+   "titel": "Arbeitslose: Drei Viertel haben Berufserfahrung, Arbeitswoche wird kürzer",
    "status": "aktiv",
    "erstellt": "2026-12-24T11:25:00+04:00",
-   "aktualisiert": "2026-12-24T11:25:00+04:00",
+   "aktualisiert": "2026-12-25T05:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-25T05:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Arbeitslose: Drei Viertel haben Berufserfahrung, Arbeitswoche wird kürzer",
+     "text": "Wer auf Mauritius arbeitslos ist, hat meist schon einmal gearbeitet: Das gilt für 74 Prozent der 30.900 Betroffenen. 83 Prozent suchen seit höchstens einem Jahr. Bei den jungen Frauen ist die Quote mit 21,8 Prozent höher als bei den jungen Männern mit 16,8 Prozent.\n\nWer eine Stelle hat, arbeitet im Schnitt 37,8 Stunden pro Woche. Ein Jahr zuvor waren es 39,6 Stunden. Die Zahlen von Statistics Mauritius gelten für Juli bis September und sind vorläufig.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/qui-sont-vraiment-les-30-900-chomeurs-a-maurice/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chômage : trois sur quatre ont déjà travaillé, la semaine de travail raccourcit",
+       "text": "À Maurice, la plupart des chômeurs ont déjà travaillé : c’est le cas de 74 % des 30 900 personnes concernées. 83 % cherchent un emploi depuis un an au plus. Chez les jeunes, le taux est plus élevé pour les femmes (21,8 %) que pour les hommes (16,8 %).\n\nCeux qui ont un emploi travaillent en moyenne 37,8 heures par semaine, contre 39,6 heures un an plus tôt. Ces chiffres de Statistics Mauritius portent sur juillet à septembre et sont provisoires."
+      },
+      "en": {
+       "titel": "Jobless: three in four have work experience as working week shortens",
+       "text": "Most unemployed people in Mauritius have worked before: this applies to 74% of the 30,900 affected. 83% have been looking for a year or less. Among young people, the rate is higher for women (21.8%) than for men (16.8%).\n\nThose with a job work an average of 37.8 hours a week, down from 39.6 hours a year earlier. The Statistics Mauritius figures cover July to September and are provisional."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die meisten Arbeitslosen auf Mauritius haben schon Berufserfahrung. Das zeigen Zahlen des Statistikamts. Die meisten suchen seit höchstens einem Jahr. Wer Arbeit hat, arbeitet im Schnitt knapp 38 Stunden pro Woche, rund zwei Stunden weniger als vor einem Jahr. Zuvor war bekannt geworden, dass die Arbeitslosenquote auf 5,3 Prozent gesunken ist.",
+       "stichpunkte": [
+        "74 % der Arbeitslosen haben Berufserfahrung",
+        "83 % suchen seit höchstens einem Jahr",
+        "Junge Frauen häufiger arbeitslos als junge Männer"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, la plupart des chômeurs ont déjà une expérience professionnelle. C’est ce que montrent les chiffres de l’office des statistiques. La plupart cherchent depuis un an au plus. Ceux qui travaillent font en moyenne près de 38 heures par semaine, environ deux heures de moins qu’un an plus tôt. Auparavant, on avait appris que le taux de chômage était tombé à 5,3 pour cent.",
+       "stichpunkte": [
+        "74 % des chômeurs ont déjà travaillé",
+        "83 % cherchent depuis un an au plus",
+        "Les jeunes femmes plus touchées que les hommes"
+       ]
+      },
+      "en": {
+       "sprechtext": "Most unemployed people in Mauritius already have work experience. That is shown by figures from the statistics office. Most have been looking for a year or less. Those in work average nearly 38 hours a week, about two hours less than a year ago. Earlier, it was reported that the unemployment rate had fallen to 5.3 per cent.",
+       "stichpunkte": [
+        "74% of the unemployed have worked before",
+        "83% have been looking for a year or less",
+        "Young women more affected than young men"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37,8 Stunden",
+       "fr": "37,8 heures",
+       "en": "37.8 hours"
+      },
+      "text": {
+       "de": "arbeiten Beschäftigte auf Mauritius im Schnitt pro Woche",
+       "fr": "de travail par semaine en moyenne à Maurice (3e trimestre 2026)",
+       "en": "is the average working week in Mauritius (third quarter of 2026)"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Stunden",
+       "fr": "heures",
+       "en": "hours"
+      },
+      "titel": {
+       "de": "Durchschnittliche Arbeitswoche",
+       "fr": "Durée moyenne de la semaine de travail",
+       "en": "Average working week"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "37,8 Stunden",
+        "fr": "37,8 heures",
+        "en": "37.8 hours"
+       },
+       "text": {
+        "de": "arbeiten Beschäftigte auf Mauritius im Schnitt pro Woche",
+        "fr": "de travail par semaine en moyenne à Maurice (3e trimestre 2026)",
+        "en": "is the average working week in Mauritius (third quarter of 2026)"
+       }
+      },
+      "werte": [
+       {
+        "wert": 37.8,
+        "hervor": true,
+        "label": {
+         "de": "3. Quartal 2026",
+         "fr": "3e trimestre 2026",
+         "en": "Q3 2026"
+        }
+       },
+       {
+        "wert": 39.6,
+        "label": {
+         "de": "3. Quartal 2025",
+         "fr": "3e trimestre 2025",
+         "en": "Q3 2025"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-24T11:25:00+04:00",
      "nurDatum": false,
@@ -14577,10 +14758,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-24T21:36:00+04:00",
-  "de": "Heiligabend und Weihnachten bleiben heiß, bis zu 37 Grad sind möglich. An den Tamarind Falls wird wieder Wasser gepumpt, die Versorgung in Plaines Wilhems hat sich laut Ministerium verbessert. In öffentlichen Krankenhäusern halten sich resistente Keime seit Jahren, Ärzte und Pflegekräfte fordern mehr Personal.",
-  "fr": "La veille et le jour de Noël restent très chauds, avec jusqu’à 37 °C possibles. Le pompage a repris à Tamarind Falls et l’alimentation en eau des Plaines Wilhems s’est améliorée, selon le ministère. Dans les hôpitaux publics, des germes résistants persistent depuis des années ; médecins et infirmiers réclament plus de personnel.",
-  "en": "Christmas Eve and Christmas Day stay hot, with up to 37°C possible. Pumping has resumed at Tamarind Falls and water supply in Plaines Wilhems has improved, according to the ministry. Resistant germs have persisted for years in public hospitals; doctors and nurses are calling for more staff."
+  "zeit": "2026-12-25T06:06:00+04:00",
+  "de": "Der erste Weihnachtstag wird heiß, bis zu 37 Grad sind auf Mauritius möglich, in der Nacht kann es Schauer geben. Die Reserven in den Stauseen sind weiter niedrig, der Aufruf zum Wassersparen gilt auch über die Feiertage. Im Tierpark Casela bleiben nach einem Gepardenangriff mehrere Aktivitäten für drei Monate ausgesetzt.",
+  "fr": "Le jour de Noël sera chaud : jusqu’à 37 °C sont possibles à Maurice, avec des averses attendues la nuit. Les réserves des réservoirs restent basses et l’appel à économiser l’eau vaut aussi pendant les fêtes. Au parc de Casela, plusieurs activités sont suspendues pour trois mois après l’attaque d’un guépard.",
+  "en": "Christmas Day will be hot: up to 37°C is possible in Mauritius, with showers likely at night. Reservoir levels remain low, and the call to save water also applies over the holidays. At Casela Nature Parks, several activities are suspended for three months after a cheetah attack."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
