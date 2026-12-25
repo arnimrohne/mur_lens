@@ -3,8 +3,8 @@
  * (Seite, Herkunft, Land, Stadt, Gerät, Sprache). Keine IP-Adresse, keine Kennung, nichts auf dem Gerät.
  */
 
-export type Merkmal = 'seite' | 'herkunft' | 'land' | 'stadt' | 'geraet' | 'sprache';
-export const MERKMALE: Merkmal[] = ['seite', 'herkunft', 'land', 'stadt', 'geraet', 'sprache'];
+export type Merkmal = 'seite' | 'herkunft' | 'land' | 'stadt' | 'geraet' | 'sprache' | 'anzeige';
+export const MERKMALE: Merkmal[] = ['seite', 'herkunft', 'land', 'stadt', 'geraet', 'sprache', 'anzeige'];
 
 export interface Aufruf {
   tag: string;
@@ -30,7 +30,7 @@ const SEITEN = [
   /^\/dossier\/[a-z0-9-]{1,80}$/,
   /^\/dossiers$/,
   /^\/newsletter(\/[a-z-]{1,30})?$/,
-  /^\/(zyklon|so-arbeiten-wir|presse|impressum|datenschutz|nutzungsbedingungen)$/,
+  /^\/(zyklon|so-arbeiten-wir|presse|werbung|impressum|datenschutz|nutzungsbedingungen)$/,
 ];
 
 /** Pfad ohne Sprachpräfix; unbekannte Pfade werden zu „andere“ (keine beliebigen Schlüssel in der Datenbank). */
@@ -109,6 +109,14 @@ export function stadt(landCode: string, kopf: string | null): string {
   }
   name = name.replace(/[\u0000-\u001f|:]/g, '').trim().slice(0, 60);
   return `${landCode}|${name || '?'}`;
+}
+
+/** Prüft die Meldung einer Werbefläche und liefert den Schlüssel „platz|ereignis|anzeige“; Unbekanntes zählt nicht. */
+export function anzeigenFeld(platz: unknown, ereignis: unknown, id: unknown, bekannt: readonly string[]): string | undefined {
+  if (platz !== 'start' && platz !== 'dossier') return undefined;
+  if (ereignis !== 'gesehen' && ereignis !== 'klick') return undefined;
+  if (typeof id !== 'string' || !(id === 'frei' || bekannt.includes(id))) return undefined;
+  return `anzeige:${platz}|${ereignis}|${id}`;
 }
 
 /** Felder, die für einen Aufruf im Tages-Hash hochgezählt werden. */

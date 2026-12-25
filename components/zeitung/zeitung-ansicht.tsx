@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { RubrikAbschnitt } from './rubrik-abschnitt';
 import { AktuelleSendung } from './aktuelle-sendung';
 import { Aufmacher } from './aufmacher';
+import { AnzeigenPlatz } from './anzeigen-platz';
 import { FolgenLeiste } from './folgen-leiste';
 import { ErklaerVideos } from './erklaer-videos';
 import { KennzahlLeiste } from './kennzahl-leiste';
@@ -145,6 +146,7 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
           <AktuelleSendung sendung={sendung} sprache={sprache} texte={texte} />
           <ErklaerVideos dossiers={dossiers} sprache={sprache} />
         </div>
+        <AnzeigenPlatz platz="start" sprache={sprache} stand={daten.stand} />
         {ausgabe.rubriken.map((block) => (
           <RubrikAbschnitt key={block.rubrik} block={block} sprache={sprache} texte={texte} jetzt={jetzt} />
         ))}
