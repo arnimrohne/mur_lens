@@ -104,10 +104,20 @@
 .gazet .gz-teilen-leiste a, .gz-teilen-leiste button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid color-mix(in srgb, var(--titel) 30%, var(--bg)); border-radius: var(--radius-knopf); font-weight: 600; font-size: 1rem; color: var(--titel); text-decoration: none; cursor: pointer; }
 .gazet .gz-teilen-leiste a:hover, .gz-teilen-leiste button:hover { border-color: var(--titel); }
 
-.gz-folgen { display: flex; flex-wrap: wrap; align-items: center; gap: 0 32px; margin-top: 56px; padding-block: 10px; border-block: 1px solid var(--line); font-family: var(--f-display); font-size: 1rem; }
-.gz-folgen span { color: var(--muted); }
-.gazet .gz-folgen a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--titel); text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.gazet .gz-folgen a:hover { text-decoration-color: currentColor; }
+.gz-folgen { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 56px; padding-block: 20px; border-block: 1px solid var(--line); font-family: var(--f-display); font-size: 1rem; }
+.gz-folgen > span { margin-right: 8px; font-weight: 700; color: var(--titel); }
+.gazet .gz-folgen a { --k: var(--titel); display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 18px 4px 6px; border-radius: 999px; background: color-mix(in srgb, var(--k) 12%, var(--bg)); font-weight: 600; color: var(--titel); text-decoration: none; }
+.gazet .gz-folgen a:hover { background: color-mix(in srgb, var(--k) 24%, var(--bg)); }
+.gazet .gz-folgen a.gz-folgen-whatsapp { --k: #12803f; }
+.gazet .gz-folgen a.gz-folgen-telegram { --k: #1b78ad; }
+.gazet .gz-folgen a.gz-folgen-youtube { --k: #c4161c; }
+.gazet .gz-folgen a.gz-folgen-newsletter { --k: #6d4aa8; }
+.gazet .gz-folgen a.gz-folgen-rss { --k: #b9500a; }
+@media (prefers-color-scheme: dark) {
+  .gazet .gz-folgen a { background: color-mix(in srgb, var(--k) 32%, var(--bg)); }
+  .gazet .gz-folgen a:hover { background: color-mix(in srgb, var(--k) 48%, var(--bg)); }
+}
+.gz-folgen-symbol { flex: none; box-sizing: border-box; width: 34px; height: 34px; padding: 8px; border-radius: 50%; background: var(--k); color: #fff; }
 
 /* ---------- Mauritius in Zahlen ---------- */
 .gz-start > .gz-zahlen { padding-top: 40px; }
@@ -332,8 +342,9 @@
   .gz-feiertag { padding: 16px; }
   .gz-start > .gz-auf { padding-top: 40px; }
   .gz-auf-haupt > p { font-size: 1.125rem; }
-  .gz-folgen { gap: 0 24px; margin-top: 40px; }
-  .gz-folgen span { flex-basis: 100%; padding-top: 8px; }
+  .gz-folgen { gap: 10px; margin-top: 40px; }
+  .gz-folgen > span { flex-basis: 100%; }
+  .gazet .gz-folgen a { gap: 8px; padding-right: 14px; font-size: .9375rem; }
   .gz-zahlen-raster { gap: 12px; }
   .gazet a.gz-zahl { padding: 16px; }
   .gz-zahl-symbol { top: 14px; right: 12px; width: 32px; height: 32px; padding: 7px; }
