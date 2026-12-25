@@ -40,7 +40,6 @@ export interface OberflaechenTexte {
   datenschutz: string;
   nutzungsbedingungen: string;
   youtube: string;
-  analyseEinstellungen: string;
   teilen: string;
   linkKopiert: string;
   linkFehler: string;
@@ -126,8 +125,8 @@ const de: OberflaechenTexte = {
   videos: 'Videos',
   videosHinweis: 'Öffnen im neuen Tab',
   inseln: { mauritius: 'Mauritius', rodrigues: 'Rodrigues', reunion: 'La Réunion' },
-  sendungAbo: 'Abonnieren Sie unsere tägliche Nachrichtensendung auf YouTube',
-  sendungAboHinweis: 'Jeden Morgen die wichtigsten Meldungen auf Deutsch',
+  sendungAbo: 'Abonnieren Sie unsere Nachrichtensendung auf YouTube',
+  sendungAboHinweis: 'Mittwochs und freitags die wichtigsten Meldungen auf Deutsch',
   datumUnbekannt: 'Datum unbekannt',
   archiv: 'Archiv',
   archivHinweis: (n) => `${n} ältere Themen · seit 3 Tagen ohne neue Meldung`,
@@ -135,14 +134,13 @@ const de: OberflaechenTexte = {
   keineAusgabe: 'Noch keine Ausgabe',
   leer: 'Noch keine Meldungen. Die erste Ausgabe erscheint beim nächsten automatischen Lauf.',
   fussnoten: [
-    'Gazet Morisyen wird etwa alle vier Stunden automatisch aktualisiert. Jede Karte ist ein Thema: Sie sehen zuerst die neueste Meldung, ältere Stände liegen links davon. Sie erreichen sie durch Wischen oder mit dem Pfeil ‹. Themen, deren letzte Meldung von einem Vortag stammt, sind zugeklappt.',
+    'Gazet Morisyen wird dreimal täglich automatisch aktualisiert. Jede Karte ist ein Thema: Sie sehen zuerst die neueste Meldung, ältere Stände liegen links davon. Sie erreichen sie durch Wischen oder mit dem Pfeil ‹. Themen, deren letzte Meldung von einem Vortag stammt, sind zugeklappt.',
     'Die Texte sind automatisch erstellte, eigene Zusammenfassungen ohne Gewähr. Details stehen in den verlinkten Originalen. Themen ohne neue Meldung seit 3 Tagen wandern ins Archiv und werden nach 60 Tagen gelöscht.',
   ],
   impressum: 'Impressum',
   datenschutz: 'Datenschutz',
   nutzungsbedingungen: 'Nutzungsbedingungen',
   youtube: 'Gazet Morisyen auf YouTube',
-  analyseEinstellungen: 'Cookie-Einstellungen',
   teilen: 'Teilen',
   linkKopiert: 'Link kopiert',
   linkFehler: 'Kopieren nicht möglich',
@@ -228,8 +226,8 @@ const fr: OberflaechenTexte = {
   videos: 'Vidéos',
   videosHinweis: "S'ouvre dans un nouvel onglet",
   inseln: { mauritius: 'Maurice', rodrigues: 'Rodrigues', reunion: 'La Réunion' },
-  sendungAbo: 'Abonnez-vous à notre journal quotidien sur YouTube',
-  sendungAboHinweis: "L'essentiel de l'actualité chaque matin, en français",
+  sendungAbo: 'Abonnez-vous à notre journal sur YouTube',
+  sendungAboHinweis: "L'essentiel de l'actualité le mercredi et le vendredi, en français",
   datumUnbekannt: 'date inconnue',
   archiv: 'Archives',
   archivHinweis: (n) => `${n} sujets plus anciens · sans nouvelle depuis 3 jours`,
@@ -237,14 +235,13 @@ const fr: OberflaechenTexte = {
   keineAusgabe: "Pas encore d'édition",
   leer: "Pas encore d'articles. La première édition paraîtra lors de la prochaine mise à jour automatique.",
   fussnoten: [
-    "Gazet Morisyen est mise à jour automatiquement toutes les quatre heures environ. Chaque carte est un sujet : vous voyez d'abord l'article le plus récent, les versions précédentes se trouvent à gauche. Faites glisser ou utilisez la flèche ‹. Les sujets dont le dernier article date d'un jour précédent sont repliés.",
+    "Gazet Morisyen est mise à jour automatiquement trois fois par jour. Chaque carte est un sujet : vous voyez d'abord l'article le plus récent, les versions précédentes se trouvent à gauche. Faites glisser ou utilisez la flèche ‹. Les sujets dont le dernier article date d'un jour précédent sont repliés.",
     'Les textes sont des résumés propres, générés automatiquement et sans garantie. Les détails figurent dans les originaux en lien. Les sujets sans nouvel article depuis 3 jours passent aux archives et sont supprimés après 60 jours.',
   ],
   impressum: 'Mentions légales',
   datenschutz: 'Confidentialité',
   nutzungsbedingungen: "Conditions d'utilisation",
   youtube: 'Gazet Morisyen sur YouTube',
-  analyseEinstellungen: 'Paramètres des cookies',
   teilen: 'Partager',
   linkKopiert: 'Lien copié',
   linkFehler: 'Copie impossible',
@@ -330,8 +327,8 @@ const en: OberflaechenTexte = {
   videos: 'Videos',
   videosHinweis: 'Opens in a new tab',
   inseln: { mauritius: 'Mauritius', rodrigues: 'Rodrigues', reunion: 'Réunion' },
-  sendungAbo: 'Subscribe to our daily news bulletin on YouTube',
-  sendungAboHinweis: 'The main stories every morning, in English',
+  sendungAbo: 'Subscribe to our news bulletin on YouTube',
+  sendungAboHinweis: 'The main stories every Wednesday and Friday, in English',
   datumUnbekannt: 'date unknown',
   archiv: 'Archive',
   archivHinweis: (n) => `${n} older stories · no news for 3 days`,
@@ -339,14 +336,13 @@ const en: OberflaechenTexte = {
   keineAusgabe: 'No edition yet',
   leer: 'No reports yet. The first edition will appear at the next automatic update.',
   fussnoten: [
-    'Gazet Morisyen updates automatically about every four hours. Each card is a story: you see the newest report first, earlier updates sit to its left. Swipe or use the ‹ arrow to reach them. Stories whose latest report is from a previous day are collapsed.',
+    'Gazet Morisyen updates automatically three times a day. Each card is a story: you see the newest report first, earlier updates sit to its left. Swipe or use the ‹ arrow to reach them. Stories whose latest report is from a previous day are collapsed.',
     'The texts are our own automatically generated summaries, without guarantee. Details are in the linked originals. Stories with no new report for 3 days move to the archive and are deleted after 60 days.',
   ],
   impressum: 'Legal notice',
   datenschutz: 'Privacy',
   nutzungsbedingungen: 'Terms of use',
   youtube: 'Gazet Morisyen on YouTube',
-  analyseEinstellungen: 'Cookie settings',
   teilen: 'Share',
   linkKopiert: 'Link copied',
   linkFehler: 'Could not copy',

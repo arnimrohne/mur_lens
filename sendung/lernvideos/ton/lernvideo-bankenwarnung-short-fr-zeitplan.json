@@ -1,0 +1,132 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.243492063492064,
+  "saetze": [
+   [
+    0.5,
+    3.443492063492064,
+    "Attention : de fausses banques à Maurice !"
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.243492063492064,
+  "dauer": 7.354965986394558,
+  "saetze": [
+   [
+    0.5,
+    6.554965986394558,
+    "La Banque de Maurice met en garde contre deux noms : Mauritius Unité Bank et One Bank."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 11.598458049886622,
+  "dauer": 6.2922902494331066,
+  "saetze": [
+   [
+    0.5,
+    5.492290249433107,
+    "Sur les réseaux sociaux, elles se présentent comme des banques agréées et proposent des prêts."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 17.89074829931973,
+  "dauer": 3.494285714285714,
+  "saetze": [
+   [
+    0.5,
+    2.694285714285714,
+    "Elles ne sont ni agréées ni réglementées."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 21.38503401360544,
+  "dauer": 5.554467120181406,
+  "saetze": [
+   [
+    0.5,
+    4.354512471655329,
+    "À ne pas confondre avec Bank One, une banque agréée à Maurice."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 26.939501133786848,
+  "dauer": 7.888072562358277,
+  "saetze": [
+   [
+    0.5,
+    6.688117913832199,
+    "Traiter avec elles, c'est risquer l'escroquerie et une possible implication dans des transactions illicites."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 34.82757369614512,
+  "dauer": 10.941360544217687,
+  "saetze": [
+   [
+    0.5,
+    7.274784580498866,
+    "La Banque de Maurice conseille : ne jamais communiquer ses coordonnées bancaires, mots de passe ou codes PIN à des inconnus."
+   ],
+   [
+    8.074784580498866,
+    10.141360544217687,
+    "Ne pas cliquer sur des liens suspects."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 45.76893424036281,
+  "dauer": 7.319183673469388,
+  "saetze": [
+   [
+    0.5,
+    6.119229024943311,
+    "Une vraie banque ne demande jamais par téléphone le code PIN ou un mot de passe à usage unique."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 53.0881179138322,
+  "dauer": 11.242267573696145,
+  "saetze": [
+   [
+    0.5,
+    4.064263038548753,
+    "En cas de soupçon, alerter immédiatement la police."
+   ],
+   [
+    4.864263038548753,
+    10.042312925170068,
+    "On peut vérifier auprès de la Banque de Maurice au 202 3800."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 64.33038548752835,
+  "dauer": 4.756009070294785,
+  "saetze": [
+   [
+    0.5,
+    3.3560544217687074,
+    "Plus d'informations sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

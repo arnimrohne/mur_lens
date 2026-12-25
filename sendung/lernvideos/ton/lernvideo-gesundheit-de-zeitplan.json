@@ -1,0 +1,160 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 8.973106575963719,
+  "saetze": [
+   [
+    0.5,
+    4.5751020408163265,
+    "Die meisten Menschen auf Mauritius gehen zuerst ins staatliche Krankenhaus."
+   ],
+   [
+    5.375102040816326,
+    8.173106575963718,
+    "Die Grundversorgung ist für sie weitgehend kostenlos."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 8.973106575963719,
+  "dauer": 13.571972789115646,
+  "saetze": [
+   [
+    0.5,
+    4.017823129251701,
+    "Wer sich eine Privatklinik leisten kann, hat eine Alternative."
+   ],
+   [
+    4.817823129251701,
+    7.917687074829932,
+    "Wer nicht, ist auf die staatlichen Einrichtungen angewiesen."
+   ],
+   [
+    8.717687074829932,
+    12.172018140589568,
+    "Stand: Ende Dezember 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 22.545079365079363,
+  "dauer": 12.52467120181406,
+  "saetze": [
+   [
+    0.5,
+    2.694285714285714,
+    "Das System ist in Stufen aufgebaut."
+   ],
+   [
+    3.494285714285714,
+    6.675419501133788,
+    "Es gibt Gesundheitszentren und größere Gebietszentren."
+   ],
+   [
+    7.4754195011337865,
+    11.72467120181406,
+    "Darüber stehen Regional- und Bezirkskrankenhäuser sowie Fachkliniken."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 35.069750566893426,
+  "dauer": 14.267256235827665,
+  "saetze": [
+   [
+    0.5,
+    5.979909297052155,
+    "Im Juni 2024 standen 3.604 Betten zur Verfügung."
+   ],
+   [
+    6.779909297052154,
+    13.467256235827664,
+    "Im Juni 2025 waren es 3.831, verteilt auf 176 Stationen."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 49.33700680272109,
+  "dauer": 10.437052154195012,
+  "saetze": [
+   [
+    0.5,
+    9.637052154195011,
+    "Für kostenlose Gesundheitsversorgung sieht der Haushalt 2026 bis 2027 rund 19,8 Milliarden Rupien vor."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 59.7740589569161,
+  "dauer": 10.80748299319728,
+  "saetze": [
+   [
+    0.5,
+    5.329750566893424,
+    "Rund 1,5 Milliarden Rupien fließen in Modernisierung und Ausbau."
+   ],
+   [
+    6.129750566893424,
+    10.007482993197279,
+    "Darin enthalten ist der Neubau des SSRN-Krankenhauses."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 70.58154195011338,
+  "dauer": 10.08766439909297,
+  "saetze": [
+   [
+    0.5,
+    2.9845351473922905,
+    "Trotzdem bleiben Betten und Personal knapp."
+   ],
+   [
+    3.7845351473922904,
+    9.28766439909297,
+    "Wartezeiten und volle Stationen sind in den staatlichen Häusern ein wiederkehrendes Thema."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 80.66920634920635,
+  "dauer": 14.204353741496599,
+  "saetze": [
+   [
+    0.5,
+    3.7856235827664397,
+    "Offen bleibt, wie lang die Wartezeiten für Operationen sind."
+   ],
+   [
+    4.5856235827664396,
+    7.093378684807257,
+    "Dazu gibt es bisher keine aktuellen Zahlen."
+   ],
+   [
+    7.8933786848072565,
+    12.80439909297052,
+    "Offen ist auch, wann das neue SSRN-Krankenhaus fertig wird und was es kostet."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 94.87356009070294,
+  "dauer": 8.909478458049886,
+  "saetze": [
+   [
+    0.5,
+    6.409478458049887,
+    "Alle Zahlen, Quellen und neue Meldungen finden Sie im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]

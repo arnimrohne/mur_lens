@@ -124,6 +124,24 @@ export function parseSonne(roh: unknown): SonnenTag | undefined {
 const STUNDE_MS = 3_600_000;
 
 /**
+ * Nacht nach Sonnenstand (Mitte der Stunde zwischen Untergang und Aufgang). Regen-Symbole von MET Norway haben
+ * keinen Tag/Nacht-Zusatz; ohne passende Sonnendaten gilt der Zusatz des Symbols.
+ */
+export function istNacht(zeit: string, sonne: SonnenTag[], ausSymbol: boolean): boolean {
+  return nachtZu(Date.parse(zeit) + STUNDE_MS / 2, sonne, ausSymbol);
+}
+
+/** Nacht zu einem Zeitpunkt (Millisekunden), z. B. für das aktuelle Wetter. */
+export function nachtZu(t: number, sonne: SonnenTag[], ausSymbol: boolean): boolean {
+  if (sonne.length === 0 || Number.isNaN(t)) return ausSymbol;
+  const tage = sonne.map((s) => [Date.parse(s.aufgang), Date.parse(s.untergang)] as const);
+  if (tage.some(([auf, unter]) => t >= auf && t < unter)) return false;
+  const frueheste = Math.min(...tage.map(([auf]) => auf)) - 12 * STUNDE_MS;
+  const spaeteste = Math.max(...tage.map(([, unter]) => unter)) + 12 * STUNDE_MS;
+  return t >= frueheste && t <= spaeteste ? true : ausSymbol;
+}
+
+/**
  * 24-Stunden-Band ab der laufenden Stunde, mit Sonnenauf- und -untergang
  * an der richtigen Stelle einsortiert.
  */
@@ -132,7 +150,7 @@ export function baueBand(wetter: Wetter, jetzt: number, stunden = 24): BandEintr
   const ende = beginn + stunden * STUNDE_MS;
   const stundenEintraege: BandEintrag[] = wetter.stunden
     .filter((s) => Date.parse(s.zeit) >= beginn && Date.parse(s.zeit) < ende)
-    .map((s) => ({ typ: 'stunde', ...s }));
+    .map((s) => ({ typ: 'stunde', ...s, nacht: istNacht(s.zeit, wetter.sonne, s.nacht) }));
   const sonnenEintraege: BandEintrag[] = wetter.sonne.flatMap((tag): BandEintrag[] => [
     { typ: 'aufgang', zeit: tag.aufgang },
     { typ: 'untergang', zeit: tag.untergang },

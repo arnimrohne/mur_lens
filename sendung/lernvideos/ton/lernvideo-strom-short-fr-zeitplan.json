@@ -1,0 +1,145 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 5.339183673469388,
+  "saetze": [
+   [
+    0.5,
+    2.9032653061224494,
+    "L'électricité manque à Maurice."
+   ],
+   [
+    3.703265306122449,
+    4.539183673469388,
+    "Pourquoi ?"
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 5.339183673469388,
+  "dauer": 4.829433106575964,
+  "saetze": [
+   [
+    0.5,
+    4.029433106575964,
+    "L'île a son propre réseau, sans liaison avec les pays voisins."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 10.168616780045351,
+  "dauer": 7.696009070294784,
+  "saetze": [
+   [
+    0.5,
+    4.041043083900227,
+    "L'essentiel de l'électricité vient du fioul lourd et du charbon."
+   ],
+   [
+    4.841043083900227,
+    6.8960090702947845,
+    "Les renouvelables contribuent moins."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 17.864625850340136,
+  "dauer": 10.499229024943311,
+  "saetze": [
+   [
+    0.5,
+    5.933469387755102,
+    "En été, environ 610 mégawatts sont disponibles, pour un besoin d'environ 600."
+   ],
+   [
+    6.733469387755102,
+    9.299274376417232,
+    "La réserve est d'environ 10 mégawatts."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 28.363854875283447,
+  "dauer": 12.194285714285714,
+  "saetze": [
+   [
+    0.5,
+    4.459002267573696,
+    "La pointe arrive en début de soirée, quand les climatiseurs tournent."
+   ],
+   [
+    5.259002267573696,
+    10.994331065759637,
+    "La demande a récemment progressé de 40 à 50 mégawatts, contre 15 à 20 habituellement."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 40.55814058956916,
+  "dauer": 9.948344671201815,
+  "saetze": [
+   [
+    0.5,
+    4.226802721088435,
+    "Si un grand groupe tombe en panne, la situation devient tendue."
+   ],
+   [
+    5.026802721088435,
+    9.148344671201814,
+    "Le CEB a donc déclenché l'alerte jaune, dernièrement jusqu'à jeudi soir."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 50.50648526077097,
+  "dauer": 6.44734693877551,
+  "saetze": [
+   [
+    0.5,
+    2.8336054421768706,
+    "Au rouge, des coupures menacent."
+   ],
+   [
+    3.633605442176871,
+    5.247392290249433,
+    "Il n'y en a pas eu jusqu'ici."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 56.95383219954648,
+  "dauer": 11.195827664399093,
+  "saetze": [
+   [
+    0.5,
+    4.133922902494331,
+    "Pour 2027, le CEB vise 675 mégawatts."
+   ],
+   [
+    4.933922902494331,
+    9.995873015873014,
+    "D'ici 2030, 60 pour cent de l'électricité doivent être renouvelables."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 68.14965986394557,
+  "dauer": 5.545487528344672,
+  "saetze": [
+   [
+    0.5,
+    4.145532879818594,
+    "Plus d'informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

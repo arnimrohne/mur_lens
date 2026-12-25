@@ -17,7 +17,6 @@ export function VideoAbschnitt({ videos, sprache, texte }: VideoAbschnittProps) 
   return (
     <section className="gz-videos" id="videos" aria-labelledby="h-videos">
       <div className="gz-rubrik-kopf">
-        <span className="gz-farbe gz-farbe-wirtschaft" aria-hidden="true" />
         <h2 id="h-videos">{texte.videos}</h2>
         <span className="gz-anzahl">{texte.videosHinweis}</span>
       </div>
@@ -32,7 +31,7 @@ export function VideoAbschnitt({ videos, sprache, texte }: VideoAbschnittProps) 
         </a>
       )}
       <div className="gz-video-raster">
-        {videos.map((video, index) => (
+        {videos.map((video) => (
           <a
             key={video.id}
             className="gz-video"
@@ -40,7 +39,7 @@ export function VideoAbschnitt({ videos, sprache, texte }: VideoAbschnittProps) 
             target="_blank"
             rel="noopener noreferrer"
           >
-            <div className={`gz-video-flaeche gz-verlauf-${index % 6}`}>
+            <div className="gz-video-flaeche">
               <span className="gz-play" aria-hidden="true" />
               <span className="gz-video-quelle">{video.quelle}</span>
             </div>

@@ -1,0 +1,316 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 14.632834467120182,
+  "saetze": [
+   [
+    0.5,
+    4.087482993197279,
+    "Depuis fin novembre, Maurice n'a plus de conseils de village."
+   ],
+   [
+    4.8874829931972785,
+    8.010566893424036,
+    "Les nouvelles élections doivent avoir lieu plus tard que prévu."
+   ],
+   [
+    8.810566893424037,
+    9.646485260770975,
+    "Pourquoi ?"
+   ],
+   [
+    10.446485260770976,
+    13.232879818594103,
+    "Situation début décembre 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 14.632834467120182,
+  "dauer": 11.097732426303855,
+  "saetze": [
+   [
+    0.5,
+    3.8204535147392296,
+    "Les conseils de village sont le premier échelon élu de l'État."
+   ],
+   [
+    4.620453514739229,
+    10.297732426303854,
+    "Il existe 130 conseils de neuf membres chacun, soit 1 170 conseillers au total."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 25.730566893424037,
+  "dauer": 7.929297052154195,
+  "saetze": [
+   [
+    0.5,
+    7.129297052154195,
+    "Ils s'occupent des routes, des drains, du ramassage des ordures, des salles communales et de petits projets communautaires."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 33.65986394557823,
+  "dauer": 5.943990929705215,
+  "saetze": [
+   [
+    0.5,
+    5.1439909297052155,
+    "Les conseils de village élisent aussi les représentants aux sept conseils de district."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 39.603854875283446,
+  "dauer": 17.33904761904762,
+  "saetze": [
+   [
+    0.5,
+    3.6579138321995464,
+    "Les partis se présentent rarement ouvertement à ces élections."
+   ],
+   [
+    4.457913832199546,
+    9.032244897959183,
+    "Le plus souvent, ce sont des listes informelles et des groupes locaux qui sont candidats."
+   ],
+   [
+    9.832244897959184,
+    15.939092970521543,
+    "Le scrutin est pourtant vu comme le premier grand test pour le gouvernement depuis l'alternance de fin 2024."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 56.942902494331065,
+  "dauer": 10.296643990929706,
+  "saetze": [
+   [
+    0.5,
+    4.133922902494331,
+    "Les dernières élections ont eu lieu en novembre 2020."
+   ],
+   [
+    4.933922902494331,
+    9.496643990929705,
+    "Le 22 novembre 2026, le mandat de ces conseils de village a pris fin."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 67.23954648526077,
+  "dauer": 14.736870748299319,
+  "saetze": [
+   [
+    0.5,
+    8.650204081632653,
+    "Selon la loi en vigueur, les élections doivent être convoquées dans un délai de 60 jours, soit avant le 20 janvier 2027."
+   ],
+   [
+    9.450204081632654,
+    13.536916099773242,
+    "Le scrutin doit se tenir au plus tard le 21 avril 2027."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 81.97641723356008,
+  "dauer": 18.174965986394557,
+  "saetze": [
+   [
+    0.5,
+    5.051111111111111,
+    "Le 4 décembre, le Conseil des ministres a approuvé un projet de loi."
+   ],
+   [
+    5.851111111111111,
+    12.30625850340136,
+    "Le délai de convocation doit passer de 60 à 240 jours, à titre exceptionnel et pour ce seul scrutin."
+   ],
+   [
+    13.10625850340136,
+    16.77501133786848,
+    "Le vote aurait alors lieu en août 2027 au plus tard."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 100.15138321995465,
+  "dauer": 9.809024943310657,
+  "saetze": [
+   [
+    0.5,
+    3.9713832199546486,
+    "Le gouvernement invoque une nouvelle loi sur les collectivités locales."
+   ],
+   [
+    4.771383219954648,
+    9.009024943310656,
+    "Le scrutin devrait, si possible, déjà se tenir sous ce nouveau cadre."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 109.9604081632653,
+  "dauer": 19.966666666666665,
+  "saetze": [
+   [
+    0.5,
+    9.590612244897958,
+    "Il est prévu davantage de recettes propres pour les collectivités, grâce à des taxes foncières sur les résidences secondaires et les biens commerciaux et industriels."
+   ],
+   [
+    10.390612244897959,
+    13.583356009070295,
+    "Les résidences principales restent exemptées."
+   ],
+   [
+    14.383356009070296,
+    19.166666666666664,
+    "Davantage de services administratifs doivent aussi être proposés en ligne."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 129.92707482993197,
+  "dauer": 7.635283446712018,
+  "saetze": [
+   [
+    0.5,
+    6.235328798185941,
+    "Le projet de nouvelle loi sur les collectivités locales ne doit suivre qu'après des consultations avec les parties concernées."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 137.56235827664398,
+  "dauer": 16.797142857142855,
+  "saetze": [
+   [
+    0.5,
+    1.8467573696145123,
+    "Mais il y a des critiques."
+   ],
+   [
+    2.6467573696145124,
+    9.206394557823128,
+    "Selon un commentaire de L'Express, des opposants reprochent au gouvernement d'avoir peur du scrutin et de vouloir gagner du temps."
+   ],
+   [
+    10.006394557823128,
+    15.997142857142855,
+    "Une analyse de ION News estime que le report n'est pas plus acceptable parce qu'il est présenté comme une exception."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 154.35950113378684,
+  "dauer": 22.368843537414968,
+  "saetze": [
+   [
+    0.5,
+    2.1950566893424037,
+    "Des reports ont déjà eu lieu."
+   ],
+   [
+    2.9950566893424035,
+    11.865079365079364,
+    "Les élections dans les cinq villes, tenues pour la dernière fois en 2015, ont été reportées en 2021, 2022 et 2023."
+   ],
+   [
+    12.665079365079364,
+    14.952244897959183,
+    "Elles n'ont eu lieu qu'en mai 2025."
+   ],
+   [
+    15.752244897959184,
+    21.568843537414967,
+    "Des commentaires de presse rappellent que le Parti travailliste critiquait alors ces reports, quand il était dans l'opposition."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 176.72834467120182,
+  "dauer": 9.96888888888889,
+  "saetze": [
+   [
+    0.5,
+    8.568934240362811,
+    "Lors de ces élections municipales de mai 2025, la participation a été de 26 pour cent, contre 35 pour cent en 2015."
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 186.6972335600907,
+  "dauer": 15.65936507936508,
+  "saetze": [
+   [
+    0.5,
+    3.9365532879818597,
+    "D'ici aux nouvelles élections, il n'y a pas de conseils de village."
+   ],
+   [
+    4.7365532879818595,
+    8.057006802721087,
+    "Les anciens membres ne peuvent plus exercer leur mandat."
+   ],
+   [
+    8.857006802721088,
+    14.859365079365078,
+    "Les conseils de district continuent de travailler, et les services de base doivent fonctionner sans interruption."
+   ]
+  ]
+ },
+ {
+  "nr": 16,
+  "start": 202.35659863945577,
+  "dauer": 13.472925170068027,
+  "saetze": [
+   [
+    0.5,
+    2.856825396825397,
+    "Quand le vote aura-t-il lieu exactement ?"
+   ],
+   [
+    3.656825396825397,
+    6.988888888888889,
+    "Quand l'Assemblée nationale examinera-t-elle le projet de loi ?"
+   ],
+   [
+    7.788888888888889,
+    12.072970521541949,
+    "Et la nouvelle loi sur les collectivités locales s'appliquera-t-elle déjà à ce scrutin ?"
+   ]
+  ]
+ },
+ {
+  "nr": 17,
+  "start": 215.8295238095238,
+  "dauer": 9.48997732426304,
+  "saetze": [
+   [
+    0.5,
+    6.989977324263038,
+    "Vous trouverez tous les chiffres, les sources et les dernières informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

@@ -76,11 +76,34 @@
       "Interesse": "[[ ɪntɜrˈɛsə ]]",
       "Interessen": "[[ ɪntɜrˈɛsən ]]",
       "Laisser-faire": "[[ lɛseːfˈɛːr ]]",
+      "Dossier": "[[ dɔsjˈeː ]]",
+      "Dossiers": "[[ dɔsjˈeːs ]]",
+      "Korallenriffe": "[[ kɔrˈalənrˌɪfə ]]",
+      "Korallenriff": "[[ kɔrˈalənrˌɪf ]]",
+      "Korallenriffen": "[[ kɔrˈalənrˌɪfən ]]",
       "Flic-en-Flac": "[[ flˈik ɑ̃ flˈak ]]",
       "Advent": "[[ ˈatvɛnt ]]",
-      "Waterfront": "[[ vˈɔːtɜfrant ]]"
+      "Waterfront": "[[ vˈɔːtɜfrant ]]",
+      "Fort George": "[[ fˈɔrt dʒˈɔrdʒ ]]",
+      "Bagasse": "[[ baɡˈasə ]]",
+      "Stromsparen": "[[ ʃtrˈoːmʃpˌaːrən ]]",
+      "Schweröl": "[[ ʃvˈeːɾ ˈøːl ]]",
+      "One Bank": "[[ ʊˈan bˈɛŋk ]]",
+      "Bank One": "[[ bˈɛŋk ʊˈan ]]",
+      "PIN-Codes": "[[ pˈɪn kˈoːds ]]",
+      "PIN": "[[ pˈɪn ]]",
+      "Unité Bank": "Ünitee [[ bˈɛŋk ]],",
+      "L'Express": "[[ lɛksprˈɛs ]]",
+      "ION News": "[[ ˈaɪ ɔn njˈuːs ]]",
+      "Distriktsräten": "[[ dɪstrˈɪkts rˈɛːtən ]]",
+      "Distriktsräte": "[[ dɪstrˈɪkts rˈɛːtə ]]",
+      "CSG-Zulage": "[[ tsˈeː ˈɛs ɡˈeː ]] Zulage"
     },
     "muster": [
+      [
+        "\\b202 3800\\b",
+        "zwei null zwei, drei acht, null null"
+      ],
       [
         "\\bRs\\.?\\s?1(?!\\d|[.,]\\d)",
         "eine Rupie"
@@ -155,8 +178,17 @@
       "Freitag",
       "Samstag",
       "Sonntag",
-      "Inselrat", "Hintergrund", "Hintergründe", "Hintergrunds", "Hintergründen",
-      "Hochsommer", "Feiertag", "Feiertage", "Hauptkirche", "Bischofssitz"]
+      "Inselrat",
+      "Hintergrund",
+      "Hintergründe",
+      "Hintergrunds",
+      "Hintergründen",
+      "Hochsommer",
+      "Feiertag",
+      "Feiertage",
+      "Hauptkirche",
+      "Bischofssitz"
+    ]
   },
   "fr": {
     "woerter": {
@@ -181,9 +213,22 @@
       "l'Avent": "[[ lavˈɑ̃ ]]",
       "Jésus-Christ": "[[ ʒezˈy kʁˈi ]]",
       "fête": "[[ fˈɛːt ]]",
-      "Waterfront": "[[ wɔtɛʁfʁɔnt ]]"
+      "Waterfront": "[[ wɔtɛʁfʁɔnt ]]",
+      "Fort George": "[[ fˈɔʁt dʒˈɔʁdʒ ]]",
+      "PIN": "[[ pˈin ]]",
+      "Mauritius": "[[ moʁisjˈys ]]",
+      "Banque de Maurice": "[[ bˈɑ̃kə ]] de Maurice",
+      "codes PIN": "[[ kˈɔdə pˈin ]]",
+      "Bank One": "[[ bˈɑ̃k wˈɔn ]]",
+      "banques agréées": "banques [[ aɡʁeˈe ]],",
+      "ION News": "[[ ajˈɔn njˈuz ]]",
+      "L'Express": "[[ lɛkspʁˈɛs ]]"
     },
     "muster": [
+      [
+        "\\b202 3800\\b",
+        "deux zéro deux, trois huit, zéro zéro"
+      ],
       [
         "\\bRs\\.?\\s?1(?!\\d|[.,  ]\\d)",
         "une roupie"
@@ -246,9 +291,19 @@
       "Bhagwan": "Bahg-wahn",
       "MauRisCot": "Maw-ris-koh",
       "Belal": "Beh-lal",
-      "Reef Conservation": "Reef Conservation"
+      "Reef Conservation": "Reef Conservation",
+      "bagasse": "[[ bəɡˈas ]]",
+      "Bagasse": "[[ bəɡˈas ]]",
+      "PIN": "[[ pˈɪn ]]",
+      "Mare-aux-Vacoas": "[[ mˌɑːɹ əʊ vakwˈɑː ]]",
+      "ION News": "[[ ˈaɪɒn njˈuːz ]]",
+      "L'Express": "[[ lɛkspɹˈɛs ]]"
     },
     "muster": [
+      [
+        "\\b202 3800\\b",
+        "two zero two, three eight, zero zero"
+      ],
       [
         "\\b2100\\b",
         "twenty-one hundred"
@@ -352,6 +407,7 @@
     "Port-Mathurin",
     "morisyen",
     "Saint-Louis",
-    "Caudan"
+    "Caudan",
+    "Nicolay"
   ]
 }

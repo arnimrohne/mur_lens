@@ -6,6 +6,8 @@ interface TickerBandProps {
   ticker: Ticker;
   sprache: Sprache;
   texte: OberflaechenTexte;
+  /** Verweis auf eine Seite mit Hintergrund (z. B. Zyklon-Seite), nur auf der Startseite. */
+  mehr?: { href: string; text: string };
 }
 
 function Eintrag({ eintrag, sprache }: { eintrag: TickerEintrag; sprache: Sprache }) {
@@ -28,7 +30,7 @@ function Eintrag({ eintrag, sprache }: { eintrag: TickerEintrag; sprache: Sprach
 }
 
 /** Live-Ticker ganz oben, solange eine Lage (z. B. Zyklonwarnung) läuft. */
-export function TickerBand({ ticker, sprache, texte }: TickerBandProps) {
+export function TickerBand({ ticker, sprache, texte, mehr }: TickerBandProps) {
   const [neuester, ...aeltere] = ticker.eintraege;
   return (
     <section className="gz-ticker" aria-label={`${texte.ticker}: ${ticker.anlass[sprache]}`} aria-live="polite">
@@ -53,6 +55,11 @@ export function TickerBand({ ticker, sprache, texte }: TickerBandProps) {
             ))}
           </ol>
         </details>
+      )}
+      {mehr && (
+        <p className="gz-ticker-verweis">
+          <a href={mehr.href}>{mehr.text} →</a>
+        </p>
       )}
     </section>
   );

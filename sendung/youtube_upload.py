@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
 Lädt die fertigen Sendungen auf YouTube hoch und sortiert sie in die Playlist ihrer Sprache.
+Dazu die Shorts (Hochformat, *-short.json) ohne Playlist und ohne eigenes Vorschaubild.
 
 Zugangsdaten nur aus Umgebungsvariablen (GitHub-Secrets), nie aus dem Code:
   YT_CLIENT_ID, YT_CLIENT_SECRET   OAuth-Client aus der Google Cloud
@@ -158,6 +159,39 @@ def lade_hoch(yt, ordner: Path, meta: dict, sichtbarkeit: str, vorhanden: dict[s
     return video_id
 
 
+def lade_short_hoch(yt, ordner: Path, meta: dict, sichtbarkeit: str, vorhanden: dict[str, str]) -> str:
+    """Short hochladen; YouTube erkennt Hochformat bis 3 Minuten automatisch als Short."""
+    from googleapiclient.http import MediaFileUpload
+
+    if meta['titel'] in vorhanden:
+        print(f'  Short {meta["sprache"]}: schon hochgeladen → https://youtu.be/{vorhanden[meta["titel"]]}')
+        return vorhanden[meta['titel']]
+    body = {
+        'snippet': {
+            'title': meta['titel'],
+            'description': meta['beschreibung'],
+            'tags': meta['tags'],
+            'categoryId': KATEGORIE_NACHRICHTEN,
+            'defaultLanguage': meta['sprache'],
+            'defaultAudioLanguage': meta['sprache'],
+        },
+        'status': {
+            'privacyStatus': sichtbarkeit,
+            'selfDeclaredMadeForKids': False,
+            'containsSyntheticMedia': True,
+            'license': 'youtube',
+            'embeddable': True,
+        },
+    }
+    medien = MediaFileUpload(str(ordner / meta['video']), mimetype='video/mp4', resumable=True)
+    antwort = None
+    anfrage = yt.videos().insert(part='snippet,status', body=body, media_body=medien)
+    while antwort is None:
+        _, antwort = anfrage.next_chunk()
+    print(f'  Short {meta["sprache"]}: hochgeladen → https://youtu.be/{antwort["id"]} ({meta["titel"][:50]})')
+    return antwort['id']
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--ausgabe', required=True, type=Path)
@@ -186,6 +220,18 @@ def main() -> int:
             print(f'  {meta["sprache"]}: FEHLER {f}', file=sys.stderr)
             fehler.append(meta['sprache'])
     (a.ausgabe / 'youtube-ergebnis.json').write_text(json.dumps(ergebnis, indent=1), encoding='utf-8')
+
+    # Shorts erst nach den Sendungen; eigenes Ergebnis, damit die Startseite nur die Sendungen sieht.
+    shorts = {}
+    for pfad in sorted(a.ausgabe.glob('*-short.json')):
+        meta = json.loads(pfad.read_text(encoding='utf-8'))
+        try:
+            shorts[meta['video']] = lade_short_hoch(yt, a.ausgabe, meta, sichtbarkeit, vorhanden)
+        except Exception as f:  # noqa: BLE001 – die übrigen Shorts trotzdem hochladen
+            print(f'  Short {meta["video"]}: FEHLER {f}', file=sys.stderr)
+            fehler.append(meta['video'])
+    if shorts:
+        (a.ausgabe / 'shorts-ergebnis.json').write_text(json.dumps(shorts, indent=1), encoding='utf-8')
     return 1 if fehler else 0
 
 

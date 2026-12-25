@@ -1,0 +1,132 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 3.9648526077097506,
+  "saetze": [
+   [
+    0.5,
+    3.1648526077097507,
+    "Warning: fake banks in Mauritius!"
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 3.9648526077097506,
+  "dauer": 7.099546485260771,
+  "saetze": [
+   [
+    0.5,
+    6.299546485260771,
+    "The central bank is warning against two names: Mauritius Unité Bank and One Bank."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 11.064399092970522,
+  "dauer": 5.630521541950113,
+  "saetze": [
+   [
+    0.5,
+    4.830521541950113,
+    "On social media, they pose as licensed banks and offer loans."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 16.694920634920635,
+  "dauer": 3.366575963718821,
+  "saetze": [
+   [
+    0.5,
+    2.5665759637188206,
+    "Neither is licensed or regulated."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 20.061496598639454,
+  "dauer": 6.0304761904761905,
+  "saetze": [
+   [
+    0.5,
+    4.830521541950113,
+    "Not to be confused with Bank One, a licensed bank in Mauritius."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 26.091972789115648,
+  "dauer": 6.44843537414966,
+  "saetze": [
+   [
+    0.5,
+    5.248480725623583,
+    "Anyone who deals with them risks fraud and could be drawn into illegal transactions."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 32.540408163265305,
+  "dauer": 10.627891156462585,
+  "saetze": [
+   [
+    0.5,
+    6.636235827664399,
+    "The central bank advises: never share bank details, passwords or PIN codes with strangers."
+   ],
+   [
+    7.436235827664399,
+    9.827891156462584,
+    "Do not click on suspicious links."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 43.16829931972789,
+  "dauer": 5.577687074829932,
+  "saetze": [
+   [
+    0.5,
+    4.377732426303855,
+    "A real bank never asks over the phone for your PIN or a one-time password."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 48.745986394557825,
+  "dauer": 10.371519274376418,
+  "saetze": [
+   [
+    0.5,
+    3.878503401360544,
+    "If you suspect fraud, tell the police at once."
+   ],
+   [
+    4.678503401360544,
+    9.171564625850339,
+    "You can check with the central bank on 202 3800."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 59.11750566893424,
+  "dauer": 4.28,
+  "saetze": [
+   [
+    0.5,
+    2.880045351473923,
+    "More at gazet.morisyen.de."
+   ]
+  ]
+ }
+]

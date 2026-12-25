@@ -3,14 +3,16 @@
 import { useDossiers } from './dossier-kontext';
 import { InselKarte } from './insel-karte';
 import { MeldungFolie } from './meldung-folie';
-import { TeilenKnopf } from './teilen-knopf';
+import { TeilenLeiste } from './teilen-leiste';
 import { useWischStapel } from '@/hooks/use-wisch-stapel';
 import { istFrischAktualisiert, istNeu } from '@/lib/zeitung/ausgabe';
 import { dossierFuerThema, dossierZiel } from '@/lib/zeitung/dossiers';
 import { kartenort } from '@/lib/zeitung/karte';
 import { meldungText } from '@/lib/zeitung/sprache';
+import { themaPfad } from '@/lib/zeitung/teilen';
 import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Meldung, Sprache, Thema } from '@/lib/zeitung/types';
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 
 interface ThemenKarteProps {
   thema: Thema;
@@ -33,10 +35,21 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
   const inselName = ort ? texte.inseln[ort.insel] : '';
   const ortText = ort ? (ort.name && ort.name !== inselName ? `${ort.name} · ${inselName}` : inselName) : '';
 
+  const dossierLink = dossier && (
+    <a className={dossier.video ? 'gz-dossier-link gz-mit-video' : 'gz-dossier-link'} href={mitSprache(dossierZiel(dossier), sprache)}>
+      {dossier.video && <span className="gz-play-knopf" aria-hidden="true" />}
+      <span className="gz-dossier-text">
+        <span className="gz-dossier-marke">{dossier.video ? texte.hintergrundVideo : texte.hintergrund}</span>
+        <span className="gz-dossier-titel">{dossier.titel[sprache]}</span>
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+  );
+
   return (
     <article className="gz-thema" id={`thema-${thema.id}`}>
       {oberzeile && <div className="gz-oberzeile">{oberzeile}</div>}
-      {ort && (
+      {liste && ort?.name && (
         <div className="gz-ortzeile">
           <InselKarte ort={ort} label={ortText} />
           <span aria-hidden="true">{ortText}</span>
@@ -50,7 +63,10 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
             texte={texte}
             marke={marke(thema, thema.updates[0], jetzt, texte)}
             topMarke={!oberzeile && thema.warTop ? texte.aufmacher : undefined}
+            hauptTitel
           />
+          {/* Auf der Themenseite: Video und Hintergrund direkt nach der aktuellen Meldung, vor dem Verlauf */}
+          {dossierLink}
           {anzahl > 1 && (
             <>
               <h2 className="gz-verlauf-kopf">{texte.bisherigeMeldungen(anzahl - 1)}</h2>
@@ -81,6 +97,8 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
               texte={texte}
               marke={marke(thema, meldung, jetzt, texte)}
               topMarke={!oberzeile && thema.warTop && meldung === thema.updates[0] ? texte.aufmacher : undefined}
+              href={mitSprache(themaPfad(thema.id), sprache)}
+              ort={ort && (ort.name || ort.insel !== 'mauritius') ? (ort.name ?? inselName) : undefined}
             />
           ))}
         </div>
@@ -104,19 +122,8 @@ export function ThemenKarte({ thema, sprache, texte, jetzt, oberzeile, liste = f
         )}
         </>
       )}
-      {dossier && (
-        <a className={dossier.video ? 'gz-dossier-link gz-mit-video' : 'gz-dossier-link'} href={dossierZiel(dossier)}>
-          {dossier.video && <span className="gz-play-knopf" aria-hidden="true" />}
-          <span className="gz-dossier-text">
-            <span className="gz-dossier-marke">{dossier.video ? texte.hintergrundVideo : texte.hintergrund}</span>
-            <span className="gz-dossier-titel">{dossier.titel[sprache]}</span>
-          </span>
-          <span aria-hidden="true">→</span>
-        </a>
-      )}
-      <div className="gz-aktionen">
-        <TeilenKnopf themaId={thema.id} titel={titel} texte={texte} />
-      </div>
+      {!liste && dossierLink}
+      {liste && <TeilenLeiste themaId={thema.id} titel={titel} sprache={sprache} texte={texte} />}
     </article>
   );
 }

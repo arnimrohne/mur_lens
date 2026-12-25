@@ -1,0 +1,436 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 12.212290249433106,
+  "saetze": [
+   [
+    0.5,
+    8.83596371882086,
+    "Am 2. Dezember 2026 stellt der Stromversorger CEB das Netz von Mauritius erneut auf gelbe Alarmstufe."
+   ],
+   [
+    9.635963718820861,
+    11.412290249433106,
+    "Abschaltungen gibt es bisher nicht."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 12.212290249433106,
+  "dauer": 11.133877551020408,
+  "saetze": [
+   [
+    0.5,
+    2.8336054421768706,
+    "Warum wird der Strom auf einer Insel knapp?"
+   ],
+   [
+    3.633605442176871,
+    5.340272108843537,
+    "Und woher kommt er überhaupt?"
+   ],
+   [
+    6.140272108843537,
+    9.73392290249433,
+    "Stand: Anfang Dezember 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 23.346167800453514,
+  "dauer": 9.367845804988661,
+  "saetze": [
+   [
+    0.5,
+    4.528662131519274,
+    "Mauritius betreibt ein Inselnetz ohne Verbindung zu Nachbarländern."
+   ],
+   [
+    5.328662131519274,
+    8.56784580498866,
+    "Jede Lastspitze muss mit eigenen Kraftwerken gedeckt werden."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 32.714013605442176,
+  "dauer": 16.820362811791384,
+  "saetze": [
+   [
+    0.5,
+    1.742267573696145,
+    "Woher kommt der Strom?"
+   ],
+   [
+    2.542267573696145,
+    11.88829931972789,
+    "Im Geschäftsjahr bis Juni 2024 erzeugte der CEB 47 Prozent selbst, in vier Wärmekraftwerken und zehn Wasserkraftwerken."
+   ],
+   [
+    12.688299319727891,
+    16.020362811791383,
+    "53 Prozent kaufte er von privaten Erzeugern."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 49.53437641723356,
+  "dauer": 12.757959183673469,
+  "saetze": [
+   [
+    0.5,
+    3.9017233560090707,
+    "Den Großteil des Stroms liefern Schweröl und Kohle."
+   ],
+   [
+    4.7017233560090705,
+    11.957959183673468,
+    "Die privaten Kraftwerke verbrennen in der Zuckerrohrernte Bagasse, den faserigen Rückstand des Zuckerrohrs, und sonst Kohle."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 62.29233560090703,
+  "dauer": 12.10235827664399,
+  "saetze": [
+   [
+    0.5,
+    6.1486167800453515,
+    "Erneuerbare tragen weniger bei: Bagasse etwa 9 Prozent, Wasserkraft etwa 4 Prozent."
+   ],
+   [
+    6.948616780045351,
+    11.30235827664399,
+    "Dazu kommen Solar- und Windparks mit über 120 Megawatt Leistung."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 74.39469387755102,
+  "dauer": 14.275102040816327,
+  "saetze": [
+   [
+    0.5,
+    6.815827664399093,
+    "Die installierte Leistung lag Mitte 2024 bei rund 882 Megawatt."
+   ],
+   [
+    7.6158276643990925,
+    12.875147392290248,
+    "Davon steht an einem Abend aber nicht alles bereit, denn Anlagen sind in Wartung oder fallen aus."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 88.66979591836734,
+  "dauer": 11.213832199546486,
+  "saetze": [
+   [
+    0.5,
+    7.291836734693878,
+    "Für den Sommer rechnet der CEB mit rund 610 Megawatt verfügbarer Leistung, bei einem Bedarf von etwa 600."
+   ],
+   [
+    8.091836734693878,
+    10.413832199546485,
+    "Die Reserve beträgt rund 10 Megawatt."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 99.88362811791383,
+  "dauer": 11.759501133786848,
+  "saetze": [
+   [
+    0.5,
+    4.807301587301588,
+    "Die Spitze kommt im Sommer am frühen Abend, wenn Klimaanlagen laufen."
+   ],
+   [
+    5.6073015873015875,
+    10.959501133786848,
+    "Das Energieministerium bittet deshalb um Stromsparen zwischen 18 und 21 Uhr."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 111.64312925170069,
+  "dauer": 12.798956916099772,
+  "saetze": [
+   [
+    0.5,
+    8.598321995464852,
+    "Der Bedarf wächst: Zuletzt stieg er um 40 bis 50 Megawatt gegenüber dem Vorjahr, üblich sind 15 bis 20."
+   ],
+   [
+    9.398321995464853,
+    11.998956916099772,
+    "Als Treiber gelten vor allem Klimaanlagen."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 124.44208616780045,
+  "dauer": 18.964444444444446,
+  "saetze": [
+   [
+    0.5,
+    3.344444444444445,
+    "Dazu fehlten zuletzt mehrfach große Einheiten."
+   ],
+   [
+    4.144444444444445,
+    11.35424036281179,
+    "Im Oktober 2025 fielen mehrere Motoren aus, das Netz verlor zeitweise 55 Megawatt."
+   ],
+   [
+    12.154240362811791,
+    17.564489795918366,
+    "Am 19. November 2026 fiel ein Block im Kraftwerk Nicolay aus."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 143.4065306122449,
+  "dauer": 14.033968253968254,
+  "saetze": [
+   [
+    0.5,
+    3.077414965986394,
+    "Der CEB teilt die Lage in Warnstufen ein."
+   ],
+   [
+    3.8774149659863943,
+    8.463356009070294,
+    "Bei Gelb ist die Reserve knapp, bei Rot drohen Abschaltungen einzelner Gebiete."
+   ],
+   [
+    9.263356009070295,
+    13.233968253968253,
+    "Am 20. November löste er Gelb aus, Abschaltungen gab es nicht."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 157.44049886621315,
+  "dauer": 16.47206349206349,
+  "saetze": [
+   [
+    0.5,
+    2.891655328798186,
+    "Am 2. Dezember bleibt es bei Gelb."
+   ],
+   [
+    3.691655328798186,
+    9.496643990929705,
+    "Für den Nachmittag erwartet der CEB 520 bis 530 Megawatt Nachfrage."
+   ],
+   [
+    10.296643990929706,
+    15.67206349206349,
+    "Für den Abend kann ein zusätzlicher Motor in Saint-Louis mit 16 Megawatt zugeschaltet werden."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 173.91256235827663,
+  "dauer": 14.638775510204082,
+  "saetze": [
+   [
+    0.5,
+    5.527120181405896,
+    "17 Hotels beteiligen sich am Programm zur Laststeuerung und stärken so die Reserve."
+   ],
+   [
+    6.3271201814058955,
+    13.838775510204082,
+    "Zwei Einheiten in Wartung, 15 Megawatt in Saint-Louis und 20 in Fort George, sollen bis zum 10. Dezember zurückkehren."
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 188.55133786848072,
+  "dauer": 17.906848072562358,
+  "saetze": [
+   [
+    0.5,
+    1.8467573696145123,
+    "Wie ernst ist die Lage?"
+   ],
+   [
+    2.6467573696145124,
+    6.42,
+    "Der Generaldirektor des CEB sieht ausreichend Kapazität."
+   ],
+   [
+    7.22,
+    9.70453514739229,
+    "Schwierig werde es nur bei einem großen Ausfall."
+   ],
+   [
+    10.504535147392291,
+    16.50689342403628,
+    "Fachleute und Presse weisen darauf hin, dass die volle Leistung bei Lastspitzen möglicherweise nicht in Betrieb ist."
+   ]
+  ]
+ },
+ {
+  "nr": 16,
+  "start": 206.4581859410431,
+  "dauer": 15.206575963718821,
+  "saetze": [
+   [
+    0.5,
+    1.6958276643990928,
+    "Wie geht es weiter?"
+   ],
+   [
+    2.495827664399093,
+    9.914603174603174,
+    "Für den Sommer 2027 peilt der CEB eine Gesamtleistung von 675 Megawatt an."
+   ],
+   [
+    10.714603174603175,
+    14.40657596371882,
+    "Der Zeitplan für neue Kapazität gilt laut Fachleuten als knapp."
+   ]
+  ]
+ },
+ {
+  "nr": 17,
+  "start": 221.66476190476192,
+  "dauer": 16.1712925170068,
+  "saetze": [
+   [
+    0.5,
+    2.6710657596371883,
+    "Langfristig soll der Strom grüner werden."
+   ],
+   [
+    3.471065759637188,
+    15.3712925170068,
+    "Mauritius hob sein Ziel für erneuerbare Energien 2021 bis 2022 von 35 auf 60 Prozent bis 2030 an und plant den Ausstieg aus der Kohle."
+   ]
+  ]
+ },
+ {
+  "nr": 18,
+  "start": 237.8360544217687,
+  "dauer": 14.197596371882087,
+  "saetze": [
+   [
+    0.5,
+    8.615374149659862,
+    "Dafür sind laut der Wirtschaftsförderung EDB Solaranlagen mit Batteriespeichern von mehr als 300 Megawatt in Planung."
+   ],
+   [
+    9.415374149659863,
+    13.397596371882086,
+    "Sie sollen den Anteil erneuerbarer Energien auf über 40 Prozent heben."
+   ]
+  ]
+ },
+ {
+  "nr": 19,
+  "start": 252.0336507936508,
+  "dauer": 15.701451247165533,
+  "saetze": [
+   [
+    0.5,
+    8.215192743764172,
+    "Hinzu kommen kleinere Vorhaben: 20 Megawatt Batteriespeicher und 150.000 intelligente Stromzähler."
+   ],
+   [
+    9.015192743764173,
+    14.901451247165532,
+    "Für Windkraft auf See, schwimmende Solaranlagen und Pumpspeicher laufen Machbarkeitsstudien."
+   ]
+  ]
+ },
+ {
+  "nr": 20,
+  "start": 267.73510204081634,
+  "dauer": 15.128798185941044,
+  "saetze": [
+   [
+    0.5,
+    6.020907029478458,
+    "Bei der Kohle läuft ein zweijähriger Versuch: Biomasse soll 15 Prozent der Kohle ersetzen."
+   ],
+   [
+    6.820907029478458,
+    13.728843537414965,
+    "Einen festen Termin für den Kohleausstieg nennt der Bericht von L'Express nicht, die EDB nennt das Jahr 2030."
+   ]
+  ]
+ },
+ {
+  "nr": 21,
+  "start": 282.8639002267574,
+  "dauer": 19.375873015873015,
+  "saetze": [
+   [
+    0.5,
+    4.7089795918367345,
+    "Offen bleibt: Kehren die Einheiten bis zum 10. Dezember zurück?"
+   ],
+   [
+    5.508979591836734,
+    8.73655328798186,
+    "Reicht die Reserve, wenn ein weiterer großer Block ausfällt?"
+   ],
+   [
+    9.53655328798186,
+    13.321405895691608,
+    "Wird die Leistung für 2027 rechtzeitig erreicht?"
+   ],
+   [
+    14.121405895691609,
+    17.97591836734694,
+    "Und wie weit helfen Batteriespeicher, Solaranlagen und Stromsparen?"
+   ]
+  ]
+ },
+ {
+  "nr": 22,
+  "start": 302.2397732426304,
+  "dauer": 22.38045351473923,
+  "saetze": [
+   [
+    0.5,
+    8.150975056689342,
+    "Die Frage ist also nicht nur, woher der Strom kommt, sondern ob Angebot und Bedarf zusammenpassen, wenn abends alle Klimaanlagen laufen."
+   ],
+   [
+    8.950975056689343,
+    14.895283446712018,
+    "Mehr Hintergründe, alle Quellen und die neuesten Meldungen finden Sie auf gazet.morisyen.de."
+   ],
+   [
+    15.695283446712018,
+    20.002585034013606,
+    "Und unsere täglichen Nachrichten aus Mauritius gibt es hier auf unserem Kanal."
+   ],
+   [
+    20.802585034013607,
+    21.58045351473923,
+    "Bis bald!"
+   ]
+  ]
+ }
+]

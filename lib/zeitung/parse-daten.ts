@@ -25,6 +25,7 @@ import type {
   MeldungUebersetzung,
   Quelle,
   RubrikId,
+  Sendung,
   Thema,
   Ticker,
   TickerEintrag,
@@ -110,6 +111,14 @@ export function parseGrafik(wert: unknown): Grafik | undefined {
   };
 }
 
+/** Einzelne Kennzahl: braucht Wert und Beschriftung, sonst wird sie verworfen. */
+function parseKennzahl(roh: unknown): Meldung['kennzahl'] {
+  if (!istObjekt(roh)) return undefined;
+  const wert = mehrsprachig(roh.wert);
+  const beschriftung = mehrsprachig(roh.text);
+  return wert && beschriftung ? { wert, text: beschriftung } : undefined;
+}
+
 function parseMeldung(wert: unknown): Meldung | undefined {
   if (!istObjekt(wert) || !istGueltigeZeit(wert.zeit)) return undefined;
   const titel = text(wert.titel);
@@ -123,6 +132,7 @@ function parseMeldung(wert: unknown): Meldung | undefined {
     quellen: parseQuellen(wert.quellen),
     i18n: parseMeldungI18n(wert.i18n),
     grafik: parseGrafik(wert.grafik),
+    kennzahl: parseKennzahl(wert.kennzahl),
   };
 }
 
@@ -421,4 +431,21 @@ export function parseDossiers(roh: unknown): Dossier[] {
   if (!istObjekt(roh)) return [];
   const gesehen = new Set<string>();
   return liste(roh.dossiers, parseDossier).filter((d) => !gesehen.has(d.id) && gesehen.add(d.id));
+}
+
+/** Aktuelle Sendung: gültiges Datum, YouTube-IDs und Vorschaubilder vom Daten-Branch; sonst keine. */
+export function parseSendung(roh: unknown): Sendung | undefined {
+  if (!istObjekt(roh) || typeof roh.datum !== 'string' || !DATUM.test(roh.datum) || !istObjekt(roh.youtube)) return undefined;
+  const youtube: DossierVideo['youtube'] = {};
+  const vorschau: DossierVideo['vorschau'] = {};
+  const titel: Sendung['titel'] = {};
+  for (const sprache of ['de', 'fr', 'en'] as const) {
+    const id = roh.youtube[sprache];
+    if (typeof id === 'string' && YOUTUBE_ID.test(id)) youtube[sprache] = id;
+    const bild = istObjekt(roh.vorschau) ? roh.vorschau[sprache] : undefined;
+    if (typeof bild === 'string' && BILD_SRC.test(bild)) vorschau[sprache] = bild;
+    const t = istObjekt(roh.titel) ? text(roh.titel[sprache]) : undefined;
+    if (t) titel[sprache] = t.slice(0, 120);
+  }
+  return Object.keys(youtube).length > 0 ? { datum: roh.datum, titel, video: { youtube, vorschau } } : undefined;
 }

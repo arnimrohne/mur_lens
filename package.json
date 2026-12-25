@@ -11,6 +11,8 @@
     "test:watch": "vitest"
   },
   "dependencies": {
+    "@upstash/redis": "^1.41.1",
+    "@vercel/analytics": "^2.0.1",
     "next": "^15.3.5",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

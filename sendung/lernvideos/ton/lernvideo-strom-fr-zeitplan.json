@@ -1,0 +1,436 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 10.981632653061224,
+  "saetze": [
+   [
+    0.5,
+    7.373106575963718,
+    "Le 2 décembre 2026, le fournisseur d'électricité CEB place de nouveau le réseau de Maurice en alerte jaune."
+   ],
+   [
+    8.173106575963718,
+    10.181632653061223,
+    "Il n'y a pas eu de coupures jusqu'ici."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 10.981632653061224,
+  "dauer": 10.640090702947846,
+  "saetze": [
+   [
+    0.5,
+    3.181904761904762,
+    "Pourquoi l'électricité vient-elle à manquer sur une île ?"
+   ],
+   [
+    3.981904761904762,
+    5.618911564625851,
+    "Et d'où vient-elle exactement ?"
+   ],
+   [
+    6.4189115646258506,
+    9.240136054421768,
+    "Situation début décembre 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 21.62172335600907,
+  "dauer": 10.27342403628118,
+  "saetze": [
+   [
+    0.5,
+    4.284852607709751,
+    "Maurice exploite un réseau insulaire sans liaison avec les pays voisins."
+   ],
+   [
+    5.084852607709751,
+    9.473424036281179,
+    "Chaque pointe de consommation doit être couverte par ses propres centrales."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 31.895147392290248,
+  "dauer": 16.58816326530612,
+  "saetze": [
+   [
+    0.5,
+    2.009297052154195,
+    "D'où vient l'électricité ?"
+   ],
+   [
+    2.809297052154195,
+    11.667709750566893,
+    "Durant l'exercice clos en juin 2024, le CEB en a produit 47 pour cent lui-même, dans quatre centrales thermiques et dix centrales hydroélectriques."
+   ],
+   [
+    12.467709750566893,
+    15.788163265306121,
+    "Il a acheté 53 pour cent à des producteurs privés."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 48.48331065759637,
+  "dauer": 12.537369614512471,
+  "saetze": [
+   [
+    0.5,
+    3.2747845804988662,
+    "L'essentiel vient du fioul lourd et du charbon."
+   ],
+   [
+    4.074784580498866,
+    11.73736961451247,
+    "Les centrales privées brûlent de la bagasse, le résidu fibreux de la canne à sucre, pendant la récolte, et du charbon le reste du temps."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 61.02068027210884,
+  "dauer": 12.624807256235828,
+  "saetze": [
+   [
+    0.5,
+    7.4373242630385485,
+    "Les renouvelables contribuent moins : la bagasse environ 9 pour cent, l'hydroélectricité environ 4 pour cent."
+   ],
+   [
+    8.237324263038548,
+    11.824807256235827,
+    "S'y ajoutent des parcs solaires et éoliens de plus de 120 mégawatts."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 73.64548752834467,
+  "dauer": 13.752653061224489,
+  "saetze": [
+   [
+    0.5,
+    6.304988662131519,
+    "La puissance installée atteignait environ 882 mégawatts mi-2024."
+   ],
+   [
+    7.104988662131519,
+    12.352698412698413,
+    "Mais tout n'est pas disponible un soir donné, car des installations sont en maintenance ou tombent en panne."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 87.39814058956917,
+  "dauer": 10.62172335600907,
+  "saetze": [
+   [
+    0.5,
+    6.3165986394557825,
+    "Pour l'été, le CEB compte sur environ 610 mégawatts disponibles, pour une demande d'environ 600."
+   ],
+   [
+    7.116598639455782,
+    9.82172335600907,
+    "La réserve est d'environ 10 mégawatts."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 98.01986394557824,
+  "dauer": 12.398049886621315,
+  "saetze": [
+   [
+    0.5,
+    4.85374149659864,
+    "La pointe arrive en été en début de soirée, quand les climatiseurs tournent."
+   ],
+   [
+    5.65374149659864,
+    11.598049886621315,
+    "Le ministère de l'Énergie demande donc d'économiser l'électricité entre dix-huit heures et vingt et une heures."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 110.41791383219955,
+  "dauer": 14.65655328798186,
+  "saetze": [
+   [
+    0.5,
+    9.190430839002266,
+    "La demande augmente : récemment, elle a progressé de 40 à 50 mégawatts par rapport à l'année précédente, contre 15 à 20 habituellement."
+   ],
+   [
+    9.990430839002267,
+    13.856553287981859,
+    "Les climatiseurs sont considérés comme le principal moteur."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 125.07446712018141,
+  "dauer": 19.324353741496598,
+  "saetze": [
+   [
+    0.5,
+    3.9597732426303853,
+    "De plus, de grandes unités ont fait défaut à plusieurs reprises."
+   ],
+   [
+    4.759773242630385,
+    11.748979591836735,
+    "En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts."
+   ],
+   [
+    12.548979591836735,
+    17.92439909297052,
+    "Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 144.39882086167802,
+  "dauer": 14.47514739229025,
+  "saetze": [
+   [
+    0.5,
+    3.2051247165532883,
+    "Le CEB classe la situation en niveaux d'alerte."
+   ],
+   [
+    4.005124716553288,
+    9.13673469387755,
+    "Au jaune, la réserve est serrée, et au rouge, des coupures dans certaines zones menacent."
+   ],
+   [
+    9.93673469387755,
+    13.67514739229025,
+    "Le 20 novembre, il a déclenché le jaune, sans coupures."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 158.87396825396826,
+  "dauer": 16.251473922902495,
+  "saetze": [
+   [
+    0.5,
+    3.3676643990929707,
+    "Le 2 décembre, l'alerte reste jaune."
+   ],
+   [
+    4.1676643990929705,
+    8.916145124716552,
+    "Pour l'après-midi, le CEB attend une demande de 520 à 530 mégawatts."
+   ],
+   [
+    9.716145124716553,
+    15.451473922902494,
+    "Pour la soirée, un moteur supplémentaire à Saint-Louis de 16 mégawatts peut être mis en service."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 175.12544217687073,
+  "dauer": 15.12639455782313,
+  "saetze": [
+   [
+    0.5,
+    5.945079365079366,
+    "17 hôtels participent au programme de pilotage de la demande et renforcent ainsi la réserve."
+   ],
+   [
+    6.7450793650793655,
+    14.326394557823129,
+    "Deux unités en maintenance, 15 mégawatts à Saint-Louis et 20 à Fort George, doivent revenir d'ici le 10 décembre."
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 190.25183673469388,
+  "dauer": 18.13904761904762,
+  "saetze": [
+   [
+    0.5,
+    2.508526077097506,
+    "Quelle est la gravité de la situation ?"
+   ],
+   [
+    3.308526077097506,
+    6.907619047619048,
+    "Le directeur général du CEB estime la capacité suffisante."
+   ],
+   [
+    7.707619047619048,
+    10.494013605442175,
+    "Il ne deviendrait difficile qu'en cas de grosse panne."
+   ],
+   [
+    11.294013605442176,
+    16.73909297052154,
+    "Des experts et la presse soulignent que la pleine puissance n'est peut-être pas en service lors des pointes."
+   ]
+  ]
+ },
+ {
+  "nr": 16,
+  "start": 208.39088435374148,
+  "dauer": 13.604399092970521,
+  "saetze": [
+   [
+    0.5,
+    1.6261678004535145,
+    "Et ensuite ?"
+   ],
+   [
+    2.4261678004535145,
+    7.952517006802721,
+    "Pour l'été 2027, le CEB vise une puissance totale de 675 mégawatts."
+   ],
+   [
+    8.752517006802721,
+    12.80439909297052,
+    "Selon des experts, le calendrier des nouvelles capacités est serré."
+   ]
+  ]
+ },
+ {
+  "nr": 17,
+  "start": 221.99528344671202,
+  "dauer": 16.240952380952383,
+  "saetze": [
+   [
+    0.5,
+    3.9249433106575964,
+    "À long terme, l'électricité doit devenir plus verte."
+   ],
+   [
+    4.724943310657596,
+    15.440952380952382,
+    "En 2021 et 2022, Maurice a relevé son objectif d'énergies renouvelables de 35 à 60 pour cent d'ici 2030 et prévoit de sortir du charbon."
+   ]
+  ]
+ },
+ {
+  "nr": 18,
+  "start": 238.2362358276644,
+  "dauer": 14.093106575963718,
+  "saetze": [
+   [
+    0.5,
+    8.638594104308389,
+    "Pour cela, selon l'agence de promotion économique EDB, des centrales solaires avec stockage par batteries de plus de 300 mégawatts sont prévues."
+   ],
+   [
+    9.43859410430839,
+    13.293106575963717,
+    "Elles doivent porter la part des énergies renouvelables à plus de 40 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 19,
+  "start": 252.32934240362812,
+  "dauer": 15.713061224489795,
+  "saetze": [
+   [
+    0.5,
+    7.715963718820862,
+    "S'y ajoutent des projets plus petits : 20 mégawatts de stockage par batteries et 150 000 compteurs intelligents."
+   ],
+   [
+    8.515963718820862,
+    14.913061224489795,
+    "Des études de faisabilité sont en cours pour l'éolien en mer, le solaire flottant et le pompage-turbinage."
+   ]
+  ]
+ },
+ {
+  "nr": 20,
+  "start": 268.04240362811794,
+  "dauer": 16.243356009070293,
+  "saetze": [
+   [
+    0.5,
+    7.298004535147393,
+    "Côté charbon, un essai de deux ans est en cours : la biomasse doit remplacer 15 pour cent du charbon."
+   ],
+   [
+    8.098004535147393,
+    14.843401360544217,
+    "L'article de L'Express ne donne pas de date ferme pour la sortie du charbon, l'EDB cite l'année 2030."
+   ]
+  ]
+ },
+ {
+  "nr": 21,
+  "start": 284.2857596371882,
+  "dauer": 20.676190476190477,
+  "saetze": [
+   [
+    0.5,
+    6.160226757369615,
+    "Plusieurs questions restent ouvertes : les unités reviendront-elles de maintenance d'ici le 10 décembre ?"
+   ],
+   [
+    6.960226757369615,
+    10.582539682539682,
+    "La réserve suffira-t-elle si un autre grand groupe tombe en panne ?"
+   ],
+   [
+    11.382539682539683,
+    14.261814058956915,
+    "La puissance de 2027 sera-t-elle atteinte à temps ?"
+   ],
+   [
+    15.061814058956916,
+    19.276235827664397,
+    "Et jusqu'où les batteries, le solaire et les économies d'électricité aideront-ils ?"
+   ]
+  ]
+ },
+ {
+  "nr": 22,
+  "start": 304.9619501133787,
+  "dauer": 22.76358276643991,
+  "saetze": [
+   [
+    0.5,
+    7.895555555555556,
+    "La question n'est donc pas seulement d'où vient l'électricité, mais si l'offre et la demande concordent quand tous les climatiseurs tournent le soir."
+   ],
+   [
+    8.695555555555556,
+    15.255192743764173,
+    "Pour plus de contexte, toutes les sources et les dernières informations, rendez-vous sur gazet.morisyen.de."
+   ],
+   [
+    16.055192743764174,
+    20.153514739229024,
+    "Et nos informations quotidiennes de Maurice sont ici, sur notre chaîne."
+   ],
+   [
+    20.953514739229025,
+    21.96358276643991,
+    "À bientôt !"
+   ]
+  ]
+ }
+]

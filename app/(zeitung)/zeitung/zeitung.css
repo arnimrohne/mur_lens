@@ -1,0 +1,433 @@
+.gazet {
+  /* Farbwelt der Kreol-App (kreol.it-nettec.de); Flaggenfarben nur als Rubrik-Akzente */
+  --bg: #fdfaf5; --paper: #fffdf9; --fg: #14181f; --muted: #6b6357; --line: #ece3d7;
+  --lagoon: #0f6e5c; --on-lagoon: #ffffff; --red: #c8323c; --blue: #1f4fa3; --yellow: #a87c08; --green: #1f8a4c;
+  --chip: #f2ebe0; --radius: .75rem;
+  --band: #0d203e; --on-band: #ffffff; --on-band-muted: #c4d2e6;
+  --f-display: var(--font-gz-display), 'Segoe UI', system-ui, sans-serif;
+  --f-body: var(--font-gz-body), Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--f-body);
+  font-size: 17px;
+  line-height: 1.55;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  .gazet {
+    --bg: #101418; --paper: #1a1f26; --fg: #eef1f4; --muted: #9aa4b2; --line: #2a313b;
+    --lagoon: #35c9a5; --on-lagoon: #0b1210; --red: #ff6b72; --blue: #7fa6ff; --yellow: #f5c84a; --green: #5fcf8c;
+    --chip: #222932;
+    --band: #1e3354; --on-band: #ffffff; --on-band-muted: #b9c8dd;
+    color-scheme: dark;
+  }
+  html:has(.gazet) { background: #101418; }
+}
+html:has(.gazet) { background: #fdfaf5; }
+
+.gazet a { color: var(--lagoon); }
+.gazet :focus-visible { outline: 2px solid var(--lagoon); outline-offset: 2px; border-radius: 3px; }
+.gz-rahmen {
+  max-width: 1080px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.gz-logo { display: block; }
+@media (prefers-color-scheme: dark) { .gazet .gz-logo { background: #f4f1ea; border-radius: 14%; padding: 6%; } }
+
+.gz-notiz { padding: 28px 0; color: var(--muted); }
+.gz-aufmacher { padding-block: 24px; border-bottom: 1px solid var(--line); }
+.gz-aufmacher h3 { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 800; line-height: 1.08; letter-spacing: -.01em; }
+.gz-aufmacher p { font-size: 1.125rem; max-width: 64ch; }
+.gz-ortzeile { display: flex; align-items: center; gap: 8px; margin: 2px 0 6px; font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-inselkarte { width: 30px; height: 30px; flex: none; overflow: visible; }
+.gz-insel { fill: var(--chip); stroke: var(--lagoon); stroke-width: 2.2; stroke-linejoin: round; }
+.gz-nadel path { fill: var(--red); }
+.gz-nadel circle { fill: #fff; }
+.gz-grafik { margin: 14px 0 12px; padding: 14px 16px 12px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+.gz-grafik-titel { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-folie .gz-grafik-kennzahl, .gz-grafik-kennzahl { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; margin: 2px 0 8px; }
+.gz-grafik-kennzahl strong { font-family: var(--f-display); font-weight: 800; font-size: 2.1rem; line-height: 1.1; color: var(--fg); }
+.gz-grafik-kennzahl span { font-size: 1rem; color: var(--muted); }
+.gz-grafik-balken { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.gz-grafik-balken li { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'label wert' 'spur spur'; gap: 3px 10px; align-items: baseline; }
+.gz-grafik-label { grid-area: label; font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-grafik-wert { grid-area: wert; font-family: var(--f-display); font-weight: 700; font-size: 1rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gz-grafik-spur { grid-area: spur; display: block; height: 10px; border-radius: 4px; background: var(--chip); overflow: hidden; }
+.gz-grafik-spur span { display: block; height: 100%; border-radius: 4px; background: var(--muted); opacity: .55; }
+.gz-grafik-balken .gz-hervor .gz-grafik-spur span { background: var(--lagoon); opacity: 1; }
+.gz-grafik-balken .gz-hervor .gz-grafik-label, .gz-grafik-balken .gz-hervor .gz-grafik-wert { color: var(--fg); }
+.gz-folie .gz-grafik-quelle, .gz-grafik-quelle { margin: 8px 0 0; font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-oberzeile { font-family: var(--f-display); font-size: .875rem; color: var(--red); font-weight: 500; margin-bottom: 6px; }
+.gz-nur-vorlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.gz-ws { flex: none; overflow: visible; }
+.gz-ws-sonne circle { fill: var(--yellow); }
+.gz-ws-sonne path { stroke: var(--yellow); stroke-width: 1.6; stroke-linecap: round; fill: none; }
+.gz-ws-mond { fill: var(--muted); }
+.gz-ws-wolke { fill: var(--paper); stroke: var(--muted); stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
+.gz-ws-regen { stroke: var(--blue); stroke-width: 1.6; stroke-linecap: round; fill: none; }
+.gz-ws-blitz { stroke: var(--yellow); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.gz-anzahl { font-family: var(--f-display); font-size: .875rem; color: var(--muted); font-weight: 400; }
+.gz-farbe { width: 12px; height: 12px; border-radius: 3px; flex: none; align-self: center; }
+.gz-farbe-politik { background: var(--t-politik); }
+.gz-farbe-wirtschaft { background: var(--t-wirtschaft); }
+.gz-farbe-soziales { background: var(--t-soziales); }
+.gz-farbe-umwelt { background: var(--t-umwelt); }
+.gz-farbe-justiz { background: var(--t-justiz); }
+.gz-farbe-sport { background: var(--t-sport); }
+.gz-farbe-alltag { background: var(--t-alltag); }
+.gz-spur { display: flex; align-items: flex-start; gap: 24px; transition: height .2s ease; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.gz-spur::-webkit-scrollbar { display: none; }
+.gz-folie { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+.gz-folie-alt { opacity: .92; }
+.gz-folie p { margin: 0 0 .5em; font-size: 1rem; }
+.gz-marke { font-size: .875rem; padding: 1px 7px; border-radius: 4px; border: 1px solid currentColor; }
+.gz-marke-neu { color: var(--green); }
+.gz-marke-aktualisiert { color: var(--blue); }
+.gz-marke-alt { color: var(--muted); }
+.gz-marke-top { color: var(--red); }
+.gz-zu-titel .gz-marke { font-family: var(--f-display); font-weight: 400; margin-right: 8px; vertical-align: 2px; }
+.gz-meta { font-family: var(--f-display); font-size: .875rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.gz-meta a { color: var(--muted); }
+.gz-einzel .gz-aufmacher { border-bottom: 0; }
+.gz-zurueck { margin: 20px 0 0; font-family: var(--f-display); font-size: .875rem; }
+.gz-zurueck a { text-decoration: none; }
+
+.gz-zuliste { margin-top: 8px; border-top: 1px solid var(--line); }
+.gz-zuliste-kopf { font-family: var(--f-display); font-size: .875rem; color: var(--muted); padding-block: 10px 2px; }
+.gz-zu { border-bottom: 1px solid var(--line); }
+.gz-zu summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) auto; gap: 4px 14px; align-items: baseline; padding-block: 11px; }
+.gz-zu summary::-webkit-details-marker { display: none; }
+.gz-zu summary::after { content: '+'; font-family: var(--f-display); font-size: 1.125rem; color: var(--lagoon); line-height: 1; }
+.gz-zu[open] summary::after { content: '−'; }
+.gz-zu summary:hover .gz-zu-titel { color: var(--lagoon); }
+.gz-zu-datum { font-family: var(--f-display); font-size: .875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gz-zu-titel { font-family: var(--f-display); font-weight: 700; font-size: 1rem; line-height: 1.3; text-wrap: balance; }
+@media (max-width: 560px) {
+  .gz-zu summary { grid-template-columns: minmax(0, 1fr) auto; }
+  .gz-zu-datum { grid-column: 1 / -1; }
+  /* Aufgeklappt zeigt die Karte Datum und Schlagzeile selbst: darüber nur das Minus zum Zuklappen. */
+  .gz-zu[open] summary { display: flex; justify-content: flex-end; padding-block: 8px 0; }
+  .gz-zu[open] .gz-zu-datum, .gz-zu[open] .gz-zu-titel { display: none; }
+}
+
+.gz-videos { padding-block: 30px; border-bottom: 1px solid var(--line); scroll-margin-top: 60px; }
+.gz-video-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.gz-video { display: flex; flex-direction: column; text-decoration: none; color: var(--fg) !important; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: transform .15s ease, border-color .15s ease; }
+.gz-video:hover { transform: translateY(-2px); border-color: var(--lagoon); }
+.gz-video-flaeche { aspect-ratio: 16 / 9; position: relative; display: grid; place-items: center; }
+.gz-play { width: 52px; height: 52px; border-radius: 50%; background: rgba(255, 255, 255, .92); display: grid; place-items: center; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
+.gz-play::after { content: ''; margin-left: 4px; border-style: solid; border-width: 10px 0 10px 16px; border-color: transparent transparent transparent #14232b; }
+.gz-video-quelle { position: absolute; left: 10px; bottom: 8px; font-family: var(--f-display); font-size: .875rem; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .5); }
+.gz-video-text { padding: 12px 14px 14px; display: grid; gap: 6px; }
+.gz-video-text strong { font-family: var(--f-display); font-weight: 700; font-size: 1rem; line-height: 1.25; }
+.gz-video-text span { font-size: .875rem; color: var(--muted); line-height: 1.4; }
+.gz-video-text .gz-video-datum { font-family: var(--f-display); font-size: .875rem; }
+.gz-nl-form { display: grid; gap: 12px; }
+.gz-nl-zeile { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 12px; }
+@media (max-width: 560px) { .gz-nl-zeile { grid-template-columns: 1fr; } }
+.gz-nl-feld { display: grid; gap: 4px; min-width: 0; }
+.gz-nl-feld span { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-nl-feld input, .gz-nl-feld select { font: inherit; font-size: 1rem; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 44px; width: 100%; }
+.gz-nl-feld input:focus, .gz-nl-feld select:focus { outline: 2px solid var(--lagoon); outline-offset: 1px; }
+.gz-nl-check { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start; font-size: 1rem; line-height: 1.45; }
+.gz-nl-check input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--lagoon); }
+.gz-nl-falle { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.gz-nl-knopf { justify-self: start; min-height: 44px; padding: 10px 22px; border-radius: 999px; background: var(--lagoon); color: var(--on-lagoon); font-family: var(--f-display); font-weight: 700; cursor: pointer; }
+.gz-nl-knopf:disabled { opacity: .6; cursor: default; }
+.gz-nl-erfolg { color: var(--lagoon); font-weight: 600; }
+.gz-nl-fehler { color: var(--red); }
+.gz-nl-hinweis { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-yt-link { display: inline-flex; align-items: center; gap: 8px; }
+.gz-yt-symbol { flex: none; }
+.gazet .gz-sendung-abo { display: flex; align-items: center; gap: 14px; margin: 4px 0 18px; padding: 14px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); color: var(--fg); text-decoration: none; }
+.gazet .gz-sendung-abo:hover { border-color: #ff0000; }
+.gz-sendung-abo .gz-yt-symbol { width: 40px; height: 28px; }
+.gz-sendung-abo strong { display: block; font-family: var(--f-display); font-weight: 700; font-size: 1rem; line-height: 1.3; }
+.gz-sendung-abo small { display: block; font-family: var(--f-display); font-size: .875rem; color: var(--muted); margin-top: 2px; }
+.gz-sendung-abo-pfeil { margin-left: auto; font-size: 1.25rem; color: var(--lagoon); }
+
+.gz-rechtstext { padding-block: 28px 48px; max-width: 70ch; }
+.gz-rechtstext h1 { font-family: var(--f-display); font-weight: 800; font-size: 2rem; margin: 0 0 16px; }
+.gz-rechtstext h2 { font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; margin: 24px 0 8px; }
+.gz-rechtstext p, .gz-rechtstext li { margin: 0 0 .7em; }
+.gz-rechtstext ul { list-style: disc; padding-left: 1.2em; }
+.gz-offen { background: var(--chip); padding: 1px 6px; border-radius: 4px; font-family: var(--f-display); font-size: .85em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .gz-video { transition: none; }
+  .gz-video:hover { transform: none; }
+  .gz-spur { transition: none; }
+}
+
+/* Dossiers (Hintergrund-Lexikon) */
+.gz-dossier-link { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 10px 14px; border: 1px solid var(--line); border-left: 4px solid var(--lagoon); border-radius: var(--radius); background: var(--paper); text-decoration: none; color: var(--fg); font-family: var(--f-display); font-weight: 500; font-size: 1rem; }
+.gz-dossier-link:hover { background: var(--chip); }
+.gz-dossier-text { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.gz-dossier-link .gz-dossier-titel { min-width: 0; }
+.gz-dossier-marke { flex: none; font-family: var(--f-display); font-size: .875rem; color: var(--lagoon); }
+.gz-dossier-seite { padding-bottom: 32px; }
+.gz-dossier { max-width: 760px; }
+.gz-dossier-h1 { font-family: var(--f-display); font-size: clamp(1.7rem, 4.5vw, 2.5rem); line-height: 1.12; margin: 18px 0 6px; }
+.gz-dossier-unter { color: var(--muted); margin: 0 0 20px; max-width: 640px; }
+.gz-dossier-stand { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-dossier-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.gz-dossier-karte { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 14px 22px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--fg); overflow: hidden; }
+.gz-dossier-karte:hover { border-color: var(--muted); }
+.gz-dossier-karte .gz-farbe { position: absolute; left: 0; top: 0; bottom: 0; width: 6px; height: 100%; border-radius: 0; }
+.gz-dossier-karte strong { font-family: var(--f-display); font-size: 1.125rem; line-height: 1.2; }
+.gz-dossier-rubrik { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-dossier-kurz { font-size: 1rem; line-height: 1.45; color: var(--fg); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.gz-dossier-abschnitt { margin-top: 28px; }
+.gz-dossier-abschnitt h2 { font-family: var(--f-display); font-size: .875rem; color: var(--red); font-weight: 500; margin: 0 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.gz-dossier-abschnitt p { line-height: 1.6; margin: 0 0 12px; }
+.gz-dossier-kurz-block p { font-size: 1.125rem; line-height: 1.55; }
+.gz-dossier-zahlen { list-style: none; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.gz-dossier-zahlen li { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); font-size: .875rem; line-height: 1.4; }
+.gz-dossier-zahlen strong { font-family: var(--f-display); font-size: 1.5rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.gz-dossier-grafiken { display: grid; gap: 4px; }
+.gz-dossier-quelle { font-family: var(--f-display); font-size: .875rem; color: var(--muted); white-space: nowrap; }
+.gz-chronik { list-style: none; padding: 0 0 0 4px; margin: 0; border-left: 2px solid var(--line); }
+.gz-chronik li { position: relative; display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 0 0 14px 16px; line-height: 1.5; }
+.gz-chronik li::before { content: ''; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--lagoon); }
+.gz-chronik-datum { font-family: var(--f-display); font-size: .875rem; font-weight: 500; padding-top: 2px; }
+.gz-akteure { margin: 0; display: grid; gap: 12px; }
+.gz-akteure div { padding: 12px 14px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+.gz-akteure dt { font-family: var(--f-display); font-weight: 600; margin-bottom: 4px; }
+.gz-akteure dd { margin: 0; line-height: 1.5; }
+.gz-dossier-offen { margin: 0; padding-left: 20px; line-height: 1.55; }
+.gz-dossier-offen li { margin-bottom: 8px; }
+.gz-dossier-meldungen { list-style: none; padding: 0; margin: 0; }
+.gz-dossier-meldungen li { display: flex; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); line-height: 1.4; }
+.gz-dossier-meldungen time { flex: none; width: 110px; font-family: var(--f-display); font-size: .875rem; color: var(--muted); padding-top: 2px; }
+.gz-dossier-quellenliste { margin: 0; padding-left: 20px; font-size: 1rem; line-height: 1.6; word-break: break-word; }
+@media (max-width: 560px) {
+  .gz-chronik li { grid-template-columns: 1fr; gap: 2px; }
+  .gz-dossier-meldungen li { flex-direction: column; gap: 2px; }
+  .gz-dossier-meldungen time { width: auto; }
+}
+
+.gz-link-knopf { background: none; border: 0; padding: 0; font: inherit; color: var(--lagoon); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Dossier-Hinweis am Thema (zugeklappt und Top-Kachel) */
+.gz-zu-titel .gz-marke-dossier { margin: 0 0 0 8px; color: var(--lagoon); text-decoration: none; white-space: nowrap; }
+.gz-zu-titel .gz-marke-dossier:hover { background: var(--lagoon); color: var(--on-lagoon); }
+
+/* Dossier-Bilder (frei lizenziert, mit Namensnennung) */
+.gz-dossier-bild { margin: 16px 0 0; }
+.gz-dossier-bild img, .gz-dossier-karte-bild img { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--chip); }
+.gz-dossier-bild figcaption, .gz-dossier-karte-bild figcaption { margin-top: 6px; font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-dossier-bild figcaption a, .gz-dossier-karte-bild figcaption a { color: var(--muted); }
+.gz-dossier-karte-bild { margin: 0 0 4px; }
+.gz-dossier-karte-link { color: var(--fg); text-decoration: none; }
+.gz-dossier-karte-link::after { content: ''; position: absolute; inset: 0; }
+.gz-dossier-karte-bild figcaption { position: relative; z-index: 1; }
+
+/* Regionalkarte in Dossiers */
+.gz-regionalkarte { margin: 16px 0 0; padding: 14px 16px 10px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+.gz-regionalkarte svg { display: block; width: 100%; height: auto; border-radius: 6px; }
+.gz-rk-meer { fill: color-mix(in srgb, var(--blue) 9%, var(--paper)); }
+.gz-rk-land { fill: var(--chip); stroke: var(--muted); stroke-width: .6; stroke-linejoin: round; }
+.gz-rk-ort circle { fill: var(--fg); stroke: var(--paper); stroke-width: 2; }
+.gz-rk-hervor circle { fill: var(--red); }
+.gz-rk-ort text { font-family: var(--f-display); font-size: 16px; font-weight: 600; fill: var(--fg); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
+.gz-rk-hervor text { font-weight: 800; }
+.gz-rk-linie line { stroke: var(--red); stroke-width: 2; stroke-dasharray: 6 5; }
+.gz-rk-linie text { font-family: var(--f-display); font-size: 14px; fill: var(--red); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+.gz-regionalkarte .gz-grafik-quelle { font-family: var(--f-display); font-size: .875rem; color: var(--muted); margin: 8px 0 0; }
+
+/* Themenseite: alle Stände untereinander */
+.gz-verlauf-kopf { margin: 28px 0 4px; font-family: var(--f-display); font-size: .875rem; color: var(--red); font-weight: 500; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.gz-verlauf-liste { list-style: none; margin: 0; padding: 0 0 0 16px; border-left: 2px solid var(--line); }
+.gz-verlauf-liste > li { position: relative; padding: 14px 0 6px; border-bottom: 1px solid var(--line); }
+.gz-verlauf-liste > li:last-child { border-bottom: 0; }
+.gz-verlauf-liste > li::before { content: ''; position: absolute; left: -23px; top: 22px; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--muted); }
+.gz-verlauf-liste h3 { font-size: 1.125rem; }
+
+/* Live-Ticker (z. B. bei Zyklonwarnung): Band ganz oben, neuester Eintrag sichtbar, ältere aufklappbar */
+.gz-ticker {
+  margin: 1rem 0 1.25rem; padding: .85rem 1rem; border-radius: var(--radius);
+  background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--red);
+}
+.gz-ticker-kopf {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .7rem;
+  font-family: var(--f-display); font-size: 1rem;
+}
+.gz-ticker-live {
+  display: inline-flex; align-items: center; gap: .4rem; color: var(--red);
+  font-family: var(--f-display); font-size: .875rem; font-weight: 700;
+}
+.gz-ticker-punkt { width: .55rem; height: .55rem; border-radius: 50%; background: var(--red); animation: gz-ticker-puls 1.6s ease-in-out infinite; }
+@keyframes gz-ticker-puls { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .gz-ticker-punkt { animation: none; } }
+.gz-ticker-stufe { padding: .05rem .5rem; border-radius: 999px; background: var(--red); color: var(--bg); font-size: .875rem; font-weight: 700; }
+.gz-ticker-zone { margin-left: auto; color: var(--muted); font-size: .875rem; }
+.gz-ticker-liste { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: .45rem; }
+.gz-ticker-eintrag { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: .6rem; align-items: baseline; }
+.gz-ticker-eintrag time { font-family: var(--f-display); font-size: .875rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--red); }
+.gz-ticker-eintrag p { margin: 0; }
+.gz-ticker-mehr { margin-top: .5rem; }
+.gz-ticker-mehr summary { cursor: pointer; color: var(--muted); font-family: var(--f-display); font-size: .875rem; }
+/* Zyklon-Seite */
+.gz-ticker-verweis { margin: .6rem 0 0; font-family: var(--f-display); font-size: .875rem; }
+.gz-zyklon .gz-ticker { margin-top: .5rem; }
+.gz-zyklon-ruhig { padding: .8rem 1rem; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--green); }
+.gz-rechtstext ul.gz-zyklon-meldungen { list-style: none; padding: 0; }
+.gz-zyklon-meldungen li { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr); gap: .6rem; align-items: baseline; }
+.gz-zyklon-meldungen time { font-family: var(--f-display); font-size: .875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.gz-zyklon-stufen { display: grid; gap: .5rem; margin: 0 0 1rem; }
+.gz-zyklon-stufen > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .8rem; align-items: baseline; padding: .55rem .8rem; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); }
+.gz-zyklon-stufen dt { font-family: var(--f-display); font-weight: 700; color: var(--red); }
+.gz-zyklon-stufen dd { margin: 0; }
+.gz-zyklon-klein { font-size: .875rem; color: var(--muted); }
+.gz-zyklon-hinweis { margin-top: 1.4rem; padding: .7rem .9rem; border-radius: var(--radius); background: var(--chip); font-family: var(--f-display); font-size: 1rem; }
+
+/* Lernvideo im Dossier: zuerst eigenes Vorschaubild, YouTube erst nach Klick */
+.gz-dossier-video-flaeche { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border-radius: var(--radius); overflow: hidden; background: var(--band); }
+.gz-dossier-video-flaeche iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.gz-dossier-video-start { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: transparent; }
+.gz-dossier-video-start img { object-fit: cover; }
+.gz-dossier-video-play {
+  position: absolute; left: 75%; top: 50%; width: 76px; height: 76px; transform: translate(-50%, -50%);
+  border-radius: 50%; background: var(--red); box-shadow: 0 6px 24px rgba(0, 0, 0, .35); transition: transform .15s ease;
+}
+.gz-dossier-video-play::after {
+  content: ""; position: absolute; left: 31px; top: 23px; border-style: solid; border-width: 15px 0 15px 24px;
+  border-color: transparent transparent transparent #fff;
+}
+.gz-dossier-video-start:hover .gz-dossier-video-play, .gz-dossier-video-start:focus-visible .gz-dossier-video-play { transform: translate(-50%, -50%) scale(1.08); }
+.gz-dossier-video-label {
+  position: absolute; left: 75%; top: calc(50% + 54px); transform: translateX(-50%); padding: .2rem .7rem; border-radius: 999px;
+  background: rgba(8, 18, 36, .75); color: #fff; font-family: var(--f-display); font-size: 1rem; white-space: nowrap;
+}
+.gz-dossier-video-hinweis { margin: .5rem 0 0; color: var(--muted); font-size: .875rem; }
+.gz-dossier-video-hoch { aspect-ratio: 9 / 16; width: 100%; max-width: 320px; }
+.gz-dossier-video-hoch .gz-dossier-video-label { display: none; } /* Titel steht im Vorschaubild */
+.gz-feiertag-video { margin: .75rem 0 1rem; max-width: 320px; }
+@media (min-width: 760px) {
+  .gz-feiertag-eintrag { display: flow-root; }
+  .gz-feiertag-video { float: right; width: 240px; margin: .25rem 0 1rem 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) { .gz-dossier-video-play { transition: none; } }
+
+/* Play-Knopf an Dossier-Hinweisen, wenn es ein Lernvideo gibt */
+.gz-play-knopf { position: relative; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--red); }
+.gz-play-knopf::after { content: ""; position: absolute; left: 12px; top: 9px; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent #fff; }
+.gz-dossier-link.gz-mit-video { border-left-color: var(--red); }
+.gz-dossier-link.gz-mit-video .gz-dossier-marke { color: var(--red); }
+.gz-play-mini { display: inline-block; width: 0; height: 0; margin-right: 4px; border-style: solid; border-width: 4px 0 4px 7px; border-color: transparent transparent transparent currentColor; vertical-align: 1px; }
+.gz-dossier-video { scroll-margin-top: 80px; }
+.gz-dossier-marke { white-space: nowrap; }
+
+/* Feiertags-Dossier: nächste Termine und alle Feiertage */
+.gz-termine { list-style: none; margin: 0; padding: 0; }
+.gz-termine li {
+  display: grid; grid-template-columns: minmax(12rem, 16rem) 1fr; gap: .2rem 1rem; align-items: baseline;
+  padding: .5rem 0; border-bottom: 1px solid var(--line); line-height: 1.4;
+}
+.gz-termine time { font-family: var(--f-display); font-size: .875rem; }
+.gz-termine a { font-family: var(--f-display); font-weight: 600; color: inherit; }
+.gz-termin-zusatz, .gz-termin-vorlaeufig { grid-column: 2; font-size: .875rem; color: var(--muted); }
+.gz-termin-vorlaeufig { font-style: italic; }
+.gz-termin-heute { background: var(--chip); }
+.gz-feiertage { display: grid; gap: 12px; }
+.gz-feiertag-eintrag {
+  padding: 12px 14px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  border-left: 4px solid var(--muted); line-height: 1.5; scroll-margin-top: 5rem;
+}
+.gz-feiertag-eintrag h3 { margin: 0 0 4px; font-family: var(--f-display); font-size: 1.125rem; }
+.gz-feiertag-eintrag p { margin: 0 0 6px; }
+.gz-feiertag-meta { display: flex; flex-wrap: wrap; gap: .3rem .8rem; font-size: .875rem; color: var(--muted); }
+.gz-feiertag-gruppe { font-family: var(--f-display); font-size: .875rem; font-weight: 700; }
+.gz-feiertag-wer { font-size: 1rem; }
+.gz-feiertag-national { border-left-color: var(--red); }
+.gz-feiertag-hinduistisch { border-left-color: var(--yellow); }
+.gz-feiertag-christlich { border-left-color: var(--blue); }
+.gz-feiertag-muslimisch { border-left-color: var(--green); }
+.gz-feiertag-chinesisch { border-left-color: var(--lagoon); }
+.gz-feiertag-eintrag:target { box-shadow: 0 0 0 2px var(--lagoon); }
+@media (max-width: 640px) {
+  .gz-termine li { grid-template-columns: 1fr; }
+  .gz-termin-zusatz, .gz-termin-vorlaeufig { grid-column: 1; }
+}
+.gz-feiertag-fakten { margin: 8px 0 6px; display: grid; gap: 6px; }
+.gz-feiertag-fakten div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 10px; font-size: 1rem; }
+.gz-feiertag-fakten dt { font-family: var(--f-display); font-weight: 600; }
+.gz-feiertag-fakten dd { margin: 0; }
+.gz-feiertag-quellen { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gz-feiertag-quellen a { color: var(--lagoon); }
+@media (max-width: 640px) { .gz-feiertag-fakten div { grid-template-columns: 1fr; gap: 0; } }
+
+/* Vorschlag der passenden Sprachfassung (unten, unaufdringlich) */
+.gz-sprachvorschlag { position: fixed; left: 16px; right: 16px; top: max(14px, env(safe-area-inset-top)); z-index: 60; margin: 0 auto; max-width: 560px; display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 18px; background: var(--band); color: var(--on-band); border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.18); font-family: var(--f-display); font-size: 1rem; }
+.gz-sprachvorschlag span { flex: 1; min-width: 0; }
+.gazet .gz-sprachvorschlag a { color: var(--band); background: var(--on-band); padding: 6px 12px; border-radius: 999px; text-decoration: none; font-weight: 600; white-space: nowrap; }
+.gz-sprachvorschlag button { background: none; border: 0; color: var(--on-band-muted); font-size: 1.25rem; line-height: 1; cursor: pointer; padding: 2px 6px; }
+.gz-dossier-karte { transition: transform .18s ease, box-shadow .18s ease; }
+@media (hover: hover) { .gz-dossier-karte:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(13, 32, 62, .10); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .gz-dossier-karte { transition: none; }
+  .gz-dossier-karte:hover { transform: none; }
+}
+/* feine Wellenlinien als Wasserstruktur */
+.gz-nicht-gefunden { padding-block: 64px 96px; } .gz-nicht-gefunden h1 { font-family: var(--f-display); font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 4px 0 8px; }
+
+/* Mehr zum Thema (Themenseite) */
+.gz-verwandt { margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--line); }
+.gz-verwandt ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 640px) { .gz-verwandt ul { grid-template-columns: 1fr; } }
+.gz-verwandt li { --k: var(--lagoon); position: relative; display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; border: 1px solid var(--line); border-top: 4px solid var(--k); border-radius: var(--radius); background: var(--paper); transition: transform .18s ease, box-shadow .18s ease; }
+.gz-verwandt li:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(13, 32, 62, .1); }
+.gazet .gz-verwandt-politik { --k: var(--t-politik); }
+.gazet .gz-verwandt-wirtschaft { --k: var(--t-wirtschaft); }
+.gazet .gz-verwandt-soziales { --k: var(--t-soziales); }
+.gazet .gz-verwandt-umwelt { --k: var(--t-umwelt); }
+.gazet .gz-verwandt-justiz { --k: var(--t-justiz); }
+.gazet .gz-verwandt-sport { --k: var(--t-sport); }
+.gazet .gz-verwandt-alltag { --k: var(--t-alltag); }
+.gz-verwandt-marke { font-family: var(--f-display); font-size: .875rem; color: var(--muted); }
+.gazet .gz-verwandt a { font-family: var(--f-display); font-weight: 700; font-size: 1rem; line-height: 1.3; color: var(--fg); text-decoration: none; }
+.gazet .gz-verwandt a::after { content: ""; position: absolute; inset: 0; }
+.gazet .gz-verwandt li:hover a { color: var(--lagoon); }
+@media (prefers-reduced-motion: reduce) { .gz-verwandt li { transition: none; } .gz-verwandt li:hover { transform: none; } }
+.gazet .gz-dossier-video-hinweis a { text-decoration: underline; text-underline-offset: 2px; }
+.gz-dossier-quellenliste li { padding-block: 3px; }
+.gz-dossier-quellenliste a { display: inline-block; min-height: 24px; }
+
+/* Link in der Einwilligung des Newsletter-Formulars nicht nur über die Farbe erkennbar */
+.gz-nl-check a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Statistik (nur mit Passwort) */
+.gz-statistik { padding-block: 24px 48px; }
+.gz-statistik h1 { font-family: var(--f-display); margin: .3em 0; }
+.gz-statistik h2 { font-family: var(--f-display); font-size: 1.125rem; margin: 1.6em 0 .6em; }
+.gz-statistik-hinweis, .gz-statistik-legende, .gz-statistik-leer { color: var(--muted); font-size: 1rem; }
+.gz-statistik-zeitraum { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.gz-statistik-zeitraum a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--fg); text-decoration: none; font-size: 1rem; }
+.gz-statistik-zeitraum a[aria-current] { background: var(--lagoon); border-color: var(--lagoon); color: var(--on-lagoon); }
+.gz-statistik-zeitraum .gz-statistik-csv { margin-left: auto; color: var(--lagoon); }
+.gz-statistik-summen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.gz-statistik-summen div { padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+.gz-statistik-summen strong { display: block; font-family: var(--f-display); font-size: 1.6rem; }
+.gz-statistik-summen span { color: var(--muted); font-size: .875rem; }
+.gz-statistik-verlauf { width: 100%; height: auto; display: block; }
+.gz-statistik-gitter { stroke: var(--line); }
+.gz-statistik-achse { fill: var(--muted); font-size: 11px; font-family: var(--f-mono, monospace); }
+.gz-statistik-aufrufe { fill: color-mix(in srgb, var(--lagoon) 30%, transparent); background: color-mix(in srgb, var(--lagoon) 30%, transparent); }
+.gz-statistik-besuche { fill: var(--lagoon); background: var(--lagoon); }
+.gz-statistik-punkt { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 4px 0 10px; vertical-align: -1px; }
+.gz-statistik-raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 28px; }
+.gz-statistik-liste ol { list-style: none; margin: 0; padding: 0; }
+.gz-statistik-liste li { position: relative; display: flex; justify-content: space-between; gap: 12px; padding: 6px 8px; font-size: 1rem; }
+.gz-statistik-balken { position: absolute; inset: 2px auto 2px 0; border-radius: 4px; background: color-mix(in srgb, var(--lagoon) 14%, transparent); }
+.gz-statistik-name { position: relative; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gz-statistik-zahl { position: relative; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.gz-statistik-zahl small { color: var(--muted); }
+@media (max-width: 560px) { .gz-statistik-summen strong { font-size: 1.25rem; } }
+
+.gz-kanal-text { display: block; width: 100%; font: .92rem/1.5 var(--f-display); padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); color: var(--fg); resize: vertical; }
+.gz-kanal-knopf { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 18px 0 10px; }
+.gz-kanal-knopf button { font: inherit; font-weight: 700; padding: 10px 18px; border-radius: 999px; background: var(--lagoon); color: var(--on-lagoon); cursor: pointer; }
+.gz-kanal-knopf [role='status'] { color: var(--muted); font-size: 1rem; }

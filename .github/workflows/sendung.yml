@@ -1,6 +1,6 @@
-# Produziert wöchentlich den Wochenrückblick von Gazet Morisyen als Video
-# (Deutsch, Französisch, Englisch) und legt ihn als Artefakt zum Herunterladen ab.
-# Freitag 18:15 UTC = 22:15 Uhr Mauritius, nach dem letzten Redaktionslauf des Tages (17:35 UTC).
+# Produziert zweimal pro Woche die Nachrichtensendung von Gazet Morisyen als Video (Themen seit der letzten
+# Sendung; Deutsch, Französisch, Englisch) und legt sie als Artefakt zum Herunterladen ab.
+# Mittwoch und Freitag 18:15 UTC = 22:15 Uhr Mauritius, nach dem letzten Redaktionslauf des Tages (17:35 UTC).
 # Pünktlich gestartet wird er von cron-job.org (workflow_dispatch); der GitHub-Zeitplan
 # ist nur die Reserve, weil GitHub geplante Läufe oft stundenlang verspätet startet. Doppelte Läufe laden
 # nichts doppelt hoch (vorhandene Titel werden übersprungen) und laufen nacheinander (concurrency).
@@ -8,7 +8,7 @@ name: Nachrichtensendung
 
 on:
   schedule:
-    - cron: '15 18 * * 5'
+    - cron: '15 18 * * 3,5'
   workflow_dispatch:
     inputs:
       sprachen:
@@ -20,13 +20,18 @@ on:
         type: boolean
         default: true
       format:
-        description: 'woche = Wochenrückblick (7 Tage), tag = Tagesnachrichten (24 Stunden)'
+        description: 'woche = Themen seit der letzten Sendung (Mi/Fr), tag = Tagesnachrichten (24 Stunden)'
         type: choice
         options: [woche, tag]
         default: woche
+      jetzt:
+        description: 'Sendezeitpunkt (ISO, z. B. 2026-12-02T18:15:00Z) zum Nachholen einer Ausgabe; leer = jetzt'
+        required: false
+        default: ''
 
 permissions:
-  contents: read
+  # write: die aktuelle Sendung wird für die Startseite auf dem Branch zeitung-daten eingetragen
+  contents: write
 
 concurrency:
   group: sendung
@@ -35,7 +40,7 @@ concurrency:
 jobs:
   sendung:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -77,7 +82,17 @@ jobs:
         env:
           SPRACHEN: ${{ inputs.sprachen || 'de,fr,en' }}
           FORMAT: ${{ inputs.format || 'woche' }}
-        run: python sendung/erzeuge_sendung.py --daten daten.json --stimmen stimmen --ausgabe ausgabe --sprachen "$SPRACHEN" --format "$FORMAT"
+          JETZT: ${{ inputs.jetzt }}
+        # Sprachen gleichzeitig (je ein Prozess); -u: Fortschritt sofort im Protokoll
+        run: |
+          pids=()
+          for s in ${SPRACHEN//,/ }; do
+            python -u sendung/erzeuge_sendung.py --daten daten.json --stimmen stimmen --ausgabe ausgabe --sprachen "$s" --format "$FORMAT" ${JETZT:+--jetzt "$JETZT"} &
+            pids+=($!)
+          done
+          fehler=0
+          for p in "${pids[@]}"; do wait "$p" || fehler=1; done
+          exit $fehler
 
       - name: Auf YouTube hochladen
         if: github.event_name == 'schedule' || inputs.hochladen
@@ -88,6 +103,31 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_SICHTBARKEIT: ${{ vars.YT_SICHTBARKEIT || 'public' }}
         run: python sendung/youtube_upload.py --ausgabe ausgabe
+
+      - name: Auf der Startseite eintragen
+        # Auch wenn eine Sprache beim Upload scheiterte: die übrigen eintragen.
+        if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.hochladen) }}
+        # Schreibt sendung.json und die Vorschaubilder auf zeitung-daten; bei gleichzeitigem Redaktionslauf neu versuchen.
+        run: |
+          [ -s ausgabe/youtube-ergebnis.json ] || { echo "Kein Upload-Ergebnis – nichts einzutragen."; exit 0; }
+          git config user.name "Gazet Morisyen Sendung"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for versuch in 1 2 3 4; do
+            rm -rf daten-branch
+            git fetch --depth 1 origin zeitung-daten
+            git worktree add -f daten-branch FETCH_HEAD
+            python sendung/sendung_eintragen.py --ausgabe ausgabe --ziel daten-branch
+            cd daten-branch
+            git add sendung.json bilder
+            if git diff --cached --quiet; then echo "Unverändert."; exit 0; fi
+            git commit -q -m "sendung: $(python -c 'import json;print(json.load(open("sendung.json"))["datum"])')"
+            if git push origin HEAD:zeitung-daten; then exit 0; fi
+            cd ..
+            git worktree remove --force daten-branch
+            sleep $((versuch * 10))
+          done
+          echo "Eintragen fehlgeschlagen." >&2
+          exit 1
 
       - name: Datum bestimmen
         if: always()

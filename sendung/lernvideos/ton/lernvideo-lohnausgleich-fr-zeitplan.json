@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 19.764444444444443,
+  "saetze": [
+   [
+    0.5,
+    6.00312925170068,
+    "À partir de janvier 2027, tous les salariés de Maurice recevront 1 000 roupies de plus par mois."
+   ],
+   [
+    6.80312925170068,
+    9.833333333333332,
+    "Le gouvernement l'a décidé le 18 décembre."
+   ],
+   [
+    10.633333333333333,
+    14.267256235827663,
+    "Qu'est-ce que cette compensation salariale, et comment est-elle fixée ?"
+   ],
+   [
+    15.067256235827664,
+    18.364489795918367,
+    "Situation au 19 décembre 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 19.764444444444443,
+  "dauer": 15.636145124716553,
+  "saetze": [
+   [
+    0.5,
+    4.238412698412699,
+    "La compensation salariale doit compenser la hausse des prix."
+   ],
+   [
+    5.0384126984126985,
+    7.975736961451248,
+    "Ce n'est pas un accord salarial au sens habituel."
+   ],
+   [
+    8.775736961451248,
+    14.836145124716552,
+    "Le ministre du Travail parle d'une compensation pour la perte de pouvoir d'achat, et non d'une révision salariale."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 35.400589569161,
+  "dauer": 24.283401360544218,
+  "saetze": [
+   [
+    0.5,
+    2.624625850340136,
+    "La procédure se répète chaque année."
+   ],
+   [
+    3.424625850340136,
+    7.6506575963718815,
+    "Fin novembre, l'institut de statistique annonce le taux d'inflation."
+   ],
+   [
+    8.450657596371881,
+    12.34,
+    "Puis les syndicats et le patronat remettent leurs propositions."
+   ],
+   [
+    13.14,
+    17.702721088435375,
+    "En décembre, les trois parties se réunissent sous la présidence du Premier ministre."
+   ],
+   [
+    18.502721088435376,
+    23.483401360544217,
+    "À la fin, le Conseil des ministres tranche, et le montant s'applique à partir de janvier."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 59.68399092970522,
+  "dauer": 14.85342403628118,
+  "saetze": [
+   [
+    0.5,
+    3.5882539682539685,
+    "Chaque année, le débat porte sur trois questions."
+   ],
+   [
+    4.388253968253968,
+    6.1761904761904765,
+    "Quel taux d'inflation retenir ?"
+   ],
+   [
+    6.976190476190476,
+    9.576825396825397,
+    "Un montant fixe ou un pourcentage ?"
+   ],
+   [
+    10.376825396825398,
+    13.453469387755101,
+    "Et jusqu'à quel salaire la compensation est-elle versée ?"
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 74.5374149659864,
+  "dauer": 23.901360544217688,
+  "saetze": [
+   [
+    0.5,
+    3.1702947845804985,
+    "Un retour en arrière, en roupies par mois."
+   ],
+   [
+    3.970294784580499,
+    7.0121088435374155,
+    "En 2023, il y a eu 1 000 forfaitaires."
+   ],
+   [
+    7.812108843537415,
+    13.500997732426303,
+    "En 2024, c'était dix pour cent du salaire de base, avec un maximum de 2 000."
+   ],
+   [
+    14.300997732426303,
+    23.101360544217687,
+    "En 2025 ont suivi 610, puis 635 en 2026, à chaque fois seulement jusqu'à un salaire de base de 50 000 roupies."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 98.43877551020408,
+  "dauer": 15.93532879818594,
+  "saetze": [
+   [
+    0.5,
+    7.965215419501134,
+    "La compensation pour 2026 a été versée à 409 400 salariés, soit 88 pour cent des employés."
+   ],
+   [
+    8.765215419501134,
+    14.535374149659864,
+    "Elle a coûté à l'État et aux entreprises environ 3,38 milliards de roupies par an."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 114.37410430839002,
+  "dauer": 17.516961451247166,
+  "saetze": [
+   [
+    0.5,
+    5.271700680272109,
+    "Pour 2027, l'inflation a été estimée à 4,7 pour cent."
+   ],
+   [
+    6.071700680272109,
+    11.435510204081632,
+    "Les syndicats ont contesté ce chiffre et réclamé 1 200 à 1 700 roupies par mois."
+   ],
+   [
+    12.235510204081633,
+    16.716961451247165,
+    "Le patronat a appelé à la modération et voulait garder le plafond de 50 000 roupies."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 131.8910657596372,
+  "dauer": 18.457369614512473,
+  "saetze": [
+   [
+    0.5,
+    6.6184580498866215,
+    "Avec une inflation de 4,7 pour cent, la compensation aurait été d'environ 835 roupies."
+   ],
+   [
+    7.418458049886621,
+    11.238140589569161,
+    "Le gouvernement est allé plus loin et l'a fixée à 1 000 roupies."
+   ],
+   [
+    12.038140589569162,
+    17.657369614512472,
+    "Cela équivaut à 5,6 pour cent du salaire minimum de 17 745 roupies."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 150.34843537414966,
+  "dauer": 12.891836734693877,
+  "saetze": [
+   [
+    0.5,
+    8.180362811791383,
+    "La nouveauté : la compensation vaut pour tous les salariés, du secteur public comme du secteur privé, sans plafond salarial."
+   ],
+   [
+    8.980362811791384,
+    12.091836734693876,
+    "Les propositions du secteur privé n'ont pas été retenues."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 163.24027210884353,
+  "dauer": 12.630249433106576,
+  "saetze": [
+   [
+    0.5,
+    4.818911564625851,
+    "Environ 469 600 salariés en bénéficient."
+   ],
+   [
+    5.618911564625851,
+    11.830249433106575,
+    "Le coût est de 6,4 milliards de roupies par an, dont 4,6 milliards pour le secteur privé."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 175.87052154195013,
+  "dauer": 12.998004535147393,
+  "saetze": [
+   [
+    0.5,
+    5.23687074829932,
+    "Les pensions de base augmentent aussi au 1er janvier, de 4,7 pour cent."
+   ],
+   [
+    6.03687074829932,
+    11.598049886621315,
+    "Cela représente 735 roupies par mois après arrondi, pour plus de 320 000 bénéficiaires."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 188.8685260770975,
+  "dauer": 18.968208616780046,
+  "saetze": [
+   [
+    0.5,
+    2.1021768707482993,
+    "Les réactions divergent."
+   ],
+   [
+    2.902176870748299,
+    11.087210884353741,
+    "La Chambre de commerce juge que ce montant est une charge conséquente, surtout pour les petites et moyennes entreprises, et demande une aide temporaire."
+   ],
+   [
+    11.887210884353742,
+    18.168208616780046,
+    "La confédération syndicale CTSP salue le fait que les salaires plus élevés reçoivent aussi la compensation."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 207.83673469387756,
+  "dauer": 14.925260770975056,
+  "saetze": [
+   [
+    0.5,
+    2.6014058956916095,
+    "Mais la CTSP met en garde."
+   ],
+   [
+    3.40140589569161,
+    13.52530612244898,
+    "Si l'allocation CSG est supprimée en juin 2027 comme annoncé, les salariés au salaire minimum pourraient perdre environ 1 255 roupies par mois malgré les 1 000 roupies."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 222.76199546485262,
+  "dauer": 12.021678004535147,
+  "saetze": [
+   [
+    0.5,
+    3.4024943310657596,
+    "Les petites entreprises recevront-elles une aide de l'État ?"
+   ],
+   [
+    4.202494331065759,
+    6.478049886621315,
+    "Qu'adviendra-t-il de l'allocation CSG ?"
+   ],
+   [
+    7.278049886621315,
+    10.62172335600907,
+    "Et la compensation restera-t-elle sans plafond salarial à l'avenir ?"
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 234.78367346938776,
+  "dauer": 9.431927437641724,
+  "saetze": [
+   [
+    0.5,
+    6.931927437641724,
+    "Vous trouverez tous les chiffres, les sources et les dernières informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

@@ -1,0 +1,160 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 7.533469387755102,
+  "saetze": [
+   [
+    0.5,
+    3.6579138321995464,
+    "Most people in Mauritius go to a state hospital first."
+   ],
+   [
+    4.457913832199546,
+    6.733469387755102,
+    "Basic care is largely free for them."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 7.533469387755102,
+  "dauer": 12.126167800453514,
+  "saetze": [
+   [
+    0.5,
+    3.9365532879818597,
+    "If you can afford a private clinic, you have an alternative."
+   ],
+   [
+    4.7365532879818595,
+    7.37201814058957,
+    "If not, you depend on state facilities."
+   ],
+   [
+    8.17201814058957,
+    10.726213151927437,
+    "As of the end of December 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 19.659637188208617,
+  "dauer": 12.6059410430839,
+  "saetze": [
+   [
+    0.5,
+    2.7175056689342405,
+    "The system is organised in tiers."
+   ],
+   [
+    3.5175056689342403,
+    6.222630385487529,
+    "There are health centres and Area Health Centres."
+   ],
+   [
+    7.0226303854875285,
+    11.8059410430839,
+    "Above them are regional and district hospitals, as well as specialist clinics."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 32.265578231292515,
+  "dauer": 15.602403628117914,
+  "saetze": [
+   [
+    0.5,
+    5.979909297052155,
+    "In June 2024, 3,604 beds were available."
+   ],
+   [
+    6.779909297052154,
+    14.802403628117913,
+    "In June 2025, there were 3,831, spread across 176 wards."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 47.867981859410435,
+  "dauer": 8.13827664399093,
+  "saetze": [
+   [
+    0.5,
+    7.3382766439909295,
+    "For free healthcare, the 2026 to 2027 budget provides about 19.8 billion rupees."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 56.00625850340136,
+  "dauer": 9.785804988662132,
+  "saetze": [
+   [
+    0.5,
+    5.62,
+    "About 1.5 billion rupees go into modernisation and expansion."
+   ],
+   [
+    6.42,
+    8.985804988662132,
+    "This includes the new SSRN Hospital."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 65.79206349206349,
+  "dauer": 10.528843537414966,
+  "saetze": [
+   [
+    0.5,
+    4.644761904761905,
+    "Even so, hospital beds and staff are still in short supply."
+   ],
+   [
+    5.444761904761904,
+    9.728843537414965,
+    "Waiting times and full wards are a recurring issue in state hospitals."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 76.32090702947846,
+  "dauer": 15.376961451247166,
+  "saetze": [
+   [
+    0.5,
+    4.749251700680272,
+    "What remains open is how long the waiting times for surgery are."
+   ],
+   [
+    5.549251700680272,
+    7.255918367346939,
+    "There are no current figures yet."
+   ],
+   [
+    8.055918367346939,
+    13.977006802721087,
+    "It is also open when the new SSRN Hospital will be finished and what it will cost."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 91.69786848072563,
+  "dauer": 8.92108843537415,
+  "saetze": [
+   [
+    0.5,
+    6.42108843537415,
+    "You will find all figures, sources and the latest news in our explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]

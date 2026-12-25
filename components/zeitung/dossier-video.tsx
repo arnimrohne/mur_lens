@@ -18,7 +18,7 @@ interface VideoProps {
  * Player mit Zwei-Klick-Lösung: zuerst nur das eigene Vorschaubild, YouTube (youtube-nocookie.com) wird erst nach
  * dem Klick auf „Abspielen“ geladen. Gibt es das Video nicht in der gewählten Sprache, läuft eine andere Fassung.
  */
-function VideoFlaeche({ video, sprache, texte, titel, hochformat = false }: VideoProps & { titel: string; hochformat?: boolean }) {
+export function VideoFlaeche({ video, sprache, texte, titel, hochformat = false }: VideoProps & { titel: string; hochformat?: boolean }) {
   const [laeuft, setLaeuft] = useState<string | null>(null);
   const eigene = video.youtube[sprache];
   const id = eigene ?? REIHENFOLGE.map((s) => video.youtube[s]).find(Boolean);
@@ -47,7 +47,7 @@ function VideoFlaeche({ video, sprache, texte, titel, hochformat = false }: Vide
       </div>
       <p className="gz-dossier-video-hinweis">
         {!eigene && <strong>{texte.dossierVideoAndereSprache}. </strong>}
-        {texte.dossierVideoHinweis} <a href="/zeitung/datenschutz#youtube">{texte.dossierVideoDatenschutz}</a>
+        {texte.dossierVideoHinweis} <a href="/datenschutz#youtube">{texte.dossierVideoDatenschutz}</a>
       </p>
     </>
   );

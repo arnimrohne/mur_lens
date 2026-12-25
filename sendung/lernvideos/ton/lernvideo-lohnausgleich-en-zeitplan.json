@@ -1,0 +1,322 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 21.076371882086168,
+  "saetze": [
+   [
+    0.5,
+    6.746167800453515,
+    "From January 2027, all employees in Mauritius will get 1,000 rupees more a month."
+   ],
+   [
+    7.546167800453515,
+    10.85501133786848,
+    "The government decided this on 18 December."
+   ],
+   [
+    11.65501133786848,
+    15.962312925170068,
+    "What is this salary compensation, and how does it come about?"
+   ],
+   [
+    16.762312925170068,
+    19.67641723356009,
+    "As of 19 December 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 21.076371882086168,
+  "dauer": 14.869886621315192,
+  "saetze": [
+   [
+    0.5,
+    4.412562358276644,
+    "Salary compensation is meant to offset rising prices."
+   ],
+   [
+    5.212562358276644,
+    7.929297052154195,
+    "It is not a pay settlement in the usual sense."
+   ],
+   [
+    8.729297052154195,
+    14.069886621315192,
+    "The labour minister speaks of compensation for lost purchasing power, not of a salary revision."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 35.94625850340136,
+  "dauer": 23.459092970521542,
+  "saetze": [
+   [
+    0.5,
+    2.9032653061224494,
+    "The procedure is repeated every year."
+   ],
+   [
+    3.703265306122449,
+    8.660725623582765,
+    "At the end of November, the statistics office announces the inflation rate."
+   ],
+   [
+    9.460725623582766,
+    12.363219954648525,
+    "Then unions and employers submit their proposals."
+   ],
+   [
+    13.163219954648525,
+    17.435691609977322,
+    "In December, all three sides meet under the chairmanship of the Prime Minister."
+   ],
+   [
+    18.235691609977323,
+    22.65909297052154,
+    "In the end the Cabinet decides, and the amount applies from January."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 59.405351473922906,
+  "dauer": 13.66920634920635,
+  "saetze": [
+   [
+    0.5,
+    3.8436734693877552,
+    "Every year, the dispute is about three questions."
+   ],
+   [
+    4.643673469387755,
+    6.733469387755102,
+    "Which inflation figure applies?"
+   ],
+   [
+    7.533469387755102,
+    9.623265306122448,
+    "A fixed amount or a percentage?"
+   ],
+   [
+    10.423265306122449,
+    12.269251700680272,
+    "And up to what salary is it paid?"
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 73.07455782312925,
+  "dauer": 24.957868480725622,
+  "saetze": [
+   [
+    0.5,
+    2.961315192743764,
+    "A look back, in rupees a month."
+   ],
+   [
+    3.7613151927437642,
+    7.139818594104309,
+    "In 2023, there was a flat 1,000."
+   ],
+   [
+    7.939818594104309,
+    13.315238095238094,
+    "In 2024, it was ten per cent of basic pay, with a maximum of 2,000."
+   ],
+   [
+    14.115238095238094,
+    24.15786848072562,
+    "In 2025 came 610 and in 2026 then 635, each time only up to a basic salary of 50,000 rupees."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 98.03242630385488,
+  "dauer": 16.213968253968254,
+  "saetze": [
+   [
+    0.5,
+    8.90562358276644,
+    "The compensation for 2026 went to 409,400 employees, which is 88 per cent of all employees."
+   ],
+   [
+    9.70562358276644,
+    14.814013605442176,
+    "It cost the state and businesses around 3.38 billion rupees a year."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 114.24639455782312,
+  "dauer": 19.270068027210883,
+  "saetze": [
+   [
+    0.5,
+    5.1788208616780045,
+    "In the round for 2027, inflation was put at 4.7 per cent."
+   ],
+   [
+    5.978820861678004,
+    12.677777777777777,
+    "The unions doubted the figure and demanded 1,200 to 1,700 rupees a month."
+   ],
+   [
+    13.477777777777778,
+    18.470068027210882,
+    "Employers urged restraint and wanted to keep the ceiling of 50,000 rupees."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 133.51646258503402,
+  "dauer": 20.872244897959185,
+  "saetze": [
+   [
+    0.5,
+    8.383174603174602,
+    "With inflation at 4.7 per cent, the compensation would have been around 835 rupees."
+   ],
+   [
+    9.183174603174603,
+    12.666167800453515,
+    "The government went further and set it at 1,000 rupees."
+   ],
+   [
+    13.466167800453515,
+    20.072244897959184,
+    "That equals 5.6 per cent of the minimum wage of 17,745 rupees."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 154.3887074829932,
+  "dauer": 12.601587301587301,
+  "saetze": [
+   [
+    0.5,
+    8.424172335600906,
+    "What is new: the compensation applies to all employees, in the public and the private sector, with no salary ceiling."
+   ],
+   [
+    9.224172335600906,
+    11.8015873015873,
+    "The private sector's proposals were not adopted."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 166.9902947845805,
+  "dauer": 13.477777777777778,
+  "saetze": [
+   [
+    0.5,
+    5.573560090702948,
+    "Around 469,600 employees benefit."
+   ],
+   [
+    6.373560090702948,
+    12.677777777777777,
+    "The cost is 6.4 billion rupees a year, of which 4.6 billion falls on the private sector."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 180.4680725623583,
+  "dauer": 15.517369614512472,
+  "saetze": [
+   [
+    0.5,
+    6.328208616780046,
+    "Basic pensions will also rise on 1 January, by 4.7 per cent."
+   ],
+   [
+    7.128208616780046,
+    14.117414965986393,
+    "That is a rounded 735 rupees a month for more than 320,000 recipients."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 195.98544217687075,
+  "dauer": 19.78090702947846,
+  "saetze": [
+   [
+    0.5,
+    1.8467573696145123,
+    "The reactions are mixed."
+   ],
+   [
+    2.6467573696145124,
+    11.145260770975057,
+    "The chamber of commerce considers the amount a substantial burden, especially for small and medium-sized businesses, and calls for temporary support."
+   ],
+   [
+    11.945260770975057,
+    18.98090702947846,
+    "The trade union confederation CTSP welcomes the fact that higher salaries also receive the compensation."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 215.76634920634922,
+  "dauer": 16.27201814058957,
+  "saetze": [
+   [
+    0.5,
+    2.845215419501134,
+    "But the CTSP has a warning."
+   ],
+   [
+    3.6452154195011337,
+    14.872063492063491,
+    "If the CSG allowance is removed in June 2027 as announced, minimum-wage earners could lose around 1,255 rupees a month despite the 1,000 rupees."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 232.03836734693877,
+  "dauer": 12.323537414965987,
+  "saetze": [
+   [
+    0.5,
+    3.1238548752834463,
+    "Will small businesses get help from the state?"
+   ],
+   [
+    3.9238548752834466,
+    6.478049886621315,
+    "What will happen to the CSG allowance?"
+   ],
+   [
+    7.278049886621315,
+    10.923582766439909,
+    "And will the compensation stay without a salary ceiling in future?"
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 244.36190476190475,
+  "dauer": 9.466757369614513,
+  "saetze": [
+   [
+    0.5,
+    6.966757369614513,
+    "You will find all figures, sources and the latest news in our explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]

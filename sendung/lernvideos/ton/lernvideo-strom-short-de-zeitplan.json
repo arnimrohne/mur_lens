@@ -1,0 +1,145 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.572925170068027,
+  "saetze": [
+   [
+    0.5,
+    2.4156462585034015,
+    "Strom auf Mauritius wird knapp."
+   ],
+   [
+    3.2156462585034014,
+    3.772925170068027,
+    "Warum?"
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.572925170068027,
+  "dauer": 4.864263038548753,
+  "saetze": [
+   [
+    0.5,
+    4.064263038548753,
+    "Die Insel hat ein eigenes Netz, ohne Verbindung zu Nachbarländern."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 9.43718820861678,
+  "dauer": 7.417369614512472,
+  "saetze": [
+   [
+    0.5,
+    3.866893424036282,
+    "Den Großteil des Stroms liefern Schweröl und Kohle."
+   ],
+   [
+    4.666893424036282,
+    6.617369614512472,
+    "Erneuerbare tragen weniger bei."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 16.85455782312925,
+  "dauer": 9.396281179138322,
+  "saetze": [
+   [
+    0.5,
+    5.1439909297052155,
+    "Im Sommer stehen rund 610 Megawatt bereit, gebraucht werden etwa 600."
+   ],
+   [
+    5.943990929705215,
+    8.196326530612245,
+    "Die Reserve beträgt rund 10 Megawatt."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 26.250839002267572,
+  "dauer": 12.078185941043085,
+  "saetze": [
+   [
+    0.5,
+    4.099092970521542,
+    "Die Spitze kommt am frühen Abend, wenn Klimaanlagen laufen."
+   ],
+   [
+    4.899092970521542,
+    10.878231292517006,
+    "Zuletzt stieg der Bedarf um 40 bis 50 Megawatt, üblich sind 15 bis 20."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 38.32902494331066,
+  "dauer": 9.541995464852608,
+  "saetze": [
+   [
+    0.5,
+    2.926485260770975,
+    "Fällt eine große Einheit aus, wird es eng."
+   ],
+   [
+    3.726485260770975,
+    8.741995464852607,
+    "Der CEB löste deshalb die gelbe Warnstufe aus, zuletzt bis Donnerstagabend."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 47.87102040816327,
+  "dauer": 5.495328798185941,
+  "saetze": [
+   [
+    0.5,
+    2.1486167800453515,
+    "Bei Rot drohen Abschaltungen."
+   ],
+   [
+    2.9486167800453513,
+    4.295374149659864,
+    "Bisher gab es keine."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 53.366349206349206,
+  "dauer": 11.904036281179138,
+  "saetze": [
+   [
+    0.5,
+    5.701269841269841,
+    "Für 2027 peilt der CEB 675 Megawatt an."
+   ],
+   [
+    6.501269841269841,
+    10.704081632653061,
+    "Bis 2030 sollen 60 Prozent des Stroms erneuerbar sein."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 65.27038548752834,
+  "dauer": 5.115918367346938,
+  "saetze": [
+   [
+    0.5,
+    3.715963718820862,
+    "Mehr im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]

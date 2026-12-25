@@ -86,3 +86,22 @@ export function kartenort(thema: Thema): Kartenort | undefined {
   const insel = NUR_INSEL[ort];
   return insel ? { insel } : undefined;
 }
+
+/** Ort nach Namen (Ortsliste oder ganze Insel), unabhängig von einem Thema. */
+export function ortNachName(name: string): Kartenort | undefined {
+  const eintrag = ORTE[name];
+  if (eintrag) {
+    const [insel, lat, lon] = eintrag;
+    return { insel, nadel: projektion(insel).punkt(lon, lat), name };
+  }
+  const insel = NUR_INSEL[name];
+  return insel ? { insel, name } : undefined;
+}
+
+/** Alle bekannten Orts- und Inselnamen, längste zuerst (für die Suche im Meldungstext). */
+export const ORTSNAMEN: string[] = [...Object.keys(ORTE), ...Object.keys(NUR_INSEL)].sort((a, b) => b.length - a.length);
+
+/** Lage eines Punkts (Länge, Breite) im Piktogramm der Insel, z. B. für Ortsnamen und Gradnetz. */
+export function projiziere(insel: InselId, lon: number, lat: number): { x: number; y: number } {
+  return projektion(insel).punkt(lon, lat);
+}

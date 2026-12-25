@@ -5,6 +5,7 @@ import { EinstellungenFormular } from './einstellungen-formular';
 import { useZeitungSprache } from '@/hooks/use-zeitung-sprache';
 import { MAIL_TEXTE } from '@/lib/newsletter/texte';
 import { SEITEN_NAME } from '@/lib/zeitung/seite';
+import { mitSprache } from '@/lib/zeitung/sprach-pfade';
 import { TEXTE } from '@/lib/zeitung/texte';
 
 type NewsletterSeiteProps =
@@ -24,15 +25,15 @@ export function NewsletterSeite(props: NewsletterSeiteProps) {
         <span /><span /><span /><span />
       </div>
       <main className="gz-rahmen gz-rechtstext">
-        <p><a href="/zeitung">← {SEITEN_NAME}</a></p>
+        <p><a href={mitSprache('/', sprache)}>← {SEITEN_NAME}</a></p>
         <h1>{titel}</h1>
         {props.art === 'anmelden' && <AnmeldeFormular sprache={sprache} bereit={props.bereit} ohneTitel />}
         {props.art === 'einstellungen' &&
           (props.e && props.t ? <EinstellungenFormular e={props.e} t={props.t} /> : <p className="gz-nl-fehler">{t.linkUngueltig}</p>)}
         {props.art === 'bestaetigt' && <p className="gz-nl-erfolg">{t.bestaetigtText}</p>}
         <p className="gz-fuss-links">
-          <a href="/zeitung/impressum">{TEXTE[sprache].impressum}</a>
-          <a href="/zeitung/datenschutz">{TEXTE[sprache].datenschutz}</a>
+          <a href="/impressum">{TEXTE[sprache].impressum}</a>
+          <a href="/datenschutz">{TEXTE[sprache].datenschutz}</a>
         </p>
       </main>
     </>
