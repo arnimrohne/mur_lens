@@ -1,8 +1,128 @@
 {
  "schema": 1,
- "stand": "2026-12-25T06:06:00+04:00",
- "laeufe": 167,
+ "stand": "2026-12-25T09:36:00+04:00",
+ "laeufe": 168,
  "topics": [
+  {
+   "id": "genossenschaften-rodrigues",
+   "rubrik": "wirtschaft",
+   "titel": "Rodrigues gründet 23 neue Genossenschaften in drei Monaten",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T07:00:00+04:00",
+   "aktualisiert": "2026-12-25T07:00:00+04:00",
+   "ort": "Rodrigues",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-25T07:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Rodrigues gründet 23 neue Genossenschaften in drei Monaten",
+     "text": "Auf Rodrigues sind in den vergangenen drei Monaten 23 neue Genossenschaften entstanden. Von 135 registrierten arbeiten offenbar nur noch 58. Der zuständige Kommissar Louis Ange Perrine will den Bereich mit Schulungen und strengeren Regeln wieder aufbauen, unterstützt von einem Fachbeamten aus Mauritius.\n\nDie neuen Betriebe wollen unter anderem in Fischerei, Fischverarbeitung, Landwirtschaft und erneuerbare Energie einsteigen. Bei einigen alten Genossenschaften ist die Verwendung größerer Geldbeträge umstritten.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/cooperatives-un-nouveau-souffle-pour-les-activtes-economiques-a-rodrigues/726391/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rodrigues : 23 nouvelles coopératives en trois mois",
+       "text": "À Rodrigues, 23 nouvelles coopératives ont vu le jour ces trois derniers mois. Sur 135 sociétés enregistrées, 58 seulement seraient encore actives. Le commissaire responsable, Louis Ange Perrine, veut relancer le secteur par des formations et des règles plus strictes, avec l’appui d’un fonctionnaire venu de Maurice.\n\nLes nouvelles structures visent notamment la pêche, la transformation du poisson, l’agriculture et l’énergie renouvelable. Dans certaines anciennes coopératives, l’usage de sommes importantes est contesté."
+      },
+      "en": {
+       "titel": "Rodrigues sets up 23 new cooperatives in three months",
+       "text": "In Rodrigues, 23 new cooperatives have been set up over the past three months. Of 135 registered, only 58 are reportedly still active. The commissioner in charge, Louis Ange Perrine, wants to rebuild the sector with training and stricter rules, supported by an official from Mauritius.\n\nThe new ventures aim to work in fishing, fish processing, farming and renewable energy, among other areas. At some older cooperatives, the use of larger sums of money is disputed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Rodrigues sind in drei Monaten 23 neue Genossenschaften entstanden. Viele ältere arbeiten nicht mehr. Schulungen und strengere Regeln sollen das ändern. Die neuen Betriebe setzen auf Fischerei, Landwirtschaft und erneuerbare Energie.",
+       "stichpunkte": [
+        "23 neue Genossenschaften in 3 Monaten",
+        "Von 135 registrierten sind offenbar 58 aktiv",
+        "Schwerpunkte: Fischerei, Landwirtschaft, Energie"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Rodrigues, 23 nouvelles coopératives ont été créées en trois mois. Beaucoup d’anciennes ne fonctionnent plus. Des formations et des règles plus strictes doivent y remédier. Les nouvelles misent sur la pêche, l’agriculture et l’énergie renouvelable.",
+       "stichpunkte": [
+        "23 nouvelles coopératives en 3 mois",
+        "58 seraient actives sur 135 enregistrées",
+        "Priorités : pêche, agriculture, énergie"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Rodrigues, 23 new cooperatives have been set up in three months. Many older ones are no longer operating. Training and stricter rules are meant to change that. The new ventures are focusing on fishing, farming and renewable energy.",
+       "stichpunkte": [
+        "23 new cooperatives in 3 months",
+        "58 of 135 registered are reportedly active",
+        "Focus: fishing, farming, energy"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "weihnachtsbotschaft-bischof-2026",
+   "rubrik": "soziales",
+   "titel": "Weihnachtsbotschaft: Bischof ruft zu mehr Dialog auf",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T09:00:00+04:00",
+   "aktualisiert": "2026-12-25T09:00:00+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-25T09:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Weihnachtsbotschaft: Bischof ruft zu mehr Dialog auf",
+     "text": "Der katholische Bischof Jean Michael Durhône wirbt in seiner Weihnachtsbotschaft für mehr Dialog zwischen Bürgern, Politik und Wirtschaft. Viele Menschen warteten auf ein Ende der Dürre und auf niedrigere Lebenshaltungskosten. Auch Kinder, die nach der Grundschule nicht lesen und schreiben können, und die Gefahr durch Drogen sprach er an.\n\nAls Zeichen der Hoffnung nannte er das neue Gesetz gegen häusliche Gewalt und die Zusammenarbeit der Religionen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/message-de-noel-mgr-jean-michael-durhone-dans-notre-realite-mauricienne-le-peuple-aussi-est-en-attente/726460/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Message de Noël : l’évêque appelle au dialogue",
+       "text": "Dans son message de Noël, l’évêque catholique Jean Michael Durhône plaide pour davantage de dialogue entre citoyens, responsables politiques et économiques. Beaucoup attendent, dit-il, la fin de la sécheresse et un coût de la vie moins lourd. Il évoque aussi les enfants qui ne savent pas lire et écrire après le primaire et les dangers de la drogue.\n\nParmi les signes d’espoir, il cite la nouvelle loi contre la violence domestique et la coopération entre religions."
+      },
+      "en": {
+       "titel": "Christmas message: bishop calls for more dialogue",
+       "text": "In his Christmas message, Catholic bishop Jean Michael Durhône calls for more dialogue between citizens, politicians and business. Many people, he says, are waiting for the drought to end and for living costs to ease. He also mentions children who cannot read and write after primary school and the dangers of drugs.\n\nAs signs of hope, he names the new law against domestic abuse and cooperation between religions."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der katholische Bischof von Mauritius ruft zu Weihnachten zu mehr Dialog auf. Bürger, Politik und Wirtschaft sollten offen miteinander reden. Er sprach auch die Dürre, die hohen Lebenshaltungskosten und Probleme in der Schule an. Hoffnung machten ihm das neue Gesetz gegen häusliche Gewalt und die Zusammenarbeit der Religionen.",
+       "stichpunkte": [
+        "Aufruf zum Dialog zwischen Bürgern und Politik",
+        "Sorgen: Dürre, Lebenskosten, Bildung, Drogen",
+        "Hoffnung: Religionen arbeiten zusammen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour Noël, l’évêque catholique de Maurice appelle à plus de dialogue. Citoyens, politiques et acteurs économiques devraient se parler franchement. Il évoque aussi la sécheresse, le coût de la vie et les difficultés scolaires. La nouvelle loi contre la violence domestique et l’entente entre religions lui donnent espoir.",
+       "stichpunkte": [
+        "Appel au dialogue entre citoyens et décideurs",
+        "Soucis : sécheresse, coût de la vie, école, drogue",
+        "Espoir : les religions travaillent ensemble"
+       ]
+      },
+      "en": {
+       "sprechtext": "At Christmas, the Catholic bishop of Mauritius is calling for more dialogue. Citizens, politicians and business should talk openly. He also spoke about the drought, the cost of living and problems in schools. The new law against domestic abuse and cooperation between religions give him hope.",
+       "stichpunkte": [
+        "Call for dialogue between citizens and leaders",
+        "Concerns: drought, living costs, schools, drugs",
+        "Hope: religions working together"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "casela-gepard-angriff",
    "rubrik": "alltag",
@@ -13597,13 +13717,77 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Auch Weihnachten bleibt heiß: bis zu 37 Grad, nachts Schauer",
+   "titel": "Weihnachtstag mit bis zu 37 Grad, Schauer im Süden und nachts im Norden",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-24T11:00:00+04:00",
+   "aktualisiert": "2026-12-25T06:13:00+04:00",
    "ort": "Port-Louis",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-25T06:13:00+04:00",
+     "nurDatum": false,
+     "titel": "Weihnachtstag mit bis zu 37 Grad, Schauer im Süden und nachts im Norden",
+     "text": "Der Weihnachtstag ist auf Mauritius rund 4 Grad wärmer als üblich. An der Küste erwartet der Wetterdienst 34 bis 37 Grad, im zentralen Hochland 30 bis 32 Grad. Am Nachmittag kann es im Süden und Südwesten örtlich regnen, in der Nacht vor allem im Norden.\n\nNachts kühlt es an der Küste nur auf 26 bis 28 Grad ab. Außerhalb der Riffe ist die See rau, mit Wellen von 1,50 Metern.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-jusqua-37-degc-en-ce-jour-de-noel"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/meteo-maurice-chaleur-persistante-jusqua-37c-sur-les-cotes/726631/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Noël : jusqu’à 37 °C, averses au sud puis au nord la nuit",
+       "text": "Le jour de Noël est environ 4 °C plus chaud que la normale à Maurice. Les services météo prévoient 34 à 37 °C sur le littoral et 30 à 32 °C sur le plateau central. Des averses locales sont possibles l’après-midi au sud et au sud-ouest, puis la nuit surtout au nord.\n\nLa nuit, le littoral ne descendra qu’à 26 à 28 °C. Au-delà des récifs, la mer est agitée, avec des vagues de 1,50 mètre."
+      },
+      "en": {
+       "titel": "Christmas Day up to 37°C, showers in the south, then in the north",
+       "text": "Christmas Day in Mauritius is about 4°C warmer than normal. The weather service expects 34 to 37°C on the coast and 30 to 32°C on the central plateau. Local showers are possible in the south and south-west in the afternoon, and mainly in the north at night.\n\nAt night, the coast will only cool to 26 to 28°C. Beyond the reefs the sea is rough, with waves of 1.5 metres."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius ist der Weihnachtstag heiß. An der Küste sind bis zu 37 Grad möglich, im Hochland bis zu 32 Grad. Am Nachmittag kann es im Süden örtlich regnen, in der Nacht eher im Norden. Bereits am 22. Dezember waren in Riche-Terre 36,9 Grad gemessen worden.",
+       "stichpunkte": [
+        "Küste: 34 bis 37 °C, Hochland: 30 bis 32 °C",
+        "Nachmittags örtlich Schauer im Süden",
+        "Nachts an der Küste 26 bis 28 °C"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, le jour de Noël est très chaud. Jusqu’à 37 degrés sont possibles sur le littoral et 32 degrés sur le plateau central. L’après-midi, des averses locales sont possibles au sud, puis la nuit plutôt au nord. Déjà le 22 décembre, 36,9 degrés avaient été relevés à Riche-Terre.",
+       "stichpunkte": [
+        "Littoral : 34 à 37 °C, plateau : 30 à 32 °C",
+        "Averses locales au sud l’après-midi",
+        "La nuit, 26 à 28 °C sur le littoral"
+       ]
+      },
+      "en": {
+       "sprechtext": "Christmas Day is hot in Mauritius. Up to 37 degrees are possible on the coast and up to 32 degrees on the plateau. Local showers may fall in the south in the afternoon and more in the north at night. Already on 22 December, 36.9 degrees had been measured at Riche-Terre.",
+       "stichpunkte": [
+        "Coast: 34 to 37°C, plateau: 30 to 32°C",
+        "Local showers in the south in the afternoon",
+        "26 to 28°C on the coast at night"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37 °C",
+       "fr": "37 °C",
+       "en": "37°C"
+      },
+      "text": {
+       "de": "sind am 25. Dezember laut Vorhersage an der Küste möglich",
+       "fr": "possibles sur le littoral le 25 décembre, selon la météo",
+       "en": "possible on the coast on 25 December, according to the forecast"
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T11:00:00+04:00",
      "nurDatum": false,
@@ -14758,10 +14942,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-25T06:06:00+04:00",
-  "de": "Der erste Weihnachtstag wird heiß, bis zu 37 Grad sind auf Mauritius möglich, in der Nacht kann es Schauer geben. Die Reserven in den Stauseen sind weiter niedrig, der Aufruf zum Wassersparen gilt auch über die Feiertage. Im Tierpark Casela bleiben nach einem Gepardenangriff mehrere Aktivitäten für drei Monate ausgesetzt.",
-  "fr": "Le jour de Noël sera chaud : jusqu’à 37 °C sont possibles à Maurice, avec des averses attendues la nuit. Les réserves des réservoirs restent basses et l’appel à économiser l’eau vaut aussi pendant les fêtes. Au parc de Casela, plusieurs activités sont suspendues pour trois mois après l’attaque d’un guépard.",
-  "en": "Christmas Day will be hot: up to 37°C is possible in Mauritius, with showers likely at night. Reservoir levels remain low, and the call to save water also applies over the holidays. At Casela Nature Parks, several activities are suspended for three months after a cheetah attack."
+  "zeit": "2026-12-25T09:36:00+04:00",
+  "de": "Der Weihnachtstag ist auf Mauritius heiß: An der Küste sind bis zu 37 Grad möglich, örtlich gibt es Schauer. Der katholische Bischof wirbt in seiner Weihnachtsbotschaft für mehr Dialog und spricht Dürre und Lebenshaltungskosten an. Wegen der niedrigen Reservoirs gilt weiter der Aufruf zum Wassersparen.",
+  "fr": "Le jour de Noël est très chaud à Maurice : jusqu’à 37 °C sont possibles sur le littoral, avec des averses locales. Dans son message de Noël, l’évêque catholique appelle au dialogue et évoque la sécheresse et le coût de la vie. Les réservoirs étant bas, l’appel à économiser l’eau reste valable.",
+  "en": "Christmas Day is hot in Mauritius: up to 37°C is possible on the coast, with local showers. In his Christmas message, the Catholic bishop calls for more dialogue and speaks about the drought and the cost of living. With reservoirs low, the call to save water still stands."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
