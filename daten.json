@@ -1,8 +1,196 @@
 {
  "schema": 1,
- "stand": "2026-12-25T09:36:00+04:00",
- "laeufe": 168,
+ "stand": "2026-12-25T11:36:00+04:00",
+ "laeufe": 169,
  "topics": [
+  {
+   "id": "fussball-u14-maedchen-seychellen",
+   "rubrik": "sport",
+   "titel": "U14-Fußballerinnen holen Platz zwei auf den Seychellen",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T11:05:00+04:00",
+   "aktualisiert": "2026-12-25T11:05:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 1,
+   "updates": [
+    {
+     "zeit": "2026-12-25T11:05:00+04:00",
+     "nurDatum": false,
+     "titel": "U14-Fußballerinnen holen Platz zwei auf den Seychellen",
+     "text": "Die U14-Fußballerinnen aus Mauritius sind am 24. Dezember vom FIFA Island Festival auf den Seychellen zurückgekehrt. In der Gesamtwertung belegten sie Platz zwei. Im Strandfußball wurden sie Zweite, im Spiel acht gegen acht Dritte. Außerdem gewann das Team den Talentwettbewerb mit einem Slam-Beitrag.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/fifa-island-festival-u14-girls-retour-triomphal-pour-les-jeunes-dodos/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Football : les U14 mauriciennes deuxièmes aux Seychelles",
+       "text": "Les footballeuses mauriciennes de moins de 14 ans sont rentrées le 24 décembre du FIFA Island Festival, aux Seychelles. Elles terminent deuxièmes au classement général, deuxièmes en beach soccer et troisièmes en foot à huit. L’équipe a aussi remporté le concours de talents avec un slam."
+      },
+      "en": {
+       "titel": "Football: Mauritius U14 girls finish second in Seychelles",
+       "text": "The Mauritius under-14 girls’ football team returned from the FIFA Island Festival in Seychelles on 24 December. They finished second overall, second in beach soccer and third in eight-a-side football. The team also won the talent contest with a slam poetry performance."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die U14-Fußballerinnen aus Mauritius sind mit einem zweiten Platz von den Seychellen zurück. Sie spielten beim FIFA Island Festival. Im Strandfußball wurden sie Zweite, im Spiel acht gegen acht Dritte. Auch den Talentwettbewerb gewann das Team.",
+       "stichpunkte": [
+        "Platz 2 in der Gesamtwertung",
+        "Strandfußball: Platz 2, acht gegen acht: Platz 3",
+        "Sieg im Talentwettbewerb"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les footballeuses mauriciennes de moins de 14 ans rentrent des Seychelles avec une deuxième place. Elles participaient au FIFA Island Festival. Elles sont deuxièmes en beach soccer et troisièmes en foot à huit. L’équipe a aussi gagné le concours de talents.",
+       "stichpunkte": [
+        "2e place au classement général",
+        "Beach soccer : 2e, foot à huit : 3e",
+        "Victoire au concours de talents"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Mauritius under-14 girls’ football team is back from Seychelles with second place. They played at the FIFA Island Festival. They came second in beach soccer and third in eight-a-side. The team also won the talent contest.",
+       "stichpunkte": [
+        "2nd place overall",
+        "Beach soccer: 2nd, eight-a-side: 3rd",
+        "Winners of the talent contest"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "sc-ergebnisse-2027",
+   "rubrik": "soziales",
+   "titel": "SC-Prüfungen: Ergebnisse kommen am 14. Januar um 10 Uhr",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T10:00:00+04:00",
+   "aktualisiert": "2026-12-25T10:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-25T10:00:00+04:00",
+     "nurDatum": false,
+     "titel": "SC-Prüfungen: Ergebnisse kommen am 14. Januar um 10 Uhr",
+     "text": "Die Ergebnisse der Prüfungen zum School Certificate (SC) und zum GCE O Level erscheinen am Donnerstag, 14. Januar 2027, ab 10 Uhr online. Es sind vorläufige Ergebnisse, teilt die Prüfungsbehörde MES mit. Zum Abruf brauchen die Schüler Zugangsdaten für die Plattform von Cambridge.\n\nDie Schulen müssen diese Daten bis spätestens Montag, 11. Januar, ausgeben. Haben Schulen technische Probleme, sollen sie sich vor dem 8. Januar melden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/examens-du-sc-les-candidats-fixes-sur-leur-sort-le-14-janvier-2027"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/sc-et-gce-o-level-2026-le-compte-a-rebours-est-lance-avant-les-resultats-du-14-janvier/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Examens du SC : résultats le 14 janvier à 10 h",
+       "text": "Les résultats du School Certificate (SC) et du GCE O Level seront en ligne le jeudi 14 janvier 2027 à partir de 10 h. Il s’agit de résultats provisoires, précise le Mauritius Examinations Syndicate (MES). Pour les consulter, les élèves ont besoin d’identifiants pour la plateforme de Cambridge.\n\nLes écoles doivent les remettre au plus tard le lundi 11 janvier. En cas de problème technique, elles doivent se signaler avant le 8 janvier."
+      },
+      "en": {
+       "titel": "SC exams: results out on 14 January at 10 am",
+       "text": "Results of the School Certificate (SC) and GCE O Level exams will be available online from 10 am on Thursday 14 January 2027. They are provisional, says the examinations authority MES. To see them, students need login details for the Cambridge platform.\n\nSchools must hand these out by Monday 11 January at the latest. Schools with technical problems should report them before 8 January."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Ergebnisse der SC-Prüfungen erscheinen am 14. Januar 2027. Ab 10 Uhr können die Schüler sie online abrufen. Dafür brauchen sie Zugangsdaten. Die Schulen geben diese bis spätestens 11. Januar aus.",
+       "stichpunkte": [
+        "Ergebnisse am 14. Januar ab 10 Uhr online",
+        "Zugangsdaten von der Schule bis 11. Januar",
+        "Gilt für SC und GCE O Level"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les résultats du SC seront publiés le 14 janvier 2027. Les élèves pourront les consulter en ligne à partir de 10 heures. Il leur faut pour cela des identifiants. Les écoles les remettent au plus tard le 11 janvier.",
+       "stichpunkte": [
+        "Résultats en ligne le 14 janvier à partir de 10 h",
+        "Identifiants remis par l’école d’ici le 11 janvier",
+        "Concerne le SC et le GCE O Level"
+       ]
+      },
+      "en": {
+       "sprechtext": "The results of the SC exams will be published on 14 January 2027. Students can see them online from 10 am. They need login details to do so. Schools will hand these out by 11 January at the latest.",
+       "stichpunkte": [
+        "Results online on 14 January from 10 am",
+        "Login details from schools by 11 January",
+        "Applies to SC and GCE O Level"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "weihnachten-geoeffnet-2026",
+   "rubrik": "alltag",
+   "titel": "Was am Weihnachtstag geöffnet ist: Tankstellen, Busse und viele Läden",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T10:59:00+04:00",
+   "aktualisiert": "2026-12-25T10:59:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-25T10:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Was am Weihnachtstag geöffnet ist: Tankstellen, Busse und viele Läden",
+     "text": "Auch am Weihnachtstag wird auf Mauritius gearbeitet. Die meisten Tankstellen haben von 6 bis 20 Uhr geöffnet, ebenso am 1. und 2. Januar. Der Busbetreiber Rose Hill Transport fährt nach eigenen Angaben wie gewohnt. Läden in Einkaufszentren sind laut Händlerverband durch ihre Mietverträge zur Öffnung verpflichtet.\n\nRund 14.250 Beschäftigte des öffentlichen Dienstes sind im Einsatz, etwa jeder vierte. Dazu gehören Krankenhäuser, Feuerwehr und Wetterdienst. Feiertagsarbeit wird doppelt bezahlt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/noel-ces-secteurs-qui-resteront-en-activite-ce-vendredi-25-decembre"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Noël : stations-service, bus et de nombreux magasins restent ouverts",
+       "text": "À Maurice, on travaille aussi le jour de Noël. La plupart des stations-service ouvrent de 6 h à 20 h, et fonctionneront aussi les 1er et 2 janvier. La compagnie de bus Rose Hill Transport annonce un service habituel. Selon l’association des détaillants, les boutiques des centres commerciaux sont tenues d’ouvrir par leur bail.\n\nEnviron 14 250 agents publics sont en service, soit près d’un sur quatre, notamment dans les hôpitaux, chez les pompiers et à la météo. Le travail un jour férié est payé double."
+      },
+      "en": {
+       "titel": "What is open on Christmas Day: petrol stations, buses and many shops",
+       "text": "People in Mauritius are working on Christmas Day too. Most petrol stations are open from 6 am to 8 pm, and will also operate on 1 and 2 January. Bus operator Rose Hill Transport says it is running as usual. According to the retailers’ association, shops in malls are obliged by their leases to open.\n\nAbout 14,250 public employees are on duty, roughly one in four, including in hospitals, the fire service and the weather service. Work on a public holiday is paid double."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Weihnachtstag haben auf Mauritius viele Betriebe geöffnet. Die meisten Tankstellen arbeiten von 6 bis 20 Uhr. Auch Busse und viele Läden in Einkaufszentren sind in Betrieb. Rund 14.250 Beschäftigte des öffentlichen Dienstes haben Dienst. Wer am Feiertag arbeitet, bekommt den doppelten Lohn.",
+       "stichpunkte": [
+        "Tankstellen meist von 6 bis 20 Uhr geöffnet",
+        "Läden in Einkaufszentren müssen öffnen",
+        "14.250 Beschäftigte des Staates im Dienst",
+        "Feiertagsarbeit wird doppelt bezahlt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le jour de Noël, de nombreux services fonctionnent à Maurice. La plupart des stations-service ouvrent de 6 heures à 20 heures. Des bus et de nombreux magasins des centres commerciaux sont aussi en activité. Environ 14 250 agents publics sont en service. Le travail un jour férié est payé double.",
+       "stichpunkte": [
+        "Stations-service ouvertes de 6 h à 20 h en général",
+        "Les boutiques des centres commerciaux ouvrent",
+        "14 250 agents publics en service",
+        "Le travail un jour férié est payé double"
+       ]
+      },
+      "en": {
+       "sprechtext": "On Christmas Day, many services in Mauritius are operating. Most petrol stations are open from 6 am to 8 pm. Buses and many shops in malls are also running. About 14,250 public employees are on duty. Anyone working on the public holiday is paid double.",
+       "stichpunkte": [
+        "Petrol stations mostly open from 6 am to 8 pm",
+        "Shops in malls have to open",
+        "14,250 public employees on duty",
+        "Holiday work is paid double"
+       ]
+      }
+     }
+    }
+   ],
+   "dossier": "feiertage"
+  },
   {
    "id": "genossenschaften-rodrigues",
    "rubrik": "wirtschaft",
@@ -4117,7 +4305,7 @@
    "aktualisiert": "2026-12-22T10:50:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Staatspräsident Gokhool: Bemühungen um eine Einigung zu Chagos laufen",
    "updates": [
     {
@@ -5195,12 +5383,132 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-12-07T12:00:00+04:00",
+   "aktualisiert": "2026-12-25T11:00:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "archiv",
-   "titel": "Inflation steigt im November auf 6,5 Prozent im Jahresvergleich",
+   "status": "aktiv",
+   "titel": "Verbraucherverband: Subventionen in Milliardenhöhe helfen zu wenig",
    "updates": [
+    {
+     "zeit": "2026-12-25T11:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Verbraucherverband: Subventionen in Milliardenhöhe helfen zu wenig",
+     "text": "Der Verbraucherverband APEC kritisiert das Handelsministerium. Trotz Milliarden an Subventionen verlören die Menschen weiter an Kaufkraft. Der Verband verweist auf die Teuerung von 6,5 Prozent im November. Gefrorenes Rindfleisch sei in einem Jahr um 21,2 Prozent teurer geworden, Lammfleisch um 18,9 Prozent und Babymilch um 8,6 Prozent. Benzin kostet 77,70 Rupien pro Liter, Diesel 78,35 Rupien.\n\nAPEC fordert eine App, die Preise in nahe gelegenen Geschäften aktuell vergleicht.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/apec-des-milliards-en-subventions-mais-les-consommateurs-continuent-de-souffrir/726393/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "L’APEC juge les subventions peu efficaces face à la vie chère",
+       "text": "L’association de consommateurs APEC critique le ministère du Commerce. Malgré des milliards de subventions, le pouvoir d’achat continuerait de baisser. Elle rappelle que l’inflation a atteint 6,5 % en novembre. En un an, le bœuf surgelé aurait augmenté de 21,2 %, le mouton de 18,9 % et le lait infantile de 8,6 %. L’essence coûte Rs 77,70 le litre et le diesel Rs 78,35.\n\nL’APEC réclame un outil numérique pour comparer les prix des commerces proches en temps réel."
+      },
+      "en": {
+       "titel": "Consumer group says billions in subsidies are not helping enough",
+       "text": "Consumer association APEC has criticised the commerce ministry. Despite billions in subsidies, it says, people are still losing purchasing power. It points to inflation of 6.5% in November. Over a year, frozen beef is said to have risen by 21.2%, mutton by 18.9% and infant milk by 8.6%. Petrol costs Rs 77.70 a litre and diesel Rs 78.35.\n\nAPEC wants a digital tool that compares prices in nearby shops in real time."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ein Verbraucherverband kritisiert die Regierung wegen der hohen Preise. Trotz Subventionen in Milliardenhöhe sinke die Kaufkraft weiter. Vor allem Fleisch und Babymilch seien deutlich teurer geworden. Der Verband fordert eine App für den aktuellen Preisvergleich. Bereits am 7. Dezember hatte das Statistikamt eine Teuerung von 6,5 Prozent gemeldet.",
+       "stichpunkte": [
+        "Kritik am Handelsministerium",
+        "Fleisch und Babymilch deutlich teurer",
+        "Benzin: Rs 77,70, Diesel: Rs 78,35 pro Liter",
+        "Forderung: App für aktuellen Preisvergleich"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une association de consommateurs critique le gouvernement face à la vie chère. Malgré des milliards de subventions, le pouvoir d’achat continuerait de baisser. La viande et le lait infantile auraient nettement augmenté. L’association réclame un comparateur de prix en temps réel. Déjà le 7 décembre, l’office des statistiques avait annoncé une inflation de 6,5 pour cent.",
+       "stichpunkte": [
+        "Critique du ministère du Commerce",
+        "Viande et lait infantile nettement plus chers",
+        "Essence : Rs 77,70, diesel : Rs 78,35 le litre",
+        "Demande : un comparateur de prix en temps réel"
+       ]
+      },
+      "en": {
+       "sprechtext": "A consumer association is criticising the government over high prices. Despite billions in subsidies, it says, purchasing power is still falling. Meat and infant milk in particular have become much more expensive. The association wants a real-time price comparison tool. Already on 7 December, the statistics office had reported inflation of 6.5 per cent.",
+       "stichpunkte": [
+        "Criticism of the commerce ministry",
+        "Meat and infant milk much more expensive",
+        "Petrol: Rs 77.70, diesel: Rs 78.35 a litre",
+        "Call for real-time price comparison"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "6,5 %",
+       "fr": "6,5 %",
+       "en": "6.5%"
+      },
+      "text": {
+       "de": "höher als im Vorjahr lagen die Preise auf Mauritius im November",
+       "fr": "de hausse des prix sur un an à Maurice en novembre 2026",
+       "en": "was the annual rise in prices in Mauritius in November 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Preisanstieg in einem Jahr",
+       "fr": "Hausse des prix sur un an",
+       "en": "Price rise over one year"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "6,5 %",
+        "fr": "6,5 %",
+        "en": "6.5%"
+       },
+       "text": {
+        "de": "höher als im Vorjahr lagen die Preise auf Mauritius im November",
+        "fr": "de hausse des prix sur un an à Maurice en novembre 2026",
+        "en": "was the annual rise in prices in Mauritius in November 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 6.5,
+        "hervor": true,
+        "label": {
+         "de": "Alle Preise",
+         "fr": "Ensemble des prix",
+         "en": "All prices"
+        }
+       },
+       {
+        "wert": 21.2,
+        "label": {
+         "de": "Rindfleisch, gefroren",
+         "fr": "Bœuf surgelé",
+         "en": "Frozen beef"
+        }
+       },
+       {
+        "wert": 18.9,
+        "label": {
+         "de": "Lammfleisch",
+         "fr": "Mouton",
+         "en": "Mutton"
+        }
+       },
+       {
+        "wert": 8.6,
+        "label": {
+         "de": "Babymilch",
+         "fr": "Lait infantile",
+         "en": "Infant milk"
+        }
+       }
+      ],
+      "quelle": "APEC"
+     }
+    },
     {
      "zeit": "2026-12-07T12:00:00+04:00",
      "nurDatum": false,
@@ -14942,10 +15250,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-25T09:36:00+04:00",
-  "de": "Der Weihnachtstag ist auf Mauritius heiß: An der Küste sind bis zu 37 Grad möglich, örtlich gibt es Schauer. Der katholische Bischof wirbt in seiner Weihnachtsbotschaft für mehr Dialog und spricht Dürre und Lebenshaltungskosten an. Wegen der niedrigen Reservoirs gilt weiter der Aufruf zum Wassersparen.",
-  "fr": "Le jour de Noël est très chaud à Maurice : jusqu’à 37 °C sont possibles sur le littoral, avec des averses locales. Dans son message de Noël, l’évêque catholique appelle au dialogue et évoque la sécheresse et le coût de la vie. Les réservoirs étant bas, l’appel à économiser l’eau reste valable.",
-  "en": "Christmas Day is hot in Mauritius: up to 37°C is possible on the coast, with local showers. In his Christmas message, the Catholic bishop calls for more dialogue and speaks about the drought and the cost of living. With reservoirs low, the call to save water still stands."
+  "zeit": "2026-12-25T11:36:00+04:00",
+  "de": "Am heißen Weihnachtstag haben auf Mauritius die meisten Tankstellen und viele Läden geöffnet, rund 14.250 Beschäftigte des Staates sind im Dienst. Der Verbraucherverband APEC kritisiert, dass die Kaufkraft trotz Subventionen weiter sinkt. Die Ergebnisse der SC-Prüfungen erscheinen am 14. Januar.",
+  "fr": "En ce jour de Noël très chaud, la plupart des stations-service et de nombreux magasins sont ouverts à Maurice ; environ 14 250 agents publics sont en service. L’association de consommateurs APEC déplore la baisse du pouvoir d’achat malgré les subventions. Les résultats du SC seront publiés le 14 janvier.",
+  "en": "On a hot Christmas Day, most petrol stations and many shops in Mauritius are open, and about 14,250 public employees are on duty. Consumer association APEC says purchasing power is still falling despite subsidies. SC exam results will be published on 14 January."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",

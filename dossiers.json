@@ -4776,5 +4776,19 @@
    }
   }
  ],
- "vorschlaege": []
+ "vorschlaege": [
+  {
+   "id": "inflation-rupie",
+   "titel": "Preise, Inflation und Rupie",
+   "rubrik": "wirtschaft",
+   "grund": "Teuerung von 6,5 Prozent im November, Kritik an Subventionen und Preisen; das Thema kehrt jeden Monat mit neuen Zahlen wieder.",
+   "themen": [
+    "inflation-zinsen",
+    "treibstoff-steuern-subventionen",
+    "geld-im-umlauf"
+   ],
+   "rhythmus": null,
+   "vorgeschlagen": "2026-12-25T11:36:00+04:00"
+  }
+ ]
 }
