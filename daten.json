@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-25T15:53:00+04:00",
- "laeufe": 170,
+ "stand": "2026-12-25T17:22:00+04:00",
+ "laeufe": 171,
  "topics": [
+  {
+   "id": "dangote-finanzplatz",
+   "rubrik": "wirtschaft",
+   "titel": "Dangote-Konzern prüft Mauritius als Finanzplatz für Afrika-Pläne",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T17:00:00+04:00",
+   "aktualisiert": "2026-12-25T17:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-25T17:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Dangote-Konzern prüft Mauritius als Finanzplatz für Afrika-Pläne",
+     "text": "Der nigerianische Unternehmer Aliko Dangote hat auf Mauritius mit Finanzdienstministerin Jyoti Jeetun gesprochen. Es ging darum, ob sein Konzern Teile seiner Afrika-Investitionen über Mauritius finanziert. Der Konzern will bis 2030 mindestens 68 Milliarden US-Dollar auf dem Kontinent investieren.\n\nEine gemeinsame Arbeitsgruppe soll nun konkrete Möglichkeiten suchen. Dangote zeigte auch Interesse an der Betankung von Schiffen. Verbindliche Zusagen gibt es bisher nicht.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/economie/afrique-plateforme-de-financement-maurice-et-le-groupe-dangote-explorent-un-partenariat-strategique/726403/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le groupe Dangote étudie Maurice comme plateforme financière pour l’Afrique",
+       "text": "L’homme d’affaires nigérian Aliko Dangote a rencontré à Maurice la ministre des Services financiers, Jyoti Jeetun. Il s’agissait de voir si son groupe pourrait financer via Maurice une partie de ses investissements en Afrique. Le groupe veut investir au moins 68 milliards de dollars sur le continent d’ici 2030.\n\nUn groupe de travail commun doit identifier des pistes concrètes. Aliko Dangote s’intéresse aussi au ravitaillement des navires. Aucun engagement ferme n’a été annoncé à ce stade."
+      },
+      "en": {
+       "titel": "Dangote group considers Mauritius as finance hub for Africa plans",
+       "text": "Nigerian businessman Aliko Dangote has met financial services minister Jyoti Jeetun in Mauritius. They discussed whether his group could finance part of its African investments through Mauritius. The group wants to invest at least 68 billion US dollars on the continent by 2030.\n\nA joint working group is now to look for concrete options. Dangote also showed interest in ship refuelling. No firm commitments have been announced so far."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der nigerianische Dangote-Konzern prüft Mauritius als Finanzplatz. Unternehmer Aliko Dangote sprach darüber mit der Ministerin für Finanzdienste. Sein Konzern will bis 2030 mindestens 68 Milliarden US-Dollar in Afrika investieren. Eine Arbeitsgruppe soll konkrete Möglichkeiten suchen. Feste Zusagen gibt es noch nicht.",
+       "stichpunkte": [
+        "Treffen mit Ministerin Jyoti Jeetun",
+        "68 Milliarden US-Dollar für Afrika bis 2030",
+        "Gemeinsame Arbeitsgruppe geplant",
+        "Noch keine festen Zusagen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le groupe nigérian Dangote étudie Maurice comme place financière. Aliko Dangote en a parlé avec la ministre des Services financiers. Son groupe veut investir au moins 68 milliards de dollars en Afrique d’ici 2030. Un groupe de travail doit chercher des pistes concrètes. Il n’y a pas encore d’engagement ferme.",
+       "stichpunkte": [
+        "Rencontre avec la ministre Jyoti Jeetun",
+        "68 milliards de dollars pour l’Afrique d’ici 2030",
+        "Un groupe de travail commun prévu",
+        "Pas encore d’engagement ferme"
+       ]
+      },
+      "en": {
+       "sprechtext": "Nigeria’s Dangote group is considering Mauritius as a finance hub. Businessman Aliko Dangote discussed this with the financial services minister. His group wants to invest at least 68 billion US dollars in Africa by 2030. A working group is to look for concrete options. There are no firm commitments yet.",
+       "stichpunkte": [
+        "Meeting with minister Jyoti Jeetun",
+        "68 billion US dollars for Africa by 2030",
+        "Joint working group planned",
+        "No firm commitments yet"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "gefaengniswaerter-drogen",
    "rubrik": "justiz",
@@ -2890,13 +2953,61 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Strom: CEB rechnet mit genug Reserve bis Jahresende",
+   "titel": "Strom sparen bei Hitze: Räume schon am Nachmittag kühlen",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-25T14:59:00+04:00",
+   "aktualisiert": "2026-12-25T15:59:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-25T15:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Strom sparen bei Hitze: Räume schon am Nachmittag kühlen",
+     "text": "Der Energieexperte Khalil Elahee rät, Räume schon am frühen Nachmittag zu kühlen und nicht erst abends, wenn das Stromnetz am stärksten belastet ist. Tagsüber könne Solarstrom die Klimaanlagen versorgen. Sehr niedrige Temperaturen von 17 oder 20 Grad brächten kaum mehr Wohlbefinden, weil vor allem die feuchte Luft belaste.\n\nAußerdem empfiehlt er Lüften, Schatten und weniger Beleuchtung. Auch Einkaufszentren sollten Leuchtreklame einschränken.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/khalil-elahee-il-faut-refroidir-intelligemment-pas-davantage"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chaleur et électricité : refroidir les pièces dès l’après-midi",
+       "text": "L’expert en énergie Khalil Elahee conseille de refroidir les pièces dès le début de l’après-midi plutôt que le soir, lorsque le réseau est le plus sollicité. En journée, l’énergie solaire peut alimenter les climatiseurs. Descendre à 17 ou 20 °C n’apporterait guère plus de confort, car c’est surtout l’humidité qui pèse.\n\nIl recommande aussi d’aérer, de se protéger du soleil et de réduire l’éclairage. Les centres commerciaux devraient également limiter leurs enseignes lumineuses."
+      },
+      "en": {
+       "titel": "Saving power in the heat: cool rooms in the early afternoon",
+       "text": "Energy expert Khalil Elahee advises cooling rooms in the early afternoon rather than in the evening, when the power grid is under most strain. During the day, solar power can run air conditioners. Very low settings of 17 or 20°C bring little extra comfort, he says, because humid air is the main burden.\n\nHe also recommends ventilation, shade and less lighting. Shopping centres should cut back on illuminated advertising too."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Wer kühlen will, sollte das am frühen Nachmittag tun. Dazu rät der Energieexperte Khalil Elahee. Abends ist das Stromnetz am stärksten belastet. Lüften, Schatten und weniger Licht helfen ebenfalls. Zuvor hatte der Versorger CEB erklärt, dass die Reserve bis Jahresende reichen dürfte.",
+       "stichpunkte": [
+        "Räume am frühen Nachmittag vorkühlen",
+        "17 oder 20 °C bringen kaum mehr Komfort",
+        "Lüften, Schatten und weniger Licht helfen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour se rafraîchir, mieux vaut climatiser en début d’après-midi. C’est le conseil de l’expert en énergie Khalil Elahee. Le soir, le réseau est le plus sollicité. Aérer, chercher l’ombre et réduire l’éclairage aide aussi. Auparavant, le CEB avait indiqué que la réserve devrait suffire jusqu’à la fin de l’année.",
+       "stichpunkte": [
+        "Pré-refroidir les pièces en début d’après-midi",
+        "17 ou 20 °C n’apportent guère plus de confort",
+        "Aérer, chercher l’ombre, réduire l’éclairage"
+       ]
+      },
+      "en": {
+       "sprechtext": "If you want to cool your home, do it in the early afternoon. That is the advice of energy expert Khalil Elahee. In the evening, the power grid is under most strain. Ventilation, shade and less lighting also help. Earlier, the supplier CEB had said its reserve should last until the end of the year.",
+       "stichpunkte": [
+        "Pre-cool rooms in the early afternoon",
+        "17 or 20°C brings little extra comfort",
+        "Ventilation, shade and less lighting help"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T14:59:00+04:00",
      "nurDatum": false,
@@ -9191,7 +9302,7 @@
    "id": "rentenreform",
    "rubrik": "soziales",
    "titel": "Gewerkschaft CTSP lehnt Einbindung der Rentenfonds ab",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-22T16:55:00+04:00",
    "warTop": true,
@@ -14222,13 +14333,61 @@
   {
    "id": "drogenfund-port-louis-see",
    "rubrik": "justiz",
-   "titel": "Drogenfund auf See: Gewicht bei 331,87 Kilo, Wert 4,98 Milliarden Rupien",
-   "status": "archiv",
+   "titel": "Drogenfund auf See: Aufschriften auf den Paketen geben Rätsel auf",
+   "status": "aktiv",
    "erstellt": "2026-12-19T10:30:00+04:00",
-   "aktualisiert": "2026-12-21T11:15:00+04:00",
+   "aktualisiert": "2026-12-25T16:59:00+04:00",
    "ort": "Port-Louis",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-25T16:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Drogenfund auf See: Aufschriften auf den Paketen geben Rätsel auf",
+     "text": "Nach dem Fund von 331,87 Kilo Crystal Meth beschäftigen Aufschriften auf den Paketen die Ermittler. Bilder eines pakistanischen Mediums zeigen feindselige Botschaften gegen die USA, Israel und Pakistan. Ob sie auf die Hintermänner hinweisen, ist offen.\n\nDie Herkunft der Ladung ist schwer zu klären: Das Boot hatte kein Ortungssystem und kein Logbuch an Bord. Nach ersten Erkenntnissen war sie für Mauritius bestimmt. Schon am 11. Dezember lagen den Behörden Hinweise auf eine Lieferung aus dem Nahen Osten vor.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/saisie-de-33187-kg-de-crystal-meth-des-inscriptions-provocatrices-sur-les-colis-de-drogue-intriguent"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Drogue saisie en mer : des inscriptions sur les colis intriguent",
+       "text": "Après la saisie de 331,87 kg de crystal meth, des inscriptions sur les colis occupent les enquêteurs. Des images d’un média pakistanais montrent des messages hostiles aux États-Unis, à Israël et au Pakistan. On ignore s’ils peuvent mener aux organisateurs.\n\nL’origine de la cargaison est difficile à établir : le bateau n’avait ni système de localisation ni journal de bord. Selon les premiers éléments, elle était destinée à Maurice. Dès le 11 décembre, les autorités disposaient d’indications sur une livraison venant du Moyen-Orient."
+      },
+      "en": {
+       "titel": "Drugs seized at sea: writing on the packages puzzles investigators",
+       "text": "After the seizure of 331.87 kg of crystal meth, writing on the packages is occupying investigators. Images from a Pakistani outlet show hostile messages against the US, Israel and Pakistan. Whether they point to the organisers is unclear.\n\nThe origin of the cargo is hard to establish: the boat had no tracking system and no logbook. Early findings suggest it was bound for Mauritius. The authorities already had information on 11 December about a shipment from the Middle East."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Aufschriften auf Drogenpaketen beschäftigen die Ermittler auf Mauritius. Es sind feindselige Botschaften gegen die USA, Israel und Pakistan. Ihre Bedeutung ist unklar. Das Boot hatte kein Ortungssystem und kein Logbuch. Bereits am 16. Dezember war es mit fast 332 Kilo Crystal Meth gestoppt worden.",
+       "stichpunkte": [
+        "Feindselige Aufschriften auf den Paketen",
+        "Boot ohne Ortungssystem und Logbuch",
+        "Ladung war offenbar für Mauritius bestimmt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Des inscriptions sur des colis de drogue occupent les enquêteurs mauriciens. Il s’agit de messages hostiles aux États-Unis, à Israël et au Pakistan. Leur signification reste floue. Le bateau n’avait ni système de localisation ni journal de bord. Déjà le 16 décembre, il avait été intercepté avec près de 332 kilos de crystal meth.",
+       "stichpunkte": [
+        "Inscriptions hostiles sur les colis",
+        "Bateau sans système de localisation ni journal",
+        "La cargaison était apparemment destinée à Maurice"
+       ]
+      },
+      "en": {
+       "sprechtext": "Writing on drug packages is occupying investigators in Mauritius. The messages are hostile to the US, Israel and Pakistan. Their meaning is unclear. The boat had no tracking system and no logbook. Already on 16 December, it had been stopped with almost 332 kilos of crystal meth.",
+       "stichpunkte": [
+        "Hostile messages on the packages",
+        "Boat had no tracking system or logbook",
+        "Cargo apparently bound for Mauritius"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-21T11:15:00+04:00",
      "nurDatum": false,
@@ -15817,10 +15976,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-25T15:53:00+04:00",
-  "de": "Die Stauseen auf Mauritius sind nur noch zu 40,4 Prozent gefüllt, Mare-aux-Vacoas ist unter 30 Prozent gefallen. In Riche-Terre wurden an Heiligabend 38 Grad gemessen, mehr als an jedem Tag des Jahres 2025. Der CEB rechnet bis Jahresende mit genug Strom, örtlich sind aber viele Transformatoren überlastet.",
-  "fr": "Les réservoirs de Maurice ne sont plus remplis qu’à 40,4 % et Mare-aux-Vacoas est passé sous les 30 %. Il a fait 38 °C à Riche-Terre le 24 décembre, plus que n’importe quel jour de 2025. Le CEB prévoit assez d’électricité jusqu’à la fin de l’année, mais de nombreux transformateurs locaux sont surchargés.",
-  "en": "Reservoirs in Mauritius are only 40.4% full, and Mare-aux-Vacoas has fallen below 30%. Riche-Terre recorded 38°C on Christmas Eve, more than on any day in 2025. The CEB expects enough electricity until the end of the year, but many local transformers are overloaded."
+  "zeit": "2026-12-25T17:22:00+04:00",
+  "de": "Die Stauseen auf Mauritius sind nur noch zu 40,4 Prozent gefüllt, in einigen Regionen wird Wasser abwechselnd verteilt. Der CEB rechnet bis Jahresende mit genug Strom, ein Fachmann rät, Räume schon am Nachmittag zu kühlen. Der Zoll hat 101 Kilo Cannabis in Holztischen aus Indien entdeckt.",
+  "fr": "Les réservoirs de Maurice ne sont plus remplis qu’à 40,4 % et l’eau est distribuée en alternance dans certaines régions. Le CEB prévoit assez d’électricité jusqu’à la fin de l’année ; un expert conseille de refroidir les pièces dès l’après-midi. La douane a découvert 101 kg de cannabis dans des tables en bois venues d’Inde.",
+  "en": "Reservoirs in Mauritius are only 40.4% full, and water is being supplied in rotation in some areas. The CEB expects enough electricity until the end of the year, while an expert advises cooling rooms in the afternoon. Customs found 101 kg of cannabis in wooden tables from India."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
