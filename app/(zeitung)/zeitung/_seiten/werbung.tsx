@@ -21,6 +21,7 @@ interface WerbungTexte {
   plaetze: Record<keyof typeof PREISE, { name: string; text: string }>;
   proMonat: string;
   preisHinweis: string;
+  steuer: string;
   leistung: string;
   leistungen: string[];
   unterlagen: string;
@@ -49,6 +50,7 @@ const T: Record<Sprache, WerbungTexte> = {
       beide: { name: 'Beide Plätze', text: 'Startseite und alle Dossiers zusammen' },
     },
     proMonat: 'pro Monat',
+    steuer: 'Das Angebot richtet sich an Unternehmen. Alle Preise sind Nettopreise, die gesetzliche Umsatzsteuer kommt hinzu, soweit sie anfällt.',
     preisHinweis: 'Einführungspreise, unabhängig von Aufrufen und Klicks. Die Laufzeit beträgt mindestens einen Monat und endet von selbst.',
     leistung: 'Das ist enthalten',
     leistungen: [
@@ -85,6 +87,7 @@ const T: Record<Sprache, WerbungTexte> = {
       beide: { name: 'Les deux', text: 'Page d’accueil et tous les dossiers' },
     },
     proMonat: 'par mois',
+    steuer: 'Cette offre s’adresse aux entreprises. Tous les prix s’entendent hors taxes ; la TVA légale s’ajoute lorsqu’elle est due.',
     preisHinweis: 'Prix de lancement, indépendants du nombre de vues et de clics. La durée minimale est d’un mois et l’annonce prend fin automatiquement.',
     leistung: 'Ce qui est compris',
     leistungen: [
@@ -121,6 +124,7 @@ const T: Record<Sprache, WerbungTexte> = {
       beide: { name: 'Both spaces', text: 'Home page and all dossiers together' },
     },
     proMonat: 'per month',
+    steuer: 'This offer is for businesses. All prices are net; statutory VAT is added where applicable.',
     preisHinweis: 'Introductory prices, regardless of views and clicks. The minimum period is one month, and the ad ends automatically.',
     leistung: 'What is included',
     leistungen: [
@@ -190,6 +194,7 @@ export function WerbungSeite({ sprache }: { sprache: Sprache }) {
           ))}
         </ul>
         <p>{t.preisHinweis}</p>
+        <p>{t.steuer}</p>
 
         <h2>{t.leistung}</h2>
         <ul>{t.leistungen.map((l) => <li key={l}>{l}</li>)}</ul>
