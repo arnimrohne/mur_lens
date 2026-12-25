@@ -1,18 +1,18 @@
 {
- "datum": "2026-12-23",
+ "datum": "2026-12-25",
  "titel": {
-  "de": "Nachrichten aus Mauritius · KW 52 · Mittwoch, 23.12.2026",
-  "en": "News from Mauritius · Week 52 · Wednesday, 23 Dec 2026",
-  "fr": "L'actualité de Maurice · S52 · Mercredi 23/12/2026"
+  "de": "Nachrichten aus Mauritius · KW 52 · Freitag, 25.12.2026",
+  "en": "News from Mauritius · Week 52 · Friday, 25 Dec 2026",
+  "fr": "L'actualité de Maurice · S52 · Vendredi 25/12/2026"
  },
  "youtube": {
-  "de": "rQJZjhaf2PI",
-  "en": "SO_J-Q78vWQ",
-  "fr": "JHXtHSsIFSI"
+  "de": "pZztW3-QQqo",
+  "en": "4-zlR83DCS0",
+  "fr": "zOk6fU57oE8"
  },
  "vorschau": {
-  "de": "https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/bilder/sendung-2026-12-23-de.jpg",
-  "en": "https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/bilder/sendung-2026-12-23-en.jpg",
-  "fr": "https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/bilder/sendung-2026-12-23-fr.jpg"
+  "de": "https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/bilder/sendung-2026-12-25-de.jpg",
+  "en": "https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/bilder/sendung-2026-12-25-en.jpg",
+  "fr": "https://raw.githubusercontent.com/arnimrohne/mur_lens/zeitung-daten/bilder/sendung-2026-12-25-fr.jpg"
  }
 }
