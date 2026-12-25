@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-25T18:10:00+04:00",
+ "stand": "2026-12-25T21:55:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3211,16 +3211,16 @@
   {
    "id": "energie-ceb",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-13T07:06:01+04:00",
+   "stand": "2026-12-25T21:55:00+04:00",
    "titel": {
     "de": "Strom und CEB",
     "fr": "Électricité et CEB",
     "en": "Electricity and the CEB"
    },
    "kurz": {
-    "de": "Im Sommer 2026/27 ist die Stromreserve in Mauritius knapp: Der Bedarf wird auf 600 Megawatt geschätzt, die verfügbare Leistung auf 610 Megawatt. Der Stromversorger CEB hat bereits Warnstufen ausgelöst, bisher aber noch keine Stromabschaltungen wegen Mangel angeordnet. Das Thema kehrt jedes Jahr mit der Sommerhitze zurück.",
-    "fr": "Pour l'été 2026-2027, la réserve d'électricité est mince à Maurice : la demande est estimée à 600 mégawatts, la puissance disponible à 610 mégawatts. Le Central Electricity Board (CEB) a déjà déclenché des niveaux d'alerte, mais n'a pas encore ordonné de délestage faute de capacité. Le sujet revient chaque année avec la chaleur estivale.",
-    "en": "For summer 2026/27 the electricity reserve in Mauritius is thin: demand is estimated at 600 megawatts and available capacity at 610 megawatts. The Central Electricity Board (CEB) has already triggered alert levels but has not yet ordered load shedding because of a shortfall. The issue returns every year with the summer heat."
+    "de": "Am 22. Dezember 2026 erreichte die Stromnachfrage in Mauritius einen Rekord von 606 Megawatt, die Reserve lag nur bei 9 Megawatt. Zu Weihnachten sprach der Stromversorger CEB wieder von rund 660 Megawatt verfügbarer Leistung bei etwa 600 Megawatt Bedarf. Bis 2035 sollen 60 Prozent des Stroms aus erneuerbaren Quellen kommen.",
+    "fr": "Le 22 décembre 2026, la demande d’électricité a atteint un record de 606 mégawatts à Maurice, avec une réserve de 9 mégawatts seulement. À Noël, le Central Electricity Board (CEB) faisait de nouveau état d’environ 660 mégawatts disponibles pour une demande d’environ 600. D’ici 2035, 60 % de l’électricité doit provenir de sources renouvelables.",
+    "en": "On 22 December 2026 electricity demand in Mauritius hit a record 606 megawatts, with a reserve of only 9 megawatts. At Christmas the Central Electricity Board (CEB) again reported about 660 megawatts available against demand of about 600. By 2035, 60% of electricity is to come from renewable sources."
    },
    "warum": {
     "de": "Strom ist die Grundlage für Haushalte, Industrie, Tourismus und Wasserversorgung. Weil Mauritius ein Inselnetz ohne Verbindung zu Nachbarländern betreibt, muss jede Lastspitze mit eigenen Kraftwerken gedeckt werden. Fällt dann eine große Einheit aus, bleibt wenig Spielraum.\n\nDer CEB teilt die Lage in Warnstufen ein: Bei „Gelb“ ist die Reserve knapp, bei „Rot“ drohen Abschaltungen einzelner Gebiete. Die Spitze kommt im Sommer am frühen Abend, wenn Klimaanlagen laufen.\n\nSo wird der Strom erzeugt: Im Geschäftsjahr bis 30. Juni 2024 (3.325,74 GWh) stammten 47,03 Prozent vom CEB selbst, aus vier Wärmekraftwerken und zehn Wasserkraftwerken, und 52,97 Prozent von privaten Erzeugern. Den Großteil liefern Schweröl und Kohle; die privaten Kraftwerke verbrennen in der Zuckerrohrsaison Bagasse, sonst Kohle. Nach Angaben des CEB entfallen etwa 9 Prozent auf Bagasse und etwa 4 Prozent auf Wasserkraft (ohne Jahresangabe). Die installierte Leistung betrug Mitte 2024 rund 882 Megawatt, davon steht nicht alles zur Spitze bereit, etwa wegen Wartung oder Ausfällen.",
@@ -3228,9 +3228,9 @@
     "en": "Electricity underpins households, industry, tourism and water supply. Because Mauritius runs an island grid with no link to neighbouring countries, every demand peak has to be met with its own power stations. When a large unit goes down, there is little room for manoeuvre.\n\nThe CEB grades the situation in alert levels: at yellow the reserve is tight; at red, outages in individual areas are a risk. The peak comes in summer in the early evening, when air conditioners are running.\n\nHow electricity is generated: in the financial year to 30 June 2024 (3,325.74 GWh), 47.03% came from the CEB itself, from four thermal and ten hydroelectric stations, and 52.97% from private producers. Most of it comes from heavy fuel oil and coal; the private plants burn bagasse during the cane season and coal otherwise. According to the CEB, bagasse accounts for about 9% and hydropower for about 4% (no year given). Installed capacity was about 882 megawatts in mid-2024, but not all of it is available at peak, for example because of maintenance or breakdowns."
    },
    "entwicklung": {
-    "de": "Der Bedarf wächst: Laut Presseberichten stieg er zuletzt um 40 bis 50 Megawatt gegenüber dem Vorjahr, während das übliche Jahreswachstum bei 15 bis 20 Megawatt liegt. Als Treiber gelten vor allem Klimaanlagen.\n\nAuf der Angebotsseite fehlten zuletzt mehrfach große Einheiten. Im Oktober 2025 fielen mehrere Motoren aus, das Netz verlor zeitweise 55 Megawatt. Am 19. November 2026 fiel ein Block im Kraftwerk Nicolay aus; der CEB löste am 20. November die gelbe Warnstufe aus, es gab keine Abschaltungen.\n\nDer CEB setzt auf zusätzliche Kapazität, kleine Solaranlagen, Batteriespeicher und Aufrufe zum Stromsparen zwischen 18 und 21 Uhr. Langfristig gilt das Ziel, bis 2030 einen Anteil von 60 Prozent erneuerbarer Energien zu erreichen und die Kohle abzulösen.\n\nZum Ausbau der Erneuerbaren nennt die Wirtschaftsförderung EDB über 120 Megawatt in Betrieb befindliche Wind- und Solarparks. In Planung sind Solaranlagen mit Batteriespeichern von mehr als 300 Megawatt (im Text der Seite 376,8, im Kasten 300 Megawatt), die den Anteil der Erneuerbaren auf über 40 Prozent heben sollen, außerdem 20 Megawatt Batteriespeicher und 150.000 intelligente Stromzähler. Für Windkraft auf See, schwimmende Solaranlagen und Pumpspeicher laufen Machbarkeitsstudien. Bei der Kohle läuft laut L'Express (21. Mai 2026) ein zweijähriger Versuch, 15 Prozent der Kohle durch Biomasse zu ersetzen; einen Termin für den Kohleausstieg nennt der Artikel nicht, die EDB nennt 2030.",
-    "fr": "La demande augmente : selon la presse, elle a récemment progressé de 40 à 50 mégawatts par rapport à l'année précédente, alors que la croissance annuelle habituelle est de 15 à 20 mégawatts. Les climatiseurs sont considérés comme le principal moteur.\n\nCôté offre, de grandes unités ont fait défaut à plusieurs reprises. En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts. Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne ; le CEB a déclenché l'alerte jaune le 20 novembre, sans coupure.\n\nLe CEB mise sur des capacités supplémentaires, de petites installations solaires, des batteries de stockage et des appels à la sobriété entre 18 h et 21 h. À long terme, l'objectif est d'atteindre 60 % d'énergies renouvelables d'ici 2030 et de sortir du charbon.\n\nConcernant le développement des renouvelables, l'EDB indique plus de 120 mégawatts de parcs éoliens et solaires en service. Sont prévues des installations solaires avec stockage par batteries de plus de 300 mégawatts (376,8 dans le texte de la page, 300 dans l'encadré), censées porter la part des renouvelables à plus de 40 %, ainsi que 20 mégawatts de batteries et 150 000 compteurs intelligents. Des études de faisabilité portent sur l'éolien en mer, le solaire flottant et le pompage-turbinage. Pour le charbon, un essai de deux ans vise à remplacer 15 % du charbon par de la biomasse, selon L'Express (21 mai 2026) ; l'article ne donne pas de date de sortie du charbon, l'EDB cite 2030.",
-    "en": "Demand is rising: according to press reports it recently grew by 40 to 50 megawatts compared with the previous year, whereas the usual annual growth is 15 to 20 megawatts. Air conditioners are seen as the main driver.\n\nOn the supply side, large units have failed several times. In October 2025 several engines broke down and the grid temporarily lost 55 megawatts. On 19 November 2026 a unit at the Nicolay power station failed; the CEB triggered the yellow alert on 20 November, with no power cuts.\n\nThe CEB is relying on extra capacity, small solar installations, battery storage and appeals to save electricity between 6 pm and 9 pm. In the long run the goal is a 60% share of renewable energy by 2030 and a coal phase-out.\n\nOn the expansion of renewables, the EDB reports more than 120 megawatts of wind and solar farms in operation. Planned are solar installations with battery storage of more than 300 megawatts (376.8 in the page text, 300 in the box), expected to lift the renewable share above 40%, plus 20 megawatts of battery storage and 150,000 smart meters. Feasibility studies cover offshore wind, floating solar and pumped storage. On coal, L'Express (21 May 2026) reports a two-year trial to replace 15% of coal with biomass; the article gives no date for the coal phase-out, the EDB cites 2030."
+    "de": "Der Bedarf wächst: Laut Presseberichten stieg er zuletzt um 40 bis 50 Megawatt gegenüber dem Vorjahr, während das übliche Jahreswachstum bei 15 bis 20 Megawatt liegt. Als Treiber gelten vor allem Klimaanlagen.\n\nAuf der Angebotsseite fehlten zuletzt mehrfach große Einheiten. Im Oktober 2025 fielen mehrere Motoren aus, das Netz verlor zeitweise 55 Megawatt. Am 19. November 2026 fiel ein Block im Kraftwerk Nicolay aus; der CEB löste am 20. November die gelbe Warnstufe aus, es gab keine Abschaltungen.\n\nDer CEB setzt auf zusätzliche Kapazität, kleine Solaranlagen, Batteriespeicher und Aufrufe zum Stromsparen zwischen 18 und 21 Uhr. Langfristig gilt das Ziel, bis 2030 einen Anteil von 60 Prozent erneuerbarer Energien zu erreichen und die Kohle abzulösen.\n\nZum Ausbau der Erneuerbaren nennt die Wirtschaftsförderung EDB über 120 Megawatt in Betrieb befindliche Wind- und Solarparks. In Planung sind Solaranlagen mit Batteriespeichern von mehr als 300 Megawatt (im Text der Seite 376,8, im Kasten 300 Megawatt), die den Anteil der Erneuerbaren auf über 40 Prozent heben sollen, außerdem 20 Megawatt Batteriespeicher und 150.000 intelligente Stromzähler. Für Windkraft auf See, schwimmende Solaranlagen und Pumpspeicher laufen Machbarkeitsstudien. Bei der Kohle läuft laut L'Express (21. Mai 2026) ein zweijähriger Versuch, 15 Prozent der Kohle durch Biomasse zu ersetzen; einen Termin für den Kohleausstieg nennt der Artikel nicht, die EDB nennt 2030.\n\nIm Dezember 2026 spitzte sich die Lage zu. Am 22. Dezember rief der CEB zum vierten Mal in einem Monat die gelbe Warnstufe aus; abends stieg der Bedarf auf 606 Megawatt, die Reserve betrug 9 Megawatt. Am 23. Dezember fiel in mehreren Gegenden der Strom aus, laut Ministerium wegen überlasteter Transformatoren und ohne gezielte Abschaltungen. Der neue Strategieplan des CEB nennt rund 23 Megawatt zusätzlichen Bedarf, der bisher nicht gedeckt werden kann, und setzt das Ziel von 60 Prozent erneuerbarer Energien nun auf 2035.",
+    "fr": "La demande augmente : selon la presse, elle a récemment progressé de 40 à 50 mégawatts par rapport à l'année précédente, alors que la croissance annuelle habituelle est de 15 à 20 mégawatts. Les climatiseurs sont considérés comme le principal moteur.\n\nCôté offre, de grandes unités ont fait défaut à plusieurs reprises. En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts. Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne ; le CEB a déclenché l'alerte jaune le 20 novembre, sans coupure.\n\nLe CEB mise sur des capacités supplémentaires, de petites installations solaires, des batteries de stockage et des appels à la sobriété entre 18 h et 21 h. À long terme, l'objectif est d'atteindre 60 % d'énergies renouvelables d'ici 2030 et de sortir du charbon.\n\nConcernant le développement des renouvelables, l'EDB indique plus de 120 mégawatts de parcs éoliens et solaires en service. Sont prévues des installations solaires avec stockage par batteries de plus de 300 mégawatts (376,8 dans le texte de la page, 300 dans l'encadré), censées porter la part des renouvelables à plus de 40 %, ainsi que 20 mégawatts de batteries et 150 000 compteurs intelligents. Des études de faisabilité portent sur l'éolien en mer, le solaire flottant et le pompage-turbinage. Pour le charbon, un essai de deux ans vise à remplacer 15 % du charbon par de la biomasse, selon L'Express (21 mai 2026) ; l'article ne donne pas de date de sortie du charbon, l'EDB cite 2030.\n\nEn décembre 2026, la situation s’est tendue. Le 22 décembre, le CEB a déclenché l’alerte jaune pour la quatrième fois en un mois ; le soir, la demande a atteint 606 mégawatts avec une réserve de 9 mégawatts. Le 23 décembre, des coupures ont touché plusieurs régions, dues selon le ministère à des transformateurs surchargés et non à des délestages. Le nouveau plan stratégique du CEB fait état d’environ 23 mégawatts de demande nouvelle non encore satisfaite et situe désormais l’objectif de 60 % de renouvelables à l’horizon 2035.",
+    "en": "Demand is rising: according to press reports it recently grew by 40 to 50 megawatts compared with the previous year, whereas the usual annual growth is 15 to 20 megawatts. Air conditioners are seen as the main driver.\n\nOn the supply side, large units have failed several times. In October 2025 several engines broke down and the grid temporarily lost 55 megawatts. On 19 November 2026 a unit at the Nicolay power station failed; the CEB triggered the yellow alert on 20 November, with no power cuts.\n\nThe CEB is relying on extra capacity, small solar installations, battery storage and appeals to save electricity between 6 pm and 9 pm. In the long run the goal is a 60% share of renewable energy by 2030 and a coal phase-out.\n\nOn the expansion of renewables, the EDB reports more than 120 megawatts of wind and solar farms in operation. Planned are solar installations with battery storage of more than 300 megawatts (376.8 in the page text, 300 in the box), expected to lift the renewable share above 40%, plus 20 megawatts of battery storage and 150,000 smart meters. Feasibility studies cover offshore wind, floating solar and pumped storage. On coal, L'Express (21 May 2026) reports a two-year trial to replace 15% of coal with biomass; the article gives no date for the coal phase-out, the EDB cites 2030.\n\nIn December 2026 the situation tightened. On 22 December the CEB declared a yellow alert for the fourth time in a month; that evening demand reached 606 megawatts with a reserve of 9 megawatts. On 23 December power cuts hit several areas, which the ministry put down to overloaded transformers rather than load shedding. The CEB’s new strategic plan reports about 23 megawatts of new demand that cannot yet be met and now sets the 60% renewables target for 2035."
    },
    "chronik": [
     {
@@ -3362,6 +3362,58 @@
       "en": "The CEB plans to add about 80 megawatts to the grid by the end of December, lifting capacity from roughly 580 to about 660 megawatts: 30 megawatts from the Nicolay power station (commissioning on 9 or 10 December), 4 megawatts from the Tamarin hydro station and 30 to 35 megawatts from independent producers shortly before Christmas. Peak demand is estimated at 600 to 610 megawatts in February 2027; the reserve is then expected to be 30 to 40 megawatts. Hotels recently contributed 11, 15 and 12 megawatts through the demand response programme."
      },
      "quelle": "https://newsmoris.com/central-electricity-board-boosts-supply-by-80-mw-ahead-of-summer-peak/"
+    },
+    {
+     "datum": "18. Dez. 2026",
+     "datumI18n": {
+      "fr": "18 déc. 2026",
+      "en": "18 Dec 2026"
+     },
+     "text": {
+      "de": "Das Kabinett billigt Verordnungen: Anlagen für erneuerbare Energie bis 2.000 kW müssen nur noch registriert werden.",
+      "fr": "Le Conseil des ministres approuve des règlements : les installations renouvelables jusqu’à 2 000 kW n’ont plus qu’à s’enregistrer.",
+      "en": "Cabinet approves regulations: renewable installations of up to 2,000 kW now only need to register."
+     },
+     "quelle": "https://gis.govmu.org/gis/?page_id=4042&id=3436"
+    },
+    {
+     "datum": "22. Dez. 2026",
+     "datumI18n": {
+      "fr": "22 déc. 2026",
+      "en": "22 Dec 2026"
+     },
+     "text": {
+      "de": "Rekordbedarf von 606 Megawatt bei nur 9 Megawatt Reserve; ein Blackout wird vermieden.",
+      "fr": "Record de demande à 606 mégawatts avec seulement 9 mégawatts de réserve ; le black-out est évité.",
+      "en": "Record demand of 606 megawatts with only 9 megawatts in reserve; a blackout is avoided."
+     },
+     "quelle": "https://defimedia.info/electricite-un-record-de-606-megawatts-enregistre-mardi-soir"
+    },
+    {
+     "datum": "23. Dez. 2026",
+     "datumI18n": {
+      "fr": "23 déc. 2026",
+      "en": "23 Dec 2026"
+     },
+     "text": {
+      "de": "Der CEB-Strategieplan 2026–2030 und der Ausbauplan bis 2035 werden vorgestellt.",
+      "fr": "Présentation du plan stratégique 2026-2030 du CEB et du plan électrique jusqu’en 2035.",
+      "en": "The CEB Strategic Plan 2026–2030 and the electricity plan to 2035 are launched."
+     },
+     "quelle": "https://gis.govmu.org/gis/?page_id=4042&id=3439"
+    },
+    {
+     "datum": "25. Dez. 2026",
+     "datumI18n": {
+      "fr": "25 déc. 2026",
+      "en": "25 Dec 2026"
+     },
+     "text": {
+      "de": "Der CEB sieht bis Jahresende genug Reserve: rund 660 Megawatt Leistung bei etwa 600 Megawatt Bedarf.",
+      "fr": "Le CEB juge la réserve suffisante jusqu’à la fin de l’année : environ 660 mégawatts pour une demande d’environ 600.",
+      "en": "The CEB says reserve is sufficient to year-end: about 660 megawatts against demand of about 600."
+     },
+     "quelle": "https://defimedia.info/electricite-60-megawatts-de-reserve-pour-passer-le-cap-des-fetes"
     }
    ],
    "akteure": [
@@ -3421,29 +3473,29 @@
    "zahlen": [
     {
      "wert": {
-      "de": "10 MW",
-      "fr": "10 MW",
-      "en": "10 MW"
+      "de": "606 MW",
+      "fr": "606 MW",
+      "en": "606 MW"
      },
      "text": {
-      "de": "Reserve im Sommer: Bedarf rund 600 MW, verfügbare Leistung rund 610 MW (Presseberichte).",
-      "fr": "Réserve estivale : demande d'environ 600 MW, puissance disponible d'environ 610 MW (presse).",
-      "en": "Summer reserve: demand about 600 MW, available capacity about 610 MW (press reports)."
+      "de": "Rekordbedarf am Abend des 22. Dezember 2026, bei 9 MW Reserve.",
+      "fr": "Record de demande le soir du 22 décembre 2026, avec 9 MW de réserve.",
+      "en": "Record demand on the evening of 22 December 2026, with 9 MW in reserve."
      },
-     "quelle": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+     "quelle": "https://defimedia.info/electricite-un-record-de-606-megawatts-enregistre-mardi-soir"
     },
     {
      "wert": {
-      "de": "40–50 MW",
-      "fr": "40–50 MW",
-      "en": "40–50 MW"
+      "de": "660 MW",
+      "fr": "660 MW",
+      "en": "660 MW"
      },
      "text": {
-      "de": "Zuletzt beobachteter Anstieg des Bedarfs gegenüber dem Vorjahr, üblich sind 15–20 MW pro Jahr.",
-      "fr": "Hausse récente de la demande par rapport à l'année précédente ; la croissance habituelle est de 15–20 MW par an.",
-      "en": "Recent rise in demand compared with the previous year; the usual growth is 15–20 MW a year."
+      "de": "Verfügbare Erzeugung laut CEB zu Weihnachten 2026.",
+      "fr": "Production disponible selon le CEB à Noël 2026.",
+      "en": "Available generation according to the CEB at Christmas 2026."
      },
-     "quelle": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
+     "quelle": "https://defimedia.info/electricite-60-megawatts-de-reserve-pour-passer-le-cap-des-fetes"
     },
     {
      "wert": {
@@ -3460,16 +3512,16 @@
     },
     {
      "wert": {
-      "de": "55 MW",
-      "fr": "55 MW",
-      "en": "55 MW"
+      "de": "≈ 23 MW",
+      "fr": "≈ 23 MW",
+      "en": "≈ 23 MW"
      },
      "text": {
-      "de": "Vorübergehendes Defizit im Netz nach Motorausfällen im Oktober 2025.",
-      "fr": "Déficit temporaire sur le réseau après des pannes de moteurs en octobre 2025.",
-      "en": "Temporary shortfall on the grid after engine failures in October 2025."
+      "de": "Neuer Bedarf, der wegen fehlender Kapazität noch nicht bedient werden kann.",
+      "fr": "Demande nouvelle qui ne peut pas encore être satisfaite faute de capacité.",
+      "en": "New demand that cannot yet be met for lack of capacity."
      },
-     "quelle": "https://defimedia.info/deficit-de-55-megawatts-sur-le-reseau-electrique-risque-dune-situation-compliquee-pour-le-ceb-et-les-abonnes"
+     "quelle": "https://defimedia.info/plan-strategique-2026-2030-le-ceb-face-une-demande-qui-le-depasse"
     },
     {
      "wert": {
@@ -3478,11 +3530,11 @@
       "en": "60%"
      },
      "text": {
-      "de": "Zielanteil erneuerbarer Energien im Strommix bis 2030.",
-      "fr": "Part cible des énergies renouvelables dans le mix électrique d'ici 2030.",
-      "en": "Target share of renewable energy in the electricity mix by 2030."
+      "de": "Zielanteil erneuerbarer Energien bis 2035 laut den neuen Plänen.",
+      "fr": "Part d’énergies renouvelables visée d’ici 2035 selon les nouveaux plans.",
+      "en": "Target share of renewables by 2035 under the new plans."
      },
-     "quelle": "https://edbmauritius.org/renewable-energy"
+     "quelle": "https://gis.govmu.org/gis/?page_id=4042&id=3439"
     },
     {
      "wert": {
@@ -3496,58 +3548,6 @@
       "en": "Share of the CEB itself and of private producers in electricity, financial year to 30 June 2024."
      },
      "quelle": "https://ceb.mu/our-activities/production-overview"
-    },
-    {
-     "wert": {
-      "de": "882 MW",
-      "fr": "882 MW",
-      "en": "882 MW"
-     },
-     "text": {
-      "de": "Installierte Leistung Mitte 2024 (CEB 512,72, private Erzeuger 368,84 MW).",
-      "fr": "Puissance installée mi-2024 (CEB 512,72, producteurs privés 368,84 MW).",
-      "en": "Installed capacity in mid-2024 (CEB 512.72, private producers 368.84 MW)."
-     },
-     "quelle": "https://ceb.mu/our-activities/production-overview"
-    },
-    {
-     "wert": {
-      "de": "über 120 MW",
-      "fr": "plus de 120 MW",
-      "en": "over 120 MW"
-     },
-     "text": {
-      "de": "Bereits in Betrieb befindliche Wind- und Solarparks (EDB).",
-      "fr": "Parcs éoliens et solaires déjà en service (EDB).",
-      "en": "Wind and solar farms already in operation (EDB)."
-     },
-     "quelle": "https://edbmauritius.org/renewable-energy"
-    },
-    {
-     "wert": {
-      "de": "über 300 MW",
-      "fr": "plus de 300 MW",
-      "en": "over 300 MW"
-     },
-     "text": {
-      "de": "Geplante Solaranlagen mit Batteriespeichern, soll den Anteil der Erneuerbaren auf über 40 % heben (EDB; Text der Seite nennt 376,8, Kasten 300 MW).",
-      "fr": "Installations solaires avec stockage prévues, pour porter les renouvelables à plus de 40 % (EDB ; le texte de la page indique 376,8, l'encadré 300 MW).",
-      "en": "Planned solar installations with battery storage, to lift renewables above 40% (EDB; page text says 376.8, box says 300 MW)."
-     },
-     "quelle": "https://edbmauritius.org/renewable-energy"
-    },
-    {
-     "wert": {
-      "de": "15 %",
-      "fr": "15 %",
-      "en": "15%"
-     },
-     "text": {
-      "de": "Anteil der Kohle, der im zweijährigen Versuch durch Biomasse ersetzt werden soll.",
-      "fr": "Part du charbon à remplacer par de la biomasse lors de l'essai de deux ans.",
-      "en": "Share of coal to be replaced by biomass in the two-year trial."
-     },
-     "quelle": "https://fr.allafrica.com/stories/202605210669.html"
     }
    ],
    "grafiken": [
@@ -3555,82 +3555,85 @@
      "art": "balken",
      "einheit": "MW",
      "titel": {
-      "de": "Stromnetz im Sommer: Bedarf, Leistung, Reserve",
-      "fr": "Réseau électrique en été : demande, puissance, réserve",
-      "en": "Grid in summer: demand, capacity, reserve"
+      "de": "Spitzenbedarf und verfügbare Leistung",
+      "fr": "Pointe de demande et puissance disponible",
+      "en": "Peak demand and available capacity"
      },
      "kennzahl": {
       "wert": {
-       "de": "10 MW",
-       "fr": "10 MW",
-       "en": "10 MW"
+       "de": "606 MW",
+       "fr": "606 MW",
+       "en": "606 MW"
       },
       "text": {
-       "de": "Reserve laut Presseberichten",
-       "fr": "Réserve selon la presse",
-       "en": "Reserve according to press reports"
+       "de": "Rekord am 22. Dezember 2026",
+       "fr": "record du 22 décembre 2026",
+       "en": "record on 22 December 2026"
       }
      },
      "werte": [
       {
-       "wert": 600,
+       "wert": 567.9,
        "label": {
-        "de": "Geschätzter Bedarf",
-        "fr": "Demande estimée",
-        "en": "Estimated demand"
+        "de": "Spitze Feb. 2025",
+        "fr": "Pointe févr. 2025",
+        "en": "Peak Feb 2025"
        }
       },
       {
-       "wert": 610,
-       "label": {
-        "de": "Verfügbare Leistung",
-        "fr": "Puissance disponible",
-        "en": "Available capacity"
-       }
-      },
-      {
-       "wert": 10,
+       "wert": 606,
        "hervor": true,
        "label": {
-        "de": "Reserve",
-        "fr": "Réserve",
-        "en": "Reserve"
+        "de": "Rekord 22.12.2026",
+        "fr": "Record 22/12/2026",
+        "en": "Record 22 Dec 2026"
+       }
+      },
+      {
+       "wert": 660,
+       "label": {
+        "de": "Verfügbar (25.12.)",
+        "fr": "Disponible (25/12)",
+        "en": "Available (25 Dec)"
        }
       }
      ],
-     "max": 650,
-     "quelle": "Newsmoris"
+     "max": 700,
+     "quelle": "CEB (laut Defimedia)"
     }
    ],
    "offen": [
     {
-     "de": "Kehren die Einheiten in Wartung wie angekündigt bis 10. Dezember ans Netz zurück?",
-     "fr": "Les unités en maintenance reviendront-elles sur le réseau comme annoncé d'ici le 10 décembre ?",
-     "en": "Will the units under maintenance be back on the grid by 10 December as announced?"
+     "de": "Reicht die Reserve, wenn der Bedarf im Januar wieder steigt oder ein großer Generator ausfällt?",
+     "fr": "La réserve suffira-t-elle si la demande remonte en janvier ou si un grand groupe tombe en panne ?",
+     "en": "Will the reserve suffice if demand rises again in January or a large generator fails?"
     },
     {
-     "de": "Reicht die Reserve, wenn bei der Abendspitze ein weiterer großer Block ausfällt, oder kommt die rote Stufe mit Abschaltungen?",
-     "fr": "La réserve suffira-t-elle si un autre grand groupe tombe en panne à la pointe du soir, ou le niveau rouge avec délestages sera-t-il atteint ?",
-     "en": "Will the reserve suffice if another large unit fails at the evening peak, or will the red level with outages be reached?"
+     "de": "Wie schnell lassen sich überlastete Transformatoren ersetzen?",
+     "fr": "À quelle vitesse les transformateurs surchargés pourront-ils être remplacés ?",
+     "en": "How quickly can overloaded transformers be replaced?"
     },
     {
      "de": "Wird die für den Sommer 2027 angepeilte Gesamtleistung von 675 Megawatt rechtzeitig erreicht?",
-     "fr": "La puissance totale de 675 mégawatts visée pour l'été 2027 sera-t-elle atteinte à temps ?",
-     "en": "Will the total capacity of 675 megawatts targeted for summer 2027 be reached in time?"
+     "fr": "La puissance totale de 675 mégawatts visée pour l’été 2027 sera-t-elle atteinte à temps ?",
+     "en": "Will the 675 megawatts targeted for summer 2027 be reached in time?"
     },
     {
-     "de": "Wie weit reichen Batteriespeicher, Solaranlagen und Stromsparen, um die Abendspitze zu senken?",
-     "fr": "Jusqu'où les batteries de stockage, le solaire et les économies d'énergie permettront-ils de réduire la pointe du soir ?",
-     "en": "How far can battery storage, solar and energy saving go in lowering the evening peak?"
+     "de": "Wann und wie kommen Tarife, die sich nach der Uhrzeit richten?",
+     "fr": "Quand et comment les tarifs différenciés selon l’heure seront-ils introduits ?",
+     "en": "When and how will time-of-use tariffs be introduced?"
     },
     {
-     "de": "Bis wann steigt Mauritius aus der Kohle aus: 2030 (EDB) oder ohne festes Jahr?",
-     "fr": "D'ici quand Maurice sortira-t-il du charbon : 2030 (EDB) ou sans date fixe ?",
-     "en": "By when will Mauritius phase out coal: 2030 (EDB) or without a fixed year?"
+     "de": "Bis wann ersetzt Biomasse die Kohle vollständig?",
+     "fr": "D’ici quand la biomasse remplacera-t-elle entièrement le charbon ?",
+     "en": "By when will biomass fully replace coal?"
     }
    ],
    "themen": [
-    "stromreserve-ceb"
+    "stromreserve-ceb",
+    "stromnetz-alarmstufe",
+    "ceb-strategieplan-2035",
+    "prosumer-lizenzbefreiung"
    ],
    "stichworte": [
     "CEB",
@@ -3699,6 +3702,30 @@
     {
      "name": "News Moris (10.12.2026)",
      "url": "https://newsmoris.com/central-electricity-board-boosts-supply-by-80-mw-ahead-of-summer-peak/"
+    },
+    {
+     "name": "Defimedia – Rekord 606 MW",
+     "url": "https://defimedia.info/electricite-un-record-de-606-megawatts-enregistre-mardi-soir"
+    },
+    {
+     "name": "ION News – gelbe Warnstufe",
+     "url": "https://ionnews.mu/la-ceb-passe-en-alerte-jaune-ce-mardi-cest-la-quatrieme-fois-en-un-mois/"
+    },
+    {
+     "name": "GIS – CEB-Strategieplan",
+     "url": "https://gis.govmu.org/gis/?page_id=4042&id=3439"
+    },
+    {
+     "name": "GIS – Lizenzverordnungen",
+     "url": "https://gis.govmu.org/gis/?page_id=4042&id=3436"
+    },
+    {
+     "name": "Defimedia – Strategieplan",
+     "url": "https://defimedia.info/plan-strategique-2026-2030-le-ceb-face-une-demande-qui-le-depasse"
+    },
+    {
+     "name": "Defimedia – Reserve zu den Feiertagen",
+     "url": "https://defimedia.info/electricite-60-megawatts-de-reserve-pour-passer-le-cap-des-fetes"
     }
    ],
    "video": {
