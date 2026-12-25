@@ -1,8 +1,73 @@
 {
  "schema": 1,
- "stand": "2026-12-25T17:22:00+04:00",
- "laeufe": 171,
+ "stand": "2026-12-25T21:37:00+04:00",
+ "laeufe": 172,
  "topics": [
+  {
+   "id": "cannabis-la-nicoliere",
+   "rubrik": "justiz",
+   "titel": "La Nicolière: Polizei zerstört 1.150 Cannabispflanzen",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T18:18:00+04:00",
+   "aktualisiert": "2026-12-25T18:18:00+04:00",
+   "ort": "La Nicolière",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-25T18:18:00+04:00",
+     "nurDatum": false,
+     "titel": "La Nicolière: Polizei zerstört 1.150 Cannabispflanzen",
+     "text": "Die Drogenpolizei ADSU hat am 24. Dezember an einem Berghang bei La Nicolière rund 1.150 Cannabispflanzen ausgerissen. Hinweise kamen von der Hubschrauberstaffel der Polizei. Die Pflanzen waren bis zu einem Meter hoch. Wer sie angebaut hat, ist noch nicht bekannt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/la-nicoliere-1-150-plantes-de-cannabis-deracinees-sur-le-flanc-dune-montagne/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Nicolière : la police arrache 1 150 plants de cannabis",
+       "text": "L’ADSU a arraché environ 1 150 plants de cannabis le 24 décembre sur le flanc d’une montagne à La Nicolière. L’escadron d’hélicoptères de la police avait donné l’alerte. Les plants mesuraient jusqu’à un mètre. On ignore encore qui les cultivait."
+      },
+      "en": {
+       "titel": "La Nicolière: police uproot 1,150 cannabis plants",
+       "text": "The drug squad ADSU uprooted about 1,150 cannabis plants on a mountainside at La Nicolière on 24 December. The police helicopter squadron had provided the tip. The plants were up to one metre tall. It is not yet known who was growing them."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei La Nicolière hat die Drogenpolizei rund 1.150 Cannabispflanzen ausgerissen. Sie wuchsen an einem Berghang. Entdeckt wurden sie mit Hilfe der Hubschrauberstaffel. Wer sie angebaut hat, ist noch unklar.",
+       "stichpunkte": [
+        "Rund 1.150 Pflanzen an einem Berghang",
+        "Hinweis kam von der Hubschrauberstaffel",
+        "Anbauer noch unbekannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À La Nicolière, l’ADSU a arraché environ 1 150 plants de cannabis. Ils poussaient sur le flanc d’une montagne. L’escadron d’hélicoptères avait aidé à les repérer. On ignore encore qui les cultivait.",
+       "stichpunkte": [
+        "Environ 1 150 plants sur un flanc de montagne",
+        "Repérage par l’escadron d’hélicoptères",
+        "Cultivateur encore inconnu"
+       ]
+      },
+      "en": {
+       "sprechtext": "At La Nicolière, the drug squad has uprooted about 1,150 cannabis plants. They were growing on a mountainside. The helicopter squadron helped to spot them. It is not yet known who was growing them.",
+       "stichpunkte": [
+        "About 1,150 plants on a mountainside",
+        "Spotted by the helicopter squadron",
+        "Grower still unknown"
+       ]
+      }
+     }
+    }
+   ],
+   "koordinaten": {
+    "insel": "mauritius",
+    "lat": -20.155,
+    "lon": 57.605
+   }
+  },
   {
    "id": "dangote-finanzplatz",
    "rubrik": "wirtschaft",
@@ -15976,131 +16041,233 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-25T17:22:00+04:00",
-  "de": "Die Stauseen auf Mauritius sind nur noch zu 40,4 Prozent gefüllt, in einigen Regionen wird Wasser abwechselnd verteilt. Der CEB rechnet bis Jahresende mit genug Strom, ein Fachmann rät, Räume schon am Nachmittag zu kühlen. Der Zoll hat 101 Kilo Cannabis in Holztischen aus Indien entdeckt.",
-  "fr": "Les réservoirs de Maurice ne sont plus remplis qu’à 40,4 % et l’eau est distribuée en alternance dans certaines régions. Le CEB prévoit assez d’électricité jusqu’à la fin de l’année ; un expert conseille de refroidir les pièces dès l’après-midi. La douane a découvert 101 kg de cannabis dans des tables en bois venues d’Inde.",
-  "en": "Reservoirs in Mauritius are only 40.4% full, and water is being supplied in rotation in some areas. The CEB expects enough electricity until the end of the year, while an expert advises cooling rooms in the afternoon. Customs found 101 kg of cannabis in wooden tables from India."
+  "zeit": "2026-12-25T21:37:00+04:00",
+  "de": "Die Hitze hält auf Mauritius bis Samstag an, an Heiligabend wurden in Riche-Terre 38 Grad gemessen. Die Stauseen sind nur noch zu 40,4 Prozent gefüllt, Mare-aux-Vacoas ist unter 30 Prozent gefallen. Der CEB rechnet bis Jahresende mit genug Strom, bittet aber weiter um sparsamen Verbrauch am Abend.",
+  "fr": "La chaleur persiste à Maurice jusqu’à samedi ; 38 °C ont été relevés à Riche-Terre le 24 décembre. Les réservoirs ne sont plus remplis qu’à 40,4 % et Mare-aux-Vacoas est passé sous les 30 %. Le CEB prévoit assez d’électricité jusqu’à la fin de l’année, mais demande toujours de limiter la consommation le soir.",
+  "en": "The heat in Mauritius will last until Saturday; 38°C was recorded at Riche-Terre on Christmas Eve. Reservoirs are only 40.4% full, and Mare-aux-Vacoas has fallen below 30%. The CEB expects enough electricity until the end of the year but still asks people to save power in the evening."
  },
  "wochenrueckblick": {
-  "zeit": "2026-12-18T21:35:00+04:00",
+  "zeit": "2026-12-25T21:37:00+04:00",
   "einleitung": {
-   "de": "Die Lohnkompensation 2027 ist vom Kabinett gebilligt: alle Beschäftigten sollen ab Januar 1.000 Rupien erhalten. Das Handelsdefizit stieg im Oktober stark, während die Exporte laut ION News 34,1 Prozent zulegten. Bei der Dreamer-Affäre wurde die Cannabismenge in Grand-Gaube auf 181,5 Kilo korrigiert.",
-   "fr": "La compensation salariale 2027 a été approuvée par le Conseil des ministres : tous les salariés doivent recevoir 1 000 roupies dès janvier. Le déficit commercial a fortement augmenté en octobre, tandis que les exportations ont progressé de 34,1 %. Dans l’affaire Dreamer, la saisie de Grand-Gaube a été portée à 181,5 kilos.",
-   "en": "Cabinet has approved the 2027 wage compensation: all employees are to receive Rs 1,000 from January. The trade deficit rose sharply in October, while exports grew 34.1 per cent according to ION News. In the Dreamer affair, the Grand-Gaube seizure was revised to 181.5 kg."
+   "de": "Hitze und Trockenheit prägen Weihnachten auf Mauritius: Die Stauseen sind nur noch zu 40,4 Prozent gefüllt, in Riche-Terre wurden 38 Grad gemessen. Nach Stromausfällen am Mittwochabend rechnet der Versorger CEB bis Jahresende mit genug Reserve. Ab dem 1. Januar werden viele Versicherungen teurer.",
+   "fr": "La chaleur et la sécheresse marquent Noël à Maurice : les réservoirs ne sont plus remplis qu’à 40,4 pour cent et il a fait 38 degrés à Riche-Terre. Après des coupures mercredi soir, le CEB prévoit une réserve suffisante jusqu’à la fin de l’année. Dès le 1er janvier, de nombreuses assurances coûteront plus cher.",
+   "en": "Heat and drought mark Christmas in Mauritius: reservoirs are only 40.4 per cent full, and 38 degrees was recorded at Riche-Terre. After power cuts on Wednesday evening, the supplier CEB expects enough reserve until the end of the year. From 1 January, many insurance policies will cost more."
   },
   "themen": [
    {
-    "id": "compensation-salariale-2027",
+    "id": "wasserkrise",
     "sendung": {
      "de": {
-      "sprechtext": "Die Lohnkompensation 2027 ist beschlossen: Laut Premierminister Navin Ramgoolam erhalten alle Beschäftigten im öffentlichen und privaten Sektor ab Januar 2027 1.000 Rupien. Das Kabinett hat die Maßnahme am Freitag gebilligt. Zuvor war ein Betrag von 835 Rupien im Gespräch, und der Streit um die Obergrenze von 50.000 Rupien lief. Details zur Umsetzung fehlen noch.",
+      "sprechtext": "Das Wasser auf Mauritius wird immer knapper. Am 24. Dezember waren die sieben großen Stauseen zusammen nur noch zu 40,4 Prozent gefüllt. Ein Jahr zuvor waren es 65,8 Prozent. Mare-aux-Vacoas, der wichtigste Stausee, ist unter 30 Prozent gefallen. In einigen Regionen wird das Wasser abwechselnd verteilt. Der Versorger CWA will Ausfälle über die Feiertage möglichst vermeiden und bittet alle, sparsam zu sein.",
       "stichpunkte": [
-       "1.000 Rupien für alle ab Januar 2027",
-       "Kabinett billigt Maßnahme am Freitag",
-       "Umsetzung noch nicht geklärt"
+       "Stauseen nur noch zu 40,4 % gefüllt",
+       "Mare-aux-Vacoas bei 29,5 %",
+       "Wasser wird teils abwechselnd verteilt",
+       "CWA bittet um sparsamen Verbrauch"
       ]
      },
      "fr": {
-      "sprechtext": "La compensation salariale 2027 est arrêtée : selon le Premier ministre Navin Ramgoolam, tous les salariés des secteurs public et privé recevront 1 000 roupies à partir de janvier 2027. Le Conseil des ministres a approuvé la mesure vendredi. Auparavant, un montant de 835 roupies était évoqué, et le plafond de 50 000 roupies faisait débat. Les modalités ne sont pas encore connues.",
+      "sprechtext": "L’eau se fait de plus en plus rare à Maurice. Au 24 décembre, les sept grands réservoirs n’étaient plus remplis qu’à 40,4 pour cent. Un an plus tôt, ils l’étaient à 65,8 pour cent. Mare-aux-Vacoas, le plus important, est passé sous les 30 pour cent. Dans certaines régions, l’eau est distribuée en alternance. La CWA veut éviter autant que possible les coupures pendant les fêtes et appelle chacun à économiser.",
       "stichpunkte": [
-       "1 000 roupies pour tous dès janvier 2027",
-       "Conseil des ministres approuve vendredi",
-       "Modalités encore inconnues"
+       "Réservoirs remplis à 40,4 % seulement",
+       "Mare-aux-Vacoas à 29,5 %",
+       "Distribution alternée dans certaines régions",
+       "La CWA appelle à économiser l’eau"
       ]
      },
      "en": {
-      "sprechtext": "Wage compensation for 2027 is settled: according to Prime Minister Navin Ramgoolam, all employees in the public and private sectors will receive Rs 1,000 from January 2027. Cabinet approved the measure on Friday. Earlier, an amount of Rs 835 had been discussed, and the Rs 50,000 cap was disputed. Implementation details are still unknown.",
+      "sprechtext": "Water in Mauritius is getting scarcer. On 24 December, the seven main reservoirs were only 40.4 per cent full in total. A year earlier it was 65.8 per cent. Mare-aux-Vacoas, the most important reservoir, has fallen below 30 per cent. In some areas, water is supplied in rotation. The water authority CWA wants to avoid cuts over the holidays as far as possible and asks everyone to save water.",
       "stichpunkte": [
-       "Rs 1,000 for all employees from January 2027",
-       "Cabinet approves measure on Friday",
-       "Implementation details still unclear"
+       "Reservoirs only 40.4% full",
+       "Mare-aux-Vacoas at 29.5%",
+       "Rotating supply in some areas",
+       "CWA asks people to save water"
       ]
      }
     }
    },
    {
-    "id": "handelsdefizit",
+    "id": "hitzewelle-dezember-2026",
     "sendung": {
      "de": {
-      "sprechtext": "Das Handelsdefizit Mauritius’ ist im Oktober 2026 auf rund 32,67 Milliarden Rupien gestiegen. Das sind 66,1 Prozent mehr als im September. Gleichzeitig sind die Exporte laut ION News um 34,1 Prozent höher als vor einem Jahr. Die Importe, vor allem Treibstoffe, treiben das Defizit.",
+      "sprechtext": "Weihnachten war auf Mauritius außergewöhnlich heiß. An Heiligabend wurden in Riche-Terre 38 Grad gemessen. Das ist mehr als an jedem Tag des Jahres 2025. Auch für den Weihnachtstag waren an der Küste bis zu 37 Grad vorhergesagt. Die hohe Luftfeuchtigkeit macht die Hitze noch belastender. Nach Angaben des Wetterdienstes dauert sie bis Samstag.",
       "stichpunkte": [
-       "Handelsdefizit Oktober: 32,67 Mrd Rupien",
-       "Plus 66,1 Prozent gegenüber September",
-       "Exporte plus 34,1 Prozent zum Vorjahr"
+       "38 °C in Riche-Terre an Heiligabend",
+       "Höchstwert 2025 lag bei 36,9 °C",
+       "Rund 4 °C über den üblichen Werten",
+       "Hitze dauert bis Samstag an"
       ]
      },
      "fr": {
-      "sprechtext": "Le déficit commercial de Maurice a atteint environ 32,67 milliards de roupies en octobre 2026, soit 66,1 % de plus qu’en septembre. Dans le même temps, les exportations ont progressé de 34,1 % sur un an, selon ION News. Les importations, surtout les carburants, pèsent sur le déficit.",
+      "sprechtext": "Noël a été exceptionnellement chaud à Maurice. La veille, 38 degrés ont été relevés à Riche-Terre. C’est plus que n’importe quel jour de 2025. Pour le jour de Noël aussi, jusqu’à 37 degrés étaient prévus sur le littoral. L’humidité rend la chaleur encore plus pénible. Selon les services météo, elle durera jusqu’à samedi.",
       "stichpunkte": [
-       "Déficit commercial d’octobre : 32,67 Md Rs",
-       "Hausse de 66,1 % par rapport à septembre",
-       "Exportations en hausse de 34,1 %"
+       "38 °C à Riche-Terre la veille de Noël",
+       "Le maximum de 2025 était de 36,9 °C",
+       "Environ 4 °C au-dessus de la normale",
+       "La chaleur dure jusqu’à samedi"
       ]
      },
      "en": {
-      "sprechtext": "Mauritius’ trade deficit reached about Rs 32.67 billion in October 2026, 66.1 per cent more than in September. At the same time, exports rose 34.1 per cent year on year, according to ION News. Imports, mainly fuel, are weighing on the deficit.",
+      "sprechtext": "Christmas was exceptionally hot in Mauritius. On Christmas Eve, 38 degrees was recorded at Riche-Terre. That is more than on any day in 2025. For Christmas Day too, up to 37 degrees was forecast on the coast. High humidity makes the heat even harder to bear. According to the weather service, it will last until Saturday.",
       "stichpunkte": [
-       "October trade deficit: Rs 32.67 bn",
-       "Up 66.1 per cent on September",
-       "Exports up 34.1 per cent on the year"
+       "38°C at Riche-Terre on Christmas Eve",
+       "The 2025 maximum was 36.9°C",
+       "About 4°C above normal",
+       "Heat lasts until Saturday"
       ]
      }
     }
    },
    {
-    "id": "fischereiabkommen-eu",
+    "id": "stromnetz-alarmstufe",
     "sendung": {
      "de": {
-      "sprechtext": "Die EU und Mauritius haben ein neues Fischereiabkommen für 2026 bis 2030 geschlossen. Europäische Thunfischboote dürfen künftig 4.000 Tonnen pro Jahr fangen, 27 Prozent weniger als bisher. Die EU zahlt insgesamt 2,8 Millionen Euro. Das Abkommen soll am 21. Dezember vorläufig in Kraft treten.",
+      "sprechtext": "Am Mittwochabend ist in mehreren Teilen von Mauritius der Strom ausgefallen. Der Versorger CEB hat nach eigenen Angaben nicht gezielt abgeschaltet. Einzelne Transformatoren waren durch viele Klimaanlagen überlastet. Der CEB baut nun stärkere Geräte ein. Bis Jahresende rechnet er mit rund 60 Megawatt Reserve. Zwischen 18 und 22 Uhr sollen alle weiter Strom sparen.",
       "stichpunkte": [
-       "EU-Thunfischquote um 27 Prozent gesenkt",
-       "4.000 Tonnen pro Jahr, 2026 bis 2030",
-       "Vorläufig in Kraft ab 21. Dezember"
+       "Ausfälle am Mittwochabend in mehreren Regionen",
+       "Ursache: überlastete Transformatoren",
+       "Rund 60 Megawatt Reserve bis Jahresende",
+       "Strom sparen zwischen 18 und 22 Uhr"
       ]
      },
      "fr": {
-      "sprechtext": "L’UE et Maurice ont conclu un nouvel accord de pêche pour 2026 à 2030. Les thoniers européens pourront capturer 4 000 tonnes de thon par an, soit 27 pour cent de moins. La contribution de l’Union européenne s’élève à 2,8 millions d’euros. L’accord entrera provisoirement en vigueur le 21 décembre.",
+      "sprechtext": "Mercredi soir, plusieurs régions de Maurice ont été privées de courant. Le CEB assure n’avoir procédé à aucun délestage. Des transformateurs ont été surchargés par les nombreux climatiseurs. Le CEB installe maintenant des équipements plus puissants. Il prévoit une réserve d’environ 60 mégawatts jusqu’à la fin de l’année. Entre 18 heures et 22 heures, chacun est toujours invité à limiter sa consommation.",
       "stichpunkte": [
-       "Quota de thon de l’UE réduit de 27 %",
-       "4 000 tonnes par an, de 2026 à 2030",
-       "Entrée provisoire en vigueur le 21 décembre"
+       "Coupures mercredi soir dans plusieurs régions",
+       "En cause : des transformateurs surchargés",
+       "Environ 60 MW de réserve jusqu’à fin décembre",
+       "Limiter la consommation entre 18 h et 22 h"
       ]
      },
      "en": {
-      "sprechtext": "The EU and Mauritius have concluded a new fishing agreement for 2026 to 2030. European tuna boats may catch 4,000 tonnes a year, 27 per cent less than before. The EU contribution totals 2.8 million euros. The agreement will apply provisionally from December 21.",
+      "sprechtext": "On Wednesday evening, power went out in several parts of Mauritius. The supplier CEB says it did not switch off power deliberately. Individual transformers were overloaded by the many air conditioners in use. The CEB is now fitting more powerful equipment. It expects a reserve of about 60 megawatts until the end of the year. People are still asked to save electricity between 6 pm and 10 pm.",
       "stichpunkte": [
-       "EU tuna quota cut by 27 per cent",
-       "4,000 tonnes a year, 2026 to 2030",
-       "Provisionally in force from December 21"
+       "Power cuts on Wednesday evening in several areas",
+       "Cause: overloaded transformers",
+       "About 60 MW in reserve until year-end",
+       "Save electricity between 6 pm and 10 pm"
       ]
      }
     }
    },
    {
-    "id": "affaire-dreamer",
+    "id": "versicherungssteuer-2027",
     "sendung": {
      "de": {
-      "sprechtext": "In der Dreamer-Affäre wurde in Grand-Gaube eine Menge von 181,5 Kilo Cannabis sichergestellt. Der Marktwert liegt bei rund 272 Millionen Rupien. Zuvor waren Mengen von 82,5 und 165 Kilo genannt worden. Ob der Fund mit dem mutmaßlichen Netzwerk zusammenhängt, ist noch nicht bestätigt.",
+      "sprechtext": "Ab dem 1. Januar 2027 werden viele Versicherungen auf Mauritius teurer. Dann gilt eine Steuer von 5 Prozent auf allgemeine Versicherungen. Sie betrifft neue und verlängerte Verträge, zum Beispiel für Auto und Haus. Für ein Auto sind das nach einer Beispielrechnung rund 600 Rupien mehr im Jahr. Bei zwei Autos und einem Haus können es 2.000 bis 3.000 Rupien sein.",
       "stichpunkte": [
-       "181,5 Kilo Cannabis in Grand-Gaube",
-       "Marktwert rund 272 Millionen Rupien",
-       "Verbindung zur Affäre noch offen"
+       "5 % Steuer ab 1. Januar 2027",
+       "Neue und verlängerte Verträge betroffen",
+       "Ein Auto: rund Rs 600 mehr im Jahr",
+       "Zwei Autos und Haus: Rs 2.000 bis 3.000"
       ]
      },
      "fr": {
-      "sprechtext": "Dans l’affaire Dreamer, environ 181,5 kilos de cannabis ont été saisis à Grand-Gaube, pour une valeur marchande d’environ 272 millions de roupies. Des quantités plus faibles avaient été annoncées auparavant. Un lien avec le réseau présumé n’est pas encore confirmé.",
+      "sprechtext": "À partir du 1er janvier 2027, de nombreuses assurances coûteront plus cher à Maurice. Une taxe de 5 pour cent s’appliquera aux assurances générales. Elle concerne les nouveaux contrats et les renouvellements, par exemple pour l’auto et l’habitation. Pour une voiture, cela représenterait environ 600 roupies de plus par an. Pour deux voitures et une maison, ce serait entre 2 000 et 3 000 roupies.",
       "stichpunkte": [
-       "181,5 kilos saisis à Grand-Gaube",
-       "Valeur d’environ 272 millions de roupies",
-       "Lien avec l’affaire non confirmé"
+       "Taxe de 5 % dès le 1er janvier 2027",
+       "Nouveaux contrats et renouvellements concernés",
+       "Une voiture : environ Rs 600 de plus par an",
+       "Deux voitures et maison : Rs 2 000 à 3 000"
       ]
      },
      "en": {
-      "sprechtext": "In the Dreamer affair, about 181.5 kilos of cannabis were seized in Grand-Gaube, worth about Rs 272 million. Earlier, lower quantities had been reported. A link to the alleged network is not yet confirmed.",
+      "sprechtext": "From 1 January 2027, many insurance policies in Mauritius will cost more. A tax of 5 per cent will then apply to general insurance. It covers new and renewed policies, for example for cars and homes. For one car, that is estimated at about 600 rupees more a year. For two cars and a house, it could be 2,000 to 3,000 rupees.",
       "stichpunkte": [
-       "181.5 kg seized in Grand-Gaube",
-       "Value about Rs 272 million",
-       "Link to the affair not yet confirmed"
+       "5% tax from 1 January 2027",
+       "New and renewed policies affected",
+       "One car: about Rs 600 more a year",
+       "Two cars and a house: Rs 2,000 to 3,000"
+      ]
+     }
+    }
+   },
+   {
+    "id": "inflation-zinsen",
+    "sendung": {
+     "de": {
+      "sprechtext": "Die hohen Preise belasten viele Haushalte auf Mauritius. Im November lag die Teuerung bei 6,5 Prozent. Der Verbraucherverband APEC kritisiert, dass Subventionen in Milliardenhöhe zu wenig helfen. Gefrorenes Rindfleisch sei in einem Jahr um 21,2 Prozent teurer geworden, Babymilch um 8,6 Prozent. Der Verband fordert eine App, mit der man Preise aktuell vergleichen kann.",
+      "stichpunkte": [
+       "Teuerung im November: 6,5 %",
+       "Rindfleisch laut APEC 21,2 % teurer",
+       "Kritik: Subventionen helfen zu wenig",
+       "Forderung: App für Preisvergleich"
+      ]
+     },
+     "fr": {
+      "sprechtext": "La vie chère pèse sur de nombreux ménages mauriciens. En novembre, l’inflation était de 6,5 pour cent. L’association de consommateurs APEC estime que des milliards de subventions n’aident pas assez. En un an, le bœuf surgelé aurait augmenté de 21,2 pour cent et le lait infantile de 8,6 pour cent. L’association réclame un outil pour comparer les prix en temps réel.",
+      "stichpunkte": [
+       "Inflation en novembre : 6,5 %",
+       "Bœuf surgelé : +21,2 % selon l’APEC",
+       "Critique : des subventions peu efficaces",
+       "Demande : un comparateur de prix"
+      ]
+     },
+     "en": {
+      "sprechtext": "High prices are weighing on many households in Mauritius. In November, inflation stood at 6.5 per cent. The consumer association APEC says billions in subsidies are not helping enough. Over a year, frozen beef is said to have risen by 21.2 per cent and infant milk by 8.6 per cent. The association wants a tool for comparing prices in real time.",
+      "stichpunkte": [
+       "Inflation in November: 6.5%",
+       "Frozen beef up 21.2%, says APEC",
+       "Criticism: subsidies not helping enough",
+       "Call for a price comparison tool"
+      ]
+     }
+    }
+   },
+   {
+    "id": "resistente-keime-krankenhaus",
+    "sendung": {
+     "de": {
+      "sprechtext": "In öffentlichen Krankenhäusern auf Mauritius halten sich widerstandsfähige Keime seit Jahren. Das steht in einem neuen Leitfaden des Gesundheitsministeriums. Einige Ausbrüche dauern schon länger als drei Jahre. Ärzte und Pflegekräfte beklagen, dass Reinigungspersonal fehlt. Sie wollen außerdem weniger Besucher in den Krankensälen. Laut Ministerium gehen einige Keime auf Intensivstationen langsam zurück.",
+      "stichpunkte": [
+       "Ausbrüche dauern teils länger als 3 Jahre",
+       "Zu wenig Personal für die Reinigung",
+       "Forderung: höchstens 1 bis 2 Besucher je Patient"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Dans les hôpitaux publics de Maurice, des germes résistants persistent depuis des années. C’est ce qu’indique un nouveau guide du ministère de la Santé. Certaines flambées durent depuis plus de trois ans. Médecins et infirmiers dénoncent le manque de personnel de nettoyage. Ils souhaitent aussi moins de visiteurs dans les salles. Selon le ministère, certains germes reculent lentement en soins intensifs.",
+      "stichpunkte": [
+       "Certaines flambées durent depuis plus de 3 ans",
+       "Trop peu de personnel de nettoyage",
+       "Demande : 1 à 2 visiteurs au plus par patient"
+      ]
+     },
+     "en": {
+      "sprechtext": "In public hospitals in Mauritius, resistant germs have persisted for years. This is stated in a new guide from the health ministry. Some outbreaks have lasted more than three years. Doctors and nurses complain that there are too few cleaners. They also want fewer visitors on the wards. According to the ministry, some germs are slowly declining in intensive care.",
+      "stichpunkte": [
+       "Some outbreaks have lasted over 3 years",
+       "Too few cleaning staff",
+       "Call for no more than 1 to 2 visitors per patient"
+      ]
+     }
+    }
+   },
+   {
+    "id": "arbeitslosigkeit-q3-2026",
+    "sendung": {
+     "de": {
+      "sprechtext": "Die Arbeitslosenquote auf Mauritius ist auf 5,3 Prozent gesunken. Das gilt für die Monate Juli bis September. Ein Jahr zuvor waren es 5,6 Prozent. Mehr Menschen in Arbeit gibt es aber nicht, ihre Zahl ging um 6.000 zurück. Bei den 16- bis 24-Jährigen liegt die Quote bei 19 Prozent. Drei von vier Arbeitslosen haben schon einmal gearbeitet.",
+      "stichpunkte": [
+       "Quote sinkt von 5,6 auf 5,3 %",
+       "6.000 Beschäftigte weniger als vor einem Jahr",
+       "16 bis 24 Jahre: 19 % arbeitslos"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Le taux de chômage à Maurice est tombé à 5,3 pour cent. Ce chiffre porte sur les mois de juillet à septembre. Un an plus tôt, il était de 5,6 pour cent. Le nombre de personnes en emploi n’a pourtant pas augmenté : il a reculé de 6 000. Chez les 16-24 ans, le taux atteint 19 pour cent. Trois chômeurs sur quatre ont déjà travaillé.",
+      "stichpunkte": [
+       "Le taux passe de 5,6 à 5,3 %",
+       "6 000 personnes en emploi de moins sur un an",
+       "16-24 ans : 19 % de chômage"
+      ]
+     },
+     "en": {
+      "sprechtext": "The unemployment rate in Mauritius has fallen to 5.3 per cent. The figure covers July to September. A year earlier it was 5.6 per cent. But there are not more people in work: their number fell by 6,000. Among 16 to 24-year-olds, the rate is 19 per cent. Three out of four unemployed people have worked before.",
+      "stichpunkte": [
+       "Rate falls from 5.6 to 5.3%",
+       "6,000 fewer people in work than a year ago",
+       "Ages 16 to 24: 19% unemployed"
       ]
      }
     }
@@ -16109,27 +16276,88 @@
     "id": "tamarind-falls-pumpstopp",
     "sendung": {
      "de": {
-      "sprechtext": "Die Wasserbehörde CWA hat das Pumpen von Tamarind Falls zur Anlage La Marie vorübergehend gestoppt. Das Wasser ist grünlich geworden, was auf Algen hindeutet. Beide Pumpen sind außer Betrieb. Proben sollen klären, ob das Wasser unbedenklich ist.",
+      "sprechtext": "An den Tamarind Falls wird wieder Wasser gepumpt. Zwei Pumpen stehen nun weiter flussaufwärts und liefern rund 11.000 Kubikmeter am Tag. Laut Energieministerium hat sich die Versorgung in Plaines Wilhems deutlich verbessert. Analysen hätten bestätigt, dass das Wasser nutzbar ist. Ein Verbraucherschützer verlangt dafür wissenschaftliche Belege. Zuvor waren die Pumpen wegen grünlich verfärbten Wassers gestoppt worden.",
       "stichpunkte": [
-       "CWA stoppt Pumpen in Tamarind Falls",
-       "Wasser grünlich, Verdacht auf Algen",
-       "Proben sollen Wasserqualität klären"
+       "Rund 11.000 Kubikmeter Wasser am Tag",
+       "Versorgung in Plaines Wilhems verbessert",
+       "Verbraucherschützer fordert Belege"
       ]
      },
      "fr": {
-      "sprechtext": "La CWA a suspendu temporairement le pompage de Tamarind Falls vers La Marie. L’eau est devenue verdâtre, un signe d’algues. Les deux pompes sont à l’arrêt. Des analyses doivent établir si l’eau présente un risque.",
+      "sprechtext": "Le pompage a repris à Tamarind Falls. Deux pompes, installées plus haut sur la rivière, fournissent environ 11 000 mètres cubes par jour. Selon le ministère de l’Énergie, l’approvisionnement des Plaines Wilhems s’est nettement amélioré. Des analyses auraient confirmé que l’eau est exploitable. Un défenseur des consommateurs réclame des preuves scientifiques. Auparavant, le pompage avait été arrêté en raison d’une eau verdâtre.",
       "stichpunkte": [
-       "Pompage à Tamarind Falls suspendu",
-       "Eau verdâtre, présence d’algues probable",
-       "Analyses en cours"
+       "Environ 11 000 mètres cubes d’eau par jour",
+       "Amélioration dans les Plaines Wilhems",
+       "Un défenseur des consommateurs veut des preuves"
       ]
      },
      "en": {
-      "sprechtext": "The water authority CWA has temporarily stopped pumping from Tamarind Falls to La Marie. The water has turned green, which points to algae. Both pumps are out of service. Tests will show whether the water is safe.",
+      "sprechtext": "Pumping has resumed at Tamarind Falls. Two pumps now stand further upstream and supply about 11,000 cubic metres a day. According to the energy ministry, supply in Plaines Wilhems has improved markedly. Tests are said to have confirmed that the water can be used. A consumer advocate is demanding scientific proof. Earlier, pumping had been stopped because the water had turned greenish.",
       "stichpunkte": [
-       "CWA halts pumping at Tamarind Falls",
-       "Water green, algae suspected",
-       "Tests to check water quality"
+       "About 11,000 cubic metres of water a day",
+       "Supply in Plaines Wilhems improved",
+       "Consumer advocate demands proof"
+      ]
+     }
+    }
+   },
+   {
+    "id": "blaue-wirtschaft",
+    "sendung": {
+     "de": {
+      "sprechtext": "Mauritius will mehr Geld mit dem Meer verdienen. Minister Arvin Boolell hat dafür eine Strategie bis 2035 vorgestellt. Sie umfasst 124 Empfehlungen und soll 325 Millionen US-Dollar kosten. Es geht um Fischerei, Häfen, Tourismus und Energie aus dem Meer. Der Anteil an der Wirtschaft soll von gut 10 auf 25 Prozent steigen. Ein eigenes Gesetz ist in Vorbereitung.",
+      "stichpunkte": [
+       "Strategie bis 2035 mit 124 Empfehlungen",
+       "Kosten: 325 Millionen US-Dollar",
+       "Ziel: 25 % der Wirtschaftsleistung",
+       "Eigenes Gesetz in Vorbereitung"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Maurice veut tirer davantage de revenus de l’océan. Le ministre Arvin Boolell a présenté une stratégie jusqu’en 2035. Elle comprend 124 recommandations et coûterait 325 millions de dollars. Elle porte sur la pêche, les ports, le tourisme et l’énergie marine. La part dans l’économie doit passer d’un peu plus de 10 à 25 pour cent. Une loi spécifique est en préparation.",
+      "stichpunkte": [
+       "Stratégie jusqu’en 2035, 124 recommandations",
+       "Coût : 325 millions de dollars",
+       "Objectif : 25 % du PIB",
+       "Une loi spécifique en préparation"
+      ]
+     },
+     "en": {
+      "sprechtext": "Mauritius wants to earn more from the ocean. Minister Arvin Boolell has presented a strategy to 2035. It contains 124 recommendations and is expected to cost 325 million US dollars. It covers fishing, ports, tourism and ocean energy. The share of the economy is to rise from just over 10 to 25 per cent. A dedicated law is being drafted.",
+      "stichpunkte": [
+       "Strategy to 2035 with 124 recommendations",
+       "Cost: 325 million US dollars",
+       "Target: 25% of GDP",
+       "Dedicated law being drafted"
+      ]
+     }
+    }
+   },
+   {
+    "id": "drogenfund-port-louis-see",
+    "sendung": {
+     "de": {
+      "sprechtext": "Nach dem großen Drogenfund auf See suchen die Ermittler nach den Hintermännern. Auf den Paketen stehen feindselige Botschaften gegen die USA, Israel und Pakistan. Was sie bedeuten, ist unklar. Das Boot hatte weder Ortungssystem noch Logbuch. Nach ersten Erkenntnissen war die Ladung für Mauritius bestimmt. Bereits am 16. Dezember war das Boot mit fast 332 Kilo Crystal Meth gestoppt worden.",
+      "stichpunkte": [
+       "Aufschriften auf den Paketen geben Rätsel auf",
+       "Boot ohne Ortungssystem und Logbuch",
+       "Fast 332 Kilo Crystal Meth sichergestellt"
+      ]
+     },
+     "fr": {
+      "sprechtext": "Après la grande saisie de drogue en mer, les enquêteurs recherchent les organisateurs. Les colis portent des messages hostiles aux États-Unis, à Israël et au Pakistan. Leur signification reste floue. Le bateau n’avait ni système de localisation ni journal de bord. Selon les premiers éléments, la cargaison était destinée à Maurice. Déjà le 16 décembre, le bateau avait été intercepté avec près de 332 kilos de crystal meth.",
+      "stichpunkte": [
+       "Des inscriptions sur les colis intriguent",
+       "Bateau sans localisation ni journal de bord",
+       "Près de 332 kilos de crystal meth saisis"
+      ]
+     },
+     "en": {
+      "sprechtext": "After the big drug seizure at sea, investigators are looking for the organisers. The packages carry messages hostile to the US, Israel and Pakistan. What they mean is unclear. The boat had neither a tracking system nor a logbook. Early findings suggest the cargo was bound for Mauritius. Already on 16 December, the boat had been stopped with almost 332 kilos of crystal meth.",
+      "stichpunkte": [
+       "Writing on the packages puzzles police",
+       "Boat had no tracking system or logbook",
+       "Almost 332 kilos of crystal meth seized"
       ]
      }
     }
@@ -16137,51 +16365,51 @@
   ],
   "kurz": [
    {
-    "id": "psac-2026",
+    "id": "loehne-la-tour-koenig",
     "text": {
-     "de": "Bei den PSAC-Prüfungen erreichte Rodrigues 81,71 Prozent Bestehensquote, Mauritius 73,68 Prozent.",
-     "fr": "Aux PSAC, Rodrigues atteint 81,71 % de réussite, Maurice 73,68 %.",
-     "en": "In the PSAC exams Rodrigues reached a pass rate of 81.71 per cent, Mauritius 73.68 per cent."
-    }
-   },
-   {
-    "id": "nce-2026-ergebnisse",
-    "text": {
-     "de": "Die NCE-Bestehensquote 2026 liegt bei 70,2 Prozent, leicht unter dem Vorjahr.",
-     "fr": "Le taux de réussite au NCE 2026 est de 70,2 %, légèrement en dessous de 2025.",
-     "en": "The 2026 NCE pass rate is 70.2 per cent, slightly below last year."
-    }
-   },
-   {
-    "id": "rodrigues-regionalwahl-2027",
-    "text": {
-     "de": "Die Regionalversammlung von Rodrigues ist aufgelöst; die Wahl soll am 7. Februar 2027 stattfinden.",
-     "fr": "L’Assemblée régionale de Rodrigues a été dissoute ; les élections sont fixées au 7 février 2027.",
-     "en": "Rodrigues’ regional assembly has been dissolved; the election is set for 7 February 2027."
-    }
-   },
-   {
-    "id": "mieda-industrie-agentur",
-    "text": {
-     "de": "Eine neue staatliche Agentur für Industrie und Export (MIEDA) ist im Haushalt 2026/2027 vorgesehen.",
-     "fr": "Une nouvelle agence publique pour l’industrie et les exportations (MIEDA) figure dans le budget 2026-2027.",
-     "en": "A new state agency for industry and exports (MIEDA) is planned in the 2026–2027 budget."
+     "de": "Die 523 Beschäftigten der Textilfabrik Real Garments sollen am 29. Dezember Lohn und Bonus bekommen.",
+     "fr": "Les 523 employés de l’usine textile Real Garments devraient recevoir salaire et boni le 29 décembre.",
+     "en": "The 523 workers at the Real Garments textile factory are due to receive wages and bonus on 29 December."
     }
    },
    {
     "id": "world-knits",
     "text": {
-     "de": "Beschäftigte von World Knits bitten Premierminister Ramgoolam um ein Treffen; die Löhne sind weiter offen.",
-     "fr": "Les employés de World Knits demandent une rencontre avec le Premier ministre ; leurs salaires restent impayés.",
-     "en": "World Knits workers ask the Prime Minister for a meeting; their wages remain unpaid."
+     "de": "Die Spendensammlung für die Beschäftigten von World Knits läuft bis zum 5. Januar.",
+     "fr": "La collecte pour les employés de World Knits se poursuit jusqu’au 5 janvier.",
+     "en": "Fundraising for World Knits workers continues until 5 January."
     }
    },
    {
-    "id": "muelldeponie-mare-chicose",
+    "id": "sc-ergebnisse-2027",
     "text": {
-     "de": "Das Umweltministerium bereitet die Kündigung des Deponievertrags Mare-Chicose vor.",
-     "fr": "Le ministère de l’Environnement prépare la résiliation du contrat de la décharge de Mare-Chicose.",
-     "en": "The Environment Ministry is preparing to terminate the Mare-Chicose landfill contract."
+     "de": "Die Ergebnisse der SC-Prüfungen erscheinen am 14. Januar ab 10 Uhr online.",
+     "fr": "Les résultats du SC seront en ligne le 14 janvier à partir de 10 heures.",
+     "en": "SC exam results will be online from 10 am on 14 January."
+    }
+   },
+   {
+    "id": "cannabis-fracht-indien",
+    "text": {
+     "de": "Der Zoll hat 101 Kilo Cannabis in Holztischen aus Indien entdeckt.",
+     "fr": "La douane a découvert 101 kilos de cannabis dans des tables en bois venues d’Inde.",
+     "en": "Customs found 101 kilos of cannabis in wooden tables from India."
+    }
+   },
+   {
+    "id": "casela-gepard-angriff",
+    "text": {
+     "de": "Nach einem Gepardenangriff sind im Casela-Park mehrere Aktivitäten für drei Monate ausgesetzt.",
+     "fr": "Après l’attaque d’un guépard, plusieurs activités du parc de Casela sont suspendues pour trois mois.",
+     "en": "After a cheetah attack, several activities at Casela park are suspended for three months."
+    }
+   },
+   {
+    "id": "rodrigues-regionalwahl-2027",
+    "text": {
+     "de": "Auf Rodrigues will die Partei OPR ohne Bündnis zur Regionalwahl antreten.",
+     "fr": "À Rodrigues, l’OPR se présentera sans alliance aux élections régionales.",
+     "en": "In Rodrigues, the OPR party will contest the regional election without an alliance."
     }
    }
   ]
