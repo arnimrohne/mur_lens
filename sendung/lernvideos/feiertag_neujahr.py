@@ -52,3 +52,8 @@ SZENEN = [
     Szene(13, 'Neujahr ist jedes Jahr am 1. und 2. Januar. Alle Feiertage finden Sie im Dossier auf '
               'gazet.morisyen.de.', 'Büro des Premierministers', platzhalter, pause_nach=1.4),
 ]
+
+# Sprecherstimme Deutsch: ElevenLabs „Helmut – Clear and Confident“ (Stimmenbibliothek, Nachrichtenstil),
+# gewählt am 26.12.2026 statt Piper/Thorsten. EN/FR vorerst Piper wie bei Weihnachten.
+ELEVENLABS = {'de': 'Cqbq4nsuUe1we6J45miU'}
+ELEVENLABS_EINSTELLUNGEN = {'speed': 1.06}  # Helmut spricht ruhig; so bleibt das Short unter 90 s

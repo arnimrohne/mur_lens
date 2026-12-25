@@ -560,6 +560,83 @@ URL_SPRECHEN = {'de': 'gazet punkt morisyen punkt D E', 'en': 'gazet dot morisye
                 'fr': 'gazet point morisyen point D E'}
 
 
+class ElevenLabsSprecher:
+    """Sprecher über die ElevenLabs-API, mit derselben Schnittstelle wie es.Sprecher (Piper).
+
+    Ein Modul wählt ihn mit ELEVENLABS = {'de': '<voice_id>', …}. Der Schlüssel kommt aus ELEVENLABS_API_KEY
+    (in der Cloud-Umgebung setzt ihn der Netzwerk-Proxy ein). Ein fester seed macht Wiederholungen gleich."""
+
+    MODELL = 'eleven_multilingual_v2'
+    RATE = 24000  # pcm_44100 erst ab dem Pro-Tarif; 24 kHz reicht für Sprache
+
+    def __init__(self, stimme: str, sprache: str, einstellungen: dict | None = None):
+        import os
+
+        self.stimme, self.sprache, self.rate = stimme, sprache, self.RATE
+        self.schluessel = os.environ.get('ELEVENLABS_API_KEY', '')
+        if not self.schluessel:
+            raise SystemExit('ELEVENLABS_API_KEY fehlt (in der Cloud-Umgebung: ELEVENLABS_API_KEY=proxy-injected).')
+        self.einstellungen = {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.25,
+                              'use_speaker_boost': True, **(einstellungen or {})}
+
+    def _text(self, text: str) -> str:
+        import re
+
+        text = re.sub(r'https?://\S+', '', text)
+        for z in '«»„“"':
+            text = text.replace(z, '')
+        text = text.replace(' – ', ', ').replace(' — ', ', ')
+        return es.daten_sprechen(re.sub(r'\s+', ' ', text).strip(), self.sprache)
+
+    def _schneiden(self, pcm: bytes, schwelle: int = 300, rand: float = 0.04) -> bytes:
+        """Stille am Anfang und Ende der Aufnahme kürzen (ElevenLabs lässt dort oft einige Zehntel stehen)."""
+        import array
+
+        werte = array.array('h', pcm[:len(pcm) // 2 * 2])
+        laut = [i for i in range(0, len(werte), 240) if max(map(abs, werte[i:i + 240]), default=0) > schwelle]
+        if not laut:
+            return pcm
+        von = max(0, laut[0] - int(self.rate * rand))
+        bis = min(len(werte), laut[-1] + 240 + int(self.rate * rand))
+        return werte[von:bis].tobytes()
+
+    def sprich(self, text: str, ziel: Path, mindestens: float = 0.0) -> float:
+        import urllib.request
+
+        koerper = json.dumps({'text': self._text(text), 'model_id': self.MODELL, 'language_code': self.sprache,
+                              'voice_settings': self.einstellungen, 'seed': 1}).encode()
+        anfrage = urllib.request.Request(
+            f'https://api.elevenlabs.io/v1/text-to-speech/{self.stimme}?output_format=pcm_{self.RATE}',
+            data=koerper, headers={'xi-api-key': self.schluessel, 'Content-Type': 'application/json'})
+        for versuch in range(4):
+            try:
+                with urllib.request.urlopen(anfrage, timeout=120) as antwort:
+                    pcm = antwort.read()
+                break
+            except OSError:
+                if versuch == 3:
+                    raise
+                import time
+                time.sleep(2 * (versuch + 1))
+        pcm = self._schneiden(pcm)
+        stille = b'\x00\x00' * int(self.rate * max(es.PAUSE_S, mindestens - len(pcm) / 2 / self.rate))
+        with wave.open(str(ziel), 'wb') as datei:
+            datei.setnchannels(1)
+            datei.setsampwidth(2)
+            datei.setframerate(self.rate)
+            datei.writeframes(pcm + stille)
+        with wave.open(str(ziel), 'rb') as datei:
+            return datei.getnframes() / datei.getframerate()
+
+
+def sprecher_fuer(video, sprache: str, stimmen: Path):
+    """ElevenLabs, wenn das Modul für die Sprache eine Stimme festlegt, sonst Piper wie bisher."""
+    eleven = getattr(video, 'ELEVENLABS', {}).get(sprache)
+    if eleven:
+        return ElevenLabsSprecher(eleven, sprache, getattr(video, 'ELEVENLABS_EINSTELLUNGEN', None))
+    return es.Sprecher(stimmen / f'{es.STIMMEN[sprache][0]}.onnx', sprache)
+
+
 MONATE = ('Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November',
           'Dezember')
 
@@ -781,7 +858,7 @@ def main() -> None:
     a.ausgabe.mkdir(parents=True, exist_ok=True)
     arbeit = Path(tempfile.mkdtemp(prefix='lernvideo-'))
     es.lade_franzoesische_namen(a.stimmen)  # Ortsnamen französisch aussprechen, wie in der Sendung
-    sprecher = es.Sprecher(a.stimmen / f'{es.STIMMEN[SPRACHE][0]}.onnx', SPRACHE)
+    sprecher = sprecher_fuer(VIDEO, SPRACHE, a.stimmen)
     teile = []
     start = 0.0  # Startzeit der aktuellen Szene im fertigen Video
     if (not a.nur or 0 in a.nur) and not hochformat():  # Shorts ohne Vorspann: das Titelbild ist die erste Szene
