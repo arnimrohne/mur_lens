@@ -65,6 +65,12 @@ export default function DatenschutzSeite() {
         Angebots (Art. 6 Abs. 1 lit. f DSGVO).
       </p>
       <p>
+        <strong>Anzeigen:</strong> Werbeflächen sind fest in die Seite eingebaut und als „Anzeige“ gekennzeichnet; Bild und
+        Text kommen von unserem eigenen Server. Wir zählen nur als Tagessumme, wie oft eine Anzeige zu sehen war und
+        angeklickt wurde. Werbekunden erhalten ausschließlich diese Summen. Erst wenn Sie eine Anzeige anklicken, öffnet
+        sich die Website des Werbekunden; dort gelten dessen Datenschutzbestimmungen.
+      </p>
+      <p>
         Diese Website setzt keine Cookies und verwendet keine Werbedienste. Schriftarten werden
         von unserem eigenen Server geladen, nicht von Google.
       </p>

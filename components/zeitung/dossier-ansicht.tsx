@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 
+import { AnzeigenPlatz } from './anzeigen-platz';
 import { DossierVideoBlock } from './dossier-video';
 import { FeiertageAbschnitt } from './feiertage-abschnitt';
 import { FussLinks } from './fuss-links';
@@ -166,6 +167,8 @@ export function DossierAnsicht({ dossier, themen, stand }: { dossier: Dossier; t
                 </div>
               </section>
             )}
+
+            <AnzeigenPlatz platz="dossier" sprache={sprache} stand={stand} />
 
             {dossier.warum && (
               <section className="gz-dossier-abschnitt">

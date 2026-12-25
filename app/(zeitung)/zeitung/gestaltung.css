@@ -277,6 +277,43 @@
 .gazet .gz-shop-knopf { grid-area: knopf; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px; border: 1px solid color-mix(in srgb, var(--titel) 30%, var(--bg)); border-radius: var(--radius-knopf); font-family: var(--f-display); font-weight: 600; font-size: 1rem; color: var(--titel); text-decoration: none; }
 .gazet .gz-shop-knopf:hover { border-color: var(--titel); }
 
+/* ---------- Anzeigen ---------- */
+.gz-anzeige { display: grid; gap: 8px; max-width: 760px; margin: 56px 0 0; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); font-family: var(--f-display); }
+.gz-anzeige-marke { font-size: .875rem; color: var(--muted); }
+.gazet a.gz-anzeige-link { display: flex; align-items: center; gap: 24px; min-height: 44px; color: var(--fg); text-decoration: none; }
+.gz-anzeige-link img { flex: none; width: 192px; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-knopf); }
+.gz-anzeige-text { display: grid; flex: 1; gap: 4px; min-width: 0; font-size: 1rem; }
+.gz-anzeige-text strong { font-weight: 700; font-size: 1.125rem; color: var(--titel); overflow-wrap: anywhere; }
+.gz-anzeige-kunde { font-size: .875rem; color: var(--muted); }
+.gazet a.gz-anzeige-link:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.gz-anzeige-frei { border-style: dashed; border-color: color-mix(in srgb, var(--muted) 45%, var(--bg)); }
+.gz-anzeige-frei .gz-anzeige-text > span { color: var(--muted); }
+.gz-anzeige-mehr { flex: none; font-weight: 600; color: var(--lagoon); }
+.gz-dossier .gz-anzeige { margin: 40px 0; }
+.gz-werbung .gz-anzeige { margin: 8px 0 32px; }
+.gz-rechtstext ul.gz-werbung-preise { list-style: none; margin: 0 0 16px; padding: 0; }
+.gz-rechtstext .gz-werbung-preise li { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 0; padding-block: 16px; border-top: 1px solid var(--line); font-family: var(--f-display); }
+.gz-werbung-preise li > span { display: grid; gap: 2px; }
+.gz-werbung-preise li > span > span { font-size: .875rem; color: var(--muted); }
+.gz-werbung-platz strong { font-size: 1.125rem; color: var(--titel); }
+.gz-werbung-preis { flex: none; text-align: right; }
+.gz-werbung-preis strong { font-weight: 700; font-size: 1.5rem; color: var(--titel); }
+.gazet a.gz-werbung-knopf { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: var(--radius-knopf); background: var(--titel); font-family: var(--f-display); font-weight: 600; color: var(--bg); text-decoration: none; }
+.gazet a.gz-werbung-knopf:hover { background: color-mix(in srgb, var(--titel) 85%, var(--bg)); }
+.gz-statistik-werbung :is(h2, h3) { margin: 24px 0 12px; font-family: var(--f-display); font-weight: 700; font-size: 1.25rem; color: var(--titel); }
+.gz-statistik-werbung h3 { font-size: 1.125rem; }
+.gz-statistik-werbung table { width: 100%; margin-top: 16px; border-collapse: collapse; }
+.gz-statistik-werbung :is(th, td) { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); text-align: left; }
+.gz-statistik-werbung :is(th, td):nth-child(n + 3) { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) {
+  .gz-anzeige { margin-top: 40px; }
+  .gazet a.gz-anzeige-link { gap: 16px; align-items: flex-start; }
+  .gz-anzeige-link img { width: 112px; }
+  .gz-anzeige-frei a.gz-anzeige-link { flex-wrap: wrap; gap: 8px; }
+  .gz-anzeige-frei .gz-anzeige-text { flex-basis: 100%; }
+  .gz-statistik-werbung { overflow-x: auto; }
+}
+
 .gz-fuss { padding-block: 64px; background: var(--tief); box-shadow: 0 0 0 100vmax var(--tief); clip-path: inset(0 -100vmax); font-size: 1rem; color: var(--tief-leise); }
 .gz-fuss p { max-width: 75ch; margin: 0 0 12px; }
 .gz-fuss .gz-fuss-links { max-width: none; margin-top: 32px; }
