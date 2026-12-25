@@ -858,7 +858,6 @@ def main() -> None:
     a.ausgabe.mkdir(parents=True, exist_ok=True)
     arbeit = Path(tempfile.mkdtemp(prefix='lernvideo-'))
     es.lade_franzoesische_namen(a.stimmen)  # Ortsnamen französisch aussprechen, wie in der Sendung
-    sprecher = sprecher_fuer(VIDEO, SPRACHE, a.stimmen)
     teile = []
     start = 0.0  # Startzeit der aktuellen Szene im fertigen Video
     if (not a.nur or 0 in a.nur) and not hochformat():  # Shorts ohne Vorspann: das Titelbild ist die erste Szene
@@ -888,7 +887,7 @@ def main() -> None:
         else:
             es.ffmpeg('-i', str(quelle_ton), str(ton))
     else:
-        tonspur(sprecher, szenen, arbeit, ton)
+        tonspur(sprecher_fuer(VIDEO, SPRACHE, a.stimmen), szenen, arbeit, ton)  # erst hier: Ablage braucht keinen Schlüssel
     if a.ton_ablegen:  # freigegebene Tonspur für den Workflow ins Repository legen (danach committen)
         if a.nur:
             raise SystemExit('--ton-ablegen nur für das ganze Video (ohne --nur).')
