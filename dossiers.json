@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-14T12:35:53+04:00",
+ "stand": "2026-12-25T12:40:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -4774,21 +4774,482 @@
      "fr": "/bilder/lernvideo-gesundheit-fr.jpg"
     }
    }
-  }
- ],
- "vorschlaege": [
+  },
   {
    "id": "inflation-rupie",
-   "titel": "Preise, Inflation und Rupie",
    "rubrik": "wirtschaft",
-   "grund": "Teuerung von 6,5 Prozent im November, Kritik an Subventionen und Preisen; das Thema kehrt jeden Monat mit neuen Zahlen wieder.",
+   "stand": "2026-12-25T12:40:00+04:00",
+   "titel": {
+    "de": "Preise, Inflation und Rupie",
+    "fr": "Prix, inflation et roupie",
+    "en": "Prices, inflation and the rupee"
+   },
+   "kurz": {
+    "de": "Im November 2026 lag die Teuerung bei 6,5 Prozent im Jahresvergleich, nach 4,0 Prozent ein Jahr zuvor. Die Bank of Mauritius hat den Leitzins auf 5 Prozent angehoben und erwartet für 2027 rund 5,5 Prozent Inflation. Gestritten wird darüber, ob Subventionen und Preisaufsicht die Haushalte genug entlasten.",
+    "fr": "En novembre 2026, l’inflation sur un an atteignait 6,5 %, contre 4,0 % un an plus tôt. La Banque de Maurice a relevé son taux directeur à 5 % et prévoit environ 5,5 % d’inflation en 2027. Le débat porte sur l’efficacité des subventions et de la surveillance des prix pour les ménages.",
+    "en": "In November 2026 year-on-year inflation stood at 6.5%, up from 4.0% a year earlier. The Bank of Mauritius has raised its key rate to 5% and expects inflation of around 5.5% in 2027. The dispute is over whether subsidies and price monitoring do enough for households."
+   },
+   "warum": {
+    "de": "Mauritius führt viele Waren und seine Energie ein. Steigen Ölpreise und Frachtkosten oder verliert die Rupie an Wert, kommt das bei Treibstoff, Transport und Lebensmitteln an.\n\nJeden Monat veröffentlicht Statistics Mauritius neue Zahlen. Sie wirken auf Zinsen, Kreditraten, Lohnverhandlungen und die Debatte über Subventionen.",
+    "fr": "Maurice importe une grande partie de ses biens et son énergie. Quand le pétrole et le fret renchérissent ou que la roupie perd de la valeur, cela se répercute sur les carburants, les transports et l’alimentation.\n\nChaque mois, Statistics Mauritius publie de nouveaux chiffres. Ils pèsent sur les taux d’intérêt, les mensualités, les négociations salariales et le débat sur les subventions.",
+    "en": "Mauritius imports many of its goods and its energy. When oil and freight become dearer or the rupee loses value, it shows up in fuel, transport and food.\n\nStatistics Mauritius publishes new figures every month. They affect interest rates, loan repayments, wage talks and the debate over subsidies."
+   },
+   "entwicklung": {
+    "de": "Die Gesamtinflation im Kalenderjahr erreichte 2022 mit 10,8 Prozent einen Höhepunkt. Danach sank sie auf 7,0 Prozent (2023) und 3,6 Prozent (2024); 2025 waren es 3,7 Prozent.\n\n2026 zog die Teuerung wieder an. Laut Geldpolitik-Bericht der Bank of Mauritius kommen die Spannungen vor allem von außen: Die Konflikte im Nahen Osten verteuerten Öl und Fracht. Im Oktober lag die Teuerung bei Treibstoffen bei 17,5 Prozent im Jahresvergleich, bei Lebensmitteln bei 5,5 Prozent, auch wegen dürrebedingt teurerem Gemüse.\n\nDie Notenbank hob den Leitzins im Mai und im November an. Die Regierung setzt zusätzlich auf Subventionen für ausgewählte Grundprodukte. Von Juli bis September 2026 nahm der Staat rund 3,3 Milliarden Rupien an Steuern auf Diesel und Benzin ein und zahlte rund 1,06 Milliarden Rupien an Subventionen, unter anderem für Reis, Mehl und Flüssiggas.",
+    "fr": "L’inflation globale en année civile a culminé à 10,8 % en 2022. Elle est ensuite retombée à 7,0 % (2023) puis 3,6 % (2024), avant 3,7 % en 2025.\n\nEn 2026, la hausse des prix s’est de nouveau accélérée. Selon le rapport de politique monétaire de la Banque de Maurice, les tensions viennent surtout de l’extérieur : les conflits au Moyen-Orient ont renchéri le pétrole et le fret. En octobre, l’inflation sur un an atteignait 17,5 % pour les carburants et 5,5 % pour l’alimentation, notamment à cause de légumes plus chers en raison de la sécheresse.\n\nLa banque centrale a relevé son taux directeur en mai puis en novembre. Le gouvernement mise en outre sur des subventions ciblant des produits de base. De juillet à septembre 2026, l’État a encaissé environ Rs 3,3 milliards de taxes sur le gazole et l’essence et versé environ Rs 1,06 milliard de subventions, notamment sur le riz, la farine et le GPL.",
+    "en": "Calendar-year headline inflation peaked at 10.8% in 2022. It then fell to 7.0% (2023) and 3.6% (2024), and was 3.7% in 2025.\n\nIn 2026 price rises accelerated again. According to the Bank of Mauritius monetary policy report, the pressure comes mainly from outside: conflicts in the Middle East made oil and freight dearer. In October, year-on-year inflation was 17.5% for fuels and 5.5% for food, partly because drought made vegetables more expensive.\n\nThe central bank raised its key rate in May and again in November. The government also relies on subsidies for selected basic goods. From July to September 2026 the state collected about Rs 3.3 billion in taxes on diesel and petrol and paid about Rs 1.06 billion in subsidies, including on rice, flour and LPG."
+   },
+   "chronik": [
+    {
+     "datum": "2022",
+     "datumI18n": {
+      "fr": "2022",
+      "en": "2022"
+     },
+     "text": {
+      "de": "Das Kalenderjahr 2022 endet mit 10,8 Prozent Gesamtinflation, dem höchsten Wert der letzten Jahre.",
+      "fr": "L’année 2022 se termine avec une inflation globale de 10,8 %, un sommet pour ces dernières années.",
+      "en": "Calendar year 2022 ends with headline inflation of 10.8%, the highest of recent years."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1906/CPI_Year%2025_160126.pdf"
+    },
+    {
+     "datum": "Aug. 2025",
+     "datumI18n": {
+      "fr": "août 2025",
+      "en": "Aug 2025"
+     },
+     "text": {
+      "de": "Die Regierung billigt Ende des Monats feste Subventionen für Grundprodukte wie Milchpulver, Speiseöl und Windeln.",
+      "fr": "Le gouvernement approuve fin août un mécanisme de subvention à montant fixe sur des produits comme le lait en poudre, l’huile et les couches.",
+      "en": "At the end of the month the government approves fixed-amount subsidies on goods such as milk powder, cooking oil and nappies."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/societe/pnq-subventions-sur-les-produits-essentiels-plus-de-rs-710-millions-deja-decaissees-rs-366-m-en-attente-de-paiement/712011/"
+    },
+    {
+     "datum": "Jan. 2026",
+     "datumI18n": {
+      "fr": "janv. 2026",
+      "en": "Jan 2026"
+     },
+     "text": {
+      "de": "Statistics Mauritius beziffert die Inflation für 2025 auf 3,7 Prozent, nach 3,6 Prozent 2024.",
+      "fr": "Statistics Mauritius chiffre l’inflation de 2025 à 3,7 %, après 3,6 % en 2024.",
+      "en": "Statistics Mauritius puts inflation for 2025 at 3.7%, after 3.6% in 2024."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1906/CPI_Year%2025_160126.pdf"
+    },
+    {
+     "datum": "Mai 2026",
+     "datumI18n": {
+      "fr": "mai 2026",
+      "en": "May 2026"
+     },
+     "text": {
+      "de": "Die Bank of Mauritius hebt den Leitzins um 0,25 Punkte an.",
+      "fr": "La Banque de Maurice relève son taux directeur de 0,25 point.",
+      "en": "The Bank of Mauritius raises its key rate by 0.25 points."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611250719.html"
+    },
+    {
+     "datum": "11. Nov. 2026",
+     "datumI18n": {
+      "fr": "11 nov. 2026",
+      "en": "11 Nov 2026"
+     },
+     "text": {
+      "de": "Der geldpolitische Ausschuss erhöht den Leitzins einstimmig auf 5 Prozent; danach verteuern Banken ihre Kredite.",
+      "fr": "Le comité de politique monétaire porte à l’unanimité le taux directeur à 5 % ; les banques renchérissent ensuite leurs crédits.",
+      "en": "The Monetary Policy Committee unanimously raises the key rate to 5%; banks then make loans dearer."
+     },
+     "quelle": "https://ionnews.mu/les-clients-ressentiront-la-hausse-du-taux-dinteret-sur-les-prets-bancaires-a-la-fin-du-mois-de-novembre/"
+    },
+    {
+     "datum": "Ende Nov. 2026",
+     "datumI18n": {
+      "fr": "fin nov. 2026",
+      "en": "Late Nov 2026"
+     },
+     "text": {
+      "de": "Der Geldpolitik-Bericht erwartet 4,7 Prozent Inflation für 2026 und rund 5,5 Prozent für 2027.",
+      "fr": "Le rapport de politique monétaire prévoit 4,7 % d’inflation en 2026 et environ 5,5 % en 2027.",
+      "en": "The monetary policy report forecasts inflation of 4.7% for 2026 and around 5.5% for 2027."
+     },
+     "quelle": "https://ionnews.mu/rapport-sur-la-politique-monetaire-la-bom-prevoit-une-inflation-globale-de-55-en-2027/"
+    },
+    {
+     "datum": "7. Dez. 2026",
+     "datumI18n": {
+      "fr": "7 déc. 2026",
+      "en": "7 Dec 2026"
+     },
+     "text": {
+      "de": "Für November meldet Statistics Mauritius 6,5 Prozent Teuerung im Jahresvergleich.",
+      "fr": "Pour novembre, Statistics Mauritius annonce une inflation de 6,5 % sur un an.",
+      "en": "For November, Statistics Mauritius reports year-on-year inflation of 6.5%."
+     },
+     "quelle": "https://ionnews.mu/inflation-lipc-grimpe-en-novembre-la-biere-et-les-credits-immobiliers-pesent-davantage/"
+    },
+    {
+     "datum": "25. Dez. 2026",
+     "datumI18n": {
+      "fr": "25 déc. 2026",
+      "en": "25 Dec 2026"
+     },
+     "text": {
+      "de": "Der Verbraucherverband APEC kritisiert, die Subventionen kämen zu wenig an, und verlangt einen Preisvergleich in Echtzeit.",
+      "fr": "L’association de consommateurs APEC juge les subventions insuffisamment efficaces et réclame un comparateur de prix en temps réel.",
+      "en": "The consumer association APEC says the subsidies do too little and calls for a real-time price comparison tool."
+     },
+     "quelle": "https://www.lemauricien.com/le-mauricien/apec-des-milliards-en-subventions-mais-les-consommateurs-continuent-de-souffrir/726393/"
+    }
+   ],
+   "akteure": [
+    {
+     "name": {
+      "de": "Bank of Mauritius",
+      "fr": "Banque de Maurice",
+      "en": "Bank of Mauritius"
+     },
+     "position": {
+      "de": "Will mit höheren Zinsen verhindern, dass sich die Teuerung festsetzt. Ziel sind 2 bis 5 Prozent, mit einem Mittelwert von 3,5 Prozent.",
+      "fr": "Veut éviter par des taux plus élevés que la vie chère ne s’installe. Sa cible va de 2 à 5 %, avec un point médian de 3,5 %.",
+      "en": "Wants higher rates to stop inflation becoming entrenched. Its target range is 2% to 5%, with a midpoint of 3.5%."
+     },
+     "quelle": "https://ionnews.mu/rapport-sur-la-politique-monetaire-la-bom-prevoit-une-inflation-globale-de-55-en-2027/"
+    },
+    {
+     "name": {
+      "de": "Premierminister und Regierung",
+      "fr": "Premier ministre et gouvernement",
+      "en": "Prime Minister and government"
+     },
+     "position": {
+      "de": "Lehnen eine Obergrenze für Hypothekenzinsen ab, weil sie den Wettbewerb und die Geldpolitik stören könnte, und verweisen auf bestehende Hilfen für Kreditnehmer.",
+      "fr": "Écartent un plafonnement des taux immobiliers, qui pourrait fausser la concurrence et nuire à la politique monétaire, et renvoient aux aides existantes pour les emprunteurs.",
+      "en": "Reject a cap on mortgage rates, which they say could distort competition and weaken monetary policy, and point to existing help for borrowers."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202611250719.html"
+    },
+    {
+     "name": {
+      "de": "Handelsministerium",
+      "fr": "Ministère du Commerce",
+      "en": "Ministry of Commerce"
+     },
+     "position": {
+      "de": "Erklärt, seine Preisbeobachtung zeige, dass die Subventionen bei den Verbrauchern ankommen.",
+      "fr": "Affirme que son suivi des prix montre que les subventions sont bien répercutées sur les consommateurs.",
+      "en": "Says its price monitoring shows that the subsidies are passed on to consumers."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/societe/pnq-subventions-sur-les-produits-essentiels-plus-de-rs-710-millions-deja-decaissees-rs-366-m-en-attente-de-paiement/712011/"
+    },
+    {
+     "name": {
+      "de": "APEC (Verbraucherverband)",
+      "fr": "APEC (association de consommateurs)",
+      "en": "APEC (consumer association)"
+     },
+     "position": {
+      "de": "Hält die Entlastung für zu gering und weist darauf hin, dass Verbraucher die Subventionen für Reis, Mehl und Gas über den Treibstoffpreis mitbezahlen.",
+      "fr": "Juge le soulagement insuffisant et rappelle que les consommateurs financent eux-mêmes, via les carburants, les subventions sur le riz, la farine et le gaz.",
+      "en": "Says the relief is too small and notes that consumers themselves fund the rice, flour and gas subsidies through fuel prices."
+     },
+     "quelle": "https://www.lemauricien.com/le-mauricien/apec-des-milliards-en-subventions-mais-les-consommateurs-continuent-de-souffrir/726393/"
+    },
+    {
+     "name": {
+      "de": "PMSD (Opposition)",
+      "fr": "PMSD (opposition)",
+      "en": "PMSD (opposition)"
+     },
+     "position": {
+      "de": "Fordert mehr Wettbewerb, insbesondere Parallelimporte von Konsumgütern, und wirft der Regierung Untätigkeit vor.",
+      "fr": "Réclame plus de concurrence, notamment l’importation parallèle de biens de consommation, et reproche au gouvernement son inaction.",
+      "en": "Calls for more competition, including parallel imports of consumer goods, and accuses the government of inaction."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202612070468.html"
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "6,5 %",
+      "fr": "6,5 %",
+      "en": "6.5%"
+     },
+     "text": {
+      "de": "Teuerung im November 2026 im Jahresvergleich",
+      "fr": "Inflation sur un an en novembre 2026",
+      "en": "Year-on-year inflation in November 2026"
+     },
+     "quelle": "https://ionnews.mu/inflation-lipc-grimpe-en-novembre-la-biere-et-les-credits-immobiliers-pesent-davantage/"
+    },
+    {
+     "wert": {
+      "de": "4,5 %",
+      "fr": "4,5 %",
+      "en": "4.5%"
+     },
+     "text": {
+      "de": "Gesamtinflation über zwölf Monate bis November 2026",
+      "fr": "Inflation globale sur les douze mois à fin novembre 2026",
+      "en": "Headline inflation over the twelve months to November 2026"
+     },
+     "quelle": "https://ionnews.mu/inflation-lipc-grimpe-en-novembre-la-biere-et-les-credits-immobiliers-pesent-davantage/"
+    },
+    {
+     "wert": {
+      "de": "5 %",
+      "fr": "5 %",
+      "en": "5%"
+     },
+     "text": {
+      "de": "Leitzins seit November 2026",
+      "fr": "Taux directeur depuis novembre 2026",
+      "en": "Key rate since November 2026"
+     },
+     "quelle": "https://ionnews.mu/les-clients-ressentiront-la-hausse-du-taux-dinteret-sur-les-prets-bancaires-a-la-fin-du-mois-de-novembre/"
+    },
+    {
+     "wert": {
+      "de": "rund 5,5 %",
+      "fr": "environ 5,5 %",
+      "en": "around 5.5%"
+     },
+     "text": {
+      "de": "Prognose der Bank of Mauritius für 2027",
+      "fr": "Prévision de la Banque de Maurice pour 2027",
+      "en": "Bank of Mauritius forecast for 2027"
+     },
+     "quelle": "https://ionnews.mu/rapport-sur-la-politique-monetaire-la-bom-prevoit-une-inflation-globale-de-55-en-2027/"
+    },
+    {
+     "wert": {
+      "de": "Rs 77,70",
+      "fr": "Rs 77,70",
+      "en": "Rs 77.70"
+     },
+     "text": {
+      "de": "Preis für einen Liter Benzin (Diesel: Rs 78,35)",
+      "fr": "Prix du litre d’essence (gazole : Rs 78,35)",
+      "en": "Price of a litre of petrol (diesel: Rs 78.35)"
+     },
+     "quelle": "https://www.lemauricien.com/le-mauricien/apec-des-milliards-en-subventions-mais-les-consommateurs-continuent-de-souffrir/726393/"
+    },
+    {
+     "wert": {
+      "de": "−3,4 %",
+      "fr": "−3,4 %",
+      "en": "−3.4%"
+     },
+     "text": {
+      "de": "Wertverlust der Rupie zum US-Dollar, Januar bis November 2026",
+      "fr": "Recul de la roupie face au dollar, de janvier à novembre 2026",
+      "en": "Fall of the rupee against the US dollar, January to November 2026"
+     },
+     "quelle": "https://defimedia.info/face-ses-pairs-africains-maurice-sa-monnaie-plie-sa-bourse-en-recul"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": "%",
+     "titel": {
+      "de": "Inflation nach Kalenderjahr",
+      "fr": "Inflation par année civile",
+      "en": "Inflation by calendar year"
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "10,8 %",
+       "fr": "10,8 %",
+       "en": "10.8%"
+      },
+      "text": {
+       "de": "Höchstwert 2022",
+       "fr": "sommet de 2022",
+       "en": "peak in 2022"
+      }
+     },
+     "werte": [
+      {
+       "wert": 10.8,
+       "hervor": true,
+       "label": {
+        "de": "2022",
+        "fr": "2022",
+        "en": "2022"
+       }
+      },
+      {
+       "wert": 7.0,
+       "label": {
+        "de": "2023",
+        "fr": "2023",
+        "en": "2023"
+       }
+      },
+      {
+       "wert": 3.6,
+       "label": {
+        "de": "2024",
+        "fr": "2024",
+        "en": "2024"
+       }
+      },
+      {
+       "wert": 3.7,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       }
+      }
+     ],
+     "quelle": "Statistics Mauritius"
+    },
+    {
+     "art": "balken",
+     "einheit": "%",
+     "titel": {
+      "de": "Teuerung im Jahresvergleich",
+      "fr": "Inflation sur un an",
+      "en": "Year-on-year inflation"
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "6,5 %",
+       "fr": "6,5 %",
+       "en": "6.5%"
+      },
+      "text": {
+       "de": "im November 2026",
+       "fr": "en novembre 2026",
+       "en": "in November 2026"
+      }
+     },
+     "werte": [
+      {
+       "wert": 4.0,
+       "label": {
+        "de": "Nov. 2025",
+        "fr": "nov. 2025",
+        "en": "Nov 2025"
+       }
+      },
+      {
+       "wert": 4.9,
+       "label": {
+        "de": "Aug. 2026",
+        "fr": "août 2026",
+        "en": "Aug 2026"
+       }
+      },
+      {
+       "wert": 6.4,
+       "label": {
+        "de": "Okt. 2026",
+        "fr": "oct. 2026",
+        "en": "Oct 2026"
+       }
+      },
+      {
+       "wert": 6.5,
+       "hervor": true,
+       "label": {
+        "de": "Nov. 2026",
+        "fr": "nov. 2026",
+        "en": "Nov 2026"
+       }
+      }
+     ],
+     "quelle": "Statistics Mauritius (ION News, L’Express)"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Wie hoch fällt die Teuerung im Dezember aus? Die Zahlen werden Anfang Januar 2027 erwartet.",
+     "fr": "À combien s’établira l’inflation de décembre ? Les chiffres sont attendus début janvier 2027.",
+     "en": "What will December inflation be? The figures are expected in early January 2027."
+    },
+    {
+     "de": "Hebt die Bank of Mauritius den Leitzins 2027 weiter an?",
+     "fr": "La Banque de Maurice relèvera-t-elle encore son taux directeur en 2027 ?",
+     "en": "Will the Bank of Mauritius raise its key rate further in 2027?"
+    },
+    {
+     "de": "Werden die Subventionen ausgeweitet oder anders ausgerichtet?",
+     "fr": "Les subventions seront-elles élargies ou mieux ciblées ?",
+     "en": "Will the subsidies be widened or retargeted?"
+    },
+    {
+     "de": "Wie entwickeln sich Ölpreis, Fracht und Rupie?",
+     "fr": "Comment évolueront le pétrole, le fret et la roupie ?",
+     "en": "How will oil, freight and the rupee develop?"
+    }
+   ],
    "themen": [
     "inflation-zinsen",
     "treibstoff-steuern-subventionen",
     "geld-im-umlauf"
    ],
-   "rhythmus": null,
-   "vorgeschlagen": "2026-12-25T11:36:00+04:00"
+   "stichworte": [
+    "Inflation",
+    "Teuerung",
+    "Rupie",
+    "Leitzins",
+    "Subventionen",
+    "roupie",
+    "vie chère",
+    "prix",
+    "cost of living",
+    "key rate"
+   ],
+   "quellen": [
+    {
+     "name": "Statistics Mauritius – CPI 2025",
+     "url": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1906/CPI_Year%2025_160126.pdf"
+    },
+    {
+     "name": "ION News – Preise November 2026",
+     "url": "https://ionnews.mu/inflation-lipc-grimpe-en-novembre-la-biere-et-les-credits-immobiliers-pesent-davantage/"
+    },
+    {
+     "name": "ION News – Geldpolitik-Bericht",
+     "url": "https://ionnews.mu/rapport-sur-la-politique-monetaire-la-bom-prevoit-une-inflation-globale-de-55-en-2027/"
+    },
+    {
+     "name": "ION News – Bankzinsen",
+     "url": "https://ionnews.mu/les-clients-ressentiront-la-hausse-du-taux-dinteret-sur-les-prets-bancaires-a-la-fin-du-mois-de-novembre/"
+    },
+    {
+     "name": "allAfrica / L’Express – Hypothekenzinsen",
+     "url": "https://fr.allafrica.com/stories/202611250719.html"
+    },
+    {
+     "name": "allAfrica / L’Express – PMSD",
+     "url": "https://fr.allafrica.com/stories/202612070468.html"
+    },
+    {
+     "name": "Le Mauricien – APEC",
+     "url": "https://www.lemauricien.com/le-mauricien/apec-des-milliards-en-subventions-mais-les-consommateurs-continuent-de-souffrir/726393/"
+    },
+    {
+     "name": "Le Mauricien – Price Stabilisation Fund",
+     "url": "https://www.lemauricien.com/actualites/societe/pnq-subventions-sur-les-produits-essentiels-plus-de-rs-710-millions-deja-decaissees-rs-366-m-en-attente-de-paiement/712011/"
+    },
+    {
+     "name": "Défi Media – Treibstoffsteuern",
+     "url": "https://defimedia.info/carburants-letat-encaisse-rs-33-milliards-de-taxes-et-debourse-plus-dun-milliard-en-subventions"
+    },
+    {
+     "name": "Défi Media – Rupie und Börse",
+     "url": "https://defimedia.info/face-ses-pairs-africains-maurice-sa-monnaie-plie-sa-bourse-en-recul"
+    }
+   ]
   }
- ]
+ ],
+ "vorschlaege": []
 }
