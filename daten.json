@@ -1,8 +1,128 @@
 {
  "schema": 1,
- "stand": "2026-12-25T11:36:00+04:00",
- "laeufe": 169,
+ "stand": "2026-12-25T15:53:00+04:00",
+ "laeufe": 170,
  "topics": [
+  {
+   "id": "gefaengniswaerter-drogen",
+   "rubrik": "justiz",
+   "titel": "Gefängniswärter mit Drogen festgenommen",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T14:53:00+04:00",
+   "aktualisiert": "2026-12-25T14:53:00+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-25T14:53:00+04:00",
+     "nurDatum": false,
+     "titel": "Gefängniswärter mit Drogen festgenommen",
+     "text": "Ein Gefängniswärter ist am Freitag festgenommen worden. Er soll versucht haben, Drogen in das Gefängnis von Grande-Rivière-Nord-Ouest zu bringen. Bei ihm wurden Cannabis, Haschisch und synthetische Cannabinoide gefunden, außerdem Tabak und rund 16.000 Rupien.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/grno-un-gardien-de-prison-arrete-pour-une-tentative-presumee-dintroduction-de-drogue"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Un gardien de prison arrêté avec de la drogue",
+       "text": "Un gardien de prison a été arrêté vendredi. Il est soupçonné d’avoir tenté d’introduire de la drogue à la prison de Grande-Rivière-Nord-Ouest. Du cannabis, de la résine et des cannabinoïdes synthétiques ont été trouvés sur lui, ainsi que du tabac et environ Rs 16 000."
+      },
+      "en": {
+       "titel": "Prison officer arrested with drugs",
+       "text": "A prison officer was arrested on Friday, suspected of trying to smuggle drugs into Grande-Rivière-Nord-Ouest prison. Cannabis, cannabis resin and synthetic cannabinoids were found, along with tobacco and about Rs 16,000."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ein Gefängniswärter ist festgenommen worden. Er soll versucht haben, Drogen in das Gefängnis von Grande-Rivière-Nord-Ouest zu bringen. Gefunden wurden mehrere Sorten Drogen und Tabak. Außerdem hatte er rund 16.000 Rupien bei sich.",
+       "stichpunkte": [
+        "Festnahme am Freitag",
+        "Mehrere Drogen und Tabak gefunden",
+        "Rund Rs 16.000 sichergestellt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un gardien de prison a été arrêté. Il aurait voulu introduire de la drogue à la prison de Grande-Rivière-Nord-Ouest. Plusieurs types de drogue et du tabac ont été saisis. Il avait aussi environ 16 000 roupies sur lui.",
+       "stichpunkte": [
+        "Arrestation vendredi",
+        "Plusieurs drogues et du tabac saisis",
+        "Environ Rs 16 000 saisies"
+       ]
+      },
+      "en": {
+       "sprechtext": "A prison officer has been arrested. The officer is suspected of trying to bring drugs into Grande-Rivière-Nord-Ouest prison. Several types of drugs and tobacco were found. About 16,000 rupees were also seized.",
+       "stichpunkte": [
+        "Arrest on Friday",
+        "Several drugs and tobacco found",
+        "About Rs 16,000 seized"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cannabis-fracht-indien",
+   "rubrik": "justiz",
+   "titel": "Zoll findet 101 Kilo Cannabis in Holztischen aus Indien",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T11:50:00+04:00",
+   "aktualisiert": "2026-12-25T11:50:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-25T11:50:00+04:00",
+     "nurDatum": false,
+     "titel": "Zoll findet 101 Kilo Cannabis in Holztischen aus Indien",
+     "text": "Der Zoll auf Mauritius hat 101 Kilo Cannabis entdeckt. Die Drogen steckten in Holztischen, die aus Indien geliefert wurden. Ihr Wert wird auf 300 Millionen Rupien geschätzt. Die Drogenpolizei ADSU nahm zwei Verdächtige fest, nach weiteren wird gesucht.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/saisie-de-101-kg-de-cannabis-en-provenance-de-linde-deux-suspects-arretes"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "101 kg de cannabis cachés dans des tables venues d’Inde",
+       "text": "La douane mauricienne a découvert 101 kg de cannabis dissimulés dans des tables en bois expédiées d’Inde. La valeur est estimée à Rs 300 millions. L’ADSU a arrêté deux suspects ; d’autres sont recherchés."
+      },
+      "en": {
+       "titel": "Customs find 101 kg of cannabis in wooden tables from India",
+       "text": "Customs officers in Mauritius have found 101 kg of cannabis hidden in wooden tables shipped from India. Its value is estimated at Rs 300 million. The drug squad ADSU arrested two suspects and is looking for others."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Zoll auf Mauritius hat 101 Kilo Cannabis sichergestellt. Die Drogen waren in Holztischen aus Indien versteckt. Ihr Wert wird auf 300 Millionen Rupien geschätzt. Zwei Verdächtige wurden festgenommen, nach weiteren wird gesucht.",
+       "stichpunkte": [
+        "101 kg Cannabis in Holztischen versteckt",
+        "Geschätzter Wert: Rs 300 Millionen",
+        "2 Festnahmen, weitere Verdächtige gesucht"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La douane mauricienne a saisi 101 kilos de cannabis. La drogue était cachée dans des tables en bois venues d’Inde. Sa valeur est estimée à 300 millions de roupies. Deux suspects ont été arrêtés, d’autres sont recherchés.",
+       "stichpunkte": [
+        "101 kg de cannabis dans des tables en bois",
+        "Valeur estimée : Rs 300 millions",
+        "2 arrestations, d’autres suspects recherchés"
+       ]
+      },
+      "en": {
+       "sprechtext": "Customs in Mauritius have seized 101 kilos of cannabis. The drugs were hidden in wooden tables from India. Their value is estimated at 300 million rupees. Two suspects were arrested and others are being sought.",
+       "stichpunkte": [
+        "101 kg of cannabis hidden in wooden tables",
+        "Estimated value: Rs 300 million",
+        "2 arrests, more suspects sought"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "fussball-u14-maedchen-seychellen",
    "rubrik": "sport",
@@ -1227,13 +1347,61 @@
   {
    "id": "loehne-la-tour-koenig",
    "rubrik": "soziales",
-   "titel": "La Tour Koenig: Rund 500 Beschäftigte sollen auf Lohn und Bonus warten",
+   "titel": "Real Garments: Lohn und Bonus sollen am 29. Dezember kommen",
    "status": "aktiv",
    "erstellt": "2026-12-24T14:28:00+04:00",
-   "aktualisiert": "2026-12-24T14:28:00+04:00",
+   "aktualisiert": "2026-12-25T14:58:00+04:00",
    "ort": "La Tour Koenig",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-25T14:58:00+04:00",
+     "nurDatum": false,
+     "titel": "Real Garments: Lohn und Bonus sollen am 29. Dezember kommen",
+     "text": "Die 523 Beschäftigten der Textilfabrik Real Garments in La Tour Koenig sollen ihren Lohn und den Jahresbonus am Dienstag, 29. Dezember, bekommen. Das hat die Firmenleitung dem Anwalt Rama Valayden zugesagt. Er will den Fall begleiten, bis das Geld tatsächlich gezahlt ist.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/real-garments-limited-les-523-employes-devraient-etre-payes-mardi"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Real Garments : salaires et boni promis pour le 29 décembre",
+       "text": "Les 523 employés de l’usine textile Real Garments, à La Tour Koenig, devraient recevoir leur salaire et leur boni de fin d’année le mardi 29 décembre. La direction l’a assuré à l’avocat Rama Valayden, qui suivra le dossier jusqu’au paiement effectif."
+      },
+      "en": {
+       "titel": "Real Garments: wages and bonus promised for 29 December",
+       "text": "The 523 employees of the Real Garments textile factory in La Tour Koenig are due to receive their wages and year-end bonus on Tuesday 29 December. Management gave this assurance to lawyer Rama Valayden, who intends to follow the case until the money is actually paid."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Beschäftigten der Textilfabrik Real Garments in La Tour Koenig sollen am 29. Dezember bezahlt werden. Das hat die Firmenleitung zugesagt. Es geht um Lohn und Jahresbonus für 523 Menschen. Zuvor hatte ein Anwalt den Arbeitsminister um Hilfe gebeten.",
+       "stichpunkte": [
+        "Zahlung für den 29. Dezember zugesagt",
+        "523 Beschäftigte betroffen",
+        "Es geht um Lohn und Jahresbonus"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les employés de l’usine textile Real Garments, à La Tour Koenig, devraient être payés le 29 décembre. La direction s’y est engagée. Salaires et boni de 523 personnes sont en jeu. Auparavant, un avocat avait sollicité l’aide du ministre du Travail.",
+       "stichpunkte": [
+        "Paiement promis pour le 29 décembre",
+        "523 employés concernés",
+        "Salaire et boni de fin d’année"
+       ]
+      },
+      "en": {
+       "sprechtext": "Workers at the Real Garments textile factory in La Tour Koenig are due to be paid on 29 December. Management has promised this. It concerns wages and year-end bonuses for 523 people. Earlier, a lawyer had asked the labour minister for help.",
+       "stichpunkte": [
+        "Payment promised for 29 December",
+        "523 employees affected",
+        "Wages and year-end bonus"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T14:28:00+04:00",
      "nurDatum": false,
@@ -2722,13 +2890,80 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Ministerium: kein landesweiter Stromausfall, CEB baut stärkere Transformatoren ein",
+   "titel": "Strom: CEB rechnet mit genug Reserve bis Jahresende",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-24T15:46:00+04:00",
+   "aktualisiert": "2026-12-25T14:59:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-25T14:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Strom: CEB rechnet mit genug Reserve bis Jahresende",
+     "text": "Der Versorger CEB hält die Stromversorgung bis Jahresende für gesichert, solange kein großer Generator ausfällt. 660 Megawatt stehen bereit, verbraucht werden in der Spitze rund 600. An Heiligabend lag der Höchstwert bei 565,7 Megawatt. Weil Betriebe schließen, dürfte die Nachfrage sinken. Im Januar kann sie wieder steigen.\n\nProbleme machen örtliche Transformatoren: Laut CEB gab es Hunderte Überlastungen durch Klimaanlagen. Der Versorger rät, Klimageräte auf 24 bis 26 Grad einzustellen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/electricite-60-megawatts-de-reserve-pour-passer-le-cap-des-fetes"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/demande-en-electricite-le-ceb-face-une-situation-delicate-avec-des-pics-de-consommation-eleves"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Électricité : le CEB s’attend à une réserve suffisante jusqu’à la fin de l’année",
+       "text": "Le CEB estime que l’alimentation est assurée jusqu’à la fin de l’année, tant qu’aucun gros moteur ne tombe en panne. 660 MW sont disponibles pour une demande de pointe d’environ 600 MW. Le 24 décembre, le pic a été de 565,7 MW. La fermeture d’entreprises devrait réduire la demande, qui pourrait remonter en janvier.\n\nLe problème vient des transformateurs locaux : selon le CEB, des centaines de surcharges ont été causées par les climatiseurs. Il conseille de les régler entre 24 et 26 °C."
+      },
+      "en": {
+       "titel": "Electricity: CEB expects enough reserve until year-end",
+       "text": "Electricity supplier CEB believes supply is secure until the end of the year, provided no large generator fails. 660 MW are available, against peak demand of around 600 MW. On Christmas Eve the peak was 565.7 MW. With businesses closing, demand should fall, but it could rise again in January.\n\nLocal transformers are the problem: according to the CEB there have been hundreds of overloads caused by air conditioning. It advises setting units to 24 to 26°C."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bis zum Jahresende soll der Strom auf Mauritius reichen. Das sagt der Versorger CEB. Die Reserve liegt bei rund 60 Megawatt. Schwierig ist es bei örtlichen Transformatoren, dort gab es Hunderte Überlastungen. Zuvor waren am Mittwochabend mehrere Regionen ohne Strom.",
+       "stichpunkte": [
+        "Rund 60 Megawatt Reserve bis Jahresende",
+        "Hunderte überlastete Transformatoren",
+        "Klimageräte auf 24 bis 26 °C einstellen",
+        "Im Januar kann der Verbrauch wieder steigen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’électricité devrait suffire à Maurice jusqu’à la fin de l’année. C’est ce qu’affirme le CEB. La réserve est d’environ 60 mégawatts. La difficulté vient des transformateurs locaux, avec des centaines de surcharges. Auparavant, plusieurs régions avaient été privées de courant mercredi soir.",
+       "stichpunkte": [
+        "Environ 60 MW de réserve jusqu’à fin décembre",
+        "Des centaines de transformateurs surchargés",
+        "Régler les climatiseurs entre 24 et 26 °C",
+        "La demande pourrait remonter en janvier"
+       ]
+      },
+      "en": {
+       "sprechtext": "There should be enough electricity in Mauritius until the end of the year. That is what the supplier CEB says. The reserve is about 60 megawatts. The difficulty lies with local transformers, where there have been hundreds of overloads. Earlier, several areas had lost power on Wednesday evening.",
+       "stichpunkte": [
+        "About 60 MW in reserve until year-end",
+        "Hundreds of overloaded transformers",
+        "Set air conditioners to 24 to 26°C",
+        "Demand could rise again in January"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "565,7 MW",
+       "fr": "565,7 MW",
+       "en": "565.7 MW"
+      },
+      "text": {
+       "de": "Stromnachfrage auf Mauritius, Spitze an Heiligabend um 19:30 Uhr",
+       "fr": "pic de la demande d’électricité à Maurice le 24 décembre à 19 h 30",
+       "en": "peak electricity demand in Mauritius on 24 December at 7:30 pm"
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T15:46:00+04:00",
      "nurDatum": false,
@@ -5860,7 +6095,8 @@
     }
    ],
    "gewicht": 5,
-   "ort": "Mauritius"
+   "ort": "Mauritius",
+   "dossier": "inflation-rupie"
   },
   {
    "id": "itu-rat",
@@ -6785,12 +7021,126 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-23T10:06:00+04:00",
+   "aktualisiert": "2026-12-25T12:59:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Reservoirs sinken schneller: La Ferme könnte Anfang Januar unter 20 Prozent fallen",
+   "titel": "Stauseen nur noch zu 40,4 Prozent gefüllt, Mare-aux-Vacoas unter 30 Prozent",
    "updates": [
+    {
+     "zeit": "2026-12-25T12:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Stauseen nur noch zu 40,4 Prozent gefüllt, Mare-aux-Vacoas unter 30 Prozent",
+     "text": "Die sieben großen Stauseen auf Mauritius waren am 24. Dezember zusammen nur noch zu 40,4 Prozent gefüllt. Ein Jahr zuvor waren es 65,8 Prozent, üblich sind zu dieser Zeit 51,7 Prozent. Der größte, Mare-aux-Vacoas, ist auf 29,5 Prozent gefallen.\n\nIn einigen Regionen wird das Wasser bereits abwechselnd verteilt. Der Versorger CWA will Ausfälle über die Feiertage möglichst vermeiden und bittet, auf unnötigen Verbrauch zu verzichten.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/les-reservoirs-setablissent-en-moyenne-a-404-mare-aux-vacoas-sous-la-barre-des-30/"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/secheresse-le-reservoir-de-mare-aux-vacoas-passe-295"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Réservoirs à 40,4 %, Mare-aux-Vacoas sous les 30 %",
+       "text": "Les sept grands réservoirs de Maurice n’étaient plus remplis qu’à 40,4 % au 24 décembre. Un an plus tôt, le niveau était de 65,8 % ; la moyenne pour la saison est de 51,7 %. Le plus important, Mare-aux-Vacoas, est tombé à 29,5 %.\n\nDans certaines régions, l’eau est déjà distribuée en alternance. La CWA veut éviter autant que possible les coupures pendant les fêtes et demande de renoncer aux usages non essentiels."
+      },
+      "en": {
+       "titel": "Reservoirs down to 40.4%, Mare-aux-Vacoas below 30%",
+       "text": "The seven main reservoirs in Mauritius were only 40.4% full in total on 24 December. A year earlier the figure was 65.8%, and 51.7% is normal for the time of year. The largest, Mare-aux-Vacoas, has dropped to 29.5%.\n\nIn some areas, water is already being supplied in rotation. The water authority CWA wants to avoid cuts over the holidays as far as possible and asks people to do without non-essential use."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Stauseen auf Mauritius leeren sich weiter. Mare-aux-Vacoas, der wichtigste, ist nur noch zu 29,5 Prozent gefüllt. In einigen Regionen wird das Wasser abwechselnd verteilt. Der Versorger CWA will Ausfälle über die Feiertage möglichst vermeiden. Bereits am 22. Dezember hatte der Premierminister vor weiteren Einschränkungen gewarnt.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas nur noch zu 29,5 % gefüllt",
+        "Wasser wird teils abwechselnd verteilt",
+        "CWA will Ausfälle an den Feiertagen vermeiden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les réservoirs de Maurice continuent de se vider. Mare-aux-Vacoas, le plus important, n’est plus rempli qu’à 29,5 pour cent. Dans certaines régions, l’eau est distribuée en alternance. La CWA veut éviter autant que possible les coupures pendant les fêtes. Déjà le 22 décembre, le Premier ministre avait évoqué de nouvelles restrictions.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas rempli à 29,5 % seulement",
+        "Distribution alternée dans certaines régions",
+        "La CWA veut éviter les coupures durant les fêtes"
+       ]
+      },
+      "en": {
+       "sprechtext": "Reservoirs in Mauritius continue to empty. Mare-aux-Vacoas, the most important, is only 29.5 per cent full. In some areas, water is supplied in rotation. The water authority CWA wants to avoid cuts over the holidays as far as possible. Already on 22 December, the prime minister had warned of further restrictions.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas only 29.5% full",
+        "Rotating supply in some areas",
+        "CWA aims to avoid cuts over the holidays"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "40,4 %",
+       "fr": "40,4 %",
+       "en": "40.4%"
+      },
+      "text": {
+       "de": "Füllstand der sieben Hauptreservoirs auf Mauritius am 24. Dezember",
+       "fr": "de remplissage des sept principaux réservoirs au 24 décembre",
+       "en": "fill level of the seven main reservoirs in Mauritius, 24 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand der Stauseen am 24. Dezember",
+       "fr": "Remplissage des réservoirs au 24 décembre",
+       "en": "Reservoir levels on 24 December"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "40,4 %",
+        "fr": "40,4 %",
+        "en": "40.4%"
+       },
+       "text": {
+        "de": "Füllstand der sieben Hauptreservoirs auf Mauritius am 24. Dezember",
+        "fr": "de remplissage des sept principaux réservoirs au 24 décembre",
+        "en": "fill level of the seven main reservoirs in Mauritius, 24 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 40.4,
+        "hervor": true,
+        "label": {
+         "de": "2026",
+         "fr": "2026",
+         "en": "2026"
+        }
+       },
+       {
+        "wert": 65.8,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       },
+       {
+        "wert": 51.7,
+        "label": {
+         "de": "Üblicher Wert",
+         "fr": "Moyenne saisonnière",
+         "en": "Seasonal average"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "Water Resources Commission"
+     }
+    },
     {
      "zeit": "2026-12-23T10:06:00+04:00",
      "nurDatum": false,
@@ -12017,7 +12367,8 @@
       }
      }
     }
-   ]
+   ],
+   "dossier": "inflation-rupie"
   },
   {
    "id": "dorfratswahlen",
@@ -12861,13 +13212,117 @@
   {
    "id": "blaue-wirtschaft",
    "rubrik": "wirtschaft",
-   "titel": "Nationale Strategie für die blaue Wirtschaft 2026–2035 vorgestellt",
-   "status": "archiv",
+   "titel": "Blaue Wirtschaft: Regierung plant 325 Millionen Dollar Investitionen",
+   "status": "aktiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
-   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-25T13:00:00+04:00",
    "ort": "Mauritius",
-   "gewicht": 3,
+   "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-25T13:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Blaue Wirtschaft: Regierung plant 325 Millionen Dollar Investitionen",
+     "text": "Minister Arvin Boolell hat eine Strategie für die Meereswirtschaft bis 2035 vorgestellt. Sie enthält 124 Empfehlungen, soll 325 Millionen US-Dollar kosten und rund 2 Milliarden Dollar einbringen. Der Anteil an der Wirtschaftsleistung soll von heute 10,2 auf 25 Prozent steigen.\n\nEs geht unter anderem um Fischerei, Häfen, Meerestourismus und Energie aus dem Meer. Ein neuer nationaler Rat soll die Umsetzung steuern, ein Gesetz ist in Vorbereitung.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/economie-bleue-des-investissements-de-325-m-pour-des-revenus-de-2-milliards/726397/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Économie bleue : 325 millions de dollars d’investissements prévus",
+       "text": "Le ministre Arvin Boolell a présenté une stratégie pour l’économie bleue jusqu’en 2035. Elle comporte 124 recommandations, coûterait 325 millions de dollars et devrait rapporter environ 2 milliards de dollars. La part du secteur dans le PIB doit passer de 10,2 % à 25 %.\n\nElle concerne notamment la pêche, les ports, le tourisme maritime et l’énergie tirée de l’océan. Un conseil national pilotera la mise en œuvre et une loi est en préparation."
+      },
+      "en": {
+       "titel": "Blue economy: government plans 325 million dollars of investment",
+       "text": "Minister Arvin Boolell has presented a strategy for the ocean economy to 2035. It contains 124 recommendations, is expected to cost 325 million US dollars and to bring in around 2 billion dollars. The sector’s share of GDP is to rise from 10.2% today to 25%.\n\nIt covers fishing, ports, marine tourism and ocean energy, among other areas. A new national council will oversee implementation, and a law is being drafted."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius will mehr aus dem Meer machen. Die Regierung hat dafür eine Strategie bis 2035 vorgestellt. Geplant sind Investitionen von 325 Millionen US-Dollar. Im Mittelpunkt stehen Fischerei, Häfen, Tourismus und Energie. Bisher trägt der Bereich gut 10 Prozent zur Wirtschaft bei.",
+       "stichpunkte": [
+        "Kosten: 325 Millionen US-Dollar",
+        "124 Empfehlungen, neuer nationaler Rat",
+        "Fischerei, Häfen, Tourismus, Energie",
+        "Eigenes Gesetz in Vorbereitung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice veut mieux valoriser l’océan. Le gouvernement a présenté une stratégie jusqu’en 2035. Des investissements de 325 millions de dollars sont prévus. La pêche, les ports, le tourisme et l’énergie sont au centre du plan. Jusqu’ici, le secteur représente un peu plus de 10 pour cent de l’économie.",
+       "stichpunkte": [
+        "Coût : 325 millions de dollars",
+        "124 recommandations, un conseil national",
+        "Pêche, ports, tourisme, énergie",
+        "Une loi en préparation"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius wants to make more of the ocean. The government has presented a strategy to 2035. Investment of 325 million US dollars is planned. The focus is on fishing, ports, tourism and energy. Previously, the sector has contributed just over 10 per cent of the economy.",
+       "stichpunkte": [
+        "Cost: 325 million US dollars",
+        "124 recommendations, new national council",
+        "Fishing, ports, tourism, energy",
+        "Dedicated law being drafted"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "10,2 %",
+       "fr": "10,2 %",
+       "en": "10.2%"
+      },
+      "text": {
+       "de": "Anteil der Meereswirtschaft an der Wirtschaft von Mauritius",
+       "fr": "part de l’économie bleue dans le PIB de Maurice",
+       "en": "share of the ocean economy in the GDP of Mauritius"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Anteil an der Wirtschaftsleistung",
+       "fr": "Part dans le PIB",
+       "en": "Share of GDP"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "10,2 %",
+        "fr": "10,2 %",
+        "en": "10.2%"
+       },
+       "text": {
+        "de": "Anteil der Meereswirtschaft an der Wirtschaft von Mauritius",
+        "fr": "part de l’économie bleue dans le PIB de Maurice",
+        "en": "share of the ocean economy in the GDP of Mauritius"
+       }
+      },
+      "werte": [
+       {
+        "wert": 10.2,
+        "hervor": true,
+        "label": {
+         "de": "Heute",
+         "fr": "Aujourd’hui",
+         "en": "Today"
+        }
+       },
+       {
+        "wert": 25,
+        "label": {
+         "de": "Ziel bis 2035",
+         "fr": "Objectif d’ici 2035",
+         "en": "Target by 2035"
+        }
+       }
+      ],
+      "quelle": "Arvin Boolell"
+     }
+    },
     {
      "zeit": "2026-12-16T12:00:00+04:00",
      "nurDatum": true,
@@ -13157,13 +13612,61 @@
   {
    "id": "tamarind-falls-pumpstopp",
    "rubrik": "umwelt",
-   "titel": "Tamarind Falls: Pumpen laufen wieder, mehr Wasser für Plaines Wilhems",
+   "titel": "Tamarind Falls: Verbraucherschützer verlangt Belege für sauberes Wasser",
    "status": "aktiv",
    "erstellt": "2026-12-17T12:00:00+04:00",
-   "aktualisiert": "2026-12-24T15:46:00+04:00",
+   "aktualisiert": "2026-12-25T12:18:00+04:00",
    "ort": "Black River",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-25T12:18:00+04:00",
+     "nurDatum": false,
+     "titel": "Tamarind Falls: Verbraucherschützer verlangt Belege für sauberes Wasser",
+     "text": "Der Verbraucherschützer Suttyhudeo Tengur fordert wissenschaftliche Nachweise, dass das Wasser von Tamarind Falls unbedenklich ist. Eine neue Entnahmestelle allein schließe Gefahren nicht aus. Gewöhnliche Filter entfernten im Wasser gelöste Giftstoffe von Blaualgen nicht unbedingt.\n\nDas Ministerium hatte erklärt, Analysen hätten die Eignung des Wassers bestätigt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/tamarind-falls-suttyhudeo-tengur-reclame-des-preuves-scientifiques-avant-toute-reprise-du-pompage/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Tamarind Falls : un défenseur des consommateurs réclame des preuves",
+       "text": "Suttyhudeo Tengur, défenseur des consommateurs, demande des preuves scientifiques que l’eau de Tamarind Falls est sans danger. Selon lui, déplacer le point de captage n’écarte pas tous les risques et une filtration classique n’élimine pas forcément les toxines de cyanobactéries dissoutes.\n\nLe ministère avait indiqué que des analyses confirmaient que l’eau était exploitable."
+      },
+      "en": {
+       "titel": "Tamarind Falls: consumer advocate demands proof water is safe",
+       "text": "Consumer advocate Suttyhudeo Tengur is calling for scientific proof that water from Tamarind Falls is safe. Moving the intake point does not rule out every risk, he argues, and ordinary filters do not necessarily remove dissolved toxins from blue-green algae.\n\nThe ministry had said that tests confirmed the water could be used."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ein Verbraucherschützer verlangt Belege, dass das Wasser von Tamarind Falls sicher ist. Eine neue Entnahmestelle reiche dafür nicht aus. Gewöhnliche Filter entfernten Giftstoffe von Blaualgen nicht unbedingt. Zuvor hatte das Ministerium erklärt, Analysen hätten die Eignung des Wassers bestätigt.",
+       "stichpunkte": [
+        "Forderung nach wissenschaftlichen Nachweisen",
+        "Filter entfernen Algengifte nicht unbedingt",
+        "Ministerium verweist auf eigene Analysen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un défenseur des consommateurs réclame des preuves que l’eau de Tamarind Falls est sûre. Un nouveau point de captage ne suffit pas, dit-il. Une filtration classique n’éliminerait pas forcément les toxines des cyanobactéries. Auparavant, le ministère avait affirmé que des analyses confirmaient la qualité de l’eau.",
+       "stichpunkte": [
+        "Demande de preuves scientifiques",
+        "Les filtres n’éliminent pas toujours les toxines",
+        "Le ministère s’appuie sur ses analyses"
+       ]
+      },
+      "en": {
+       "sprechtext": "A consumer advocate is demanding proof that water from Tamarind Falls is safe. A new intake point is not enough, he says. Ordinary filters do not necessarily remove toxins from blue-green algae. Earlier, the ministry had said tests confirmed the water was suitable.",
+       "stichpunkte": [
+        "Call for scientific proof",
+        "Filters may not remove algae toxins",
+        "Ministry points to its own tests"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T15:46:00+04:00",
      "nurDatum": false,
@@ -14025,13 +14528,76 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Weihnachtstag mit bis zu 37 Grad, Schauer im Süden und nachts im Norden",
+   "titel": "38 Grad in Riche-Terre: heißer als jeder Tag im Jahr 2025",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-25T06:13:00+04:00",
+   "aktualisiert": "2026-12-25T11:59:00+04:00",
    "ort": "Port-Louis",
-   "gewicht": 4,
+   "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-25T11:59:00+04:00",
+     "nurDatum": false,
+     "titel": "38 Grad in Riche-Terre: heißer als jeder Tag im Jahr 2025",
+     "text": "In Riche-Terre sind an Heiligabend 38 Grad gemessen worden. Das ist mehr als der Höchstwert des gesamten Jahres 2025, der bei 36,9 Grad lag. Am Champ-de-Mars waren es 37 Grad, in Rivière-Noire 36 Grad. Am kühlsten blieb Grand-Bassin mit 29 Grad.\n\nDie hohe Luftfeuchtigkeit macht die Hitze für den Körper belastender, weil Schweiß schlechter verdunstet. Bis Samstag soll es so bleiben.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/fortes-chaleurs-38-degc-riche-terre-lhumidite-accentue-linconfort"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "38 °C à Riche-Terre : plus chaud que le record de 2025",
+       "text": "Le 24 décembre, 38 °C ont été relevés à Riche-Terre. C’est plus que le maximum de toute l’année 2025, qui était de 36,9 °C. Il a fait 37 °C au Champ-de-Mars et 36 °C à Rivière-Noire. Grand-Bassin est resté le plus frais avec 29 °C.\n\nL’humidité rend la chaleur plus pénible pour le corps, car la sueur s’évapore moins bien. Ces conditions devraient durer jusqu’à samedi."
+      },
+      "en": {
+       "titel": "38°C at Riche-Terre: hotter than any day in 2025",
+       "text": "On Christmas Eve, 38°C was recorded at Riche-Terre. That is higher than the maximum for the whole of 2025, which was 36.9°C. Champ-de-Mars reached 37°C and Rivière-Noire 36°C. Grand-Bassin stayed coolest at 29°C.\n\nHigh humidity makes the heat harder on the body because sweat evaporates less well. Conditions are expected to stay this way until Saturday."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Riche-Terre ist es an Heiligabend 38 Grad heiß geworden. So warm war es im ganzen Jahr 2025 nirgends auf Mauritius. Am Champ-de-Mars wurden 37 Grad gemessen. Die feuchte Luft macht die Hitze noch belastender. Bereits am 22. Dezember hatte es in Riche-Terre 36,9 Grad gegeben.",
+       "stichpunkte": [
+        "38 °C in Riche-Terre am 24. Dezember",
+        "Höchstwert 2025 lag bei 36,9 °C",
+        "Hohe Luftfeuchtigkeit belastet den Körper",
+        "Hitze hält bis Samstag an"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Il a fait 38 degrés à Riche-Terre la veille de Noël. Maurice n’avait pas connu une telle température de toute l’année 2025. Au Champ-de-Mars, 37 degrés ont été relevés. L’humidité rend la chaleur encore plus pénible. Déjà le 22 décembre, il avait fait 36,9 degrés à Riche-Terre.",
+       "stichpunkte": [
+        "38 °C à Riche-Terre le 24 décembre",
+        "Le maximum de 2025 était de 36,9 °C",
+        "L’humidité rend la chaleur plus pénible",
+        "La chaleur persiste jusqu’à samedi"
+       ]
+      },
+      "en": {
+       "sprechtext": "It was 38 degrees at Riche-Terre on Christmas Eve. Nowhere in Mauritius was that hot at any time in 2025. Champ-de-Mars recorded 37 degrees. The humid air makes the heat even harder to bear. Already on 22 December, Riche-Terre had reached 36.9 degrees.",
+       "stichpunkte": [
+        "38°C at Riche-Terre on 24 December",
+        "The 2025 maximum was 36.9°C",
+        "High humidity strains the body",
+        "Heat continues until Saturday"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "38 °C",
+       "fr": "38 °C",
+       "en": "38°C"
+      },
+      "text": {
+       "de": "wurden am 24. Dezember in Riche-Terre gemessen",
+       "fr": "relevés à Riche-Terre le 24 décembre",
+       "en": "recorded at Riche-Terre on 24 December"
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T06:13:00+04:00",
      "nurDatum": false,
@@ -15198,7 +15764,8 @@
       }
      }
     }
-   ]
+   ],
+   "dossier": "inflation-rupie"
   }
  ],
  "videos": [
@@ -15250,10 +15817,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-25T11:36:00+04:00",
-  "de": "Am heißen Weihnachtstag haben auf Mauritius die meisten Tankstellen und viele Läden geöffnet, rund 14.250 Beschäftigte des Staates sind im Dienst. Der Verbraucherverband APEC kritisiert, dass die Kaufkraft trotz Subventionen weiter sinkt. Die Ergebnisse der SC-Prüfungen erscheinen am 14. Januar.",
-  "fr": "En ce jour de Noël très chaud, la plupart des stations-service et de nombreux magasins sont ouverts à Maurice ; environ 14 250 agents publics sont en service. L’association de consommateurs APEC déplore la baisse du pouvoir d’achat malgré les subventions. Les résultats du SC seront publiés le 14 janvier.",
-  "en": "On a hot Christmas Day, most petrol stations and many shops in Mauritius are open, and about 14,250 public employees are on duty. Consumer association APEC says purchasing power is still falling despite subsidies. SC exam results will be published on 14 January."
+  "zeit": "2026-12-25T15:53:00+04:00",
+  "de": "Die Stauseen auf Mauritius sind nur noch zu 40,4 Prozent gefüllt, Mare-aux-Vacoas ist unter 30 Prozent gefallen. In Riche-Terre wurden an Heiligabend 38 Grad gemessen, mehr als an jedem Tag des Jahres 2025. Der CEB rechnet bis Jahresende mit genug Strom, örtlich sind aber viele Transformatoren überlastet.",
+  "fr": "Les réservoirs de Maurice ne sont plus remplis qu’à 40,4 % et Mare-aux-Vacoas est passé sous les 30 %. Il a fait 38 °C à Riche-Terre le 24 décembre, plus que n’importe quel jour de 2025. Le CEB prévoit assez d’électricité jusqu’à la fin de l’année, mais de nombreux transformateurs locaux sont surchargés.",
+  "en": "Reservoirs in Mauritius are only 40.4% full, and Mare-aux-Vacoas has fallen below 30%. Riche-Terre recorded 38°C on Christmas Eve, more than on any day in 2025. The CEB expects enough electricity until the end of the year, but many local transformers are overloaded."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-18T21:35:00+04:00",
