@@ -300,6 +300,9 @@ python3 lernvideo_pruefen.py wortsync --video <name> --sprache <de|en|fr> [--zei
 - **Untertitel:** Der Workflow lädt keine Untertitel hoch (der Upload per API bräuchte `youtube.force-ssl`, das dem
   Zugang fehlt), und die SRT-Dateien werden dem Herausgeber nicht mitgeliefert (Entscheidung vom 26.12.2026). Sie
   entstehen weiter beim Rendern und liegen im Artefakt `lernvideo-<name>` des Laufs, falls sie doch gebraucht werden.
+- Videos löschen (nur auf ausdrücklichen Wunsch des Herausgebers, endgültig): erst mit `nur_sichtbarkeit=true` und
+  `sichtbarkeit=private` auf privat stellen, dann den Workflow mit `loeschen=<id>,<id>` starten. Das Skript löscht nur
+  Videos, die auf privat stehen.
 - Sichtbarkeit nachträglich ändern: `nur_sichtbarkeit=true` mit `sichtbarkeit=…` (rendert nicht, lädt nichts neu, setzt
   Sichtbarkeit und Vorschaubild).
 - **YouTube-Upload-Limit** (HTTP 400 `uploadLimitExceeded`): Der Kanal darf nur etwa 10 Videos in 24 Stunden

@@ -8,6 +8,7 @@ Bereits hochgeladene Titel werden übersprungen (nur das Vorschaubild wird aufge
 
     python lernvideo_upload.py --video wasser --ausgabe <ordner> [--sprachen de,en,fr] [--sichtbarkeit public]
     python lernvideo_upload.py --video wasser --ausgabe . --sichtbarkeit public --nur-sichtbarkeit   # nur veröffentlichen
+    python lernvideo_upload.py --loeschen <id>,<id>   # private Videos endgültig löschen
 """
 
 from __future__ import annotations
@@ -82,21 +83,49 @@ def lade_hoch(yt, ordner: Path, sprache: str, vorhanden: dict[str, str], sichtba
     return video_id
 
 
+def loesche(yt, video_ids: list[str]) -> int:
+    """Löscht einzelne Videos endgültig – nur solche, die schon auf „privat“ stehen (Schutz vor Versehen)."""
+    fehler = 0
+    for video_id in video_ids:
+        try:
+            treffer = mit_wiederholung(lambda: yt.videos().list(part='snippet,status', id=video_id)).get('items', [])
+            if not treffer:
+                print(f'  {video_id}: nicht gefunden (schon gelöscht?)')
+                continue
+            titel, stand = treffer[0]['snippet']['title'], treffer[0]['status']['privacyStatus']
+            if stand != 'private':
+                print(f'  {video_id}: NICHT gelöscht, steht auf {stand} („{titel}“) – erst auf privat stellen', file=sys.stderr)
+                fehler += 1
+                continue
+            mit_wiederholung(lambda: yt.videos().delete(id=video_id))
+            print(f'  {video_id}: gelöscht („{titel}“)')
+        except Exception as f:  # noqa: BLE001 – die übrigen trotzdem versuchen
+            print(f'  {video_id}: FEHLER {f}', file=sys.stderr)
+            fehler += 1
+    return 1 if fehler else 0
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--ausgabe', required=True, type=Path)
+    p.add_argument('--ausgabe', type=Path)
     p.add_argument('--sprachen', default='de,en,fr')
     p.add_argument('--video', default='wasser', help='Modul in lernvideos/')
     p.add_argument('--sichtbarkeit', choices=['private', 'unlisted', 'public'], default='public')
     p.add_argument('--nur-sichtbarkeit', action='store_true',
                    help='nichts hochladen, nur die Sichtbarkeit der vorhandenen Videos setzen')
+    p.add_argument('--loeschen', default='',
+                   help='nichts hochladen: diese Video-IDs (kommagetrennt) endgültig löschen, nur wenn sie privat sind')
     a = p.parse_args()
+    if not a.loeschen and not a.ausgabe:
+        p.error('--ausgabe fehlt')
     global VIDEO
     VIDEO = importlib.import_module(f'lernvideos.{a.video}')
     if not all(os.environ.get(k) for k in ('YT_CLIENT_ID', 'YT_CLIENT_SECRET', 'YT_REFRESH_TOKEN')):
         print('YouTube-Zugang nicht eingerichtet – Upload übersprungen.')
         return 0
     yt = dienst()
+    if a.loeschen:
+        return loesche(yt, [v.strip() for v in a.loeschen.split(',') if v.strip()])
     vorhanden = vorhandene_uploads(yt)
     fehler = []
     for sprache in [s.strip() for s in a.sprachen.split(',') if s.strip()]:
