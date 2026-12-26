@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-25T21:37:00+04:00",
- "laeufe": 172,
+ "stand": "2026-12-26T06:06:00+04:00",
+ "laeufe": 173,
  "topics": [
+  {
+   "id": "politik-rueckblick-2026",
+   "rubrik": "politik",
+   "titel": "Rückblick 2026: Bérenger verlässt die Regierung, neuer Oppositionsführer",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T05:00:00+04:00",
+   "aktualisiert": "2026-12-26T05:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-26T05:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Rückblick 2026: Bérenger verlässt die Regierung, neuer Oppositionsführer",
+     "text": "2026 war in der Politik von Mauritius ein bewegtes Jahr. Am 20. März trat Vize-Premierminister Paul Bérenger nach Streit mit Premierminister Navin Ramgoolam zurück. Auch Joanna Bérenger gab ihr Amt als Junior-Ministerin für Umwelt auf. Im Juli verlor Sydney Pierre den Posten als Junior-Minister für Tourismus, nachdem er gegen Teile der Rentenreform gestimmt hatte.\n\nIn der Opposition übernahm Chetan Baboolall im August die Führung von Joe Lesjongard. Zur Opposition gehören im Parlament derzeit sieben Abgeordnete.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/retrospective-echiquier-politique-entre-cassure-du-mmm-demissions-report-des-elections-villageoises-et-scandales-politiques/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rétrospective 2026 : départ de Bérenger, nouveau chef de l’opposition",
+       "text": "L’année 2026 a été mouvementée pour la politique mauricienne. Le 20 mars, le vice-Premier ministre Paul Bérenger a démissionné après des désaccords avec le Premier ministre Navin Ramgoolam. Joanna Bérenger a également quitté son poste de Junior Minister à l’Environnement. En juillet, Sydney Pierre a perdu celui de Junior Minister au Tourisme après avoir voté contre des dispositions de la réforme des pensions.\n\nDans l’opposition, Chetan Baboolall a succédé en août à Joe Lesjongard. Elle compte actuellement sept députés."
+      },
+      "en": {
+       "titel": "2026 in review: Bérenger leaves government, new opposition leader",
+       "text": "2026 was an eventful year in Mauritian politics. On 20 March, Deputy Prime Minister Paul Bérenger resigned after disagreements with Prime Minister Navin Ramgoolam. Joanna Bérenger also stepped down as Junior Minister for the Environment. In July, Sydney Pierre lost the post of Junior Minister for Tourism after voting against parts of the pension reform.\n\nIn the opposition, Chetan Baboolall took over as leader from Joe Lesjongard in August. The opposition currently has seven members of parliament."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "2026 hat sich in der Politik von Mauritius viel verändert. Im März trat Vize-Premierminister Paul Bérenger zurück. Im Juli verlor ein Junior-Minister sein Amt, weil er gegen Teile der Rentenreform gestimmt hatte. Seit August führt Chetan Baboolall die Opposition. Sie hat derzeit sieben Abgeordnete.",
+       "stichpunkte": [
+        "März: Paul Bérenger tritt zurück",
+        "Juli: Junior-Minister Sydney Pierre entlassen",
+        "August: Chetan Baboolall führt die Opposition",
+        "7 Abgeordnete in der Opposition"
+       ]
+      },
+      "fr": {
+       "sprechtext": "En 2026, beaucoup de choses ont changé dans la politique mauricienne. En mars, le vice-Premier ministre Paul Bérenger a démissionné. En juillet, un Junior Minister a perdu son poste pour avoir voté contre des dispositions de la réforme des pensions. Depuis août, Chetan Baboolall dirige l’opposition. Elle compte sept députés.",
+       "stichpunkte": [
+        "Mars : démission de Paul Bérenger",
+        "Juillet : Sydney Pierre révoqué",
+        "Août : Chetan Baboolall dirige l’opposition",
+        "7 députés dans l’opposition"
+       ]
+      },
+      "en": {
+       "sprechtext": "A lot changed in Mauritian politics in 2026. In March, Deputy Prime Minister Paul Bérenger resigned. In July, a junior minister lost his post for voting against parts of the pension reform. Since August, Chetan Baboolall has led the opposition. It currently has seven members of parliament.",
+       "stichpunkte": [
+        "March: Paul Bérenger resigns",
+        "July: Junior Minister Sydney Pierre dismissed",
+        "August: Chetan Baboolall leads the opposition",
+        "7 opposition members of parliament"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "cannabis-la-nicoliere",
    "rubrik": "justiz",
@@ -14752,13 +14815,73 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "38 Grad in Riche-Terre: heißer als jeder Tag im Jahr 2025",
+   "titel": "Samstag etwas weniger heiß: bis zu 36 Grad und örtlich Schauer",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-25T11:59:00+04:00",
+   "aktualisiert": "2026-12-26T05:30:00+04:00",
    "ort": "Port-Louis",
-   "gewicht": 5,
+   "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-26T05:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Samstag etwas weniger heiß: bis zu 36 Grad und örtlich Schauer",
+     "text": "Die Hitze auf Mauritius lässt am 26. Dezember leicht nach. An der Küste werden 33 bis 36 Grad erwartet, im zentralen Hochland 29 bis 31 Grad. Das sind noch rund 3 Grad mehr als üblich. Am Vormittag kann es im Osten und im Hochland regnen, am Nachmittag im Westen und Südwesten.\n\nAußerhalb der Riffe bleibt die See rau, mit Wellen von 1,50 Metern.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/la-meteo-de-ce-samedi-26-decembre/726637/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Samedi un peu moins chaud : jusqu’à 36 °C et averses locales",
+       "text": "La chaleur baisse légèrement à Maurice ce 26 décembre. On attend 33 à 36 °C sur le littoral et 29 à 31 °C sur le plateau central, soit encore environ 3 °C de plus que la normale. Des averses sont possibles le matin à l’est et sur le plateau, l’après-midi à l’ouest et au sud-ouest.\n\nAu-delà des récifs, la mer reste agitée, avec des vagues de 1,50 mètre."
+      },
+      "en": {
+       "titel": "Saturday slightly less hot: up to 36°C and local showers",
+       "text": "The heat in Mauritius is easing slightly on 26 December. Highs of 33 to 36°C are expected on the coast and 29 to 31°C on the central plateau, still about 3°C above normal. Showers are possible in the east and on the plateau in the morning, and in the west and south-west in the afternoon.\n\nBeyond the reefs the sea remains rough, with waves of 1.5 metres."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Samstag wird es auf Mauritius etwas weniger heiß. An der Küste sind noch bis zu 36 Grad möglich, im Hochland bis zu 31 Grad. Dazu kommen örtliche Schauer, erst im Osten, später im Westen. Bereits am 24. Dezember waren in Riche-Terre 38 Grad gemessen worden.",
+       "stichpunkte": [
+        "Küste: 33 bis 36 °C, Hochland: 29 bis 31 °C",
+        "Rund 3 °C über den üblichen Werten",
+        "Vormittags Schauer im Osten, später im Westen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Samedi, il fera un peu moins chaud à Maurice. Jusqu’à 36 degrés restent possibles sur le littoral et 31 degrés sur le plateau central. Des averses locales sont attendues, d’abord à l’est, puis à l’ouest. Déjà le 24 décembre, 38 degrés avaient été relevés à Riche-Terre.",
+       "stichpunkte": [
+        "Littoral : 33 à 36 °C, plateau : 29 à 31 °C",
+        "Environ 3 °C au-dessus de la normale",
+        "Averses le matin à l’est, puis à l’ouest"
+       ]
+      },
+      "en": {
+       "sprechtext": "Saturday will be slightly less hot in Mauritius. Up to 36 degrees are still possible on the coast and up to 31 degrees on the plateau. Local showers are expected, first in the east and later in the west. Already on 24 December, 38 degrees had been recorded at Riche-Terre.",
+       "stichpunkte": [
+        "Coast: 33 to 36°C, plateau: 29 to 31°C",
+        "About 3°C above normal",
+        "Showers in the east first, later in the west"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "36 °C",
+       "fr": "36 °C",
+       "en": "36°C"
+      },
+      "text": {
+       "de": "sind am 26. Dezember laut Vorhersage an der Küste möglich",
+       "fr": "possibles sur le littoral le 26 décembre, selon la météo",
+       "en": "possible on the coast on 26 December, according to the forecast"
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T11:59:00+04:00",
      "nurDatum": false,
@@ -15459,7 +15582,7 @@
    "id": "starlink-mauritius",
    "rubrik": "wirtschaft",
    "titel": "Starlink im Gespräch mit der Regulierungsbehörde ICTA",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-22T21:59:00+04:00",
    "aktualisiert": "2026-12-22T21:59:00+04:00",
    "warTop": false,
@@ -15582,14 +15705,77 @@
   {
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
-   "titel": "Haushalte geben 2026 mehr aus, der Konsum wächst aber langsamer",
+   "titel": "Löhne steigen insgesamt um 7,9 Prozent, Textilindustrie schrumpft weiter",
    "status": "aktiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
-   "aktualisiert": "2026-12-24T16:00:00+04:00",
+   "aktualisiert": "2026-12-26T05:00:00+04:00",
    "warTop": false,
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-26T05:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Löhne steigen insgesamt um 7,9 Prozent, Textilindustrie schrumpft weiter",
+     "text": "Neue Einzelheiten zur Wirtschaft im Jahr 2026: Das Statistikamt schätzt die Wirtschaftsleistung auf 877,5 Milliarden Rupien, das sind 707.476 Rupien je Einwohner. Alle Löhne und Gehälter zusammen steigen um 7,9 Prozent auf 278,5 Milliarden Rupien.\n\nWachstum bringen vor allem Banken und Versicherungen sowie der Handel. Die Textilindustrie schrumpft dagegen um 7,9 Prozent. Der Bau wächst nur noch um 0,9 Prozent, nach 3,5 Prozent im Vorjahr.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/economie-croissance-de-3-cette-annee-contre-38-en-2025/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La masse salariale augmente de 7,9 %, le textile recule encore",
+       "text": "De nouveaux détails sur l’économie en 2026 : l’office des statistiques estime le PIB à Rs 877,5 milliards, soit Rs 707 476 par habitant. L’ensemble des salaires augmente de 7,9 %, à Rs 278,5 milliards.\n\nLa croissance vient surtout de la banque, de l’assurance et du commerce. Le textile recule en revanche de 7,9 %. La construction ne progresse plus que de 0,9 %, contre 3,5 % en 2025."
+      },
+      "en": {
+       "titel": "Total wages up 7.9%, textile industry keeps shrinking",
+       "text": "New details on the economy in 2026: the statistics office estimates GDP at Rs 877.5 billion, or Rs 707,476 per person. Total wages and salaries are rising by 7.9% to Rs 278.5 billion.\n\nGrowth comes mainly from banking, insurance and trade. The textile industry, by contrast, is shrinking by 7.9%. Construction is growing by only 0.9%, after 3.5% the year before."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Löhne auf Mauritius steigen in diesem Jahr insgesamt um 7,9 Prozent. Das schätzt das Statistikamt. Wachstum bringen vor allem Banken, Versicherungen und der Handel. Die Textilindustrie schrumpft, und der Bau wächst kaum noch. Zuvor hatte das Amt für 2026 ein Wirtschaftswachstum von 3 Prozent vorhergesagt.",
+       "stichpunkte": [
+        "Lohnsumme steigt auf 278,5 Milliarden Rupien",
+        "Banken, Versicherungen und Handel treiben an",
+        "Textilindustrie: minus 7,9 %",
+        "Bau wächst nur noch um 0,9 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’ensemble des salaires à Maurice augmente de 7,9 pour cent cette année. C’est l’estimation de l’office des statistiques. La croissance vient surtout de la banque, de l’assurance et du commerce. Le textile recule et la construction ne progresse presque plus. Auparavant, l’office avait prévu une croissance de 3 pour cent pour 2026.",
+       "stichpunkte": [
+        "Masse salariale : Rs 278,5 milliards",
+        "Banque, assurance et commerce tirent l’économie",
+        "Textile : -7,9 %",
+        "La construction ne progresse que de 0,9 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "Total wages in Mauritius are rising by 7.9 per cent this year. That is the estimate of the statistics office. Growth comes mainly from banking, insurance and trade. The textile industry is shrinking, and construction is barely growing. Earlier, the office had forecast economic growth of 3 per cent for 2026.",
+       "stichpunkte": [
+        "Total wages rise to Rs 278.5 billion",
+        "Banking, insurance and trade drive growth",
+        "Textile industry: down 7.9%",
+        "Construction grows by only 0.9%"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "707.476 Rs",
+       "fr": "707 476 Rs",
+       "en": "Rs 707,476"
+      },
+      "text": {
+       "de": "Wirtschaftsleistung je Einwohner auf Mauritius, Schätzung für 2026",
+       "fr": "PIB par habitant à Maurice, estimation pour 2026",
+       "en": "GDP per person in Mauritius, estimate for 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T16:00:00+04:00",
      "nurDatum": false,
@@ -16041,10 +16227,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-25T21:37:00+04:00",
-  "de": "Die Hitze hält auf Mauritius bis Samstag an, an Heiligabend wurden in Riche-Terre 38 Grad gemessen. Die Stauseen sind nur noch zu 40,4 Prozent gefüllt, Mare-aux-Vacoas ist unter 30 Prozent gefallen. Der CEB rechnet bis Jahresende mit genug Strom, bittet aber weiter um sparsamen Verbrauch am Abend.",
-  "fr": "La chaleur persiste à Maurice jusqu’à samedi ; 38 °C ont été relevés à Riche-Terre le 24 décembre. Les réservoirs ne sont plus remplis qu’à 40,4 % et Mare-aux-Vacoas est passé sous les 30 %. Le CEB prévoit assez d’électricité jusqu’à la fin de l’année, mais demande toujours de limiter la consommation le soir.",
-  "en": "The heat in Mauritius will last until Saturday; 38°C was recorded at Riche-Terre on Christmas Eve. Reservoirs are only 40.4% full, and Mare-aux-Vacoas has fallen below 30%. The CEB expects enough electricity until the end of the year but still asks people to save power in the evening."
+  "zeit": "2026-12-26T06:06:00+04:00",
+  "de": "Die Hitze lässt auf Mauritius leicht nach, an der Küste sind heute noch bis zu 36 Grad möglich. Die Stauseen waren am 24. Dezember nur noch zu 40,4 Prozent gefüllt, der Aufruf zum Wassersparen gilt weiter. Laut Statistikamt steigen die Löhne 2026 insgesamt um 7,9 Prozent, die Textilindustrie schrumpft.",
+  "fr": "La chaleur baisse légèrement à Maurice, avec encore jusqu’à 36 °C possibles sur le littoral aujourd’hui. Au 24 décembre, les réservoirs n’étaient plus remplis qu’à 40,4 % et l’appel à économiser l’eau reste valable. Selon l’office des statistiques, la masse salariale augmente de 7,9 % en 2026 tandis que le textile recule.",
+  "en": "The heat in Mauritius is easing slightly, though up to 36°C is still possible on the coast today. Reservoirs were only 40.4% full on 24 December, and the call to save water still stands. According to the statistics office, total wages are rising by 7.9% in 2026 while the textile industry shrinks."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
