@@ -17590,54 +17590,7 @@
    "dossier": "inflation-rupie"
   }
  ],
- "videos": [
-  {
-   "id": "kanal-lexpress",
-   "beschreibung": "Videos der Tageszeitung L'Express.",
-   "datumText": "Kanal · laufend aktualisiert",
-   "dauerhaft": true,
-   "hinzugefuegt": "2026-11-26T22:00:00+04:00",
-   "i18n": {
-    "en": {
-     "beschreibung": "Videos from the daily L'Express.",
-     "datumText": "Channel · continuously updated",
-     "titel": "l'express"
-    },
-    "fr": {
-     "beschreibung": "Les vidéos du quotidien L'Express.",
-     "datumText": "Chaîne · mise à jour continue",
-     "titel": "l'express"
-    }
-   },
-   "quelle": "YouTube · Kanal",
-   "reihenfolge": 7,
-   "titel": "l'express",
-   "url": "https://www.youtube.com/@lexpressmu"
-  },
-  {
-   "id": "kanal-mbc",
-   "beschreibung": "Alle Nachrichtensendungen der MBC, auch auf Kreol.",
-   "datumText": "Kanal · laufend aktualisiert",
-   "dauerhaft": true,
-   "hinzugefuegt": "2026-11-26T22:00:00+04:00",
-   "i18n": {
-    "en": {
-     "beschreibung": "All MBC news programmes, also in Kreol.",
-     "datumText": "Channel · continuously updated",
-     "titel": "MBC Online"
-    },
-    "fr": {
-     "beschreibung": "Tous les journaux de la MBC, aussi en kreol.",
-     "datumText": "Chaîne · mise à jour continue",
-     "titel": "MBC Online"
-    }
-   },
-   "quelle": "YouTube · Kanal",
-   "reihenfolge": 6,
-   "titel": "MBC Online",
-   "url": "https://www.youtube.com/@MBCOnlineMauritius/streams"
-  }
- ],
+ "videos": [],
  "einleitung": {
   "zeit": "2026-12-26T17:22:00+04:00",
   "de": "Auf Mauritius bleibt es bis zum Jahresende heiß, am Sonntag sind bis zu 35 Grad möglich. In der Wasserkrise wächst die Kritik an undichten Leitungen. Die Finanzaufsicht FSC warnt vor Cyberangriffen, und beim Finanzdienstleister CIM sind Kundendaten entwendet worden.",
