@@ -60,7 +60,7 @@ export function schlankeDaten(daten: ZeitungDaten, sprache: Sprache): ZeitungDat
   return {
     ...daten,
     themen: daten.themen.map((t) => (Number.isFinite(stand) ? startThema(t, sprache, stand) : schlankesThema(t, sprache))),
-    videos: daten.videos.map((v) => nurSprache(v, sprache)),
+    videos: [], // werden nirgends mehr angezeigt
   };
 }
 

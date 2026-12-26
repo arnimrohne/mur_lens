@@ -29,7 +29,6 @@ export interface OberflaechenTexte {
   sendungAbo: string;
   inseln: Record<InselId, string>;
   sendungAboHinweis: string;
-  datumUnbekannt: string;
   archiv: string;
   archivHinweis: (anzahl: number) => string;
   stand: (zeit: string) => string;
@@ -127,7 +126,6 @@ const de: OberflaechenTexte = {
   inseln: { mauritius: 'Mauritius', rodrigues: 'Rodrigues', reunion: 'La Réunion' },
   sendungAbo: 'Abonnieren Sie unsere Nachrichtensendung auf YouTube',
   sendungAboHinweis: 'Mittwochs und freitags die wichtigsten Meldungen auf Deutsch',
-  datumUnbekannt: 'Datum unbekannt',
   archiv: 'Archiv',
   archivHinweis: (n) => `${n} ältere Themen · seit 3 Tagen ohne neue Meldung`,
   stand: (zeit) => `Stand ${zeit} Uhr (Ortszeit Mauritius)`,
@@ -228,7 +226,6 @@ const fr: OberflaechenTexte = {
   inseln: { mauritius: 'Maurice', rodrigues: 'Rodrigues', reunion: 'La Réunion' },
   sendungAbo: 'Abonnez-vous à notre journal sur YouTube',
   sendungAboHinweis: "L'essentiel de l'actualité le mercredi et le vendredi, en français",
-  datumUnbekannt: 'date inconnue',
   archiv: 'Archives',
   archivHinweis: (n) => `${n} sujets plus anciens · sans nouvelle depuis 3 jours`,
   stand: (zeit) => `Mis à jour le ${zeit} (heure de Maurice)`,
@@ -329,7 +326,6 @@ const en: OberflaechenTexte = {
   inseln: { mauritius: 'Mauritius', rodrigues: 'Rodrigues', reunion: 'Réunion' },
   sendungAbo: 'Subscribe to our news bulletin on YouTube',
   sendungAboHinweis: 'The main stories every Wednesday and Friday, in English',
-  datumUnbekannt: 'date unknown',
   archiv: 'Archive',
   archivHinweis: (n) => `${n} older stories · no news for 3 days`,
   stand: (zeit) => `Updated ${zeit} (Mauritius time)`,

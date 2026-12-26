@@ -238,8 +238,6 @@
 .gazet .gz-archiv-eintrag a.gz-zu-titel { color: var(--titel); text-decoration: none; }
 .gazet .gz-archiv-eintrag a.gz-zu-titel:hover { color: var(--lagoon); text-decoration: underline; }
 
-/* Fremde Videos: ruhige Fläche in Tinte statt bunter Verläufe */
-.gz-video-flaeche { background: var(--band); }
 
 /* ---------- Wetter ---------- */
 .gz-start > .gz-wetter { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 24px 56px; align-items: center; margin-top: 88px; padding: 32px 40px; border-radius: var(--radius); background: var(--sand); }
