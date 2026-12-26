@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-26T10:10:00+04:00",
+ "stand": "2026-12-26T12:40:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -4946,7 +4946,7 @@
   {
    "id": "inflation-rupie",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-25T12:40:00+04:00",
+   "stand": "2026-12-26T12:40:00+04:00",
    "titel": {
     "de": "Preise, Inflation und Rupie",
     "fr": "Prix, inflation et roupie",
@@ -4963,9 +4963,9 @@
     "en": "Mauritius imports many of its goods and its energy. When oil and freight become dearer or the rupee loses value, it shows up in fuel, transport and food.\n\nStatistics Mauritius publishes new figures every month. They affect interest rates, loan repayments, wage talks and the debate over subsidies."
    },
    "entwicklung": {
-    "de": "Die Gesamtinflation im Kalenderjahr erreichte 2022 mit 10,8 Prozent einen Höhepunkt. Danach sank sie auf 7,0 Prozent (2023) und 3,6 Prozent (2024); 2025 waren es 3,7 Prozent.\n\n2026 zog die Teuerung wieder an. Laut Geldpolitik-Bericht der Bank of Mauritius kommen die Spannungen vor allem von außen: Die Konflikte im Nahen Osten verteuerten Öl und Fracht. Im Oktober lag die Teuerung bei Treibstoffen bei 17,5 Prozent im Jahresvergleich, bei Lebensmitteln bei 5,5 Prozent, auch wegen dürrebedingt teurerem Gemüse.\n\nDie Notenbank hob den Leitzins im Mai und im November an. Die Regierung setzt zusätzlich auf Subventionen für ausgewählte Grundprodukte. Von Juli bis September 2026 nahm der Staat rund 3,3 Milliarden Rupien an Steuern auf Diesel und Benzin ein und zahlte rund 1,06 Milliarden Rupien an Subventionen, unter anderem für Reis, Mehl und Flüssiggas.",
-    "fr": "L’inflation globale en année civile a culminé à 10,8 % en 2022. Elle est ensuite retombée à 7,0 % (2023) puis 3,6 % (2024), avant 3,7 % en 2025.\n\nEn 2026, la hausse des prix s’est de nouveau accélérée. Selon le rapport de politique monétaire de la Banque de Maurice, les tensions viennent surtout de l’extérieur : les conflits au Moyen-Orient ont renchéri le pétrole et le fret. En octobre, l’inflation sur un an atteignait 17,5 % pour les carburants et 5,5 % pour l’alimentation, notamment à cause de légumes plus chers en raison de la sécheresse.\n\nLa banque centrale a relevé son taux directeur en mai puis en novembre. Le gouvernement mise en outre sur des subventions ciblant des produits de base. De juillet à septembre 2026, l’État a encaissé environ Rs 3,3 milliards de taxes sur le gazole et l’essence et versé environ Rs 1,06 milliard de subventions, notamment sur le riz, la farine et le GPL.",
-    "en": "Calendar-year headline inflation peaked at 10.8% in 2022. It then fell to 7.0% (2023) and 3.6% (2024), and was 3.7% in 2025.\n\nIn 2026 price rises accelerated again. According to the Bank of Mauritius monetary policy report, the pressure comes mainly from outside: conflicts in the Middle East made oil and freight dearer. In October, year-on-year inflation was 17.5% for fuels and 5.5% for food, partly because drought made vegetables more expensive.\n\nThe central bank raised its key rate in May and again in November. The government also relies on subsidies for selected basic goods. From July to September 2026 the state collected about Rs 3.3 billion in taxes on diesel and petrol and paid about Rs 1.06 billion in subsidies, including on rice, flour and LPG."
+    "de": "Die Gesamtinflation im Kalenderjahr erreichte 2022 mit 10,8 Prozent einen Höhepunkt. Danach sank sie auf 7,0 Prozent (2023) und 3,6 Prozent (2024); 2025 waren es 3,7 Prozent.\n\n2026 zog die Teuerung wieder an. Laut Geldpolitik-Bericht der Bank of Mauritius kommen die Spannungen vor allem von außen: Die Konflikte im Nahen Osten verteuerten Öl und Fracht. Im Oktober lag die Teuerung bei Treibstoffen bei 17,5 Prozent im Jahresvergleich, bei Lebensmitteln bei 5,5 Prozent, auch wegen dürrebedingt teurerem Gemüse.\n\nDie Notenbank hob den Leitzins im Mai und im November an. Die Regierung setzt zusätzlich auf Subventionen für ausgewählte Grundprodukte. Von Juli bis September 2026 nahm der Staat rund 3,3 Milliarden Rupien an Steuern auf Diesel und Benzin ein und zahlte rund 1,06 Milliarden Rupien an Subventionen, unter anderem für Reis, Mehl und Flüssiggas.\n\nWie stark der Druck von außen ist, zeigen die Importpreise: Im dritten Quartal 2026 lagen sie laut Statistics Mauritius 20,5 Prozent über dem Vorjahr, bei Treibstoffen und Energie um 54,5 Prozent, bei eingeführten Lebensmitteln um 5,2 Prozent. Gegenüber dem zweiten Quartal sanken sie allerdings um 2,9 Prozent, vor allem weil Erdölprodukte billiger wurden.",
+    "fr": "L’inflation globale en année civile a culminé à 10,8 % en 2022. Elle est ensuite retombée à 7,0 % (2023) puis 3,6 % (2024), avant 3,7 % en 2025.\n\nEn 2026, la hausse des prix s’est de nouveau accélérée. Selon le rapport de politique monétaire de la Banque de Maurice, les tensions viennent surtout de l’extérieur : les conflits au Moyen-Orient ont renchéri le pétrole et le fret. En octobre, l’inflation sur un an atteignait 17,5 % pour les carburants et 5,5 % pour l’alimentation, notamment à cause de légumes plus chers en raison de la sécheresse.\n\nLa banque centrale a relevé son taux directeur en mai puis en novembre. Le gouvernement mise en outre sur des subventions ciblant des produits de base. De juillet à septembre 2026, l’État a encaissé environ Rs 3,3 milliards de taxes sur le gazole et l’essence et versé environ Rs 1,06 milliard de subventions, notamment sur le riz, la farine et le GPL.\n\nLes prix à l’importation montrent l’ampleur de la pression extérieure : au troisième trimestre 2026, selon Statistics Mauritius, ils dépassaient de 20,5 % ceux d’un an plus tôt, de 54,5 % pour les carburants et l’énergie et de 5,2 % pour les produits alimentaires. Par rapport au deuxième trimestre, ils ont toutefois reculé de 2,9 %, surtout grâce à la baisse des produits pétroliers.",
+    "en": "Calendar-year headline inflation peaked at 10.8% in 2022. It then fell to 7.0% (2023) and 3.6% (2024), and was 3.7% in 2025.\n\nIn 2026 price rises accelerated again. According to the Bank of Mauritius monetary policy report, the pressure comes mainly from outside: conflicts in the Middle East made oil and freight dearer. In October, year-on-year inflation was 17.5% for fuels and 5.5% for food, partly because drought made vegetables more expensive.\n\nThe central bank raised its key rate in May and again in November. The government also relies on subsidies for selected basic goods. From July to September 2026 the state collected about Rs 3.3 billion in taxes on diesel and petrol and paid about Rs 1.06 billion in subsidies, including on rice, flour and LPG.\n\nImport prices show how strong the outside pressure is: in the third quarter of 2026, according to Statistics Mauritius, they were 20.5% higher than a year earlier, 54.5% higher for fuels and energy and 5.2% for imported food. Compared with the second quarter, however, they fell by 2.9%, mainly because oil products became cheaper."
    },
    "chronik": [
     {
@@ -5058,6 +5058,19 @@
       "en": "For November, Statistics Mauritius reports year-on-year inflation of 6.5%."
      },
      "quelle": "https://ionnews.mu/inflation-lipc-grimpe-en-novembre-la-biere-et-les-credits-immobiliers-pesent-davantage/"
+    },
+    {
+     "datum": "22. Dez. 2026",
+     "datumI18n": {
+      "fr": "22 déc. 2026",
+      "en": "22 Dec 2026"
+     },
+     "text": {
+      "de": "Statistics Mauritius meldet für das dritte Quartal Importpreise 20,5 Prozent über dem Vorjahr.",
+      "fr": "Statistics Mauritius annonce pour le troisième trimestre des prix à l’importation en hausse de 20,5 % sur un an.",
+      "en": "Statistics Mauritius reports third-quarter import prices 20.5% higher than a year earlier."
+     },
+     "quelle": "https://ionnews.mu/importations-29-sur-un-trimestre-mais-205-sur-un-an-malgre-le-repit-des-carburants/"
     },
     {
      "datum": "25. Dez. 2026",
@@ -5156,16 +5169,16 @@
     },
     {
      "wert": {
-      "de": "4,5 %",
-      "fr": "4,5 %",
-      "en": "4.5%"
+      "de": "+20,5 %",
+      "fr": "+20,5 %",
+      "en": "+20.5%"
      },
      "text": {
-      "de": "Gesamtinflation über zwölf Monate bis November 2026",
-      "fr": "Inflation globale sur les douze mois à fin novembre 2026",
-      "en": "Headline inflation over the twelve months to November 2026"
+      "de": "Anstieg der Importpreise im 3. Quartal 2026 gegenüber dem Vorjahr",
+      "fr": "Hausse des prix à l’importation au 3e trimestre 2026 sur un an",
+      "en": "Rise in import prices in Q3 2026 year on year"
      },
-     "quelle": "https://ionnews.mu/inflation-lipc-grimpe-en-novembre-la-biere-et-les-credits-immobiliers-pesent-davantage/"
+     "quelle": "https://ionnews.mu/importations-29-sur-un-trimestre-mais-205-sur-un-an-malgre-le-repit-des-carburants/"
     },
     {
      "wert": {
@@ -5415,6 +5428,10 @@
     {
      "name": "Défi Media – Rupie und Börse",
      "url": "https://defimedia.info/face-ses-pairs-africains-maurice-sa-monnaie-plie-sa-bourse-en-recul"
+    },
+    {
+     "name": "ION News – Importpreise Q3 2026",
+     "url": "https://ionnews.mu/importations-29-sur-un-trimestre-mais-205-sur-un-an-malgre-le-repit-des-carburants/"
     }
    ]
   }
