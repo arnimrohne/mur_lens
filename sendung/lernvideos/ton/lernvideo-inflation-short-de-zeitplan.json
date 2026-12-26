@@ -1,0 +1,108 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.028344671201814,
+  "saetze": [
+   [
+    0.5,
+    3.228344671201814,
+    "Auf Mauritius steigen die Preise wieder schneller."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.028344671201814,
+  "dauer": 8.862222222222222,
+  "saetze": [
+   [
+    0.5,
+    3.8552834467120185,
+    "Im November lag die Teuerung bei 6,5 Prozent."
+   ],
+   [
+    4.655283446712018,
+    7.662267573696146,
+    "Ein Jahr zuvor waren es 4,0 Prozent."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 12.890566893424037,
+  "dauer": 8.218458049886621,
+  "saetze": [
+   [
+    0.5,
+    3.3676643990929707,
+    "Die Insel führt viele Waren und ihre Energie ein."
+   ],
+   [
+    4.1676643990929705,
+    7.418458049886621,
+    "Teures Öl und teure Fracht kommen deshalb direkt an."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 21.109024943310658,
+  "dauer": 6.552925170068027,
+  "saetze": [
+   [
+    0.5,
+    5.35297052154195,
+    "Im Oktober kosteten Treibstoffe 17,5 Prozent mehr als ein Jahr zuvor."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 27.661950113378683,
+  "dauer": 6.796734693877551,
+  "saetze": [
+   [
+    0.5,
+    5.596780045351474,
+    "Dazu hat die Rupie von Januar bis November 3,4 Prozent zum Dollar verloren."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 34.45868480725623,
+  "dauer": 4.817823129251701,
+  "saetze": [
+   [
+    0.5,
+    4.017823129251701,
+    "Die Notenbank hat den Leitzins auf 5 Prozent angehoben."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 39.27650793650793,
+  "dauer": 6.610975056689343,
+  "saetze": [
+   [
+    0.5,
+    5.411020408163266,
+    "Für 2027 erwartet sie rund 5,5 Prozent Inflation."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 45.88748299319728,
+  "dauer": 4.883718820861678,
+  "saetze": [
+   [
+    0.5,
+    3.4837641723356008,
+    "Mehr im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]

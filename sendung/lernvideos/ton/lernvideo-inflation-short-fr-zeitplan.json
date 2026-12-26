@@ -1,0 +1,108 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.655283446712018,
+  "saetze": [
+   [
+    0.5,
+    3.8552834467120185,
+    "À Maurice, les prix augmentent de nouveau plus vite."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.655283446712018,
+  "dauer": 9.628480725623582,
+  "saetze": [
+   [
+    0.5,
+    4.145532879818594,
+    "En novembre, l'inflation était de 6,5 pour cent."
+   ],
+   [
+    4.945532879818594,
+    8.428526077097505,
+    "Un an plus tôt, elle était de 4,0 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 14.283764172335601,
+  "dauer": 9.797414965986395,
+  "saetze": [
+   [
+    0.5,
+    4.366122448979592,
+    "L'île importe une grande partie de ses marchandises et son énergie."
+   ],
+   [
+    5.166122448979592,
+    8.997414965986394,
+    "Le pétrole et le fret plus chers se répercutent donc directement."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 24.081179138321996,
+  "dauer": 6.703854875283446,
+  "saetze": [
+   [
+    0.5,
+    5.50390022675737,
+    "En octobre, les carburants coûtaient 17,5 pour cent de plus qu'un an plus tôt."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 30.785034013605443,
+  "dauer": 7.156643990929705,
+  "saetze": [
+   [
+    0.5,
+    5.956689342403628,
+    "De plus, la roupie a perdu 3,4 pour cent face au dollar de janvier à novembre."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 37.94167800453515,
+  "dauer": 5.142902494331066,
+  "saetze": [
+   [
+    0.5,
+    4.342902494331066,
+    "La banque centrale a relevé son taux directeur à 5 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 43.08458049886622,
+  "dauer": 6.297505668934241,
+  "saetze": [
+   [
+    0.5,
+    5.097551020408163,
+    "Pour 2027, elle prévoit une inflation d'environ 5,5 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 49.38208616780045,
+  "dauer": 5.638367346938775,
+  "saetze": [
+   [
+    0.5,
+    4.238412698412699,
+    "Plus d'informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]
