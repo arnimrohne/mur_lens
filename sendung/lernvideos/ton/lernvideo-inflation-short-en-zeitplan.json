@@ -1,0 +1,108 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.980362811791383,
+  "saetze": [
+   [
+    0.5,
+    4.180362811791383,
+    "In Mauritius, prices are rising faster again."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.980362811791383,
+  "dauer": 9.605260770975057,
+  "saetze": [
+   [
+    0.5,
+    4.354512471655329,
+    "In November, inflation stood at 6.5 percent."
+   ],
+   [
+    5.1545124716553286,
+    8.405306122448978,
+    "A year earlier, it was 4.0 percent."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 14.58562358276644,
+  "dauer": 8.578367346938775,
+  "saetze": [
+   [
+    0.5,
+    3.762403628117914,
+    "The island imports many of its goods and its energy."
+   ],
+   [
+    4.562403628117914,
+    7.778367346938775,
+    "So costly oil and freight are felt directly."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 23.163990929705214,
+  "dauer": 6.390385487528345,
+  "saetze": [
+   [
+    0.5,
+    5.190430839002268,
+    "In October, fuel cost 17.5 percent more than a year earlier."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 29.55437641723356,
+  "dauer": 7.725532879818594,
+  "saetze": [
+   [
+    0.5,
+    6.525578231292517,
+    "On top of that, the rupee lost 3.4 percent against the dollar from January to November."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 37.27990929705216,
+  "dauer": 4.457913832199546,
+  "saetze": [
+   [
+    0.5,
+    3.6579138321995464,
+    "The central bank has raised its key rate to 5 percent."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 41.7378231292517,
+  "dauer": 6.680634920634921,
+  "saetze": [
+   [
+    0.5,
+    5.4806802721088435,
+    "For 2027, it expects inflation of around 5.5 percent."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 48.418458049886624,
+  "dauer": 5.266848072562358,
+  "saetze": [
+   [
+    0.5,
+    3.866893424036282,
+    "More in our explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]

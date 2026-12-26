@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Lädt ein Lernvideo „Gazet Morisyen erklärt“ (Modul in lernvideos/) auf YouTube hoch (Standard: öffentlich) – direkt in den Kanal, in keine Playlist.
-Setzt das Vorschaubild. Untertitel-Upload ist pausiert (UNTERTITEL_HOCHLADEN).
+Setzt das Vorschaubild. Untertitel werden nicht hochgeladen (dem Zugang fehlt die Berechtigung dafür).
 
 Zugangsdaten wie bei der Sendung aus YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (GitHub-Secrets).
 Bereits hochgeladene Titel werden übersprungen (nur das Vorschaubild wird aufgefrischt).
@@ -28,30 +28,6 @@ def beschreibung(m: dict) -> str:
     quellen = '\n'.join(f'- {name}: {url}' for name, url in VIDEO.QUELLEN)
     foto = f"\n\n{m['foto']}\n{VIDEO.FOTO_SEITE}" if m.get('foto') else ''
     return f"{m['text']}\n\n{m['quellen']}:\n{quellen}{foto}\n\n{m['ki']}"
-
-
-# Untertitel sind seit 27.12.2026 pausiert (Wunsch des Herausgebers): nicht hochladen, auch nicht in YouTube Studio.
-# Zum Wiederaufnehmen auf True setzen (der API-Zugang braucht dafür zusätzlich den Scope youtube.force-ssl).
-UNTERTITEL_HOCHLADEN = False
-
-
-def lade_untertitel(yt, video_id: str, srt: Path, sprache: str, name: str) -> None:
-    from googleapiclient.http import MediaFileUpload
-
-    if not srt.exists():
-        return
-    try:
-        vorhanden = mit_wiederholung(lambda: yt.captions().list(part='snippet', videoId=video_id))
-        if any(c['snippet']['language'] == sprache for c in vorhanden.get('items', [])):
-            print(f'  {sprache}: Untertitel schon vorhanden')
-            return
-        mit_wiederholung(lambda: yt.captions().insert(
-            part='snippet',
-            body={'snippet': {'videoId': video_id, 'language': sprache, 'name': name, 'isDraft': False}},
-            media_body=MediaFileUpload(str(srt), mimetype='application/octet-stream')))
-        print(f'  {sprache}: Untertitel hochgeladen')
-    except Exception as fehler:  # noqa: BLE001 – Untertitel lassen sich auch in YouTube Studio nachreichen
-        print(f'  {sprache}: Untertitel nicht hochgeladen ({fehler})')
 
 
 def status(sichtbarkeit: str) -> dict:
@@ -103,8 +79,6 @@ def lade_hoch(yt, ordner: Path, sprache: str, vorhanden: dict[str, str], sichtba
         video_id = antwort['id']
         print(f'  {sprache}: hochgeladen → https://youtu.be/{video_id} ({sichtbarkeit})')
     setze_vorschau(yt, video_id, ordner / f'vorschau-{sprache}.png', sprache)
-    if UNTERTITEL_HOCHLADEN:
-        lade_untertitel(yt, video_id, ordner / f"{m['datei']}.{sprache}.srt", sprache, m['untertitel'])
     return video_id
 
 
