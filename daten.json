@@ -1,8 +1,148 @@
 {
  "schema": 1,
- "stand": "2026-12-26T06:06:00+04:00",
- "laeufe": 173,
+ "stand": "2026-12-26T09:37:00+04:00",
+ "laeufe": 174,
  "topics": [
+  {
+   "id": "afrobarometer-sorgen",
+   "rubrik": "soziales",
+   "titel": "Umfrage: Hohe Preise und Drogen sind die größten Sorgen auf Mauritius",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T08:17:00+04:00",
+   "aktualisiert": "2026-12-26T08:17:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-26T08:17:00+04:00",
+     "nurDatum": false,
+     "titel": "Umfrage: Hohe Preise und Drogen sind die größten Sorgen auf Mauritius",
+     "text": "Was soll die Regierung zuerst lösen? 44 Prozent der Befragten auf Mauritius nennen die hohen Lebenshaltungskosten, 37 Prozent das Drogenproblem. Danach folgen Kriminalität und Sicherheit mit 27 Prozent. Das ergab eine Umfrage des Forschungsnetzes Afrobarometer aus der Runde 2024/2025.\n\nGute Noten gibt es für die Stromversorgung: 92 Prozent sind zufrieden. Mit dem Umgang der Regierung mit der Inflation sind es nur 14 Prozent.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/enquete-dafrobarometer-inflation-drogue-et-criminalite-ce-qui-est-reproche-au-gouvernement"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Sondage : vie chère et drogue, premières préoccupations à Maurice",
+       "text": "Que doit régler le gouvernement en premier ? À Maurice, 44 % des personnes interrogées citent le coût de la vie et 37 % la drogue. Viennent ensuite la criminalité et la sécurité, avec 27 %. C’est le résultat d’une enquête du réseau Afrobarometer menée en 2024/2025.\n\nLa fourniture d’électricité est bien notée : 92 % en sont satisfaits. Pour la gestion de l’inflation, ils ne sont que 14 %."
+      },
+      "en": {
+       "titel": "Survey: high prices and drugs are the biggest worries in Mauritius",
+       "text": "What should the government solve first? In Mauritius, 44% of those surveyed name the high cost of living and 37% the drug problem. Crime and security follow with 27%. This comes from a survey by the research network Afrobarometer from its 2024/2025 round.\n\nElectricity supply gets good marks: 92% are satisfied. Only 14% say the same about how the government handles inflation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Hohe Preise und Drogen machen den Menschen auf Mauritius die größten Sorgen. Das zeigt eine Umfrage des Netzwerks Afrobarometer. Mit der Stromversorgung waren bei der Befragung 92 Prozent zufrieden. Mit dem Kampf gegen die Inflation sind es nur 14 Prozent. Befragt wurde in den Jahren 2024 und 2025.",
+       "stichpunkte": [
+        "Größte Sorgen: Preise, Drogen, Kriminalität",
+        "92 % zufrieden mit der Stromversorgung",
+        "Nur 14 % zufrieden beim Thema Inflation",
+        "Umfrage aus den Jahren 2024/2025"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La vie chère et la drogue sont les premières préoccupations des Mauriciens. C’est ce que montre une enquête du réseau Afrobarometer. Lors du sondage, 92 pour cent étaient satisfaits de la fourniture d’électricité. Pour la lutte contre l’inflation, ils ne sont que 14 pour cent. L’enquête date de 2024 et 2025.",
+       "stichpunkte": [
+        "Principales inquiétudes : prix, drogue, criminalité",
+        "92 % satisfaits de l’électricité",
+        "Seulement 14 % satisfaits sur l’inflation",
+        "Enquête menée en 2024/2025"
+       ]
+      },
+      "en": {
+       "sprechtext": "High prices and drugs worry people in Mauritius the most. That is shown by a survey from the Afrobarometer network. At the time, 92 per cent were satisfied with electricity supply. Only 14 per cent were satisfied with the fight against inflation. The survey was carried out in 2024 and 2025.",
+       "stichpunkte": [
+        "Biggest worries: prices, drugs, crime",
+        "92% satisfied with electricity supply",
+        "Only 14% satisfied on inflation",
+        "Survey from 2024/2025"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "44 %",
+       "fr": "44 %",
+       "en": "44%"
+      },
+      "text": {
+       "de": "nennen hohe Preise als eines der drei größten Probleme (2024/2025)",
+       "fr": "citent la vie chère parmi les trois priorités (enquête 2024/2025)",
+       "en": "name high prices among their top three problems (2024/2025 survey)"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Die größten Probleme aus Sicht der Befragten",
+       "fr": "Les principaux problèmes selon les sondés",
+       "en": "Biggest problems according to respondents"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "44 %",
+        "fr": "44 %",
+        "en": "44%"
+       },
+       "text": {
+        "de": "nennen hohe Preise als eines der drei größten Probleme (2024/2025)",
+        "fr": "citent la vie chère parmi les trois priorités (enquête 2024/2025)",
+        "en": "name high prices among their top three problems (2024/2025 survey)"
+       }
+      },
+      "werte": [
+       {
+        "wert": 44,
+        "hervor": true,
+        "label": {
+         "de": "Lebenshaltungskosten",
+         "fr": "Coût de la vie",
+         "en": "Cost of living"
+        }
+       },
+       {
+        "wert": 37,
+        "label": {
+         "de": "Drogen",
+         "fr": "Drogue",
+         "en": "Drugs"
+        }
+       },
+       {
+        "wert": 27,
+        "label": {
+         "de": "Kriminalität",
+         "fr": "Criminalité",
+         "en": "Crime"
+        }
+       },
+       {
+        "wert": 22,
+        "label": {
+         "de": "Arbeitslosigkeit",
+         "fr": "Chômage",
+         "en": "Unemployment"
+        }
+       },
+       {
+        "wert": 20,
+        "label": {
+         "de": "Überschwemmungen",
+         "fr": "Inondations",
+         "en": "Flooding"
+        }
+       }
+      ],
+      "quelle": "Afrobarometer"
+     }
+    }
+   ]
+  },
   {
    "id": "politik-rueckblick-2026",
    "rubrik": "politik",
@@ -257,13 +397,61 @@
   {
    "id": "cannabis-fracht-indien",
    "rubrik": "justiz",
-   "titel": "Zoll findet 101 Kilo Cannabis in Holztischen aus Indien",
+   "titel": "Cannabis in der Tischfracht: Zollvertreter in Haft",
    "status": "aktiv",
    "erstellt": "2026-12-25T11:50:00+04:00",
-   "aktualisiert": "2026-12-25T11:50:00+04:00",
-   "ort": "Mauritius",
+   "aktualisiert": "2026-12-26T09:30:00+04:00",
+   "ort": "Baie-du-Tombeau",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-26T09:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Cannabis in der Tischfracht: Zollvertreter in Haft",
+     "text": "Nach dem Fund von 101,2 Kilo Cannabis gibt es neue Einzelheiten. Die Drogen steckten in 98 Päckchen in einem Holztisch, der per Schiff aus Mumbai kam. Entdeckt wurden sie am 24. Dezember bei einer Logistikfirma in Baie-du-Tombeau, weil der Tisch auffällig schwer war.\n\nEin 47-Jähriger, der die Zollpapiere bearbeitet hatte, sitzt in Haft. Er sagt, er habe nichts gewusst. Auch der Mann, auf dessen Namen die Fracht lief, bestreitet eine Beteiligung: Seine Identität sei missbraucht worden. Er ist frei, muss aber für die Ermittler erreichbar bleiben.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/baie-du-tombeau-importation-en-provenance-de-linde-rs-300-m-de-cannabis-dissimulees-dans-une-table/726645/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Cannabis dans une table : un représentant en douane détenu",
+       "text": "De nouveaux détails après la découverte de 101,2 kg de cannabis. La drogue se trouvait dans 98 paquets cachés dans une table en bois arrivée de Mumbai par bateau. Elle a été repérée le 24 décembre chez une entreprise de logistique à Baie-du-Tombeau, car la table était anormalement lourde.\n\nUn homme de 47 ans, chargé des formalités de douane, est détenu ; il affirme qu’il ne savait rien. L’homme au nom duquel la marchandise était déclarée nie aussi toute implication et dit que son identité a été usurpée. Il est libre mais doit rester à la disposition des enquêteurs."
+      },
+      "en": {
+       "titel": "Cannabis in table shipment: customs representative detained",
+       "text": "New details have emerged after the discovery of 101.2 kg of cannabis. The drugs were in 98 packets inside a wooden table shipped from Mumbai. They were found on 24 December at a logistics company in Baie-du-Tombeau because the table was unusually heavy.\n\nA 47-year-old man who handled the customs paperwork is in custody. He says he knew nothing. The man in whose name the cargo was declared also denies involvement, saying his identity was misused. He is free but must remain available to investigators."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Fall der 101 Kilo Cannabis aus Indien sitzt ein Mann in Haft. Er hatte die Zollpapiere bearbeitet und sagt, er habe nichts gewusst. Die Drogen steckten in einem auffällig schweren Holztisch. Der Mann, auf dessen Namen die Fracht lief, spricht von Identitätsmissbrauch. Zuvor hatte der Zoll den Wert auf 300 Millionen Rupien geschätzt.",
+       "stichpunkte": [
+        "98 Päckchen in einem Holztisch versteckt",
+        "Fund bei einer Logistikfirma in Baie-du-Tombeau",
+        "47-Jähriger in Haft, er bestreitet die Vorwürfe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans l’affaire des 101 kilos de cannabis venus d’Inde, un homme est détenu. Il s’était occupé des formalités de douane et affirme qu’il ne savait rien. La drogue était cachée dans une table en bois anormalement lourde. L’homme au nom duquel la marchandise était déclarée parle d’usurpation d’identité. Auparavant, la douane avait estimé la valeur à 300 millions de roupies.",
+       "stichpunkte": [
+        "98 paquets cachés dans une table en bois",
+        "Découverte chez un logisticien à Baie-du-Tombeau",
+        "Un homme de 47 ans détenu, il nie"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the case of the 101 kilos of cannabis from India, a man is in custody. He had handled the customs paperwork and says he knew nothing. The drugs were hidden in an unusually heavy wooden table. The man in whose name the cargo was declared speaks of identity misuse. Earlier, customs had estimated the value at 300 million rupees.",
+       "stichpunkte": [
+        "98 packets hidden in a wooden table",
+        "Found at a logistics firm in Baie-du-Tombeau",
+        "47-year-old man detained, denies the claims"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T11:50:00+04:00",
      "nurDatum": false,
@@ -312,7 +500,12 @@
       }
      }
     }
-   ]
+   ],
+   "koordinaten": {
+    "insel": "mauritius",
+    "lat": -20.115,
+    "lon": 57.51
+   }
   },
   {
    "id": "fussball-u14-maedchen-seychellen",
@@ -2052,7 +2245,7 @@
    "id": "pfandsystem-pet-flaschen",
    "rubrik": "umwelt",
    "titel": "Mauritius plant ab 2027 ein Pfandsystem für PET-Flaschen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T08:23:18+04:00",
    "aktualisiert": "2026-12-23T08:23:18+04:00",
    "ort": "Mauritius",
@@ -2123,13 +2316,61 @@
   {
    "id": "schulstart-2027",
    "rubrik": "soziales",
-   "titel": "Schulstart 2027: Ministerium gibt Schulen eine Prüfliste",
+   "titel": "Schule beginnt am 11. Januar, Minister setzt bei Mobbing auf Hilfe statt Strafe",
    "status": "aktiv",
    "erstellt": "2026-12-23T11:55:00+04:00",
-   "aktualisiert": "2026-12-23T11:55:00+04:00",
+   "aktualisiert": "2026-12-26T07:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-26T07:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Schule beginnt am 11. Januar, Minister setzt bei Mobbing auf Hilfe statt Strafe",
+     "text": "Das neue Schuljahr beginnt auf Mauritius am 11. Januar 2027. Bildungsminister Mahend Gungapersad will bei Mobbing und Gewalt auf Betreuung statt Strafen setzen. Ein Rahmen dafür wird mit anderen Ministerien noch ausgearbeitet. Für Mathematik entwickelt das Bildungsinstitut MIE eine neue Strategie.\n\nDie Vereinigung der Schulleiter fordert, die vielen Fortbildungen in den Ferien auf ihren Nutzen zu prüfen. Außerdem sollten Jugendliche länger zur Schule gehen, mindestens bis Grade 11.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/education-rentree-scolaire-gungapersad-le-bullying-et-les-maths-2-priorites-pour-2027/726498/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rentrée le 11 janvier : le ministre mise sur l’aide plutôt que la punition",
+       "text": "La nouvelle année scolaire commence le 11 janvier 2027 à Maurice. Face au harcèlement et à la violence, le ministre de l’Éducation, Mahend Gungapersad, privilégie l’accompagnement plutôt que la punition. Un cadre est encore en préparation avec d’autres ministères. Pour les mathématiques, le MIE travaille à une nouvelle stratégie.\n\nLe syndicat des recteurs demande d’évaluer l’utilité des nombreuses formations tenues pendant les vacances. Il souhaite aussi que les jeunes restent à l’école au moins jusqu’en Grade 11."
+      },
+      "en": {
+       "titel": "School starts 11 January, minister favours support over punishment",
+       "text": "The new school year in Mauritius begins on 11 January 2027. On bullying and violence, education minister Mahend Gungapersad favours support rather than punishment. A framework is still being drawn up with other ministries. For mathematics, the education institute MIE is developing a new strategy.\n\nThe rectors’ union wants the many holiday workshops to be assessed for their usefulness. It also wants young people to stay in school longer, at least until Grade 11."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am 11. Januar beginnt auf Mauritius das neue Schuljahr. Bei Mobbing will der Bildungsminister auf Betreuung statt Strafen setzen. Für Mathematik ist eine neue Strategie in Arbeit. Schulleiter fordern, die Fortbildungen besser auszuwerten. Zuvor hatte das Ministerium den Schulen eine Prüfliste für den Start gegeben.",
+       "stichpunkte": [
+        "Schulbeginn am 11. Januar 2027",
+        "Bei Mobbing: Hilfe statt Strafe",
+        "Neue Strategie für Mathematik in Arbeit"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le 11 janvier, la nouvelle année scolaire commence à Maurice. Contre le harcèlement, le ministre de l’Éducation mise sur l’accompagnement plutôt que la punition. Une nouvelle stratégie est en préparation pour les mathématiques. Des recteurs demandent une meilleure évaluation des formations. Auparavant, le ministère avait remis aux écoles une liste de contrôle.",
+       "stichpunkte": [
+        "Rentrée le 11 janvier 2027",
+        "Harcèlement : aider plutôt que punir",
+        "Nouvelle stratégie en maths en préparation"
+       ]
+      },
+      "en": {
+       "sprechtext": "The new school year in Mauritius begins on 11 January. On bullying, the education minister favours support over punishment. A new strategy for mathematics is being prepared. Rectors want training workshops to be better assessed. Earlier, the ministry had given schools a checklist for the start of term.",
+       "stichpunkte": [
+        "School starts on 11 January 2027",
+        "Bullying: support instead of punishment",
+        "New maths strategy in preparation"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T11:55:00+04:00",
      "nurDatum": false,
@@ -8452,12 +8693,75 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "Gewerkschaft warnt: Kompensation von 1.000 Rupien reicht für Mindestlohn nicht",
-   "status": "archiv",
+   "titel": "1.000 Rupien mehr Lohn für 469.600 Beschäftigte, Firmen fürchten Kosten",
+   "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-12-19T11:30:00+04:00",
+   "aktualisiert": "2026-12-26T07:08:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-26T07:08:00+04:00",
+     "nurDatum": false,
+     "titel": "1.000 Rupien mehr Lohn für 469.600 Beschäftigte, Firmen fürchten Kosten",
+     "text": "Ab dem 1. Januar 2027 bekommen 469.600 Beschäftigte auf Mauritius 1.000 Rupien mehr im Monat. Das kostet Staat und Firmen zusammen 6,4 Milliarden Rupien im Jahr, davon trägt die Privatwirtschaft 4,6 Milliarden. Die Basisrenten steigen zum selben Datum um 4,7 Prozent.\n\nDer Verbraucherverband APEC begrüßt das Geld, hält es aber für zu wenig, um die Kaufkraft voll auszugleichen. Kleine Firmen könnten nach Einschätzung von Fachleuten Mühe haben, die Kosten zu tragen. Einen Teil könnten Betriebe über höhere Preise weitergeben.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/compensation-salariale-un-supplement-de-rs-1-000-mais-quel-prix-pour-leconomie"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rs 1 000 de plus pour 469 600 salariés, les entreprises craignent le coût",
+       "text": "À partir du 1er janvier 2027, 469 600 salariés recevront Rs 1 000 de plus par mois à Maurice. La mesure coûte Rs 6,4 milliards par an, dont Rs 4,6 milliards pour le secteur privé. À la même date, les pensions de base augmentent de 4,7 %.\n\nL’association de consommateurs APEC salue ce soutien, mais le juge insuffisant pour rétablir pleinement le pouvoir d’achat. Selon des spécialistes, les petites entreprises pourraient avoir du mal à absorber ce coût, dont une partie risque de se répercuter sur les prix."
+      },
+      "en": {
+       "titel": "Rs 1,000 more pay for 469,600 workers, firms worry about costs",
+       "text": "From 1 January 2027, 469,600 employees in Mauritius will receive Rs 1,000 more a month. The measure costs Rs 6.4 billion a year, of which the private sector bears Rs 4.6 billion. Basic pensions rise by 4.7% on the same date.\n\nConsumer association APEC welcomes the money but says it is not enough to restore purchasing power fully. Experts say small firms may struggle with the cost, and some of it could be passed on through higher prices."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ab Januar bekommen alle Beschäftigten auf Mauritius 1.000 Rupien mehr im Monat. Das betrifft rund 470.000 Menschen. Auch die Basisrenten steigen, um 4,7 Prozent. Kleine Firmen könnten Mühe haben, die Kosten zu tragen. Bereits am 18. Dezember hatte das Kabinett die Zahlung gebilligt.",
+       "stichpunkte": [
+        "469.600 Beschäftigte bekommen mehr Geld",
+        "Kosten: 6,4 Milliarden Rupien im Jahr",
+        "Basisrenten steigen um 4,7 %",
+        "Kleine Firmen fürchten die Mehrkosten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dès janvier, tous les salariés de Maurice recevront 1 000 roupies de plus par mois. Environ 470 000 personnes sont concernées. Les pensions de base augmentent aussi, de 4,7 pour cent. Les petites entreprises pourraient avoir du mal à absorber ce coût. Déjà le 18 décembre, le Conseil des ministres avait approuvé la mesure.",
+       "stichpunkte": [
+        "469 600 salariés recevront plus d’argent",
+        "Coût : Rs 6,4 milliards par an",
+        "Pensions de base : +4,7 %",
+        "Les petites entreprises craignent le surcoût"
+       ]
+      },
+      "en": {
+       "sprechtext": "From January, all employees in Mauritius will receive 1,000 rupees more a month. About 470,000 people benefit. Basic pensions are also rising, by 4.7 per cent. Small firms could struggle to bear the cost. Already on 18 December, the cabinet had approved the payment.",
+       "stichpunkte": [
+        "469,600 employees receive more money",
+        "Cost: Rs 6.4 billion a year",
+        "Basic pensions rise by 4.7%",
+        "Small firms worry about extra costs"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "1.000 Rs",
+       "fr": "1 000 Rs",
+       "en": "Rs 1,000"
+      },
+      "text": {
+       "de": "mehr Lohn im Monat gibt es ab 1. Januar 2027 für alle Beschäftigten",
+       "fr": "de plus par mois pour tous les salariés dès le 1er janvier 2027",
+       "en": "more a month for all employees from 1 January 2027"
+      }
+     }
+    },
     {
      "zeit": "2026-12-19T11:30:00+04:00",
      "nurDatum": false,
@@ -9046,7 +9350,8 @@
     }
    ],
    "gewicht": 5,
-   "ort": "Port-Louis"
+   "ort": "Mauritius",
+   "dossier": "lohnausgleich"
   },
   {
    "id": "my-t-tempo",
@@ -9429,12 +9734,117 @@
   {
    "id": "rentenreform",
    "rubrik": "soziales",
-   "titel": "Gewerkschaft CTSP lehnt Einbindung der Rentenfonds ab",
-   "status": "archiv",
+   "titel": "6.011 Menschen weniger beziehen Altersrente als vor einem Jahr",
+   "status": "aktiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
-   "aktualisiert": "2026-12-22T16:55:00+04:00",
+   "aktualisiert": "2026-12-26T09:01:00+04:00",
    "warTop": true,
    "updates": [
+    {
+     "zeit": "2026-12-26T09:01:00+04:00",
+     "nurDatum": false,
+     "titel": "6.011 Menschen weniger beziehen Altersrente als vor einem Jahr",
+     "text": "Die Zahl der Menschen mit Altersrente ist auf Mauritius gesunken. Im November 2026 bekamen sie nach Angaben von Statistics Mauritius 273.310 Personen. Ein Jahr zuvor waren es 279.321. Das ist ein Rückgang um 2,1 Prozent.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/pension-de-vieillesse-6011-beneficiaires-en-moins-en-un"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Pension de vieillesse : 6 011 bénéficiaires de moins en un an",
+       "text": "Le nombre de personnes touchant la pension de vieillesse a baissé à Maurice. Selon Statistics Mauritius, elles étaient 273 310 en novembre 2026, contre 279 321 un an plus tôt. Le recul est de 2,1 %."
+      },
+      "en": {
+       "titel": "6,011 fewer people receive old-age pension than a year ago",
+       "text": "The number of people receiving the old-age pension in Mauritius has fallen. According to Statistics Mauritius, 273,310 people received it in November 2026, compared with 279,321 a year earlier. That is a drop of 2.1%."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius beziehen weniger Menschen eine Altersrente. Im Vergleich zum Vorjahr sind es gut 6.000 weniger. Das zeigen Zahlen des Statistikamts für November. Zuvor hatte eine Gewerkschaft Teile der geplanten Rentenreform abgelehnt.",
+       "stichpunkte": [
+        "6.011 Bezieher weniger als vor einem Jahr",
+        "Rückgang um 2,1 %",
+        "Zahlen des Statistikamts für November"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, moins de personnes touchent la pension de vieillesse. Elles sont environ 6 000 de moins que l’an dernier. C’est ce que montrent les chiffres de l’office des statistiques pour novembre. Auparavant, une confédération syndicale avait rejeté une partie de la réforme des pensions.",
+       "stichpunkte": [
+        "6 011 bénéficiaires de moins en un an",
+        "Un recul de 2,1 %",
+        "Chiffres de l’office des statistiques, novembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "Fewer people in Mauritius are receiving the old-age pension. There are about 6,000 fewer than a year ago. That is shown by figures from the statistics office for November. Earlier, a trade union group had rejected parts of the planned pension reform.",
+       "stichpunkte": [
+        "6,011 fewer recipients than a year ago",
+        "A drop of 2.1%",
+        "Statistics office figures for November"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "273.310",
+       "fr": "273 310",
+       "en": "273,310"
+      },
+      "text": {
+       "de": "Menschen bezogen im November 2026 auf Mauritius Altersrente",
+       "fr": "personnes touchaient la pension de vieillesse en novembre 2026",
+       "en": "people in Mauritius received the old-age pension in November 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Personen",
+       "fr": "personnes",
+       "en": "people"
+      },
+      "titel": {
+       "de": "Menschen mit Altersrente",
+       "fr": "Bénéficiaires de la pension de vieillesse",
+       "en": "Old-age pension recipients"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "273.310",
+        "fr": "273 310",
+        "en": "273,310"
+       },
+       "text": {
+        "de": "Menschen bezogen im November 2026 auf Mauritius Altersrente",
+        "fr": "personnes touchaient la pension de vieillesse en novembre 2026",
+        "en": "people in Mauritius received the old-age pension in November 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 273310,
+        "hervor": true,
+        "label": {
+         "de": "November 2026",
+         "fr": "Novembre 2026",
+         "en": "November 2026"
+        }
+       },
+       {
+        "wert": 279321,
+        "label": {
+         "de": "November 2025",
+         "fr": "Novembre 2025",
+         "en": "November 2025"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-22T16:55:00+04:00",
      "nurDatum": false,
@@ -16227,10 +16637,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-26T06:06:00+04:00",
-  "de": "Die Hitze lässt auf Mauritius leicht nach, an der Küste sind heute noch bis zu 36 Grad möglich. Die Stauseen waren am 24. Dezember nur noch zu 40,4 Prozent gefüllt, der Aufruf zum Wassersparen gilt weiter. Laut Statistikamt steigen die Löhne 2026 insgesamt um 7,9 Prozent, die Textilindustrie schrumpft.",
-  "fr": "La chaleur baisse légèrement à Maurice, avec encore jusqu’à 36 °C possibles sur le littoral aujourd’hui. Au 24 décembre, les réservoirs n’étaient plus remplis qu’à 40,4 % et l’appel à économiser l’eau reste valable. Selon l’office des statistiques, la masse salariale augmente de 7,9 % en 2026 tandis que le textile recule.",
-  "en": "The heat in Mauritius is easing slightly, though up to 36°C is still possible on the coast today. Reservoirs were only 40.4% full on 24 December, and the call to save water still stands. According to the statistics office, total wages are rising by 7.9% in 2026 while the textile industry shrinks."
+  "zeit": "2026-12-26T09:37:00+04:00",
+  "de": "Ab dem 1. Januar bekommen 469.600 Beschäftigte 1.000 Rupien mehr Lohn im Monat, die Basisrenten steigen um 4,7 Prozent. Laut einer Umfrage aus den Jahren 2024/2025 machen hohe Preise und Drogen den Menschen auf Mauritius die größten Sorgen. Die Hitze lässt leicht nach, an der Küste sind heute noch bis zu 36 Grad möglich.",
+  "fr": "Dès le 1er janvier, 469 600 salariés recevront Rs 1 000 de plus par mois et les pensions de base augmenteront de 4,7 %. Selon une enquête de 2024/2025, la vie chère et la drogue sont les premières préoccupations des Mauriciens. La chaleur baisse légèrement, avec encore jusqu’à 36 °C possibles sur le littoral aujourd’hui.",
+  "en": "From 1 January, 469,600 employees will receive Rs 1,000 more a month, and basic pensions rise by 4.7%. According to a 2024/2025 survey, high prices and drugs are the biggest worries for people in Mauritius. The heat is easing slightly, though up to 36°C is still possible on the coast today."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
