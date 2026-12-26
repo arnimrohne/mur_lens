@@ -1,0 +1,188 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.748163265306123,
+  "saetze": [
+   [
+    0.5,
+    3.948163265306123,
+    "New Year in Mauritius, a festival for everyone."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.748163265306123,
+  "dauer": 6.999410430839002,
+  "saetze": [
+   [
+    0.5,
+    2.9497052154195007,
+    "New Year follows the Gregorian calendar."
+   ],
+   [
+    3.749705215419501,
+    6.199410430839002,
+    "The new year begins on 1 January."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 11.747573696145125,
+  "dauer": 6.0252607709750565,
+  "saetze": [
+   [
+    0.5,
+    5.225260770975057,
+    "Mauritius has two public holidays for it, 1 and 2 January."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 17.77283446712018,
+  "dauer": 5.76984126984127,
+  "saetze": [
+   [
+    0.5,
+    4.96984126984127,
+    "It is one of the few festivals that all of the island's communities celebrate together."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 23.542675736961453,
+  "dauer": 3.975510204081633,
+  "saetze": [
+   [
+    0.5,
+    2.775555555555555,
+    "The turn of the year falls in the southern summer."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 27.518185941043082,
+  "dauer": 3.6103854875283448,
+  "saetze": [
+   [
+    0.5,
+    2.810385487528345,
+    "Many families spend New Year's Eve together."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 31.12857142857143,
+  "dauer": 9.744580498866213,
+  "saetze": [
+   [
+    0.5,
+    4.3080725623582765,
+    "Many celebrate on the beach, for example in Albion."
+   ],
+   [
+    5.108072562358276,
+    8.544625850340136,
+    "Some pitch their tent as early as 30 December."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 40.87315192743764,
+  "dauer": 6.941360544217687,
+  "saetze": [
+   [
+    0.5,
+    3.530204081632653,
+    "At midnight there are fireworks all over the island."
+   ],
+   [
+    4.330204081632653,
+    6.1413605442176875,
+    "Many hotels put on their own."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 47.81451247165533,
+  "dauer": 5.177732426303855,
+  "saetze": [
+   [
+    0.5,
+    4.377732426303855,
+    "In Grand Baie, the fireworks are often launched from boats."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 52.99224489795918,
+  "dauer": 5.972426303854875,
+  "saetze": [
+   [
+    0.5,
+    4.772471655328799,
+    "From the Citadel above Port Louis you can see several fireworks displays at once."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 58.964671201814056,
+  "dauer": 12.008526077097505,
+  "saetze": [
+   [
+    0.5,
+    2.9032653061224494,
+    "Police patrols are stepped up that night."
+   ],
+   [
+    3.703265306122449,
+    10.808571428571428,
+    "The fire service had more than 250 firefighters on duty for the turn of the year 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 70.97319727891157,
+  "dauer": 11.428027210884354,
+  "saetze": [
+   [
+    0.5,
+    6.258548752834467,
+    "On both public holidays, government offices, schools and bank branches are closed."
+   ],
+   [
+    7.058548752834467,
+    10.228072562358276,
+    "Anyone who has to work gets at least double pay."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 82.40122448979592,
+  "dauer": 10.85015873015873,
+  "saetze": [
+   [
+    0.5,
+    4.041043083900227,
+    "New Year is on 1 and 2 January every year."
+   ],
+   [
+    4.841043083900227,
+    9.450204081632652,
+    "You can find all public holidays in the explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]

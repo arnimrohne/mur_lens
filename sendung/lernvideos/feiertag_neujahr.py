@@ -155,7 +155,7 @@ def szene_kalender(t: float, s: Szene) -> Image.Image:
     x, y, b, h = MITTE - 230, 640, 460, 520
     a = phase(t, 0, 0.5)
     ab = phase(t, T(s, 3.86), 0.9)  # „Am 1. Januar“
-    kalenderblatt(c, x, y, b, h, a * phase(t, T(s, 3.4), 0.4))  # 1. Januar liegt darunter
+    kalenderblatt(c, x, y, b, h, a * phase(t, T(s, 3.77), 0.4))  # 1. Januar liegt darunter
     c.save()  # 31. Dezember klappt nach unten weg
     c.translate(x + b, y)
     c.rotate(0.5 * ab)
@@ -163,8 +163,8 @@ def szene_kalender(t: float, s: Szene) -> Image.Image:
     kalenderblatt(c, -b, 0, b, h, a * (1 - ab))
     c.restore()
     bild = zu_pil(fl)
-    if phase(t, T(s, 3.4), 0.4) > 0:
-        blatt_text(bild, x, y, b, h, '1', L('Januar'), a * phase(t, T(s, 3.4), 0.4))
+    if phase(t, T(s, 3.77), 0.4) > 0:
+        blatt_text(bild, x, y, b, h, '1', L('Januar'), a * phase(t, T(s, 3.77), 0.4))
     if ab < 0.35:  # Text des abreißenden Blatts (nur solange es noch fast gerade hängt)
         blatt_text(bild, x, y + 700 * ab * ab, b, h, '31', L('Dezember'), a * (1 - ab / 0.35))
     rollen = phase(t, T(s, 4.04), 0.8)  # Jahreszahl
@@ -558,7 +558,7 @@ def szene_citadelle(t: float, s: Szene) -> Image.Image:
     festung(c, 230, 1080, phase(t, T(s, 1.0), 0.6))  # „Citadelle“
     bild = zu_pil(fl)
     text(bild, (230, 1300), 'Citadelle', es.titel_schrift(44), anker='ma', deckkraft=phase(t, T(s, 1.0), 0.5))
-    text(bild, (760, 1300), 'Port-Louis', es.titel_schrift(44), es.HELLBLAU, 'ma', phase(t, T(s, 1.8), 0.5))
+    text(bild, (760, 1300), L('Port-Louis'), es.titel_schrift(44), es.HELLBLAU, 'ma', phase(t, T(s, 1.8), 0.5))
     zentriert(bild, 360, L('Mehrere Feuerwerke gleichzeitig'), es.titel_schrift(58), a=phase(t, T(s, 3.38), 0.5))
     return bild
 
@@ -787,3 +787,202 @@ SZENEN = [
 # gewählt am 26.12.2026 statt Piper/Thorsten. EN/FR vorerst Piper wie bei Weihnachten.
 ELEVENLABS = {'de': 'Cqbq4nsuUe1we6J45miU'}
 ELEVENLABS_EINSTELLUNGEN = {'speed': 1.06}  # Helmut spricht ruhig; so bleibt das Short unter 90 s
+
+TEXTE = {
+    'en': {
+        1: 'New Year in Mauritius, a festival for everyone.',
+        2: 'New Year follows the Gregorian calendar. The new year begins on 1 January.',
+        3: 'Mauritius has two public holidays for it, 1 and 2 January.',
+        4: "It is one of the few festivals that all of the island's communities celebrate together.",
+        5: 'The turn of the year falls in the southern summer.',
+        6: "Many families spend New Year's Eve together.",
+        7: 'Many celebrate on the beach, for example in Albion. Some pitch their tent as early as 30 December.',
+        8: 'At midnight there are fireworks all over the island. Many hotels put on their own.',
+        9: 'In Grand Baie, the fireworks are often launched from boats.',
+        10: 'From the Citadel above Port Louis you can see several fireworks displays at once.',
+        11: 'Police patrols are stepped up that night. The fire service had more than 250 firefighters on duty '
+            'for the turn of the year 2026.',
+        12: 'On both public holidays, government offices, schools and bank branches are closed. Anyone who has to '
+            'work gets at least double pay.',
+        13: 'New Year is on 1 and 2 January every year. You can find all public holidays in the explainer at '
+            'gazet.morisyen.de.',
+    },
+    'fr': {
+        1: 'Le Nouvel An à Maurice, une fête pour tous.',
+        2: 'Le Nouvel An suit le calendrier grégorien. La nouvelle année commence le 1er janvier.',
+        3: "Maurice s'offre pour l'occasion deux jours fériés, le 1er et le 2 janvier.",
+        4: "C'est l'une des rares fêtes que toutes les communautés de l'île célèbrent ensemble.",
+        5: "Le passage à la nouvelle année tombe en plein été austral.",
+        6: 'Beaucoup de familles passent la nuit de la Saint-Sylvestre ensemble.',
+        7: 'Beaucoup font la fête sur la plage, par exemple à Albion. Certains plantent leur tente dès le '
+           '30 décembre.',
+        8: "À minuit, des feux d'artifice sont tirés partout sur l'île. De nombreux hôtels organisent les leurs.",
+        9: "À Grand-Baie, les feux d'artifice sont souvent tirés depuis des bateaux.",
+        10: "Depuis la Citadelle, au-dessus de Port-Louis, on voit plusieurs feux d'artifice en même temps.",
+        11: 'La police est renforcée cette nuit-là. Les pompiers avaient mobilisé plus de 250 agents pour le '
+            'passage à 2026.',
+        12: 'Les deux jours fériés, les administrations, les écoles et les agences bancaires sont fermées. Qui doit '
+            'travailler est payé au moins le double.',
+        13: 'Le Nouvel An tombe chaque année le 1er et le 2 janvier. Tous les jours fériés sont dans le dossier sur '
+            'gazet.morisyen.de.',
+    },
+}
+
+# Wort-Anker je Szene (deutsch, englisch, französisch) in Wortfolge; bilden die deutschen Einsatzzeiten ab (lernvideo.T)
+ANKER: dict[int, list[tuple[str, str, str]]] = {
+    1: [('Mauritius', 'Mauritius', 'Maurice'), ('Fest', 'festival', 'fête')],
+    2: [('Kalender', 'calendar', 'calendrier'), ('1.', '1st', '1er')],
+    3: [('zwei', 'two', 'deux'), ('1.', '1st', '1er'), ('2.', '2nd', '2')],
+    4: [('Feste', 'festivals', 'fêtes'), ('alle', 'all', 'toutes'), ('gemeinsam', 'together', 'ensemble')],
+    5: [('Jahreswechsel', 'turn', 'passage'), ('fällt', 'falls', 'tombe'), ('Südsommer', 'summer', '')],
+    6: [('Familien', 'families', 'familles'), ('zusammen', 'together', 'ensemble')],
+    7: [('Strand', 'beach', 'plage'), ('Albion', 'Albion', 'Albion'), ('Zelt', 'tent', 'tente'), ('30', '30', '30')],
+    8: [('Mitternacht', 'midnight', 'minuit'), ('Feuerwerk', 'fireworks', 'feux'), ('Hotels', 'hotels', 'hôtels')],
+    9: [('Gran', 'Grand', 'Grand'), ('Booten', 'boats', 'bateaux')],
+    10: [('Citadelle', 'Citadel', 'Citadelle'), ('über', 'above', ''), ('Port', '', 'Port'),
+         ('Feuerwerke', 'fireworks', 'feux')],
+    11: [('Polizei', 'patrols', 'police'), ('Feuerwehr', 'fire', 'pompiers'), ('250', '250', '250')],
+    12: [('Behörden', 'offices', 'administrations'), ('Schulen', 'schools', 'écoles'), ('Bankfilialen', 'bank', 'agences'),
+         ('geschlossen', 'closed', 'fermées'), ('doppelten', 'double', 'double')],
+    13: [('1.', '1st', '1er'), ('2.', '2nd', '2'), ('Januar', 'January', 'janvier'), ('Alle', 'all', 'Tous')],
+}
+
+UI: dict[str, dict[str, str]] = {
+    'en': {
+        'Neujahr': 'New Year', 'auf Mauritius': 'in Mauritius', 'Ein Fest für alle': 'A festival for everyone',
+        'Januar': 'January', 'Dezember': 'December', 'Gregorianischer Kalender': 'Gregorian calendar',
+        'Feiertage': 'public holidays', 'Alle Gemeinschaften der Insel feiern gemeinsam':
+        "All of the island's communities celebrate together", 'National': 'National', 'Hinduistisch': 'Hindu',
+        'Christlich': 'Christian', 'Muslimisch': 'Muslim', 'Chinesisch': 'Chinese', 'Äquator': 'Equator',
+        'Mauritius': 'Mauritius', 'Jahreswechsel im Südsommer': 'New Year in the southern summer',
+        'Silvesternacht': "New Year's Eve", 'Viele Familien feiern zusammen': 'Many families celebrate together',
+        'Zelte am Strand, ab 30. Dezember': 'Tents on the beach from 30 December', 'Um Mitternacht': 'At midnight',
+        'Feuerwerk auf der ganzen Insel': 'Fireworks all over the island', 'Feuerwerk von Booten':
+        'Fireworks from boats', 'Mehrere Feuerwerke gleichzeitig': 'Several displays at once',
+        'Polizei verstärkt unterwegs': 'More police on patrol', 'Feuerwehrleute im Einsatz': 'firefighters on duty',
+        'Jahreswechsel 2025/26': 'New Year 2025/26', 'An beiden Feiertagen geschlossen': 'Closed on both holidays',
+        'Behörden': 'Government offices', 'Schulen': 'Schools', 'Bankfilialen': 'Bank branches',
+        'Arbeit am Feiertag': 'Working on the holiday', 'mindestens doppelter Lohn': 'at least double pay',
+        'Jedes Jahr am 1. und 2. Januar': 'Every year on 1 and 2 January', 'frei (Sonntagsregel)':
+        'off (Sunday rule)', 'Mo': 'Mon', 'Di': 'Tue', 'Mi': 'Wed', 'Do': 'Thu', 'Fr': 'Fri', 'Sa': 'Sat', 'So': 'Sun',
+        'Dossier Feiertage auf Mauritius': 'Explainer: public holidays in Mauritius',
+        'Stand: 25.12.2026': 'As of 25 Dec 2026', 'Dossier Feiertage': 'Explainer: public holidays',
+        'Büro des Premierministers': "Prime Minister's Office", 'Port-Louis': 'Port Louis',
+    },
+    'fr': {
+        'Neujahr': 'Nouvel An', 'auf Mauritius': 'à Maurice', 'Ein Fest für alle': 'Une fête pour tous',
+        'Januar': 'Janvier', 'Dezember': 'Décembre', 'Gregorianischer Kalender': 'Calendrier grégorien',
+        'Feiertage': 'jours fériés', 'Alle Gemeinschaften der Insel feiern gemeinsam':
+        "Toutes les communautés de l'île font la fête ensemble", 'National': 'National', 'Hinduistisch': 'Hindoue',
+        'Christlich': 'Chrétienne', 'Muslimisch': 'Musulmane', 'Chinesisch': 'Chinoise', 'Äquator': 'Équateur',
+        'Mauritius': 'Maurice', 'Jahreswechsel im Südsommer': 'Le Nouvel An en plein été austral',
+        'Silvesternacht': 'Saint-Sylvestre', 'Viele Familien feiern zusammen': 'Beaucoup de familles fêtent ensemble',
+        'Zelte am Strand, ab 30. Dezember': 'Tentes sur la plage dès le 30 décembre', 'Um Mitternacht': 'À minuit',
+        'Feuerwerk auf der ganzen Insel': "Feux d'artifice sur toute l'île", 'Feuerwerk von Booten':
+        "Feux d'artifice depuis des bateaux", 'Mehrere Feuerwerke gleichzeitig': "Plusieurs feux d'artifice à la fois",
+        'Polizei verstärkt unterwegs': 'Police renforcée', 'Feuerwehrleute im Einsatz': 'pompiers mobilisés',
+        'Jahreswechsel 2025/26': 'Nouvel An 2025/26', 'An beiden Feiertagen geschlossen':
+        'Fermé les deux jours fériés', 'Behörden': 'Administrations', 'Schulen': 'Écoles',
+        'Bankfilialen': 'Agences bancaires', 'Arbeit am Feiertag': 'Travail un jour férié',
+        'mindestens doppelter Lohn': 'au moins le double du salaire', 'Jedes Jahr am 1. und 2. Januar':
+        'Chaque année les 1er et 2 janvier', 'frei (Sonntagsregel)': 'férié (règle du dimanche)',
+        'Mo': 'lu', 'Di': 'ma', 'Mi': 'me', 'Do': 'je', 'Fr': 've', 'Sa': 'sa', 'So': 'di',
+        'Dossier Feiertage auf Mauritius': 'Dossier : les jours fériés à Maurice',
+        'Stand: 25.12.2026': 'Situation au 25/12/2026', 'Dossier Feiertage': 'Dossier jours fériés',
+        'Büro des Premierministers': 'Bureau du Premier ministre',
+    },
+}
+
+QUELLEN = [
+    ('allAfrica / L\'Express – Feux d\'artifice (31.12.2025)', 'https://fr.allafrica.com/stories/202512310305.html'),
+    ('allAfrica / L\'Express – Sécurité, pompiers (29.12.2025)', 'https://fr.allafrica.com/stories/202512290350.html'),
+    ('allAfrica / L\'Express – Plage d\'Albion (01.01.2026)', 'https://fr.allafrica.com/stories/202601010113.html'),
+    ("Workers' Rights Act 2019 (consolidated, 9 August 2025)",
+     "https://labour.govmu.org/Documents/Legislations/THE%20WORKERS%20RIGHTS%20Act%202019/"
+     "A%20Consolidated%20Version%20of%20the%20Workers'%20Rights%20Act%202019%20as%20at%209%20August%202025.pdf"),
+    ("Prime Minister's Office – Public Holidays 2027", 'https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf'),
+]
+
+VORSCHAU_FOTO = None  # gezeichnet, siehe vorschau_grafik()
+VORSCHAU = {
+    'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Neujahr', 'auf Mauritius'], 'zahl': '1.+2. Jan.',
+           'zahl_text': 'ein Fest für alle', 'stand': 'FEIERTAGE AUF MAURITIUS', 'foto': ''},
+    'en': {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['New Year', 'in Mauritius'], 'zahl': '1+2 Jan',
+           'zahl_text': 'a festival for everyone', 'stand': 'PUBLIC HOLIDAYS IN MAURITIUS', 'foto': ''},
+    'fr': {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Nouvel An', 'à Maurice'], 'zahl': '1er+2 janv.',
+           'zahl_text': 'une fête pour tous', 'stand': 'JOURS FÉRIÉS À MAURICE', 'foto': ''},
+}
+
+
+def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
+    """Bildteil des Vorschaubilds: Nachthimmel mit Feuerwerk in den Gruppenfarben über der Insel."""
+    fl = cairo.ImageSurface(cairo.FORMAT_ARGB32, breite, hoehe)
+    c = cairo.Context(fl)
+    verlauf = cairo.LinearGradient(0, 0, 0, hoehe)
+    verlauf.add_color_stop_rgb(0, *lv.hex_rgb(es.NAVY))
+    verlauf.add_color_stop_rgb(1, *lv.hex_rgb(es.NAVY_TIEF))
+    c.set_source(verlauf)
+    c.paint()
+    m = min(breite, hoehe) / 720
+    c.scale(m, m)
+    mx = breite / m / 2
+    for k, (x, y) in enumerate(STERNE[:40]):
+        c.set_source_rgba(1, 1, 1, 0.3 + 0.3 * math.sin(k * 1.7))
+        c.arc(mx - 520 + x, y * 0.45, 1.5 + (k % 3) * 0.6, 0, 2 * math.pi)
+        c.fill()
+    for x, y, r, f, n in ((mx - 150, 220, 150, 2, 18), (mx + 140, 170, 175, 0, 20), (mx + 10, 360, 120, 1, 14),
+                          (mx - 250, 420, 95, 4, 12), (mx + 260, 400, 110, 5, 14)):
+        feuerwerk(c, x, y, r, 0.62, FUNKEN[f], strahlen=n, dreh=x * 0.01)
+    c.set_source_rgba(0.12, 0.18, 0.3, 1)  # Hügel/Küste unten
+    c.move_to(mx - 500, 720)
+    c.curve_to(mx - 250, 590, mx + 250, 600, mx + 500, 720)
+    c.close_path()
+    c.fill()
+    fl.flush()
+    return Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
+
+
+_SERIE = {'de': 'Feiertage auf Mauritius', 'en': 'Public holidays in Mauritius', 'fr': 'Les jours fériés à Maurice'}
+YOUTUBE = {
+    'de': {
+        'datei': STAMM,
+        'titel': 'Neujahr auf Mauritius: ein Fest für alle #Shorts | Gazet Morisyen erklärt',
+        'text': ('Neujahr auf Mauritius: zwei Feiertage, gefeiert von allen Gemeinschaften der Insel. Strand und '
+                 'Zelte in Albion, Feuerwerk von Grand-Baie bis zur Citadelle und was an den Feiertagen gilt.\n\n'
+                 f'Reihe „{_SERIE["de"]}“. Alle Feiertage, Termine und Quellen im Dossier (Stand: 25.12.2026):\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Quellen',
+        'foto': '',
+        'ki': ('Hinweis: Die Sprecherstimme ist synthetisch (ElevenLabs, Stimme „Helmut“). Grafiken und Animationen: '
+               'Gazet Morisyen.'),
+        'tags': ['Mauritius', 'Neujahr', 'Silvester', 'Feiertage', 'Feuerwerk', 'Shorts', 'Gazet Morisyen'],
+        'untertitel': 'Deutsch',
+    },
+    'en': {
+        'datei': f'{STAMM}-en',
+        'titel': 'New Year in Mauritius: a festival for everyone #Shorts | Gazet Morisyen explains',
+        'text': ("New Year in Mauritius: two public holidays, celebrated by all of the island's communities. Tents "
+                 'on the beach at Albion, fireworks from Grand Baie to the Citadel, and what applies on the '
+                 f'holidays.\n\nSeries "{_SERIE["en"]}". All public holidays, dates and sources in our explainer '
+                 f'(as of 25 December 2026):\n{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': '',
+        'ki': 'Note: the narration uses a synthetic voice (Piper, voice "Cori"). Graphics and animation: Gazet Morisyen.',
+        'tags': ['Mauritius', 'New Year', "New Year's Eve", 'public holidays', 'fireworks', 'Shorts', 'Gazet Morisyen'],
+        'untertitel': 'English',
+    },
+    'fr': {
+        'datei': f'{STAMM}-fr',
+        'titel': 'Le Nouvel An à Maurice : une fête pour tous #Shorts | Gazet Morisyen explique',
+        'text': ("Le Nouvel An à Maurice : deux jours fériés, fêtés par toutes les communautés de l'île. Tentes sur "
+                 "la plage d'Albion, feux d'artifice de Grand-Baie à la Citadelle, et ce qui s'applique ces jours-là."
+                 f'\n\nSérie « {_SERIE["fr"]} ». Tous les jours fériés, dates et sources dans notre dossier '
+                 f'(situation au 25 décembre 2026) :\n{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': '',
+        'ki': 'Remarque : la voix est synthétique (Piper, voix « SIWIS »). Graphiques et animations : Gazet Morisyen.',
+        'tags': ['Maurice', 'Nouvel An', 'Saint-Sylvestre', 'jours fériés', "feux d'artifice", 'Shorts',
+                 'Gazet Morisyen'],
+        'untertitel': 'Français',
+    },
+}

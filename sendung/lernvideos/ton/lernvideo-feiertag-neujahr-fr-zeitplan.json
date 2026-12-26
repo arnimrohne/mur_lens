@@ -1,0 +1,188 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 4.202494331065759,
+  "saetze": [
+   [
+    0.5,
+    3.4024943310657596,
+    "Le Nouvel An à Maurice, une fête pour tous."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 4.202494331065759,
+  "dauer": 6.976190476190476,
+  "saetze": [
+   [
+    0.5,
+    2.9032653061224494,
+    "Le Nouvel An suit le calendrier grégorien."
+   ],
+   [
+    3.703265306122449,
+    6.1761904761904765,
+    "La nouvelle année commence le 1er janvier."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 11.178684807256236,
+  "dauer": 5.676961451247165,
+  "saetze": [
+   [
+    0.5,
+    4.8769614512471655,
+    "Maurice s'offre pour l'occasion deux jours fériés, le 1er et le 2 janvier."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 16.855646258503402,
+  "dauer": 5.5724716553287985,
+  "saetze": [
+   [
+    0.5,
+    4.772471655328799,
+    "C'est l'une des rares fêtes que toutes les communautés de l'île célèbrent ensemble."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 22.4281179138322,
+  "dauer": 4.590839002267574,
+  "saetze": [
+   [
+    0.5,
+    3.390884353741497,
+    "Le passage à la nouvelle année tombe en plein été austral."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 27.018956916099775,
+  "dauer": 4.643673469387755,
+  "saetze": [
+   [
+    0.5,
+    3.8436734693877552,
+    "Beaucoup de familles passent la nuit de la Saint-Sylvestre ensemble."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 31.662630385487528,
+  "dauer": 9.140861678004535,
+  "saetze": [
+   [
+    0.5,
+    4.168752834467121,
+    "Beaucoup font la fête sur la plage, par exemple à Albion."
+   ],
+   [
+    4.968752834467121,
+    7.940907029478459,
+    "Certains plantent leur tente dès le 30 décembre."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 40.803492063492065,
+  "dauer": 7.939818594104309,
+  "saetze": [
+   [
+    0.5,
+    4.064263038548753,
+    "À minuit, des feux d'artifice sont tirés partout sur l'île."
+   ],
+   [
+    4.864263038548753,
+    7.139818594104309,
+    "De nombreux hôtels organisent les leurs."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 48.743310657596375,
+  "dauer": 5.015192743764172,
+  "saetze": [
+   [
+    0.5,
+    4.215192743764172,
+    "À Grand-Baie, les feux d'artifice sont souvent tirés depuis des bateaux."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 53.75850340136054,
+  "dauer": 6.692244897959184,
+  "saetze": [
+   [
+    0.5,
+    5.492290249433107,
+    "Depuis la Citadelle, au-dessus de Port-Louis, on voit plusieurs feux d'artifice en même temps."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 60.45074829931973,
+  "dauer": 9.84907029478458,
+  "saetze": [
+   [
+    0.5,
+    2.810385487528345,
+    "La police est renforcée cette nuit-là."
+   ],
+   [
+    3.6103854875283448,
+    8.649115646258503,
+    "Les pompiers avaient mobilisé plus de 250 agents pour le passage à 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 70.29981859410431,
+  "dauer": 9.779410430839002,
+  "saetze": [
+   [
+    0.5,
+    5.399410430839002,
+    "Les deux jours fériés, les administrations, les écoles et les agences bancaires sont fermées."
+   ],
+   [
+    6.199410430839002,
+    8.579455782312925,
+    "Qui doit travailler est payé au moins le double."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 80.07922902494332,
+  "dauer": 9.909750566893424,
+  "saetze": [
+   [
+    0.5,
+    3.9017233560090707,
+    "Le Nouvel An tombe chaque année le 1er et le 2 janvier."
+   ],
+   [
+    4.7017233560090705,
+    8.509795918367347,
+    "Tous les jours fériés sont dans le dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

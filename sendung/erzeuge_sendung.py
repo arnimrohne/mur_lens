@@ -540,6 +540,10 @@ def daten_sprechen(text: str, sprache: str) -> str:
     if sprache == 'en':
         text = re.sub(r'\b(\d{1,4})(st|nd|rd|th)\b', lambda m: _num2words(int(m.group(1)), lang='en', to='ordinal'), text)
         monate = '|'.join(MONATE['en'])
+        text = re.sub(rf'\b(?:on\s+)?(\d{{1,2}})\s+(and|or|to)\s+(\d{{1,2}})\s+({monate})\b',  # „1 and 2 January“
+                      lambda m: f'{"on " if m.group(0).lower().startswith("on") else ""}the '
+                                f'{_num2words(int(m.group(1)), lang="en", to="ordinal")} {m.group(2)} '
+                                f'{_num2words(int(m.group(3)), lang="en", to="ordinal")} of {m.group(4)}', text)
         text = re.sub(rf'\b(?:on\s+)?(\d{{1,2}})\s+({monate})\b',
                       lambda m: f'{"on " if m.group(0).lower().startswith("on") else ""}the '
                                 f'{_num2words(int(m.group(1)), lang="en", to="ordinal")} of {m.group(2)}', text)
