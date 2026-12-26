@@ -1,0 +1,188 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 3.74,
+  "saetze": [
+   [
+    0.5,
+    2.9400000000000004,
+    "Neujahr auf Mauritius, ein Fest für alle."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 3.74,
+  "dauer": 6.85,
+  "saetze": [
+   [
+    0.5,
+    2.9699999999999998,
+    "Neujahr folgt dem gregorianischen Kalender."
+   ],
+   [
+    3.77,
+    6.05,
+    "Am 1. Januar beginnt das neue Jahr."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 10.59,
+  "dauer": 6.06,
+  "saetze": [
+   [
+    0.5,
+    5.26,
+    "Mauritius gönnt sich dafür zwei Feiertage, den 1. und den 2. Januar."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 16.65,
+  "dauer": 6.51,
+  "saetze": [
+   [
+    0.5,
+    5.71,
+    "Es ist eines der wenigen Feste, die alle Gemeinschaften der Insel gemeinsam feiern."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 23.16,
+  "dauer": 3.5599583333333333,
+  "saetze": [
+   [
+    0.5,
+    2.3600000000000003,
+    "Der Jahreswechsel fällt in den Südsommer."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 26.719958333333334,
+  "dauer": 4.26,
+  "saetze": [
+   [
+    0.5,
+    3.46,
+    "Viele Familien verbringen die Silvesternacht zusammen."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 30.979958333333332,
+  "dauer": 8.199958333333333,
+  "saetze": [
+   [
+    0.5,
+    3.01,
+    "Viele feiern am Strand, etwa in Albion."
+   ],
+   [
+    3.81,
+    7.0,
+    "Manche bauen ihr Zelt schon am 30. Dezember auf."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 39.179916666666664,
+  "dauer": 7.74,
+  "saetze": [
+   [
+    0.5,
+    3.95,
+    "Um Mitternacht gibt es überall auf der Insel Feuerwerk."
+   ],
+   [
+    4.75,
+    6.94,
+    "Viele Hotels veranstalten eigene."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 46.919916666666666,
+  "dauer": 4.77,
+  "saetze": [
+   [
+    0.5,
+    3.9699999999999998,
+    "In Grand-Baie wird das Feuerwerk oft von Booten abgeschossen."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 51.68991666666667,
+  "dauer": 6.279958333333333,
+  "saetze": [
+   [
+    0.5,
+    5.08,
+    "Von der Citadelle über Port-Louis sieht man mehrere Feuerwerke gleichzeitig."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 57.969875,
+  "dauer": 11.689958333333333,
+  "saetze": [
+   [
+    0.5,
+    3.25,
+    "Die Polizei ist in dieser Nacht verstärkt unterwegs."
+   ],
+   [
+    4.05,
+    10.489999999999998,
+    "Die Feuerwehr hatte zum Jahreswechsel 2026 mehr als 250 Kräfte im Einsatz."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 69.65983333333334,
+  "dauer": 10.289958333333333,
+  "saetze": [
+   [
+    0.5,
+    5.0200000000000005,
+    "An beiden Feiertagen haben Behörden, Schulen und Bankfilialen geschlossen."
+   ],
+   [
+    5.82,
+    9.09,
+    "Wer arbeiten muss, bekommt mindestens den doppelten Lohn."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 79.94979166666667,
+  "dauer": 11.379958333333333,
+  "saetze": [
+   [
+    0.5,
+    3.5700000000000003,
+    "Neujahr ist jedes Jahr am 1. und 2. Januar."
+   ],
+   [
+    4.37,
+    9.979999999999999,
+    "Alle Feiertage finden Sie im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]

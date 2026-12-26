@@ -511,6 +511,18 @@ def daten_sprechen(text: str, sprache: str) -> str:
         text = re.sub(r'\b(\d{1,2})\.(\d{1,2})\.(\d{4})?(?!\d)',
                       lambda m: ersetze(m, monate[int(m.group(2)) - 1] if 1 <= int(m.group(2)) <= 12 else m.group(2),
                                         f' {m.group(3)}' if m.group(3) else ''), text)
+        # „den 1. und den 2. Januar“, „am 1. und 2. Januar“: beide Tage als Ordnungszahl, gleich gebeugt
+        def zwei_tage(m: re.Match) -> str:
+            t1, t2 = int(m.group(1)), int(m.group(4))
+            if not (1 <= t1 <= 31 and 1 <= t2 <= 31):
+                return m.group(0)
+            gebeugt = bool(_GEBEUGT_VOR.search(text[:m.start()]))
+            artikel = m.group(3) or ''
+            return (f'{ordnungszahl_de(t1, gebeugt)} {m.group(2)} {artikel}'
+                    f'{ordnungszahl_de(t2, gebeugt or bool(artikel))} {m.group(5)}')
+
+        text = re.sub(rf'\b(\d{{1,2}})\.\s+(und|oder|bis)\s+((?:den|dem|am|zum)\s+)?(\d{{1,2}})\.\s+'
+                      rf'({"|".join(monate)})\b', zwei_tage, text)
         # 25. Februar
         text = re.sub(rf'\b(\d{{1,2}})\.\s+({"|".join(monate)})\b', lambda m: ersetze(m, m.group(2)), text)
         # „der 55. Jahrestag“, „zum 3. Mal“: Ordnungszahl nach Artikel/Präposition
@@ -528,6 +540,10 @@ def daten_sprechen(text: str, sprache: str) -> str:
     if sprache == 'en':
         text = re.sub(r'\b(\d{1,4})(st|nd|rd|th)\b', lambda m: _num2words(int(m.group(1)), lang='en', to='ordinal'), text)
         monate = '|'.join(MONATE['en'])
+        text = re.sub(rf'\b(?:on\s+)?(\d{{1,2}})\s+(and|or|to)\s+(\d{{1,2}})\s+({monate})\b',  # „1 and 2 January“
+                      lambda m: f'{"on " if m.group(0).lower().startswith("on") else ""}the '
+                                f'{_num2words(int(m.group(1)), lang="en", to="ordinal")} {m.group(2)} '
+                                f'{_num2words(int(m.group(3)), lang="en", to="ordinal")} of {m.group(4)}', text)
         text = re.sub(rf'\b(?:on\s+)?(\d{{1,2}})\s+({monate})\b',
                       lambda m: f'{"on " if m.group(0).lower().startswith("on") else ""}the '
                                 f'{_num2words(int(m.group(1)), lang="en", to="ordinal")} of {m.group(2)}', text)
