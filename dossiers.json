@@ -1710,7 +1710,19 @@
        "name": "allAfrica / L'Express – Strand",
        "url": "https://fr.allafrica.com/stories/202601010113.html"
       }
-     ]
+     ],
+     "video": {
+      "youtube": {
+       "de": "C2luF1izU54",
+       "en": "2XhINQ3dXys",
+       "fr": "z-h65IvFa20"
+      },
+      "vorschau": {
+       "de": "/bilder/lernvideo-feiertag-neujahr-de.jpg",
+       "en": "/bilder/lernvideo-feiertag-neujahr-en.jpg",
+       "fr": "/bilder/lernvideo-feiertag-neujahr-fr.jpg"
+      }
+     }
     },
     {
      "id": "thaipoosam-cavadee",
