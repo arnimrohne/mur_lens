@@ -1,8 +1,161 @@
 {
  "schema": 1,
- "stand": "2026-12-26T17:22:00+04:00",
- "laeufe": 177,
+ "stand": "2026-12-26T21:37:00+04:00",
+ "laeufe": 178,
  "topics": [
+  {
+   "id": "neujahr-geschenke-2026",
+   "rubrik": "alltag",
+   "titel": "Neujahr: Deutlich mehr Menschen wollen Geschenke machen",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T18:00:00+04:00",
+   "aktualisiert": "2026-12-26T18:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 1,
+   "updates": [
+    {
+     "zeit": "2026-12-26T18:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Neujahr: Deutlich mehr Menschen wollen Geschenke machen",
+     "text": "87,1 Prozent der Befragten auf Mauritius wollen zu Neujahr etwas schenken. In der vorigen Umfrage waren es 69,3 Prozent. Das zeigt eine Studie von Retail Scan Services.\n\nBeliebter wird Geld im Umschlag. Zugleich planen mehr Menschen mit einem kleinen Budget.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/selon-une-etude-de-retail-scan-services-nouvel-pres-de-9-mauriciens-sur-10-prets-gater-leurs-proches"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nouvel An : bien plus de personnes comptent offrir des cadeaux",
+       "text": "À Maurice, 87,1 % des personnes interrogées veulent faire un cadeau pour le Nouvel An. Elles étaient 69,3 % dans l’enquête précédente. C’est ce que montre une étude de Retail Scan Services.\n\nOffrir de l’argent dans une enveloppe devient plus courant. En même temps, davantage de gens prévoient un petit budget."
+      },
+      "en": {
+       "titel": "New Year: many more people plan to give presents",
+       "text": "In Mauritius, 87.1% of people surveyed want to give a present for New Year. In the previous survey the figure was 69.3%. That is the finding of a study by Retail Scan Services.\n\nGiving money in an envelope is becoming more popular. At the same time, more people are planning a small budget."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius wollen zu Neujahr deutlich mehr Menschen etwas schenken als bisher. Das zeigt eine Umfrage von Retail Scan Services. Geld im Umschlag wird beliebter. Viele planen aber nur mit einem kleinen Budget.",
+       "stichpunkte": [
+        "Umfrage von Retail Scan Services",
+        "Geld im Umschlag wird beliebter",
+        "Mehr Menschen planen ein kleines Budget"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, bien plus de personnes comptent faire un cadeau pour le Nouvel An. C’est le résultat d’une enquête de Retail Scan Services. L’argent sous enveloppe gagne du terrain. Beaucoup prévoient toutefois un petit budget.",
+       "stichpunkte": [
+        "Enquête de Retail Scan Services",
+        "L’argent sous enveloppe gagne du terrain",
+        "Davantage de petits budgets"
+       ]
+      },
+      "en": {
+       "sprechtext": "Many more people in Mauritius plan to give presents for New Year. That is the result of a survey by Retail Scan Services. Money in an envelope is becoming more popular. Many, however, are planning only a small budget.",
+       "stichpunkte": [
+        "Survey by Retail Scan Services",
+        "Money in an envelope more popular",
+        "More people planning a small budget"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Wollen zu Neujahr etwas schenken",
+       "fr": "Comptent offrir un cadeau au Nouvel An",
+       "en": "Plan to give a New Year present"
+      },
+      "werte": [
+       {
+        "wert": 87.1,
+        "hervor": true,
+        "label": {
+         "de": "Umfrage 2026",
+         "fr": "Enquête 2026",
+         "en": "2026 survey"
+        }
+       },
+       {
+        "wert": 69.3,
+        "label": {
+         "de": "Vorige Umfrage",
+         "fr": "Enquête précédente",
+         "en": "Previous survey"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "Retail Scan Services"
+     }
+    }
+   ]
+  },
+  {
+   "id": "todesfall-polizeigewahrsam-dezember-2026",
+   "rubrik": "justiz",
+   "titel": "Mann stirbt in Polizeigewahrsam: Zwei unabhängige Stellen ermitteln",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T12:00:00+04:00",
+   "aktualisiert": "2026-12-26T12:00:00+04:00",
+   "ort": "Rivière-du-Rempart",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-26T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Mann stirbt in Polizeigewahrsam: Zwei unabhängige Stellen ermitteln",
+     "text": "Ein junger Mann ist am 23. Dezember in der Polizeistation von Rivière-du-Rempart gestorben, während er dort festgehalten wurde. Die Menschenrechtskommission NHRC und die Beschwerdestelle für die Polizei IPCC untersuchen den Fall.\n\nDie NHRC hat bereits Kamerabilder und das Haftbuch geprüft. Die IPCC hat den Leiter der Station für Montag, 28. Dezember, vorgeladen und will sich vor Ort umsehen. Geklärt werden soll, ob die Regeln zur Aufsicht über Festgenommene eingehalten wurden.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612260011.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mort en détention policière : deux organismes indépendants enquêtent",
+       "text": "Un jeune homme est mort le 23 décembre au poste de police de Rivière-du-Rempart, où il était détenu. La commission des droits humains NHRC et l’organisme chargé des plaintes contre la police, l’IPCC, examinent l’affaire.\n\nLa NHRC a déjà vérifié les images des caméras et le registre de détention. L’IPCC a convoqué le responsable du poste pour lundi 28 décembre et se rendra sur place. Il s’agit de savoir si les règles de surveillance des personnes détenues ont été respectées."
+      },
+      "en": {
+       "titel": "Man dies in police custody: two independent bodies investigate",
+       "text": "A young man died on 23 December at Rivière-du-Rempart police station while he was being held there. The human rights commission NHRC and the police complaints body IPCC are looking into the case.\n\nThe NHRC has already checked camera footage and the detention register. The IPCC has summoned the head of the station for Monday 28 December and will visit the site. The aim is to establish whether the rules on supervising detainees were followed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In der Polizeistation von Rivière-du-Rempart ist am 23. Dezember ein Mann in Gewahrsam gestorben. Zwei unabhängige Stellen untersuchen den Fall. Die Menschenrechtskommission hat bereits Kamerabilder geprüft. Der Leiter der Station muss am Montag Auskunft geben. Es geht um die Frage, ob Festgenommene richtig beaufsichtigt wurden.",
+       "stichpunkte": [
+        "Todesfall am 23. Dezember in Polizeigewahrsam",
+        "NHRC und IPCC untersuchen den Fall",
+        "Leiter der Station für 28. Dezember vorgeladen",
+        "Frage: Wurden die Aufsichtsregeln eingehalten?"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un homme est mort en détention le 23 décembre au poste de police de Rivière-du-Rempart. Deux organismes indépendants examinent l’affaire. La commission des droits humains a déjà vérifié les images des caméras. Le responsable du poste devra s’expliquer lundi. La question est de savoir si les détenus étaient bien surveillés.",
+       "stichpunkte": [
+        "Décès en détention policière le 23 décembre",
+        "La NHRC et l’IPCC examinent l’affaire",
+        "Responsable du poste convoqué le 28 décembre",
+        "Les règles de surveillance ont-elles été suivies ?"
+       ]
+      },
+      "en": {
+       "sprechtext": "A man died in custody at Rivière-du-Rempart police station on 23 December. Two independent bodies are looking into the case. The human rights commission has already checked camera footage. The head of the station must answer questions on Monday. The issue is whether detainees were properly supervised.",
+       "stichpunkte": [
+        "Death in police custody on 23 December",
+        "NHRC and IPCC looking into the case",
+        "Head of station summoned for 28 December",
+        "Question: were supervision rules followed?"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "eu-esa-wirtschaftsforum-2027",
    "rubrik": "wirtschaft",
@@ -13353,10 +13506,58 @@
    "rubrik": "alltag",
    "status": "aktiv",
    "gewicht": 3,
-   "titel": "Zwei weitere Menschen sterben nach Motorradunfällen",
+   "titel": "Riambel: Siebenjähriger bei Unfall mit Auto schwer verletzt",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-26T11:30:00+04:00",
+   "aktualisiert": "2026-12-26T17:35:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-26T17:35:00+04:00",
+     "nurDatum": false,
+     "titel": "Riambel: Siebenjähriger bei Unfall mit Auto schwer verletzt",
+     "text": "In Riambel im Süden ist am Nachmittag des 25. Dezember ein sieben Jahre altes Kind schwer verletzt worden. Bei dem Unfall waren ein Auto und ein Fahrrad beteiligt. Das Kind liegt im Krankenhaus, sein Zustand gilt als ernst. Die Polizei untersucht, wie es dazu kam.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/riambel-un-garcon-de-7-ans-grievement-blesse-dans-un-accident-de-la-route/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Riambel : un enfant de 7 ans gravement blessé dans une collision",
+       "text": "À Riambel, dans le Sud, un enfant de sept ans a été gravement blessé dans l’après-midi du 25 décembre. L’accident a impliqué une voiture et un vélo. L’enfant est hospitalisé dans un état sérieux. La police cherche à en établir les circonstances."
+      },
+      "en": {
+       "titel": "Riambel: seven-year-old seriously hurt in collision with car",
+       "text": "In Riambel in the south, a seven-year-old child was seriously injured on the afternoon of 25 December. The accident involved a car and a bicycle. The child is in hospital in a serious condition. Police are investigating how it happened."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Riambel im Süden von Mauritius ist ein sieben Jahre altes Kind bei einem Unfall schwer verletzt worden. Beteiligt waren ein Auto und ein Fahrrad. Das Kind liegt im Krankenhaus. Die Polizei ermittelt. Zuvor waren zwei Menschen nach Motorradunfällen gestorben.",
+       "stichpunkte": [
+        "Unfall am 25. Dezember in Riambel",
+        "Auto und Fahrrad beteiligt",
+        "Kind im Krankenhaus, Zustand ernst"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Riambel, dans le sud de Maurice, un enfant de sept ans a été gravement blessé dans un accident. Une voiture et un vélo sont impliqués. L’enfant est à l’hôpital. La police enquête. Auparavant, deux personnes étaient mortes après des accidents de moto.",
+       "stichpunkte": [
+        "Accident le 25 décembre à Riambel",
+        "Une voiture et un vélo impliqués",
+        "Enfant hospitalisé, état sérieux"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Riambel in the south of Mauritius, a seven-year-old child has been seriously injured in an accident. A car and a bicycle were involved. The child is in hospital. Police are investigating. Earlier, two people died after motorcycle accidents.",
+       "stichpunkte": [
+        "Accident on 25 December in Riambel",
+        "Car and bicycle involved",
+        "Child in hospital in serious condition"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T11:30:00+04:00",
      "nurDatum": false,
@@ -16995,14 +17196,62 @@
   {
    "id": "flug-usbekistan-mauritius",
    "rubrik": "wirtschaft",
-   "titel": "Erste Direktverbindung Usbekistan–Mauritius ab 26. Dezember",
-   "status": "archiv",
+   "titel": "Erster Direktflug aus Usbekistan gelandet",
+   "status": "aktiv",
    "erstellt": "2026-12-23T11:35:00+04:00",
-   "aktualisiert": "2026-12-23T11:35:00+04:00",
+   "aktualisiert": "2026-12-26T19:45:00+04:00",
    "warTop": false,
-   "ort": "Mauritius",
+   "ort": "Plaisance",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-26T19:45:00+04:00",
+     "nurDatum": false,
+     "titel": "Erster Direktflug aus Usbekistan gelandet",
+     "text": "Am Samstag, 26. Dezember, ist das erste Flugzeug der Uzbekistan Airways aus Taschkent direkt auf Mauritius gelandet. Die Passagiere wurden am Flughafen mit Blumenketten und Séga-Musik empfangen.\n\nDahinter steht eine Zusammenarbeit der Tourismusbehörde MTPA mit einem usbekischen Reiseveranstalter. Mauritius will damit Gäste aus Zentralasien gewinnen und weniger von Europa abhängig sein. Wöchentliche Flüge sind im Gespräch.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/aviation-maurice-ouvre-une-nouvelle-porte-vers-lasie-centrale"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le premier vol direct d’Ouzbékistan a atterri",
+       "text": "Samedi 26 décembre, le premier avion d’Uzbekistan Airways venu directement de Tachkent s’est posé à Maurice. À l’aéroport, les passagers ont été reçus avec des colliers de fleurs et du séga.\n\nCe vol est le fruit d’une collaboration entre l’office du tourisme MTPA et un voyagiste ouzbek. Maurice veut attirer des visiteurs d’Asie centrale et moins dépendre de l’Europe. Des vols hebdomadaires sont à l’étude."
+      },
+      "en": {
+       "titel": "First direct flight from Uzbekistan lands",
+       "text": "On Saturday 26 December, the first Uzbekistan Airways aircraft flying direct from Tashkent landed in Mauritius. Passengers were welcomed at the airport with flower garlands and sega music.\n\nThe flight is the result of cooperation between the tourism authority MTPA and an Uzbek tour operator. Mauritius wants to attract visitors from Central Asia and depend less on Europe. Weekly flights are under discussion."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius ist der erste Direktflug aus Usbekistan gelandet. Die Maschine der Uzbekistan Airways kam am Samstag aus Taschkent. Mauritius möchte mehr Gäste aus Zentralasien gewinnen. Über wöchentliche Flüge wird gesprochen. Zuvor waren vier Flüge bis Januar angekündigt worden.",
+       "stichpunkte": [
+        "Ankunft am 26. Dezember aus Taschkent",
+        "Ziel: mehr Gäste aus Zentralasien",
+        "Wöchentliche Flüge im Gespräch"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le premier vol direct d’Ouzbékistan a atterri à Maurice. L’avion d’Uzbekistan Airways est arrivé samedi de Tachkent. Maurice souhaite attirer davantage de visiteurs d’Asie centrale. Des vols hebdomadaires sont envisagés. Auparavant, quatre vols avaient été annoncés jusqu’en janvier.",
+       "stichpunkte": [
+        "Arrivée le 26 décembre de Tachkent",
+        "But : attirer des visiteurs d’Asie centrale",
+        "Des vols hebdomadaires à l’étude"
+       ]
+      },
+      "en": {
+       "sprechtext": "The first direct flight from Uzbekistan has landed in Mauritius. The Uzbekistan Airways aircraft arrived from Tashkent on Saturday. Mauritius hopes to attract more visitors from Central Asia. Weekly flights are being discussed. Earlier, four flights had been announced up to January.",
+       "stichpunkte": [
+        "Arrived from Tashkent on 26 December",
+        "Aim: more visitors from Central Asia",
+        "Weekly flights under discussion"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T11:35:00+04:00",
      "nurDatum": false,
@@ -17057,14 +17306,146 @@
   {
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
-   "titel": "Wirtschaft wächst im dritten Quartal um 2,9 Prozent",
+   "titel": "Hotels und Banken treiben die Wirtschaft, Textilbranche bricht ein",
    "status": "aktiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
-   "aktualisiert": "2026-12-26T11:21:00+04:00",
+   "aktualisiert": "2026-12-26T18:00:00+04:00",
    "warTop": false,
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-26T18:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Hotels und Banken treiben die Wirtschaft, Textilbranche bricht ein",
+     "text": "Im dritten Quartal 2026 wuchsen auf Mauritius Hotels und Restaurants um 6,2 Prozent, die Landwirtschaft um 6 Prozent und die Finanzbranche um 5 Prozent. Auch der Bau legte wieder zu, um 2,2 Prozent. Die Textilindustrie schrumpfte dagegen um 11,6 Prozent.\n\nFür das ganze Jahr bleibt Statistics Mauritius bei 3 Prozent Wachstum, nach 3,8 Prozent im Vorjahr. Das Amt rechnet mit 1.495.000 Touristen und 230.000 Tonnen Zucker. Die Investitionen dürften um 0,5 Prozent zurückgehen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/economie-previsions-de-statistics-mauritius-ralentissement-a-3-de-la-croissance-en-2026/726504/"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/tourisme-et-finance-au-secours-du-t3-le-textile-decroche-de-116/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Hôtels et banques tirent l’économie, le textile s’effondre",
+       "text": "Au troisième trimestre 2026, les hôtels et restaurants mauriciens ont progressé de 6,2 %, l’agriculture de 6 % et la finance de 5 %. La construction est aussi repartie à la hausse, de 2,2 %. L’industrie textile a en revanche reculé de 11,6 %.\n\nPour l’ensemble de l’année, Statistics Mauritius maintient sa prévision de 3 % de croissance, après 3,8 % l’an dernier. L’organisme table sur 1 495 000 touristes et 230 000 tonnes de sucre. L’investissement devrait baisser de 0,5 %."
+      },
+      "en": {
+       "titel": "Hotels and banks drive the economy, textiles slump",
+       "text": "In the third quarter of 2026, hotels and restaurants in Mauritius grew by 6.2%, agriculture by 6% and finance by 5%. Construction also returned to growth, at 2.2%. The textile industry, however, shrank by 11.6%.\n\nFor the year as a whole, Statistics Mauritius is keeping its forecast of 3% growth, after 3.8% last year. It expects 1,495,000 tourists and 230,000 tonnes of sugar. Investment is likely to fall by 0.5%."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Hotels, Landwirtschaft und Banken haben die Wirtschaft auf Mauritius im dritten Quartal angetrieben. Die Textilindustrie ist dagegen um 11,6 Prozent geschrumpft. Für das ganze Jahr erwartet das Statistikamt weiter 3 Prozent Wachstum. Es rechnet mit fast 1,5 Millionen Touristen. Zuvor war gemeldet worden, dass die Wirtschaft im dritten Quartal insgesamt um 2,9 Prozent gewachsen ist.",
+       "stichpunkte": [
+        "Textilindustrie schrumpft um 11,6 %",
+        "Prognose 2026: 3 % Wachstum, nach 3,8 % im Vorjahr",
+        "1.495.000 Touristen für 2026 erwartet",
+        "Investitionen sinken voraussichtlich um 0,5 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les hôtels, l’agriculture et les banques ont tiré l’économie mauricienne au troisième trimestre. L’industrie textile a en revanche reculé de 11,6 pour cent. Pour l’année entière, l’institut de statistique prévoit toujours 3 pour cent de croissance. Il attend près de 1,5 million de touristes. Auparavant, on avait appris que l’économie avait progressé de 2,9 pour cent au total au troisième trimestre.",
+       "stichpunkte": [
+        "Le textile recule de 11,6 %",
+        "Prévision 2026 : 3 % de croissance, après 3,8 %",
+        "1 495 000 touristes attendus en 2026",
+        "Investissement : baisse prévue de 0,5 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "Hotels, agriculture and banks drove the Mauritian economy in the third quarter. The textile industry, however, shrank by 11.6 per cent. For the full year, the statistics office still expects growth of 3 per cent. It forecasts almost 1.5 million tourists. Earlier, it was reported that the economy as a whole grew by 2.9 per cent in the third quarter.",
+       "stichpunkte": [
+        "Textile industry shrinks by 11.6%",
+        "2026 forecast: 3% growth, after 3.8% last year",
+        "1,495,000 tourists expected in 2026",
+        "Investment likely to fall by 0.5%"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "6,2 %",
+       "fr": "6,2 %",
+       "en": "6.2%"
+      },
+      "text": {
+       "de": "Wachstum bei Hotels und Restaurants auf Mauritius, 3. Quartal 2026",
+       "fr": "de croissance pour les hôtels et restaurants, 3e trimestre 2026",
+       "en": "growth in hotels and restaurants in Mauritius, third quarter of 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Wachstum nach Branchen, 3. Quartal 2026",
+       "fr": "Croissance par secteur, 3e trimestre 2026",
+       "en": "Growth by sector, third quarter of 2026"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "6,2 %",
+        "fr": "6,2 %",
+        "en": "6.2%"
+       },
+       "text": {
+        "de": "Wachstum bei Hotels und Restaurants auf Mauritius, 3. Quartal 2026",
+        "fr": "de croissance pour les hôtels et restaurants, 3e trimestre 2026",
+        "en": "growth in hotels and restaurants in Mauritius, third quarter of 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 6.2,
+        "hervor": true,
+        "label": {
+         "de": "Hotels und Restaurants",
+         "fr": "Hôtels et restaurants",
+         "en": "Hotels and restaurants"
+        }
+       },
+       {
+        "wert": 6.0,
+        "label": {
+         "de": "Landwirtschaft und Fischerei",
+         "fr": "Agriculture et pêche",
+         "en": "Agriculture and fishing"
+        }
+       },
+       {
+        "wert": 5.0,
+        "label": {
+         "de": "Finanzen und Versicherungen",
+         "fr": "Finance et assurances",
+         "en": "Finance and insurance"
+        }
+       },
+       {
+        "wert": 3.1,
+        "label": {
+         "de": "Handel",
+         "fr": "Commerce",
+         "en": "Trade"
+        }
+       },
+       {
+        "wert": 2.2,
+        "label": {
+         "de": "Bau",
+         "fr": "Construction",
+         "en": "Construction"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-26T11:21:00+04:00",
      "nurDatum": false,
@@ -17518,7 +17899,7 @@
    "id": "geld-im-umlauf",
    "rubrik": "wirtschaft",
    "titel": "Bargeld im Umlauf erreicht Rekord von 73,87 Milliarden Rupien",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T19:30:00+04:00",
    "aktualisiert": "2026-12-23T19:30:00+04:00",
    "warTop": false,
@@ -17592,10 +17973,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-26T17:22:00+04:00",
-  "de": "Auf Mauritius bleibt es bis zum Jahresende heiß, am Sonntag sind bis zu 35 Grad möglich. In der Wasserkrise wächst die Kritik an undichten Leitungen. Die Finanzaufsicht FSC warnt vor Cyberangriffen, und beim Finanzdienstleister CIM sind Kundendaten entwendet worden.",
-  "fr": "La chaleur persiste à Maurice jusqu’à la fin de l’année, avec jusqu’à 35 °C possibles dimanche. La crise de l’eau relance les critiques sur les canalisations percées. Le régulateur financier FSC met en garde contre les cyberattaques, et des données de clients ont été dérobées à la société financière CIM.",
-  "en": "The heat in Mauritius will last until the end of the year, with up to 35°C possible on Sunday. In the water crisis, criticism of leaking pipes is growing. The financial regulator FSC warns of cyberattacks, and customer data has been taken from financial services company CIM."
+  "zeit": "2026-12-26T21:37:00+04:00",
+  "de": "Beim Finanzdienstleister CIM Financial Services sind Kundendaten entwendet worden. Hotels, Landwirtschaft und Banken stützen die Wirtschaft, die Textilindustrie schrumpfte im dritten Quartal um 11,6 Prozent. Die Hitze hält an: Am Sonntag sind bis zu 35 Grad möglich, und auf dem Meer wird es rau.",
+  "fr": "Des données de clients ont été dérobées à la société CIM Financial Services. Les hôtels, l’agriculture et les banques soutiennent l’économie, mais le textile a reculé de 11,6 % au troisième trimestre. La chaleur persiste : jusqu’à 35 °C sont possibles dimanche, avec une mer forte.",
+  "en": "Customer data has been taken from CIM Financial Services. Hotels, agriculture and banks are supporting the economy, but textiles shrank by 11.6% in the third quarter. The heat continues: up to 35°C is possible on Sunday, with rough seas."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
