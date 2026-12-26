@@ -1,0 +1,300 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 20.04308390022676,
+  "saetze": [
+   [
+    0.5,
+    4.354512471655329,
+    "In Mauritius, prices are rising faster again."
+   ],
+   [
+    5.1545124716553286,
+    10.785351473922901,
+    "In November 2026, inflation stood at 6.5 percent year on year."
+   ],
+   [
+    11.585351473922902,
+    14.836145124716552,
+    "A year earlier, it was 4.0 percent."
+   ],
+   [
+    15.636145124716553,
+    18.643129251700678,
+    "As of the 25th of December 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 20.04308390022676,
+  "dauer": 16.239863945578232,
+  "saetze": [
+   [
+    0.5,
+    3.1354648526077096,
+    "Why does this hit the island so directly?"
+   ],
+   [
+    3.93546485260771,
+    6.988888888888889,
+    "Mauritius imports many of its goods and its energy."
+   ],
+   [
+    7.788888888888889,
+    15.439863945578232,
+    "When oil prices and freight costs go up, or the rupee loses value, fuel, transport and food become more expensive."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 36.28294784580499,
+  "dauer": 17.95814058956916,
+  "saetze": [
+   [
+    0.5,
+    2.2995464852607705,
+    "First, a look back."
+   ],
+   [
+    3.0995464852607713,
+    7.45328798185941,
+    "In 2022, inflation peaked at 10.8 percent."
+   ],
+   [
+    8.25328798185941,
+    17.15814058956916,
+    "In 2023, it was 7.0 percent, then 3.6 in 2024 and 3.7 percent in 2025."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 54.241088435374145,
+  "dauer": 11.77111111111111,
+  "saetze": [
+   [
+    0.5,
+    2.845215419501134,
+    "This year, inflation picked up again."
+   ],
+   [
+    3.6452154195011337,
+    10.97111111111111,
+    "In August, it stood at 4.9 percent, in October at 6.4 and in November at 6.5 percent."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 66.01219954648526,
+  "dauer": 21.939274376417234,
+  "saetze": [
+   [
+    0.5,
+    2.9845351473922905,
+    "The central bank sees the causes mainly abroad."
+   ],
+   [
+    3.7845351473922904,
+    7.801587301587301,
+    "The conflicts in the Middle East have made oil and freight more expensive."
+   ],
+   [
+    8.601587301587301,
+    16.09002267573696,
+    "In October, fuel cost 17.5 percent more than a year earlier, and food 5.5 percent more."
+   ],
+   [
+    16.89002267573696,
+    21.139274376417234,
+    "Vegetables also played a part, as drought pushed their prices up."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 87.9514739229025,
+  "dauer": 14.730566893424037,
+  "saetze": [
+   [
+    0.5,
+    2.427256235827664,
+    "The currency plays a role too."
+   ],
+   [
+    3.227256235827664,
+    10.599591836734692,
+    "From January to November 2026, the rupee lost 3.4 percent of its value against the US dollar."
+   ],
+   [
+    11.399591836734693,
+    13.930566893424036,
+    "That makes imports even more expensive."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 102.68204081632653,
+  "dauer": 14.811836734693877,
+  "saetze": [
+   [
+    0.5,
+    3.9713832199546486,
+    "The central bank is responding with higher interest rates."
+   ],
+   [
+    4.771383219954648,
+    9.961043083900226,
+    "It raised its key rate in May and in November, most recently to 5 percent."
+   ],
+   [
+    10.761043083900226,
+    14.011836734693876,
+    "After that, the banks made their loans more expensive."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 117.4938775510204,
+  "dauer": 12.607029478458049,
+  "saetze": [
+   [
+    0.5,
+    3.750793650793651,
+    "Its target is inflation between 2 and 5 percent."
+   ],
+   [
+    4.550793650793651,
+    11.807029478458048,
+    "For the whole of 2026 it expects 4.7 percent, and for 2027 around 5.5 percent."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 130.10090702947846,
+  "dauer": 15.160136054421768,
+  "saetze": [
+   [
+    0.5,
+    6.8854875283446715,
+    "The government is also relying on subsidies for selected basic products, such as rice, flour and cooking gas."
+   ],
+   [
+    7.685487528344671,
+    9.891383219954648,
+    "It rejects a cap on mortgage rates."
+   ],
+   [
+    10.691383219954648,
+    14.360136054421767,
+    "It says a cap could disrupt competition and monetary policy."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 145.26104308390023,
+  "dauer": 16.239863945578232,
+  "saetze": [
+   [
+    0.5,
+    1.9396371882086167,
+    "Two figures on this."
+   ],
+   [
+    2.739637188208617,
+    11.029160997732426,
+    "From July to September 2026, the state collected around 3.3 billion rupees in taxes on diesel and petrol."
+   ],
+   [
+    11.829160997732426,
+    15.439863945578232,
+    "It paid out around 1.06 billion in subsidies."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 161.50090702947847,
+  "dauer": 16.459365079365078,
+  "saetze": [
+   [
+    0.5,
+    2.1950566893424037,
+    "Whether this works is disputed."
+   ],
+   [
+    2.9950566893424035,
+    8.13827664399093,
+    "The commerce ministry says its price monitoring shows that the subsidies do reach consumers."
+   ],
+   [
+    8.93827664399093,
+    12.119410430839002,
+    "A consumer association says the relief is too small."
+   ],
+   [
+    12.919410430839003,
+    15.659365079365077,
+    "It is calling for a real-time price comparison."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 177.96027210884353,
+  "dauer": 9.716145124716553,
+  "saetze": [
+   [
+    0.5,
+    5.945079365079366,
+    "The opposition is calling for more competition, above all through parallel imports of consumer goods."
+   ],
+   [
+    6.7450793650793655,
+    8.916145124716552,
+    "It accuses the government of inaction."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 187.6764172335601,
+  "dauer": 11.348299319727891,
+  "saetze": [
+   [
+    0.5,
+    3.2051247165532883,
+    "How high will inflation be in December?"
+   ],
+   [
+    4.005124716553288,
+    6.4083900226757375,
+    "Will the central bank raise its key rate further?"
+   ],
+   [
+    7.208390022675737,
+    9.948344671201813,
+    "And will the subsidies be extended or redesigned?"
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 199.024716553288,
+  "dauer": 9.15328798185941,
+  "saetze": [
+   [
+    0.5,
+    6.65328798185941,
+    "You will find all figures, sources and the latest news in our explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]

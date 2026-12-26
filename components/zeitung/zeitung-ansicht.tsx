@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { RubrikAbschnitt } from './rubrik-abschnitt';
 import { AktuelleSendung } from './aktuelle-sendung';
 import { Aufmacher } from './aufmacher';
+import { AnzeigenPlatz } from './anzeigen-platz';
 import { FolgenLeiste } from './folgen-leiste';
 import { ErklaerVideos } from './erklaer-videos';
 import { KennzahlLeiste } from './kennzahl-leiste';
@@ -72,10 +73,9 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
   const abschnitte = useMemo(
     () => [
       ...ausgabe.rubriken.map((block) => block.rubrik as string),
-      ...(daten.videos.length > 0 ? ['videos'] : []),
       ...(ausgabe.archiv.length > 0 ? ['archiv'] : []),
     ],
-    [ausgabe.rubriken, ausgabe.archiv.length, daten.videos.length],
+    [ausgabe.rubriken, ausgabe.archiv.length],
   );
   const aktiv = useAktiverAbschnitt(abschnitte);
   const navListeRef = useRef<HTMLDivElement>(null);
@@ -117,7 +117,6 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
             </a>
           )}
           {ausgabe.rubriken.map((block) => navLink(block.rubrik, texte.rubriken[block.rubrik].kurz))}
-          {daten.videos.length > 0 && navLink('videos', texte.videos)}
           {ausgabe.archiv.length > 0 && navLink('archiv', texte.archiv)}
           {dossiers.length > 0 && <a className="gz-nav-dossiers" href={mitSprache(DOSSIERS_PFAD, sprache)}>{texte.dossiers}</a>}
           {!zyklonLage && istZyklonSaison(jetzt) && (
@@ -145,11 +144,12 @@ export function ZeitungAnsicht({ daten, wetter, newsletterBereit = false, dossie
           <AktuelleSendung sendung={sendung} sprache={sprache} texte={texte} />
           <ErklaerVideos dossiers={dossiers} sprache={sprache} />
         </div>
+        <AnzeigenPlatz platz="start" sprache={sprache} stand={daten.stand} />
         {ausgabe.rubriken.map((block) => (
           <RubrikAbschnitt key={block.rubrik} block={block} sprache={sprache} texte={texte} jetzt={jetzt} />
         ))}
         {wetter && <WetterLeiste wetter={wetter} sprache={sprache} texte={texte} jetzt={jetzt} />}
-        <VideoAbschnitt videos={daten.videos} sprache={sprache} texte={texte} />
+        <VideoAbschnitt sprache={sprache} texte={texte} />
         {ausgabe.archiv.length > 0 && (
           <section className="gz-archiv" id="archiv">
             <details>

@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
 
-import { bereich, istDatum, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
+import { anzeigenErgebnisse, bereich, istDatum, platzAufrufe, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
+import { TextBlock } from '@/components/zeitung/text-block';
 import type { Punkt, Zeitraum } from '@/lib/statistik/auswertung';
 import { datenbank, ladeTage } from '@/lib/statistik/speicher';
 import { mauritiusTag } from '@/lib/statistik/zaehlen';
+import { ANZEIGEN } from '@/lib/zeitung/anzeigen';
 import { ladeDossiers, ladeZeitung } from '@/lib/zeitung/lade-daten';
 import { SEITEN_NAME } from '@/lib/zeitung/seite';
 
@@ -126,6 +128,14 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
   const aufrufe = tage.reduce((s, t) => s + t.aufrufe, 0);
   const besuche = tage.reduce((s, t) => s + t.besuche, 0);
   const anzahlTage = b.von === '' ? Math.max(1, tage.length) : tageZwischen(b.von, b.bis);
+  const plaetze = platzAufrufe(tage);
+  const anzeigen = anzeigenErgebnisse(tage);
+  const anteile = (merkmal: 'land' | 'sprache' | 'geraet', name: (w: string) => string) => {
+    const werte = rangliste(tage, merkmal, 1000).filter(([w]) => w !== '??');
+    const summe = werte.reduce((s, [, n]) => s + n, 0) || 1;
+    return werte.slice(0, 3).map(([w, n]) => `${name(w)} ${Math.round((n / summe) * 100)} %`).join(', ') || 'noch keine Daten';
+  };
+  const kundenText = `${SEITEN_NAME}, ${b.von === '' ? 'bis' : `${datumText(b.von)} bis`} ${datumText(b.bis)}: ${zahl(besuche)} Besuche und ${zahl(aufrufe)} Seitenaufrufe. Startseite: ${zahl(plaetze.start)} Aufrufe, Dossiers: ${zahl(plaetze.dossier)} Aufrufe. Länder: ${anteile('land', (c) => LAENDER.of(c) ?? c)}. Sprachen: ${anteile('sprache', (s) => SPRACHEN[s] ?? s)}. Geräte: ${anteile('geraet', (g) => g)}. Eigene Zählung ohne Cookies.`;
   const csvQuery = b.von === '' ? `?bis=${b.bis}` : `?von=${b.von}&bis=${b.bis}`;
 
   return (
@@ -177,6 +187,38 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
         <Liste titel="Geräte" eintraege={rangliste(tage, 'geraet')} />
         <Liste titel="Sprachen" eintraege={rangliste(tage, 'sprache')} name={(s) => SPRACHEN[s] ?? s} />
       </div>
+
+      <section className="gz-statistik-werbung" id="werbung">
+        <h2>Werbung</h2>
+        <div className="gz-statistik-summen">
+          <div><strong>{zahl(plaetze.start)}</strong><span>Aufrufe Startseite</span></div>
+          <div><strong>{zahl(plaetze.dossier)}</strong><span>Aufrufe aller Dossiers</span></div>
+          <div><strong>{zahl(anzeigen.reduce((s, a) => s + a.klicks, 0))}</strong><span>Klicks auf Werbeplätze</span></div>
+        </div>
+        {anzeigen.length === 0 ? (
+          <p className="gz-statistik-leer">Noch keine Daten zu den Werbeplätzen.</p>
+        ) : (
+          <table>
+            <thead><tr><th scope="col">Anzeige</th><th scope="col">Platz</th><th scope="col">Gesehen</th><th scope="col">Klicks</th><th scope="col">Klickrate</th></tr></thead>
+            <tbody>
+              {anzeigen.map((a) => (
+                <tr key={`${a.platz}|${a.id}`}>
+                  <th scope="row">{a.id === 'frei' ? 'Freier Platz (Hinweis)' : ANZEIGEN.find((x) => x.id === a.id)?.kunde ?? a.id}</th>
+                  <td>{a.platz === 'start' ? 'Startseite' : 'Dossiers'}</td>
+                  <td>{zahl(a.gesehen)}</td>
+                  <td>{zahl(a.klicks)}</td>
+                  <td>{a.gesehen > 0 ? `${((a.klicks / a.gesehen) * 100).toLocaleString('de-DE', { maximumFractionDigits: 1 })} %` : '–'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+        <p className="gz-statistik-hinweis">
+          Gesehen = mindestens die halbe Fläche war eine Sekunde lang sichtbar, einmal je Seitenaufruf.
+        </p>
+        <h3>Zahlen für Werbekunden</h3>
+        <TextBlock text={kundenText} sprache="de" />
+      </section>
     </main>
   );
 }

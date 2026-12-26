@@ -27,6 +27,13 @@ export async function zaehleAufruf(aufruf: Aufruf): Promise<void> {
   await p.exec();
 }
 
+/** Zählt, dass eine Werbefläche gesehen oder angeklickt wurde (Feld aus `anzeigenFeld`). */
+export async function zaehleAnzeige(tag: string, feld: string): Promise<void> {
+  const db = datenbank();
+  if (!db) return;
+  await db.pipeline().hincrby(TAG_SCHLUESSEL(tag), feld, 1).sadd(TAGE, tag).exec();
+}
+
 export interface TagesZahlen {
   tag: string;
   aufrufe: number;
@@ -36,7 +43,7 @@ export interface TagesZahlen {
 }
 
 function leer(tag: string): TagesZahlen {
-  return { tag, aufrufe: 0, besuche: 0, merkmale: { seite: {}, herkunft: {}, land: {}, stadt: {}, geraet: {}, sprache: {} } };
+  return { tag, aufrufe: 0, besuche: 0, merkmale: { seite: {}, herkunft: {}, land: {}, stadt: {}, geraet: {}, sprache: {}, anzeige: {} } };
 }
 
 /** Alle Tage ab `ab` (JJJJ-MM-TT, leer = alle), aufsteigend. */

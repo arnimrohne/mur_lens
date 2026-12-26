@@ -46,7 +46,7 @@ describe('zählen', () => {
 describe('auswertung', () => {
   const tag = (t: string, aufrufe: number, seiten: Record<string, number>): TagesZahlen => ({
     tag: t, aufrufe, besuche: Math.floor(aufrufe / 2),
-    merkmale: { seite: seiten, herkunft: {}, land: {}, stadt: {}, geraet: {}, sprache: {} },
+    merkmale: { seite: seiten, herkunft: {}, land: {}, stadt: {}, geraet: {}, sprache: {}, anzeige: {} },
   });
   const tage = [tag('2026-11-30', 4, { '/': 4 }), tag('2026-12-19', 10, { '/': 6, '/thema/a': 4 })];
 

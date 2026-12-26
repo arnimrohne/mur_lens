@@ -97,6 +97,40 @@ export function rangliste(tage: TagesZahlen[], merkmal: Merkmal, max = 15): [str
   return [...summe.entries()].sort((a, b) => b[1] - a[1]).slice(0, max);
 }
 
+export interface AnzeigenErgebnis {
+  platz: string;
+  id: string;
+  gesehen: number;
+  klicks: number;
+}
+
+/** Je Werbeplatz und Anzeige: wie oft gesehen, wie oft angeklickt. */
+export function anzeigenErgebnisse(tage: TagesZahlen[]): AnzeigenErgebnis[] {
+  const summe = new Map<string, AnzeigenErgebnis>();
+  for (const t of tage) {
+    for (const [schluessel, n] of Object.entries(t.merkmale.anzeige)) {
+      const [platz, ereignis, id] = schluessel.split('|');
+      const e = summe.get(`${platz}|${id}`) ?? { platz, id, gesehen: 0, klicks: 0 };
+      if (ereignis === 'klick') e.klicks += n;
+      else e.gesehen += n;
+      summe.set(`${platz}|${id}`, e);
+    }
+  }
+  return [...summe.values()].sort((a, b) => b.gesehen - a.gesehen);
+}
+
+/** Aufrufe der beiden Seitentypen mit Werbeplatz. */
+export function platzAufrufe(tage: TagesZahlen[]): { start: number; dossier: number } {
+  const r = { start: 0, dossier: 0 };
+  for (const t of tage) {
+    for (const [seite, n] of Object.entries(t.merkmale.seite)) {
+      if (seite === '/') r.start += n;
+      else if (seite.startsWith('/dossier/')) r.dossier += n;
+    }
+  }
+  return r;
+}
+
 /** CSV mit einer Zeile je Tag, Merkmal und Wert (Semikolon, für Excel in Deutschland). */
 export function alsCsv(tage: TagesZahlen[]): string {
   const zeilen = ['tag;merkmal;wert;anzahl'];

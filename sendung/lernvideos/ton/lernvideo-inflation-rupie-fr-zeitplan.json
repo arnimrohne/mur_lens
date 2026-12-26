@@ -1,0 +1,300 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 19.47419501133787,
+  "saetze": [
+   [
+    0.5,
+    3.866893424036282,
+    "À Maurice, les prix augmentent de nouveau plus vite."
+   ],
+   [
+    4.666893424036282,
+    9.984263038548752,
+    "En novembre 2026, l'inflation était de 6,5 pour cent sur un an."
+   ],
+   [
+    10.784263038548753,
+    14.17437641723356,
+    "Un an plus tôt, elle était de 4,0 pour cent."
+   ],
+   [
+    14.974376417233561,
+    18.07424036281179,
+    "Situation au 25 décembre 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 19.47419501133787,
+  "dauer": 17.667891156462584,
+  "saetze": [
+   [
+    0.5,
+    2.7523356009070294,
+    "Pourquoi l'île est-elle touchée si directement ?"
+   ],
+   [
+    3.5523356009070293,
+    7.6506575963718815,
+    "Maurice importe une grande partie de ses marchandises et son énergie."
+   ],
+   [
+    8.450657596371881,
+    16.867891156462584,
+    "Quand le pétrole et le fret coûtent plus cher, ou quand la roupie perd de sa valeur, le carburant, le transport et l'alimentation deviennent plus chers."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 37.14208616780046,
+  "dauer": 20.117596371882087,
+  "saetze": [
+   [
+    0.5,
+    1.9744671201814057,
+    "Un retour en arrière."
+   ],
+   [
+    2.7744671201814057,
+    7.662267573696146,
+    "En 2022, l'inflation a atteint un sommet de 10,8 pour cent."
+   ],
+   [
+    8.462267573696145,
+    19.317596371882086,
+    "En 2023, elle était de 7,0 pour cent, puis de 3,6 en 2024 et de 3,7 pour cent en 2025."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 57.25968253968254,
+  "dauer": 12.757959183673469,
+  "saetze": [
+   [
+    0.5,
+    3.5418140589569163,
+    "Cette année, l'inflation est repartie à la hausse."
+   ],
+   [
+    4.341814058956916,
+    11.957959183673468,
+    "En août, elle était de 4,9 pour cent, en octobre de 6,4 et en novembre de 6,5 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 70.01764172335601,
+  "dauer": 22.624263038548754,
+  "saetze": [
+   [
+    0.5,
+    3.530204081632653,
+    "La banque centrale voit les causes surtout à l'étranger."
+   ],
+   [
+    4.330204081632653,
+    7.7319274376417235,
+    "Les conflits au Moyen-Orient ont renchéri le pétrole et le fret."
+   ],
+   [
+    8.531927437641723,
+    17.053650793650792,
+    "En octobre, les carburants coûtaient 17,5 pour cent de plus qu'un an plus tôt, et l'alimentation 5,5 pour cent de plus."
+   ],
+   [
+    17.853650793650793,
+    21.824263038548754,
+    "Les légumes y ont aussi contribué, car la sécheresse a fait monter leurs prix."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 92.64190476190477,
+  "dauer": 13.871428571428572,
+  "saetze": [
+   [
+    0.5,
+    2.438866213151927,
+    "La monnaie joue aussi un rôle."
+   ],
+   [
+    3.2388662131519275,
+    9.984263038548752,
+    "De janvier à novembre 2026, la roupie a perdu 3,4 pour cent de sa valeur face au dollar américain."
+   ],
+   [
+    10.784263038548753,
+    13.071428571428571,
+    "Cela renchérit encore les importations."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 106.51333333333334,
+  "dauer": 14.103628117913832,
+  "saetze": [
+   [
+    0.5,
+    3.4721541950113384,
+    "La banque centrale réagit par des taux plus élevés."
+   ],
+   [
+    4.272154195011338,
+    9.322494331065759,
+    "Elle a relevé son taux directeur en mai et en novembre, en dernier lieu à 5 pour cent."
+   ],
+   [
+    10.12249433106576,
+    13.303628117913831,
+    "Ensuite, les banques ont augmenté le coût de leurs prêts."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 120.61696145124716,
+  "dauer": 14.20920634920635,
+  "saetze": [
+   [
+    0.5,
+    4.528662131519274,
+    "Son objectif est une inflation comprise entre 2 et 5 pour cent."
+   ],
+   [
+    5.328662131519274,
+    13.409206349206348,
+    "Pour l'ensemble de 2026, elle prévoit 4,7 pour cent, et pour 2027 environ 5,5 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 134.8261678004535,
+  "dauer": 18.004580498866215,
+  "saetze": [
+   [
+    0.5,
+    7.651746031746032,
+    "Le gouvernement mise en plus sur des subventions pour certains produits de base, comme le riz, la farine et le gaz ménager."
+   ],
+   [
+    8.451746031746032,
+    11.342630385487528,
+    "Il refuse de plafonner les taux des prêts immobiliers."
+   ],
+   [
+    12.142630385487529,
+    17.204580498866214,
+    "Selon lui, un plafond pourrait perturber la concurrence et la politique monétaire."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 152.83074829931974,
+  "dauer": 15.810294784580499,
+  "saetze": [
+   [
+    0.5,
+    1.9976870748299318,
+    "Deux chiffres à ce sujet."
+   ],
+   [
+    2.797687074829932,
+    10.727301587301586,
+    "De juillet à septembre 2026, l'État a perçu environ 3,3 milliards de roupies de taxes sur le diesel et l'essence."
+   ],
+   [
+    11.527301587301586,
+    15.010294784580498,
+    "Il a versé environ 1,06 milliard de subventions."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 168.64104308390023,
+  "dauer": 17.86417233560091,
+  "saetze": [
+   [
+    0.5,
+    2.7639455782312927,
+    "L'effet de ces mesures est contesté."
+   ],
+   [
+    3.5639455782312925,
+    9.601133786848072,
+    "Le ministère du Commerce affirme que son suivi des prix montre que les subventions profitent bien aux consommateurs."
+   ],
+   [
+    10.401133786848073,
+    13.547437641723356,
+    "Une association de consommateurs juge l'allègement insuffisant."
+   ],
+   [
+    14.347437641723356,
+    17.064172335600908,
+    "Elle réclame un comparateur de prix en temps réel."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 186.50521541950113,
+  "dauer": 10.70299319727891,
+  "saetze": [
+   [
+    0.5,
+    6.676507936507937,
+    "L'opposition réclame davantage de concurrence, surtout grâce aux importations parallèles de biens de consommation."
+   ],
+   [
+    7.476507936507937,
+    9.90299319727891,
+    "Elle reproche au gouvernement son inaction."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 197.20820861678004,
+  "dauer": 12.695056689342403,
+  "saetze": [
+   [
+    0.5,
+    3.007755102040816,
+    "Quel sera le niveau de l'inflation en décembre ?"
+   ],
+   [
+    3.8077551020408165,
+    7.1630385487528345,
+    "La banque centrale relèvera-t-elle encore son taux directeur ?"
+   ],
+   [
+    7.963038548752834,
+    11.295102040816326,
+    "Et les subventions seront-elles étendues ou réorientées ?"
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 209.90326530612245,
+  "dauer": 9.443537414965986,
+  "saetze": [
+   [
+    0.5,
+    6.943537414965987,
+    "Vous trouverez tous les chiffres, les sources et les dernières informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

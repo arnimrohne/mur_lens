@@ -55,6 +55,7 @@ const WHATSAPP_TEXT: Record<Sprache, string> = {
 
 const ZYKLON: Record<Sprache, string> = { de: 'Zyklon-Lage', fr: 'Cyclones', en: 'Cyclone watch' };
 const SO_ARBEITEN_WIR: Record<Sprache, string> = { de: 'So arbeiten wir', fr: 'Notre méthode', en: 'How we work' };
+const WERBEN: Record<Sprache, string> = { de: 'Werben', fr: 'Publicité', en: 'Advertise' };
 const PRESSE: Record<Sprache, string> = { de: 'Presse', fr: 'Presse', en: 'Press' };
 
 /** Fußzeilen-Links: Impressum, Datenschutz, Nutzungsbedingungen, YouTube- und WhatsApp-Kanal, Newsletter. */
@@ -64,6 +65,7 @@ export function FussLinks({ texte, newsletter = false, sprache = 'de' }: FussLin
       <a href={mitSprache('/zyklon', sprache)}>{ZYKLON[sprache]}</a>
       <a href={mitSprache('/so-arbeiten-wir', sprache)}>{SO_ARBEITEN_WIR[sprache]}</a>
       <a href={mitSprache('/presse', sprache)}>{PRESSE[sprache]}</a>
+      <a href={mitSprache('/werbung', sprache)}>{WERBEN[sprache]}</a>
       <a href="/impressum">{texte.impressum}</a>
       <a href="/datenschutz">{texte.datenschutz}</a>
       <a href="/nutzungsbedingungen">{texte.nutzungsbedingungen}</a>
