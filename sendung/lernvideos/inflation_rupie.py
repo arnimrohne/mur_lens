@@ -25,19 +25,19 @@ DOSSIER_URL = 'https://gazet.morisyen.de/dossier/inflation-rupie'
 # Einsatzzeiten der Grafiken je Szene (Sekunden ab Szenenbeginn, an der deutschen Tonspur); lernvideo.T bildet sie über
 # ANKER auf EN/FR ab.
 CUES: dict[int, list[float]] = {
-    1: [0.5, 3.0, 6.0, 9.0],
-    2: [0.5, 3.0, 5.0, 7.0, 9.0],
-    3: [0.5, 2.0, 5.0, 7.0, 9.0],
-    4: [0.5, 0.6, 3.0, 5.0, 7.0],
-    5: [0.5, 3.0, 6.0, 9.0, 12.0],
-    6: [0.5, 3.0, 8.0],
-    7: [0.5, 3.0, 5.0, 7.0, 9.0],
-    8: [0.5, 1.0, 4.0, 7.0],
-    9: [0.5, 1.0, 7.0],
-    10: [0.5, 2.0, 8.0],
-    11: [0.5, 2.0, 9.0],
-    12: [0.5, 1.0, 7.0],
-    14: [0.5, 3.7, 0.9, 4.6],
+    1: [0.5, 8.1, 11.4, 15.0],
+    2: [0.5, 3.6, 7.7, 9.8, 11.7],
+    3: [0.5, 2.7, 8.6, 12.0, 14.7],
+    4: [0.5, 0.6, 4.1, 7.0, 9.3],
+    5: [0.5, 4.3, 9.7, 13.8, 16.0],
+    6: [0.5, 6.9, 11.9],
+    7: [0.5, 5.2, 5.9, 7.0, 9.7],
+    8: [0.5, 2.0, 8.1, 11.2],
+    9: [0.5, 2.5, 8.0],
+    10: [0.5, 6.2, 11.9],
+    11: [0.5, 3.0, 10.0],
+    12: [0.5, 2.4, 7.9],
+    14: [0.5, 3.7, 0.9, 4.4],
 }
 
 
@@ -367,7 +367,7 @@ TEXT_EN: dict[int, str] = {
        'A year earlier, it was 4.0 percent. As of the 25th of December 2026.',
     2: 'Why does this hit the island so directly? Mauritius imports many of its goods and its energy. When oil prices '
        'and freight costs go up, or the rupee loses value, fuel, transport and food become more expensive.',
-    3: 'A look back. In 2022, inflation peaked at 10.8 percent. In 2023, it was 7.0 percent, then 3.6 in 2024 and '
+    3: 'First, a look back. In 2022, inflation peaked at 10.8 percent. In 2023, it was 7.0 percent, then 3.6 in 2024 and '
        '3.7 percent in 2025.',
     4: 'This year, inflation picked up again. In August, it stood at 4.9 percent, in October at 6.4 and in November '
        'at 6.5 percent.',
@@ -431,7 +431,20 @@ TEXT_FR: dict[int, str] = {
 
 TEXTE: dict[str, dict[int, str]] = {'en': TEXT_EN, 'fr': TEXT_FR}
 
-ANKER: dict[int, list[tuple[str, str, str]]] = {}
+ANKER: dict[int, list[tuple[str, str, str]]] = {
+    1: [('6', '6', '6')],
+    2: [('Ölpreise', 'oil', 'pétrole'), ('verliert', 'rupee', 'roupie'), ('kommt', 'fuel', 'carburant')],
+    3: [('2024', '2024', '2024'), ('2025', '2025', '2025')],
+    4: [('Oktober', 'October', 'octobre'), ('November', 'November', 'novembre')],
+    5: [('Treibstoffe', 'fuel', 'carburants'), ('Lebensmittel', 'food', 'alimentation')],
+    6: [('Rupie', 'rupee', 'roupie')],
+    7: [('Mai', 'May', 'mai'), ('November', 'November', 'novembre'), ('zuletzt', 'recently', 'lieu')],
+    8: [('zwischen', 'between', 'entre'), ('4', '4', '4'), ('rund', 'around', 'environ')],
+    9: [('Subventionen', 'subsidies', 'subventions')],
+    10: [('rund', 'around', 'environ')],
+    12: [('Forderung', 'calling', 'réclame')],
+    14: [('im', 'in', 'dans')],
+}
 
 UI_EN: dict[str, str] = {
     'Teuerung im November 2026': 'Inflation in November 2026',
@@ -551,7 +564,7 @@ UI_FR: dict[str, str] = {
     'Mehr Wettbewerb, vor allem durch Parallelimporte von Konsumgütern.':
         'Davantage de concurrence, surtout grâce aux importations parallèles de biens de consommation.',
     'Vorwurf: Die Regierung bleibe untätig.': "Reproche : l'inaction du gouvernement.",
-    'Dezember': 'Décembre', 'Wie hoch fällt die Teuerung aus?': "Quel niveau pour l'inflation ?",
+    'Dezember': 'Décembre', 'Wie hoch fällt die Teuerung aus?': 'Quelle inflation ?',
     'Hebt die Notenbank ihn weiter an?': 'La banque centrale le relèvera-t-elle encore ?',
     'Ausweiten oder anders ausrichten?': 'Étendre ou réorienter ?',
     'Offen bleibt': 'Ce qui reste ouvert',
@@ -590,16 +603,16 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     c = cairo.Context(fl)
     c.set_source_rgb(*lv.NAVY)
     c.paint()
-    x0, basis = breite - 500, 600
+    x0, basis = breite - 420, 600
     for i, (wert, farbe) in enumerate([(4.0, WASSER), (4.9, WASSER), (6.4, WASSER), (6.5, ROT)]):
         h = wert * 68
         c.set_source_rgba(*farbe, 0.95)
-        runde_box(c, x0 + i * 110, basis - h, 84, h, 10)
+        runde_box(c, x0 + i * 95, basis - h, 72, h, 10)
         c.fill()
     c.set_source_rgba(*HELL, 0.7)
     c.set_line_width(4)
     c.move_to(x0 - 20, basis + 2)
-    c.line_to(x0 + 440, basis + 2)
+    c.line_to(x0 + 375, basis + 2)
     c.stroke()
     return Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
 

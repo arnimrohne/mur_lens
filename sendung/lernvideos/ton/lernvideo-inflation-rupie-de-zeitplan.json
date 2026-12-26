@@ -1,0 +1,300 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 20.838730158730158,
+  "saetze": [
+   [
+    0.5,
+    3.4024943310657596,
+    "Auf Mauritius steigen die Preise wieder schneller."
+   ],
+   [
+    4.202494331065759,
+    10.390612244897959,
+    "Im November 2026 lag die Teuerung bei 6,5 Prozent im Jahresvergleich."
+   ],
+   [
+    11.19061224489796,
+    14.127936507936507,
+    "Ein Jahr zuvor waren es 4,0 Prozent."
+   ],
+   [
+    14.927936507936508,
+    19.43877551020408,
+    "Stand: 25. Dezember 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 20.838730158730158,
+  "dauer": 15.914784580498866,
+  "saetze": [
+   [
+    0.5,
+    2.729115646258504,
+    "Warum trifft das die Insel so direkt?"
+   ],
+   [
+    3.5291156462585036,
+    6.42,
+    "Mauritius führt viele Waren und seine Energie ein."
+   ],
+   [
+    7.22,
+    15.114784580498865,
+    "Steigen Ölpreise und Frachtkosten, oder verliert die Rupie an Wert, kommt das bei Treibstoff, Transport und Lebensmitteln an."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 36.753514739229026,
+  "dauer": 18.21356009070295,
+  "saetze": [
+   [
+    0.5,
+    1.4055782312925171,
+    "Ein Blick zurück."
+   ],
+   [
+    2.205578231292517,
+    7.859637188208617,
+    "2022 erreichte die Inflation mit 10,8 Prozent einen Höhepunkt."
+   ],
+   [
+    8.659637188208617,
+    17.413560090702948,
+    "2023 waren es 7,0 Prozent, 2024 dann 3,6 und 2025 3,7 Prozent."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 54.967074829931974,
+  "dauer": 12.223900226757369,
+  "saetze": [
+   [
+    0.5,
+    3.112244897959184,
+    "In diesem Jahr zog die Teuerung wieder an."
+   ],
+   [
+    3.9122448979591837,
+    11.423900226757368,
+    "Im August lag sie bei 4,9 Prozent, im Oktober bei 6,4 und im November bei 6,5 Prozent."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 67.19097505668934,
+  "dauer": 20.720226757369616,
+  "saetze": [
+   [
+    0.5,
+    3.4721541950113384,
+    "Die Notenbank sieht die Ursachen vor allem im Ausland."
+   ],
+   [
+    4.272154195011338,
+    7.824807256235828,
+    "Die Konflikte im Nahen Osten haben Öl und Fracht verteuert."
+   ],
+   [
+    8.624807256235828,
+    15.81138321995465,
+    "Im Oktober waren Treibstoffe 17,5 Prozent teurer als ein Jahr zuvor, Lebensmittel 5,5 Prozent."
+   ],
+   [
+    16.61138321995465,
+    19.920226757369615,
+    "Dazu trug auch Gemüse bei, das wegen der Dürre teurer wurde."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 87.91120181405896,
+  "dauer": 14.730566893424037,
+  "saetze": [
+   [
+    0.5,
+    2.2647165532879816,
+    "Auch die Währung spielt eine Rolle."
+   ],
+   [
+    3.064716553287982,
+    11.029160997732426,
+    "Von Januar bis November 2026 verlor die Rupie 3,4 Prozent an Wert gegenüber dem amerikanischen Dollar."
+   ],
+   [
+    11.829160997732426,
+    13.930566893424036,
+    "Das verteuert Einfuhren zusätzlich."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 102.641768707483,
+  "dauer": 12.40857142857143,
+  "saetze": [
+   [
+    0.5,
+    2.9497052154195007,
+    "Die Notenbank reagiert mit höheren Zinsen."
+   ],
+   [
+    3.749705215419501,
+    8.207936507936507,
+    "Sie hob den Leitzins im Mai und im November an, zuletzt auf 5 Prozent."
+   ],
+   [
+    9.007936507936508,
+    11.608571428571429,
+    "Danach haben die Banken ihre Kredite verteuert."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 115.05034013605442,
+  "dauer": 13.651927437641723,
+  "saetze": [
+   [
+    0.5,
+    4.041043083900227,
+    "Ihr Ziel ist eine Inflation zwischen 2 und 5 Prozent."
+   ],
+   [
+    4.841043083900227,
+    12.851927437641722,
+    "Für das ganze Jahr 2026 erwartet sie 4,7 Prozent, für 2027 rund 5,5 Prozent."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 128.70226757369616,
+  "dauer": 15.229795918367348,
+  "saetze": [
+   [
+    0.5,
+    7.082857142857143,
+    "Die Regierung setzt zusätzlich auf Subventionen für ausgewählte Grundprodukte, etwa Reis, Mehl und Flüssiggas."
+   ],
+   [
+    7.882857142857143,
+    10.576371882086168,
+    "Eine Obergrenze für Hypothekenzinsen lehnt sie ab."
+   ],
+   [
+    11.376371882086168,
+    14.429795918367347,
+    "Sie könne den Wettbewerb und die Geldpolitik stören."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 143.9320634920635,
+  "dauer": 16.00766439909297,
+  "saetze": [
+   [
+    0.5,
+    1.6377777777777778,
+    "Zwei Zahlen dazu."
+   ],
+   [
+    2.437777777777778,
+    11.005941043083899,
+    "Von Juli bis September 2026 nahm der Staat rund 3,3 Milliarden Rupien an Steuern auf Diesel und Benzin ein."
+   ],
+   [
+    11.8059410430839,
+    15.20766439909297,
+    "Für Subventionen zahlte er rund 1,06 Milliarden."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 159.93972789115648,
+  "dauer": 17.144353741496598,
+  "saetze": [
+   [
+    0.5,
+    2.020907029478458,
+    "Über die Wirkung wird gestritten."
+   ],
+   [
+    2.820907029478458,
+    9.113514739229025,
+    "Das Handelsministerium erklärt, seine Preisbeobachtung zeige, dass die Subventionen bei den Verbrauchern ankommen."
+   ],
+   [
+    9.913514739229026,
+    12.757959183673469,
+    "Ein Verbraucherverband hält die Entlastung für zu gering."
+   ],
+   [
+    13.55795918367347,
+    16.344353741496597,
+    "Er verlangt einen Preisvergleich in Echtzeit."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 177.08408163265307,
+  "dauer": 11.062902494331066,
+  "saetze": [
+   [
+    0.5,
+    7.106077097505669,
+    "Aus der Opposition kommt die Forderung nach mehr Wettbewerb, vor allem durch Parallelimporte von Konsumgütern."
+   ],
+   [
+    7.906077097505669,
+    10.262902494331065,
+    "Sie wirft der Regierung Untätigkeit vor."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 188.14698412698414,
+  "dauer": 12.033287981859411,
+  "saetze": [
+   [
+    0.5,
+    3.1354648526077096,
+    "Wie hoch fällt die Teuerung im Dezember aus?"
+   ],
+   [
+    3.93546485260771,
+    6.280680272108843,
+    "Hebt die Notenbank den Leitzins weiter an?"
+   ],
+   [
+    7.080680272108843,
+    10.633333333333333,
+    "Und werden die Subventionen ausgeweitet oder anders ausgerichtet?"
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 200.18027210884355,
+  "dauer": 8.746938775510204,
+  "saetze": [
+   [
+    0.5,
+    6.246938775510205,
+    "Alle Zahlen, Quellen und neue Meldungen finden Sie im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]
