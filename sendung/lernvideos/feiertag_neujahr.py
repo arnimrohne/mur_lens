@@ -14,6 +14,7 @@ import cairo
 from PIL import Image, ImageDraw
 
 import erzeuge_sendung as es
+import lernvideo as lv
 from lernvideo import GRAU, HELL, L, ROT, Szene, T, WEISS, leinwand, phase, runde_box, sonne, text, zu_pil
 
 STAMM = 'lernvideo-feiertag-neujahr'
@@ -81,6 +82,13 @@ def feuerwerk(c: cairo.Context, x: float, y: float, r: float, p: float, farbe, s
         c.set_source_rgba(1, 1, 1, a)
         c.arc(x + math.cos(w) * aussen, y + math.sin(w) * aussen + 30 * q * q, max(2.5, r * 0.04), 0, 2 * math.pi)
         c.fill()
+
+
+def salve(t: float, start: float, versatz: float, takt: float, dauer: float) -> float:
+    """Fortschritt 0–1 eines Feuerwerks, das ab start (einem Wort) mit Versatz im Takt wiederkehrt."""
+    if t < start + versatz:
+        return 0.0
+    return min(1.0, ((t - start - versatz) % takt) / dauer)
 
 
 def lv_glatt(x: float) -> float:
@@ -286,6 +294,470 @@ def platzhalter(t: float, s: Szene) -> Image.Image:
     return bild
 
 
+GOLD_PIL = (255, 199, 64)
+STERNE = [(random.Random(k).uniform(60, 1000), random.Random(k + 99).uniform(150, 1500)) for k in range(70)]
+
+
+def nacht(c: cairo.Context, a: float) -> None:
+    """Nachthimmel: dunkler schleiern und Sterne funkeln lassen."""
+    if a <= 0:
+        return
+    c.set_source_rgba(0.01, 0.03, 0.08, 0.55 * a)
+    c.paint()
+    for k, (x, y) in enumerate(STERNE):
+        c.set_source_rgba(1, 1, 1, a * (0.35 + 0.3 * math.sin(k * 1.7)))
+        c.arc(x, y, 1.6 + (k % 3) * 0.7, 0, 2 * math.pi)
+        c.fill()
+
+
+def haus(c: cairo.Context, x: float, y: float, b: float, licht: float, a: float) -> None:
+    """Haus-Silhouette, Grundlinie bei y; Fenster leuchten mit licht (0–1)."""
+    c.set_source_rgba(0.16, 0.24, 0.38, a)
+    c.move_to(x - b / 2, y)
+    c.line_to(x - b / 2, y - b * 0.55)
+    c.line_to(x, y - b * 0.95)
+    c.line_to(x + b / 2, y - b * 0.55)
+    c.line_to(x + b / 2, y)
+    c.close_path()
+    c.fill()
+    for fx, fy in ((-0.25, -0.38), (0.25, -0.38), (-0.25, -0.15), (0.25, -0.15)):
+        c.set_source_rgba(*GOLD, a * (0.15 + 0.85 * licht))
+        c.rectangle(x + fx * b - b * 0.08, y + fy * b - b * 0.08, b * 0.16, b * 0.14)
+        c.fill()
+    c.set_source_rgba(0.08, 0.12, 0.2, a)
+    c.rectangle(x - b * 0.07, y - b * 0.22, b * 0.14, b * 0.22)
+    c.fill()
+
+
+def uhr(c: cairo.Context, x: float, y: float, r: float, p: float, a: float) -> None:
+    """Uhr kurz vor Mitternacht; bei p = 1 stehen beide Zeiger auf 12."""
+    c.set_source_rgba(1, 1, 1, 0.1 * a)
+    c.arc(x, y, r, 0, 2 * math.pi)
+    c.fill()
+    c.set_source_rgba(*WEISS, a)
+    c.set_line_width(6)
+    c.arc(x, y, r, 0, 2 * math.pi)
+    c.stroke()
+    for k in range(12):
+        w = k / 12 * 2 * math.pi
+        c.move_to(x + math.sin(w) * r * 0.82, y - math.cos(w) * r * 0.82)
+        c.line_to(x + math.sin(w) * r * 0.92, y - math.cos(w) * r * 0.92)
+        c.stroke()
+    minute = -0.6 * (1 - p)  # Bogenmaß vor 12
+    stunde = minute / 12
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for w, laenge, breite in ((stunde, 0.5, 9), (minute, 0.78, 6)):
+        c.set_line_width(breite)
+        c.move_to(x, y)
+        c.line_to(x + math.sin(w) * r * laenge, y - math.cos(w) * r * laenge)
+        c.stroke()
+
+
+def szene_familien(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    nacht(c, phase(t, 0, 0.6))
+    uhr(c, MITTE, 470, 150, phase(t, T(s, 0.5), T(s, 2.28) - T(s, 0.5)), phase(t, 0, 0.5))  # bis „Silvesternacht“
+    licht = phase(t, T(s, 0.88), 0.8)  # „Familien“
+    for k, (x, b) in enumerate(((MITTE - 270, 200), (MITTE, 260), (MITTE + 270, 210))):
+        haus(c, x, 1180, b, phase(t, T(s, 0.88) + k * 0.25, 0.6), phase(t, 0.2, 0.5))
+    c.set_source_rgba(0.12, 0.18, 0.3, phase(t, 0.2, 0.5))
+    c.rectangle(0, 1180, lv.B, 16)
+    c.fill()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 1260), L('Silvesternacht').upper(), es.mono(36, True), AKZENT_PIL, 'ma',
+         phase(t, T(s, 2.28), 0.5))
+    zentriert(bild, 1330, L('Viele Familien feiern zusammen'), es.titel_schrift(60), a=licht * phase(t, T(s, 2.92), 0.5))
+    return bild
+
+
+# Orte (lon, lat): Port-Louis und Grand-Baie aus lib/zeitung/orte.json, Albion (Westküste) und die Citadelle nach Karte
+PORT_LOUIS, GRAND_BAIE, ALBION, CITADELLE = (57.5012, -20.1609), (57.5807, -20.0130), (57.405, -20.212), (57.509, -20.161)
+KARTE_X0, KARTE_Y0, KARTE_H = MITTE - 215, 300, 540
+# Küstenorte für Feuerwerk und Hotels (grob entlang der Küste, nur zur Illustration)
+KUESTE = [(57.38, -20.40), (57.33, -20.47), (57.42, -20.22), (57.56, -20.02), (57.65, -19.99), (57.79, -20.18),
+          (57.78, -20.30), (57.70, -20.42), (57.53, -20.51), (57.45, -20.45), (57.50, -20.16), (57.60, -20.28)]
+
+
+def insel(c: cairo.Context, a: float, dunkel: float = 0.0):
+    """Umriss von Mauritius (inseln.json); gibt die Umrechnung lon/lat → Bildpunkt zurück."""
+    punkt = lv.insel_pfad(c, KARTE_X0, KARTE_Y0, KARTE_H)
+    c.set_source_rgba(1, 1, 1, (0.12 - 0.05 * dunkel) * a)
+    c.fill_preserve()
+    c.set_source_rgba(*HELL, (0.7 - 0.3 * dunkel) * a)
+    c.set_line_width(3)
+    c.stroke()
+    return punkt
+
+
+def ort(c: cairo.Context, punkt, lonlat: tuple[float, float], t: float, start: float) -> tuple[float, float]:
+    x, y = punkt(*lonlat)
+    p = phase(t, start, 0.5)
+    if p > 0:
+        c.set_source_rgba(*ROT, 0.35 * p * (1 - (t * 0.8) % 1))  # Puls
+        c.arc(x, y, 18 + 26 * ((t * 0.8) % 1), 0, 2 * math.pi)
+        c.fill()
+        c.set_source_rgba(*ROT, p)
+        c.arc(x, y, 14, 0, 2 * math.pi)
+        c.fill()
+    return x, y
+
+
+def zelt(c: cairo.Context, x: float, y: float, gr: float, p: float, farbe) -> None:
+    """Zelt klappt von unten auf (p 0–1), Grundlinie bei y."""
+    if p <= 0:
+        return
+    h = gr * lv_glatt(p)
+    c.set_source_rgba(*farbe, min(1.0, p * 2))
+    c.move_to(x - gr * 0.7, y)
+    c.line_to(x, y - h)
+    c.line_to(x + gr * 0.7, y)
+    c.close_path()
+    c.fill()
+    c.set_source_rgba(0.05, 0.1, 0.2, 0.6 * min(1.0, p * 2))
+    c.move_to(x - gr * 0.12, y)
+    c.line_to(x, y - h * 0.6)
+    c.line_to(x + gr * 0.12, y)
+    c.close_path()
+    c.fill()
+
+
+def szene_strand(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    punkt = insel(c, phase(t, 0, 0.5))
+    ort(c, punkt, ALBION, t, T(s, 2.52))  # „Albion“
+    sand = phase(t, T(s, 1.36), 0.6)  # „Strand“
+    c.set_source_rgba(0.22, 0.5, 0.75, 0.55 * sand)  # Meer
+    c.rectangle(0, 960, lv.B, 140)
+    c.fill()
+    c.set_source_rgba(0.93, 0.82, 0.6, 0.9 * sand)  # Sand
+    c.move_to(0, 1090)
+    for k in range(0, lv.B + 1, 60):
+        c.line_to(k, 1090 + 10 * math.sin(k / 90 + t))
+    c.line_to(lv.B, 1290)
+    c.line_to(0, 1290)
+    c.close_path()
+    c.fill()
+    farben = [tuple(v / 255 for v in f) for f in GRUPPEN.values()]
+    for k in range(7):
+        x = 130 + k * 125
+        zelt(c, x, 1250 - (k % 2) * 40, 90 - (k % 3) * 10, phase(t, T(s, 4.74) + k * 0.18, 0.5), farben[k % 5])
+    bild = zu_pil(fl)
+    if phase(t, T(s, 2.52), 0.5) > 0:
+        x, y = punkt(*ALBION)
+        text(bild, (x - 30, y - 22), 'Albion', es.titel_schrift(42), anker='ra', deckkraft=phase(t, T(s, 2.52), 0.5))
+    text(bild, (MITTE, 1320), L('Zelte am Strand, ab 30. Dezember'), es.titel_schrift(52), anker='ma',
+         deckkraft=phase(t, T(s, 5.54), 0.5))  # „30. Dezember“
+    return bild
+
+
+def szene_feuerwerk(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    nacht(c, phase(t, 0, 0.6))
+    punkt = insel(c, 1.0, dunkel=phase(t, 0, 0.6))
+    for k, lonlat in enumerate(KUESTE):  # „überall auf der Insel Feuerwerk“
+        x, y = punkt(*lonlat)
+        feuerwerk(c, x, y, 70 + (k % 3) * 15, salve(t, T(s, 0.8), k * 0.22, 2.3, 2.0), FUNKEN[k % 6],
+                  strahlen=12, dreh=k)
+    hotels = phase(t, T(s, 5.12), 0.5)  # „Hotels“
+    hotel_orte = [(80, 1060), (300, 1100), (520, 1060), (740, 1100), (960, 1060)]
+    for k, (x, y) in enumerate(hotel_orte):
+        c.set_source_rgba(0.85, 0.9, 1, hotels)
+        runde_box(c, x - 50, y - 110, 100, 110, 8)
+        c.fill()
+        for r in range(3):
+            for f in range(3):
+                c.set_source_rgba(*GOLD, hotels * 0.9)
+                c.rectangle(x - 36 + f * 26, y - 96 + r * 30, 18, 18)
+                c.fill()
+        feuerwerk(c, x, y - 230, 90, phase(t, T(s, 5.12) + 0.3 + k * 0.2, 2.2), FUNKEN[(k + 2) % 6], strahlen=12)
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 1180), L('Um Mitternacht').upper(), es.mono(36, True), AKZENT_PIL, 'ma',
+         phase(t, T(s, 0.8), 0.5))
+    zentriert(bild, 1250, L('Feuerwerk auf der ganzen Insel'), es.titel_schrift(58), a=phase(t, T(s, 3.08), 0.5))
+    return bild
+
+
+def boot(c: cairo.Context, x: float, y: float, a: float) -> None:
+    c.set_source_rgba(*WEISS, a)
+    c.move_to(x - 70, y)
+    c.line_to(x + 70, y)
+    c.line_to(x + 50, y + 30)
+    c.line_to(x - 50, y + 30)
+    c.close_path()
+    c.fill()
+    c.set_line_width(5)
+    c.move_to(x - 10, y)
+    c.line_to(x - 10, y - 80)
+    c.stroke()
+    c.move_to(x - 4, y - 76)
+    c.line_to(x + 40, y - 10)
+    c.line_to(x - 4, y - 10)
+    c.close_path()
+    c.fill()
+
+
+def szene_grand_baie(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    nacht(c, 1.0)
+    punkt = insel(c, 1.0, dunkel=1.0)
+    ort(c, punkt, GRAND_BAIE, t, T(s, 0.8))  # „Grand-Baie“
+    a = phase(t, T(s, 1.46), 0.6)
+    c.set_source_rgba(0.15, 0.35, 0.6, 0.6 * a)  # Bucht
+    c.save()
+    c.translate(MITTE, 1180)
+    c.scale(1.0, 0.32)
+    c.arc(0, 0, 440, 0, 2 * math.pi)
+    c.restore()
+    c.fill()
+    for k, x in enumerate((MITTE - 240, MITTE, MITTE + 240)):
+        y = 1180 + (k % 2) * 30 + 6 * math.sin(t * 2 + k)
+        boot(c, x, y, a)
+        feuerwerk(c, x + 10, 880 - (k % 2) * 60, 120, phase(t, T(s, 2.88) - 0.7 + k * 0.25, 2.0), FUNKEN[k * 2 % 6],
+                  start_y=y - 90, strahlen=14)
+    bild = zu_pil(fl)
+    if phase(t, T(s, 0.8), 0.5) > 0:
+        x, y = punkt(*GRAND_BAIE)
+        text(bild, (x + 30, y - 40), 'Grand-Baie', es.titel_schrift(42), anker='la', deckkraft=phase(t, T(s, 0.8), 0.5))
+    text(bild, (MITTE, 1330), L('Feuerwerk von Booten'), es.titel_schrift(58), anker='ma',
+         deckkraft=phase(t, T(s, 2.88), 0.5))  # „Booten“
+    return bild
+
+
+def festung(c: cairo.Context, x: float, y: float, a: float) -> None:
+    """Festung mit Zinnen auf einem Hügel, Grundlinie (Hügelkuppe) bei y."""
+    c.set_source_rgba(0.12, 0.2, 0.33, a)  # Hügel
+    c.move_to(x - 300, y + 220)
+    c.curve_to(x - 160, y + 10, x + 160, y + 10, x + 300, y + 220)
+    c.close_path()
+    c.fill()
+    c.set_source_rgba(0.75, 0.8, 0.9, a)
+    c.rectangle(x - 120, y - 70, 240, 80)
+    c.fill()
+    for k in range(7):
+        c.rectangle(x - 120 + k * 36, y - 95, 24, 26)
+        c.fill()
+    c.set_source_rgba(0.12, 0.2, 0.33, a)
+    c.arc(x, y + 10, 26, math.pi, 2 * math.pi)
+    c.fill()
+
+
+def szene_citadelle(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    nacht(c, 1.0)
+    a = phase(t, T(s, 0.5), 0.6)
+    for k in range(14):  # Stadt unten
+        h = 60 + (k * 37) % 110
+        c.set_source_rgba(0.14, 0.21, 0.34, a)
+        c.rectangle(40 + k * 70, 1260 - h, 58, h)
+        c.fill()
+        c.set_source_rgba(*GOLD, 0.6 * a)
+        c.rectangle(55 + k * 70, 1250 - h + 18, 10, 10)
+        c.fill()
+    for k, (x, y, r) in enumerate(((180, 720, 130), (520, 600, 160), (860, 700, 140), (350, 860, 100), (700, 860, 110))):
+        feuerwerk(c, x, y, r, salve(t, T(s, 3.38), k * 0.25, 1.9, 1.8), FUNKEN[k % 6], strahlen=14, dreh=k)
+    festung(c, 230, 1080, phase(t, T(s, 1.0), 0.6))  # „Citadelle“
+    bild = zu_pil(fl)
+    text(bild, (230, 1300), 'Citadelle', es.titel_schrift(44), anker='ma', deckkraft=phase(t, T(s, 1.0), 0.5))
+    text(bild, (760, 1300), 'Port-Louis', es.titel_schrift(44), es.HELLBLAU, 'ma', phase(t, T(s, 1.8), 0.5))
+    zentriert(bild, 360, L('Mehrere Feuerwerke gleichzeitig'), es.titel_schrift(58), a=phase(t, T(s, 3.38), 0.5))
+    return bild
+
+
+def blaulicht(c: cairo.Context, x: float, y: float, t: float, a: float) -> None:
+    blink = 0.5 + 0.5 * math.sin(t * 9 + x)
+    schein = cairo.RadialGradient(x, y, 0, x, y, 46)
+    schein.add_color_stop_rgba(0, 0.3, 0.55, 1, 0.8 * a * blink)
+    schein.add_color_stop_rgba(1, 0.3, 0.55, 1, 0)
+    c.set_source(schein)
+    c.arc(x, y, 46, 0, 2 * math.pi)
+    c.fill()
+    c.set_source_rgba(0.6, 0.8, 1, a)
+    runde_box(c, x - 12, y - 8, 24, 16, 5)
+    c.fill()
+
+
+def helm(c: cairo.Context, x: float, y: float, gr: float, a: float) -> None:
+    """Feuerwehrhelm, Mittelpunkt der Krempe bei (x, y)."""
+    c.set_source_rgba(*ROT, a)
+    c.arc(x, y, gr, math.pi, 2 * math.pi)
+    c.fill()
+    runde_box(c, x - gr * 1.3, y - 4, gr * 2.6, gr * 0.28, gr * 0.1)
+    c.fill()
+    c.set_source_rgba(*GOLD, a)
+    c.rectangle(x - gr * 0.12, y - gr * 0.95, gr * 0.24, gr * 0.9)
+    c.fill()
+
+
+FEUERWEHR = 250  # Feuerwehrleute zum Jahreswechsel 2025/26 (L'Express, 29.12.2025)
+
+
+def szene_sicherheit(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    nacht(c, 1.0)
+    weg = 1 - phase(t, T(s, 4.16), 0.6)  # Karte tritt zurück, „Die Feuerwehr …“
+    punkt = insel(c, 0.4 + 0.6 * weg, dunkel=1.0)
+    for k, lonlat in enumerate(KUESTE[:10]):
+        x, y = punkt(*lonlat)
+        blaulicht(c, x, y, t, phase(t, T(s, 0.74) + k * 0.12, 0.4) * weg)  # „Polizei“
+    zahl = phase(t, T(s, 4.32), T(s, 8.1) - T(s, 4.32))  # zählt bis „250“
+    h = phase(t, T(s, 4.32), 0.5)
+    helm(c, MITTE - 250, 1110, 70, h)
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 960), L('Polizei verstärkt unterwegs'), es.titel_schrift(54), anker='ma',
+         deckkraft=phase(t, T(s, 1.16), 0.5) * weg)
+    if h > 0:
+        text(bild, (MITTE - 140, 1000), f'{round(FEUERWEHR * zahl)}{"+" if zahl >= 1 else ""}', es.titel_schrift(150),
+             AKZENT_PIL, 'la', h)
+        text(bild, (MITTE, 1210), L('Feuerwehrleute im Einsatz'), es.titel_schrift(52), anker='ma', deckkraft=h)
+        text(bild, (MITTE, 1290), L('Jahreswechsel 2025/26').upper(), es.mono(30, True), es.HELLBLAU, 'ma',
+             phase(t, T(s, 5.26), 0.5))
+    return bild
+
+
+def gebaeude(c: cairo.Context, art: str, x: float, y: float, a: float) -> None:
+    """Amt (Säulen), Schule (Glocke), Bank (Münze); Grundlinie bei y, etwa 200 breit (wie im Weihnachts-Short)."""
+    c.set_source_rgba(*WEISS, a)
+    c.set_line_width(7)
+    c.set_line_join(cairo.LINE_JOIN_ROUND)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    if art == 'amt':
+        c.move_to(x - 95, y - 140)
+        c.line_to(x, y - 195)
+        c.line_to(x + 95, y - 140)
+        c.close_path()
+        c.stroke()
+        for dx in (-60, -20, 20, 60):
+            c.move_to(x + dx, y - 125)
+            c.line_to(x + dx, y - 15)
+            c.stroke()
+        c.move_to(x - 100, y)
+        c.line_to(x + 100, y)
+        c.stroke()
+    elif art == 'schule':
+        c.rectangle(x - 85, y - 120, 170, 120)
+        c.stroke()
+        c.move_to(x - 100, y - 115)
+        c.line_to(x, y - 180)
+        c.line_to(x + 100, y - 115)
+        c.stroke()
+        c.arc(x, y - 135, 14, 0, 2 * math.pi)
+        c.stroke()
+        c.rectangle(x - 22, y - 60, 44, 60)
+        c.stroke()
+    else:
+        c.rectangle(x - 85, y - 140, 170, 140)
+        c.stroke()
+        c.arc(x, y - 70, 38, 0, 2 * math.pi)
+        c.stroke()
+        c.move_to(x, y - 92)
+        c.line_to(x, y - 48)
+        c.stroke()
+
+
+def schloss(c: cairo.Context, x: float, y: float, a: float) -> None:
+    if a <= 0:
+        return
+    c.set_source_rgba(*ROT, a)
+    runde_box(c, x - 32, y - 10, 64, 52, 8)
+    c.fill()
+    c.set_line_width(9)
+    c.arc(x, y - 12, 20, math.pi, 2 * math.pi)
+    c.stroke()
+
+
+WORT_GEBAEUDE = (2.0, 2.62, 3.48)  # „Behörden“, „Schulen“, „Bankfilialen“
+
+
+def szene_geschlossen(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    arten = (('amt', 'Behörden'), ('schule', 'Schulen'), ('bank', 'Bankfilialen'))
+    xs = (MITTE - 290, MITTE, MITTE + 290)
+    for i, (art, _) in enumerate(arten):
+        gebaeude(c, art, xs[i], 680, phase(t, T(s, WORT_GEBAEUDE[i]), 0.5))
+        schloss(c, xs[i] + 80, 500, phase(t, T(s, 4.44) + i * 0.2, 0.4))  # „geschlossen“
+    zwei = phase(t, T(s, 5.92), 0.6)  # „Wer arbeiten muss …“
+    for k in range(6):
+        for j, x in enumerate((MITTE - 90, MITTE + 90)):
+            h = phase(t, T(s, 6.08) + j * 0.5 + k * 0.06, 0.25)
+            if h > 0:
+                for fuellen in (True, False):
+                    c.save()
+                    c.translate(x, 1220 - k * 34)
+                    c.scale(1, 0.32)
+                    c.arc(0, 0, 72, 0, 2 * math.pi)
+                    c.restore()
+                    if fuellen:
+                        c.set_source_rgba(*GOLD, h * zwei)
+                        c.fill()
+                    else:
+                        c.set_source_rgba(0.55, 0.4, 0.1, h * zwei)
+                        c.set_line_width(2)
+                        c.stroke()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 330), L('An beiden Feiertagen geschlossen'), es.titel_schrift(56), anker='ma',
+         deckkraft=phase(t, T(s, 0.8), 0.5))  # „An beiden Feiertagen“
+    for i, (_, name) in enumerate(arten):
+        text(bild, (xs[i], 720), L(name), es.mono(28, True), es.HELLBLAU, 'ma', phase(t, T(s, WORT_GEBAEUDE[i]), 0.5))
+    text(bild, (MITTE, 860), L('Arbeit am Feiertag'), es.titel_schrift(56), anker='ma', deckkraft=zwei)
+    text(bild, (MITTE + 210, 1040), '2×', es.titel_schrift(110), GOLD_PIL, 'la', phase(t, T(s, 8.28), 0.5))  # „doppelten“
+    text(bild, (MITTE, 1290), L('mindestens doppelter Lohn'), es.text_schrift(48), es.WEISS, 'ma',
+         phase(t, T(s, 8.28), 0.5))
+    return bild
+
+
+WOCHENTAG_KURZ = ('Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So')
+TERMINE = {2027: (dt.date(2027, 1, 1), dt.date(2027, 1, 2)), 2028: (dt.date(2028, 1, 1), dt.date(2028, 1, 2))}
+ERSATZTAG = dt.date(2028, 1, 3)  # 2.1.2028 ist ein Sonntag: Montag frei nach der Sonntagsregel (Dossier Feiertage)
+
+
+def tag_kurz(tag: dt.date) -> str:
+    wt = L(WOCHENTAG_KURZ[tag.weekday()])
+    if lv.SPRACHE == 'en':
+        return f'{wt} {tag.day} Jan'
+    return f'{wt} {tag.day}.{tag.month}.' if lv.SPRACHE == 'de' else f'{wt} {tag.day}/{tag.month}'
+
+
+def szene_termin(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    weg = 1 - phase(t, T(s, 4.46), 0.6)  # Kalender weichen der Schlusskarte, „Alle Feiertage …“
+    reihen = ((2027, 560, T(s, 2.08)), (2028, 860, T(s, 2.64)))
+    for jahr, y, start in reihen:
+        for k, x in enumerate((MITTE - 200, MITTE + 200)):
+            a = phase(t, start + k * 0.2, 0.5) * weg
+            if a > 0:
+                c.set_source_rgba(1, 1, 1, 0.95 * a)
+                runde_box(c, x - 170, y, 340, 140, 20)
+                c.fill()
+    ersatz = phase(t, T(s, 3.18), 0.5) * weg  # „Januar“
+    if ersatz > 0:
+        c.set_source_rgba(*GOLD, ersatz)
+        runde_box(c, MITTE - 330, 1040, 660, 90, 20)
+        c.fill()
+    schluss = phase(t, T(s, 4.5), 0.7)
+    if schluss > 0:
+        c.set_source_rgba(*AKZENT, schluss)
+        runde_box(c, MITTE - 60, 1180, 120, 10, 5)
+        c.fill()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 330), L('Jedes Jahr am 1. und 2. Januar'), es.titel_schrift(56), anker='ma',
+         deckkraft=phase(t, T(s, 0.5), 0.5) * weg)
+    for jahr, y, start in reihen:
+        text(bild, (MITTE, y - 50), str(jahr), es.mono(34, True), es.HELLBLAU, 'ma', phase(t, start, 0.5) * weg)
+        for k, (x, tag) in enumerate(zip((MITTE - 200, MITTE + 200), TERMINE[jahr])):
+            text(bild, (x, y + 70), tag_kurz(tag), es.titel_schrift(56), es.NAVY, 'mm',
+                 phase(t, start + k * 0.2, 0.5) * weg)
+    text(bild, (MITTE, 1085), f'{tag_kurz(ERSATZTAG)} {L("frei (Sonntagsregel)")}', es.titel_schrift(40), es.NAVY,
+         'mm', ersatz)
+    if schluss > 0:  # Schlusskarte: Logo, Adresse, Dossier mit Stand
+        logo = es.logo_weiss(220, round(schluss, 2))
+        bild.paste(logo, (MITTE - 110, 560), logo)
+        text(bild, (MITTE, 860), 'gazet.morisyen.de', es.titel_schrift(76), anker='ma', deckkraft=schluss)
+        text(bild, (MITTE, 980), L('Dossier Feiertage auf Mauritius'), es.text_schrift(44), es.HELLBLAU, 'ma',
+             schluss)
+        text(bild, (MITTE, 1060), L('Stand: 25.12.2026').upper(), es.mono(28, True), AKZENT_PIL, 'ma', schluss)
+    return bild
+
+
 SZENEN = [
     Szene(1, 'Neujahr auf Mauritius, ein Fest für alle.', '', szene_titel),
     Szene(2, 'Neujahr folgt dem gregorianischen Kalender. Am 1. Januar beginnt das neue Jahr.',
@@ -295,20 +767,20 @@ SZENEN = [
     Szene(4, 'Es ist eines der wenigen Feste, die alle Gemeinschaften der Insel gemeinsam feiern.',
           'Dossier Feiertage', szene_alle),
     Szene(5, 'Der Jahreswechsel fällt in den Südsommer.', 'Dossier Feiertage', szene_suedsommer, pause_nach=1.2),
-    Szene(6, 'Viele Familien verbringen die Silvesternacht zusammen.', 'Dossier Feiertage', platzhalter),
+    Szene(6, 'Viele Familien verbringen die Silvesternacht zusammen.', 'Dossier Feiertage', szene_familien),
     Szene(7, 'Viele feiern am Strand, etwa in Albion. Manche bauen ihr Zelt schon am 30. Dezember auf.',
-          "L'Express", platzhalter, pause_nach=1.2),
+          "L'Express", szene_strand, pause_nach=1.2),
     Szene(8, 'Um Mitternacht gibt es überall auf der Insel Feuerwerk. Viele Hotels veranstalten eigene.',
-          "L'Express", platzhalter),
-    Szene(9, 'In Grand-Baie wird das Feuerwerk oft von Booten abgeschossen.', "L'Express", platzhalter),
+          "L'Express", szene_feuerwerk),
+    Szene(9, 'In Grand-Baie wird das Feuerwerk oft von Booten abgeschossen.', "L'Express", szene_grand_baie),
     Szene(10, 'Von der Citadelle über Port-Louis sieht man mehrere Feuerwerke gleichzeitig.', "L'Express",
-          platzhalter, pause_nach=1.2),
+          szene_citadelle, pause_nach=1.2),
     Szene(11, 'Die Polizei ist in dieser Nacht verstärkt unterwegs. Die Feuerwehr hatte zum Jahreswechsel 2026 '
-              'mehr als 250 Kräfte im Einsatz.', "L'Express", platzhalter, pause_nach=1.2),
+              'mehr als 250 Kräfte im Einsatz.', "L'Express", szene_sicherheit, pause_nach=1.2),
     Szene(12, 'An beiden Feiertagen haben Behörden, Schulen und Bankfilialen geschlossen. Wer arbeiten muss, '
-              'bekommt mindestens den doppelten Lohn.', "Workers' Rights Act 2019", platzhalter, pause_nach=1.2),
+              'bekommt mindestens den doppelten Lohn.', "Workers' Rights Act 2019", szene_geschlossen, pause_nach=1.2),
     Szene(13, 'Neujahr ist jedes Jahr am 1. und 2. Januar. Alle Feiertage finden Sie im Dossier auf '
-              'gazet.morisyen.de.', 'Büro des Premierministers', platzhalter, pause_nach=1.4),
+              'gazet.morisyen.de.', 'Büro des Premierministers', szene_termin, pause_nach=1.4),
 ]
 
 # Sprecherstimme Deutsch: ElevenLabs „Helmut – Clear and Confident“ (Stimmenbibliothek, Nachrichtenstil),
