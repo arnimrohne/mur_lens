@@ -1,8 +1,134 @@
 {
  "schema": 1,
- "stand": "2026-12-26T15:53:00+04:00",
- "laeufe": 176,
+ "stand": "2026-12-26T17:22:00+04:00",
+ "laeufe": 177,
  "topics": [
+  {
+   "id": "eu-esa-wirtschaftsforum-2027",
+   "rubrik": "wirtschaft",
+   "titel": "Mauritius richtet im April Wirtschaftsforum mit der EU aus",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T16:00:00+04:00",
+   "aktualisiert": "2026-12-26T16:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-26T16:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Mauritius richtet im April Wirtschaftsforum mit der EU aus",
+     "text": "Vom 21. bis 23. April 2027 findet auf Mauritius ein Wirtschafts- und Investitionsforum der EU und der Länder des östlichen und südlichen Afrikas statt. Es ist das erste dieser Art. Bis zu 450 Teilnehmer werden erwartet. Über die Vorbereitung sprachen EU-Botschafter Oskar Benedikt und Außenminister Ritesh Ramful.\n\nHintergrund ist ein erweitertes Handelsabkommen. Die EU hat es im Juni 2026 mit Mauritius, den Komoren, Madagaskar und den Seychellen ausgehandelt. Es umfasst auch Dienstleistungen, Investitionen und digitalen Handel, muss aber noch unterschrieben werden.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/relations-multilaterales-maurice-accueillera-le-premier-eu-esa-business-forum-en-avril/726501/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Maurice organise en avril un forum économique avec l’UE",
+       "text": "Un forum sur l’économie et l’investissement entre l’UE et les pays d’Afrique orientale et australe se tiendra à Maurice du 21 au 23 avril 2027. C’est le premier du genre. Jusqu’à 450 participants sont attendus. L’ambassadeur de l’UE, Oskar Benedikt, et le ministre des Affaires étrangères, Ritesh Ramful, ont parlé des préparatifs.\n\nEn toile de fond figure un accord commercial élargi, négocié en juin 2026 entre l’UE, Maurice, les Comores, Madagascar et les Seychelles. Il couvre aussi les services, l’investissement et le commerce numérique, mais doit encore être signé."
+      },
+      "en": {
+       "titel": "Mauritius to host business forum with the EU in April",
+       "text": "A business and investment forum between the EU and the countries of eastern and southern Africa will be held in Mauritius from 21 to 23 April 2027. It is the first of its kind. Up to 450 participants are expected. EU ambassador Oskar Benedikt and foreign minister Ritesh Ramful discussed the preparations.\n\nThe background is an expanded trade agreement on which the EU concluded talks in June 2026 with Mauritius, the Comoros, Madagascar and Seychelles. It also covers services, investment and digital trade, but has yet to be signed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius ist im April Gastgeber eines Wirtschaftsforums mit der Europäischen Union. Vom 21. bis 23. April treffen sich dort bis zu 450 Teilnehmer aus Europa und Afrika. Es geht um Handel und neue Investitionen. Grundlage ist ein erweitertes Handelsabkommen, das noch unterschrieben werden muss.",
+       "stichpunkte": [
+        "Termin: 21. bis 23. April 2027",
+        "Bis zu 450 Teilnehmer erwartet",
+        "Themen: Lebensmittel, Fischerei, Gesundheit, Häfen",
+        "Handelsabkommen ist noch nicht unterschrieben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice accueillera en avril un forum économique avec l’Union européenne. Du 21 au 23 avril, jusqu’à 450 participants d’Europe et d’Afrique s’y retrouveront. Il sera question de commerce et de nouveaux investissements. Le forum s’appuie sur un accord commercial élargi, qui doit encore être signé.",
+       "stichpunkte": [
+        "Dates : du 21 au 23 avril 2027",
+        "Jusqu’à 450 participants attendus",
+        "Thèmes : alimentation, pêche, santé, ports",
+        "L’accord commercial n’est pas encore signé"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius will host a business forum with the European Union in April. From 21 to 23 April, up to 450 participants from Europe and Africa will meet there. The focus is on trade and new investment. The forum builds on an expanded trade agreement that has yet to be signed.",
+       "stichpunkte": [
+        "Dates: 21 to 23 April 2027",
+        "Up to 450 participants expected",
+        "Topics: food, fisheries, health, ports",
+        "Trade agreement not yet signed"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "finanzaufsicht-cyberwarnung",
+   "rubrik": "wirtschaft",
+   "titel": "Finanzaufsicht warnt vor Betrug mit geklonten Stimmen und falschen Videos",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T17:15:15+04:00",
+   "aktualisiert": "2026-12-26T17:15:15+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-26T17:15:15+04:00",
+     "nurDatum": false,
+     "titel": "Finanzaufsicht warnt vor Betrug mit geklonten Stimmen und falschen Videos",
+     "text": "Die Finanzaufsicht FSC verlangt von den Firmen, die sie beaufsichtigt, einen besseren Schutz gegen Cyberangriffe. Das steht in einem Rundschreiben vom 24. Dezember. Sie warnt vor Datendiebstahl, Erpressungssoftware und gefälschten Zahlungen. Betrüger nutzten auch künstliche Intelligenz, um Stimmen und Videos zu fälschen.\n\nGeänderte Bankdaten und ungewöhnliche Zahlungsaufträge sollen die Firmen deshalb immer auf einem zweiten Weg prüfen. Vertrauliche Kundendaten dürfen nicht in KI-Programme gelangen, die nicht freigegeben sind.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/cybersecurite-la-fsc-appelle-les-institutions-financieres-renforcer-leurs-dispositifs-de-protection"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le régulateur financier met en garde contre les voix clonées et les fausses vidéos",
+       "text": "Le régulateur financier, la FSC, demande aux sociétés qu’il supervise de mieux se protéger contre les cyberattaques. Sa circulaire date du 24 décembre. Il met en garde contre le vol de données, les rançongiciels et les faux paiements. Des fraudeurs utilisent aussi l’intelligence artificielle pour imiter des voix et truquer des vidéos.\n\nTout changement de coordonnées bancaires et tout ordre de paiement inhabituel doivent donc être vérifiés par une autre voie. Les données confidentielles des clients ne doivent pas être saisies dans des outils d’IA non autorisés."
+      },
+      "en": {
+       "titel": "Financial regulator warns of fraud using cloned voices and fake videos",
+       "text": "The financial regulator, the FSC, is asking the firms it supervises to protect themselves better against cyberattacks. Its circular is dated 24 December. It warns of data theft, ransomware and fraudulent payments. Fraudsters are also using artificial intelligence to fake voices and videos.\n\nFirms should therefore always check changed bank details and unusual payment instructions through a second channel. Confidential customer data must not be entered into AI tools that have not been approved."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Finanzaufsicht von Mauritius warnt vor immer mehr Cyberangriffen auf Finanzfirmen. Betrüger fälschen inzwischen auch Stimmen und Videos mit künstlicher Intelligenz. Die Firmen sollen ihren Schutz sofort verbessern. Ungewöhnliche Zahlungsaufträge müssen sie auf einem zweiten Weg prüfen.",
+       "stichpunkte": [
+        "Rundschreiben der FSC vom 24. Dezember",
+        "Gefahr durch geklonte Stimmen und falsche Videos",
+        "Zahlungsaufträge immer zusätzlich prüfen",
+        "Kundendaten nicht in ungeprüfte KI-Programme"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le régulateur financier mauricien met en garde contre la hausse des cyberattaques visant les sociétés financières. Des fraudeurs imitent désormais des voix et truquent des vidéos grâce à l’intelligence artificielle. Les sociétés doivent renforcer leur protection sans attendre. Tout ordre de paiement inhabituel doit être vérifié par une autre voie.",
+       "stichpunkte": [
+        "Circulaire de la FSC datée du 24 décembre",
+        "Risque de voix clonées et de fausses vidéos",
+        "Toujours revérifier les ordres de paiement",
+        "Pas de données clients dans une IA non autorisée"
+       ]
+      },
+      "en": {
+       "sprechtext": "The financial regulator in Mauritius is warning of a rise in cyberattacks on financial firms. Fraudsters now also fake voices and videos using artificial intelligence. Firms are told to improve their protection without delay. Unusual payment instructions must be checked through a second channel.",
+       "stichpunkte": [
+        "FSC circular dated 24 December",
+        "Risk from cloned voices and fake videos",
+        "Always double-check payment instructions",
+        "No customer data in unapproved AI tools"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "praesident-jahresbotschaft-2026",
    "rubrik": "politik",
@@ -15923,13 +16049,80 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Hitze: Was jetzt hilft und wann es gefährlich wird",
+   "titel": "Hitze bleibt bis Jahresende: täglich um 34 Grad erwartet",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-26T10:00:00+04:00",
-   "ort": "Port-Louis",
+   "aktualisiert": "2026-12-26T17:00:00+04:00",
+   "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-26T17:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Hitze bleibt bis Jahresende: täglich um 34 Grad erwartet",
+     "text": "Eine deutliche Abkühlung ist auf Mauritius nicht in Sicht. Am Sonntag, 27. Dezember, werden bis zu 35 Grad erwartet, von Montag bis Mittwoch rund 34 Grad. Örtlich kann es am Sonntag im Westen und im Hochland regnen. Auf dem Meer wird es rau, von Fahrten aufs offene Meer wird abgeraten. Für den 31. Dezember sind ab dem Nachmittag einige Schauer vorhergesagt.\n\nEin Arzt rät, die Sonne zwischen 11 und 16 Uhr zu meiden und niemanden im Auto zurückzulassen, auch nicht für wenige Minuten. Bei Verdacht auf Hitzschlag hilft der Rettungsdienst SAMU unter 114.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/chaleur-la-temperature-au-dessus-de-la-normale-et-jusqua-37-degc-sur-le-littoral"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/protegez-votre-sante-en-periode-de-fortes-chaleurs"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La chaleur persiste jusqu’à la fin de l’année : environ 34 °C attendus",
+       "text": "Aucune baisse nette des températures n’est en vue à Maurice. Jusqu’à 35 °C sont attendus dimanche 27 décembre, puis environ 34 °C de lundi à mercredi. Quelques averses sont possibles dimanche dans l’Ouest et sur les hauteurs. La mer sera forte et les sorties au large sont déconseillées. Pour le 31 décembre, des averses sont prévues à partir de l’après-midi.\n\nUn médecin conseille d’éviter le soleil entre 11 h et 16 h et de ne laisser personne dans une voiture, même quelques minutes. En cas de coup de chaleur, il faut appeler le SAMU au 114."
+      },
+      "en": {
+       "titel": "Heat to last until year-end: around 34°C expected",
+       "text": "No clear drop in temperature is in sight for Mauritius. Up to 35°C is expected on Sunday 27 December, and around 34°C from Monday to Wednesday. Local showers are possible on Sunday in the west and on the high ground. Seas will be rough and trips to the open sea are not advised. Some showers are forecast from the afternoon of 31 December.\n\nA doctor advises avoiding the sun between 11 am and 4 pm and never leaving anyone in a car, even for a few minutes. If heatstroke is suspected, call the ambulance service SAMU on 114."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius bleibt es bis zum Jahresende heiß. Am Sonntag werden bis zu 35 Grad erwartet, danach rund 34 Grad. Wegen rauer See sollte niemand aufs offene Meer fahren. Ein Arzt rät, die Sonne zwischen 11 und 16 Uhr zu meiden. Zuvor waren an Heiligabend in Riche-Terre 38 Grad gemessen worden.",
+       "stichpunkte": [
+        "Montag bis Mittwoch rund 34 Grad",
+        "Sonntag raue See, nicht aufs offene Meer fahren",
+        "Sonne von 11 bis 16 Uhr meiden",
+        "Notfall: SAMU unter 114"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Il fera chaud à Maurice jusqu’à la fin de l’année. Jusqu’à 35 degrés sont attendus dimanche, puis environ 34 degrés. La mer sera forte et les sorties au large sont déconseillées. Un médecin recommande d’éviter le soleil entre 11 heures et 16 heures. Auparavant, 38 degrés avaient été relevés à Riche-Terre la veille de Noël.",
+       "stichpunkte": [
+        "Environ 34 °C de lundi à mercredi",
+        "Mer forte dimanche, sorties au large déconseillées",
+        "Éviter le soleil de 11 h à 16 h",
+        "Urgence : SAMU au 114"
+       ]
+      },
+      "en": {
+       "sprechtext": "It will stay hot in Mauritius until the end of the year. Up to 35 degrees is expected on Sunday, then around 34 degrees. Seas will be rough and trips to the open sea are not advised. A doctor recommends avoiding the sun between 11 am and 4 pm. Earlier, 38 degrees was recorded in Riche-Terre on Christmas Eve.",
+       "stichpunkte": [
+        "Around 34°C from Monday to Wednesday",
+        "Rough seas on Sunday, avoid the open sea",
+        "Avoid the sun from 11 am to 4 pm",
+        "Emergency: SAMU on 114"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "35 °C",
+       "fr": "35 °C",
+       "en": "35°C"
+      },
+      "text": {
+       "de": "sind laut Vorhersage am 27. Dezember auf Mauritius möglich",
+       "fr": "possibles à Maurice le 27 décembre, selon les prévisions",
+       "en": "possible in Mauritius on 27 December, according to the forecast"
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T10:00:00+04:00",
      "nurDatum": false,
@@ -17446,10 +17639,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-26T15:53:00+04:00",
-  "de": "Beim Finanzdienstleister CIM Financial Services sind Kundendaten entwendet worden. In Pereybère und Bain-Bœuf fiel in der Weihnachtsnacht der Strom aus, Anwohner beklagen fehlende Informationen. In der Wasserkrise wächst die Kritik an undichten Leitungen, durch die rund 60 Prozent des Wassers verloren gehen sollen.",
-  "fr": "Des données de clients ont été dérobées à la société CIM Financial Services. À Pereybère et Bain-Bœuf, le courant a été coupé dans la nuit de Noël et des habitants dénoncent le manque d’informations. La crise de l’eau relance les critiques sur les canalisations percées, où environ 60 % de l’eau se perdrait.",
-  "en": "Customer data has been taken from CIM Financial Services. In Pereybère and Bain-Bœuf the power went out on Christmas night, and residents complain of a lack of information. In the water crisis, criticism is growing of leaking pipes, through which around 60% of water is said to be lost."
+  "zeit": "2026-12-26T17:22:00+04:00",
+  "de": "Auf Mauritius bleibt es bis zum Jahresende heiß, am Sonntag sind bis zu 35 Grad möglich. In der Wasserkrise wächst die Kritik an undichten Leitungen. Die Finanzaufsicht FSC warnt vor Cyberangriffen, und beim Finanzdienstleister CIM sind Kundendaten entwendet worden.",
+  "fr": "La chaleur persiste à Maurice jusqu’à la fin de l’année, avec jusqu’à 35 °C possibles dimanche. La crise de l’eau relance les critiques sur les canalisations percées. Le régulateur financier FSC met en garde contre les cyberattaques, et des données de clients ont été dérobées à la société financière CIM.",
+  "en": "The heat in Mauritius will last until the end of the year, with up to 35°C possible on Sunday. In the water crisis, criticism of leaking pipes is growing. The financial regulator FSC warns of cyberattacks, and customer data has been taken from financial services company CIM."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
