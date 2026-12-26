@@ -1,8 +1,191 @@
 {
  "schema": 1,
- "stand": "2026-12-26T11:37:00+04:00",
- "laeufe": 175,
+ "stand": "2026-12-26T15:53:00+04:00",
+ "laeufe": 176,
  "topics": [
+  {
+   "id": "praesident-jahresbotschaft-2026",
+   "rubrik": "politik",
+   "titel": "Präsident Gokhool ruft zu Zusammenhalt auf",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T13:30:00+04:00",
+   "aktualisiert": "2026-12-26T13:30:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 1,
+   "updates": [
+    {
+     "zeit": "2026-12-26T13:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Präsident Gokhool ruft zu Zusammenhalt auf",
+     "text": "Präsident Dharam Gokhool hat sich am Abend des 25. Dezember mit seiner Botschaft zu Weihnachten und Neujahr an die Bevölkerung gewandt. Er sprach ausdrücklich auch die ausländischen Arbeitskräfte an, die zur Entwicklung des Landes beitragen. Trotz verschiedener Meinungen teile das Land „ein gemeinsames Schicksal“.\n\nEr warb für Solidarität im Alltag, nicht nur an Festtagen. Kriege, unsichere Wirtschaft und Klimawandel träfen kleine Inselstaaten wie Mauritius besonders.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/message-de-noel-et-de-fin-dannee-du-president-de-la-republique-differentes-opinions-differentes-sensibilites-mais-un-seul-destin-commun/726652/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le président Gokhool appelle à l’unité",
+       "text": "Le président Dharam Gokhool a adressé au pays son message de Noël et de Nouvel An au soir du 25 décembre. Il s’est aussi tourné vers les travailleurs étrangers, qui contribuent au développement du pays. Malgré les opinions diverses, il voit pour tous « un seul destin commun ».\n\nIl a plaidé pour une solidarité de tous les jours, et pas seulement pendant les fêtes. Selon lui, les conflits, l’incertitude économique et le changement climatique frappent surtout les petits États insulaires."
+      },
+      "en": {
+       "titel": "President Gokhool calls for unity",
+       "text": "President Dharam Gokhool delivered his Christmas and New Year message on the evening of 25 December. He also spoke directly to foreign workers, who contribute to the country’s development. Despite different opinions, he said, the country shares “one common destiny”.\n\nHe called for solidarity in everyday life, not only during festivals. He said conflicts, economic uncertainty and climate change hit small island states such as Mauritius especially hard."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Präsident Dharam Gokhool hat die Menschen auf Mauritius zu Zusammenhalt aufgerufen. In seiner Botschaft zu Weihnachten und Neujahr sprach er auch die ausländischen Arbeitskräfte an. Solidarität solle im Alltag gelten, nicht nur an Festtagen. Er verwies auch auf Kriege, Wirtschaftssorgen und den Klimawandel.",
+       "stichpunkte": [
+        "Botschaft zu Weihnachten und Neujahr",
+        "Auch an ausländische Arbeitskräfte gerichtet",
+        "Solidarität im Alltag, nicht nur an Festtagen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le président Dharam Gokhool a appelé les Mauriciens à l’unité. Dans son message de Noël et de Nouvel An, il s’est aussi adressé aux travailleurs étrangers. La solidarité doit se vivre au quotidien, pas seulement pendant les fêtes. Il a également évoqué les conflits, les soucis économiques et le changement climatique.",
+       "stichpunkte": [
+        "Message de Noël et de Nouvel An",
+        "Adressé aussi aux travailleurs étrangers",
+        "La solidarité au quotidien, pas qu’aux fêtes"
+       ]
+      },
+      "en": {
+       "sprechtext": "President Dharam Gokhool has called on people in Mauritius to stand together. In his Christmas and New Year message he also addressed foreign workers. Solidarity should be part of everyday life, not only of festivals. He also spoke of conflicts, economic worries and climate change.",
+       "stichpunkte": [
+        "Christmas and New Year message",
+        "Also addressed to foreign workers",
+        "Solidarity every day, not only at festivals"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "fcc-rechtshilfe-2026",
+   "rubrik": "justiz",
+   "titel": "Finanzermittler bitten zwölf Rechtsgebiete um Hilfe",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T10:48:56+04:00",
+   "aktualisiert": "2026-12-26T10:48:56+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-26T10:48:56+04:00",
+     "nurDatum": false,
+     "titel": "Finanzermittler bitten zwölf Rechtsgebiete um Hilfe",
+     "text": "Die Financial Crimes Commission (FCC) hat 2026 nach eigenen Angaben 16 Rechtshilfeersuchen an zwölf Rechtsgebiete gestellt, darunter Indien, Großbritannien, die USA und Singapur. Sie will damit an Bankdaten und Firmenunterlagen kommen und Geldflüsse verfolgen.\n\nMit der französischen Finanzstaatsanwaltschaft besteht seit April ein gemeinsames Ermittlungsteam. Auch mit dem FBI arbeitet die FCC enger zusammen. Zudem strebt sie den Beitritt von Mauritius zur Antikorruptionskonvention der OECD an.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/financial-crimes-commission-16-demandes-dentraide-judiciaire-adressees-12-juridictions"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Crimes financiers : Maurice a sollicité douze juridictions",
+       "text": "La Financial Crimes Commission (FCC) indique avoir envoyé en 2026 seize demandes d’entraide judiciaire à douze juridictions, dont l’Inde, le Royaume-Uni, les États-Unis et Singapour. Elle cherche ainsi à obtenir des données bancaires et des documents de sociétés pour suivre les flux d’argent.\n\nUne équipe d’enquête commune existe depuis avril avec le parquet financier français. La FCC coopère aussi davantage avec le FBI. Elle souhaite en outre que Maurice adhère à la convention anticorruption de l’OCDE."
+      },
+      "en": {
+       "titel": "Financial crime: Mauritius asks twelve jurisdictions for help",
+       "text": "The Financial Crimes Commission (FCC) says it sent 16 requests for legal assistance to twelve jurisdictions in 2026, including India, the United Kingdom, the United States and Singapore. It wants to obtain bank data and company documents to trace the movement of money.\n\nA joint investigation team with the French financial prosecutor’s office has existed since April. The FCC is also working more closely with the FBI. It is also seeking Mauritius’s accession to the OECD anti-corruption convention."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Finanzermittler von Mauritius haben in diesem Jahr 16 Mal Hilfe im Ausland gesucht. Die Ersuchen gingen an zwölf Rechtsgebiete, darunter Indien und die USA. Es geht um Bankdaten, Firmenunterlagen und Geldflüsse. Mit Frankreich gibt es seit April ein gemeinsames Ermittlungsteam.",
+       "stichpunkte": [
+        "16 Ersuchen an zwölf Rechtsgebiete im Jahr 2026",
+        "Ziel: Bankdaten und Geldflüsse nachverfolgen",
+        "Gemeinsames Team mit Frankreich seit April"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les enquêteurs financiers mauriciens ont demandé 16 fois de l’aide à l’étranger cette année. Les demandes ont été adressées à douze juridictions, dont l’Inde et les États-Unis. Elles portent sur des données bancaires, des documents de sociétés et des flux d’argent. Une équipe commune existe avec la France depuis avril.",
+       "stichpunkte": [
+        "16 demandes à douze juridictions en 2026",
+        "But : données bancaires et flux financiers",
+        "Équipe commune avec la France depuis avril"
+       ]
+      },
+      "en": {
+       "sprechtext": "Financial investigators in Mauritius have asked for help abroad 16 times this year. The requests went to twelve jurisdictions, including India and the United States. They concern bank data, company documents and the movement of money. A joint investigation team with France has existed since April.",
+       "stichpunkte": [
+        "16 requests to twelve jurisdictions in 2026",
+        "Aim: bank data and tracing money flows",
+        "Joint team with France since April"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cim-datenleck",
+   "rubrik": "wirtschaft",
+   "titel": "Cyberangriff auf CIM: Kundendaten abgeflossen",
+   "status": "aktiv",
+   "erstellt": "2026-12-26T12:32:41+04:00",
+   "aktualisiert": "2026-12-26T12:32:41+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-26T12:32:41+04:00",
+     "nurDatum": false,
+     "titel": "Cyberangriff auf CIM: Kundendaten abgeflossen",
+     "text": "Der Finanzdienstleister CIM Financial Services meldet einen Cyber-Vorfall. Unbekannte hatten unbefugt Zugriff auf Kundendaten und haben Daten entwendet. Wie viele Kunden betroffen sind, geht aus dem Bericht nicht hervor.\n\nDas Unternehmen hat nach eigenen Angaben sofort reagiert, die betroffenen Systeme gesichert und die Behörden informiert. Kunden finden im Internet Antworten auf häufige Fragen und Hinweise, wie sie ihre persönlichen Daten schützen können.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/cim-financial-services-victime-dun-incident-de-cybersecurite-des-donnees-de-clients-compromises/726681/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Cyberincident chez CIM : des données de clients extraites",
+       "text": "La société financière CIM Financial Services signale un incident de cybersécurité. Des inconnus ont accédé sans autorisation à des informations sur ses clients et en ont extrait des données. Le nombre de clients touchés n’est pas précisé dans l’article.\n\nL’entreprise dit avoir réagi aussitôt, sécurisé les systèmes concernés et averti les autorités. Une page de questions-réponses en ligne explique aux clients comment protéger leurs données personnelles."
+      },
+      "en": {
+       "titel": "Cyber incident at CIM: customer data taken",
+       "text": "Financial services company CIM Financial Services has reported a cybersecurity incident. Unknown parties gained unauthorised access to customer information and took data. The report does not say how many customers are affected.\n\nThe company says it reacted immediately, secured the systems concerned and informed the authorities. An online question-and-answer page tells customers how to protect their personal data."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Beim Finanzdienstleister CIM sind Kundendaten entwendet worden. Das Unternehmen hat einen Cyber-Vorfall gemeldet. Die betroffenen Systeme wurden nach eigenen Angaben gesichert, die Behörden sind informiert. Wie viele Kunden betroffen sind, ist bisher nicht bekannt. Kunden sollen die Hinweise des Unternehmens im Internet lesen.",
+       "stichpunkte": [
+        "Unbefugter Zugriff auf Kundendaten",
+        "Systeme laut CIM gesichert, Behörden informiert",
+        "Zahl der Betroffenen nicht genannt",
+        "Fragen und Antworten für Kunden im Internet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Des données de clients ont été dérobées à la société financière CIM. L’entreprise a signalé un incident de cybersécurité. Elle dit avoir sécurisé ses systèmes et averti les autorités. On ne sait pas encore combien de clients sont touchés. Les clients sont invités à lire les conseils publiés en ligne.",
+       "stichpunkte": [
+        "Accès non autorisé à des données de clients",
+        "Systèmes sécurisés selon CIM, autorités averties",
+        "Nombre de clients touchés non précisé",
+        "Questions-réponses en ligne pour les clients"
+       ]
+      },
+      "en": {
+       "sprechtext": "Customer data has been taken from financial services company CIM. The company has reported a cybersecurity incident. It says it has secured its systems and informed the authorities. It is not yet known how many customers are affected. Customers are asked to read the advice published online.",
+       "stichpunkte": [
+        "Unauthorised access to customer data",
+        "CIM says systems secured, authorities informed",
+        "Number of customers affected not given",
+        "Questions and answers for customers online"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "afrobarometer-sorgen",
    "rubrik": "soziales",
@@ -397,13 +580,61 @@
   {
    "id": "cannabis-fracht-indien",
    "rubrik": "justiz",
-   "titel": "Cannabis in der Tischfracht: Zollvertreter in Haft",
+   "titel": "101 Kilo Cannabis: Drogen steckten in sieben Tischen",
    "status": "aktiv",
    "erstellt": "2026-12-25T11:50:00+04:00",
-   "aktualisiert": "2026-12-26T09:30:00+04:00",
+   "aktualisiert": "2026-12-26T14:00:00+04:00",
    "ort": "Baie-du-Tombeau",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-26T14:00:00+04:00",
+     "nurDatum": false,
+     "titel": "101 Kilo Cannabis: Drogen steckten in sieben Tischen",
+     "text": "Die 98 Päckchen Cannabis waren laut Défi Media auf sieben Tische verteilt. Zollbeamte ließen die Möbel in einem Lager in Baie-du-Tombeau zerlegen, bevor sie ausgeliefert wurden. Nach diesem Bericht kam die Sendung per Schiff aus Großbritannien. Andere Medien hatten Indien als Herkunft genannt.\n\nEin Mann aus Port-Louis sitzt in Haft, ein weiterer Verdächtiger war schon vorher festgenommen worden. Der Empfänger durfte nach der Befragung nach Hause, sein Laptop wurde beschlagnahmt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/trafic-de-drogue-saisie-de-1012-kg-de-cannabis-dissimules-dans-sept-tables"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "101 kg de cannabis : la drogue était cachée dans sept tables",
+       "text": "Les 98 paquets de cannabis étaient répartis dans sept tables, selon Défi Media. Les douaniers ont fait démonter les meubles dans un entrepôt de Baie-du-Tombeau, avant leur livraison. D’après cet article, l’envoi est arrivé par bateau de Grande-Bretagne. D’autres médias avaient cité l’Inde comme provenance.\n\nUn homme de Port-Louis est en détention et un autre suspect avait déjà été arrêté. Le destinataire a pu rentrer chez lui après son audition ; son ordinateur portable a été saisi."
+      },
+      "en": {
+       "titel": "101 kilos of cannabis: drugs were hidden in seven tables",
+       "text": "The 98 packages of cannabis were spread across seven tables, according to Défi Media. Customs officers had the furniture taken apart in a warehouse in Baie-du-Tombeau before it was delivered. This report says the shipment came by sea from Great Britain. Other media had named India as the origin.\n\nA man from Port Louis is in custody and another suspect had already been arrested. The recipient was allowed to go home after questioning; his laptop was seized."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die 101 Kilo Cannabis vom Zollfund in Baie-du-Tombeau steckten in sieben Tischen. Das berichtet Défi Media. Danach kam die Fracht aus Großbritannien, andere Medien nannten Indien. Der Empfänger ist nach der Befragung wieder zu Hause. Zuvor war bekannt geworden, dass ein Zollvertreter in Haft sitzt.",
+       "stichpunkte": [
+        "98 Päckchen auf sieben Tische verteilt",
+        "Herkunft unklar: Großbritannien oder Indien",
+        "Empfänger wieder zu Hause, Laptop beschlagnahmt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les 101 kilos de cannabis saisis à Baie-du-Tombeau étaient cachés dans sept tables. C’est ce que rapporte Défi Media. Selon cet article, l’envoi venait de Grande-Bretagne, alors que d’autres médias citaient l’Inde. Le destinataire est rentré chez lui après son audition. Auparavant, on avait appris qu’un agent en douane était en détention.",
+       "stichpunkte": [
+        "98 paquets répartis dans sept tables",
+        "Provenance incertaine : Grande-Bretagne ou Inde",
+        "Destinataire rentré chez lui, ordinateur saisi"
+       ]
+      },
+      "en": {
+       "sprechtext": "The 101 kilos of cannabis found by customs in Baie-du-Tombeau were hidden in seven tables. That is what Défi Media reports. It says the shipment came from Great Britain, while other media named India. The recipient is back home after questioning. Earlier, it emerged that a customs broker was in custody.",
+       "stichpunkte": [
+        "98 packages spread across seven tables",
+        "Origin unclear: Great Britain or India",
+        "Recipient back home, laptop seized"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T09:30:00+04:00",
      "nurDatum": false,
@@ -1315,13 +1546,61 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Mehr Polizei an Stränden und in Einkaufszentren",
+   "titel": "Weihnachten: Polizei verteilt 925 Strafzettel an einem Tag",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-24T12:39:00+04:00",
+   "aktualisiert": "2026-12-26T13:45:00+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-26T13:45:00+04:00",
+     "nurDatum": false,
+     "titel": "Weihnachten: Polizei verteilt 925 Strafzettel an einem Tag",
+     "text": "Am Weihnachtstag hat die Polizei 925 Strafzettel ausgestellt. 138 Fahrer waren zu schnell, 18 fuhren unter Alkoholeinfluss. Kontrolliert wurden mehr als 4.100 Fahrzeuge.\n\nAußerdem nahm die Polizei 29 Menschen fest, 15 davon durch die Drogenpolizei ADSU. Unter der Notrufnummer 999 gingen 118 Anrufe ein. Die Küstenwache sprach an den Stränden mit mehr als 3.300 Menschen über Sicherheit.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/noel-925-contraventions-dressees-en-une-journee-29-arrestations-enregistrees"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Noël : 925 contraventions en une seule journée",
+       "text": "Le jour de Noël, la police a dressé 925 contraventions. 138 conducteurs roulaient trop vite et 18 étaient sous l’influence de l’alcool. Plus de 4 100 véhicules ont été contrôlés.\n\nLa police a aussi arrêté 29 personnes, dont 15 par la brigade antidrogue ADSU. Le numéro d’urgence 999 a reçu 118 appels. Sur les plages, les garde-côtes ont sensibilisé plus de 3 300 personnes."
+      },
+      "en": {
+       "titel": "Christmas: police issue 925 fines in one day",
+       "text": "On Christmas Day, police issued 925 fines. 138 drivers were speeding and 18 were under the influence of alcohol. More than 4,100 vehicles were checked.\n\nPolice also arrested 29 people, 15 of them through the drug squad ADSU. The emergency number 999 received 118 calls. On the coast, the National Coast Guard spoke to more than 3,300 people about safety."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius hat am Weihnachtstag 925 Strafzettel ausgestellt. Viele Fahrer waren zu schnell, 18 standen unter Alkoholeinfluss. Insgesamt wurden 29 Menschen festgenommen, gut die Hälfte von der Drogenpolizei. Zuvor hatte die Polizei für die Feiertage mehr Kontrollen und null Toleranz angekündigt.",
+       "stichpunkte": [
+        "138 Fahrer zu schnell, 18 unter Alkohol",
+        "Mehr als 4.100 Fahrzeuge kontrolliert",
+        "29 Festnahmen, davon 15 durch die ADSU"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police mauricienne a dressé 925 contraventions le jour de Noël. Beaucoup de conducteurs roulaient trop vite, 18 étaient sous l’influence de l’alcool. Au total, 29 personnes ont été arrêtées, dont un peu plus de la moitié par la brigade antidrogue. Auparavant, la police avait annoncé davantage de contrôles et une tolérance zéro pour les fêtes.",
+       "stichpunkte": [
+        "138 excès de vitesse, 18 cas d’alcool au volant",
+        "Plus de 4 100 véhicules contrôlés",
+        "29 arrestations, dont 15 par l’ADSU"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius issued 925 fines on Christmas Day. Many drivers were speeding and 18 were under the influence of alcohol. In all, 29 people were arrested, just over half of them by the drug squad. Earlier, police had announced more checks and zero tolerance for the holidays.",
+       "stichpunkte": [
+        "138 drivers speeding, 18 under the influence",
+        "More than 4,100 vehicles checked",
+        "29 arrests, 15 of them by the ADSU"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T12:39:00+04:00",
      "nurDatum": false,
@@ -2128,7 +2407,7 @@
    "id": "kuestenradar-ueberwachung",
    "rubrik": "politik",
    "titel": "Küstenradar: sieben Stationen, bezahlt mit Hilfe aus Japan",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-22T12:00:00+04:00",
    "aktualisiert": "2026-12-23T12:00:00+04:00",
    "ort": "Mauritius",
@@ -2236,7 +2515,7 @@
    "id": "starkregen-rodrigues-dezember-2026",
    "rubrik": "umwelt",
    "titel": "Rodrigues: zwei Tage Starkregen nach langer Trockenheit",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T12:00:00+04:00",
    "aktualisiert": "2026-12-23T12:00:00+04:00",
    "ort": "Rodrigues",
@@ -2476,7 +2755,7 @@
    "id": "ecstasy-warnung",
    "rubrik": "justiz",
    "titel": "Drogenbehörde warnt vor hoch konzentrierten Ecstasy-Tabletten",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T13:09:00+04:00",
    "aktualisiert": "2026-12-23T13:09:00+04:00",
    "ort": "Mauritius",
@@ -3373,13 +3652,61 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Petit-Raffray: CEB verlegt an Heiligabend neue Leitungen",
+   "titel": "Pereybère und Bain-Bœuf: Stromausfall seit der Weihnachtsnacht",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-26T10:48:00+04:00",
+   "aktualisiert": "2026-12-26T14:30:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-26T14:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Pereybère und Bain-Bœuf: Stromausfall seit der Weihnachtsnacht",
+     "text": "In Pereybère und Bain-Bœuf im Norden fiel am 25. Dezember gegen 22 Uhr der Strom aus. Nach Angaben eines Anwohners war er am Samstag noch nicht zurück. Bewohner fürchten um Lebensmittel in ihren Kühlschränken und beklagen, dass sie kaum informiert werden.\n\nDer Versorger CEB berichtet von Hunderten Anrufen aus der Gegend. Die Teams arbeiteten daran, die Versorgung wiederherzustellen. Einen Zeitpunkt nennt er in dem Bericht nicht.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/coupure-delectricite-pereybere-et-bain-boeuf-le-ceb-assure-que-ses-equipes-font-le-maximum-pour"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Pereybère et Bain-Bœuf : sans courant depuis la nuit de Noël",
+       "text": "À Pereybère et Bain-Bœuf, dans le Nord, le courant a été coupé le 25 décembre vers 22 heures. Selon un habitant, il n’était toujours pas revenu samedi. Des résidents craignent de perdre la nourriture gardée au réfrigérateur et regrettent le manque d’informations.\n\nLe CEB dit avoir reçu des centaines d’appels de la région. Ses équipes travaillent au rétablissement du courant. L’article ne donne pas d’heure de retour."
+      },
+      "en": {
+       "titel": "Pereybère and Bain-Bœuf: power out since Christmas night",
+       "text": "In Pereybère and Bain-Bœuf in the north, the power went out at about 10 pm on 25 December. According to one resident, it was still not back on Saturday. People fear losing the food in their fridges and complain that they are given little information.\n\nThe CEB says it has received hundreds of calls from the area. Its teams are working to restore supply. The report gives no time for this."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Pereybère und Bain-Bœuf im Norden ist in der Weihnachtsnacht der Strom ausgefallen. Am Samstag war er nach Angaben eines Anwohners noch nicht zurück. Bewohner sorgen sich um ihre Lebensmittel. Der CEB spricht von Hunderten Anrufen und sagt, seine Teams seien im Einsatz. Zuvor waren in Petit-Raffray an Heiligabend neue Leitungen verlegt worden.",
+       "stichpunkte": [
+        "Ausfall seit 25. Dezember, etwa 22 Uhr",
+        "Bewohner beklagen fehlende Informationen",
+        "CEB: Hunderte Anrufe, Teams im Einsatz"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Pereybère et Bain-Bœuf, dans le Nord, le courant a été coupé dans la nuit de Noël. Samedi, il n’était pas encore revenu, selon un habitant. Des résidents s’inquiètent pour leurs provisions. Le CEB parle de centaines d’appels et assure que ses équipes sont mobilisées. Auparavant, de nouveaux câbles avaient été posés à Petit-Raffray la veille de Noël.",
+       "stichpunkte": [
+        "Coupure depuis le 25 décembre, vers 22 heures",
+        "Des habitants dénoncent le manque d’informations",
+        "CEB : centaines d’appels, équipes mobilisées"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Pereybère and Bain-Bœuf in the north, the power went out on Christmas night. On Saturday it was still not back, according to one resident. People are worried about their food. The CEB speaks of hundreds of calls and says its teams are at work. Earlier, new cables were laid in Petit-Raffray on Christmas Eve.",
+       "stichpunkte": [
+        "Outage since about 10 pm on 25 December",
+        "Residents complain of a lack of information",
+        "CEB: hundreds of calls, teams at work"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T10:48:00+04:00",
      "nurDatum": false,
@@ -6002,12 +6329,72 @@
   },
   {
    "id": "handelsdefizit",
-   "aktualisiert": "2026-12-18T11:40:00+04:00",
+   "aktualisiert": "2026-12-26T15:00:00+04:00",
    "erstellt": "2026-11-24T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "archiv",
-   "titel": "Exporte steigen um 34,1 Prozent gegenüber dem Vorjahr",
+   "status": "aktiv",
+   "titel": "Handys, Kühlschränke, Klimageräte: Importe für 10,9 Milliarden Rupien",
    "updates": [
+    {
+     "zeit": "2026-12-26T15:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Handys, Kühlschränke, Klimageräte: Importe für 10,9 Milliarden Rupien",
+     "text": "Mauritius hat von Januar bis November 2026 Smartphones, Elektronik und Haushaltsgeräte für mehr als 10,9 Milliarden Rupien eingeführt. Zusammen wogen die Waren fast 11.000 Tonnen. Die Zahlen stammen vom Zoll. In der Weihnachtszeit sind solche Geräte besonders gefragt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/smartphones-refrigerateurs-climatiseurs-la-facture-depasse-rs109-milliards"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Téléphones, frigos, climatiseurs : Rs 10,9 milliards d’importations",
+       "text": "De janvier à novembre 2026, Maurice a importé des smartphones, des appareils électroniques et de l’électroménager pour plus de Rs 10,9 milliards. Le tout pesait près de 11 000 tonnes, selon les chiffres de la douane. Ces articles sont très demandés pendant les fêtes."
+      },
+      "en": {
+       "titel": "Phones, fridges, air conditioners: Rs 10.9 billion of imports",
+       "text": "From January to November 2026, Mauritius imported smartphones, electronics and household appliances worth more than Rs 10.9 billion. Together the goods weighed almost 11,000 tonnes, according to customs figures. Such devices are in particular demand over the festive season."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius gibt viel Geld für Handys, Elektronik und Haushaltsgeräte aus dem Ausland aus. In elf Monaten waren es mehr als 10,9 Milliarden Rupien. Das zeigen Zahlen des Zolls. Zuvor war gemeldet worden, dass die Exporte gegenüber dem Vorjahr um 34,1 Prozent gestiegen sind.",
+       "stichpunkte": [
+        "Mehr als Rs 10,9 Milliarden in elf Monaten",
+        "Fast 11.000 Tonnen Ware",
+        "Zahlen vom Zoll, Januar bis November 2026"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice dépense beaucoup pour importer des téléphones, de l’électronique et de l’électroménager. En onze mois, la facture dépasse 10,9 milliards de roupies. Ce sont les chiffres de la douane. Auparavant, on avait appris que les exportations avaient augmenté de 34,1 pour cent sur un an.",
+       "stichpunkte": [
+        "Plus de Rs 10,9 milliards en onze mois",
+        "Près de 11 000 tonnes de marchandises",
+        "Chiffres de la douane, janvier à novembre 2026"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius spends a lot on phones, electronics and household appliances from abroad. In eleven months the bill came to more than 10.9 billion rupees. That is according to customs figures. Earlier, it was reported that exports had risen by 34.1 per cent year on year.",
+       "stichpunkte": [
+        "More than Rs 10.9 billion in eleven months",
+        "Almost 11,000 tonnes of goods",
+        "Customs figures, January to November 2026"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "10,9 Mrd. Rs",
+       "fr": "Rs 10,9 Md",
+       "en": "Rs 10.9bn"
+      },
+      "text": {
+       "de": "für importierte Handys und Elektrogeräte, Januar bis November 2026",
+       "fr": "de téléphones et appareils importés, janvier à novembre 2026",
+       "en": "of imported phones and appliances, January to November 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-18T11:40:00+04:00",
      "nurDatum": false,
@@ -6161,7 +6548,7 @@
     }
    ],
    "ort": "Mauritius",
-   "gewicht": 4
+   "gewicht": 3
   },
   {
    "id": "holy-trinity",
@@ -7712,12 +8099,64 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-25T12:59:00+04:00",
+   "aktualisiert": "2026-12-26T12:40:41+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Stauseen nur noch zu 40,4 Prozent gefüllt, Mare-aux-Vacoas unter 30 Prozent",
+   "titel": "Kritik an undichten Leitungen: Rund 60 Prozent des Wassers gehen verloren",
    "updates": [
+    {
+     "zeit": "2026-12-26T12:40:41+04:00",
+     "nurDatum": false,
+     "titel": "Kritik an undichten Leitungen: Rund 60 Prozent des Wassers gehen verloren",
+     "text": "In der Wasserkrise wächst die Kritik am Leitungsnetz. Rund 60 Prozent des Wassers sollen dort verloren gehen. Nita Deerpalsing fordert, zuerst die Rohre zu erneuern, bevor teure Großprojekte beginnen. Der Hydrologe Farook Mowlabaccus verlangt einen umfassenden Wasserplan. Ab Januar 2027 sollen Leitungen ersetzt werden, vor allem im Osten.\n\nEine deutsche Firma prüft, ob im Norden eine Entsalzungsanlage möglich ist. Gebaut wird noch nicht. In Midlands läuft laut einem Anwohner seit über einem Monat Wasser aus einem Rohr. Eine Antwort der CWA stand noch aus.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/nita-deerpalsing-quoi-bon-investir-dans-de-grands-projets-si-les-tuyaux-sont-toujours-defectueux"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/midlands-une-fuite-deau-perdure-depuis-plus-dun-mois-a-football-ground-lane/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Canalisations percées : environ 60 % de l’eau serait perdue",
+       "text": "La crise de l’eau relance les critiques sur l’état du réseau, où environ 60 % de l’eau se perdrait. Nita Deerpalsing veut que les tuyaux soient remplacés avant de lancer de grands projets coûteux. L’hydrologue Farook Mowlabaccus réclame un vaste plan pour l’eau. Des conduites doivent être remplacées dès janvier 2027, surtout dans l’Est.\n\nUne société allemande étudie la possibilité d’une usine de dessalement dans le Nord ; la construction n’est pas décidée. À Midlands, un habitant signale une fuite qui dure depuis plus d’un mois. La réponse de la CWA était encore attendue."
+      },
+      "en": {
+       "titel": "Leaking pipes: around 60% of water said to be lost",
+       "text": "The water crisis is bringing more criticism of the pipe network, where around 60% of water is said to be lost. Nita Deerpalsing wants the pipes replaced before costly major projects begin. Hydrologist Farook Mowlabaccus is calling for a comprehensive water plan. Pipes are due to be replaced from January 2027, especially in the east.\n\nA German company is studying whether a desalination plant is possible in the north; no decision to build has been made. In Midlands, a resident reports a leak that has lasted more than a month. A response from the CWA was still awaited."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sollen rund 60 Prozent des Wassers durch undichte Leitungen verloren gehen. In der Wasserkrise wächst deshalb die Kritik. Ab Januar sollen Rohre ersetzt werden, vor allem im Osten. Eine deutsche Firma prüft außerdem eine Entsalzungsanlage im Norden. Zuvor war der größte Stausee Mare-aux-Vacoas auf unter 30 Prozent gefallen.",
+       "stichpunkte": [
+        "Rohre sollen ab Januar 2027 ersetzt werden",
+        "Entsalzung im Norden wird erst geprüft",
+        "Midlands: Leck laut Anwohner seit über 1 Monat"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, environ 60 pour cent de l’eau se perdrait dans des canalisations percées. En pleine crise de l’eau, les critiques se multiplient. Des tuyaux doivent être remplacés dès janvier, surtout dans l’Est. Une société allemande étudie aussi une usine de dessalement dans le Nord. Auparavant, le plus grand réservoir, Mare-aux-Vacoas, était passé sous les 30 pour cent.",
+       "stichpunkte": [
+        "Remplacement de conduites dès janvier 2027",
+        "Dessalement dans le Nord : simple étude",
+        "Midlands : une fuite depuis plus d’un mois"
+       ]
+      },
+      "en": {
+       "sprechtext": "Around 60 per cent of water in Mauritius is said to be lost through leaking pipes. Criticism is growing during the water crisis. Pipes are due to be replaced from January, especially in the east. A German company is also studying a desalination plant in the north. Earlier, the largest reservoir, Mare-aux-Vacoas, fell below 30 per cent.",
+       "stichpunkte": [
+        "Pipes to be replaced from January 2027",
+        "Desalination in the north only being studied",
+        "Midlands: leak for over a month, resident says"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T12:59:00+04:00",
      "nurDatum": false,
@@ -15287,7 +15726,7 @@
    "id": "prosumer-lizenzbefreiung",
    "rubrik": "wirtschaft",
    "titel": "Erneuerbare Energie: Leistung in zwei Jahren von 420 auf 560 Megawatt gestiegen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-18T12:00:00+04:00",
    "aktualisiert": "2026-12-23T12:00:00+04:00",
    "ort": "Mauritius",
@@ -17007,10 +17446,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-26T11:37:00+04:00",
-  "de": "Importe kosten Mauritius 20,5 Prozent mehr als vor einem Jahr, vor allem Treibstoff und Energie. Von der neuen Versicherungssteuer ab 1. Januar sind Lebensversicherungen und Rentenpläne ausgenommen. Der CEB erwartet ein ruhigeres Wochenende, ab Montag dürfte der Stromverbrauch wieder steigen.",
-  "fr": "Les importations coûtent à Maurice 20,5 % de plus qu’il y a un an, surtout les carburants et l’énergie. L’assurance-vie et les plans de pension échappent à la nouvelle taxe sur les assurances dès le 1er janvier. Le CEB prévoit un week-end plus calme, mais la demande d’électricité devrait remonter lundi.",
-  "en": "Imports cost Mauritius 20.5% more than a year ago, especially fuel and energy. Life insurance and pension plans are exempt from the new insurance tax from 1 January. The CEB expects a calmer weekend, but electricity demand is likely to rise again from Monday."
+  "zeit": "2026-12-26T15:53:00+04:00",
+  "de": "Beim Finanzdienstleister CIM Financial Services sind Kundendaten entwendet worden. In Pereybère und Bain-Bœuf fiel in der Weihnachtsnacht der Strom aus, Anwohner beklagen fehlende Informationen. In der Wasserkrise wächst die Kritik an undichten Leitungen, durch die rund 60 Prozent des Wassers verloren gehen sollen.",
+  "fr": "Des données de clients ont été dérobées à la société CIM Financial Services. À Pereybère et Bain-Bœuf, le courant a été coupé dans la nuit de Noël et des habitants dénoncent le manque d’informations. La crise de l’eau relance les critiques sur les canalisations percées, où environ 60 % de l’eau se perdrait.",
+  "en": "Customer data has been taken from CIM Financial Services. In Pereybère and Bain-Bœuf the power went out on Christmas night, and residents complain of a lack of information. In the water crisis, criticism is growing of leaking pipes, through which around 60% of water is said to be lost."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
