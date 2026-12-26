@@ -85,7 +85,7 @@ etwas hochgeladen wird. Es geht nie Ungeprüftes online.
    Dossier `video.youtube` und `video.vorschau` setzen (`zeitung-daten`).
 10. **Bericht** (letzte Nachricht, Deutsch, kurz): Thema, drei YouTube-Links, Länge, behobene Aussprache-Stellen,
     verbleibende Auffälligkeiten, Pfad der deutschen Tonspur (`sendung/lernvideos/ton/…-de-sprecher.opus`) zum
-    Nachhören, Hinweis auf die SRT-Dateien (Artefakt des Workflow-Laufs) für YouTube Studio.
+    Nachhören. Die SRT-Dateien nicht erwähnen und nicht mitliefern.
     Bei Abbruch: woran es scheitert, was schon erledigt ist (Branch), nichts hochgeladen.
 
 ## Themenwahl (wenn der Mensch fragt, welches Video als nächstes)
@@ -106,7 +106,7 @@ erstellt); das Video folgt dem Dossier, nie umgekehrt.
 | `sendung/lernvideos/<name>.py` | **ein Modul je Video** (Aufbau unten) |
 | `sendung/lernvideo_vorschau.py` | Vorschaubild 1280×720 aus `VORSCHAU` und `VORSCHAU_FOTO` bzw. `vorschau_grafik()` |
 | `sendung/lernvideo_pruefen.py` | Prüfungen: `satzzahl`, `kontaktbogen`, `timing`, `transkript`, `aussprache`, `worte`, `wortsync`, `layout` |
-| `sendung/lernvideo_upload.py` | Upload direkt in den Kanal (keine Playlist), Vorschaubild, Untertitel, Sichtbarkeit |
+| `sendung/lernvideo_upload.py` | Upload direkt in den Kanal (keine Playlist), Vorschaubild, Sichtbarkeit |
 | `.github/workflows/lernvideo.yml` | von Hand starten: `video`, `sprachen`, `hochladen`, `sichtbarkeit`, `nur_sichtbarkeit` |
 | `sendung/aussprache.json` | Aussprache-Verzeichnis (gilt auch für die Sendung): deutsch, `franzoesisch`, `englisch`, `nicht_trennen` |
 | `sendung/erzeuge_sendung.py` | liefert Sprecher (`Sprecher`), Zahlen- und Datumsaussprache, `lautschrift_bereinigen`, Farben, Schriften |
@@ -186,8 +186,8 @@ die Animation rechnen.
    Wortzeiten (`worte`), Pflichtprüfung `layout` + `wortsync` (siehe Prüfungen), erst dann schicken.
 9. **Vorschaubilder** DE/EN/FR schicken.
 10. **Merge und Upload** über den Workflow (nach Freigabe; abgelegte Tonspuren mit committen), Videos gehen direkt **öffentlich** online
-   (Google-Prüfung abgeschlossen; deshalb erst hochladen, wenn alle Sprachfassungen freigegeben sind). SRT-Dateien aus dem Artefakt
-   desselben Laufs holen und dem Menschen geben (er lädt sie in YouTube Studio hoch).
+   (Google-Prüfung abgeschlossen; deshalb erst hochladen, wenn alle Sprachfassungen freigegeben sind).
+   Die SRT-Dateien nicht mitliefern (der Herausgeber braucht sie nicht).
 11. **Sichtbarkeit nachträglich ändern** nur auf Wunsch (`nur_sichtbarkeit=true`, z. B. `sichtbarkeit=private`).
 12. **Ins Dossier einbinden** (nach Freigabe): Vorschaubilder als JPEG nach `public/bilder/lernvideo-<name>-<sprache>.jpg`
     (PR auf main), dann im Dossier auf `zeitung-daten`:
@@ -297,10 +297,9 @@ python3 lernvideo_pruefen.py wortsync --video <name> --sprache <de|en|fr> [--zei
 
 - Workflow „Lernvideo“: `video=<name>`, `sprachen=de,en,fr`, `hochladen=true`. Videos öffentlich (Standard `sichtbarkeit=public`), Kategorie Bildung,
   synthetische Inhalte markiert, keine Playlist; vorhandene Titel werden übersprungen.
-- **Untertitel:** Mit abgelegter Tonspur sind die SRT-Dateien aus der Sitzung und aus dem Workflow identisch.
-  Ohne (`freigegebener_ton=false`) spricht die Stimme bei jedem Lauf minimal anders: dann die SRT aus dem Artefakt
-  `lernvideo-<name>` desselben Laufs nehmen. Untertitel-Upload per API braucht `youtube.force-ssl` (fehlt) → der Mensch lädt
-  die SRT in YouTube Studio hoch (Untertitel → Datei hochladen → „Mit Zeitangaben“).
+- **Untertitel:** Der Workflow lädt keine Untertitel hoch (der Upload per API bräuchte `youtube.force-ssl`, das dem
+  Zugang fehlt), und die SRT-Dateien werden dem Herausgeber nicht mitgeliefert (Entscheidung vom 26.12.2026). Sie
+  entstehen weiter beim Rendern und liegen im Artefakt `lernvideo-<name>` des Laufs, falls sie doch gebraucht werden.
 - Sichtbarkeit nachträglich ändern: `nur_sichtbarkeit=true` mit `sichtbarkeit=…` (rendert nicht, lädt nichts neu, setzt
   Sichtbarkeit und Vorschaubild).
 - **YouTube-Upload-Limit** (HTTP 400 `uploadLimitExceeded`): Der Kanal darf nur etwa 10 Videos in 24 Stunden
