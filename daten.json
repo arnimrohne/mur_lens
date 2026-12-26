@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-26T09:37:00+04:00",
- "laeufe": 174,
+ "stand": "2026-12-26T11:37:00+04:00",
+ "laeufe": 175,
  "topics": [
   {
    "id": "afrobarometer-sorgen",
@@ -1495,13 +1495,64 @@
   {
    "id": "versicherungssteuer-2027",
    "rubrik": "wirtschaft",
-   "titel": "Ab 1. Januar: 5 Prozent Steuer auf Versicherungen",
+   "titel": "Versicherungssteuer: Lebensversicherungen und Rentenpläne sind ausgenommen",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:00:00+04:00",
-   "aktualisiert": "2026-12-24T12:00:00+04:00",
+   "aktualisiert": "2026-12-26T11:16:00+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-26T11:16:00+04:00",
+     "nurDatum": false,
+     "titel": "Versicherungssteuer: Lebensversicherungen und Rentenpläne sind ausgenommen",
+     "text": "Einzelheiten zur neuen Versicherungssteuer von 5 Prozent: Sie gilt ab dem 1. Januar 2027 unter anderem für Auto-, Kranken-, Haus- und Reiseversicherungen. Lebensversicherungen und Rentenpläne bleiben ausgenommen. Bei einer Nettoprämie von 10.000 Rupien kommen 500 Rupien Steuer dazu.\n\nEntscheidend ist, wann der Vertrag beginnt oder verlängert wird, nicht wann man bezahlt. Verlängerungen vor dem 1. Januar sind für diese Laufzeit noch steuerfrei. Auf der Rechnung muss die Steuer getrennt stehen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/taxe-de-5-sur-les-primes-dassurance-a-maurice-ipt-ce-qui-change-au-1er-janvier-2027/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Taxe sur les assurances : vie et retraite exclues",
+       "text": "Précisions sur la nouvelle taxe de 5 % sur les assurances : à partir du 1er janvier 2027, elle s’applique notamment aux contrats auto, santé, habitation et voyage. L’assurance-vie et les plans de pension en sont exclus. Sur une prime nette de Rs 10 000, la taxe est de Rs 500.\n\nC’est la date de prise d’effet ou de renouvellement qui compte, pas celle du paiement. Un renouvellement prenant effet avant le 1er janvier reste exempté pour cette période. La taxe doit figurer séparément sur la facture."
+      },
+      "en": {
+       "titel": "Insurance tax: life policies and pension plans are exempt",
+       "text": "Details of the new 5% insurance tax: from 1 January 2027 it applies to car, health, home and travel insurance, among others. Life insurance and pension plans are exempt. On a net premium of Rs 10,000, the tax is Rs 500.\n\nWhat matters is when the policy starts or is renewed, not when it is paid. Renewals taking effect before 1 January remain tax-free for that period. The tax must be shown separately on the invoice."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ab Januar gilt auf Mauritius eine Steuer von 5 Prozent auf viele Versicherungen. Dazu gehören Auto, Gesundheit, Haus und Reise. Lebensversicherungen und Rentenpläne sind ausgenommen. Entscheidend ist der Beginn oder die Verlängerung des Vertrags. Zuvor war bekannt geworden, dass ein Autobesitzer mit rund 600 Rupien mehr im Jahr rechnen muss.",
+       "stichpunkte": [
+        "Betroffen: Auto, Gesundheit, Haus, Reise",
+        "Ausgenommen: Lebensversicherung, Rentenplan",
+        "Es zählt der Vertragsbeginn, nicht die Zahlung",
+        "Rs 500 Steuer bei Rs 10.000 Nettoprämie"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dès janvier, une taxe de 5 pour cent s’applique à de nombreuses assurances à Maurice. Sont concernés l’auto, la santé, l’habitation et le voyage. L’assurance-vie et les plans de pension sont exclus. C’est la date de début ou de renouvellement du contrat qui compte. Auparavant, on avait appris qu’un automobiliste devrait payer environ 600 roupies de plus par an.",
+       "stichpunkte": [
+        "Concernés : auto, santé, habitation, voyage",
+        "Exclus : assurance-vie, plan de pension",
+        "La date d’effet compte, pas le paiement",
+        "Rs 500 de taxe pour Rs 10 000 de prime nette"
+       ]
+      },
+      "en": {
+       "sprechtext": "From January, a tax of 5 per cent applies to many insurance policies in Mauritius. It covers car, health, home and travel insurance. Life insurance and pension plans are exempt. What counts is the start or renewal date of the policy. Earlier, it emerged that a car owner can expect to pay about 600 rupees more a year.",
+       "stichpunkte": [
+        "Covered: car, health, home, travel",
+        "Exempt: life insurance, pension plans",
+        "Start date counts, not payment date",
+        "Rs 500 tax on a net premium of Rs 10,000"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T12:00:00+04:00",
      "nurDatum": true,
@@ -3215,7 +3266,7 @@
    "id": "night-market-champ-de-mars",
    "rubrik": "alltag",
    "titel": "Night Market: Händler in der Innenstadt klagen über weniger Kundschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
    "aktualisiert": "2026-12-23T11:29:00+04:00",
    "gewicht": 2,
@@ -3322,13 +3373,64 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Strom sparen bei Hitze: Räume schon am Nachmittag kühlen",
+   "titel": "Petit-Raffray: CEB verlegt an Heiligabend neue Leitungen",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-25T15:59:00+04:00",
+   "aktualisiert": "2026-12-26T10:48:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-26T10:48:00+04:00",
+     "nurDatum": false,
+     "titel": "Petit-Raffray: CEB verlegt an Heiligabend neue Leitungen",
+     "text": "In Petit-Raffray im Norden ist am Dienstag und an Heiligabend der Strom ausgefallen. Selbst stärkere Sicherungen brannten durch, weil sehr viel Strom verbraucht wurde. Techniker des CEB hoben deshalb noch am Abend Gräben aus und stellten zusätzliche Transformatoren auf.\n\nAm Wochenende erwartet der Versorger eine ruhigere Lage. Ab Montag, 28. Dezember, dürfte es wieder schwieriger werden. Gezielte Abschaltungen sind über die Feiertage nicht geplant.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reseau-electrique-nuit-blanche-pour-le-ceb-petit-raffray"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Petit-Raffray : le CEB pose de nouvelles installations la veille de Noël",
+       "text": "À Petit-Raffray, dans le Nord, le courant a été coupé mardi puis la veille de Noël. Même des fusibles plus puissants ont sauté en raison de la forte consommation. Les équipes du CEB ont creusé des tranchées le soir même et installé des transformateurs supplémentaires.\n\nLe CEB s’attend à un week-end plus calme. Dès lundi 28 décembre, la situation devrait se compliquer. Aucun délestage n’est prévu pendant les fêtes."
+      },
+      "en": {
+       "titel": "Petit-Raffray: CEB installs new equipment on Christmas Eve",
+       "text": "In Petit-Raffray in the north, power went out on Tuesday and again on Christmas Eve. Even stronger fuses blew because consumption was so high. CEB technicians dug trenches that same evening and installed extra transformers.\n\nThe supplier expects a calmer weekend. From Monday 28 December, things are likely to become more difficult again. No deliberate power cuts are planned over the holidays."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Petit-Raffray im Norden von Mauritius fiel an Heiligabend der Strom aus. Techniker des CEB stellten noch am Abend zusätzliche Transformatoren auf. Am Wochenende soll es ruhiger werden. Ab Montag rechnet der Versorger wieder mit mehr Verbrauch. Zuvor waren am 23. Dezember bereits mehrere Regionen ohne Strom.",
+       "stichpunkte": [
+        "Ausfälle in Petit-Raffray am Dienstag und Donnerstag",
+        "CEB stellt zusätzliche Transformatoren auf",
+        "Ab Montag wieder mehr Belastung erwartet",
+        "Keine gezielten Abschaltungen geplant"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Petit-Raffray, dans le nord de Maurice, le courant a été coupé la veille de Noël. Les équipes du CEB ont installé des transformateurs supplémentaires le soir même. Le week-end devrait être plus calme. Dès lundi, le CEB s’attend à une demande plus forte. Auparavant, plusieurs régions avaient déjà été privées de courant le 23 décembre.",
+       "stichpunkte": [
+        "Coupures à Petit-Raffray mardi et jeudi",
+        "Le CEB ajoute des transformateurs",
+        "Pression attendue sur le réseau dès lundi",
+        "Aucun délestage prévu"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Petit-Raffray in the north of Mauritius, power went out on Christmas Eve. CEB technicians installed extra transformers that same evening. The weekend should be calmer. From Monday, the supplier expects higher demand again. Earlier, several areas had already lost power on 23 December.",
+       "stichpunkte": [
+        "Power cuts in Petit-Raffray on Tuesday and Thursday",
+        "CEB installs extra transformers",
+        "More strain expected from Monday",
+        "No deliberate power cuts planned"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T15:59:00+04:00",
      "nurDatum": false,
@@ -6098,12 +6200,121 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-12-25T11:00:00+04:00",
+   "aktualisiert": "2026-12-26T11:29:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Verbraucherverband: Subventionen in Milliardenhöhe helfen zu wenig",
+   "titel": "Importe kosten 20,5 Prozent mehr als vor einem Jahr",
    "updates": [
+    {
+     "zeit": "2026-12-26T11:29:00+04:00",
+     "nurDatum": false,
+     "titel": "Importe kosten 20,5 Prozent mehr als vor einem Jahr",
+     "text": "Waren aus dem Ausland sind für Mauritius deutlich teurer geworden. Im dritten Quartal 2026 lagen die Importpreise 20,5 Prozent über dem Vorjahr. Treibstoff und Energie kosteten sogar 54,5 Prozent mehr, eingeführte Lebensmittel 5,2 Prozent mehr. Das meldet Statistics Mauritius.\n\nZuletzt gab es etwas Entlastung: Gegenüber dem zweiten Quartal sanken die Importpreise um 2,9 Prozent, vor allem weil Erdölprodukte billiger wurden.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/importations-29-sur-un-trimestre-mais-205-sur-un-an-malgre-le-repit-des-carburants/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les importations coûtent 20,5 % de plus qu’il y a un an",
+       "text": "Les produits venus de l’étranger coûtent nettement plus cher à Maurice. Au troisième trimestre 2026, les prix à l’importation dépassaient de 20,5 % ceux de l’an dernier. Les carburants et l’énergie ont même augmenté de 54,5 %, les produits alimentaires importés de 5,2 %, selon Statistics Mauritius.\n\nUn léger répit est apparu : par rapport au deuxième trimestre, les prix à l’importation ont baissé de 2,9 %, surtout grâce aux produits pétroliers."
+      },
+      "en": {
+       "titel": "Imports cost 20.5% more than a year ago",
+       "text": "Goods from abroad have become much more expensive for Mauritius. In the third quarter of 2026, import prices were 20.5% higher than a year earlier. Fuel and energy cost 54.5% more, and imported food 5.2% more, according to Statistics Mauritius.\n\nThere was some relief recently: compared with the second quarter, import prices fell by 2.9%, mainly because petroleum products became cheaper."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Importe sind für Mauritius viel teurer geworden. Vor allem Treibstoff und Energie haben zugelegt. Eingeführte Lebensmittel stiegen weniger stark. Gegenüber dem Vorquartal sanken die Importpreise leicht. Zuvor hatte der Verbraucherverband APEC die hohen Preise kritisiert.",
+       "stichpunkte": [
+        "Vor allem Treibstoff und Energie verteuert",
+        "Leichte Entlastung: minus 2,9 % zum Vorquartal",
+        "Zahlen für Juli bis September 2026"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les importations coûtent beaucoup plus cher à Maurice. Les carburants et l’énergie ont le plus augmenté. La hausse est moins forte pour les produits alimentaires. Par rapport au trimestre précédent, les prix ont légèrement baissé. Auparavant, l’association de consommateurs APEC avait dénoncé la vie chère.",
+       "stichpunkte": [
+        "Surtout les carburants et l’énergie",
+        "Léger répit : -2,9 % sur un trimestre",
+        "Chiffres de juillet à septembre 2026"
+       ]
+      },
+      "en": {
+       "sprechtext": "Imports have become much more expensive for Mauritius. Fuel and energy have risen most. Imported food went up less. Compared with the previous quarter, import prices fell slightly. Earlier, consumer association APEC had criticised high prices.",
+       "stichpunkte": [
+        "Mainly fuel and energy more expensive",
+        "Slight relief: down 2.9% on the quarter",
+        "Figures for July to September 2026"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "20,5 %",
+       "fr": "20,5 %",
+       "en": "20.5%"
+      },
+      "text": {
+       "de": "teurer als im Vorjahr waren Importe nach Mauritius im 3. Quartal 2026",
+       "fr": "de hausse des prix à l’importation sur un an au 3e trimestre 2026",
+       "en": "annual rise in import prices in Mauritius, third quarter of 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Anstieg der Importpreise in einem Jahr",
+       "fr": "Hausse des prix à l’importation sur un an",
+       "en": "Rise in import prices over one year"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "20,5 %",
+        "fr": "20,5 %",
+        "en": "20.5%"
+       },
+       "text": {
+        "de": "teurer als im Vorjahr waren Importe nach Mauritius im 3. Quartal 2026",
+        "fr": "de hausse des prix à l’importation sur un an au 3e trimestre 2026",
+        "en": "annual rise in import prices in Mauritius, third quarter of 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 20.5,
+        "hervor": true,
+        "label": {
+         "de": "Alle Importe",
+         "fr": "Toutes les importations",
+         "en": "All imports"
+        }
+       },
+       {
+        "wert": 54.5,
+        "label": {
+         "de": "Treibstoff und Energie",
+         "fr": "Carburants et énergie",
+         "en": "Fuel and energy"
+        }
+       },
+       {
+        "wert": 5.2,
+        "label": {
+         "de": "Lebensmittel",
+         "fr": "Produits alimentaires",
+         "en": "Food"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-25T11:00:00+04:00",
      "nurDatum": false,
@@ -12577,10 +12788,58 @@
    "rubrik": "alltag",
    "status": "aktiv",
    "gewicht": 3,
-   "titel": "153 Verkehrstote seit Jahresbeginn",
+   "titel": "Zwei weitere Menschen sterben nach Motorradunfällen",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-23T17:11:00+04:00",
+   "aktualisiert": "2026-12-26T11:30:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-26T11:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Zwei weitere Menschen sterben nach Motorradunfällen",
+     "text": "Zwei Menschen sind nach Motorradunfällen im Krankenhaus gestorben. Eine 66-jährige Frau aus Terre-Rouge war am 22. Dezember als Mitfahrerin gestürzt, nachdem das Motorrad auf ein Auto aufgefahren war. Ein 59-jähriger Mann war schon am 8. Oktober in Belle-Mare mit einem Lastwagen zusammengestoßen. Die durchgeführten Alkoholtests waren negativ.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/insecurite-routiere-deux-nouvelles-victimes-en-quelques-heures/726646/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Deux nouveaux décès après des accidents de moto",
+       "text": "Deux personnes sont mortes à l’hôpital après des accidents de moto. Une femme de 66 ans, de Terre-Rouge, était passagère le 22 décembre lorsque la moto a heurté une voiture par l’arrière. Un homme de 59 ans avait percuté un camion dès le 8 octobre à Belle-Mare. Les alcootests effectués se sont révélés négatifs."
+      },
+      "en": {
+       "titel": "Two more people die after motorcycle accidents",
+       "text": "Two people have died in hospital after motorcycle accidents. A 66-year-old woman from Terre-Rouge was a passenger on 22 December when the motorcycle ran into the back of a car. A 59-year-old man had collided with a lorry in Belle-Mare on 8 October. The alcohol tests that were carried out came back negative."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sind zwei weitere Menschen nach Verkehrsunfällen gestorben. Beide waren mit dem Motorrad unterwegs. Eine 66-jährige Frau verunglückte am 22. Dezember in Terre-Rouge. Ein 59-jähriger Mann war im Oktober in Belle-Mare mit einem Lastwagen zusammengestoßen. Zuvor hatte die Statistik 153 Verkehrstote seit Jahresbeginn gezählt.",
+       "stichpunkte": [
+        "Frau, 66, nach Unfall in Terre-Rouge gestorben",
+        "Mann, 59, nach Unfall in Belle-Mare gestorben",
+        "Beide waren mit dem Motorrad unterwegs"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Deux nouvelles personnes sont mortes à Maurice après des accidents de la route. Toutes deux étaient à moto. Une femme de 66 ans a été blessée le 22 décembre à Terre-Rouge. Un homme de 59 ans avait percuté un camion en octobre à Belle-Mare. Auparavant, 153 décès avaient été recensés sur les routes depuis janvier.",
+       "stichpunkte": [
+        "Une femme de 66 ans, accident à Terre-Rouge",
+        "Un homme de 59 ans, accident à Belle-Mare",
+        "Les deux victimes étaient à moto"
+       ]
+      },
+      "en": {
+       "sprechtext": "Two more people in Mauritius have died after road accidents. Both were on motorcycles. A 66-year-old woman was injured in Terre-Rouge on 22 December. A 59-year-old man had collided with a lorry in Belle-Mare in October. Earlier, 153 road deaths had been counted since the start of the year.",
+       "stichpunkte": [
+        "Woman, 66, dies after accident in Terre-Rouge",
+        "Man, 59, dies after accident in Belle-Mare",
+        "Both were on motorcycles"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-23T17:11:00+04:00",
      "nurDatum": false,
@@ -15225,13 +15484,64 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Samstag etwas weniger heiß: bis zu 36 Grad und örtlich Schauer",
+   "titel": "Hitze: Was jetzt hilft und wann es gefährlich wird",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-26T05:30:00+04:00",
+   "aktualisiert": "2026-12-26T10:00:00+04:00",
    "ort": "Port-Louis",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-26T10:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Hitze: Was jetzt hilft und wann es gefährlich wird",
+     "text": "Die Hitze belastet vor allem Kinder, ältere und chronisch kranke Menschen. Es hilft, regelmäßig Wasser zu trinken, auch ohne Durst. Ein feuchtes Tuch auf Nacken, Stirn und Unterarmen kühlt und verbraucht wenig Wasser. Schwere Arbeit sollte man in der heißesten Zeit vermeiden.\n\nSchwindel, Kopfschmerzen, Übelkeit und Krämpfe sind Warnzeichen. Bei Verwirrtheit oder Bewusstlosigkeit kann es ein Hitzschlag sein: sofort den Notruf wählen und die Person kühlen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/fortes-chaleurs-a-maurice-une-serviette-humide-pour-se-rafraichir/726456/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chaleur : les bons gestes et les signes d’alerte",
+       "text": "La chaleur éprouve surtout les enfants, les personnes âgées et les malades chroniques. Il faut boire de l’eau régulièrement, même sans soif. Un linge humide sur la nuque, le front et les avant-bras rafraîchit en utilisant peu d’eau. Mieux vaut éviter les gros efforts aux heures les plus chaudes.\n\nVertiges, maux de tête, nausées et crampes sont des signes d’alerte. Une confusion ou une perte de connaissance peut signaler un coup de chaleur : appeler aussitôt les secours et refroidir la personne."
+      },
+      "en": {
+       "titel": "Heat: what helps now and when it becomes dangerous",
+       "text": "The heat is hardest on children, older people and those with chronic illness. Drinking water regularly helps, even without feeling thirsty. A damp cloth on the neck, forehead and forearms cools the body and uses little water. Heavy work should be avoided at the hottest time of day.\n\nDizziness, headaches, nausea and cramps are warning signs. Confusion or loss of consciousness may mean heatstroke: call emergency services at once and cool the person down."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei der Hitze auf Mauritius ist regelmäßiges Trinken besonders wichtig. Ein feuchtes Tuch auf Nacken und Stirn kühlt zusätzlich. Schwindel, Übelkeit und Krämpfe sind Warnzeichen. Bei Verwirrtheit oder Ohnmacht sofort den Notruf wählen. Zuvor waren am 24. Dezember in Riche-Terre 38 Grad gemessen worden.",
+       "stichpunkte": [
+        "Regelmäßig Wasser trinken, auch ohne Durst",
+        "Feuchtes Tuch auf Nacken, Stirn und Unterarmen",
+        "Warnzeichen: Schwindel, Übelkeit, Krämpfe",
+        "Bei Verwirrtheit oder Ohnmacht: Notruf"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Avec la chaleur à Maurice, il est essentiel de boire régulièrement. Un linge humide sur la nuque et le front rafraîchit aussi. Vertiges, nausées et crampes sont des signes d’alerte. En cas de confusion ou de perte de connaissance, il faut appeler aussitôt les secours. Auparavant, 38 degrés avaient été relevés à Riche-Terre le 24 décembre.",
+       "stichpunkte": [
+        "Boire de l’eau régulièrement, même sans soif",
+        "Linge humide sur la nuque et le front",
+        "Alerte : vertiges, nausées, crampes",
+        "Confusion ou malaise : appeler les secours"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the heat in Mauritius, drinking regularly is especially important. A damp cloth on the neck and forehead also helps to cool down. Dizziness, nausea and cramps are warning signs. If someone is confused or passes out, call emergency services at once. Earlier, 38 degrees had been recorded at Riche-Terre on 24 December.",
+       "stichpunkte": [
+        "Drink water regularly, even if not thirsty",
+        "Damp cloth on neck, forehead and forearms",
+        "Warning signs: dizziness, nausea, cramps",
+        "Confusion or fainting: call for help"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T05:30:00+04:00",
      "nurDatum": false,
@@ -16054,7 +16364,7 @@
    "id": "flug-usbekistan-mauritius",
    "rubrik": "wirtschaft",
    "titel": "Erste Direktverbindung Usbekistan–Mauritius ab 26. Dezember",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T11:35:00+04:00",
    "aktualisiert": "2026-12-23T11:35:00+04:00",
    "warTop": false,
@@ -16115,14 +16425,74 @@
   {
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
-   "titel": "Löhne steigen insgesamt um 7,9 Prozent, Textilindustrie schrumpft weiter",
+   "titel": "Wirtschaft wächst im dritten Quartal um 2,9 Prozent",
    "status": "aktiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
-   "aktualisiert": "2026-12-26T05:00:00+04:00",
+   "aktualisiert": "2026-12-26T11:21:00+04:00",
    "warTop": false,
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-26T11:21:00+04:00",
+     "nurDatum": false,
+     "titel": "Wirtschaft wächst im dritten Quartal um 2,9 Prozent",
+     "text": "Die Wirtschaft auf Mauritius ist im dritten Quartal 2026 um 2,9 Prozent gewachsen, verglichen mit dem Vorjahr. Im zweiten Quartal waren es 2,8 Prozent. Die Wirtschaftsleistung lag bei 221,46 Milliarden Rupien.\n\nDer Schwung lässt aber nach: Gegenüber dem Vorquartal legte die Wertschöpfung bereinigt nur noch um 0,6 Prozent zu, nach 1,1 Prozent. Die Zahlen von Statistics Mauritius sind erste Schätzungen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/croissance-a-29-au-t3-2026-maurice-tient-le-cap-mais-la-dynamique-sessouffle/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Croissance de 2,9 % au troisième trimestre",
+       "text": "L’économie mauricienne a progressé de 2,9 % sur un an au troisième trimestre 2026, contre 2,8 % au deuxième. Le PIB s’est élevé à Rs 221,46 milliards.\n\nMais l’élan faiblit : par rapport au trimestre précédent, la valeur ajoutée corrigée n’a augmenté que de 0,6 %, après 1,1 %. Ces chiffres de Statistics Mauritius sont de premières estimations."
+      },
+      "en": {
+       "titel": "Economy grows 2.9% in third quarter",
+       "text": "The Mauritian economy grew by 2.9% year on year in the third quarter of 2026, after 2.8% in the second quarter. GDP came to Rs 221.46 billion.\n\nBut momentum is fading: compared with the previous quarter, adjusted value added rose by only 0.6%, after 1.1%. The Statistics Mauritius figures are first estimates."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Wirtschaft auf Mauritius ist im dritten Quartal um 2,9 Prozent gewachsen. Verglichen wird mit dem Vorjahr. Gegenüber dem Vorquartal lässt der Schwung aber nach. Es sind erste Schätzungen des Statistikamts. Zuvor hatte das Amt für das ganze Jahr 2026 ein Wachstum von 3 Prozent vorhergesagt.",
+       "stichpunkte": [
+        "3. Quartal: plus 2,9 % zum Vorjahr",
+        "Zum Vorquartal nur noch plus 0,6 %",
+        "Erste Schätzung, Korrekturen möglich"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’économie mauricienne a progressé de 2,9 pour cent au troisième trimestre, par rapport à l’an dernier. Mais l’élan faiblit d’un trimestre à l’autre. Il s’agit de premières estimations de l’office des statistiques. Auparavant, l’office avait prévu une croissance de 3 pour cent pour l’ensemble de 2026.",
+       "stichpunkte": [
+        "3e trimestre : +2,9 % sur un an",
+        "Seulement +0,6 % sur un trimestre",
+        "Première estimation, révisions possibles"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Mauritian economy grew by 2.9 per cent in the third quarter compared with a year earlier. But momentum is fading from quarter to quarter. These are first estimates from the statistics office. Earlier, the office had forecast growth of 3 per cent for the whole of 2026.",
+       "stichpunkte": [
+        "Third quarter: up 2.9% on the year",
+        "Only up 0.6% on the quarter",
+        "First estimate, may be revised"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "2,9 %",
+       "fr": "2,9 %",
+       "en": "2.9%"
+      },
+      "text": {
+       "de": "Wirtschaftswachstum auf Mauritius im 3. Quartal 2026 zum Vorjahr",
+       "fr": "de croissance à Maurice au 3e trimestre 2026 sur un an",
+       "en": "economic growth in Mauritius, third quarter of 2026, year on year"
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T05:00:00+04:00",
      "nurDatum": false,
@@ -16637,10 +17007,10 @@
   }
  ],
  "einleitung": {
-  "zeit": "2026-12-26T09:37:00+04:00",
-  "de": "Ab dem 1. Januar bekommen 469.600 Beschäftigte 1.000 Rupien mehr Lohn im Monat, die Basisrenten steigen um 4,7 Prozent. Laut einer Umfrage aus den Jahren 2024/2025 machen hohe Preise und Drogen den Menschen auf Mauritius die größten Sorgen. Die Hitze lässt leicht nach, an der Küste sind heute noch bis zu 36 Grad möglich.",
-  "fr": "Dès le 1er janvier, 469 600 salariés recevront Rs 1 000 de plus par mois et les pensions de base augmenteront de 4,7 %. Selon une enquête de 2024/2025, la vie chère et la drogue sont les premières préoccupations des Mauriciens. La chaleur baisse légèrement, avec encore jusqu’à 36 °C possibles sur le littoral aujourd’hui.",
-  "en": "From 1 January, 469,600 employees will receive Rs 1,000 more a month, and basic pensions rise by 4.7%. According to a 2024/2025 survey, high prices and drugs are the biggest worries for people in Mauritius. The heat is easing slightly, though up to 36°C is still possible on the coast today."
+  "zeit": "2026-12-26T11:37:00+04:00",
+  "de": "Importe kosten Mauritius 20,5 Prozent mehr als vor einem Jahr, vor allem Treibstoff und Energie. Von der neuen Versicherungssteuer ab 1. Januar sind Lebensversicherungen und Rentenpläne ausgenommen. Der CEB erwartet ein ruhigeres Wochenende, ab Montag dürfte der Stromverbrauch wieder steigen.",
+  "fr": "Les importations coûtent à Maurice 20,5 % de plus qu’il y a un an, surtout les carburants et l’énergie. L’assurance-vie et les plans de pension échappent à la nouvelle taxe sur les assurances dès le 1er janvier. Le CEB prévoit un week-end plus calme, mais la demande d’électricité devrait remonter lundi.",
+  "en": "Imports cost Mauritius 20.5% more than a year ago, especially fuel and energy. Life insurance and pension plans are exempt from the new insurance tax from 1 January. The CEB expects a calmer weekend, but electricity demand is likely to rise again from Monday."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
