@@ -26,6 +26,10 @@ on:
         description: 'Nichts rendern oder hochladen, nur Sichtbarkeit und Vorschaubild der vorhandenen Videos setzen'
         type: boolean
         default: false
+      loeschen:
+        description: 'Nichts rendern oder hochladen: diese Video-IDs (kommagetrennt) endgültig löschen – nur private Videos'
+        required: false
+        default: ''
       freigegebener_ton:
         description: 'Freigegebene Tonspur aus sendung/lernvideos/ton/ verwenden (aus = Stimme neu erzeugen, z. B. für ältere Videos)'
         type: boolean
@@ -72,7 +76,7 @@ jobs:
           done
 
       - name: Videos und Vorschaubilder erzeugen
-        if: ${{ !inputs.nur_sichtbarkeit }}
+        if: ${{ !inputs.nur_sichtbarkeit && inputs.loeschen == '' }}
         env:
           VIDEO: ${{ inputs.video }}
           SPRACHEN: ${{ inputs.sprachen }}
@@ -85,7 +89,7 @@ jobs:
           done
 
       - name: Nur Vorschaubilder erzeugen
-        if: ${{ inputs.nur_sichtbarkeit }}
+        if: ${{ inputs.nur_sichtbarkeit && inputs.loeschen == '' }}
         env:
           VIDEO: ${{ inputs.video }}
           SPRACHEN: ${{ inputs.sprachen }}
@@ -96,8 +100,18 @@ jobs:
             python lernvideo_vorschau.py --video "$VIDEO" --sprache "$s" --ziel "../ausgabe/vorschau-$s.png"
           done
 
+      - name: Private Videos löschen
+        if: ${{ inputs.loeschen != '' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO: ${{ inputs.video }}
+          LOESCHEN: ${{ inputs.loeschen }}
+        run: cd sendung && python lernvideo_upload.py --video "$VIDEO" --loeschen "$LOESCHEN"
+
       - name: Auf YouTube hochladen
-        if: inputs.hochladen || inputs.nur_sichtbarkeit
+        if: ${{ (inputs.hochladen || inputs.nur_sichtbarkeit) && inputs.loeschen == '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -109,7 +123,7 @@ jobs:
         run: cd sendung && python lernvideo_upload.py --video "$VIDEO" --ausgabe ../ausgabe --sprachen "$SPRACHEN" --sichtbarkeit "$SICHTBARKEIT" $NUR
 
       - uses: actions/upload-artifact@v4
-        if: ${{ always() && !inputs.nur_sichtbarkeit }}
+        if: ${{ always() && !inputs.nur_sichtbarkeit && inputs.loeschen == '' }}
         with:
           name: lernvideo-${{ inputs.video }}
           path: ausgabe/
