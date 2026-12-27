@@ -3776,6 +3776,18 @@
     "seite": "https://commons.wikimedia.org/wiki/File:Saint_Louis_power_station.jpg",
     "lizenz": "CC BY-SA 4.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   "kurzvideo": {
+    "youtube": {
+     "de": "1e2B2MxrKP0",
+     "en": "EHmb9zA0Lcs",
+     "fr": "85GddYaZcsk"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-stromausfall-short-de.jpg",
+     "en": "/bilder/lernvideo-stromausfall-short-en.jpg",
+     "fr": "/bilder/lernvideo-stromausfall-short-fr.jpg"
+    }
    }
   },
   {
