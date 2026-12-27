@@ -1,0 +1,106 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 6.094920634920635,
+  "saetze": [
+   [
+    0.5,
+    5.2949206349206355,
+    "Am 27. Dezember waren auf Mauritius Tausende Haushalte ohne Strom."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 6.094920634920635,
+  "dauer": 7.428979591836734,
+  "saetze": [
+   [
+    0.5,
+    3.042585034013605,
+    "Im Umspannwerk Wooton gab es eine Störung."
+   ],
+   [
+    3.8425850340136054,
+    6.6289795918367345,
+    "Betroffen waren unter anderem Vacoas und Curepipe."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 13.52390022675737,
+  "dauer": 6.934965986394558,
+  "saetze": [
+   [
+    0.5,
+    3.2515646258503406,
+    "Am Abend hatten laut Versorger alle wieder Strom."
+   ],
+   [
+    4.05156462585034,
+    5.735011337868481,
+    "Die Reparatur lief da aber noch."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 20.45886621315193,
+  "dauer": 8.258503401360544,
+  "saetze": [
+   [
+    0.5,
+    3.112244897959184,
+    "Schon über Weihnachten fiel im Norden der Strom aus."
+   ],
+   [
+    3.9122448979591837,
+    7.058548752834468,
+    "Laut Versorger war das Netz bei der Hitze überlastet."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 28.71736961451247,
+  "dauer": 11.671836734693878,
+  "saetze": [
+   [
+    0.5,
+    3.6695238095238096,
+    "Wie eng es ist, zeigte der 22. Dezember."
+   ],
+   [
+    4.4695238095238095,
+    10.471882086167799,
+    "Der Bedarf erreichte einen Rekord von 606 Megawatt, die Reserve lag bei nur 9 Megawatt."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 40.38920634920635,
+  "dauer": 6.146575963718821,
+  "saetze": [
+   [
+    0.5,
+    4.946621315192744,
+    "Ab dem 28. Dezember rechnet der Versorger wieder mit mehr Druck aufs Netz."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 46.53578231292517,
+  "dauer": 4.883718820861678,
+  "saetze": [
+   [
+    0.5,
+    3.4837641723356008,
+    "Mehr im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]
