@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-26T21:55:00+04:00",
+ "stand": "2026-12-27T07:10:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -3310,7 +3310,7 @@
   {
    "id": "energie-ceb",
    "rubrik": "wirtschaft",
-   "stand": "2026-12-25T21:55:00+04:00",
+   "stand": "2026-12-27T07:10:00+04:00",
    "titel": {
     "de": "Strom und CEB",
     "fr": "Électricité et CEB",
@@ -3327,9 +3327,9 @@
     "en": "Electricity underpins households, industry, tourism and water supply. Because Mauritius runs an island grid with no link to neighbouring countries, every demand peak has to be met with its own power stations. When a large unit goes down, there is little room for manoeuvre.\n\nThe CEB grades the situation in alert levels: at yellow the reserve is tight; at red, outages in individual areas are a risk. The peak comes in summer in the early evening, when air conditioners are running.\n\nHow electricity is generated: in the financial year to 30 June 2024 (3,325.74 GWh), 47.03% came from the CEB itself, from four thermal and ten hydroelectric stations, and 52.97% from private producers. Most of it comes from heavy fuel oil and coal; the private plants burn bagasse during the cane season and coal otherwise. According to the CEB, bagasse accounts for about 9% and hydropower for about 4% (no year given). Installed capacity was about 882 megawatts in mid-2024, but not all of it is available at peak, for example because of maintenance or breakdowns."
    },
    "entwicklung": {
-    "de": "Der Bedarf wächst: Laut Presseberichten stieg er zuletzt um 40 bis 50 Megawatt gegenüber dem Vorjahr, während das übliche Jahreswachstum bei 15 bis 20 Megawatt liegt. Als Treiber gelten vor allem Klimaanlagen.\n\nAuf der Angebotsseite fehlten zuletzt mehrfach große Einheiten. Im Oktober 2025 fielen mehrere Motoren aus, das Netz verlor zeitweise 55 Megawatt. Am 19. November 2026 fiel ein Block im Kraftwerk Nicolay aus; der CEB löste am 20. November die gelbe Warnstufe aus, es gab keine Abschaltungen.\n\nDer CEB setzt auf zusätzliche Kapazität, kleine Solaranlagen, Batteriespeicher und Aufrufe zum Stromsparen zwischen 18 und 21 Uhr. Langfristig gilt das Ziel, bis 2030 einen Anteil von 60 Prozent erneuerbarer Energien zu erreichen und die Kohle abzulösen.\n\nZum Ausbau der Erneuerbaren nennt die Wirtschaftsförderung EDB über 120 Megawatt in Betrieb befindliche Wind- und Solarparks. In Planung sind Solaranlagen mit Batteriespeichern von mehr als 300 Megawatt (im Text der Seite 376,8, im Kasten 300 Megawatt), die den Anteil der Erneuerbaren auf über 40 Prozent heben sollen, außerdem 20 Megawatt Batteriespeicher und 150.000 intelligente Stromzähler. Für Windkraft auf See, schwimmende Solaranlagen und Pumpspeicher laufen Machbarkeitsstudien. Bei der Kohle läuft laut L'Express (21. Mai 2026) ein zweijähriger Versuch, 15 Prozent der Kohle durch Biomasse zu ersetzen; einen Termin für den Kohleausstieg nennt der Artikel nicht, die EDB nennt 2030.\n\nIm Dezember 2026 spitzte sich die Lage zu. Am 22. Dezember rief der CEB zum vierten Mal in einem Monat die gelbe Warnstufe aus; abends stieg der Bedarf auf 606 Megawatt, die Reserve betrug 9 Megawatt. Am 23. Dezember fiel in mehreren Gegenden der Strom aus, laut Ministerium wegen überlasteter Transformatoren und ohne gezielte Abschaltungen. Der neue Strategieplan des CEB nennt rund 23 Megawatt zusätzlichen Bedarf, der bisher nicht gedeckt werden kann, und setzt das Ziel von 60 Prozent erneuerbarer Energien nun auf 2035.",
-    "fr": "La demande augmente : selon la presse, elle a récemment progressé de 40 à 50 mégawatts par rapport à l'année précédente, alors que la croissance annuelle habituelle est de 15 à 20 mégawatts. Les climatiseurs sont considérés comme le principal moteur.\n\nCôté offre, de grandes unités ont fait défaut à plusieurs reprises. En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts. Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne ; le CEB a déclenché l'alerte jaune le 20 novembre, sans coupure.\n\nLe CEB mise sur des capacités supplémentaires, de petites installations solaires, des batteries de stockage et des appels à la sobriété entre 18 h et 21 h. À long terme, l'objectif est d'atteindre 60 % d'énergies renouvelables d'ici 2030 et de sortir du charbon.\n\nConcernant le développement des renouvelables, l'EDB indique plus de 120 mégawatts de parcs éoliens et solaires en service. Sont prévues des installations solaires avec stockage par batteries de plus de 300 mégawatts (376,8 dans le texte de la page, 300 dans l'encadré), censées porter la part des renouvelables à plus de 40 %, ainsi que 20 mégawatts de batteries et 150 000 compteurs intelligents. Des études de faisabilité portent sur l'éolien en mer, le solaire flottant et le pompage-turbinage. Pour le charbon, un essai de deux ans vise à remplacer 15 % du charbon par de la biomasse, selon L'Express (21 mai 2026) ; l'article ne donne pas de date de sortie du charbon, l'EDB cite 2030.\n\nEn décembre 2026, la situation s’est tendue. Le 22 décembre, le CEB a déclenché l’alerte jaune pour la quatrième fois en un mois ; le soir, la demande a atteint 606 mégawatts avec une réserve de 9 mégawatts. Le 23 décembre, des coupures ont touché plusieurs régions, dues selon le ministère à des transformateurs surchargés et non à des délestages. Le nouveau plan stratégique du CEB fait état d’environ 23 mégawatts de demande nouvelle non encore satisfaite et situe désormais l’objectif de 60 % de renouvelables à l’horizon 2035.",
-    "en": "Demand is rising: according to press reports it recently grew by 40 to 50 megawatts compared with the previous year, whereas the usual annual growth is 15 to 20 megawatts. Air conditioners are seen as the main driver.\n\nOn the supply side, large units have failed several times. In October 2025 several engines broke down and the grid temporarily lost 55 megawatts. On 19 November 2026 a unit at the Nicolay power station failed; the CEB triggered the yellow alert on 20 November, with no power cuts.\n\nThe CEB is relying on extra capacity, small solar installations, battery storage and appeals to save electricity between 6 pm and 9 pm. In the long run the goal is a 60% share of renewable energy by 2030 and a coal phase-out.\n\nOn the expansion of renewables, the EDB reports more than 120 megawatts of wind and solar farms in operation. Planned are solar installations with battery storage of more than 300 megawatts (376.8 in the page text, 300 in the box), expected to lift the renewable share above 40%, plus 20 megawatts of battery storage and 150,000 smart meters. Feasibility studies cover offshore wind, floating solar and pumped storage. On coal, L'Express (21 May 2026) reports a two-year trial to replace 15% of coal with biomass; the article gives no date for the coal phase-out, the EDB cites 2030.\n\nIn December 2026 the situation tightened. On 22 December the CEB declared a yellow alert for the fourth time in a month; that evening demand reached 606 megawatts with a reserve of 9 megawatts. On 23 December power cuts hit several areas, which the ministry put down to overloaded transformers rather than load shedding. The CEB’s new strategic plan reports about 23 megawatts of new demand that cannot yet be met and now sets the 60% renewables target for 2035."
+    "de": "Der Bedarf wächst: Laut Presseberichten stieg er zuletzt um 40 bis 50 Megawatt gegenüber dem Vorjahr, während das übliche Jahreswachstum bei 15 bis 20 Megawatt liegt. Als Treiber gelten vor allem Klimaanlagen.\n\nAuf der Angebotsseite fehlten zuletzt mehrfach große Einheiten. Im Oktober 2025 fielen mehrere Motoren aus, das Netz verlor zeitweise 55 Megawatt. Am 19. November 2026 fiel ein Block im Kraftwerk Nicolay aus; der CEB löste am 20. November die gelbe Warnstufe aus, es gab keine Abschaltungen.\n\nDer CEB setzt auf zusätzliche Kapazität, kleine Solaranlagen, Batteriespeicher und Aufrufe zum Stromsparen zwischen 18 und 21 Uhr. Langfristig gilt das Ziel, bis 2030 einen Anteil von 60 Prozent erneuerbarer Energien zu erreichen und die Kohle abzulösen.\n\nZum Ausbau der Erneuerbaren nennt die Wirtschaftsförderung EDB über 120 Megawatt in Betrieb befindliche Wind- und Solarparks. In Planung sind Solaranlagen mit Batteriespeichern von mehr als 300 Megawatt (im Text der Seite 376,8, im Kasten 300 Megawatt), die den Anteil der Erneuerbaren auf über 40 Prozent heben sollen, außerdem 20 Megawatt Batteriespeicher und 150.000 intelligente Stromzähler. Für Windkraft auf See, schwimmende Solaranlagen und Pumpspeicher laufen Machbarkeitsstudien. Bei der Kohle läuft laut L'Express (21. Mai 2026) ein zweijähriger Versuch, 15 Prozent der Kohle durch Biomasse zu ersetzen; einen Termin für den Kohleausstieg nennt der Artikel nicht, die EDB nennt 2030.\n\nIm Dezember 2026 spitzte sich die Lage zu. Am 22. Dezember rief der CEB zum vierten Mal in einem Monat die gelbe Warnstufe aus; abends stieg der Bedarf auf 606 Megawatt, die Reserve betrug 9 Megawatt. Am 23. Dezember fiel in mehreren Gegenden der Strom aus, laut Ministerium wegen überlasteter Transformatoren und ohne gezielte Abschaltungen. Der neue Strategieplan des CEB nennt rund 23 Megawatt zusätzlichen Bedarf, der bisher nicht gedeckt werden kann, und setzt das Ziel von 60 Prozent erneuerbarer Energien nun auf 2035. Auch über Weihnachten gab es örtliche Ausfälle: in Petit-Raffray am 22. und 24. Dezember, wo laut CEB die hohe Nachfrage Sicherungen durchbrennen ließ, und ab dem Abend des 25. in Pereybère und Bain-Bœuf. Am 24. Dezember lag die Spitze bei 565 Megawatt. Der CEB plant über die Feiertage keine gezielten Abschaltungen, rechnet aber ab dem 28. Dezember wieder mit mehr Druck aufs Netz.",
+    "fr": "La demande augmente : selon la presse, elle a récemment progressé de 40 à 50 mégawatts par rapport à l'année précédente, alors que la croissance annuelle habituelle est de 15 à 20 mégawatts. Les climatiseurs sont considérés comme le principal moteur.\n\nCôté offre, de grandes unités ont fait défaut à plusieurs reprises. En octobre 2025, plusieurs moteurs sont tombés en panne et le réseau a perdu temporairement 55 mégawatts. Le 19 novembre 2026, un groupe de la centrale de Nicolay est tombé en panne ; le CEB a déclenché l'alerte jaune le 20 novembre, sans coupure.\n\nLe CEB mise sur des capacités supplémentaires, de petites installations solaires, des batteries de stockage et des appels à la sobriété entre 18 h et 21 h. À long terme, l'objectif est d'atteindre 60 % d'énergies renouvelables d'ici 2030 et de sortir du charbon.\n\nConcernant le développement des renouvelables, l'EDB indique plus de 120 mégawatts de parcs éoliens et solaires en service. Sont prévues des installations solaires avec stockage par batteries de plus de 300 mégawatts (376,8 dans le texte de la page, 300 dans l'encadré), censées porter la part des renouvelables à plus de 40 %, ainsi que 20 mégawatts de batteries et 150 000 compteurs intelligents. Des études de faisabilité portent sur l'éolien en mer, le solaire flottant et le pompage-turbinage. Pour le charbon, un essai de deux ans vise à remplacer 15 % du charbon par de la biomasse, selon L'Express (21 mai 2026) ; l'article ne donne pas de date de sortie du charbon, l'EDB cite 2030.\n\nEn décembre 2026, la situation s’est tendue. Le 22 décembre, le CEB a déclenché l’alerte jaune pour la quatrième fois en un mois ; le soir, la demande a atteint 606 mégawatts avec une réserve de 9 mégawatts. Le 23 décembre, des coupures ont touché plusieurs régions, dues selon le ministère à des transformateurs surchargés et non à des délestages. Le nouveau plan stratégique du CEB fait état d’environ 23 mégawatts de demande nouvelle non encore satisfaite et situe désormais l’objectif de 60 % de renouvelables à l’horizon 2035. Des coupures locales ont aussi marqué Noël : à Petit-Raffray les 22 et 24 décembre, où la forte demande a fait sauter des fusibles selon le CEB, puis à Pereybère et Bain-Bœuf à partir du soir du 25. Le 24 décembre, la pointe a atteint 565 MW. Le CEB n'envisage pas de délestage pendant les fêtes, mais s'attend à une pression accrue à partir du 28 décembre.",
+    "en": "Demand is rising: according to press reports it recently grew by 40 to 50 megawatts compared with the previous year, whereas the usual annual growth is 15 to 20 megawatts. Air conditioners are seen as the main driver.\n\nOn the supply side, large units have failed several times. In October 2025 several engines broke down and the grid temporarily lost 55 megawatts. On 19 November 2026 a unit at the Nicolay power station failed; the CEB triggered the yellow alert on 20 November, with no power cuts.\n\nThe CEB is relying on extra capacity, small solar installations, battery storage and appeals to save electricity between 6 pm and 9 pm. In the long run the goal is a 60% share of renewable energy by 2030 and a coal phase-out.\n\nOn the expansion of renewables, the EDB reports more than 120 megawatts of wind and solar farms in operation. Planned are solar installations with battery storage of more than 300 megawatts (376.8 in the page text, 300 in the box), expected to lift the renewable share above 40%, plus 20 megawatts of battery storage and 150,000 smart meters. Feasibility studies cover offshore wind, floating solar and pumped storage. On coal, L'Express (21 May 2026) reports a two-year trial to replace 15% of coal with biomass; the article gives no date for the coal phase-out, the EDB cites 2030.\n\nIn December 2026 the situation tightened. On 22 December the CEB declared a yellow alert for the fourth time in a month; that evening demand reached 606 megawatts with a reserve of 9 megawatts. On 23 December power cuts hit several areas, which the ministry put down to overloaded transformers rather than load shedding. The CEB’s new strategic plan reports about 23 megawatts of new demand that cannot yet be met and now sets the 60% renewables target for 2035. Local power cuts also marked Christmas: in Petit-Raffray on 22 and 24 December, where the CEB says high demand blew fuses, and in Pereybère and Bain-Bœuf from the evening of the 25th. Peak demand on 24 December was 565 MW. The CEB plans no load shedding over the holidays but expects more pressure from 28 December."
    },
    "chronik": [
     {
@@ -3346,19 +3346,6 @@
      "quelle": "https://edbmauritius.org/renewable-energy"
     },
     {
-     "datum": "Mai 2026",
-     "datumI18n": {
-      "fr": "mai 2026",
-      "en": "May 2026"
-     },
-     "text": {
-      "de": "Laut L'Express beginnt ein zweijähriger Versuch, 15 Prozent der Kohle durch Biomasse zu ersetzen. Mittelfristig ist ein schrittweiser Kohleausstieg vorgesehen, ohne Jahresangabe.",
-      "fr": "Selon L'Express, un essai de deux ans vise à remplacer 15 % du charbon par de la biomasse. À moyen terme, une sortie progressive du charbon est prévue, sans date.",
-      "en": "According to L'Express, a two-year trial to replace 15% of coal with biomass is under way. A gradual coal phase-out is planned for the medium term, without a date."
-     },
-     "quelle": "https://fr.allafrica.com/stories/202605210669.html"
-    },
-    {
      "datum": "Okt. 2025",
      "datumI18n": {
       "fr": "oct. 2025",
@@ -3370,19 +3357,6 @@
       "en": "Several engines fail at power plants and the grid temporarily loses 55 megawatts. According to press reports the country narrowly avoids a widespread blackout."
      },
      "quelle": "https://defimedia.info/deficit-de-55-megawatts-sur-le-reseau-electrique-risque-dune-situation-compliquee-pour-le-ceb-et-les-abonnes"
-    },
-    {
-     "datum": "Nov. 2026",
-     "datumI18n": {
-      "fr": "nov. 2026",
-      "en": "Nov 2026"
-     },
-     "text": {
-      "de": "Der CEB rechnet für den Sommer mit Spitzenbedarf von 600 bis 610 Megawatt und warnt vor einem Sommer unter hoher Spannung. Er ruft zum Stromsparen zwischen 18 und 21 Uhr auf.",
-      "fr": "Le CEB table sur une demande de pointe de 600 à 610 mégawatts pour l'été et met en garde contre un été sous haute tension. Il appelle à économiser l'électricité entre 18 h et 21 h.",
-      "en": "The CEB expects peak demand of 600 to 610 megawatts for the summer and warns of a summer under high tension. It appeals to the public to save electricity between 6 pm and 9 pm."
-     },
-     "quelle": "https://newsmoris.com/public-urged-to-cut-power-use-between-6pm-and-9pm-this-summer/"
     },
     {
      "datum": "20. Nov. 2026",
@@ -3398,54 +3372,15 @@
      "quelle": "https://fr.allafrica.com/stories/202611230395.html"
     },
     {
-     "datum": "Dez. 2026",
+     "datum": "2./3. Dez. 2026",
      "datumI18n": {
-      "fr": "déc. 2026",
-      "en": "Dec 2026"
+      "fr": "2-3 déc. 2026",
+      "en": "2-3 Dec 2026"
      },
      "text": {
-      "de": "Laut CEB-Generaldirektor beträgt die Reserve im Sommer nur noch 10 Megawatt (Bedarf 600, Leistung 610). Ein 20-Megawatt-Block in Nicolay ist ausgefallen, zwei Einheiten in Wartung (15 MW Saint-Louis, 20 MW Fort George) sollen bis 10. Dezember zurückkehren.",
-      "fr": "Selon le directeur général du CEB, la réserve estivale n'est plus que de 10 mégawatts (demande 600, puissance 610). Un groupe de 20 mégawatts à Nicolay est en panne ; deux unités en maintenance (15 MW Saint-Louis, 20 MW Fort George) doivent revenir d'ici le 10 décembre.",
-      "en": "According to the CEB general manager the summer reserve is down to just 10 megawatts (demand 600, capacity 610). A 20-megawatt unit at Nicolay has failed; two units under maintenance (15 MW Saint-Louis, 20 MW Fort George) are due back by 10 December."
-     },
-     "quelle": "https://newsmoris.com/mauritius-grid-faces-tight-10-mw-reserve-margin-as-summer-demand-surges/"
-    },
-    {
-     "datum": "2. Dez. 2026",
-     "datumI18n": {
-      "fr": "2 déc. 2026",
-      "en": "2 Dec 2026"
-     },
-     "text": {
-      "de": "Der CEB stellt das Netz erneut auf gelbe Alarmstufe. Er erwartet am Nachmittag eine Nachfrage von 520 bis 530 Megawatt, ähnlich wie am Vortag, und bittet um Stromsparen am Nachmittag und Abend. Gegen 15 Uhr wird die Stufe für den Folgetag neu bewertet.",
-      "fr": "Le CEB place de nouveau le réseau en alerte jaune. Il attend une demande de 520 à 530 mégawatts dans l'après-midi, comme la veille, et appelle à économiser l'électricité cet après-midi et ce soir. Vers 15 h, le niveau d'alerte du lendemain est réévalué.",
-      "en": "The CEB again puts the grid on yellow alert. It expects demand of 520 to 530 megawatts in the afternoon, similar to the previous day, and asks the public to save electricity in the afternoon and evening. Around 3 pm the level for the next day is reassessed."
-     },
-     "quelle": "https://defimedia.info/reseau-electrique-le-ceb-declenche-lalerte-jaune-ce-mercredi"
-    },
-    {
-     "datum": "2. Dez. 2026 (abends)",
-     "datumI18n": {
-      "fr": "2 déc. 2026 (soir)",
-      "en": "2 Dec 2026 (evening)"
-     },
-     "text": {
-      "de": "Der CEB hält die gelbe Alarmstufe für den Abend aufrecht, in dem zwischen 18 und 21 Uhr die Spitze erwartet wird. Bei Bedarf kann ein zusätzlicher Motor im Kraftwerk Saint-Louis mit 16 Megawatt zugeschaltet werden. 17 Hotels beteiligen sich am Programm zur Laststeuerung („Demand Response“) und stärken so die Reserve.",
-      "fr": "Le CEB maintient l'alerte jaune pour la soirée, où la pointe est attendue entre 18 h et 21 h. Au besoin, un moteur supplémentaire de 16 mégawatts à la centrale de Saint-Louis peut être mobilisé. 17 hôtels participent au Demand Response Programme et renforcent ainsi la réserve.",
-      "en": "The CEB keeps the yellow alert for the evening, when the peak is expected between 6 pm and 9 pm. If needed, an additional 16-megawatt engine at the Saint-Louis power station can be brought in. 17 hotels are taking part in the demand response programme and thereby strengthen the reserve."
-     },
-     "quelle": "https://defimedia.info/reseau-electrique-le-ceb-maintient-lalerte-jaune-pour-ce-soir"
-    },
-    {
-     "datum": "3. Dez. 2026",
-     "datumI18n": {
-      "fr": "3 déc. 2026",
-      "en": "3 Dec 2026"
-     },
-     "text": {
-      "de": "Nach einer Sitzung im Energieministerium bleibt die gelbe Alarmstufe bis Donnerstagabend bestehen. Der CEB rechnet mit etwa 520 Megawatt Bedarf bei einer erwarteten Erzeugungskapazität von 556 Megawatt. Die Motoren der Kraftwerke in Wartung sollen ab dem Wochenende wieder zur Verfügung stehen.",
-      "fr": "Après une réunion au ministère de l'Énergie, l'alerte jaune est maintenue jusqu'à jeudi soir. Le CEB prévoit une demande d'environ 520 mégawatts pour une capacité de production attendue de 556 mégawatts. Les moteurs des centrales en révision seront de nouveau disponibles à partir de ce week-end.",
-      "en": "After a meeting at the Ministry of Energy, the yellow alert remains in place until Thursday evening. The CEB expects demand of about 520 megawatts against expected generation capacity of 556 megawatts. The engines of power stations under maintenance are due to be available again from the weekend."
+      "de": "Gelbe Alarmstufe an zwei Tagen: Der CEB rechnet mit etwa 520 Megawatt Bedarf bei 556 Megawatt erwarteter Erzeugungskapazität und bittet um Stromsparen. Zur Reserve tragen auch Hotels in einem Programm zur Laststeuerung bei.",
+      "fr": "Alerte jaune pendant deux jours : le CEB table sur une demande d'environ 520 MW pour une capacité attendue de 556 MW et appelle aux économies. Des hôtels contribuent à la réserve via un programme de gestion de la demande.",
+      "en": "Yellow alert for two days: the CEB expects demand of about 520 MW against expected generating capacity of 556 MW and asks people to save power. Hotels also help the reserve through a demand-response programme."
      },
      "quelle": "https://defimedia.info/ceb-lalerte-jaune-maintenue-jusqua-ce-jeudi-soir"
     },
@@ -3500,6 +3435,19 @@
       "en": "The CEB Strategic Plan 2026–2030 and the electricity plan to 2035 are launched."
      },
      "quelle": "https://gis.govmu.org/gis/?page_id=4042&id=3439"
+    },
+    {
+     "datum": "24.–25. Dez. 2026",
+     "datumI18n": {
+      "fr": "24-25 déc. 2026",
+      "en": "24-25 Dec 2026"
+     },
+     "text": {
+      "de": "Örtliche Stromausfälle im Norden: erst in Petit-Raffray, wo der CEB neue Leitungen und Transformatoren einsetzt, dann in Pereybère und Bain-Bœuf.",
+      "fr": "Coupures locales dans le Nord : d'abord à Petit-Raffray, où le CEB pose de nouvelles lignes et des transformateurs, puis à Pereybère et Bain-Bœuf.",
+      "en": "Local power cuts in the north: first in Petit-Raffray, where the CEB lays new lines and adds transformers, then in Pereybère and Bain-Bœuf."
+     },
+     "quelle": "https://defimedia.info/reseau-electrique-nuit-blanche-pour-le-ceb-petit-raffray"
     },
     {
      "datum": "25. Dez. 2026",
@@ -3825,6 +3773,14 @@
     {
      "name": "Defimedia – Reserve zu den Feiertagen",
      "url": "https://defimedia.info/electricite-60-megawatts-de-reserve-pour-passer-le-cap-des-fetes"
+    },
+    {
+     "name": "Defimedia: nuit blanche pour le CEB à Petit-Raffray",
+     "url": "https://defimedia.info/reseau-electrique-nuit-blanche-pour-le-ceb-petit-raffray"
+    },
+    {
+     "name": "Defimedia: coupure à Pereybère et Bain-Bœuf",
+     "url": "https://defimedia.info/coupure-delectricite-pereybere-et-bain-boeuf-le-ceb-assure-que-ses-equipes-font-le-maximum-pour"
     }
    ],
    "video": {
