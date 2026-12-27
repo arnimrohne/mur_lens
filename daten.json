@@ -1,8 +1,149 @@
 {
  "schema": 1,
- "stand": "2026-12-26T21:37:00+04:00",
- "laeufe": 178,
+ "stand": "2026-12-27T06:06:00+04:00",
+ "laeufe": 179,
  "topics": [
+  {
+   "id": "grossmarkt-preise-dezember-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Großmarkt an Heiligabend: Karotten meist 60, Tomaten 80 Rupien je Kilo",
+   "status": "aktiv",
+   "erstellt": "2026-12-27T05:00:00+04:00",
+   "aktualisiert": "2026-12-27T05:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-27T05:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Großmarkt an Heiligabend: Karotten meist 60, Tomaten 80 Rupien je Kilo",
+     "text": "Auf dem nationalen Großmarkt war an Heiligabend viel los. Am häufigsten kosteten Karotten 60 Rupien je Kilo, Tomaten 80 Rupien und bunte Paprika 100 Rupien. Importierte Zwiebeln gab es für 44 Rupien, importierten Knoblauch für 160 Rupien.\n\nJe nach Qualität schwankten die Preise stark: Bei Karotten reichten sie von 20 bis 110 Rupien. Es handelt sich um vorläufige Großhandelspreise, im Laden ist es teurer. Bei Obst wurde vor allem Wassermelone verkauft, fast 9,8 Tonnen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/marche-de-gros-forte-affluence-sur-les-legumes-et-les-fruits-a-la-veille-de-noel/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Marché de gros le 24 décembre : carottes à Rs 60, tomates à Rs 80 le kilo",
+       "text": "Le marché national de gros a été très animé le 24 décembre. Le plus souvent, le kilo de carottes valait Rs 60, celui de tomates Rs 80 et celui de poivrons de couleur Rs 100. L’oignon importé se vendait Rs 44 et l’ail importé Rs 160.\n\nLes prix variaient beaucoup selon les lots : de Rs 20 à Rs 110 pour les carottes. Ce sont des prix de gros provisoires, plus élevés ensuite en magasin. Côté fruits, la pastèque domine, avec près de 9,8 tonnes vendues."
+      },
+      "en": {
+       "titel": "Wholesale market on Christmas Eve: carrots Rs 60, tomatoes Rs 80 a kilo",
+       "text": "The national wholesale market was busy on Christmas Eve. The most common price was Rs 60 a kilo for carrots, Rs 80 for tomatoes and Rs 100 for coloured peppers. Imported onions sold for Rs 44 and imported garlic for Rs 160.\n\nPrices varied widely from lot to lot: carrots ranged from Rs 20 to Rs 110. These are provisional wholesale prices, and shops charge more. Among fruit, watermelon led the way, with almost 9.8 tonnes sold."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf dem Großmarkt von Mauritius war an Heiligabend viel Betrieb. Karotten kosteten meist 60 Rupien je Kilo, Tomaten 80 Rupien. Die Preise schwankten von Lieferung zu Lieferung stark. Im Laden zahlen Kunden mehr, denn es sind Großhandelspreise.",
+       "stichpunkte": [
+        "Vorläufige Großhandelspreise vom 24. Dezember",
+        "Karotten je nach Lieferung von Rs 20 bis 110",
+        "Fast 9,8 Tonnen Wassermelonen verkauft"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le marché de gros mauricien a été très animé le 24 décembre. Les carottes valaient le plus souvent 60 roupies le kilo et les tomates 80 roupies. Les prix variaient beaucoup d’un lot à l’autre. En magasin, les clients paient davantage, car il s’agit de prix de gros.",
+       "stichpunkte": [
+        "Prix de gros provisoires du 24 décembre",
+        "Carottes de Rs 20 à Rs 110 selon les lots",
+        "Près de 9,8 tonnes de pastèques vendues"
+       ]
+      },
+      "en": {
+       "sprechtext": "The wholesale market in Mauritius was busy on Christmas Eve. Carrots mostly cost 60 rupees a kilo and tomatoes 80 rupees. Prices varied widely from lot to lot. Customers pay more in shops, as these are wholesale prices.",
+       "stichpunkte": [
+        "Provisional wholesale prices from 24 December",
+        "Carrots from Rs 20 to Rs 110 depending on lot",
+        "Almost 9.8 tonnes of watermelon sold"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Rs je kg",
+       "fr": "Rs le kg",
+       "en": "Rs per kg"
+      },
+      "titel": {
+       "de": "Häufigster Großmarktpreis am 24. Dezember",
+       "fr": "Prix de gros le plus fréquent le 24 décembre",
+       "en": "Most common wholesale price on 24 December"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "80 Rs",
+        "fr": "Rs 80",
+        "en": "Rs 80"
+       },
+       "text": {
+        "de": "kostete ein Kilo Tomaten am 24. Dezember im Großhandel",
+        "fr": "le kilo de tomates au marché de gros le 24 décembre",
+        "en": "for a kilo of tomatoes, wholesale, on 24 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 80,
+        "hervor": true,
+        "label": {
+         "de": "Tomaten",
+         "fr": "Tomates",
+         "en": "Tomatoes"
+        }
+       },
+       {
+        "wert": 60,
+        "label": {
+         "de": "Karotten",
+         "fr": "Carottes",
+         "en": "Carrots"
+        }
+       },
+       {
+        "wert": 100,
+        "label": {
+         "de": "Bunte Paprika",
+         "fr": "Poivrons de couleur",
+         "en": "Coloured peppers"
+        }
+       },
+       {
+        "wert": 44,
+        "label": {
+         "de": "Zwiebeln, importiert",
+         "fr": "Oignons importés",
+         "en": "Onions, imported"
+        }
+       },
+       {
+        "wert": 160,
+        "label": {
+         "de": "Knoblauch, importiert",
+         "fr": "Ail importé",
+         "en": "Garlic, imported"
+        }
+       }
+      ],
+      "quelle": "National Wholesale Market"
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "80 Rs",
+       "fr": "Rs 80",
+       "en": "Rs 80"
+      },
+      "text": {
+       "de": "kostete ein Kilo Tomaten am 24. Dezember im Großhandel",
+       "fr": "le kilo de tomates au marché de gros le 24 décembre",
+       "en": "for a kilo of tomatoes, wholesale, on 24 December"
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "neujahr-geschenke-2026",
    "rubrik": "alltag",
@@ -6608,12 +6749,72 @@
   },
   {
    "id": "handelsdefizit",
-   "aktualisiert": "2026-12-26T15:00:00+04:00",
+   "aktualisiert": "2026-12-27T05:00:00+04:00",
    "erstellt": "2026-11-24T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Handys, Kühlschränke, Klimageräte: Importe für 10,9 Milliarden Rupien",
+   "titel": "Exportpreise steigen um 5 Prozent, doch es wird weniger verkauft",
    "updates": [
+    {
+     "zeit": "2026-12-27T05:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Exportpreise steigen um 5 Prozent, doch es wird weniger verkauft",
+     "text": "Für seine Waren hat Mauritius im dritten Quartal 2026 im Ausland 5 Prozent höhere Preise erzielt als ein Jahr zuvor. Kleidung wurde um 6,8 Prozent teurer, Zucker dagegen um 5,4 Prozent billiger. Das zeigt der Preisindex von Statistics Mauritius.\n\nDie ausgeführte Menge sank um geschätzt 7,4 Prozent. Der Wert der erfassten Exporte ging deshalb von 18,84 auf 18,34 Milliarden Rupien zurück.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/exportations-lhabillement-tire-lindice-a-15-sur-le-trimestre-68-sur-un-an/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les prix à l’exportation montent de 5 %, mais les ventes reculent",
+       "text": "Au troisième trimestre 2026, Maurice a vendu ses produits à l’étranger 5 % plus cher qu’un an plus tôt. Les vêtements ont augmenté de 6,8 %, tandis que le sucre a baissé de 5,4 %. C’est ce que montre l’indice de Statistics Mauritius.\n\nLes quantités exportées ont reculé d’environ 7,4 %, selon les estimations. La valeur des exportations étudiées est donc passée de Rs 18,84 milliards à Rs 18,34 milliards."
+      },
+      "en": {
+       "titel": "Export prices rise 5%, but less is sold",
+       "text": "In the third quarter of 2026, Mauritius sold its goods abroad at prices 5% higher than a year earlier. Clothing rose by 6.8%, while sugar fell by 5.4%. This is shown by the price index from Statistics Mauritius.\n\nThe volume exported fell by an estimated 7.4%. The value of the exports covered therefore dropped from Rs 18.84 billion to Rs 18.34 billion."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius bekommt für seine Exporte höhere Preise, verkauft aber weniger. Im dritten Quartal lagen die Preise 5 Prozent über dem Vorjahr. Vor allem Kleidung wurde teurer, Zucker dagegen billiger. Der Gesamtwert der Exporte ging zurück. Zuvor war gemeldet worden, dass die Importe von Handys und Elektrogeräten 10,9 Milliarden Rupien gekostet haben.",
+       "stichpunkte": [
+        "Kleidung 6,8 % teurer, Zucker 5,4 % billiger",
+        "Exportmenge sinkt um geschätzt 7,4 %",
+        "Wert der Exporte: Rs 18,34 Milliarden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice obtient de meilleurs prix pour ses exportations, mais vend moins. Au troisième trimestre, les prix dépassaient de 5 pour cent ceux de l’an dernier. Les vêtements ont surtout augmenté, alors que le sucre a baissé. La valeur totale des exportations a reculé. Auparavant, on avait appris que les importations de téléphones et d’appareils avaient coûté 10,9 milliards de roupies.",
+       "stichpunkte": [
+        "Vêtements +6,8 %, sucre -5,4 %",
+        "Volume exporté : environ -7,4 %",
+        "Valeur des exportations : Rs 18,34 milliards"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is getting higher prices for its exports but selling less. In the third quarter, prices were 5 per cent above the previous year. Clothing in particular became dearer, while sugar became cheaper. The total value of exports fell. Earlier, it was reported that imports of phones and appliances had cost 10.9 billion rupees.",
+       "stichpunkte": [
+        "Clothing up 6.8%, sugar down 5.4%",
+        "Export volume down an estimated 7.4%",
+        "Value of exports: Rs 18.34 billion"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "+5 %",
+       "fr": "+5 %",
+       "en": "+5%"
+      },
+      "text": {
+       "de": "Anstieg der Exportpreise in einem Jahr, 3. Quartal 2026",
+       "fr": "prix à l’exportation sur un an, 3e trimestre 2026",
+       "en": "rise in export prices over one year, third quarter of 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T15:00:00+04:00",
      "nurDatum": false,
@@ -16250,13 +16451,76 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Hitze bleibt bis Jahresende: täglich um 34 Grad erwartet",
+   "titel": "Sonntag bis 35 Grad, ab der Nacht hohe Wellen",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-26T17:00:00+04:00",
+   "aktualisiert": "2026-12-27T04:30:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-27T04:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Sonntag bis 35 Grad, ab der Nacht hohe Wellen",
+     "text": "Am 27. Dezember bleibt es auf Mauritius rund 2 Grad wärmer als üblich. An der Küste werden 32 bis 35 Grad erwartet, im zentralen Hochland 28 bis 30 Grad. Tagsüber gibt es örtlich Schauer, vor allem im Osten und im Hochland. Am späten Nachmittag klart es auf.\n\nIn der Nacht wird die See rau. Aus Südwesten kommen Wellen von etwa 2,50 Metern. Der Wetterdienst rät ab Sonntagabend von Fahrten aufs offene Meer ab.",
+     "quellen": [
+      {
+       "name": "Mauritius Meteorological Services",
+       "url": "https://metservice.intnet.mu/forecast-bulletin-english-mauritius.php"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Dimanche : jusqu’à 35 °C, forte houle dès la nuit",
+       "text": "Le 27 décembre, il fait encore environ 2 °C de plus que la normale à Maurice. On attend de 32 à 35 °C sur le littoral et de 28 à 30 °C sur le plateau central. Des averses locales sont prévues en journée, surtout dans l’Est et sur les hauteurs. Le ciel se dégagera en fin d’après-midi.\n\nLa mer deviendra forte durant la nuit, avec une houle du sud-ouest d’environ 2,50 mètres. La météo déconseille les sorties au large à partir de dimanche soir."
+      },
+      "en": {
+       "titel": "Sunday up to 35°C, high swells from tonight",
+       "text": "On 27 December it remains around 2°C warmer than usual in Mauritius. Between 32 and 35°C is expected on the coast and 28 to 30°C on the central plateau. There will be local showers during the day, mainly in the east and on the high ground. Skies will clear in the late afternoon.\n\nThe sea will become rough overnight, with south-westerly swells of about 2.5 metres. The weather service advises against trips to the open sea from Sunday evening."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius bleibt es am Sonntag heiß, mit bis zu 35 Grad an der Küste. Tagsüber sind örtlich Schauer möglich. In der Nacht wird das Meer rau, mit Wellen von etwa zweieinhalb Metern. Der Wetterdienst rät ab dem Abend von Fahrten aufs offene Meer ab. Zuvor hieß es, dass die Hitze bis zum Jahresende anhält.",
+       "stichpunkte": [
+        "Küste 32 bis 35 °C, Hochland 28 bis 30 °C",
+        "Örtlich Schauer, vor allem im Osten",
+        "Ab der Nacht Wellen von etwa 2,50 m",
+        "Ab Sonntagabend nicht aufs offene Meer"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Il fait encore chaud dimanche à Maurice, avec jusqu’à 35 degrés sur le littoral. Des averses locales sont possibles en journée. La mer deviendra forte dans la nuit, avec une houle d’environ deux mètres cinquante. La météo déconseille les sorties au large dès le soir. Auparavant, on avait annoncé que la chaleur durerait jusqu’à la fin de l’année.",
+       "stichpunkte": [
+        "Littoral 32 à 35 °C, plateau 28 à 30 °C",
+        "Averses locales, surtout dans l’Est",
+        "Houle d’environ 2,50 m dès la nuit",
+        "Pas de sortie au large dès dimanche soir"
+       ]
+      },
+      "en": {
+       "sprechtext": "It stays hot in Mauritius on Sunday, with up to 35 degrees on the coast. Local showers are possible during the day. The sea will become rough overnight, with swells of about two and a half metres. The weather service advises against trips to the open sea from the evening. Earlier, forecasts said the heat would last until the end of the year.",
+       "stichpunkte": [
+        "Coast 32 to 35°C, plateau 28 to 30°C",
+        "Local showers, mainly in the east",
+        "Swells of about 2.5 m from tonight",
+        "Avoid the open sea from Sunday evening"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "35 °C",
+       "fr": "35 °C",
+       "en": "35°C"
+      },
+      "text": {
+       "de": "sind laut Wetterdienst am 27. Dezember an der Küste möglich",
+       "fr": "possibles sur le littoral le 27 décembre, selon la météo",
+       "en": "possible on the coast on 27 December, says the weather service"
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T17:00:00+04:00",
      "nurDatum": false,
@@ -17973,10 +18237,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-26T21:37:00+04:00",
-  "de": "Beim Finanzdienstleister CIM Financial Services sind Kundendaten entwendet worden. Hotels, Landwirtschaft und Banken stützen die Wirtschaft, die Textilindustrie schrumpfte im dritten Quartal um 11,6 Prozent. Die Hitze hält an: Am Sonntag sind bis zu 35 Grad möglich, und auf dem Meer wird es rau.",
-  "fr": "Des données de clients ont été dérobées à la société CIM Financial Services. Les hôtels, l’agriculture et les banques soutiennent l’économie, mais le textile a reculé de 11,6 % au troisième trimestre. La chaleur persiste : jusqu’à 35 °C sont possibles dimanche, avec une mer forte.",
-  "en": "Customer data has been taken from CIM Financial Services. Hotels, agriculture and banks are supporting the economy, but textiles shrank by 11.6% in the third quarter. The heat continues: up to 35°C is possible on Sunday, with rough seas."
+  "zeit": "2026-12-27T06:06:00+04:00",
+  "de": "Am Sonntag werden an der Küste bis zu 35 Grad erwartet. Ab dem Abend rät der Wetterdienst wegen hoher Wellen von Fahrten aufs offene Meer ab. Beim Finanzdienstleister CIM Financial Services sind Kundendaten entwendet worden. Mauritius erzielt höhere Exportpreise, verkauft aber weniger.",
+  "fr": "Jusqu’à 35 °C sont attendus dimanche sur le littoral. Dès le soir, la météo déconseille les sorties au large en raison d’une forte houle. Des données de clients ont été dérobées à la société CIM Financial Services. Maurice obtient de meilleurs prix à l’exportation, mais vend moins.",
+  "en": "Up to 35°C is expected on the coast on Sunday. From the evening, the weather service advises against trips to the open sea because of high swells. Customer data has been taken from CIM Financial Services. Mauritius is getting higher export prices but selling less."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
