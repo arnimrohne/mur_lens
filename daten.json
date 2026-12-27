@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-27T09:36:00+04:00",
- "laeufe": 180,
+ "stand": "2026-12-27T11:37:00+04:00",
+ "laeufe": 181,
  "topics": [
   {
    "id": "grossmarkt-preise-dezember-2026",
@@ -2580,13 +2580,61 @@
   {
    "id": "loehne-la-tour-koenig",
    "rubrik": "soziales",
-   "titel": "Real Garments: Lohn und Bonus sollen am 29. Dezember kommen",
+   "titel": "Real Garments: Bonus hängt an Geld aus dem Ausland",
    "status": "aktiv",
    "erstellt": "2026-12-24T14:28:00+04:00",
-   "aktualisiert": "2026-12-25T14:58:00+04:00",
+   "aktualisiert": "2026-12-27T10:59:00+04:00",
    "ort": "La Tour Koenig",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-27T10:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Real Garments: Bonus hängt an Geld aus dem Ausland",
+     "text": "Die 523 Beschäftigten von Real Garments in La Tour Koenig warten weiter auf ihren Jahresbonus. Die Firma erklärt, das dafür nötige Geld in ausländischer Währung sei noch nicht auf ihrem Konto. Sie hofft, dass es vor dem 29. Dezember eintrifft.\n\nDer Lohn für Dezember soll am 31. Dezember gezahlt werden. Zuvor war der 29. Dezember für beide Zahlungen genannt worden. Die Leitung bedauert die Verzögerung.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/real-garments-le-boni-suspendu-larrivee-de-fonds-en-devises"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Real Garments : le boni dépend de fonds venus de l’étranger",
+       "text": "Les 523 employés de Real Garments, à La Tour Koenig, attendent toujours leur boni de fin d’année. L’entreprise explique que l’argent nécessaire, en devises étrangères, n’est pas encore sur son compte. Elle espère le recevoir avant le 29 décembre.\n\nLe salaire de décembre doit être versé le 31 décembre. Le 29 décembre avait d’abord été annoncé pour les deux paiements. La direction regrette ce retard."
+      },
+      "en": {
+       "titel": "Real Garments: bonus depends on funds from abroad",
+       "text": "The 523 employees of Real Garments in La Tour Koenig are still waiting for their year-end bonus. The company says the money needed, in foreign currency, has not yet reached its account. It hopes to receive it before 29 December.\n\nDecember wages are due to be paid on 31 December. Previously, 29 December had been given for both payments. Management says it regrets the delay."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die 523 Beschäftigten der Textilfabrik Real Garments in La Tour Koenig warten weiter auf ihren Bonus. Die Firma sagt, das Geld aus dem Ausland sei noch nicht angekommen. Sie rechnet damit vor dem 29. Dezember. Der Lohn soll am 31. Dezember folgen. Zuvor hatte es geheißen, dass Lohn und Bonus am 29. Dezember gezahlt werden.",
+       "stichpunkte": [
+        "523 Beschäftigte warten auf den Jahresbonus",
+        "Geld in Fremdwährung noch nicht eingetroffen",
+        "Lohn für Dezember soll am 31. Dezember kommen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les 523 employés de l’usine textile Real Garments, à La Tour Koenig, attendent toujours leur boni. L’entreprise affirme que l’argent venu de l’étranger n’est pas encore arrivé. Elle l’espère avant le 29 décembre. Le salaire doit suivre le 31 décembre. Auparavant, on avait annoncé le paiement du salaire et du boni le 29 décembre.",
+       "stichpunkte": [
+        "523 employés attendent leur boni",
+        "Les fonds en devises ne sont pas encore arrivés",
+        "Salaire de décembre prévu le 31 décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The 523 employees of the Real Garments textile factory in La Tour Koenig are still waiting for their bonus. The company says the money from abroad has not yet arrived. It hopes to have it before 29 December. Wages are to follow on 31 December. Earlier, it was said that wages and bonus would both be paid on 29 December.",
+       "stichpunkte": [
+        "523 employees waiting for their bonus",
+        "Foreign currency funds not yet received",
+        "December wages due on 31 December"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T14:58:00+04:00",
      "nurDatum": false,
@@ -2689,7 +2737,7 @@
    "id": "makler-registrierung-2027",
    "rubrik": "wirtschaft",
    "titel": "Immobilienmakler müssen sich bis 31. Januar 2027 registrieren",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T11:12:00+04:00",
    "aktualisiert": "2026-12-24T11:12:00+04:00",
    "ort": "Mauritius",
@@ -3446,7 +3494,7 @@
    "id": "ceb-strategieplan-2035",
    "rubrik": "wirtschaft",
    "titel": "CEB-Plan: Strombedarf wächst schneller als die Leistung",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T13:39:00+04:00",
    "aktualisiert": "2026-12-24T11:05:00+04:00",
    "ort": "Mauritius",
@@ -4171,13 +4219,76 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Pereybère und Bain-Bœuf: Stromausfall seit der Weihnachtsnacht",
+   "titel": "CEB: Neue Klimaanlage oder Boiler? Haushalte sollen das melden",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-26T14:30:00+04:00",
+   "aktualisiert": "2026-12-27T09:59:00+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-27T09:59:00+04:00",
+     "nurDatum": false,
+     "titel": "CEB: Neue Klimaanlage oder Boiler? Haushalte sollen das melden",
+     "text": "Wer zu Hause neue Klimaanlagen, Boiler oder andere große Geräte einbaut, soll das dem Stromversorger CEB mitteilen. Viele Angaben sind veraltet. Das CEB plant damit aber, wie stark die Transformatoren im Viertel sein müssen. Im Norden und Süden führte das schon zu Überlastungen.\n\nAm 25. Dezember lag die Spitze bei 539 Megawatt, nach 565 am Tag zuvor. Ab Montag öffnen viele Betriebe wieder, dann könnte der Verbrauch steigen. Östlicher Wind soll die Hitze etwas mildern.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/equipements-des-foyers-le-ceb-appelle-les-abonnes-actualiser-leur-declaration-de-charge"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "CEB : nouveau climatiseur ou chauffe-eau ? Les foyers doivent le déclarer",
+       "text": "Toute personne qui installe chez elle un climatiseur, un chauffe-eau ou un autre gros appareil doit en informer le CEB. Beaucoup de déclarations ne sont plus à jour. Or, le fournisseur s’en sert pour calculer la puissance des transformateurs dans chaque quartier. Cela a déjà provoqué des surcharges dans le Nord et le Sud.\n\nLe 25 décembre, la pointe a atteint 539 mégawatts, après 565 la veille. Beaucoup d’entreprises rouvrent lundi et la demande pourrait remonter. Un vent d’est devrait atténuer un peu la chaleur."
+      },
+      "en": {
+       "titel": "CEB: new air conditioner or water heater? Households should report it",
+       "text": "Anyone installing a new air conditioner, water heater or other large appliance at home should inform the electricity supplier CEB. Many declarations are out of date. Yet the CEB uses them to plan how powerful the transformers in each neighbourhood must be. This has already caused overloads in the north and south.\n\nOn 25 December, peak demand was 539 megawatts, after 565 the day before. Many businesses reopen on Monday, so consumption could rise. An easterly wind should ease the heat a little."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Haushalte auf Mauritius sollen dem Stromversorger CEB melden, wenn sie neue große Elektrogeräte einbauen. Viele Angaben sind veraltet, und deshalb sind Transformatoren in manchen Vierteln überlastet. Ab Montag könnte der Verbrauch wieder steigen, weil Betriebe öffnen. Zuvor war in Pereybère und Bain-Bœuf in der Weihnachtsnacht der Strom ausgefallen.",
+       "stichpunkte": [
+        "Neue Klimaanlagen und Boiler dem CEB melden",
+        "Veraltete Angaben führen zu Überlastungen",
+        "Spitze am 25. Dezember: 539 Megawatt",
+        "Ab Montag könnte der Verbrauch steigen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les foyers mauriciens doivent signaler au CEB l’installation de nouveaux gros appareils électriques. Beaucoup de déclarations sont dépassées, ce qui surcharge les transformateurs de certains quartiers. La demande pourrait remonter lundi avec la réouverture des entreprises. Auparavant, Pereybère et Bain-Bœuf avaient été privés de courant dans la nuit de Noël.",
+       "stichpunkte": [
+        "Signaler climatiseurs et chauffe-eau au CEB",
+        "Des données dépassées causent des surcharges",
+        "Pointe du 25 décembre : 539 mégawatts",
+        "La demande pourrait remonter lundi"
+       ]
+      },
+      "en": {
+       "sprechtext": "Households in Mauritius are asked to tell the electricity supplier CEB when they install large new appliances. Many declarations are out of date, which is why transformers in some neighbourhoods are overloaded. Demand could rise again from Monday as businesses reopen. Earlier, Pereybère and Bain-Bœuf lost power on Christmas night.",
+       "stichpunkte": [
+        "Report new air conditioners and heaters to CEB",
+        "Outdated information leads to overloads",
+        "Peak on 25 December: 539 megawatts",
+        "Demand could rise from Monday"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "539 MW",
+       "fr": "539 MW",
+       "en": "539 MW"
+      },
+      "text": {
+       "de": "betrug der höchste Stromverbrauch auf Mauritius am 25. Dezember",
+       "fr": "de pointe de consommation électrique à Maurice le 25 décembre",
+       "en": "peak electricity demand in Mauritius on 25 December"
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T14:30:00+04:00",
      "nurDatum": false,
@@ -8599,7 +8710,7 @@
    "aktualisiert": "2026-12-24T09:37:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Zehn-Punkte-Plan soll Entwicklungsziele ab 2027 umsetzen",
    "updates": [
     {
@@ -17334,7 +17445,7 @@
    "id": "wasserrohrbruch-la-ferme",
    "rubrik": "umwelt",
    "titel": "Leck bei La Ferme: Landwirt bestreitet Eingriff an der Leitung",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-22T06:50:00+04:00",
    "aktualisiert": "2026-12-24T11:30:00+04:00",
    "warTop": false,
@@ -18336,10 +18447,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-27T09:36:00+04:00",
-  "de": "Beim Datenleck von CIM Finance sind Kontaktdaten und Angaben zu Kundenkonten abgeflossen, laut Firma aber keine Bankdaten, Passwörter oder PINs. Am Sonntag sind an der Küste bis zu 35 Grad möglich. Ab dem Abend wird wegen hoher Wellen von Fahrten aufs offene Meer abgeraten.",
-  "fr": "La fuite chez CIM Finance concerne des coordonnées et des informations sur les comptes clients, mais ni données bancaires, ni mots de passe, ni codes PIN, selon la société. Jusqu’à 35 °C sont possibles dimanche sur le littoral. Dès le soir, les sorties au large sont déconseillées en raison d’une forte houle.",
-  "en": "The data breach at CIM Finance involves contact details and customer account information, but no bank details, passwords or PINs, the company says. Up to 35°C is possible on the coast on Sunday. From the evening, trips to the open sea are not advised because of high swells."
+  "zeit": "2026-12-27T11:37:00+04:00",
+  "de": "Der Stromversorger CEB bittet Haushalte, neue Klimaanlagen und andere große Geräte zu melden, denn veraltete Angaben führen zu Überlastungen. Beim Datenleck von CIM Finance sind Kontaktdaten und Angaben zu Kundenkonten abgeflossen, laut Firma aber keine Passwörter oder PINs. Bei Real Garments warten 523 Beschäftigte weiter auf ihren Jahresbonus.",
+  "fr": "Le CEB demande aux foyers de déclarer leurs nouveaux climatiseurs et autres gros appareils, car des données dépassées provoquent des surcharges. La fuite chez CIM Finance concerne des coordonnées et des informations sur les comptes clients, mais ni mots de passe ni codes PIN, selon la société. Chez Real Garments, 523 employés attendent toujours leur boni.",
+  "en": "The electricity supplier CEB is asking households to report new air conditioners and other large appliances, as outdated information leads to overloads. The data breach at CIM Finance involves contact details and customer account information, but no passwords or PINs, the company says. At Real Garments, 523 employees are still waiting for their year-end bonus."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
