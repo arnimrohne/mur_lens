@@ -53,6 +53,6 @@ SZENEN = [
 
 # Sprecherstimme Deutsch wie beim Neujahr-Short: ElevenLabs „Helmut – Clear and Confident“; EN/FR Piper.
 ELEVENLABS = {'de': 'Cqbq4nsuUe1we6J45miU'}
-ELEVENLABS_EINSTELLUNGEN = {'speed': 1.06}
+ELEVENLABS_EINSTELLUNGEN = {'speed': 1.10}  # ausnahmsweise schneller als bei Neujahr (1,06), damit es bei rund 90 s bleibt
 # Helmut spricht „Cavadee“ sonst wie „Kawadé“; auf Mauritius sagt man „Kawadi“ (Kavadi)
-ELEVENLABS_SPRECHEN = {'de': {'Cavadee': 'Kawadi'}}
+ELEVENLABS_SPRECHEN = {'de': {'Cavadee': 'Kawadi', '64.000': 'vierundsechzigtausend'}}  # Zahl las er falsch
