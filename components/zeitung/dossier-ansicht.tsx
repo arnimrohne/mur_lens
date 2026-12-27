@@ -3,7 +3,7 @@
 import Image from 'next/image';
 
 import { AnzeigenPlatz } from './anzeigen-platz';
-import { DossierVideoBlock } from './dossier-video';
+import { DossierKurzvideoBlock, DossierVideoBlock } from './dossier-video';
 import { FeiertageAbschnitt } from './feiertage-abschnitt';
 import { FussLinks } from './fuss-links';
 import { GrafikBalken } from './grafik-balken';
@@ -145,6 +145,8 @@ export function DossierAnsicht({ dossier, themen, stand }: { dossier: Dossier; t
             </section>
 
             {dossier.video && <DossierVideoBlock video={dossier.video} sprache={sprache} texte={texte} />}
+
+            {dossier.kurzvideo && <DossierKurzvideoBlock video={dossier.kurzvideo} sprache={sprache} texte={texte} />}
 
             {dossier.feiertage && <FeiertageAbschnitt dossier={dossier} sprache={sprache} texte={texte} />}
 

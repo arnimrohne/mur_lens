@@ -408,6 +408,7 @@ function parseDossier(wert: unknown): Dossier | undefined {
     bild: parseDossierBild(wert.bild),
     karte: parseDossierKarte(wert.karte),
     video: parseDossierVideo(wert.video),
+    kurzvideo: parseDossierVideo(wert.kurzvideo),
     ...feiertagsFelder(wert),
     warum: mehrsprachig(wert.warum),
     entwicklung: mehrsprachig(wert.entwicklung),
