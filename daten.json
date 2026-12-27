@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-27T15:52:00+04:00",
- "laeufe": 182,
+ "stand": "2026-12-27T17:21:00+04:00",
+ "laeufe": 183,
  "topics": [
   {
    "id": "thunfischflotte-2027",
@@ -501,13 +501,61 @@
   {
    "id": "praesident-jahresbotschaft-2026",
    "rubrik": "politik",
-   "titel": "Präsident Gokhool ruft zu Zusammenhalt auf",
+   "titel": "Gokhool: Nachrichten erst prüfen, dann teilen",
    "status": "aktiv",
    "erstellt": "2026-12-26T13:30:00+04:00",
-   "aktualisiert": "2026-12-26T13:30:00+04:00",
+   "aktualisiert": "2026-12-27T16:42:17+04:00",
    "ort": "Mauritius",
    "gewicht": 1,
    "updates": [
+    {
+     "zeit": "2026-12-27T16:42:17+04:00",
+     "nurDatum": false,
+     "titel": "Gokhool: Nachrichten erst prüfen, dann teilen",
+     "text": "In seiner Jahresbotschaft ging Präsident Dharam Gokhool auch auf Medien und soziale Netzwerke ein. Er bat die Menschen, Informationen erst zu prüfen und nachzudenken, bevor sie sie weitergeben. Er dachte auch an alle, die an den Feiertagen arbeiten, sowie an Kranke, Einsame und Familien in Not.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/message-de-fin-dannee-dharam-gokhool-appelle-les-mauriciens-a-preserver-lunite-et-la-solidarite/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Gokhool : vérifier les informations avant de les partager",
+       "text": "Dans son message de fin d’année, le président Dharam Gokhool a aussi parlé des médias et des réseaux sociaux. Il a demandé à la population de vérifier les informations et de réfléchir avant de les transmettre. Il a eu une pensée pour ceux qui travaillent pendant les fêtes, ainsi que pour les malades, les personnes seules et les familles en difficulté."
+      },
+      "en": {
+       "titel": "Gokhool: check information before sharing it",
+       "text": "In his year-end message, President Dharam Gokhool also spoke about the media and social networks. He asked people to check information and think before passing it on. He also had a thought for those working over the holidays, and for the sick, the lonely and families in difficulty."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Präsident Dharam Gokhool ruft die Menschen auf Mauritius auf, Nachrichten zu prüfen, bevor sie sie teilen. Das gilt vor allem für soziale Netzwerke. Er erinnerte auch an Kranke, Einsame und alle, die an den Feiertagen arbeiten. Bereits am 25. Dezember hatte er in derselben Botschaft zu Zusammenhalt aufgerufen.",
+       "stichpunkte": [
+        "Informationen erst prüfen, dann teilen",
+        "Gilt vor allem für soziale Netzwerke",
+        "Gedanken an Kranke, Einsame und Arbeitende"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le président Dharam Gokhool appelle les Mauriciens à vérifier les informations avant de les partager. Cela vaut surtout pour les réseaux sociaux. Il a aussi eu une pensée pour les malades, les personnes seules et ceux qui travaillent pendant les fêtes. Déjà le 25 décembre, dans ce même message, il avait appelé à l’unité.",
+       "stichpunkte": [
+        "Vérifier les informations avant de les partager",
+        "Un appel qui vise surtout les réseaux sociaux",
+        "Une pensée pour les malades et les isolés"
+       ]
+      },
+      "en": {
+       "sprechtext": "President Dharam Gokhool is calling on people in Mauritius to check information before sharing it. That applies above all to social networks. He also had a thought for the sick, the lonely and those working over the holidays. Already on 25 December, in the same message, he had called for unity.",
+       "stichpunkte": [
+        "Check information before sharing it",
+        "Applies above all to social networks",
+        "A thought for the sick and the lonely"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T13:30:00+04:00",
      "nurDatum": false,
@@ -16901,13 +16949,76 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Fachleute: Hitze wie jetzt wird auf Mauritius häufiger",
+   "titel": "Montag weiter bis 35 Grad, raue See mit hohen Wellen",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-27T15:00:00+04:00",
+   "aktualisiert": "2026-12-27T16:30:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-27T16:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Montag weiter bis 35 Grad, raue See mit hohen Wellen",
+     "text": "Am Montag, 28. Dezember, bleibt es auf Mauritius rund 2 Grad wärmer als üblich. An der Küste werden 32 bis 35 Grad erwartet, im zentralen Hochland 28 bis 30 Grad. Meist scheint die Sonne. Nachmittags kann es ganz im Westen örtlich regnen.\n\nDie See bleibt rau, aus Südwesten kommen Wellen von rund 2,50 Metern. Der Wetterdienst rät von Fahrten aufs offene Meer ab.",
+     "quellen": [
+      {
+       "name": "Mauritius Meteorological Services",
+       "url": "https://metservice.intnet.mu/forecast-bulletin-english-mauritius.php"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Lundi : encore jusqu’à 35 °C et mer forte",
+       "text": "Lundi 28 décembre, il fera encore environ 2 °C de plus que la normale à Maurice. On attend de 32 à 35 °C sur le littoral et de 28 à 30 °C sur le plateau central. Le soleil dominera. Quelques averses locales sont possibles l’après-midi dans l’extrême ouest.\n\nLa mer restera forte, avec une houle du sud-ouest d’environ 2,50 mètres. La météo déconseille les sorties au large."
+      },
+      "en": {
+       "titel": "Monday: still up to 35°C, rough seas with high swells",
+       "text": "On Monday 28 December it will remain around 2°C warmer than usual in Mauritius. Between 32 and 35°C is expected on the coast and 28 to 30°C on the central plateau. It will be mostly sunny. Local showers are possible in the far west in the afternoon.\n\nSeas will stay rough, with south-westerly swells of about 2.5 metres. The weather service advises against trips to the open sea."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auch am Montag bleibt es auf Mauritius heiß, mit bis zu 35 Grad an der Küste. Meist scheint die Sonne, nur ganz im Westen kann es nachmittags regnen. Auf dem Meer gibt es hohe Wellen. Der Wetterdienst rät von Fahrten aufs offene Meer ab. Zuvor hatten Fachleute erklärt, dass solche Hitzewellen häufiger werden dürften.",
+       "stichpunkte": [
+        "Montag: Küste 32 bis 35 °C, Hochland 28 bis 30 °C",
+        "Meist sonnig, Schauer im äußersten Westen",
+        "Wellen von rund 2,50 m",
+        "Nicht aufs offene Meer fahren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Lundi, il fera encore chaud à Maurice, avec jusqu’à 35 degrés sur le littoral. Le soleil dominera, avec quelques averses l’après-midi dans l’extrême ouest. La houle sera forte en mer. La météo déconseille les sorties au large. Auparavant, des experts avaient expliqué que de telles chaleurs devraient devenir plus fréquentes.",
+       "stichpunkte": [
+        "Lundi : littoral 32 à 35 °C, plateau 28 à 30 °C",
+        "Soleil dominant, averses dans l’extrême ouest",
+        "Houle d’environ 2,50 m",
+        "Sorties au large déconseillées"
+       ]
+      },
+      "en": {
+       "sprechtext": "It stays hot in Mauritius on Monday, with up to 35 degrees on the coast. It will be mostly sunny, with a few afternoon showers in the far west. There will be high swells at sea. The weather service advises against trips to the open sea. Earlier, experts explained that heatwaves like this are likely to become more common.",
+       "stichpunkte": [
+        "Monday: coast 32 to 35°C, plateau 28 to 30°C",
+        "Mostly sunny, showers in the far west",
+        "Swells of about 2.5 m",
+        "Avoid the open sea"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "35 °C",
+       "fr": "35 °C",
+       "en": "35°C"
+      },
+      "text": {
+       "de": "sind laut Wetterdienst am 28. Dezember an der Küste möglich",
+       "fr": "possibles sur le littoral le 28 décembre, selon la météo",
+       "en": "possible on the coast on 28 December, says the weather service"
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T15:00:00+04:00",
      "nurDatum": false,
@@ -18738,10 +18849,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-27T15:52:00+04:00",
-  "de": "Eine Störung im Umspannwerk Wooton hat am Sonntag Tausende Haushalte vom Strom abgeschnitten, unter anderem in Vacoas, Curepipe und Rose-Belle. Fachleute erwarten auf Mauritius häufiger Hitzewellen wie in diesen Tagen. Zwei neue Pumpen am Fluss Tamarin sollen rund 150.000 Menschen besser mit Wasser versorgen.",
-  "fr": "Une panne à la sous-station de Wooton a privé de courant des milliers de foyers dimanche, notamment à Vacoas, Curepipe et Rose-Belle. Des experts s’attendent à des vagues de chaleur plus fréquentes à Maurice. Deux nouvelles pompes à Rivière Tamarin doivent améliorer l’alimentation en eau de quelque 150 000 habitants.",
-  "en": "A fault at the Wooton substation cut power to thousands of homes on Sunday, including in Vacoas, Curepipe and Rose-Belle. Experts expect heatwaves like the current one to become more frequent in Mauritius. Two new pumps at Rivière Tamarin are to improve the water supply for about 150,000 people."
+  "zeit": "2026-12-27T17:21:00+04:00",
+  "de": "Eine Störung im Umspannwerk Wooton hat am Sonntag Tausende Haushalte vom Strom abgeschnitten, unter anderem in Vacoas, Curepipe und Rose-Belle. Am Montag bleibt es heiß, mit bis zu 35 Grad an der Küste und hohen Wellen auf dem Meer. Zwei neue Pumpen am Fluss Tamarin sollen rund 150.000 Menschen besser mit Wasser versorgen.",
+  "fr": "Une panne à la sous-station de Wooton a privé de courant des milliers de foyers dimanche, notamment à Vacoas, Curepipe et Rose-Belle. Il fera encore chaud lundi, avec jusqu’à 35 °C sur le littoral et une forte houle en mer. Deux nouvelles pompes à Rivière Tamarin doivent améliorer l’alimentation en eau de quelque 150 000 habitants.",
+  "en": "A fault at the Wooton substation cut power to thousands of homes on Sunday, including in Vacoas, Curepipe and Rose-Belle. It stays hot on Monday, with up to 35°C on the coast and high swells at sea. Two new pumps at Rivière Tamarin are to improve the water supply for about 150,000 people."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
