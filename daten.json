@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-27T06:06:00+04:00",
- "laeufe": 179,
+ "stand": "2026-12-27T09:36:00+04:00",
+ "laeufe": 180,
  "topics": [
   {
    "id": "grossmarkt-preise-dezember-2026",
@@ -546,13 +546,64 @@
   {
    "id": "cim-datenleck",
    "rubrik": "wirtschaft",
-   "titel": "Cyberangriff auf CIM: Kundendaten abgeflossen",
+   "titel": "CIM-Datenleck: Kontaktdaten betroffen, keine Passwörter oder PINs",
    "status": "aktiv",
    "erstellt": "2026-12-26T12:32:41+04:00",
-   "aktualisiert": "2026-12-26T12:32:41+04:00",
+   "aktualisiert": "2026-12-27T08:13:15+04:00",
    "ort": "Mauritius",
-   "gewicht": 3,
+   "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-27T08:13:15+04:00",
+     "nurDatum": false,
+     "titel": "CIM-Datenleck: Kontaktdaten betroffen, keine Passwörter oder PINs",
+     "text": "Der Angriff auf Kundendaten von CIM Finance geschah zwischen dem 21. und 22. Dezember. Getroffen wurde die Plattform eines externen Technikanbieters. Abgeflossen sind Daten zur Person, Kontaktdaten und Angaben zu Kundenkonten. Bankdaten, Passwörter, PINs und Ausweiskopien sind nach bisherigem Stand laut CIM nicht betroffen.\n\nWie viele der mehr als 318.000 Kunden betroffen sind, ist offen. Betrüger könnten sich mit den Daten als CIM-Mitarbeiter ausgeben. Kunden sollen Zahlungsaufforderungen über offizielle Wege prüfen und nie Passwörter, PINs oder Einmalcodes weitergeben.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/cybersecurite-intrusion-informatique-chez-cim-finance-des-donnees-clients-compromises"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Fuite chez CIM : des coordonnées touchées, mais ni mots de passe ni codes PIN",
+       "text": "L’attaque visant les données de clients de CIM Finance a eu lieu entre le 21 et le 22 décembre. Elle a touché la plateforme d’un prestataire technique externe. Des données d’identité, des coordonnées et des informations sur les comptes clients ont été extraites. Selon CIM, les données bancaires, mots de passe, codes PIN et copies de pièces d’identité ne sont pas concernés à ce stade.\n\nOn ignore combien des plus de 318 000 clients sont touchés. Des escrocs pourraient se faire passer pour des employés de CIM. Les clients doivent vérifier toute demande de paiement par les voies officielles et ne jamais donner mot de passe, code PIN ou code à usage unique."
+      },
+      "en": {
+       "titel": "CIM data breach: contact details affected, no passwords or PINs",
+       "text": "The attack on CIM Finance customer data took place between 21 and 22 December. It hit the platform of an external technology provider. Identity data, contact details and information on customer accounts were taken. According to CIM, bank details, passwords, PINs and copies of identity documents are not affected as far as is known.\n\nIt is unclear how many of the more than 318,000 customers are affected. Fraudsters could use the data to pose as CIM staff. Customers should check payment requests through official channels and never share passwords, PINs or one-time codes."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Beim Datenleck von CIM Finance sind Kontaktdaten und Angaben zu Kundenkonten abgeflossen. Passwörter, PINs und Bankdaten sind nach Angaben der Firma nicht betroffen. Der Angriff traf einen externen Technikanbieter. Kunden sollen bei unerwarteten Anrufen und Zahlungsaufforderungen vorsichtig sein. Bereits am Samstag war bekannt geworden, dass Kundendaten entwendet wurden.",
+       "stichpunkte": [
+        "Angriff zwischen 21. und 22. Dezember",
+        "Laut CIM keine Bankdaten, Passwörter oder PINs",
+        "Zahl der betroffenen Kunden weiter offen",
+        "Nie Passwort, PIN oder Einmalcode weitergeben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La fuite chez CIM Finance concerne des coordonnées et des informations sur les comptes clients. Selon la société, les mots de passe, les codes PIN et les données bancaires ne sont pas touchés. L’attaque a visé un prestataire technique externe. Les clients doivent se méfier des appels et des demandes de paiement inattendus. Déjà samedi, on avait appris que des données de clients avaient été dérobées.",
+       "stichpunkte": [
+        "Attaque entre le 21 et le 22 décembre",
+        "Selon CIM, ni données bancaires, ni codes PIN",
+        "Nombre de clients touchés toujours inconnu",
+        "Ne jamais donner mot de passe, PIN ou code unique"
+       ]
+      },
+      "en": {
+       "sprechtext": "The data breach at CIM Finance involves contact details and information on customer accounts. The company says passwords, PINs and bank details are not affected. The attack hit an external technology provider. Customers should be wary of unexpected calls and payment requests. Already on Saturday, it emerged that customer data had been taken.",
+       "stichpunkte": [
+        "Attack between 21 and 22 December",
+        "CIM says no bank details, passwords or PINs",
+        "Number of customers affected still unknown",
+        "Never share a password, PIN or one-time code"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T12:32:41+04:00",
      "nurDatum": false,
@@ -1966,13 +2017,61 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Weihnachten: Polizei verteilt 925 Strafzettel an einem Tag",
+   "titel": "Alkohol am Steuer: Polizei warnt vor Entzug des Führerscheins",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-26T13:45:00+04:00",
+   "aktualisiert": "2026-12-27T09:24:47+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-27T09:24:47+04:00",
+     "nurDatum": false,
+     "titel": "Alkohol am Steuer: Polizei warnt vor Entzug des Führerscheins",
+     "text": "Bis zum Jahresende bleibt die Polizei auf Mauritius verstärkt im Einsatz. Wer unter Alkohol oder Drogen fährt, kann nach den neuen Regeln den Führerschein vorübergehend verlieren. Darauf weist die Pressestelle der Polizei hin.\n\nBeamte in Zivil gehen auch zu Fuß Streife, etwa auf Nachtmärkten, in Einkaufszentren und bei Banken. Spezialeinheiten und die Küstenwache unterstützen sie.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/fetes-de-fin-dannee-la-police-deploie-ses-unites-sur-plusieurs-fronts"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Alcool au volant : la police rappelle le risque de suspension du permis",
+       "text": "La police mauricienne reste fortement mobilisée jusqu’à la fin de l’année. Conduire sous l’influence de l’alcool ou de la drogue peut entraîner une suspension du permis selon les nouvelles règles, rappelle son service de presse.\n\nDes agents en civil patrouillent aussi à pied, notamment dans les marchés nocturnes, les centres commerciaux et près des banques. Des unités spéciales et les garde-côtes leur prêtent main-forte."
+      },
+      "en": {
+       "titel": "Drink-driving: police warn of licence suspension",
+       "text": "Police in Mauritius remain out in force until the end of the year. Under the new rules, anyone driving under the influence of alcohol or drugs can have their licence suspended, the police press office points out.\n\nPlain-clothes officers are also patrolling on foot, for example at night markets, in shopping centres and near banks. Special units and the coast guard are supporting them."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Wer auf Mauritius unter Alkohol oder Drogen fährt, riskiert den Führerschein. Daran erinnert die Polizei zum Jahresende. Sie zeigt weiter viel Präsenz, auch mit Beamten in Zivil auf Nachtmärkten und in Einkaufszentren. Zuvor hatte sie allein am Weihnachtstag 925 Strafzettel ausgestellt.",
+       "stichpunkte": [
+        "Führerschein kann vorübergehend entzogen werden",
+        "Null Toleranz bei Alkohol und Drogen am Steuer",
+        "Zivilbeamte auf Nachtmärkten und bei Banken"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, conduire sous l’influence de l’alcool ou de la drogue peut coûter le permis. La police le rappelle en cette fin d’année. Elle reste très présente, avec aussi des agents en civil dans les marchés nocturnes et les centres commerciaux. Auparavant, elle avait dressé 925 contraventions le seul jour de Noël.",
+       "stichpunkte": [
+        "Le permis peut être suspendu",
+        "Tolérance zéro : alcool et drogue au volant",
+        "Agents en civil aux marchés et près des banques"
+       ]
+      },
+      "en": {
+       "sprechtext": "Anyone driving under the influence of alcohol or drugs in Mauritius risks losing their licence. Police are issuing the reminder as the year ends. They remain highly visible, with plain-clothes officers at night markets and shopping centres. Earlier, they issued 925 fines on Christmas Day alone.",
+       "stichpunkte": [
+        "Driving licence can be suspended",
+        "Zero tolerance for drink- and drug-driving",
+        "Plain-clothes officers at markets and banks"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T13:45:00+04:00",
      "nurDatum": false,
@@ -3235,7 +3334,7 @@
    "id": "betrug-falsche-polizisten",
    "rubrik": "justiz",
    "titel": "Falscher Polizist auf WhatsApp: 31-Jähriger festgenommen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T14:43:00+04:00",
    "aktualisiert": "2026-12-24T07:20:00+04:00",
    "ort": "Beau-Bassin–Rose-Hill",
@@ -18237,10 +18336,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-27T06:06:00+04:00",
-  "de": "Am Sonntag werden an der Küste bis zu 35 Grad erwartet. Ab dem Abend rät der Wetterdienst wegen hoher Wellen von Fahrten aufs offene Meer ab. Beim Finanzdienstleister CIM Financial Services sind Kundendaten entwendet worden. Mauritius erzielt höhere Exportpreise, verkauft aber weniger.",
-  "fr": "Jusqu’à 35 °C sont attendus dimanche sur le littoral. Dès le soir, la météo déconseille les sorties au large en raison d’une forte houle. Des données de clients ont été dérobées à la société CIM Financial Services. Maurice obtient de meilleurs prix à l’exportation, mais vend moins.",
-  "en": "Up to 35°C is expected on the coast on Sunday. From the evening, the weather service advises against trips to the open sea because of high swells. Customer data has been taken from CIM Financial Services. Mauritius is getting higher export prices but selling less."
+  "zeit": "2026-12-27T09:36:00+04:00",
+  "de": "Beim Datenleck von CIM Finance sind Kontaktdaten und Angaben zu Kundenkonten abgeflossen, laut Firma aber keine Bankdaten, Passwörter oder PINs. Am Sonntag sind an der Küste bis zu 35 Grad möglich. Ab dem Abend wird wegen hoher Wellen von Fahrten aufs offene Meer abgeraten.",
+  "fr": "La fuite chez CIM Finance concerne des coordonnées et des informations sur les comptes clients, mais ni données bancaires, ni mots de passe, ni codes PIN, selon la société. Jusqu’à 35 °C sont possibles dimanche sur le littoral. Dès le soir, les sorties au large sont déconseillées en raison d’une forte houle.",
+  "en": "The data breach at CIM Finance involves contact details and customer account information, but no bank details, passwords or PINs, the company says. Up to 35°C is possible on the coast on Sunday. From the evening, trips to the open sea are not advised because of high swells."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
