@@ -567,6 +567,18 @@
      "en": "/bilder/lernvideo-wasser-en.jpg",
      "fr": "/bilder/lernvideo-wasser-fr.jpg"
     }
+   },
+   "kurzvideo": {
+    "youtube": {
+     "de": "99QidT0CQro",
+     "en": "j7G-EMiGQ54",
+     "fr": "vhchX-R0z7M"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-wasser-short-de.jpg",
+     "en": "/bilder/lernvideo-wasser-short-en.jpg",
+     "fr": "/bilder/lernvideo-wasser-short-fr.jpg"
+    }
    }
   },
   {
@@ -5454,6 +5466,18 @@
      "de": "/bilder/lernvideo-inflation-rupie-de.jpg",
      "en": "/bilder/lernvideo-inflation-rupie-en.jpg",
      "fr": "/bilder/lernvideo-inflation-rupie-fr.jpg"
+    }
+   },
+   "kurzvideo": {
+    "youtube": {
+     "de": "OIBprLATuVU",
+     "en": "QWffS6nZw-Y",
+     "fr": "aWdSS9MMA4A"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-inflation-short-de.jpg",
+     "en": "/bilder/lernvideo-inflation-short-en.jpg",
+     "fr": "/bilder/lernvideo-inflation-short-fr.jpg"
     }
    }
   }
