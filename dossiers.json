@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "stand": "2026-12-27T12:40:00+04:00",
+ "stand": "2026-12-27T16:25:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
    "rubrik": "umwelt",
-   "stand": "2026-12-26T18:10:00+04:00",
+   "stand": "2026-12-27T16:25:00+04:00",
    "titel": {
     "de": "Wasserversorgung auf Mauritius",
     "fr": "L'approvisionnement en eau à Maurice",
@@ -36,9 +36,9 @@
     "en": "Water is essential for households, farming, industry and tourism. When the reservoirs run low, the Central Water Authority (CWA) restricts supply: in November 2026, Vacoas, Phoenix, Curepipe and Floréal received water only every other day, from 3 am to 8 am.\n\nNetwork losses also weigh on the CWA's finances and thus on the state budget. According to media reports, they cost it around 540 million rupees a month."
    },
    "entwicklung": {
-    "de": "Alle sieben großen Reservoirs sind künstliche Stauseen. Der älteste ist Mare-aux-Vacoas: 1885 entstand dort im Sumpfland ein erster, nur einen Meter hoher Damm, der später mehrmals erhöht wurde. Es folgten La Ferme (1914), La Nicolière (1929), Mare Longue (1948), Piton du Milieu (1952) und Midlands (2002); der jüngste ist der Damm von Bagatelle (2017).\n\nDie Füllstände hängen stark vom Regen ab. In der Trockenzeit 2026 fielen sie deutlich unter das Niveau des Vorjahres: Mare-aux-Vacoas, das größte Reservoir, lag Mitte November bei rund 33 Prozent, ein Jahr zuvor bei 74 Prozent.\n\nHinzu kommen strukturelle Probleme. Ein großer Teil des Leitungsnetzes ist alt und undicht. Der Rechnungshof stellt fest, dass der Anteil des Wassers ohne Einnahmen über zehn Jahre gestiegen ist und heute bei etwa 60 Prozent liegt. Die Tarife wurden seit 2012 nicht mehr angepasst. Neue Speicher kommen nur langsam voran: Der Damm von Rivière-des-Anguilles wurde 2009 angekündigt und ist bis heute nicht gebaut.\n\nEnde Dezember 2026 hat sich die Dürre verschärft. Am 24. Dezember waren die sieben großen Reservoirs nur noch zu 40,4 Prozent gefüllt (ein Jahr zuvor 65,8 Prozent), Mare-aux-Vacoas lag unter 30 Prozent. Premierminister Navin Ramgoolam bezeichnete die Lage am 22. Dezember als ernst; laut Wetterdienst ist Regen möglicherweise erst Mitte Januar zu erwarten. Am wenigsten Wasser hat der Stausee La Ferme (23,7 Prozent am 22. Dezember).\n\nFür 2027 sind weitere Schritte angekündigt: Ab Januar sollen Leitungen ersetzt werden, vor allem im Osten. Eine deutsche Firma prüft in einer Machbarkeitsstudie, ob im Norden eine Entsalzungsanlage sinnvoll ist; über einen Bau ist noch nicht entschieden.",
-    "fr": "Les sept grands réservoirs sont tous des lacs artificiels formés par des barrages. Le plus ancien est Mare-aux-Vacoas : en 1885, un premier barrage d'un mètre de haut y est construit dans une zone marécageuse, puis rehaussé à plusieurs reprises. Suivent La Ferme (1914), La Nicolière (1929), Mare Longue (1948), Piton du Milieu (1952) et Midlands (2002) ; le plus récent est le barrage de Bagatelle (2017).\n\nLe niveau des réservoirs dépend fortement de la pluie. Pendant la saison sèche 2026, il est tombé nettement sous celui de l'année précédente : Mare-aux-Vacoas, le plus grand réservoir, était à environ 33 % à la mi-novembre, contre 74 % un an plus tôt.\n\nS'y ajoutent des problèmes structurels. Une grande partie du réseau est vétuste et fuit. Le Bureau de l'audit constate que la part de l'eau non facturée a augmenté en dix ans et atteint aujourd'hui environ 60 %. Les tarifs n'ont pas été révisés depuis 2012. Les nouvelles capacités de stockage avancent lentement : le barrage de Rivière-des-Anguilles, annoncé en 2009, n'est toujours pas construit.\n\nFin décembre 2026, la sécheresse s’est aggravée. Le 24 décembre, les sept grands réservoirs n’étaient plus remplis qu’à 40,4 % (65,8 % un an plus tôt) et Mare-aux-Vacoas était sous les 30 %. Le 22 décembre, le Premier ministre Navin Ramgoolam a jugé la situation grave ; selon la météo, la pluie pourrait n’arriver qu’à la mi-janvier. Le réservoir le moins rempli est La Ferme (23,7 % le 22 décembre).\n\nD’autres mesures sont annoncées pour 2027 : à partir de janvier, des conduites doivent être remplacées, surtout dans l’Est. Une firme allemande étudie la faisabilité d’une usine de dessalement dans le Nord ; aucune décision de construction n’a été prise.",
-    "en": "All seven major reservoirs are man-made, formed by dams. The oldest is Mare-aux-Vacoas: in 1885 a first dam just one metre high was built there on marshy land and later raised several times. La Ferme (1914), La Nicolière (1929), Mare Longue (1948), Piton du Milieu (1952) and Midlands (2002) followed; the newest is the Bagatelle Dam (2017).\n\nReservoir levels depend heavily on rainfall. During the 2026 dry season they fell well below the previous year's levels: Mare-aux-Vacoas, the largest reservoir, stood at around 33 per cent in mid-November, against 74 per cent a year earlier.\n\nThere are structural problems too. Much of the pipe network is old and leaking. The National Audit Office finds that the share of water earning no revenue has risen over ten years and now stands at about 60 per cent. Tariffs have not been revised since 2012. New storage is slow to arrive: the Rivière-des-Anguilles dam was announced in 2009 and has still not been built.\n\nIn late December 2026 the drought worsened. On 24 December the seven main reservoirs were only 40.4% full (65.8% a year earlier), and Mare-aux-Vacoas was below 30%. On 22 December Prime Minister Navin Ramgoolam called the situation serious; according to the weather service, rain may not come until mid-January. The emptiest reservoir is La Ferme (23.7% on 22 December).\n\nFurther steps are announced for 2027: from January, pipes are to be replaced, mainly in the east. A German firm is studying whether a desalination plant in the north is feasible; no decision to build has been taken."
+    "de": "Alle sieben großen Reservoirs sind künstliche Stauseen. Der älteste ist Mare-aux-Vacoas: 1885 entstand dort im Sumpfland ein erster, nur einen Meter hoher Damm, der später mehrmals erhöht wurde. Es folgten La Ferme (1914), La Nicolière (1929), Mare Longue (1948), Piton du Milieu (1952) und Midlands (2002); der jüngste ist der Damm von Bagatelle (2017).\n\nDie Füllstände hängen stark vom Regen ab. In der Trockenzeit 2026 fielen sie deutlich unter das Niveau des Vorjahres: Mare-aux-Vacoas, das größte Reservoir, lag Mitte November bei rund 33 Prozent, ein Jahr zuvor bei 74 Prozent.\n\nHinzu kommen strukturelle Probleme. Ein großer Teil des Leitungsnetzes ist alt und undicht. Der Rechnungshof stellt fest, dass der Anteil des Wassers ohne Einnahmen über zehn Jahre gestiegen ist und heute bei etwa 60 Prozent liegt. Die Tarife wurden seit 2012 nicht mehr angepasst. Neue Speicher kommen nur langsam voran: Der Damm von Rivière-des-Anguilles wurde 2009 angekündigt und ist bis heute nicht gebaut.\n\nEnde Dezember 2026 hat sich die Dürre verschärft. Am 24. Dezember waren die sieben großen Reservoirs nur noch zu 40,4 Prozent gefüllt (ein Jahr zuvor 65,8 Prozent), Mare-aux-Vacoas lag unter 30 Prozent. Premierminister Navin Ramgoolam bezeichnete die Lage am 22. Dezember als ernst; laut Wetterdienst ist Regen möglicherweise erst Mitte Januar zu erwarten. Am wenigsten Wasser hat der Stausee La Ferme (23,7 Prozent am 22. Dezember). Kurzfristig sollen zwei neue Pumpen am Fluss Tamarin helfen; das Ministerium hatte dafür etwa 11.000 Kubikmeter am Tag genannt, der Sender MBC berichtet von rund 12.000 Kubikmetern.\n\nFür 2027 sind weitere Schritte angekündigt: Ab Januar sollen Leitungen ersetzt werden, vor allem im Osten. Eine deutsche Firma prüft in einer Machbarkeitsstudie, ob im Norden eine Entsalzungsanlage sinnvoll ist; über einen Bau ist noch nicht entschieden.",
+    "fr": "Les sept grands réservoirs sont tous des lacs artificiels formés par des barrages. Le plus ancien est Mare-aux-Vacoas : en 1885, un premier barrage d'un mètre de haut y est construit dans une zone marécageuse, puis rehaussé à plusieurs reprises. Suivent La Ferme (1914), La Nicolière (1929), Mare Longue (1948), Piton du Milieu (1952) et Midlands (2002) ; le plus récent est le barrage de Bagatelle (2017).\n\nLe niveau des réservoirs dépend fortement de la pluie. Pendant la saison sèche 2026, il est tombé nettement sous celui de l'année précédente : Mare-aux-Vacoas, le plus grand réservoir, était à environ 33 % à la mi-novembre, contre 74 % un an plus tôt.\n\nS'y ajoutent des problèmes structurels. Une grande partie du réseau est vétuste et fuit. Le Bureau de l'audit constate que la part de l'eau non facturée a augmenté en dix ans et atteint aujourd'hui environ 60 %. Les tarifs n'ont pas été révisés depuis 2012. Les nouvelles capacités de stockage avancent lentement : le barrage de Rivière-des-Anguilles, annoncé en 2009, n'est toujours pas construit.\n\nFin décembre 2026, la sécheresse s’est aggravée. Le 24 décembre, les sept grands réservoirs n’étaient plus remplis qu’à 40,4 % (65,8 % un an plus tôt) et Mare-aux-Vacoas était sous les 30 %. Le 22 décembre, le Premier ministre Navin Ramgoolam a jugé la situation grave ; selon la météo, la pluie pourrait n’arriver qu’à la mi-janvier. Le réservoir le moins rempli est La Ferme (23,7 % le 22 décembre). À court terme, deux nouvelles pompes à Rivière Tamarin doivent aider ; le ministère avait avancé environ 11 000 m³ par jour, la MBC parle d'environ 12 000 m³.\n\nD’autres mesures sont annoncées pour 2027 : à partir de janvier, des conduites doivent être remplacées, surtout dans l’Est. Une firme allemande étudie la faisabilité d’une usine de dessalement dans le Nord ; aucune décision de construction n’a été prise.",
+    "en": "All seven major reservoirs are man-made, formed by dams. The oldest is Mare-aux-Vacoas: in 1885 a first dam just one metre high was built there on marshy land and later raised several times. La Ferme (1914), La Nicolière (1929), Mare Longue (1948), Piton du Milieu (1952) and Midlands (2002) followed; the newest is the Bagatelle Dam (2017).\n\nReservoir levels depend heavily on rainfall. During the 2026 dry season they fell well below the previous year's levels: Mare-aux-Vacoas, the largest reservoir, stood at around 33 per cent in mid-November, against 74 per cent a year earlier.\n\nThere are structural problems too. Much of the pipe network is old and leaking. The National Audit Office finds that the share of water earning no revenue has risen over ten years and now stands at about 60 per cent. Tariffs have not been revised since 2012. New storage is slow to arrive: the Rivière-des-Anguilles dam was announced in 2009 and has still not been built.\n\nIn late December 2026 the drought worsened. On 24 December the seven main reservoirs were only 40.4% full (65.8% a year earlier), and Mare-aux-Vacoas was below 30%. On 22 December Prime Minister Navin Ramgoolam called the situation serious; according to the weather service, rain may not come until mid-January. The emptiest reservoir is La Ferme (23.7% on 22 December). In the short term, two new pumps on the Tamarin River are meant to help; the ministry had cited about 11,000 cubic metres a day, while the MBC reports about 12,000 cubic metres.\n\nFurther steps are announced for 2027: from January, pipes are to be replaced, mainly in the east. A German firm is studying whether a desalination plant in the north is feasible; no decision to build has been taken."
    },
    "chronik": [
     {
@@ -49,24 +49,6 @@
       "en": "At Mare-aux-Vacoas a first dam, one metre high, is built on marshy land, the start of the island's oldest reservoir."
      },
      "quelle": "https://publicutilities.govmu.org/Pages/Water%20Sector/WRU.aspx"
-    },
-    {
-     "datum": "2009",
-     "text": {
-      "de": "Der Damm von Rivière-des-Anguilles im Süden wird erstmals angekündigt. Geschätzte Kosten: 2,6 Milliarden Rupien.",
-      "fr": "Le barrage de Rivière-des-Anguilles, dans le Sud, est annoncé pour la première fois. Coût estimé : 2,6 milliards de roupies.",
-      "en": "The Rivière-des-Anguilles dam in the south is first announced, at an estimated cost of 2.6 billion rupees."
-     },
-     "quelle": "https://nao.govmu.org/nao/wp-content/uploads/2026/02/water_report.pdf"
-    },
-    {
-     "datum": "2012",
-     "text": {
-      "de": "Letzte Anpassung der Wassertarife durch die CWA.",
-      "fr": "Dernière révision des tarifs de l'eau par la CWA.",
-      "en": "Last revision of water tariffs by the CWA."
-     },
-     "quelle": "https://cwa.govmu.org/cwa/wp-content/uploads/2026/09/CWA_Annual-Report-2024-2025.pdf"
     },
     {
      "datum": "2017",
@@ -126,19 +108,6 @@
      "quelle": "https://fr.allafrica.com/stories/202611180579.html"
     },
     {
-     "datum": "27.11.2026",
-     "datumI18n": {
-      "fr": "27 nov. 2026",
-      "en": "27 Nov 2026"
-     },
-     "text": {
-      "de": "Der Wetterdienst weist darauf hin, dass die beiden letzten Sommer trockener waren als normal. Im Durchschnitt fallen fast zwei Drittel des Jahresregens im Sommer.",
-      "fr": "Les services météorologiques rappellent que les deux derniers étés ont été moins pluvieux que la normale. En moyenne, près des deux tiers des précipitations annuelles tombent en été.",
-      "en": "The meteorological services point out that the last two summers were drier than normal. On average, nearly two thirds of annual rainfall comes in summer."
-     },
-     "quelle": "https://defimedia.info/crise-de-leau-le-repit-depend-des-pluies-de-decembre"
-    },
-    {
      "datum": "3.12.2026",
      "datumI18n": {
       "fr": "3 déc. 2026",
@@ -150,45 +119,6 @@
       "en": "The seven main reservoirs are 42.9% full, about 39.6 million cubic metres. That is 10 percentage points below the average (52.9%) and well below a year earlier (67.2%). On 26 November the level was still 44%."
      },
      "quelle": "https://ionnews.mu/ressources-en-eau-les-reservoirs-reculent-a-429-au-3-decembre-2026/"
-    },
-    {
-     "datum": "4.12.2026",
-     "datumI18n": {
-      "fr": "4 déc. 2026",
-      "en": "4 Dec 2026"
-     },
-     "text": {
-      "de": "Nach der Kabinettssitzung vom 4. Dezember sollen fünf Bohrungen die Versorgung stärken. Zwei sind seit dieser Woche für Goodlands, Roche-Terre und Grand-Gaube in Betrieb, drei weitere in Médine sollen bis zum 22. Dezember folgen. Mare-aux-Vacoas steht am 3. Dezember bei 30,9 Prozent, La Nicolière bei 48,9 Prozent.",
-      "fr": "Après le Conseil des ministres du 4 décembre, cinq forages doivent renforcer l'approvisionnement. Deux sont opérationnels depuis cette semaine pour Goodlands, Roche-Terre et Grand-Gaube ; trois autres à Médine doivent suivre d'ici au 22 décembre. Au 3 décembre, Mare-aux-Vacoas est à 30,9 % et La Nicolière à 48,9 %.",
-      "en": "Following the Cabinet meeting of 4 December, five boreholes are meant to strengthen supply. Two have been operating since this week for Goodlands, Roche-Terre and Grand-Gaube; three more at Médine are due by 22 December. On 3 December Mare-aux-Vacoas stood at 30.9% and La Nicolière at 48.9%."
-     },
-     "quelle": "https://www.lemauricien.com/actualites/crise-de-leau-cinq-forages-pour-renforcer-lapprovisionnement-en-decembre/724899/"
-    },
-    {
-     "datum": "5.12.2026",
-     "datumI18n": {
-      "fr": "5 déc. 2026",
-      "en": "5 Dec 2026"
-     },
-     "text": {
-      "de": "Trotz Regen sinkt der Füllstand der sieben Reservoirs laut Water Resources Commission von 43,3 Prozent am 30. November auf 42,9 Prozent am 4. Dezember (39,59 Millionen Kubikmeter). Ein Jahr zuvor waren es 66,8 Prozent, rund 22 Millionen Kubikmeter mehr. Nur La Nicolière (49,4 Prozent) und La Ferme (27,3 Prozent) steigen leicht; Mare-aux-Vacoas steht bei 30,6 Prozent, Bagatelle bei 43 Prozent nach 76,7 Prozent im Vorjahr. Die CWA plant vorerst keine neuen Einschränkungen; rund zehn Bohrungen, teils von privaten Betreibern, sind in Betrieb.",
-      "fr": "Malgré les pluies, le taux de remplissage des sept réservoirs passe, selon la Water Resources Commission, de 43,3 % le 30 novembre à 42,9 % le 4 décembre (39,59 millions de m³). Un an plus tôt, il était de 66,8 %, soit environ 22 millions de m³ de plus. Seuls La Nicolière (49,4 %) et La Ferme (27,3 %) progressent légèrement ; Mare-aux-Vacoas est à 30,6 % et Bagatelle à 43 %, contre 76,7 % un an plus tôt. La CWA n'envisage pas de nouvelles restrictions pour le moment ; une dizaine de forages, dont certains du secteur privé, sont en service.",
-      "en": "Despite the rain, the fill level of the seven reservoirs fell, according to the Water Resources Commission, from 43.3% on 30 November to 42.9% on 4 December (39.59 million m³). A year earlier it was 66.8%, about 22 million m³ more. Only La Nicolière (49.4%) and La Ferme (27.3%) rose slightly; Mare-aux-Vacoas stands at 30.6% and Bagatelle at 43%, down from 76.7% a year earlier. The CWA plans no new restrictions for now; around ten boreholes, some privately operated, are in service."
-     },
-     "quelle": "https://defimedia.info/eau-point-de-repit-pour-nos-reservoirs-malgre-les-recentes-pluies"
-    },
-    {
-     "datum": "14.12.2026",
-     "datumI18n": {
-      "fr": "14 déc. 2026",
-      "en": "14 Dec 2026"
-     },
-     "text": {
-      "de": "Nach einer Dürre von mehreren Monaten erwägt die Regierung, Wolken künstlich zu „impfen“, um Niederschlag anzuregen. Laut Defimedia hat das Premierministeramt das Verfahren angestoßen; neue Machbarkeitsstudien mit ausländischen Experten sollen bald beginnen. Der Mauritius Research Council hatte schon 1999 eine Studie erstellt. Das Verfahren funktioniert nur bei geeigneten Wolken, und seine Wirksamkeit ist umstritten.",
-      "fr": "Après une sécheresse de plusieurs mois, le gouvernement envisage l'ensemencement des nuages pour favoriser les précipitations. Selon Defimedia, le Bureau du Premier ministre a lancé le processus ; de nouvelles études de faisabilité avec des experts étrangers doivent débuter prochainement. Le Mauritius Research Council avait déjà réalisé une étude en 1999. La méthode exige des nuages adaptés et son efficacité ne fait pas l'unanimité.",
-      "en": "After a drought lasting several months, the government is considering cloud seeding to encourage rainfall. According to Defimedia, the Prime Minister's Office has set the process in motion; new feasibility studies with foreign experts are due to start soon. The Mauritius Research Council had already carried out a study in 1999. The method needs suitable clouds and its effectiveness is disputed."
-     },
-     "quelle": "https://defimedia.info/secheresse-maurice-envisage-de-provoquer-artificiellement-la-pluie"
     },
     {
      "datum": "22.12.2026",
@@ -215,6 +145,19 @@
       "en": "The seven main reservoirs are 40.4% full and Mare-aux-Vacoas falls below 30%."
      },
      "quelle": "https://ionnews.mu/les-reservoirs-setablissent-en-moyenne-a-404-mare-aux-vacoas-sous-la-barre-des-30/"
+    },
+    {
+     "datum": "27.12.2026",
+     "datumI18n": {
+      "fr": "27 déc. 2026",
+      "en": "27 Dec 2026"
+     },
+     "text": {
+      "de": "Zwei neue Pumpen am Fluss Tamarin speisen laut MBC rund 12.000 Kubikmeter Wasser ins Netz; das soll rund 150.000 Menschen entlasten, vor allem um Curepipe, Vacoas und Saint-Pierre.",
+      "fr": "Deux nouvelles pompes à Rivière Tamarin injectent environ 12 000 m³ d'eau dans le réseau, selon la MBC ; environ 150 000 habitants doivent en bénéficier, surtout autour de Curepipe, Vacoas et Saint-Pierre.",
+      "en": "Two new pumps on the Tamarin River feed about 12,000 cubic metres of water into the network, according to the MBC; this should relieve about 150,000 people, mainly around Curepipe, Vacoas and Saint-Pierre."
+     },
+     "quelle": "https://www.mbc.mu/reportage/secheresse-deux-nouvelles-pompes-riviere-tamarin-pour-renforcer-lapprovisionnement"
     }
    ],
    "akteure": [
@@ -509,7 +452,8 @@
     }
    ],
    "themen": [
-    "wasserkrise"
+    "wasserkrise",
+    "tamarind-falls-pumpstopp"
    ],
    "stichworte": [
     "Wasser",
@@ -602,6 +546,14 @@
     {
      "name": "Defimedia (26.12.2026) – Leitungen und Entsalzung",
      "url": "https://defimedia.info/nita-deerpalsing-quoi-bon-investir-dans-de-grands-projets-si-les-tuyaux-sont-toujours-defectueux"
+    },
+    {
+     "name": "MBC: deux nouvelles pompes à Rivière Tamarin",
+     "url": "https://www.mbc.mu/reportage/secheresse-deux-nouvelles-pompes-riviere-tamarin-pour-renforcer-lapprovisionnement"
+    },
+    {
+     "name": "Defimedia: eau et électricité, le ministère fait le point",
+     "url": "https://defimedia.info/eau-et-electricite-le-ministere-fait-le-point-sur-lapprovisionnement-maurice"
     }
    ],
    "video": {
