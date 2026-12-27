@@ -1,8 +1,83 @@
 {
  "schema": 1,
- "stand": "2026-12-27T11:37:00+04:00",
- "laeufe": 181,
+ "stand": "2026-12-27T15:52:00+04:00",
+ "laeufe": 182,
  "topics": [
+  {
+   "id": "thunfischflotte-2027",
+   "rubrik": "wirtschaft",
+   "titel": "Mauritius sucht Betreiber für neue Thunfischboote",
+   "status": "aktiv",
+   "erstellt": "2026-12-27T13:59:00+04:00",
+   "aktualisiert": "2026-12-27T13:59:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-27T13:59:00+04:00",
+     "nurDatum": false,
+     "titel": "Mauritius sucht Betreiber für neue Thunfischboote",
+     "text": "Mauritius will ab April 2027 mehr Thunfisch mit eigenen Schiffen fangen. Das Fischereiministerium sucht dafür seit dem 23. Dezember Betreiber. Bewerben können sich Bürger und Firmen aus Mauritius bis zum 22. Januar 2027. Die Schiffe müssen jünger als 15 Jahre sein.\n\nDie Fangquote für Gelbflossenthun steigt 2027 um 500 auf 10.990 Tonnen. Die Regierung möchte auch mehr Fisch im Land verarbeiten und den heimischen Markt besser versorgen. Wer an illegaler Fischerei beteiligt war, ist ausgeschlossen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/economie-bleue-maurice-veut-etoffer-sa-flotte-thoniere-des-avril-2027"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Maurice cherche des opérateurs pour de nouveaux thoniers",
+       "text": "Maurice veut pêcher davantage de thon avec sa propre flotte à partir d’avril 2027. Le ministère de la Pêche cherche des opérateurs depuis le 23 décembre. Citoyens et sociétés de Maurice peuvent postuler jusqu’au 22 janvier 2027. Les navires doivent avoir moins de 15 ans.\n\nLe quota de thon albacore augmente de 500 tonnes en 2027, à 10 990 tonnes. Le gouvernement veut aussi transformer plus de poisson sur place et mieux approvisionner le marché local. Toute participation à la pêche illégale est éliminatoire."
+      },
+      "en": {
+       "titel": "Mauritius seeks operators for new tuna vessels",
+       "text": "Mauritius wants to catch more tuna with its own fleet from April 2027. The fisheries ministry has been looking for operators since 23 December. Mauritian citizens and companies can apply until 22 January 2027. Vessels must be less than 15 years old.\n\nThe quota for yellowfin tuna rises by 500 tonnes in 2027 to 10,990 tonnes. The government also wants more fish processed locally and a better supply for the home market. Anyone involved in illegal fishing is excluded."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius will ab April mehr Thunfisch mit eigenen Schiffen fangen. Das Fischereiministerium sucht dafür Betreiber aus dem Land. Bewerbungen sind bis zum 22. Januar möglich. Der Fisch soll stärker auf der Insel verarbeitet werden und auch auf den heimischen Markt kommen.",
+       "stichpunkte": [
+        "Start der neuen Schiffe spätestens April 2027",
+        "Bewerbung bis 22. Januar 2027",
+        "Quote für Gelbflossenthun: 10.990 Tonnen",
+        "Mehr Verarbeitung im Land geplant"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice veut pêcher davantage de thon avec ses propres navires dès avril. Le ministère de la Pêche cherche des opérateurs du pays. Les candidatures sont ouvertes jusqu’au 22 janvier. Le poisson doit être davantage transformé sur l’île et mieux approvisionner le marché local.",
+       "stichpunkte": [
+        "Démarrage au plus tard en avril 2027",
+        "Candidatures jusqu’au 22 janvier 2027",
+        "Quota de thon albacore : 10 990 tonnes",
+        "Davantage de transformation sur place"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius wants to catch more tuna with its own vessels from April. The fisheries ministry is looking for local operators. Applications are open until 22 January. More of the fish is to be processed on the island and sold on the home market.",
+       "stichpunkte": [
+        "New vessels to start by April 2027",
+        "Applications until 22 January 2027",
+        "Yellowfin tuna quota: 10,990 tonnes",
+        "More processing planned in Mauritius"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "10.990 t",
+       "fr": "10 990 t",
+       "en": "10,990 t"
+      },
+      "text": {
+       "de": "Gelbflossenthun darf Mauritius im Jahr 2027 fangen",
+       "fr": "de thon albacore : quota de pêche de Maurice pour 2027",
+       "en": "of yellowfin tuna: Mauritius’s fishing quota for 2027"
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "grossmarkt-preise-dezember-2026",
    "rubrik": "wirtschaft",
@@ -1846,7 +1921,7 @@
    "id": "vermisste-arbeiterin-bangladesch",
    "rubrik": "soziales",
    "titel": "Vermisste Arbeitsmigrantin: Anwalt fordert intensivere Suche",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T12:00:00+04:00",
    "aktualisiert": "2026-12-24T12:00:00+04:00",
    "ort": "Mauritius",
@@ -2174,7 +2249,7 @@
    "id": "todesfall-gefaengnis-beau-bassin",
    "rubrik": "justiz",
    "titel": "Tod in der Haft: Familie fordert 100 Millionen Rupien vom Staat",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T13:00:00+04:00",
    "aktualisiert": "2026-12-24T13:00:00+04:00",
    "ort": "Beau-Bassin",
@@ -2234,7 +2309,7 @@
    "id": "padayachy-reise-dubai",
    "rubrik": "justiz",
    "titel": "Ex-Finanzminister Padayachy darf nach Dubai reisen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T12:29:00+04:00",
    "aktualisiert": "2026-12-24T12:29:00+04:00",
    "ort": "Port-Louis",
@@ -2421,7 +2496,7 @@
    "id": "metro-schwarzfahrer",
    "rubrik": "alltag",
    "titel": "Metro Express: mehr Kontrollen gegen Schwarzfahren",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T12:00:00+04:00",
    "aktualisiert": "2026-12-24T12:00:00+04:00",
    "ort": "Mauritius",
@@ -2488,7 +2563,7 @@
    "id": "notenbank-bilanz-2026",
    "rubrik": "wirtschaft",
    "titel": "Notenbank macht 5 Milliarden Rupien Gewinn, Tochter MIC bleibt ein Risiko",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T14:00:00+04:00",
    "aktualisiert": "2026-12-24T14:00:00+04:00",
    "ort": "Mauritius",
@@ -4219,13 +4294,68 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "CEB: Neue Klimaanlage oder Boiler? Haushalte sollen das melden",
+   "titel": "Umspannwerk Wooton gestört: Tausende Haushalte ohne Strom",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-27T09:59:00+04:00",
+   "aktualisiert": "2026-12-27T13:31:20+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-27T13:31:20+04:00",
+     "nurDatum": false,
+     "titel": "Umspannwerk Wooton gestört: Tausende Haushalte ohne Strom",
+     "text": "Eine Störung im Umspannwerk Wooton hat am Sonntagvormittag Tausenden Haushalten den Strom genommen. Betroffen sind Vacoas, Curepipe, Rose-Belle, Belle-Rive, Teile von Quartier-Militaire und die Siedlung Highland Rose. Der Versorger CEB arbeitet nach eigenen Angaben an der Reparatur. Eine Uhrzeit für die Rückkehr des Stroms nennt der Bericht vom Mittag nicht.\n\nDie Ausfälle der vergangenen Tage im Norden führt das CEB auf ein überlastetes Netz zurück. Geplante Teilabschaltungen habe es nicht gegeben.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/panne-la-sous-station-de-wooton-les-reparations-sont-en-cours-pour-retablir-lelectricite-au-plus"
+      },
+      {
+       "name": "MBC",
+       "url": "https://www.mbc.mu/reportage/coupures-delectricite-dans-le-nord-le-ceb-evoque-une-surcharge-du-reseau-liee-la-forte"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Panne à la sous-station de Wooton : des milliers de foyers sans courant",
+       "text": "Une panne à la sous-station de Wooton a privé d’électricité des milliers de foyers dimanche matin. Vacoas, Curepipe, Rose-Belle, Belle-Rive, une partie de Quartier-Militaire et le morcellement Highland Rose sont touchés. Le CEB dit travailler à la réparation. L’article publié à la mi-journée ne donne pas d’heure de rétablissement.\n\nPour les coupures des derniers jours dans le Nord, le CEB met en cause un réseau surchargé. Il assure n’avoir procédé à aucun délestage."
+      },
+      "en": {
+       "titel": "Wooton substation fault: thousands of homes without power",
+       "text": "A fault at the Wooton substation cut power to thousands of homes on Sunday morning. Vacoas, Curepipe, Rose-Belle, Belle-Rive, parts of Quartier-Militaire and the Highland Rose estate are affected. The electricity supplier CEB says it is working on repairs. The report, published around midday, gives no time for the return of power.\n\nThe CEB blames an overloaded network for the recent outages in the north. It says there has been no planned load-shedding."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sind am Sonntagvormittag Tausende Haushalte ohne Strom geblieben. Grund ist eine Störung im Umspannwerk Wooton. Betroffen sind unter anderem Vacoas, Curepipe und Rose-Belle. Der Versorger CEB arbeitet an der Reparatur. Zuvor war schon im Norden in mehreren Orten der Strom ausgefallen, weil das Netz überlastet war.",
+       "stichpunkte": [
+        "Störung im Umspannwerk Wooton am 27. Dezember",
+        "Betroffen: Vacoas, Curepipe, Rose-Belle, Belle-Rive",
+        "CEB arbeitet an der Reparatur",
+        "Laut CEB keine geplanten Teilabschaltungen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, des milliers de foyers se sont retrouvés sans électricité dimanche matin. La cause est une panne à la sous-station de Wooton. Vacoas, Curepipe et Rose-Belle sont notamment touchés. Le CEB travaille à la réparation. Auparavant, plusieurs localités du Nord avaient déjà été privées de courant à cause d’un réseau surchargé.",
+       "stichpunkte": [
+        "Panne à la sous-station de Wooton le 27 décembre",
+        "Touchés : Vacoas, Curepipe, Rose-Belle, Belle-Rive",
+        "Le CEB travaille à la réparation",
+        "Aucun délestage prévu, selon le CEB"
+       ]
+      },
+      "en": {
+       "sprechtext": "Thousands of homes in Mauritius lost power on Sunday morning. The cause is a fault at the Wooton substation. Vacoas, Curepipe and Rose-Belle are among the areas affected. The supplier CEB is working on repairs. Earlier, several places in the north had already lost power because of an overloaded network.",
+       "stichpunkte": [
+        "Fault at Wooton substation on 27 December",
+        "Affected: Vacoas, Curepipe, Rose-Belle, Belle-Rive",
+        "CEB working on repairs",
+        "No planned load-shedding, says CEB"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T09:59:00+04:00",
      "nurDatum": false,
@@ -4868,7 +4998,10 @@
      }
     }
    ],
-   "dossier": "energie-ceb"
+   "dossier": "energie-ceb",
+   "top": true,
+   "warTop": true,
+   "topSeit": "2026-12-27T15:52:00+04:00"
   },
   {
    "id": "wetter-montag-gewitter",
@@ -9712,8 +9845,7 @@
    "topSeit": "2026-12-24T06:10:00+04:00",
    "dossier": "wasserversorgung",
    "gewicht": 5,
-   "ort": "Mauritius",
-   "top": true
+   "ort": "Mauritius"
   },
   {
    "id": "wirtschaftsstandort",
@@ -9774,7 +9906,7 @@
    "aktualisiert": "2026-12-24T12:54:00+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "World Knits: Spendensammlung läuft bis 5. Januar, Genehmigung bis Montag erwartet",
    "updates": [
     {
@@ -13917,10 +14049,58 @@
    "rubrik": "alltag",
    "status": "aktiv",
    "gewicht": 3,
-   "titel": "Riambel: Siebenjähriger bei Unfall mit Auto schwer verletzt",
+   "titel": "Curepipe: Autofahrer stirbt nach Unfall am Kreisel La Vigie",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-26T17:35:00+04:00",
+   "aktualisiert": "2026-12-27T14:00:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-27T14:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Curepipe: Autofahrer stirbt nach Unfall am Kreisel La Vigie",
+     "text": "Ein 31-jähriger Autofahrer ist am 26. Dezember im Krankenhaus gestorben. Sein Wagen war am Mittwoch am Kreisel La Vigie in Curepipe mit einem anderen Auto zusammengestoßen. Der Alkoholtest beim anderen Fahrer war negativ.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/accident-la-vigie-un-automobiliste-succombe-apres-quelques-jours-dhospitalisation"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Curepipe : un automobiliste meurt après l’accident du rond-point de La Vigie",
+       "text": "Un automobiliste de 31 ans est mort à l’hôpital le 26 décembre. Sa voiture avait percuté un autre véhicule mercredi au rond-point de La Vigie, à Curepipe. L’alcootest de l’autre conducteur était négatif."
+      },
+      "en": {
+       "titel": "Curepipe: driver dies after crash at La Vigie roundabout",
+       "text": "A 31-year-old driver died in hospital on 26 December. His car had collided with another vehicle on Wednesday at the La Vigie roundabout in Curepipe. The other driver’s breath test was negative."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach einem Unfall in Curepipe ist ein 31 Jahre alter Autofahrer gestorben. Sein Wagen war am Mittwoch am Kreisel La Vigie mit einem anderen Auto zusammengestoßen. Der andere Fahrer hatte keinen Alkohol getrunken. Zuvor war in Riambel ein Kind bei einem Unfall schwer verletzt worden.",
+       "stichpunkte": [
+        "Mann, 31, stirbt im Krankenhaus",
+        "Unfall am 23. Dezember am Kreisel La Vigie",
+        "Alkoholtest beim anderen Fahrer negativ"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un automobiliste de 31 ans est mort après un accident à Curepipe. Sa voiture était entrée en collision avec un autre véhicule mercredi au rond-point de La Vigie. L’alcootest de l’autre conducteur était négatif. Auparavant, un enfant avait été gravement blessé dans un accident à Riambel.",
+       "stichpunkte": [
+        "Un homme de 31 ans meurt à l’hôpital",
+        "Accident le 23 décembre au rond-point de La Vigie",
+        "Alcootest négatif pour l’autre conducteur"
+       ]
+      },
+      "en": {
+       "sprechtext": "A 31-year-old driver has died after an accident in Curepipe. His car collided with another vehicle on Wednesday at the La Vigie roundabout. The other driver’s breath test was negative. Earlier, a child was seriously injured in an accident in Riambel.",
+       "stichpunkte": [
+        "Man, 31, dies in hospital",
+        "Crash on 23 December at La Vigie roundabout",
+        "Other driver’s breath test negative"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T17:35:00+04:00",
      "nurDatum": false,
@@ -15697,13 +15877,73 @@
   {
    "id": "tamarind-falls-pumpstopp",
    "rubrik": "umwelt",
-   "titel": "Tamarind Falls: Verbraucherschützer verlangt Belege für sauberes Wasser",
+   "titel": "Rivière Tamarin: Zwei Pumpen helfen rund 150.000 Menschen",
    "status": "aktiv",
    "erstellt": "2026-12-17T12:00:00+04:00",
-   "aktualisiert": "2026-12-25T12:18:00+04:00",
+   "aktualisiert": "2026-12-27T12:00:00+04:00",
    "ort": "Black River",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-27T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Rivière Tamarin: Zwei Pumpen helfen rund 150.000 Menschen",
+     "text": "Die zwei neuen Pumpen am Fluss Tamarin sollen rund 150.000 Menschen helfen. Das berichtet der Sender MBC. Rund 12.000 Kubikmeter Wasser kommen so ins Netz. Das Ministerium hatte zuvor etwa 11.000 Kubikmeter am Tag genannt. Vor allem Curepipe, Vacoas und Saint-Pierre leiden unter der Dürre und dem hohen Bedarf.",
+     "quellen": [
+      {
+       "name": "MBC",
+       "url": "https://www.mbc.mu/reportage/secheresse-deux-nouvelles-pompes-riviere-tamarin-pour-renforcer-lapprovisionnement"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rivière Tamarin : deux pompes pour soulager 150 000 habitants",
+       "text": "Les deux nouvelles pompes installées à Rivière Tamarin doivent soulager environ 150 000 habitants, selon la MBC. Quelque 12 000 mètres cubes d’eau rejoignent ainsi le réseau. Le ministère avait auparavant parlé d’environ 11 000 mètres cubes par jour. Curepipe, Vacoas et Saint-Pierre souffrent le plus de la sécheresse et de la forte demande."
+      },
+      "en": {
+       "titel": "Rivière Tamarin: two pumps to help about 150,000 people",
+       "text": "The two new pumps at Rivière Tamarin are expected to help about 150,000 people, the broadcaster MBC reports. Some 12,000 cubic metres of water are being fed into the network. The ministry had previously given a figure of about 11,000 cubic metres a day. Curepipe, Vacoas and Saint-Pierre are hit hardest by the drought and high demand."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zwei neue Pumpen am Fluss Tamarin sollen rund 150.000 Menschen auf Mauritius besser mit Wasser versorgen. Etwa 12.000 Kubikmeter kommen dadurch ins Netz. Besonders Curepipe, Vacoas und Saint-Pierre brauchen Wasser. Zuvor hatte ein Verbraucherschützer Belege verlangt, dass dieses Wasser unbedenklich ist.",
+       "stichpunkte": [
+        "Rund 12.000 Kubikmeter Wasser fürs Netz",
+        "Hilfe für etwa 150.000 Menschen",
+        "Engpässe in Curepipe, Vacoas und Saint-Pierre"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Deux nouvelles pompes à Rivière Tamarin doivent améliorer l’alimentation en eau d’environ 150 000 habitants. Près de 12 000 mètres cubes rejoignent ainsi le réseau. Curepipe, Vacoas et Saint-Pierre en ont particulièrement besoin. Auparavant, un défenseur des consommateurs avait demandé des preuves que cette eau est sans danger.",
+       "stichpunkte": [
+        "Environ 12 000 mètres cubes pour le réseau",
+        "Quelque 150 000 habitants concernés",
+        "Manque d’eau à Curepipe, Vacoas et Saint-Pierre"
+       ]
+      },
+      "en": {
+       "sprechtext": "Two new pumps at Rivière Tamarin are to improve the water supply for about 150,000 people in Mauritius. Around 12,000 cubic metres are being fed into the network. Curepipe, Vacoas and Saint-Pierre need water most. Earlier, a consumer advocate had asked for proof that this water is safe.",
+       "stichpunkte": [
+        "About 12,000 cubic metres for the network",
+        "Help for some 150,000 people",
+        "Shortages in Curepipe, Vacoas and Saint-Pierre"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "150.000",
+       "fr": "150 000",
+       "en": "150,000"
+      },
+      "text": {
+       "de": "Menschen sollen Wasser aus den Pumpen am Fluss Tamarin helfen",
+       "fr": "habitants soulagés par les pompes de Rivière Tamarin",
+       "en": "people to be helped by the pumps at Rivière Tamarin"
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T12:18:00+04:00",
      "nurDatum": false,
@@ -15979,7 +16219,7 @@
    "id": "rodrigues-regionalwahl-2027",
    "rubrik": "politik",
    "titel": "Rodrigues: Partei OPR tritt ohne Bündnis zur Regionalwahl an",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-17T17:14:00+04:00",
    "aktualisiert": "2026-12-24T12:00:00+04:00",
    "ort": "Rodrigues",
@@ -16661,13 +16901,64 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Sonntag bis 35 Grad, ab der Nacht hohe Wellen",
+   "titel": "Fachleute: Hitze wie jetzt wird auf Mauritius häufiger",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-27T04:30:00+04:00",
+   "aktualisiert": "2026-12-27T15:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-27T15:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Fachleute: Hitze wie jetzt wird auf Mauritius häufiger",
+     "text": "Hitzewellen dürften auf Mauritius häufiger und stärker werden. Das erwarten der Wetterdienst und der Ozeanograf Vassen Kauppaymuthoo. Schon in diesem Sommer sind laut Vizedirektor Renganaden Virasami weitere Hitzephasen möglich, vielleicht noch intensivere. Feuchte Luft kann 38 bis 40 Grad wie 50 bis 55 Grad wirken lassen.\n\nBetonhäuser speichern tagsüber Wärme und geben sie abends ab. Die Fachleute raten zu hellen, reflektierenden Anstrichen, begrünten Dächern, mehr Bäumen und besserer Lüftung. Regenwasser müsse besser gespeichert werden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/fortes-chaleurs-maurice-face-une-nouvelle-normalite-climatique"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Experts : de telles chaleurs seront plus fréquentes à Maurice",
+       "text": "Les vagues de chaleur devraient devenir plus fréquentes et plus fortes à Maurice, estiment les services météorologiques et l’océanographe Vassen Kauppaymuthoo. Selon le directeur adjoint Renganaden Virasami, d’autres épisodes, peut-être plus intenses, sont possibles dès cet été. Avec l’humidité, 38 à 40 °C peuvent être ressentis comme 50 à 55 °C.\n\nLes maisons en béton gardent la chaleur le jour et la rejettent le soir. Les experts conseillent des peintures réfléchissantes, des toits végétalisés, plus d’arbres et une meilleure aération. Il faudrait aussi mieux stocker l’eau de pluie."
+      },
+      "en": {
+       "titel": "Experts: heat like this will become more common in Mauritius",
+       "text": "Heatwaves are likely to become more frequent and more intense in Mauritius, according to the weather service and oceanographer Vassen Kauppaymuthoo. Deputy director Renganaden Virasami says further hot spells, possibly even stronger, may come this summer. In humid air, 38 to 40°C can feel like 50 to 55°C.\n\nConcrete houses store heat by day and release it in the evening. The experts recommend reflective paint, green roofs, more trees and better ventilation. Rainwater also needs to be stored more effectively."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Hitzewellen wie in diesen Tagen dürften auf Mauritius häufiger werden. Davon gehen der Wetterdienst und ein Ozeanograf aus. Schon in diesem Sommer kann es erneut sehr heiß werden. Die Fachleute raten zu hellen Anstrichen, begrünten Dächern und mehr Bäumen. Bereits am 24. Dezember waren in Riche-Terre 38 Grad gemessen worden.",
+       "stichpunkte": [
+        "Weitere Hitzephasen in diesem Sommer möglich",
+        "Feuchte Luft: 38 Grad fühlen sich wie 50 an",
+        "Betonhäuser geben abends Wärme ab",
+        "Rat: helle Anstriche, grüne Dächer, mehr Bäume"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les vagues de chaleur comme celle de ces derniers jours devraient se multiplier à Maurice. C’est l’avis des services météorologiques et d’un océanographe. Il pourrait encore faire très chaud cet été. Les experts conseillent des peintures claires, des toits végétalisés et plus d’arbres. Déjà le 24 décembre, 38 degrés avaient été relevés à Riche-Terre.",
+       "stichpunkte": [
+        "D’autres épisodes possibles cet été",
+        "Air humide : 38 °C ressentis comme 50 °C",
+        "Le béton rejette la chaleur le soir",
+        "Conseils : peinture claire, toits verts, arbres"
+       ]
+      },
+      "en": {
+       "sprechtext": "Heatwaves like the one in recent days are likely to become more common in Mauritius. That is the view of the weather service and an oceanographer. It could get very hot again this summer. The experts recommend light paint, green roofs and more trees. Already on 24 December, 38 degrees was recorded in Riche-Terre.",
+       "stichpunkte": [
+        "More hot spells possible this summer",
+        "Humid air: 38°C can feel like 50°C",
+        "Concrete houses release heat in the evening",
+        "Advice: light paint, green roofs, more trees"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T04:30:00+04:00",
      "nurDatum": false,
@@ -18447,10 +18738,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-27T11:37:00+04:00",
-  "de": "Der Stromversorger CEB bittet Haushalte, neue Klimaanlagen und andere große Geräte zu melden, denn veraltete Angaben führen zu Überlastungen. Beim Datenleck von CIM Finance sind Kontaktdaten und Angaben zu Kundenkonten abgeflossen, laut Firma aber keine Passwörter oder PINs. Bei Real Garments warten 523 Beschäftigte weiter auf ihren Jahresbonus.",
-  "fr": "Le CEB demande aux foyers de déclarer leurs nouveaux climatiseurs et autres gros appareils, car des données dépassées provoquent des surcharges. La fuite chez CIM Finance concerne des coordonnées et des informations sur les comptes clients, mais ni mots de passe ni codes PIN, selon la société. Chez Real Garments, 523 employés attendent toujours leur boni.",
-  "en": "The electricity supplier CEB is asking households to report new air conditioners and other large appliances, as outdated information leads to overloads. The data breach at CIM Finance involves contact details and customer account information, but no passwords or PINs, the company says. At Real Garments, 523 employees are still waiting for their year-end bonus."
+  "zeit": "2026-12-27T15:52:00+04:00",
+  "de": "Eine Störung im Umspannwerk Wooton hat am Sonntag Tausende Haushalte vom Strom abgeschnitten, unter anderem in Vacoas, Curepipe und Rose-Belle. Fachleute erwarten auf Mauritius häufiger Hitzewellen wie in diesen Tagen. Zwei neue Pumpen am Fluss Tamarin sollen rund 150.000 Menschen besser mit Wasser versorgen.",
+  "fr": "Une panne à la sous-station de Wooton a privé de courant des milliers de foyers dimanche, notamment à Vacoas, Curepipe et Rose-Belle. Des experts s’attendent à des vagues de chaleur plus fréquentes à Maurice. Deux nouvelles pompes à Rivière Tamarin doivent améliorer l’alimentation en eau de quelque 150 000 habitants.",
+  "en": "A fault at the Wooton substation cut power to thousands of homes on Sunday, including in Vacoas, Curepipe and Rose-Belle. Experts expect heatwaves like the current one to become more frequent in Mauritius. Two new pumps at Rivière Tamarin are to improve the water supply for about 150,000 people."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
