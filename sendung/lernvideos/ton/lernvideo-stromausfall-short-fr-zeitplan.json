@@ -1,0 +1,106 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 5.7582312925170065,
+  "saetze": [
+   [
+    0.5,
+    4.958231292517007,
+    "Le 27 décembre, des milliers de foyers mauriciens étaient privés de courant."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 5.7582312925170065,
+  "dauer": 7.835328798185941,
+  "saetze": [
+   [
+    0.5,
+    3.5534240362811795,
+    "En cause, une panne à la sous-station de Wooton."
+   ],
+   [
+    4.353424036281179,
+    7.035328798185941,
+    "Curepipe et Vacoas, notamment, ont été touchées."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 13.593560090702947,
+  "dauer": 7.701224489795918,
+  "saetze": [
+   [
+    0.5,
+    3.8204535147392296,
+    "Le soir, selon le CEB, tout le monde avait retrouvé le courant."
+   ],
+   [
+    4.620453514739229,
+    6.501269841269841,
+    "Mais les réparations se poursuivaient."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 21.294784580498867,
+  "dauer": 9.268571428571429,
+  "saetze": [
+   [
+    0.5,
+    3.866893424036282,
+    "À Noël, déjà, des coupures avaient frappé le Nord."
+   ],
+   [
+    4.666893424036282,
+    8.068616780045351,
+    "Selon le CEB, le réseau était surchargé à cause de la chaleur."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 30.563356009070294,
+  "dauer": 11.904036281179138,
+  "saetze": [
+   [
+    0.5,
+    3.8204535147392296,
+    "Le 22 décembre a montré combien la marge est mince."
+   ],
+   [
+    4.620453514739229,
+    10.704081632653061,
+    "La demande a atteint un record de 606 mégawatts, avec seulement 9 mégawatts de réserve."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 42.467392290249435,
+  "dauer": 6.193015873015873,
+  "saetze": [
+   [
+    0.5,
+    4.9930612244897965,
+    "À partir du 28 décembre, le CEB s'attend de nouveau à plus de pression sur le réseau."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 48.66040816326531,
+  "dauer": 5.754467120181406,
+  "saetze": [
+   [
+    0.5,
+    4.354512471655329,
+    "Plus d'informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]
