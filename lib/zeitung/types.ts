@@ -262,6 +262,8 @@ export interface Dossier {
   bild?: DossierBild;
   karte?: DossierKarte;
   video?: DossierVideo;
+  /** Kurzvideo (Short, Hochformat) zum Dossier, zusätzlich zum Lernvideo. */
+  kurzvideo?: DossierVideo;
   /** Nur im Feiertags-Dossier: die Feiertage und ihre Termine. */
   feiertage?: DossierFeiertag[];
   termine?: DossierTermin[];
