@@ -1,8 +1,73 @@
 {
  "schema": 1,
- "stand": "2026-12-27T17:21:00+04:00",
- "laeufe": 183,
+ "stand": "2026-12-27T21:36:00+04:00",
+ "laeufe": 184,
  "topics": [
+  {
+   "id": "illegales-gluecksspiel-bois-cheri",
+   "rubrik": "justiz",
+   "titel": "Bois-Chéri: Polizei hebt illegale Spielstätte aus",
+   "status": "aktiv",
+   "erstellt": "2026-12-27T17:42:44+04:00",
+   "aktualisiert": "2026-12-27T17:42:44+04:00",
+   "ort": "Bois-Chéri",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-27T17:42:44+04:00",
+     "nurDatum": false,
+     "titel": "Bois-Chéri: Polizei hebt illegale Spielstätte aus",
+     "text": "In Bois-Chéri im Süden hat die Polizei am Samstagabend eine nicht genehmigte Spielstätte durchsucht. Sie beschlagnahmte mehr als 100.000 Rupien, einen Spieltisch und Würfel. Acht Personen wurden festgehalten, darunter der mutmaßliche Betreiber. Alle sind inzwischen wieder frei, die Ermittlungen laufen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/bois-cheri-plus-de-rs-100-000-saisies-dans-une-maison-de-jeux-clandestine"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Bois-Chéri : la police démantèle une maison de jeux illégale",
+       "text": "À Bois-Chéri, dans le Sud, la police a perquisitionné samedi soir une maison de jeux non autorisée. Elle a saisi plus de Rs 100 000, une table de jeu et des dés. Huit personnes ont été interpellées, dont l’exploitant présumé. Toutes ont été relâchées depuis et l’enquête continue."
+      },
+      "en": {
+       "titel": "Bois-Chéri: police raid illegal gambling house",
+       "text": "In Bois-Chéri in the south, police searched an unlicensed gambling house on Saturday evening. They seized more than Rs 100,000, a gaming table and dice. Eight people were detained, including the suspected operator. All have since been released, and the investigation continues."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Bois-Chéri im Süden von Mauritius hat die Polizei eine illegale Spielstätte ausgehoben. Sie fand mehr als 100.000 Rupien, einen Spieltisch und Würfel. Acht Personen wurden festgehalten und später freigelassen. Die Ermittlungen gehen weiter.",
+       "stichpunkte": [
+        "Mehr als Rs 100.000 beschlagnahmt",
+        "8 Personen festgehalten, inzwischen wieder frei",
+        "Betreiber soll keine Genehmigung gehabt haben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Bois-Chéri, dans le sud de Maurice, la police a démantelé une maison de jeux illégale. Elle a trouvé plus de 100 000 roupies, une table de jeu et des dés. Huit personnes ont été interpellées puis relâchées. L’enquête se poursuit.",
+       "stichpunkte": [
+        "Plus de Rs 100 000 saisies",
+        "8 personnes interpellées puis relâchées",
+        "L’exploitant n’aurait pas eu de permis"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Bois-Chéri in the south of Mauritius, police have raided an illegal gambling house. They found more than 100,000 rupees, a gaming table and dice. Eight people were detained and later released. The investigation continues.",
+       "stichpunkte": [
+        "More than Rs 100,000 seized",
+        "8 people detained and later released",
+        "Operator allegedly had no licence"
+       ]
+      }
+     }
+    }
+   ],
+   "koordinaten": {
+    "insel": "mauritius",
+    "lat": -20.426,
+    "lon": 57.518
+   }
+  },
   {
    "id": "thunfischflotte-2027",
    "rubrik": "wirtschaft",
@@ -1720,7 +1785,7 @@
    "id": "strassen-curepipe",
    "rubrik": "alltag",
    "titel": "Curepipe: Fahrer klagen über Schlaglöcher und fehlende Gehwege",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T19:45:00+04:00",
    "aktualisiert": "2026-12-24T19:45:00+04:00",
    "ort": "Curepipe",
@@ -1780,7 +1845,7 @@
    "id": "feuerwerk-tierschutz-2026",
    "rubrik": "alltag",
    "titel": "Feuerwerk: Tierschützer raten, Haustiere im Haus zu lassen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T18:36:00+04:00",
    "aktualisiert": "2026-12-24T18:36:00+04:00",
    "ort": "Mauritius",
@@ -1840,7 +1905,7 @@
    "id": "weihnachtseinkaeufe-2026",
    "rubrik": "wirtschaft",
    "titel": "Weihnachtseinkäufe: Bonus kurbelt den Handel an, viele achten auf den Preis",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T19:00:00+04:00",
    "aktualisiert": "2026-12-24T19:00:00+04:00",
    "ort": "Mauritius",
@@ -2029,7 +2094,7 @@
    "id": "resistente-keime-krankenhaus",
    "rubrik": "soziales",
    "titel": "Resistente Keime: Verbände beklagen zu wenig Personal für die Reinigung",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T17:00:00+04:00",
    "aktualisiert": "2026-12-24T18:00:00+04:00",
    "ort": "Mauritius",
@@ -2140,13 +2205,61 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Alkohol am Steuer: Polizei warnt vor Entzug des Führerscheins",
+   "titel": "Polizei stellt in 24 Stunden 462 Strafzettel aus",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-27T09:24:47+04:00",
+   "aktualisiert": "2026-12-27T12:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-27T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Polizei stellt in 24 Stunden 462 Strafzettel aus",
+     "text": "Bei Verkehrskontrollen hat die Polizei innerhalb von 24 Stunden 3.310 Fahrzeuge überprüft und 462 Strafzettel ausgestellt. 15 Fahrer hatten Alkohol getrunken, bei drei weiteren Personen schlug der Drogentest an. Das meldete der Sender MBC am 27. Dezember.",
+     "quellen": [
+      {
+       "name": "MBC",
+       "url": "https://www.mbc.mu/reportage/securite-routiere-3310-vehicules-controles-et-462-contraventions-dressees-en-24-heures"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La police dresse 462 contraventions en 24 heures",
+       "text": "Lors de contrôles routiers, la police a vérifié 3 310 véhicules en 24 heures et dressé 462 contraventions. Quinze conducteurs avaient bu de l’alcool et trois autres personnes ont été contrôlées positives à la drogue, a rapporté la MBC le 27 décembre."
+      },
+      "en": {
+       "titel": "Police issue 462 fines in 24 hours",
+       "text": "In road checks over 24 hours, police inspected 3,310 vehicles and issued 462 fines. Fifteen drivers had been drinking, and three other people tested positive for drugs, the broadcaster MBC reported on 27 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius hat bei Verkehrskontrollen 462 Strafzettel in 24 Stunden ausgestellt. Mehr als 3.300 Fahrzeuge wurden überprüft. 15 Fahrer hatten Alkohol getrunken. Zuvor hatte die Polizei daran erinnert, dass in solchen Fällen der Führerschein entzogen werden kann.",
+       "stichpunkte": [
+        "3.310 Fahrzeuge in 24 Stunden kontrolliert",
+        "15 Fahrer mit Alkohol am Steuer",
+        "3 Personen positiv auf Drogen getestet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police mauricienne a dressé 462 contraventions en 24 heures lors de contrôles routiers. Plus de 3 300 véhicules ont été vérifiés. Quinze conducteurs avaient bu de l’alcool. Auparavant, la police avait rappelé que le permis peut être suspendu dans ce cas.",
+       "stichpunkte": [
+        "3 310 véhicules contrôlés en 24 heures",
+        "15 conducteurs positifs à l’alcool",
+        "3 personnes positives à la drogue"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius issued 462 fines in 24 hours during road checks. More than 3,300 vehicles were inspected. Fifteen drivers had been drinking. Earlier, police pointed out that a driving licence can be suspended in such cases.",
+       "stichpunkte": [
+        "3,310 vehicles checked in 24 hours",
+        "15 drivers tested positive for alcohol",
+        "3 people tested positive for drugs"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T09:24:47+04:00",
      "nurDatum": false,
@@ -4342,13 +4455,65 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Umspannwerk Wooton gestört: Tausende Haushalte ohne Strom",
+   "titel": "Nach der Störung in Wooton haben alle Haushalte wieder Strom",
    "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-27T13:31:20+04:00",
+   "aktualisiert": "2026-12-27T18:40:11+04:00",
    "gewicht": 5,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-27T18:40:11+04:00",
+     "nurDatum": false,
+     "titel": "Nach der Störung in Wooton haben alle Haushalte wieder Strom",
+     "text": "Nach der Störung im Umspannwerk Wooton haben alle betroffenen Haushalte wieder Strom. Das teilte der Versorger CEB am Sonntagabend mit. Am Nachmittag waren es erst 90 Prozent gewesen. Der Strom kommt vorerst über eine andere Leitung. Die Reparatur im Umspannwerk läuft noch.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/panne-delectricite-tous-les-foyers-concernes-realimentes"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/panne-delectricite-90-des-foyers-touches-realimentes-indique-le-ceb"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Après la panne de Wooton, tous les foyers ont de nouveau du courant",
+       "text": "Après la panne à la sous-station de Wooton, tous les foyers touchés ont retrouvé l’électricité, a indiqué le CEB dimanche soir. Dans l’après-midi, ils n’étaient encore que 90 %. Le courant passe pour l’instant par une autre ligne. Les réparations continuent à la sous-station."
+      },
+      "en": {
+       "titel": "Power back in all homes after Wooton fault",
+       "text": "All homes affected by the fault at the Wooton substation have power again, the supplier CEB said on Sunday evening. In the afternoon the figure was still 90%. For now, electricity is being supplied through another line. Repairs at the substation are continuing."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius haben alle Haushalte wieder Strom, die von der Störung in Wooton betroffen waren. Das meldete der Versorger CEB am Sonntagabend. Der Strom fließt vorerst über eine andere Leitung. Im Umspannwerk wird weiter repariert. Zuvor waren Tausende Haushalte unter anderem in Vacoas und Curepipe ohne Strom gewesen.",
+       "stichpunkte": [
+        "Alle betroffenen Haushalte wieder versorgt",
+        "Strom kommt vorerst über eine andere Leitung",
+        "Reparatur im Umspannwerk läuft weiter"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, tous les foyers touchés par la panne de Wooton ont retrouvé l’électricité. Le CEB l’a annoncé dimanche soir. Le courant passe pour l’instant par une autre ligne. Les réparations se poursuivent à la sous-station. Auparavant, des milliers de foyers avaient été privés de courant, notamment à Vacoas et Curepipe.",
+       "stichpunkte": [
+        "Tous les foyers touchés sont réalimentés",
+        "Le courant passe par une autre ligne",
+        "Les réparations continuent à la sous-station"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Mauritius, all homes affected by the Wooton fault have power again. The supplier CEB announced this on Sunday evening. For now, electricity is coming through another line. Repairs at the substation continue. Earlier, thousands of homes had been without power, including in Vacoas and Curepipe.",
+       "stichpunkte": [
+        "All affected homes have power again",
+        "Electricity supplied through another line for now",
+        "Substation repairs continue"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T13:31:20+04:00",
      "nurDatum": false,
@@ -5047,7 +5212,6 @@
     }
    ],
    "dossier": "energie-ceb",
-   "top": true,
    "warTop": true,
    "topSeit": "2026-12-27T15:52:00+04:00"
   },
@@ -8970,12 +9134,122 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-26T12:40:41+04:00",
+   "aktualisiert": "2026-12-27T12:00:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Kritik an undichten Leitungen: Rund 60 Prozent des Wassers gehen verloren",
+   "titel": "Mare-aux-Vacoas nur noch zu 28,9 Prozent gefüllt",
    "updates": [
+    {
+     "zeit": "2026-12-27T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Mare-aux-Vacoas nur noch zu 28,9 Prozent gefüllt",
+     "text": "Der größte Stausee von Mauritius ist weiter gesunken. Mare-aux-Vacoas war am 27. Dezember noch zu 28,9 Prozent gefüllt. Das ist laut MBC der zweitniedrigste Stand seit 29 Jahren. Unter 20 Prozent lässt sich der See nicht mehr nutzen.\n\nIm Durchschnitt aller Stauseen sind es 39,8 Prozent. Vor einem Jahr waren es zur gleichen Zeit 65,8 Prozent. Der Sommerregen lässt weiter auf sich warten.",
+     "quellen": [
+      {
+       "name": "MBC",
+       "url": "https://www.mbc.mu/reportage/mare-aux-vacoas-289-le-reservoir-bientot-inexploitable"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mare-aux-Vacoas n’est plus rempli qu’à 28,9 %",
+       "text": "Le plus grand réservoir de Maurice continue de baisser. Le 27 décembre, Mare-aux-Vacoas n’était plus rempli qu’à 28,9 %. Selon la MBC, c’est le deuxième niveau le plus bas en 29 ans. Sous 20 %, le réservoir n’est plus exploitable.\n\nLa moyenne de tous les réservoirs est de 39,8 %. Un an plus tôt, elle était de 65,8 %. Les pluies d’été se font toujours attendre."
+      },
+      "en": {
+       "titel": "Mare-aux-Vacoas down to 28.9% full",
+       "text": "The largest reservoir in Mauritius has dropped further. On 27 December, Mare-aux-Vacoas was only 28.9% full. According to MBC, that is the second-lowest level in 29 years. Below 20%, the reservoir can no longer be used.\n\nThe average for all reservoirs is 39.8%. A year earlier it was 65.8%. The summer rains have still not arrived."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der größte Stausee von Mauritius ist nicht einmal mehr zu 30 Prozent gefüllt. Mare-aux-Vacoas steht bei 28,9 Prozent. Das ist der zweitniedrigste Stand seit 29 Jahren. Unter 20 Prozent kann das Wasser nicht mehr genutzt werden. Zuvor war die Kritik an undichten Leitungen gewachsen, durch die viel Wasser verloren geht.",
+       "stichpunkte": [
+        "Zweitniedrigster Stand seit 29 Jahren",
+        "Unter 20 % ist der Stausee nicht mehr nutzbar",
+        "Sommerregen lässt weiter auf sich warten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le plus grand réservoir de Maurice est rempli à moins de 30 pour cent. Mare-aux-Vacoas affiche 28,9 pour cent. C’est le deuxième niveau le plus bas en 29 ans. Sous 20 pour cent, l’eau n’est plus exploitable. Auparavant, les critiques s’étaient multipliées contre les canalisations percées, où beaucoup d’eau se perd.",
+       "stichpunkte": [
+        "Deuxième niveau le plus bas en 29 ans",
+        "Sous 20 %, le réservoir n’est plus exploitable",
+        "Les pluies d’été se font attendre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The largest reservoir in Mauritius is less than 30 per cent full. Mare-aux-Vacoas stands at 28.9 per cent. That is the second-lowest level in 29 years. Below 20 per cent, the water can no longer be used. Earlier, criticism had grown of leaking pipes that waste a lot of water.",
+       "stichpunkte": [
+        "Second-lowest level in 29 years",
+        "Below 20%, the reservoir cannot be used",
+        "Summer rains still have not arrived"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "28,9 %",
+       "fr": "28,9 %",
+       "en": "28.9%"
+      },
+      "text": {
+       "de": "Füllstand im Stausee Mare-aux-Vacoas am 27. Dezember",
+       "fr": "niveau du réservoir de Mare-aux-Vacoas le 27 décembre",
+       "en": "level of the Mare-aux-Vacoas reservoir on 27 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand der Stauseen am 27. Dezember",
+       "fr": "Niveau des réservoirs le 27 décembre",
+       "en": "Reservoir levels on 27 December"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "28,9 %",
+        "fr": "28,9 %",
+        "en": "28.9%"
+       },
+       "text": {
+        "de": "Füllstand im Stausee Mare-aux-Vacoas am 27. Dezember",
+        "fr": "niveau du réservoir de Mare-aux-Vacoas le 27 décembre",
+        "en": "level of the Mare-aux-Vacoas reservoir on 27 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 28.9,
+        "hervor": true,
+        "label": {
+         "de": "Mare-aux-Vacoas",
+         "fr": "Mare-aux-Vacoas",
+         "en": "Mare-aux-Vacoas"
+        }
+       },
+       {
+        "wert": 39.8,
+        "label": {
+         "de": "Alle Stauseen",
+         "fr": "Tous les réservoirs",
+         "en": "All reservoirs"
+        }
+       },
+       {
+        "wert": 65.8,
+        "label": {
+         "de": "Alle, vor einem Jahr",
+         "fr": "Tous, il y a un an",
+         "en": "All, a year ago"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "MBC"
+     }
+    },
     {
      "zeit": "2026-12-26T12:40:41+04:00",
      "nurDatum": false,
@@ -9890,10 +10164,11 @@
     }
    ],
    "warTop": true,
-   "topSeit": "2026-12-24T06:10:00+04:00",
+   "topSeit": "2026-12-27T21:36:00+04:00",
    "dossier": "wasserversorgung",
    "gewicht": 5,
-   "ort": "Mauritius"
+   "ort": "Mauritius",
+   "top": true
   },
   {
    "id": "wirtschaftsstandort",
@@ -18849,10 +19124,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-27T17:21:00+04:00",
-  "de": "Eine Störung im Umspannwerk Wooton hat am Sonntag Tausende Haushalte vom Strom abgeschnitten, unter anderem in Vacoas, Curepipe und Rose-Belle. Am Montag bleibt es heiß, mit bis zu 35 Grad an der Küste und hohen Wellen auf dem Meer. Zwei neue Pumpen am Fluss Tamarin sollen rund 150.000 Menschen besser mit Wasser versorgen.",
-  "fr": "Une panne à la sous-station de Wooton a privé de courant des milliers de foyers dimanche, notamment à Vacoas, Curepipe et Rose-Belle. Il fera encore chaud lundi, avec jusqu’à 35 °C sur le littoral et une forte houle en mer. Deux nouvelles pompes à Rivière Tamarin doivent améliorer l’alimentation en eau de quelque 150 000 habitants.",
-  "en": "A fault at the Wooton substation cut power to thousands of homes on Sunday, including in Vacoas, Curepipe and Rose-Belle. It stays hot on Monday, with up to 35°C on the coast and high swells at sea. Two new pumps at Rivière Tamarin are to improve the water supply for about 150,000 people."
+  "zeit": "2026-12-27T21:36:00+04:00",
+  "de": "Der größte Stausee Mare-aux-Vacoas ist nur noch zu 28,9 Prozent gefüllt, der zweitniedrigste Stand seit 29 Jahren. Nach der Störung im Umspannwerk Wooton haben alle betroffenen Haushalte wieder Strom. Am Montag bleibt es heiß, mit bis zu 35 Grad an der Küste und hohen Wellen auf dem Meer.",
+  "fr": "Le plus grand réservoir, Mare-aux-Vacoas, n’est plus rempli qu’à 28,9 %, le deuxième niveau le plus bas en 29 ans. Après la panne à la sous-station de Wooton, tous les foyers touchés ont retrouvé l’électricité. Il fera encore chaud lundi, avec jusqu’à 35 °C sur le littoral et une forte houle en mer.",
+  "en": "The largest reservoir, Mare-aux-Vacoas, is only 28.9% full, the second-lowest level in 29 years. All homes affected by the fault at the Wooton substation have power again. It stays hot on Monday, with up to 35°C on the coast and high swells at sea."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
