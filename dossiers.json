@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-28T16:25:00+04:00",
+ "stand": "2026-12-28T18:20:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -5477,20 +5477,488 @@
      "fr": "/bilder/lernvideo-inflation-short-fr.jpg"
     }
    }
-  }
- ],
- "vorschlaege": [
+  },
   {
    "id": "tourismus",
-   "titel": "Tourismus",
    "rubrik": "wirtschaft",
-   "grund": "Ankünfte, Einnahmen und neue Flugverbindungen kommen in den Meldungen regelmäßig vor; Statistics Mauritius veröffentlicht die Zahlen monatlich und zum Jahresende.",
+   "stand": "2026-12-28T18:20:00+04:00",
+   "titel": {
+    "de": "Tourismus auf Mauritius",
+    "fr": "Le tourisme à Maurice",
+    "en": "Tourism in Mauritius"
+   },
+   "kurz": {
+    "de": "Der Tourismus ist einer der wichtigsten Devisenbringer von Mauritius: 2025 kamen 1.436.250 Gäste und die Einnahmen lagen bei rund 103 Milliarden Rupien. Bis zum 15. Dezember 2026 wurden 1,39 Millionen Ankünfte gezählt, 3,8 Prozent mehr als im Vorjahreszeitraum. Offen ist, ob die Insel die erwarteten knapp 1,5 Millionen erreicht.",
+    "fr": "Le tourisme est l'une des principales sources de devises de Maurice : en 2025, l'île a reçu 1 436 250 visiteurs pour environ Rs 103 milliards de recettes. Au 15 décembre 2026, 1,39 million d'arrivées étaient enregistrées, soit 3,8 % de plus qu'un an plus tôt. Reste à voir si le pays atteindra les près de 1,5 million attendus.",
+    "en": "Tourism is one of the main sources of foreign currency for Mauritius: in 2025 the island received 1,436,250 visitors and about Rs 103 billion in receipts. By 15 December 2026, 1.39 million arrivals had been counted, 3.8% more than a year earlier. It remains to be seen whether the expected figure of nearly 1.5 million will be reached."
+   },
+   "warum": {
+    "de": "Vom Tourismus leben Hotels und Restaurants, aber auch Händler, Fahrer und viele kleine Anbieter. Nach der Ausgabenbefragung des Statistikamts gab ein Gast 2025 im Schnitt rund 74.200 Rupien aus, 2024 waren es 71.000.\n\nDas Geschäft ist zugleich verletzlich. Fast alle Gäste kommen mit dem Flugzeug, und Krisen weit weg wirken rasch bis auf die Insel. Wasserknappheit, Küstenerosion und Kosten beschäftigen die Branche zusätzlich.",
+    "fr": "Le tourisme fait vivre les hôtels et les restaurants, mais aussi des commerçants, des chauffeurs et de nombreux petits prestataires. Selon l'enquête de Statistics Mauritius sur les dépenses, un touriste a dépensé en moyenne environ Rs 74 200 en 2025, contre Rs 71 000 en 2024.\n\nL'activité reste aussi vulnérable. La quasi-totalité des visiteurs arrivent par avion et des crises lointaines se répercutent vite sur l'île. La pénurie d'eau, l'érosion des côtes et les coûts préoccupent en outre le secteur.",
+    "en": "Tourism supports hotels and restaurants, but also traders, drivers and many small operators. According to Statistics Mauritius’s expenditure survey, the average tourist spent about Rs 74,200 in 2025, up from Rs 71,000 in 2024.\n\nThe business is also vulnerable. Almost all visitors arrive by air, and crises far away are quickly felt on the island. Water shortages, coastal erosion and costs are further concerns for the industry."
+   },
+   "entwicklung": {
+    "de": "Nach der Pandemie erholte sich der Tourismus schnell: von 997.290 Ankünften 2022 über 1.295.410 im Jahr 2023 und 1.382.177 im Jahr 2024 auf 1.436.250 im Jahr 2025. 2025 überschritten die Einnahmen laut Zentralbankzahlen erstmals 100 Milliarden Rupien.\n\n2026 verlief ungleichmäßig. Der Konflikt im Nahen Osten ab Ende Februar störte Flugverbindungen, das zweite Quartal war schwächer, ab Juli stiegen die Zahlen wieder. Die Werbung wurde stärker auf nähere Märkte wie Indien, Südafrika und La Réunion ausgerichtet. In der ersten Dezemberhälfte kamen allerdings 3,4 Prozent weniger Gäste als ein Jahr zuvor.\n\nDie Einnahmen wuchsen kräftiger als die Ankünfte: Von Januar bis Oktober 2026 waren es 94,5 Milliarden Rupien, 16,4 Prozent mehr. Der Präsident des Hotelverbands AHRIM mahnt, dabei Wechselkurs und Kosten mitzurechnen.\n\nFür die nächsten Jahre arbeitet das Tourismusministerium an einem Aktionsplan 2026–31, der sich auf ein Zehnjahreskonzept der Weltbank stützt. Kultur, Erbe und Ausflüge ins Inselinnere sollen mehr Gewicht bekommen. Neue Verbindungen wie die erste Direktlandung aus Usbekistan am 26. Dezember sollen die Herkunftsmärkte verbreitern.",
+    "fr": "Après la pandémie, le tourisme s'est vite redressé : de 997 290 arrivées en 2022 à 1 295 410 en 2023, 1 382 177 en 2024 et 1 436 250 en 2025. En 2025, les recettes ont dépassé pour la première fois les Rs 100 milliards, selon les chiffres de la Banque de Maurice.\n\nL'année 2026 a été irrégulière. Le conflit au Moyen-Orient, à partir de fin février, a perturbé les liaisons aériennes ; le deuxième trimestre a été plus faible et les arrivées sont reparties à la hausse dès juillet. La promotion s'est davantage tournée vers des marchés proches comme l'Inde, l'Afrique du Sud et La Réunion. La première quinzaine de décembre a toutefois enregistré un recul de 3,4 %.\n\nLes recettes ont progressé plus vite que les arrivées : Rs 94,5 milliards de janvier à octobre 2026, en hausse de 16,4 %. Le président de l'AHRIM, l'association des hôteliers, invite à tenir compte du taux de change et des coûts.\n\nPour la suite, le ministère du Tourisme prépare un plan d'action 2026-31 appuyé sur un schéma directeur sur dix ans de la Banque mondiale. La culture, le patrimoine et le tourisme à l'intérieur de l'île doivent prendre plus de place. De nouvelles liaisons, comme le premier vol direct venu d'Ouzbékistan le 26 décembre, doivent élargir les marchés.",
+    "en": "After the pandemic tourism recovered quickly: from 997,290 arrivals in 2022 to 1,295,410 in 2023, 1,382,177 in 2024 and 1,436,250 in 2025. In 2025 receipts passed Rs 100 billion for the first time, according to Bank of Mauritius figures.\n\n2026 was uneven. The conflict in the Middle East from late February disrupted flights, the second quarter was weaker and numbers rose again from July. Promotion shifted more towards nearer markets such as India, South Africa and Reunion. The first half of December, however, saw 3.4% fewer visitors than a year earlier.\n\nReceipts grew faster than arrivals: Rs 94.5 billion from January to October 2026, up 16.4%. The president of the hotel association AHRIM cautions that the exchange rate and costs need to be taken into account.\n\nLooking ahead, the tourism ministry is preparing a 2026–31 action plan building on a ten-year World Bank blueprint. Culture, heritage and inland tourism are to carry more weight. New links such as the first direct flight from Uzbekistan on 26 December are meant to broaden the source markets."
+   },
+   "chronik": [
+    {
+     "datum": "2022",
+     "datumI18n": {
+      "fr": "2022",
+      "en": "2022"
+     },
+     "text": {
+      "de": "997.290 Touristen kommen im Jahr der Wiedereröffnung.",
+      "fr": "997 290 touristes visitent l'île, l'année de la reprise.",
+      "en": "997,290 tourists visit in the year of recovery."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/Digests/Tourism/Digest_Tourism_Yr25_290926.xlsx"
+    },
+    {
+     "datum": "2023",
+     "datumI18n": {
+      "fr": "2023",
+      "en": "2023"
+     },
+     "text": {
+      "de": "1.295.410 Ankünfte.",
+      "fr": "1 295 410 arrivées.",
+      "en": "1,295,410 arrivals."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/Digests/Tourism/Digest_Tourism_Yr25_290926.xlsx"
+    },
+    {
+     "datum": "2024",
+     "datumI18n": {
+      "fr": "2024",
+      "en": "2024"
+     },
+     "text": {
+      "de": "1.382.177 Ankünfte.",
+      "fr": "1 382 177 arrivées.",
+      "en": "1,382,177 arrivals."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/Digests/Tourism/Digest_Tourism_Yr25_290926.xlsx"
+    },
+    {
+     "datum": "2025",
+     "datumI18n": {
+      "fr": "2025",
+      "en": "2025"
+     },
+     "text": {
+      "de": "1.436.250 Ankünfte und rund 103,3 Milliarden Rupien Einnahmen, ein Rekord.",
+      "fr": "1 436 250 arrivées et environ Rs 103,3 milliards de recettes, un record.",
+      "en": "1,436,250 arrivals and about Rs 103.3 billion in receipts, a record."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/economie/recettes-touristiques-rs-1033-milliards-un-record-historique/698726/"
+    },
+    {
+     "datum": "Feb. 2026",
+     "datumI18n": {
+      "fr": "févr. 2026",
+      "en": "Feb 2026"
+     },
+     "text": {
+      "de": "Der Konflikt im Nahen Osten beginnt am 28. Februar und stört den Flugverkehr; die Werbung richtet sich stärker auf nähere Märkte.",
+      "fr": "Le conflit au Moyen-Orient, déclenché le 28 février, perturbe le trafic aérien ; la promotion se recentre sur des marchés plus proches.",
+      "en": "The Middle East conflict that began on 28 February disrupts air traffic; promotion shifts to nearer markets."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/economie/tourisme-plan-daction-un-nouveau-cap-pour-accroitre-la-competitivite-de-maurice/724527/"
+    },
+    {
+     "datum": "11. Nov. 2026",
+     "datumI18n": {
+      "fr": "11 nov. 2026",
+      "en": "11 Nov 2026"
+     },
+     "text": {
+      "de": "Bei der Jahresversammlung der AHRIM geht es um Rekordaussichten, Kosten, Wasser und Strände.",
+      "fr": "L'assemblée générale de l'AHRIM aborde les records en vue, les coûts, l'eau et les plages.",
+      "en": "The AHRIM annual meeting discusses possible records, costs, water and beaches."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/societe/lag-de-lahrim-tourisme-des-records-en-vue-mais-des-defis-pressants-pour-lhotellerie/723328/"
+    },
+    {
+     "datum": "1. Dez. 2026",
+     "datumI18n": {
+      "fr": "1 déc. 2026",
+      "en": "1 Dec 2026"
+     },
+     "text": {
+      "de": "Das Ministerium berät den Entwurf des Aktionsplans 2026–31.",
+      "fr": "Le ministère soumet à consultation le projet de plan d'action 2026-31.",
+      "en": "The ministry consults on the draft 2026–31 action plan."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/economie/tourisme-plan-daction-un-nouveau-cap-pour-accroitre-la-competitivite-de-maurice/724527/"
+    },
+    {
+     "datum": "Jan.–Nov. 2026",
+     "datumI18n": {
+      "fr": "janv.-nov. 2026",
+      "en": "Jan–Nov 2026"
+     },
+     "text": {
+      "de": "1.328.369 Ankünfte, 4,2 Prozent mehr als im Vorjahreszeitraum.",
+      "fr": "1 328 369 arrivées, en hausse de 4,2 % sur un an.",
+      "en": "1,328,369 arrivals, up 4.2% year on year."
+     },
+     "quelle": "https://www.lemauricien.com/le-mauricien/arrivees-touristiques-le-cap-des-13-million-de-visiteurs-franchi/725309/"
+    },
+    {
+     "datum": "26. Dez. 2026",
+     "datumI18n": {
+      "fr": "26 déc. 2026",
+      "en": "26 Dec 2026"
+     },
+     "text": {
+      "de": "Erster Direktflug aus Taschkent mit Uzbekistan Airways.",
+      "fr": "Premier vol direct depuis Tachkent avec Uzbekistan Airways.",
+      "en": "First direct flight from Tashkent with Uzbekistan Airways."
+     },
+     "quelle": "https://defimedia.info/aviation-maurice-ouvre-une-nouvelle-porte-vers-lasie-centrale"
+    }
+   ],
+   "akteure": [
+    {
+     "name": {
+      "de": "Richard Duval, Tourismusminister",
+      "fr": "Richard Duval, ministre du Tourisme",
+      "en": "Richard Duval, Tourism Minister"
+     },
+     "position": {
+      "de": "Will einen „Plan B“ für Krisen, mehr Wertschöpfung im Land und bessere Bezahlung in den Hotels; die Qualität soll mehr zählen als die Zahl der Ankünfte.",
+      "fr": "Veut un « plan B » face aux crises, davantage de retombées pour le pays et de meilleurs salaires dans les hôtels ; la qualité doit compter plus que le nombre d'arrivées.",
+      "en": "Wants a “plan B” for crises, more of the value to stay in the country and better pay in hotels; quality should count for more than arrival numbers."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/economie/tourisme-plan-daction-un-nouveau-cap-pour-accroitre-la-competitivite-de-maurice/724527/"
+    },
+    {
+     "name": {
+      "de": "AHRIM, Verband der Hotels und Restaurants",
+      "fr": "AHRIM, association des hôteliers et restaurateurs",
+      "en": "AHRIM, hotel and restaurant association"
+     },
+     "position": {
+      "de": "Fordert berechenbare Regeln bei Abgaben und Reinvestitionen, will informelle Unterkünfte erfasst und reguliert sehen und kündigt eine Selbstverpflichtung zum Wassersparen an.",
+      "fr": "Demande un cadre prévisible pour les prélèvements et le réinvestissement, veut un recensement et un encadrement de l'hébergement informel et prépare un engagement sur l'eau.",
+      "en": "Seeks predictable rules on levies and reinvestment, wants informal accommodation recorded and regulated, and is preparing a water-saving pledge."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/societe/lag-de-lahrim-tourisme-des-records-en-vue-mais-des-defis-pressants-pour-lhotellerie/723328/"
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "1.436.250",
+      "fr": "1 436 250",
+      "en": "1,436,250"
+     },
+     "text": {
+      "de": "Touristenankünfte 2025.",
+      "fr": "Arrivées de touristes en 2025.",
+      "en": "Tourist arrivals in 2025."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/Digests/Tourism/Digest_Tourism_Yr25_290926.xlsx"
+    },
+    {
+     "wert": {
+      "de": "Rs 103,3 Mrd.",
+      "fr": "Rs 103,3 milliards",
+      "en": "Rs 103.3 billion"
+     },
+     "text": {
+      "de": "Einnahmen aus dem Tourismus 2025.",
+      "fr": "Recettes touristiques en 2025.",
+      "en": "Tourism receipts in 2025."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/economie/recettes-touristiques-rs-1033-milliards-un-record-historique/698726/"
+    },
+    {
+     "wert": {
+      "de": "1.392.402",
+      "fr": "1 392 402",
+      "en": "1,392,402"
+     },
+     "text": {
+      "de": "Ankünfte vom 1. Januar bis 15. Dezember 2026.",
+      "fr": "Arrivées du 1er janvier au 15 décembre 2026.",
+      "en": "Arrivals from 1 January to 15 December 2026."
+     },
+     "quelle": "https://defimedia.info/tourisme-maurice-franchit-le-cap-des-139-million-darrivees-au-15-decembre"
+    },
+    {
+     "wert": {
+      "de": "Rs 94,5 Mrd.",
+      "fr": "Rs 94,5 milliards",
+      "en": "Rs 94.5 billion"
+     },
+     "text": {
+      "de": "Einnahmen Januar bis Oktober 2026.",
+      "fr": "Recettes de janvier à octobre 2026.",
+      "en": "Receipts from January to October 2026."
+     },
+     "quelle": "https://newsmoris.com/mauritius-tourism-receipts-surge-16-4-to-rs-94-52-billion-in-first-10-months-of-2026/"
+    },
+    {
+     "wert": {
+      "de": "Rs 74.200",
+      "fr": "Rs 74 200",
+      "en": "Rs 74,200"
+     },
+     "text": {
+      "de": "Durchschnittliche Ausgaben je Gast 2025.",
+      "fr": "Dépense moyenne par touriste en 2025.",
+      "en": "Average spending per tourist in 2025."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/By_Subject/Tourism/SIT/2025/SIT_Yr25_310726.pdf"
+    },
+    {
+     "wert": {
+      "de": "1.495.000",
+      "fr": "1 495 000",
+      "en": "1,495,000"
+     },
+     "text": {
+      "de": "Vom Statistikamt für 2026 erwartete Ankünfte.",
+      "fr": "Arrivées attendues en 2026 par Statistics Mauritius.",
+      "en": "Arrivals Statistics Mauritius expects for 2026."
+     },
+     "quelle": "https://www.lemauricien.com/le-mauricien/economie-previsions-de-statistics-mauritius-ralentissement-a-3-de-la-croissance-en-2026/726504/"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Ankünfte",
+      "fr": "arrivées",
+      "en": "arrivals"
+     },
+     "titel": {
+      "de": "Touristenankünfte pro Jahr",
+      "fr": "Arrivées touristiques par an",
+      "en": "Tourist arrivals per year"
+     },
+     "werte": [
+      {
+       "wert": 997290,
+       "label": {
+        "de": "2022",
+        "fr": "2022",
+        "en": "2022"
+       }
+      },
+      {
+       "wert": 1295410,
+       "label": {
+        "de": "2023",
+        "fr": "2023",
+        "en": "2023"
+       }
+      },
+      {
+       "wert": 1382177,
+       "label": {
+        "de": "2024",
+        "fr": "2024",
+        "en": "2024"
+       }
+      },
+      {
+       "wert": 1436250,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       },
+       "hervor": true
+      }
+     ],
+     "quelle": "Statistics Mauritius"
+    },
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Mrd. Rs",
+      "fr": "milliards de Rs",
+      "en": "billion Rs"
+     },
+     "titel": {
+      "de": "Einnahmen Januar bis Oktober",
+      "fr": "Recettes de janvier à octobre",
+      "en": "Receipts January to October"
+     },
+     "werte": [
+      {
+       "wert": 81.18,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       }
+      },
+      {
+       "wert": 94.52,
+       "label": {
+        "de": "2026",
+        "fr": "2026",
+        "en": "2026"
+       },
+       "hervor": true
+      }
+     ],
+     "quelle": "News Moris (nach Défi Media)"
+    },
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Ankünfte",
+      "fr": "arrivées",
+      "en": "arrivals"
+     },
+     "titel": {
+      "de": "Wichtigste Märkte bis 15. Dezember 2026",
+      "fr": "Principaux marchés au 15 décembre 2026",
+      "en": "Top markets to 15 December 2026"
+     },
+     "werte": [
+      {
+       "wert": 318880,
+       "label": {
+        "de": "Frankreich",
+        "fr": "France",
+        "en": "France"
+       },
+       "hervor": true
+      },
+      {
+       "wert": 135789,
+       "label": {
+        "de": "Großbritannien",
+        "fr": "Royaume-Uni",
+        "en": "United Kingdom"
+       }
+      },
+      {
+       "wert": 129528,
+       "label": {
+        "de": "Deutschland",
+        "fr": "Allemagne",
+        "en": "Germany"
+       }
+      },
+      {
+       "wert": 123690,
+       "label": {
+        "de": "La Réunion",
+        "fr": "La Réunion",
+        "en": "Reunion"
+       }
+      },
+      {
+       "wert": 108056,
+       "label": {
+        "de": "Südafrika",
+        "fr": "Afrique du Sud",
+        "en": "South Africa"
+       }
+      }
+     ],
+     "quelle": "Statistics Mauritius (laut Defimedia)"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Wie viele Gäste werden es 2026 am Ende? Die Jahreszahl dürfte im Januar 2027 vorliegen; Minister Duval sprach Anfang Dezember von etwa 1,48 Millionen.",
+     "fr": "Combien de visiteurs au total en 2026 ? Le bilan annuel est attendu en janvier 2027 ; début décembre, le ministre Duval évoquait environ 1,48 million.",
+     "en": "How many visitors will 2026 bring in total? The annual figure should be available in January 2027; in early December Minister Duval spoke of about 1.48 million."
+    },
+    {
+     "de": "Wann legt das Ministerium den fertigen Aktionsplan 2026–31 vor?",
+     "fr": "Quand le ministère publiera-t-il le plan d'action 2026-31 définitif ?",
+     "en": "When will the ministry publish the final 2026–31 action plan?"
+    },
+    {
+     "de": "Kommt die ab Juni 2027 geplante wöchentliche Verbindung aus Usbekistan?",
+     "fr": "La liaison hebdomadaire avec l'Ouzbékistan, prévue à partir de juin 2027, verra-t-elle le jour ?",
+     "en": "Will the weekly link with Uzbekistan planned from June 2027 materialise?"
+    },
+    {
+     "de": "Wie wirken sich Dürre und Stromengpässe vom Dezember auf Hotels und Gäste aus?",
+     "fr": "Quel sera l’effet de la sécheresse et des tensions électriques de décembre sur les hôtels et les visiteurs ?",
+     "en": "How will the December drought and power constraints affect hotels and visitors?"
+    }
+   ],
    "themen": [
     "tourismus-zahlen",
     "flug-usbekistan-mauritius"
    ],
-   "rhythmus": "jaehrlich",
-   "vorgeschlagen": "2026-12-28T17:22:00+04:00"
+   "stichworte": [
+    "Tourismus",
+    "Hotels",
+    "Ankünfte",
+    "AHRIM",
+    "MTPA",
+    "tourisme",
+    "arrivées",
+    "tourism",
+    "arrivals",
+    "Duval"
+   ],
+   "quellen": [
+    {
+     "name": "Statistics Mauritius: Digest of Tourism Statistics 2025",
+     "url": "https://statsmauritius.govmu.org/Documents/Statistics/Digests/Tourism/Digest_Tourism_Yr25_290926.xlsx"
+    },
+    {
+     "name": "Statistics Mauritius: Survey of Inbound Tourism 2025",
+     "url": "https://statsmauritius.govmu.org/Documents/Statistics/By_Subject/Tourism/SIT/2025/SIT_Yr25_310726.pdf"
+    },
+    {
+     "name": "Le Mauricien: recettes touristiques 2025",
+     "url": "https://www.lemauricien.com/actualites/economie/recettes-touristiques-rs-1033-milliards-un-record-historique/698726/"
+    },
+    {
+     "name": "News Moris: tourism receipts January–October 2026",
+     "url": "https://newsmoris.com/mauritius-tourism-receipts-surge-16-4-to-rs-94-52-billion-in-first-10-months-of-2026/"
+    },
+    {
+     "name": "Le Mauricien: arrivées à fin novembre 2026",
+     "url": "https://www.lemauricien.com/le-mauricien/arrivees-touristiques-le-cap-des-13-million-de-visiteurs-franchi/725309/"
+    },
+    {
+     "name": "Defimedia: arrivées au 15 décembre 2026",
+     "url": "https://defimedia.info/tourisme-maurice-franchit-le-cap-des-139-million-darrivees-au-15-decembre"
+    },
+    {
+     "name": "Le Mauricien: assemblée générale de l’AHRIM",
+     "url": "https://www.lemauricien.com/actualites/societe/lag-de-lahrim-tourisme-des-records-en-vue-mais-des-defis-pressants-pour-lhotellerie/723328/"
+    },
+    {
+     "name": "Defimedia: Richard Duval appelle à un plan B",
+     "url": "https://defimedia.info/tourisme-richard-duval-appelle-un-plan-b-face-aux-crises-internationales"
+    },
+    {
+     "name": "Le Mauricien: plan d’action 2026-31",
+     "url": "https://www.lemauricien.com/actualites/economie/tourisme-plan-daction-un-nouveau-cap-pour-accroitre-la-competitivite-de-maurice/724527/"
+    },
+    {
+     "name": "Le Mauricien: prévisions de Statistics Mauritius",
+     "url": "https://www.lemauricien.com/le-mauricien/economie-previsions-de-statistics-mauritius-ralentissement-a-3-de-la-croissance-en-2026/726504/"
+    },
+    {
+     "name": "Defimedia: premier vol direct d’Uzbekistan Airways",
+     "url": "https://defimedia.info/aviation-maurice-ouvre-une-nouvelle-porte-vers-lasie-centrale"
+    },
+    {
+     "name": "Defimedia: liaison Ouzbékistan-Maurice",
+     "url": "https://defimedia.info/tourisme-ouzbekistan-maurice-une-premiere-liaison-aerienne-directe-lancee-le-26-decembre"
+    }
+   ]
   }
- ]
+ ],
+ "vorschlaege": []
 }
