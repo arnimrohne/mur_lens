@@ -1,8 +1,80 @@
 {
  "schema": 1,
- "stand": "2026-12-27T21:36:00+04:00",
- "laeufe": 184,
+ "stand": "2026-12-28T06:06:00+04:00",
+ "laeufe": 185,
  "topics": [
+  {
+   "id": "boerse-rekord-dezember-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Börse von Mauritius erreicht neue Höchststände",
+   "status": "aktiv",
+   "erstellt": "2026-12-25T12:00:00+04:00",
+   "aktualisiert": "2026-12-25T12:00:00+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-25T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Börse von Mauritius erreicht neue Höchststände",
+     "text": "Die Aktienkurse auf Mauritius sind in der Weihnachtswoche weiter gestiegen. Der Leitindex SEMDEX legte um 2,24 Prozent auf 2.305,96 Punkte zu. Zwei Indizes, die auch Dividenden einrechnen, erreichten am Mittwoch Rekorde.\n\nVon 62 Wertpapieren gewannen 28, acht verloren. Alle Firmen am Hauptmarkt sind zusammen 326,3 Milliarden Rupien wert.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612250219.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Bourse de Maurice atteint de nouveaux sommets",
+       "text": "Les cours ont encore progressé à la Bourse de Maurice durant la semaine de Noël. L’indice SEMDEX a gagné 2,24 %, à 2 305,96 points. Deux indices qui intègrent aussi les dividendes ont atteint des records mercredi.\n\nSur 62 titres, 28 ont monté et huit ont baissé. Les sociétés du marché officiel valent ensemble Rs 326,3 milliards."
+      },
+      "en": {
+       "titel": "Mauritius stock exchange reaches new highs",
+       "text": "Share prices in Mauritius rose further in Christmas week. The SEMDEX index gained 2.24% to 2,305.96 points. Two indices that also include dividends reached record highs on Wednesday.\n\nOf 62 securities, 28 rose and eight fell. Companies on the official market are together worth Rs 326.3 billion."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "An der Börse von Mauritius sind die Kurse in der Weihnachtswoche weiter gestiegen. Der Leitindex gewann gut 2 Prozent. Zwei andere Indizes erreichten sogar Rekorde. Die Firmen am Hauptmarkt sind zusammen 326,3 Milliarden Rupien wert.",
+       "stichpunkte": [
+        "SEMDEX steigt um 2,24 % auf 2.305,96 Punkte",
+        "28 Werte im Plus, 8 im Minus",
+        "Börsenwert am Hauptmarkt: Rs 326,3 Milliarden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À la Bourse de Maurice, les cours ont encore monté durant la semaine de Noël. L’indice principal a gagné un peu plus de 2 pour cent. Deux autres indices ont même atteint des records. Les sociétés du marché officiel valent ensemble 326,3 milliards de roupies.",
+       "stichpunkte": [
+        "SEMDEX : +2,24 %, à 2 305,96 points",
+        "28 titres en hausse, 8 en baisse",
+        "Capitalisation : Rs 326,3 milliards"
+       ]
+      },
+      "en": {
+       "sprechtext": "Share prices on the Mauritius stock exchange rose further in Christmas week. The main index gained just over 2 per cent. Two other indices even reached record highs. Companies on the official market are together worth 326.3 billion rupees.",
+       "stichpunkte": [
+        "SEMDEX up 2.24% to 2,305.96 points",
+        "28 securities up, 8 down",
+        "Official market value: Rs 326.3 billion"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "+2,24 %",
+       "fr": "+2,24 %",
+       "en": "+2.24%"
+      },
+      "text": {
+       "de": "gewann der Leitindex SEMDEX in der Weihnachtswoche",
+       "fr": "pour l’indice SEMDEX durant la semaine de Noël",
+       "en": "gain of the SEMDEX share index in Christmas week"
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "illegales-gluecksspiel-bois-cheri",
    "rubrik": "justiz",
@@ -1709,7 +1781,7 @@
    "id": "casela-gepard-angriff",
    "rubrik": "alltag",
    "titel": "Nach Gepardenangriff im Casela-Park: Aktivitäten für drei Monate gestoppt",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T22:05:00+04:00",
    "aktualisiert": "2026-12-24T22:05:00+04:00",
    "ort": "Cascavelle",
@@ -3033,7 +3105,7 @@
    "id": "arbeitslosigkeit-q3-2026",
    "rubrik": "wirtschaft",
    "titel": "Arbeitslose: Drei Viertel haben Berufserfahrung, Arbeitswoche wird kürzer",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T11:25:00+04:00",
    "aktualisiert": "2026-12-25T05:00:00+04:00",
    "ort": "Mauritius",
@@ -17224,13 +17296,76 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Montag weiter bis 35 Grad, raue See mit hohen Wellen",
+   "titel": "Montag bis 35 Grad, Seegang lässt in der Nacht nach",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-27T16:30:00+04:00",
+   "aktualisiert": "2026-12-28T04:30:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-28T04:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Montag bis 35 Grad, Seegang lässt in der Nacht nach",
+     "text": "Am 28. Dezember bleibt es auf Mauritius warm: 32 bis 35 Grad an der Küste, 28 bis 30 Grad im Hochland. Das sind rund 2 Grad mehr als üblich. Vormittags sind im Osten und im Hochland einzelne Schauer möglich, nachmittags ganz im Westen.\n\nDie See ist noch rau, mit Wellen von etwa 2,50 Metern. In der Nacht beruhigt sie sich allmählich. Bis zum Nachmittag rät der Wetterdienst von Fahrten aufs offene Meer ab.",
+     "quellen": [
+      {
+       "name": "Mauritius Meteorological Services",
+       "url": "https://metservice.intnet.mu/forecast-bulletin-english-mauritius.php"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Lundi jusqu’à 35 °C, la mer se calmera dans la nuit",
+       "text": "Le 28 décembre, il fait toujours chaud à Maurice : de 32 à 35 °C sur le littoral et de 28 à 30 °C sur les hauteurs, soit environ 2 °C de plus que la normale. Quelques averses sont possibles le matin dans l’Est et sur le plateau central, puis l’après-midi dans l’extrême ouest.\n\nLa mer reste forte, avec une houle d’environ 2,50 mètres. Elle se calmera peu à peu durant la nuit. La météo déconseille les sorties au large jusque dans l’après-midi."
+      },
+      "en": {
+       "titel": "Up to 35°C on Monday, seas to ease overnight",
+       "text": "It stays warm in Mauritius on 28 December: 32 to 35°C on the coast and 28 to 30°C on the high ground, around 2°C more than usual. Occasional showers are possible in the east and on the central plateau in the morning, and in the far west in the afternoon.\n\nSeas are still rough, with swells of about 2.5 metres, but will gradually ease overnight. The weather service advises against trips to the open sea until the afternoon."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius werden am Montag wieder bis zu 35 Grad erwartet. Am Vormittag kann es im Osten und im Hochland kurz regnen. Das Meer ist noch rau, beruhigt sich aber in der Nacht. Bis zum Nachmittag sollte niemand aufs offene Meer fahren. Zuvor hatten Fachleute erklärt, dass solche Hitze häufiger werden dürfte.",
+       "stichpunkte": [
+        "Küste 32 bis 35 °C, Hochland 28 bis 30 °C",
+        "Einzelne Schauer, vormittags im Osten",
+        "Bis zum Nachmittag nicht aufs offene Meer",
+        "Seegang lässt in der Nacht nach"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Jusqu’à 35 degrés sont de nouveau attendus lundi à Maurice. Le matin, de courtes averses sont possibles dans l’Est et sur les hauteurs. La mer est encore forte, mais se calmera dans la nuit. Les sorties au large sont déconseillées jusque dans l’après-midi. Auparavant, des experts avaient expliqué que de telles chaleurs devraient devenir plus fréquentes.",
+       "stichpunkte": [
+        "Littoral 32 à 35 °C, plateau 28 à 30 °C",
+        "Averses isolées, le matin dans l’Est",
+        "Pas de sortie au large jusque dans l’après-midi",
+        "La mer se calmera dans la nuit"
+       ]
+      },
+      "en": {
+       "sprechtext": "Up to 35 degrees is expected again in Mauritius on Monday. Brief showers are possible in the east and on the high ground in the morning. Seas are still rough but will ease overnight. Nobody should head for the open sea until the afternoon. Earlier, experts explained that heat like this is likely to become more common.",
+       "stichpunkte": [
+        "Coast 32 to 35°C, plateau 28 to 30°C",
+        "Isolated showers, in the east in the morning",
+        "Avoid the open sea until the afternoon",
+        "Seas easing overnight"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "35 °C",
+       "fr": "35 °C",
+       "en": "35°C"
+      },
+      "text": {
+       "de": "sind laut Wetterdienst am 28. Dezember an der Küste möglich",
+       "fr": "possibles sur le littoral le 28 décembre, selon la météo",
+       "en": "possible on the coast on 28 December, says the weather service"
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T16:30:00+04:00",
      "nurDatum": false,
@@ -19124,10 +19259,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-27T21:36:00+04:00",
-  "de": "Der größte Stausee Mare-aux-Vacoas ist nur noch zu 28,9 Prozent gefüllt, der zweitniedrigste Stand seit 29 Jahren. Nach der Störung im Umspannwerk Wooton haben alle betroffenen Haushalte wieder Strom. Am Montag bleibt es heiß, mit bis zu 35 Grad an der Küste und hohen Wellen auf dem Meer.",
-  "fr": "Le plus grand réservoir, Mare-aux-Vacoas, n’est plus rempli qu’à 28,9 %, le deuxième niveau le plus bas en 29 ans. Après la panne à la sous-station de Wooton, tous les foyers touchés ont retrouvé l’électricité. Il fera encore chaud lundi, avec jusqu’à 35 °C sur le littoral et une forte houle en mer.",
-  "en": "The largest reservoir, Mare-aux-Vacoas, is only 28.9% full, the second-lowest level in 29 years. All homes affected by the fault at the Wooton substation have power again. It stays hot on Monday, with up to 35°C on the coast and high swells at sea."
+  "zeit": "2026-12-28T06:06:00+04:00",
+  "de": "Der größte Stausee Mare-aux-Vacoas ist nur noch zu 28,9 Prozent gefüllt, der zweitniedrigste Stand seit 29 Jahren. Am Montag sind an der Küste wieder bis zu 35 Grad möglich, die raue See beruhigt sich in der Nacht. Nach der Störung im Umspannwerk Wooton haben alle betroffenen Haushalte wieder Strom.",
+  "fr": "Le plus grand réservoir, Mare-aux-Vacoas, n’est plus rempli qu’à 28,9 %, le deuxième niveau le plus bas en 29 ans. Jusqu’à 35 °C sont encore possibles lundi sur le littoral et la mer, forte, se calmera dans la nuit. Après la panne à la sous-station de Wooton, tous les foyers touchés ont retrouvé l’électricité.",
+  "en": "The largest reservoir, Mare-aux-Vacoas, is only 28.9% full, the second-lowest level in 29 years. Up to 35°C is possible again on the coast on Monday, and rough seas will ease overnight. All homes affected by the fault at the Wooton substation have power again."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
