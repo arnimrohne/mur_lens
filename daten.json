@@ -1,8 +1,197 @@
 {
  "schema": 1,
- "stand": "2026-12-28T09:38:00+04:00",
- "laeufe": 186,
+ "stand": "2026-12-28T11:37:00+04:00",
+ "laeufe": 187,
  "topics": [
+  {
+   "id": "wasserleitung-pierrefonds",
+   "rubrik": "umwelt",
+   "titel": "Pierrefonds: Feuer an Wasserleitung lässt Trinkwasser auslaufen",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T09:47:51+04:00",
+   "aktualisiert": "2026-12-28T09:47:51+04:00",
+   "ort": "Pierrefonds",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-28T09:47:51+04:00",
+     "nurDatum": false,
+     "titel": "Pierrefonds: Feuer an Wasserleitung lässt Trinkwasser auslaufen",
+     "text": "In Pierrefonds haben Unbekannte am 26. Dezember an einem Ventil der Wasserversorgung Feuer gelegt. Dadurch liefen nach Angaben der CWA 30.000 Liter Trinkwasser pro Stunde aus. Am Sonntag war der Schaden repariert.\n\nEs ist der zweite Vorfall dort in weniger als einer Woche. Die CWA hat bei der Polizei Anzeige erstattet und verurteilt die Tat, gerade während der langen Dürre.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/pierrefonds-deuxieme-acte-de-vandalisme-en-moins-dune-semaine-sur-les-installations-de-la-cwa"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Pierrefonds : un feu sur une vanne provoque une fuite d’eau potable",
+       "text": "À Pierrefonds, des inconnus ont mis le feu à une vanne du réseau d’eau le 26 décembre. Selon la CWA, 30 000 litres d’eau potable se sont écoulés chaque heure. La réparation a été terminée dimanche.\n\nC’est le deuxième incident au même endroit en moins d’une semaine. La CWA a porté plainte à la police et condamne cet acte, surtout en pleine sécheresse."
+      },
+      "en": {
+       "titel": "Pierrefonds: fire at water valve causes drinking water leak",
+       "text": "In Pierrefonds, unknown people set fire to a valve on the water network on 26 December. According to the CWA, 30,000 litres of drinking water leaked out every hour. The damage was repaired by Sunday.\n\nIt is the second incident there in less than a week. The CWA has reported it to the police and condemned the act, especially during the long drought."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Pierrefonds haben Unbekannte ein Ventil der Wasserversorgung in Brand gesetzt. Pro Stunde gingen 30.000 Liter Trinkwasser verloren. Inzwischen ist der Schaden repariert. Es war schon der zweite Vorfall dort in weniger als einer Woche. Der Versorger CWA hat die Polizei eingeschaltet.",
+       "stichpunkte": [
+        "30.000 Liter Trinkwasser pro Stunde verloren",
+        "Zweiter Vorfall in weniger als einer Woche",
+        "Schaden am 27. Dezember repariert",
+        "CWA erstattet Anzeige"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Pierrefonds, des inconnus ont mis le feu à une vanne du réseau d’eau. Chaque heure, 30 000 litres d’eau potable ont été perdus. La réparation est terminée. C’était déjà le deuxième incident au même endroit en moins d’une semaine. La CWA a saisi la police.",
+       "stichpunkte": [
+        "30 000 litres d’eau potable perdus par heure",
+        "Deuxième incident en moins d’une semaine",
+        "Réparation terminée le 27 décembre",
+        "La CWA a porté plainte"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Pierrefonds, unknown people set fire to a valve on the water network. Every hour, 30,000 litres of drinking water were lost. The damage has now been repaired. It was already the second incident there in less than a week. The supplier CWA has called in the police.",
+       "stichpunkte": [
+        "30,000 litres of drinking water lost per hour",
+        "Second incident in less than a week",
+        "Damage repaired on 27 December",
+        "CWA has filed a police report"
+       ]
+      }
+     }
+    }
+   ],
+   "dossier": "wasserversorgung"
+  },
+  {
+   "id": "jobs-exportbetriebe-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Exportbetriebe streichen in einem Jahr 2.709 Stellen",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T11:00:00+04:00",
+   "aktualisiert": "2026-12-28T11:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-28T11:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Exportbetriebe streichen in einem Jahr 2.709 Stellen",
+     "text": "Die Exportbetriebe auf Mauritius beschäftigen immer weniger Menschen. Ende September 2026 waren es 25.725, ein Jahr zuvor noch 28.434. Das ist ein Minus von 9,5 Prozent. Betroffen sind 1.434 einheimische und 1.275 ausländische Beschäftigte. Die meisten Stellen fielen in der Bekleidungsindustrie weg: 2.192.\n\nBeim Umsatz sieht es besser aus. Im dritten Quartal exportierten die Betriebe Waren für 11,24 Milliarden Rupien, 2,5 Prozent mehr als ein Jahr zuvor.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/exportations-2-709-emplois-perdus-dans-les-eoe-en-un-an/726583/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les entreprises exportatrices perdent 2 709 emplois en un an",
+       "text": "Les entreprises exportatrices de Maurice emploient de moins en moins de monde. Fin septembre 2026, elles comptaient 25 725 salariés, contre 28 434 un an plus tôt, soit une baisse de 9,5 %. Sont concernés 1 434 Mauriciens et 1 275 étrangers. L’habillement a perdu le plus de postes : 2 192.\n\nLes ventes se portent mieux. Au troisième trimestre, ces entreprises ont exporté pour Rs 11,24 milliards, soit 2,5 % de plus qu’un an auparavant."
+      },
+      "en": {
+       "titel": "Export companies shed 2,709 jobs in a year",
+       "text": "Export companies in Mauritius are employing fewer and fewer people. At the end of September 2026 they had 25,725 staff, down from 28,434 a year earlier, a fall of 9.5%. The losses affect 1,434 Mauritian and 1,275 foreign workers. Clothing manufacturers cut the most jobs: 2,192.\n\nSales look better. In the third quarter, the companies exported goods worth Rs 11.24 billion, 2.5% more than a year earlier."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Exportbetriebe auf Mauritius haben in einem Jahr rund 2.700 Stellen abgebaut. Fast jede zehnte Stelle fiel weg. Am stärksten trifft es die Bekleidungsindustrie. Einheimische und ausländische Beschäftigte sind ähnlich stark betroffen. Der Wert der Exporte ist trotzdem leicht gestiegen.",
+       "stichpunkte": [
+        "2.192 Stellen weniger in der Bekleidungsindustrie",
+        "Betroffen: 1.434 Einheimische, 1.275 Ausländer",
+        "Exporte im 3. Quartal: Rs 11,24 Milliarden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les entreprises exportatrices de Maurice ont perdu environ 2 700 emplois en un an. Près d’un poste sur dix a disparu. L’habillement est le plus touché. Les salariés mauriciens et étrangers sont concernés dans des proportions proches. La valeur des exportations a pourtant légèrement augmenté.",
+       "stichpunkte": [
+        "2 192 postes en moins dans l’habillement",
+        "Touchés : 1 434 Mauriciens et 1 275 étrangers",
+        "Exportations du 3e trimestre : Rs 11,24 milliards"
+       ]
+      },
+      "en": {
+       "sprechtext": "Export companies in Mauritius have cut around 2,700 jobs in a year. Almost one job in ten has gone. Clothing manufacturers are hardest hit. Mauritian and foreign workers are affected to a similar degree. Even so, the value of exports rose slightly.",
+       "stichpunkte": [
+        "2,192 fewer jobs in clothing manufacturing",
+        "Affected: 1,434 Mauritians, 1,275 foreigners",
+        "Third-quarter exports: Rs 11.24 billion"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "-9,5 %",
+       "fr": "-9,5 %",
+       "en": "-9.5%"
+      },
+      "text": {
+       "de": "Stellen in Exportbetrieben in einem Jahr, Stand September 2026",
+       "fr": "d’emplois dans les entreprises exportatrices en un an, sept. 2026",
+       "en": "jobs in export companies over one year, September 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Beschäftigte",
+       "fr": "salariés",
+       "en": "employees"
+      },
+      "titel": {
+       "de": "Beschäftigte in Exportbetrieben",
+       "fr": "Salariés des entreprises exportatrices",
+       "en": "Employees in export companies"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "-9,5 %",
+        "fr": "-9,5 %",
+        "en": "-9.5%"
+       },
+       "text": {
+        "de": "Stellen in Exportbetrieben in einem Jahr, Stand September 2026",
+        "fr": "d’emplois dans les entreprises exportatrices en un an, sept. 2026",
+        "en": "jobs in export companies over one year, September 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 28434,
+        "label": {
+         "de": "September 2025",
+         "fr": "Septembre 2025",
+         "en": "September 2025"
+        }
+       },
+       {
+        "wert": 26657,
+        "label": {
+         "de": "Juni 2026",
+         "fr": "Juin 2026",
+         "en": "June 2026"
+        }
+       },
+       {
+        "wert": 25725,
+        "hervor": true,
+        "label": {
+         "de": "September 2026",
+         "fr": "Septembre 2026",
+         "en": "September 2026"
+        }
+       }
+      ],
+      "quelle": "Le Mauricien"
+     }
+    }
+   ]
+  },
   {
    "id": "kreol-im-parlament",
    "rubrik": "politik",
@@ -1504,13 +1693,64 @@
   {
    "id": "cannabis-fracht-indien",
    "rubrik": "justiz",
-   "titel": "101 Kilo Cannabis: Drogen steckten in sieben Tischen",
+   "titel": "Cannabis in Tischen: Polizei vermutet gestohlene Identität des Empfängers",
    "status": "aktiv",
    "erstellt": "2026-12-25T11:50:00+04:00",
-   "aktualisiert": "2026-12-26T14:00:00+04:00",
+   "aktualisiert": "2026-12-28T11:29:00+04:00",
    "ort": "Baie-du-Tombeau",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-28T11:29:00+04:00",
+     "nurDatum": false,
+     "titel": "Cannabis in Tischen: Polizei vermutet gestohlene Identität des Empfängers",
+     "text": "Die Drogenpolizei ADSU geht davon aus, dass der angebliche Empfänger der sieben Tische nichts mit den 101,2 Kilo Cannabis zu tun hat. Seine Daten könnten von einer früheren Einfuhr stammen und ohne sein Wissen benutzt worden sein. Er bestreitet, die Tische bestellt zu haben.\n\nZwei Verdächtige wurden festgenommen: ein Zollvertreter und ein mutmaßlicher Vermittler. Nun suchen die Ermittler den Auftraggeber. Die Tische kamen nach diesem Bericht aus England.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/saisie-de-1012-kilos-de-cannabis-dissimules-dans-sept-tables-le-destinataire-presume-victime-dune"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Cannabis dans des tables : la police pense à une usurpation d’identité",
+       "text": "La brigade antidrogue ADSU pense que le destinataire indiqué pour les sept tables n’a rien à voir avec les 101,2 kg de cannabis. Ses données, recueillies lors d’une importation précédente, auraient été utilisées à son insu. Il nie avoir commandé ces meubles.\n\nDeux suspects ont été arrêtés : un courtier en douane et un intermédiaire présumé. Les enquêteurs recherchent maintenant le commanditaire. Selon cet article, les tables venaient d’Angleterre."
+      },
+      "en": {
+       "titel": "Cannabis in tables: police suspect recipient’s identity was stolen",
+       "text": "The drug squad ADSU believes that the named recipient of the seven tables had nothing to do with the 101.2 kilos of cannabis. His details, taken from an earlier import, may have been used without his knowledge. He denies ordering the tables.\n\nTwo suspects have been arrested: a customs broker and an alleged go-between. Investigators are now looking for the person behind the shipment. According to this report, the tables came from England."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Fall der 101 Kilo Cannabis in sieben Tischen vermutet die Polizei einen Identitätsdiebstahl. Der Name des Empfängers wurde offenbar ohne sein Wissen benutzt. Zwei Verdächtige sind festgenommen. Die Ermittler suchen jetzt den Auftraggeber. Zuvor war unklar, ob die Fracht aus Indien oder Großbritannien kam, nun ist von England die Rede.",
+       "stichpunkte": [
+        "Empfänger bestreitet die Bestellung",
+        "Daten stammen wohl aus früherer Einfuhr",
+        "2 Verdächtige festgenommen",
+        "Auftraggeber noch nicht gefunden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans l’affaire des 101 kilos de cannabis cachés dans sept tables, la police pense à une usurpation d’identité. Le nom du destinataire aurait été utilisé à son insu. Deux suspects ont été arrêtés. Les enquêteurs recherchent le commanditaire. Auparavant, on ne savait pas si l’envoi venait d’Inde ou de Grande-Bretagne ; il est maintenant question de l’Angleterre.",
+       "stichpunkte": [
+        "Le destinataire nie toute commande",
+        "Données issues d’une importation précédente",
+        "2 suspects arrêtés",
+        "Commanditaire toujours recherché"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the case of the 101 kilos of cannabis hidden in seven tables, police suspect identity theft. The recipient’s name appears to have been used without his knowledge. Two suspects have been arrested. Investigators are now looking for the person behind it. Earlier, it was unclear whether the shipment came from India or Great Britain; England is now named.",
+       "stichpunkte": [
+        "Recipient denies placing the order",
+        "Details probably taken from earlier import",
+        "2 suspects arrested",
+        "Person behind shipment not yet found"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T14:00:00+04:00",
      "nurDatum": false,
@@ -1666,7 +1906,7 @@
    "id": "fussball-u14-maedchen-seychellen",
    "rubrik": "sport",
    "titel": "U14-Fußballerinnen holen Platz zwei auf den Seychellen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T11:05:00+04:00",
    "aktualisiert": "2026-12-25T11:05:00+04:00",
    "ort": "Mauritius",
@@ -1726,7 +1966,7 @@
    "id": "sc-ergebnisse-2027",
    "rubrik": "soziales",
    "titel": "SC-Prüfungen: Ergebnisse kommen am 14. Januar um 10 Uhr",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T10:00:00+04:00",
    "aktualisiert": "2026-12-25T10:00:00+04:00",
    "ort": "Mauritius",
@@ -1790,7 +2030,7 @@
    "id": "weihnachten-geoeffnet-2026",
    "rubrik": "alltag",
    "titel": "Was am Weihnachtstag geöffnet ist: Tankstellen, Busse und viele Läden",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T10:59:00+04:00",
    "aktualisiert": "2026-12-25T10:59:00+04:00",
    "ort": "Mauritius",
@@ -2470,13 +2710,61 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Polizei stellt in 24 Stunden 462 Strafzettel aus",
+   "titel": "Weihnachten: 40 Fahrer unter Alkohol in drei Tagen gestoppt",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-27T12:00:00+04:00",
+   "aktualisiert": "2026-12-28T10:01:47+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-28T10:01:47+04:00",
+     "nurDatum": false,
+     "titel": "Weihnachten: 40 Fahrer unter Alkohol in drei Tagen gestoppt",
+     "text": "Vom 24. bis zum 26. Dezember hat die Polizei 40 Fahrer unter Alkoholeinfluss und sechs unter Drogeneinfluss gestoppt. Wer positiv getestet wird, darf nicht weiterfahren und muss mit auf die Wache. Er kann schnell vor Gericht kommen und den Führerschein verlieren, auch wenn kein Unfall passiert ist.",
+     "quellen": [
+      {
+       "name": "newsmoris",
+       "url": "https://newsmoris.com/police-check-3310-vehicles-and-catch-40-drink-drivers-over-3-festive-days/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Noël : 40 conducteurs alcoolisés arrêtés en trois jours",
+       "text": "Du 24 au 26 décembre, la police a arrêté 40 conducteurs sous l’influence de l’alcool et six sous l’influence de la drogue. En cas de test positif, le conducteur ne peut pas repartir et est emmené au poste. Il risque de passer rapidement devant le tribunal et de perdre son permis, même sans accident."
+      },
+      "en": {
+       "titel": "Christmas: 40 drink-drivers stopped in three days",
+       "text": "From 24 to 26 December, police stopped 40 drivers under the influence of alcohol and six under the influence of drugs. Anyone who tests positive may not drive on and is taken to a police station. They may be brought before a court quickly and lose their licence, even if there was no accident."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius hat über Weihnachten 40 Fahrer unter Alkoholeinfluss gestoppt. Sechs weitere standen unter Drogen. Ihnen drohen ein Gerichtsverfahren und der Verlust des Führerscheins. Zuvor hatte die Polizei 462 Strafzettel an einem einzigen Tag gemeldet.",
+       "stichpunkte": [
+        "40 Fahrer unter Alkohol, 6 unter Drogen",
+        "Zeitraum: 24. bis 26. Dezember",
+        "Führerschein auch ohne Unfall in Gefahr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police mauricienne a arrêté 40 conducteurs alcoolisés à Noël. Six autres étaient sous l’influence de la drogue. Ils risquent un procès et la perte de leur permis. Auparavant, la police avait annoncé 462 contraventions en une seule journée.",
+       "stichpunkte": [
+        "40 conducteurs alcoolisés, 6 sous drogue",
+        "Période : du 24 au 26 décembre",
+        "Permis menacé même sans accident"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius stopped 40 drink-drivers over Christmas. Six others were under the influence of drugs. They face court proceedings and the loss of their licence. Earlier, police had reported 462 fines in a single day.",
+       "stichpunkte": [
+        "40 drink-drivers, 6 drug-drivers",
+        "Period: 24 to 26 December",
+        "Licence at risk even without an accident"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T12:00:00+04:00",
      "nurDatum": true,
@@ -17551,13 +17839,76 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Montag bis 35 Grad, Seegang lässt in der Nacht nach",
+   "titel": "Bis Neujahr 34 bis 35 Grad, aber weniger drückend als zuletzt",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-28T04:30:00+04:00",
+   "aktualisiert": "2026-12-28T11:01:25+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-28T11:01:25+04:00",
+     "nurDatum": false,
+     "titel": "Bis Neujahr 34 bis 35 Grad, aber weniger drückend als zuletzt",
+     "text": "Bis zum 2. Januar bleibt es auf Mauritius heiß, mit Höchstwerten von 34 bis 35 Grad. Es soll sich aber weniger drückend anfühlen als in der vergangenen Woche. Ab Dienstag liegen die Werte nur noch rund 1 Grad über dem Üblichen, ab Donnerstag wieder etwa 2 Grad.\n\nIn Riche-Terre und Saint-Félix wurden zuletzt 36 Grad gemessen. In Port-Louis kühlt es bis Silvester auch nachts nicht unter 27 Grad ab.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-chaleur-persistante-inconfort-en-recul-jusquau-nouvel"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "De 34 à 35 °C jusqu’au Nouvel An, mais un temps moins étouffant",
+       "text": "Il fera chaud à Maurice jusqu’au 2 janvier, avec des maximales de 34 à 35 °C. L’inconfort devrait toutefois être moins marqué que la semaine dernière. À partir de mardi, l’écart avec la normale ne sera plus que d’environ 1 °C, puis de nouveau de 2 °C dès jeudi.\n\nOn a relevé 36 °C à Riche-Terre et à Saint-Félix. À Port-Louis, la température ne descendra pas sous 27 °C la nuit jusqu’à la Saint-Sylvestre."
+      },
+      "en": {
+       "titel": "34 to 35°C until New Year, but less oppressive than last week",
+       "text": "It will stay hot in Mauritius until 2 January, with highs of 34 to 35°C. However, it should feel less oppressive than last week. From Tuesday, temperatures will be only around 1°C above normal, rising to about 2°C above from Thursday.\n\nThe latest readings showed 36°C in Riche-Terre and Saint-Félix. In Port Louis, it will not drop below 27°C at night until New Year’s Eve."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius bleibt es bis Neujahr heiß, aber etwas angenehmer als in der vergangenen Woche. Erwartet werden 34 bis 35 Grad. In Port-Louis bringt auch die Nacht kaum Abkühlung. Bereits am 24. Dezember waren in Riche-Terre 38 Grad gemessen worden.",
+       "stichpunkte": [
+        "Höchstwerte 34 bis 35 °C bis 2. Januar",
+        "Weniger drückend als in der Vorwoche",
+        "Port-Louis: nachts nicht unter 27 °C",
+        "Zuletzt 36 °C in Riche-Terre und Saint-Félix"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Il fera chaud à Maurice jusqu’au Nouvel An, mais le temps sera un peu moins pénible que la semaine dernière. On attend de 34 à 35 degrés. À Port-Louis, même la nuit apporte peu de fraîcheur. Déjà le 24 décembre, 38 degrés avaient été relevés à Riche-Terre.",
+       "stichpunkte": [
+        "Maximales de 34 à 35 °C jusqu’au 2 janvier",
+        "Moins étouffant que la semaine dernière",
+        "Port-Louis : pas moins de 27 °C la nuit",
+        "36 °C relevés à Riche-Terre et à Saint-Félix"
+       ]
+      },
+      "en": {
+       "sprechtext": "It will stay hot in Mauritius until New Year, but slightly more pleasant than last week. Highs of 34 to 35 degrees are expected. In Port Louis, even the nights bring little relief. Already on 24 December, 38 degrees was recorded in Riche-Terre.",
+       "stichpunkte": [
+        "Highs of 34 to 35°C until 2 January",
+        "Less oppressive than last week",
+        "Port Louis: no lower than 27°C at night",
+        "Latest: 36°C in Riche-Terre and Saint-Félix"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "27 °C",
+       "fr": "27 °C",
+       "en": "27°C"
+      },
+      "text": {
+       "de": "Kühler wird es in Port-Louis bis Silvester auch nachts nicht",
+       "fr": "Minimum attendu la nuit à Port-Louis jusqu’à la Saint-Sylvestre",
+       "en": "Lowest night temperature in Port Louis until New Year’s Eve"
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T04:30:00+04:00",
      "nurDatum": false,
@@ -19514,10 +19865,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-28T09:38:00+04:00",
-  "de": "Serge Clair, der Vater der Autonomie von Rodrigues, ist mit 86 Jahren gestorben. Der größte Stausee Mare-aux-Vacoas ist nur noch zu 28,9 Prozent gefüllt. Nach dem Tod eines Mannes in Polizeigewahrsam hat die Kontrollstelle IPCC die betroffenen Polizisten für Montag vorgeladen.",
-  "fr": "Serge Clair, père de l’autonomie de Rodrigues, est mort à 86 ans. Le plus grand réservoir, Mare-aux-Vacoas, n’est plus rempli qu’à 28,9 %. Après la mort d’un homme en détention policière, l’IPCC a convoqué les policiers concernés pour lundi.",
-  "en": "Serge Clair, the father of Rodrigues autonomy, has died aged 86. The largest reservoir, Mare-aux-Vacoas, is only 28.9% full. Following the death of a man in police custody, the police complaints body IPCC has summoned the officers concerned for Monday."
+  "zeit": "2026-12-28T11:37:00+04:00",
+  "de": "Serge Clair, der Vater der Autonomie von Rodrigues, ist mit 86 Jahren gestorben. Die Exportbetriebe auf Mauritius haben in einem Jahr 2.709 Stellen verloren, vor allem in der Bekleidungsindustrie. In Pierrefonds liefen nach einem Feuer an einem Ventil 30.000 Liter Trinkwasser pro Stunde aus, der Schaden ist inzwischen repariert.",
+  "fr": "Serge Clair, père de l’autonomie de Rodrigues, est mort à 86 ans. Les entreprises exportatrices de Maurice ont perdu 2 709 emplois en un an, surtout dans l’habillement. À Pierrefonds, un feu sur une vanne a fait couler 30 000 litres d’eau potable par heure ; la réparation est terminée.",
+  "en": "Serge Clair, the father of Rodrigues autonomy, has died aged 86. Export companies in Mauritius have lost 2,709 jobs in a year, mainly in clothing manufacturing. In Pierrefonds, a fire at a valve caused 30,000 litres of drinking water an hour to leak; the damage has since been repaired."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
