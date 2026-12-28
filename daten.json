@@ -1,8 +1,262 @@
 {
  "schema": 1,
- "stand": "2026-12-28T11:37:00+04:00",
- "laeufe": 187,
+ "stand": "2026-12-28T15:53:00+04:00",
+ "laeufe": 188,
  "topics": [
+  {
+   "id": "sozialpaket-ngo-2026",
+   "rubrik": "soziales",
+   "titel": "Sozialpaket: Bericht mit Vorschlägen von Hilfsorganisationen geht ans Kabinett",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T13:00:00+04:00",
+   "aktualisiert": "2026-12-28T13:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-28T13:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Sozialpaket: Bericht mit Vorschlägen von Hilfsorganisationen geht ans Kabinett",
+     "text": "Die Regierung bereitet ein Sozialpaket vor. Es soll Menschen in schwieriger Lage besser helfen. Anlass sind die Unruhen vom Oktober 2026. Seitdem gab es Treffen in vier Orten, Gespräche mit Jugendlichen und einen Workshop mit Hilfsorganisationen. Auch Anliegen von mehr als 500 Menschen aus dem Sozialregister wurden erfasst.\n\nDer Bericht wird Ende Dezember erwartet und geht dann an den Ministerrat. Themen sind unter anderem Armut, Drogen, Wohnen, Freizeit und geschlechtsspezifische Gewalt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/social-package-les-recommandations-des-ong-seront-transmises-au-conseil-des-ministres"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Social Package : les propositions des ONG iront au Conseil des ministres",
+       "text": "Le gouvernement prépare un Social Package pour mieux aider les personnes en difficulté. Il fait suite aux troubles d’octobre 2026. Depuis, des rencontres ont eu lieu dans quatre localités, avec des jeunes et avec des ONG lors d’un atelier. Les préoccupations de plus de 500 personnes inscrites au registre social ont aussi été recueillies.\n\nLe rapport est attendu fin décembre et sera transmis au Conseil des ministres. Il aborde notamment la pauvreté, la drogue, le logement, les loisirs et les violences basées sur le genre."
+      },
+      "en": {
+       "titel": "Social package: proposals from aid groups to go to cabinet",
+       "text": "The government is preparing a social package to give better help to people in difficulty. It follows the unrest of October 2026. Since then there have been meetings in four places, talks with young people and a workshop with aid groups. The concerns of more than 500 people on the social register were also recorded.\n\nThe report is expected at the end of December and will go to the cabinet. Topics include poverty, drugs, housing, leisure and gender-based violence."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung von Mauritius plant ein Sozialpaket für Menschen in Not. Hilfsorganisationen haben dafür Vorschläge gemacht. Auslöser waren die Unruhen im Oktober. Der Bericht soll Ende Dezember fertig sein und dann an den Ministerrat gehen. Es geht um Armut, Drogen, Wohnen und Freizeit.",
+       "stichpunkte": [
+        "Reaktion auf die Unruhen vom Oktober 2026",
+        "Treffen in 4 Orten und Workshop mit Organisationen",
+        "Bericht wird Ende Dezember erwartet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement mauricien prévoit un Social Package pour les personnes en difficulté. Des ONG ont fait des propositions. Les troubles d’octobre en sont à l’origine. Le rapport devrait être prêt fin décembre, puis transmis au Conseil des ministres. Il est question de pauvreté, de drogue, de logement et de loisirs.",
+       "stichpunkte": [
+        "Une réponse aux troubles d’octobre 2026",
+        "Rencontres dans 4 localités et atelier avec les ONG",
+        "Rapport attendu fin décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government of Mauritius is planning a social package for people in need. Aid groups have put forward proposals. It was prompted by the unrest in October. The report should be ready at the end of December and then go to the cabinet. It covers poverty, drugs, housing and leisure.",
+       "stichpunkte": [
+        "Response to the unrest of October 2026",
+        "Meetings in 4 places and workshop with aid groups",
+        "Report expected at the end of December"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuestenschutz-strategie-2027",
+   "rubrik": "umwelt",
+   "titel": "Küstenschutz: Frankreich und EU unterstützen Mauritius mit 2,3 Millionen Euro",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T14:30:00+04:00",
+   "aktualisiert": "2026-12-28T14:30:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-28T14:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Küstenschutz: Frankreich und EU unterstützen Mauritius mit 2,3 Millionen Euro",
+     "text": "Mauritius lässt eine Strategie zum Schutz seiner Küsten ausarbeiten. Die Studie des französischen Büros Artelia soll im Januar beginnen und ein Jahr dauern. Auch Rodrigues wird einbezogen. Die französische Entwicklungsagentur zahlt dafür 300.000 Euro, die EU gibt 2 Millionen Euro für die Umsetzung. Zusammen sind das rund 117 Millionen Rupien.\n\nUnabhängig davon will die Regierung in fünf Jahren 17 stark abgetragene Küstenabschnitte sanieren, zusammen mehr als 11,5 Kilometer. Dafür sind 4 Milliarden Rupien eingeplant.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/erosion-cotiere-maurice-lance-une-strategie-nationale-avec-un-appui-de-rs-117-m"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Érosion côtière : 2,3 millions d’euros de la France et de l’UE pour Maurice",
+       "text": "Maurice fait élaborer une stratégie pour protéger son littoral. L’étude du cabinet français Artelia doit commencer en janvier et durer un an. Rodrigues est aussi concernée. L’Agence française de développement verse 300 000 euros pour l’étude, l’UE 2 millions d’euros pour la mise en œuvre. Au total, cela représente environ Rs 117 millions.\n\nPar ailleurs, le gouvernement veut réhabiliter en cinq ans 17 sites très érodés, soit plus de 11,5 km de côtes. Rs 4 milliards sont prévus à cet effet."
+      },
+      "en": {
+       "titel": "Coastal erosion: France and EU back Mauritius with 2.3 million euros",
+       "text": "Mauritius is having a strategy drawn up to protect its coastline. The study by the French firm Artelia is due to start in January and last a year. Rodrigues is included. The French development agency is paying 300,000 euros for the study, and the EU is giving 2 million euros for implementation. Together that is about Rs 117 million.\n\nSeparately, the government plans to restore 17 badly eroded sites over five years, more than 11.5 km of coast in total. Rs 4 billion has been set aside for this."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius bekommt Hilfe aus Frankreich und der Europäischen Union, um seine Küsten zu schützen. Im Januar beginnt eine Studie, die ein Jahr dauert. Sie soll zeigen, was gegen das Abtragen der Strände hilft. Auch Rodrigues gehört dazu. Unabhängig davon will die Regierung 17 besonders betroffene Orte sanieren.",
+       "stichpunkte": [
+        "Rund Rs 117 Millionen Unterstützung",
+        "Studie von Januar 2027 bis Januar 2028",
+        "17 Küstenabschnitte sollen saniert werden",
+        "Regierung plant dafür Rs 4 Milliarden ein"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice reçoit l’aide de la France et de l’Union européenne pour protéger ses côtes. Une étude d’un an commence en janvier. Elle doit montrer comment lutter contre l’érosion des plages. Rodrigues est aussi concernée. Par ailleurs, le gouvernement veut réhabiliter 17 sites particulièrement touchés.",
+       "stichpunkte": [
+        "Environ Rs 117 millions de soutien",
+        "Étude de janvier 2027 à janvier 2028",
+        "17 sites côtiers à réhabiliter",
+        "Rs 4 milliards prévus par le gouvernement"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is receiving help from France and the European Union to protect its coasts. A one-year study begins in January. It is meant to show how beach erosion can be tackled. Rodrigues is also included. Separately, the government wants to restore 17 badly affected sites.",
+       "stichpunkte": [
+        "About Rs 117 million in support",
+        "Study from January 2027 to January 2028",
+        "17 coastal sites to be restored",
+        "Government has set aside Rs 4 billion"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "11,5 km",
+       "fr": "11,5 km",
+       "en": "11.5 km"
+      },
+      "text": {
+       "de": "Küste und mehr will Mauritius in fünf Jahren sanieren",
+       "fr": "de côtes et plus à réhabiliter à Maurice en cinq ans",
+       "en": "or more of coast to be restored in Mauritius over five years"
+      }
+     }
+    }
+   ],
+   "dossier": "kuestenerosion"
+  },
+  {
+   "id": "operationen-warteliste-2025",
+   "rubrik": "soziales",
+   "titel": "Mehr Patienten warten auf Operation, während OP-Termine ungenutzt bleiben",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T12:30:00+04:00",
+   "aktualisiert": "2026-12-28T12:30:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-28T12:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Mehr Patienten warten auf Operation, während OP-Termine ungenutzt bleiben",
+     "text": "In den staatlichen Krankenhäusern warteten Ende 2025 4.293 Fälle auf eine Operation, 23,6 Prozent mehr als ein Jahr zuvor. Gut die Hälfte davon sind Eingriffe am Grauen Star. Zugleich blieben 5.031 von 18.227 geplanten OP-Terminen ungenutzt. Das steht im Jahresbericht des Gesundheitsministeriums.\n\nOft stand kein Patient auf der Liste oder der Saal blieb ohne genauere Erklärung leer. Auch defekte Geräte und Bauarbeiten waren Gründe. Ob beides zusammenhängt, lässt sich laut Bericht nicht sagen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/sante-publique-blocs-operatoires-plus-de-5-000-creneaux-inutilises-malgre-des-listes-dattente-qui"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plus de patients attendent une opération, alors que des blocs restent vides",
+       "text": "Fin 2025, 4 293 cas étaient en attente d’une opération dans les hôpitaux publics, soit 23,6 % de plus qu’un an plus tôt. Un peu plus de la moitié concernent la cataracte. Dans le même temps, 5 031 des 18 227 sessions opératoires prévues n’ont pas été utilisées. Ces chiffres figurent dans le rapport annuel du ministère de la Santé.\n\nSouvent, aucun patient n’était inscrit, ou la salle est restée vide sans autre explication. Des pannes et des travaux ont aussi joué. Les données ne permettent pas de dire si les deux évolutions sont liées."
+      },
+      "en": {
+       "titel": "More patients await surgery while operating slots go unused",
+       "text": "At the end of 2025, 4,293 cases were awaiting surgery in public hospitals, 23.6% more than a year earlier. Just over half are cataract operations. At the same time, 5,031 of 18,227 scheduled operating sessions went unused. The figures come from the health ministry’s annual report.\n\nOften no patient was on the list, or the theatre stayed empty without further explanation. Faulty equipment and building work were also reasons. The data do not show whether the two trends are linked."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In den staatlichen Krankenhäusern auf Mauritius warten immer mehr Menschen auf eine Operation. Gleichzeitig blieb mehr als jeder vierte OP-Termin ungenutzt. Oft fehlte ein Patient auf der Liste, manchmal waren Geräte kaputt. Besonders lang ist die Warteliste bei Augenoperationen. Die Zahlen stehen im Jahresbericht des Gesundheitsministeriums.",
+       "stichpunkte": [
+        "5.031 von 18.227 OP-Terminen ungenutzt",
+        "Gut die Hälfte wartet auf Operation am Grauen Star",
+        "495 Termine fielen wegen defekter Geräte aus"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans les hôpitaux publics de Maurice, de plus en plus de patients attendent une opération. En même temps, plus d’une session opératoire sur quatre n’a pas été utilisée. Souvent, aucun patient n’était inscrit ; parfois, le matériel était en panne. L’attente est surtout longue pour les yeux. Ces chiffres viennent du rapport annuel du ministère de la Santé.",
+       "stichpunkte": [
+        "5 031 sessions sur 18 227 inutilisées",
+        "Plus de la moitié des cas : la cataracte",
+        "495 sessions perdues à cause de pannes"
+       ]
+      },
+      "en": {
+       "sprechtext": "In public hospitals in Mauritius, more and more people are waiting for surgery. At the same time, more than one operating session in four went unused. Often no patient was on the list, and sometimes equipment was broken. Waiting lists are longest for eye surgery. The figures come from the health ministry’s annual report.",
+       "stichpunkte": [
+        "5,031 of 18,227 operating sessions unused",
+        "Just over half are waiting for cataract surgery",
+        "495 sessions lost to faulty equipment"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "4.293",
+       "fr": "4 293",
+       "en": "4,293"
+      },
+      "text": {
+       "de": "Fälle warteten Ende 2025 in staatlichen Kliniken auf eine Operation",
+       "fr": "cas en attente d’une opération dans le public fin 2025",
+       "en": "cases awaiting surgery in public hospitals at the end of 2025"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Fälle",
+       "fr": "cas",
+       "en": "cases"
+      },
+      "titel": {
+       "de": "Warten auf eine Operation",
+       "fr": "En attente d’une opération",
+       "en": "Awaiting surgery"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "4.293",
+        "fr": "4 293",
+        "en": "4,293"
+       },
+       "text": {
+        "de": "Fälle warteten Ende 2025 in staatlichen Kliniken auf eine Operation",
+        "fr": "cas en attente d’une opération dans le public fin 2025",
+        "en": "cases awaiting surgery in public hospitals at the end of 2025"
+       }
+      },
+      "werte": [
+       {
+        "wert": 3474,
+        "label": {
+         "de": "Ende 2024",
+         "fr": "Fin 2024",
+         "en": "End of 2024"
+        }
+       },
+       {
+        "wert": 4293,
+        "hervor": true,
+        "label": {
+         "de": "Ende 2025",
+         "fr": "Fin 2025",
+         "en": "End of 2025"
+        }
+       }
+      ],
+      "quelle": "Ministry of Health"
+     }
+    }
+   ],
+   "dossier": "gesundheit"
+  },
   {
    "id": "wasserleitung-pierrefonds",
    "rubrik": "umwelt",
@@ -255,13 +509,73 @@
   {
    "id": "serge-clair-gestorben",
    "rubrik": "politik",
-   "titel": "Serge Clair, Vater der Autonomie von Rodrigues, ist gestorben",
+   "titel": "Ramgoolam reist am Mittwoch zur Beerdigung von Serge Clair",
    "status": "aktiv",
    "erstellt": "2026-12-28T09:30:50+04:00",
-   "aktualisiert": "2026-12-28T09:30:50+04:00",
+   "aktualisiert": "2026-12-28T14:31:24+04:00",
    "ort": "Rodrigues",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-28T14:31:24+04:00",
+     "nurDatum": false,
+     "titel": "Ramgoolam reist am Mittwoch zur Beerdigung von Serge Clair",
+     "text": "Serge Clair wird am Mittwoch, 30. Dezember, auf Rodrigues beigesetzt. Premierminister Navin Ramgoolam hat seine Termine geändert und reist selbst an. Er leitet eine Delegation der Regierung, zu der auch Vizepremierministerin Arianne Navarre-Marie gehört. Zunächst sollte sie ihn vertreten.\n\nBis Mittwoch um 18 Uhr hängen die Flaggen an Regierungsgebäuden auf halbmast. Private Firmen sind gebeten, sich anzuschließen. Auch die Politiker Paul Bérenger und Nicolas Von Mally würdigten den Verstorbenen.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3463"
+      },
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3455"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/deces-de-serge-clair-le-premier-ministre-salue-son-engagement-pour-lautonomie-de-rodrigues"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/deces-de-serge-clair-paul-berenger-salue-leur-combat-commun-pour-lautonomie-de-rodrigues"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Ramgoolam se rendra mercredi aux funérailles de Serge Clair",
+       "text": "Serge Clair sera inhumé mercredi 30 décembre à Rodrigues. Le Premier ministre Navin Ramgoolam a modifié son emploi du temps et fera lui-même le déplacement. Il conduira une délégation du gouvernement, dont fait partie la Deputy Prime Minister Arianne Navarre-Marie. Elle devait d’abord le représenter.\n\nLes drapeaux des bâtiments publics sont en berne jusqu’à mercredi 18 heures. Le secteur privé est invité à faire de même. Paul Bérenger et Nicolas Von Mally ont également rendu hommage au défunt."
+      },
+      "en": {
+       "titel": "Ramgoolam to attend Serge Clair’s funeral on Wednesday",
+       "text": "Serge Clair will be laid to rest in Rodrigues on Wednesday 30 December. Prime Minister Navin Ramgoolam has changed his schedule and will travel there himself. He will lead a government delegation that also includes Deputy Prime Minister Arianne Navarre-Marie. She had originally been due to represent him.\n\nFlags on government buildings are flying at half-mast until 6 pm on Wednesday. The private sector has been asked to follow suit. Politicians Paul Bérenger and Nicolas Von Mally also paid tribute."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Premierminister Navin Ramgoolam reist am Mittwoch zur Beerdigung von Serge Clair nach Rodrigues. Er leitet eine Delegation der Regierung. Bis Mittwochabend hängen die Flaggen auf halbmast. Politiker verschiedener Parteien würdigen den Verstorbenen. Bereits am Montagmorgen war bekannt geworden, dass der Vater der Autonomie von Rodrigues mit 86 Jahren gestorben ist.",
+       "stichpunkte": [
+        "Beerdigung am 30. Dezember auf Rodrigues",
+        "Premierminister leitet Regierungsdelegation",
+        "Flaggen auf halbmast bis Mittwoch, 18 Uhr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Premier ministre Navin Ramgoolam se rendra mercredi à Rodrigues pour les funérailles de Serge Clair. Il conduira une délégation du gouvernement. Les drapeaux sont en berne jusqu’à mercredi soir. Des responsables de plusieurs partis rendent hommage au défunt. Déjà lundi matin, on avait appris la mort du père de l’autonomie de Rodrigues, à 86 ans.",
+       "stichpunkte": [
+        "Funérailles le 30 décembre à Rodrigues",
+        "Le Premier ministre conduit la délégation",
+        "Drapeaux en berne jusqu’à mercredi, 18 heures"
+       ]
+      },
+      "en": {
+       "sprechtext": "Prime Minister Navin Ramgoolam will travel to Rodrigues on Wednesday for the funeral of Serge Clair. He will lead a government delegation. Flags are at half-mast until Wednesday evening. Politicians from several parties are paying tribute. Already on Monday morning, it was announced that the father of Rodrigues autonomy had died aged 86.",
+       "stichpunkte": [
+        "Funeral on 30 December in Rodrigues",
+        "Prime Minister leads government delegation",
+        "Flags at half-mast until 6 pm on Wednesday"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T09:30:50+04:00",
      "nurDatum": false,
@@ -334,7 +648,7 @@
    "id": "boerse-rekord-dezember-2026",
    "rubrik": "wirtschaft",
    "titel": "Börse von Mauritius erreicht neue Höchststände",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T12:00:00+04:00",
    "aktualisiert": "2026-12-25T12:00:00+04:00",
    "ort": "Port-Louis",
@@ -1634,7 +1948,7 @@
    "id": "gefaengniswaerter-drogen",
    "rubrik": "justiz",
    "titel": "Gefängniswärter mit Drogen festgenommen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T14:53:00+04:00",
    "aktualisiert": "2026-12-25T14:53:00+04:00",
    "ort": "Port-Louis",
@@ -2710,13 +3024,68 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Weihnachten: 40 Fahrer unter Alkohol in drei Tagen gestoppt",
+   "titel": "42 Fahrer müssen nach dem Wochenende den Führerschein abgeben",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-28T10:01:47+04:00",
+   "aktualisiert": "2026-12-28T13:36:08+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-28T13:36:08+04:00",
+     "nurDatum": false,
+     "titel": "42 Fahrer müssen nach dem Wochenende den Führerschein abgeben",
+     "text": "Am vergangenen Wochenende hat die Verkehrspolizei 34 Fahrer unter Alkohol und acht unter Drogen gestoppt. Nach den neuen Regeln wird der Führerschein sofort gesperrt, meist für zwei bis sechs Monate. Darüber entscheidet ein Richter. Beim ersten Mal drohen zusätzlich 20.000 bis 50.000 Rupien Strafe und Haft.\n\nAußerdem wurden vom 25. bis zum 27. Dezember 106 Fahrer wegen zu hoher Geschwindigkeit bestraft. Je nach Tempo kostet das 2.500 bis 10.000 Rupien und bis zu sechs Punkte.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/week-end-dernier-42-permis-de-conduire-suspendus-pour-conduite-sous-leffet-de-drogue-et-de-lalcool/"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/du-25-au-27-decembre-exces-de-vitesse-amende-de-rs-2-500-a-rs-10-000-et-retrait-de-points-pour-106-chauffeurs/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Week-end : 42 conducteurs privés de leur permis",
+       "text": "Le week-end dernier, la police de la route a arrêté 34 conducteurs alcoolisés et huit sous l’effet de la drogue. Selon les nouvelles règles, le permis est suspendu sans délai, en général de deux à six mois, sur décision d’un magistrat. Une première infraction peut aussi coûter de Rs 20 000 à Rs 50 000 et mener en prison.\n\nPar ailleurs, 106 conducteurs ont été sanctionnés pour excès de vitesse du 25 au 27 décembre. L’amende va de Rs 2 500 à Rs 10 000, avec jusqu’à six points en moins."
+      },
+      "en": {
+       "titel": "42 drivers to lose licence after weekend checks",
+       "text": "Last weekend, traffic police stopped 34 drink-drivers and eight drug-drivers. Under the new rules, their licence is suspended without delay, usually for two to six months, as decided by a magistrate. A first offence can also bring a fine of Rs 20,000 to Rs 50,000 and a prison sentence.\n\nIn addition, 106 drivers were penalised for speeding between 25 and 27 December. Depending on the speed, that costs Rs 2,500 to Rs 10,000 and up to six points."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sollen 42 Fahrer nach Kontrollen am Wochenende ihren Führerschein verlieren. Sie standen unter Alkohol oder Drogen. Die Sperre dauert meist zwei bis sechs Monate. Dazu kommen hohe Geldstrafen. Zuvor hatte die Polizei für die Feiertage null Toleranz angekündigt.",
+       "stichpunkte": [
+        "34 Fahrer unter Alkohol, 8 unter Drogen",
+        "Sperre meist 2 bis 6 Monate",
+        "Strafe beim ersten Mal: Rs 20.000 bis 50.000",
+        "106 Fahrer wegen Rasens bestraft"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, 42 conducteurs doivent perdre leur permis après des contrôles ce week-end. Ils avaient consommé de l’alcool ou de la drogue. La suspension dure en général de deux à six mois. De fortes amendes s’y ajoutent. Auparavant, la police avait annoncé une tolérance zéro pour les fêtes.",
+       "stichpunkte": [
+        "34 conducteurs alcoolisés, 8 sous drogue",
+        "Suspension : 2 à 6 mois en général",
+        "Première infraction : Rs 20 000 à Rs 50 000",
+        "106 conducteurs punis pour excès de vitesse"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Mauritius, 42 drivers are to lose their licence after checks at the weekend. They were under the influence of alcohol or drugs. Suspension usually lasts two to six months. Heavy fines come on top. Earlier, police had announced zero tolerance for the holidays.",
+       "stichpunkte": [
+        "34 drink-drivers, 8 drug-drivers",
+        "Suspension usually 2 to 6 months",
+        "First offence: Rs 20,000 to Rs 50,000",
+        "106 drivers penalised for speeding"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T10:01:47+04:00",
      "nurDatum": false,
@@ -14924,10 +15293,58 @@
    "rubrik": "alltag",
    "status": "aktiv",
    "gewicht": 3,
-   "titel": "Curepipe: Autofahrer stirbt nach Unfall am Kreisel La Vigie",
+   "titel": "Haute-Rive: 19-Jähriger stirbt bei Motorradunfall",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-27T14:00:00+04:00",
+   "aktualisiert": "2026-12-28T12:22:11+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-28T12:22:11+04:00",
+     "nurDatum": false,
+     "titel": "Haute-Rive: 19-Jähriger stirbt bei Motorradunfall",
+     "text": "Ein 19-jähriger Motorradfahrer ist am Sonntagabend in Haute-Rive bei Rivière-du-Rempart ums Leben gekommen. Er verlor offenbar die Kontrolle und prallte gegen eine Hauswand. Sein Mitfahrer wurde verletzt ins Krankenhaus gebracht. Die Polizei ermittelt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/accident-fatal-a-riviere-du-rempart-un-jeune-motocycliste-de-19-ans-perd-la-vie/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Haute-Rive : un motocycliste de 19 ans perd la vie",
+       "text": "Un motocycliste de 19 ans est mort dimanche soir à Haute-Rive, près de Rivière-du-Rempart. Il aurait perdu le contrôle de sa moto et percuté le mur d’un bâtiment. Son passager, blessé, a été hospitalisé. La police enquête."
+      },
+      "en": {
+       "titel": "Haute-Rive: 19-year-old dies in motorcycle accident",
+       "text": "A 19-year-old motorcyclist was killed on Sunday evening in Haute-Rive, near Rivière-du-Rempart. He apparently lost control and hit the wall of a building. His passenger was injured and taken to hospital. Police are investigating."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei Rivière-du-Rempart ist ein 19 Jahre alter Motorradfahrer tödlich verunglückt. Er prallte am Sonntagabend gegen eine Hauswand. Ein Mitfahrer wurde verletzt. Zuvor war in Curepipe ein 31 Jahre alter Autofahrer nach einem Unfall gestorben.",
+       "stichpunkte": [
+        "Unfall am 27. Dezember in Haute-Rive",
+        "Motorrad prallt gegen Hauswand",
+        "Mitfahrer verletzt im Krankenhaus"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Près de Rivière-du-Rempart, un motocycliste de 19 ans a perdu la vie. Il a percuté le mur d’un bâtiment dimanche soir. Son passager a été blessé. Auparavant, un automobiliste de 31 ans était mort après un accident à Curepipe.",
+       "stichpunkte": [
+        "Accident le 27 décembre à Haute-Rive",
+        "La moto percute le mur d’un bâtiment",
+        "Le passager, blessé, est hospitalisé"
+       ]
+      },
+      "en": {
+       "sprechtext": "A 19-year-old motorcyclist has been killed near Rivière-du-Rempart. He hit the wall of a building on Sunday evening. A passenger was injured. Earlier, a 31-year-old driver died after an accident in Curepipe.",
+       "stichpunkte": [
+        "Accident on 27 December in Haute-Rive",
+        "Motorcycle hits wall of a building",
+        "Injured passenger in hospital"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T14:00:00+04:00",
      "nurDatum": false,
@@ -16353,7 +16770,7 @@
    "id": "blaue-wirtschaft",
    "rubrik": "wirtschaft",
    "titel": "Blaue Wirtschaft: Regierung plant 325 Millionen Dollar Investitionen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
    "aktualisiert": "2026-12-25T13:00:00+04:00",
    "ort": "Mauritius",
@@ -19865,10 +20282,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-28T11:37:00+04:00",
-  "de": "Serge Clair, der Vater der Autonomie von Rodrigues, ist mit 86 Jahren gestorben. Die Exportbetriebe auf Mauritius haben in einem Jahr 2.709 Stellen verloren, vor allem in der Bekleidungsindustrie. In Pierrefonds liefen nach einem Feuer an einem Ventil 30.000 Liter Trinkwasser pro Stunde aus, der Schaden ist inzwischen repariert.",
-  "fr": "Serge Clair, père de l’autonomie de Rodrigues, est mort à 86 ans. Les entreprises exportatrices de Maurice ont perdu 2 709 emplois en un an, surtout dans l’habillement. À Pierrefonds, un feu sur une vanne a fait couler 30 000 litres d’eau potable par heure ; la réparation est terminée.",
-  "en": "Serge Clair, the father of Rodrigues autonomy, has died aged 86. Export companies in Mauritius have lost 2,709 jobs in a year, mainly in clothing manufacturing. In Pierrefonds, a fire at a valve caused 30,000 litres of drinking water an hour to leak; the damage has since been repaired."
+  "zeit": "2026-12-28T15:53:00+04:00",
+  "de": "Serge Clair wird am Mittwoch auf Rodrigues beigesetzt. Premierminister Navin Ramgoolam reist selbst an, die Flaggen hängen bis dahin auf halbmast. In den staatlichen Krankenhäusern warten mehr Menschen auf eine Operation, obwohl viele OP-Termine ungenutzt bleiben. Für den Küstenschutz bekommt Mauritius 2,3 Millionen Euro von Frankreich und der EU.",
+  "fr": "Serge Clair sera inhumé mercredi à Rodrigues. Le Premier ministre Navin Ramgoolam fera le déplacement et les drapeaux sont en berne d’ici là. Dans les hôpitaux publics, plus de patients attendent une opération, alors que de nombreuses sessions restent inutilisées. Maurice reçoit 2,3 millions d’euros de la France et de l’UE pour protéger ses côtes.",
+  "en": "Serge Clair will be laid to rest in Rodrigues on Wednesday. Prime Minister Navin Ramgoolam will attend, and flags are at half-mast until then. In public hospitals, more people are waiting for surgery even though many operating sessions go unused. Mauritius is receiving 2.3 million euros from France and the EU to protect its coasts."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
