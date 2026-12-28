@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 
-import { anzeigenErgebnisse, bereich, istDatum, platzAufrufe, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
+import { anzeigenErgebnisse, bereich, istDatum, letzterUngetrennterTag, ohneAndere, platzAufrufe, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
 import { TextBlock } from '@/components/zeitung/text-block';
 import type { Punkt, Zeitraum } from '@/lib/statistik/auswertung';
 import { datenbank, ladeTage } from '@/lib/statistik/speicher';
-import { mauritiusTag } from '@/lib/statistik/zaehlen';
+import { ANDERE, mauritiusTag } from '@/lib/statistik/zaehlen';
 import { ANZEIGEN } from '@/lib/zeitung/anzeigen';
 import { ladeDossiers, ladeZeitung } from '@/lib/zeitung/lade-daten';
 import { SEITEN_NAME } from '@/lib/zeitung/seite';
@@ -104,8 +104,8 @@ function Liste({ titel, eintraege, name }: { titel: string; eintraege: [string, 
   );
 }
 
-export default async function Statistik({ searchParams }: { searchParams: Promise<{ zeitraum?: string; von?: string; bis?: string }> }) {
-  const { zeitraum: gewaehlt, von: vonParam, bis: bisParam } = await searchParams;
+export default async function Statistik({ searchParams }: { searchParams: Promise<{ zeitraum?: string; von?: string; bis?: string; andere?: string }> }) {
+  const { zeitraum: gewaehlt, von: vonParam, bis: bisParam, andere } = await searchParams;
   const heute = mauritiusTag(Date.now());
   const eigen = istDatum(vonParam) && istDatum(bisParam);
   const zeitraum: Zeitraum = eigen
@@ -114,7 +114,11 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
   const b = bereich(zeitraum, heute, vonParam, bisParam);
   const verbunden = datenbank() !== null;
   const [alle, daten, dossiers] = await Promise.all([ladeTage(b.von), ladeZeitung(), ladeDossiers()]);
-  const tage = alle.filter((t) => t.tag <= b.bis);
+  const mitAnderen = andere === '1';
+  const gezaehlt = alle.filter((t) => t.tag <= b.bis);
+  const tage = mitAnderen ? gezaehlt : ohneAndere(gezaehlt);
+  const ungetrenntBis = mitAnderen ? undefined : letzterUngetrennterTag(gezaehlt);
+  const zusatz = mitAnderen ? '&andere=1' : '';
   const punkte = verlauf(tage, b);
   const taegig = punkte[0]?.schluessel.length === 10;
 
@@ -123,6 +127,7 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
   for (const d of dossiers) titel.set(`/dossier/${d.id}`, `Dossier: ${d.titel.de}`);
   titel.set('/', 'Startseite');
   titel.set('/dossiers', 'Dossier-Übersicht');
+  titel.set(ANDERE, 'Interne und sonstige Seiten');
   const seitenName = (pfad: string) => titel.get(pfad) ?? pfad;
 
   const aufrufe = tage.reduce((s, t) => s + t.aufrufe, 0);
@@ -136,7 +141,7 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
     return werte.slice(0, 3).map(([w, n]) => `${name(w)} ${Math.round((n / summe) * 100)} %`).join(', ') || 'noch keine Daten';
   };
   const kundenText = `${SEITEN_NAME}, ${b.von === '' ? 'bis' : `${datumText(b.von)} bis`} ${datumText(b.bis)}: ${zahl(besuche)} Besuche und ${zahl(aufrufe)} Seitenaufrufe. Startseite: ${zahl(plaetze.start)} Aufrufe, Dossiers: ${zahl(plaetze.dossier)} Aufrufe. Länder: ${anteile('land', (c) => LAENDER.of(c) ?? c)}. Sprachen: ${anteile('sprache', (s) => SPRACHEN[s] ?? s)}. Geräte: ${anteile('geraet', (g) => g)}. Eigene Zählung ohne Cookies.`;
-  const csvQuery = b.von === '' ? `?bis=${b.bis}` : `?von=${b.von}&bis=${b.bis}`;
+  const csvQuery = `${b.von === '' ? `?bis=${b.bis}` : `?von=${b.von}&bis=${b.bis}`}${zusatz}`;
 
   return (
     <main className="gz-rahmen gz-statistik">
@@ -150,7 +155,7 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
 
       <nav className="gz-statistik-zeitraum" aria-label="Zeitraum">
         {ZEITRAEUME.map((z) => (
-          <a key={z.wert} href={`?zeitraum=${z.wert}`} aria-current={z.wert === zeitraum ? 'page' : undefined}>{z.text}</a>
+          <a key={z.wert} href={`?zeitraum=${z.wert}${zusatz}`} aria-current={z.wert === zeitraum ? 'page' : undefined}>{z.text}</a>
         ))}
         <a className="gz-statistik-csv" href={`/statistik/export.csv${csvQuery}`}>CSV herunterladen</a>
       </nav>
@@ -158,7 +163,25 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
       <form className="gz-statistik-filter" method="get" aria-label="Zeitbereich wählen">
         <label>Von <input type="date" name="von" defaultValue={b.von} max={heute} /></label>
         <label>Bis <input type="date" name="bis" defaultValue={b.bis} max={heute} /></label>
+        {mitAnderen && <input type="hidden" name="andere" value="1" />}
         <button type="submit">Anzeigen</button>
+      </form>
+
+      <form className="gz-statistik-schalter" method="get">
+        {eigen ? (
+          <><input type="hidden" name="von" value={b.von} /><input type="hidden" name="bis" value={b.bis} /></>
+        ) : (
+          <input type="hidden" name="zeitraum" value={zeitraum} />
+        )}
+        {!mitAnderen && <input type="hidden" name="andere" value="1" />}
+        <button type="submit" role="switch" aria-checked={!mitAnderen} aria-describedby="schalter-hinweis">
+          <span className="gz-statistik-regler" aria-hidden="true" />
+          Interne und sonstige Seiten ausblenden
+        </button>
+        <p id="schalter-hinweis" className="gz-statistik-hinweis">
+          Gemeint sind die WhatsApp-Seite, diese Statistik und unbekannte Adressen.
+          {ungetrenntBis && ` Bis ${datumText(ungetrenntBis)} sind nur die Aufrufe genau bereinigt; Besuche, Herkunft, Orte, Geräte und Sprachen enthalten sie zum Teil noch.`}
+        </p>
       </form>
       <p className="gz-statistik-hinweis">
         Gewählt: {b.von === '' ? 'alles bis' : `${datumText(b.von)} bis`} {datumText(b.bis)}

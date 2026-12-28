@@ -1,6 +1,6 @@
 import { Redis } from '@upstash/redis';
 
-import { felder, MERKMALE } from './zaehlen';
+import { ANDERE_VORSATZ, felder, MERKMALE } from './zaehlen';
 import type { Aufruf, Merkmal } from './zaehlen';
 
 /** Ein Hash je Mauritius-Tag, dazu die Menge aller Tage mit Zahlen. */
@@ -34,16 +34,43 @@ export async function zaehleAnzeige(tag: string, feld: string): Promise<void> {
   await db.pipeline().hincrby(TAG_SCHLUESSEL(tag), feld, 1).sadd(TAGE, tag).exec();
 }
 
-export interface TagesZahlen {
-  tag: string;
+/** Summen eines Tages. */
+export interface Zahlen {
   aufrufe: number;
   besuche: number;
   /** Je Merkmal: Wert → Anzahl. */
   merkmale: Record<Merkmal, Record<string, number>>;
 }
 
-function leer(tag: string): TagesZahlen {
-  return { tag, aufrufe: 0, besuche: 0, merkmale: { seite: {}, herkunft: {}, land: {}, stadt: {}, geraet: {}, sprache: {}, anzeige: {} } };
+export interface TagesZahlen extends Zahlen {
+  tag: string;
+  /** Davon interne und sonstige Seiten (erst seit Ende Dezember 2026 getrennt gezählt). */
+  andere?: Zahlen;
+}
+
+function leer(): Zahlen {
+  return { aufrufe: 0, besuche: 0, merkmale: { seite: {}, herkunft: {}, land: {}, stadt: {}, geraet: {}, sprache: {}, anzeige: {} } };
+}
+
+function trageEin(z: Zahlen, feld: string, n: number): void {
+  if (feld === 'aufrufe') z.aufrufe = n;
+  else if (feld === 'besuche') z.besuche = n;
+  else {
+    const trenner = feld.indexOf(':');
+    const merkmal = feld.slice(0, trenner) as Merkmal;
+    if (MERKMALE.includes(merkmal)) z.merkmale[merkmal][feld.slice(trenner + 1)] = n;
+  }
+}
+
+/** Liest den Tages-Hash aus der Datenbank. */
+export function tagesZahlen(tag: string, hash: Record<string, unknown>): TagesZahlen {
+  const z: TagesZahlen = { tag, ...leer() };
+  for (const [feld, wert] of Object.entries(hash)) {
+    const n = Number(wert) || 0;
+    if (feld.startsWith(ANDERE_VORSATZ)) trageEin((z.andere ??= leer()), feld.slice(ANDERE_VORSATZ.length), n);
+    else trageEin(z, feld, n);
+  }
+  return z;
 }
 
 /** Alle Tage ab `ab` (JJJJ-MM-TT, leer = alle), aufsteigend. */
@@ -55,18 +82,5 @@ export async function ladeTage(ab = ''): Promise<TagesZahlen[]> {
   const p = db.pipeline();
   for (const tag of tage) p.hgetall(TAG_SCHLUESSEL(tag));
   const hashes = (await p.exec()) as (Record<string, unknown> | null)[];
-  return tage.map((tag, i) => {
-    const z = leer(tag);
-    for (const [feld, wert] of Object.entries(hashes[i] ?? {})) {
-      const n = Number(wert) || 0;
-      if (feld === 'aufrufe') z.aufrufe = n;
-      else if (feld === 'besuche') z.besuche = n;
-      else {
-        const trenner = feld.indexOf(':');
-        const merkmal = feld.slice(0, trenner) as Merkmal;
-        if (MERKMALE.includes(merkmal)) z.merkmale[merkmal][feld.slice(trenner + 1)] = n;
-      }
-    }
-    return z;
-  });
+  return tage.map((tag, i) => tagesZahlen(tag, hashes[i] ?? {}));
 }

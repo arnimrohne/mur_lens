@@ -1,4 +1,5 @@
 import type { TagesZahlen } from './speicher';
+import { ANDERE } from './zaehlen';
 import type { Merkmal } from './zaehlen';
 
 /** Voreinstellungen plus frei gewählter Bereich („eigen“). */
@@ -67,6 +68,33 @@ export function bereich(zeitraum: Zeitraum, heute: string, von?: string, bis?: s
 /** Erster Tag des Zeitraums (leer = alle). */
 export function abTag(zeitraum: Zeitraum, heute: string, von?: string, bis?: string): string {
   return bereich(zeitraum, heute, von, bis).von;
+}
+
+/**
+ * Zahlen ohne interne und sonstige Seiten (Kanal, Statistik, unbekannte Adressen).
+ * Aufrufe stimmen immer. Besuche, Herkunft, Orte, Geräte und Sprachen lassen sich nur für Aufrufe abziehen,
+ * die schon getrennt gezählt wurden; für ältere gilt höchstens ein Besuch je verbliebenem Aufruf.
+ */
+export function ohneAndere(tage: TagesZahlen[]): TagesZahlen[] {
+  return tage.map(({ andere, ...t }) => {
+    const aufrufe = Math.max(0, t.aufrufe - (t.merkmale.seite[ANDERE] ?? 0));
+    const merkmale = Object.fromEntries(
+      Object.entries(t.merkmale).map(([m, werte]) => [
+        m,
+        Object.fromEntries(
+          Object.entries(werte)
+            .map(([wert, n]): [string, number] => [wert, n - (andere?.merkmale[m as Merkmal][wert] ?? 0)])
+            .filter(([wert, n]) => n > 0 && !(m === 'seite' && wert === ANDERE)),
+        ),
+      ]),
+    ) as TagesZahlen['merkmale'];
+    return { ...t, aufrufe, besuche: Math.min(aufrufe, Math.max(0, t.besuche - (andere?.besuche ?? 0))), merkmale };
+  });
+}
+
+/** Letzter Tag, an dem interne und sonstige Aufrufe noch nicht (vollständig) getrennt gezählt wurden. */
+export function letzterUngetrennterTag(tage: TagesZahlen[]): string | undefined {
+  return tage.filter((t) => (t.merkmale.seite[ANDERE] ?? 0) > (t.andere?.aufrufe ?? 0)).at(-1)?.tag;
 }
 
 /** Verlauf: ein Punkt je Tag (fehlende Tage mit 0) bis 62 Tage, sonst ein Punkt je Monat. */
