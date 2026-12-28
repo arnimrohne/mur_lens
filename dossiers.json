@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-28T18:20:00+04:00",
+ "stand": "2026-12-28T21:58:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -4685,7 +4685,7 @@
   {
    "id": "gesundheit",
    "rubrik": "soziales",
-   "stand": "2026-12-26T10:10:00+04:00",
+   "stand": "2026-12-28T21:58:00+04:00",
    "titel": {
     "de": "Gesundheitsversorgung auf Mauritius",
     "fr": "Le système de santé à Maurice",
@@ -4702,9 +4702,9 @@
     "en": "Health affects every household. Those who cannot pay for a private clinic depend on public facilities, where waiting times and full wards are a recurring issue. Decisions about beds, staff and new buildings therefore affect everyone."
    },
    "entwicklung": {
-    "de": "Das öffentliche System gliedert sich in Gesundheitszentren, Area Health Centres, Regional- und Bezirkskrankenhäuser sowie spezialisierte Kliniken. Laut Gesundheitsministerium standen im Juni 2025 insgesamt 3.831 Betten zur Verfügung, im Juni 2024 waren es 3.604.\n\nZum Haushalt 2026/27 gibt der Staat rund 19,8 Milliarden Rupien für kostenlose Gesundheitsversorgung aus. Dazu kommen laut Haushaltsübersicht rund 1,5 Milliarden Rupien für die Modernisierung und den Ausbau der Infrastruktur, einschließlich des Neubaus des SSRN-Krankenhauses.\n\nEin Problem sind Keime, gegen die viele Medikamente nicht mehr wirken. Der seit Anfang Dezember 2026 geltende Leitfaden des Gesundheitsministeriums zur Überwachung solcher Resistenzen hält fest, dass sie in mehreren öffentlichen Krankenhausabteilungen dauerhaft vorkommen; einzelne Ausbrüche halten sich seit mehr als drei Jahren. Die Ausweitung der Überwachung scheitert unter anderem an fehlendem Personal und an einem noch nicht eingeführten Labor-Informationssystem.",
-    "fr": "Le système public se compose de centres de santé, de Area Health Centres, d'hôpitaux régionaux et de district, et de cliniques spécialisées. Selon le ministère de la Santé, 3 831 lits étaient disponibles en juin 2025, contre 3 604 en juin 2024.\n\nPour le budget 2026-2027, l'État consacre environ 19,8 milliards de roupies aux soins de santé gratuits. S'y ajoutent environ 1,5 milliard de roupies pour moderniser et étendre les infrastructures, y compris la construction du nouvel hôpital SSRN.\n\nLes germes résistant à de nombreux médicaments posent aussi problème. Le guide de surveillance du ministère de la Santé, en vigueur depuis début décembre 2026, constate qu’ils sont endémiques dans plusieurs services hospitaliers publics ; certaines flambées durent depuis plus de trois ans. Le manque de personnel et le retard du système informatique des laboratoires freinent notamment l’extension de la surveillance.",
-    "en": "The public system consists of health centres, Area Health Centres, regional and district hospitals, and specialised clinics. According to the Ministry of Health, 3,831 beds were available in June 2025, up from 3,604 in June 2024.\n\nFor the 2026-27 budget, the state allocates about Rs 19.8 billion to free healthcare. A further Rs 1.5 billion is planned to modernise and expand infrastructure, including construction of the new SSRN Hospital.\n\nGerms resistant to many drugs are another problem. The Health Ministry’s surveillance guide, in force since early December 2026, records that they are endemic in several public hospital units; some outbreaks have lasted more than three years. Staff shortages and a laboratory information system that is not yet in place are among the things holding back wider surveillance."
+    "de": "Das öffentliche System gliedert sich in Gesundheitszentren, Area Health Centres, Regional- und Bezirkskrankenhäuser sowie spezialisierte Kliniken. Laut Gesundheitsministerium standen im Juni 2025 insgesamt 3.831 Betten zur Verfügung, im Juni 2024 waren es 3.604.\n\nZum Haushalt 2026/27 gibt der Staat rund 19,8 Milliarden Rupien für kostenlose Gesundheitsversorgung aus. Dazu kommen laut Haushaltsübersicht rund 1,5 Milliarden Rupien für die Modernisierung und den Ausbau der Infrastruktur, einschließlich des Neubaus des SSRN-Krankenhauses.\n\nBei den Operationen wuchs die Warteliste erstmals nach drei Jahren wieder: Ende 2025 waren es 4.293 Fälle nach 3.474 ein Jahr zuvor, 2021 allerdings noch 7.999. Nur 761 hatten schon einen Termin, die mittlere Wartezeit lag laut Jahresbericht des Ministeriums bei 6,5 Wochen. Zugleich blieben 5.031 von 18.227 verfügbaren OP-Terminen ungenutzt, oft weil der Saal unbelegt blieb oder kein Patient auf der Liste stand. Für Medikamente bezieht das Ministerium ein gemietetes Lager in Phoenix, um seit Jahren gemeldete Mängel bei der Lagerung zu beheben.\n\nEin Problem sind Keime, gegen die viele Medikamente nicht mehr wirken. Der seit Anfang Dezember 2026 geltende Leitfaden des Gesundheitsministeriums zur Überwachung solcher Resistenzen hält fest, dass sie in mehreren öffentlichen Krankenhausabteilungen dauerhaft vorkommen; einzelne Ausbrüche halten sich seit mehr als drei Jahren. Die Ausweitung der Überwachung scheitert unter anderem an fehlendem Personal und an einem noch nicht eingeführten Labor-Informationssystem. Eine im Dezember erschienene Studie verbindet zudem warme Nächte, Regenmuster und hohe Luftfeuchtigkeit sowie Reisen mit Dengue-Ausbrüchen; die Wirkung des Wetters zeigt sich oft erst Wochen später.",
+    "fr": "Le système public se compose de centres de santé, de Area Health Centres, d'hôpitaux régionaux et de district, et de cliniques spécialisées. Selon le ministère de la Santé, 3 831 lits étaient disponibles en juin 2025, contre 3 604 en juin 2024.\n\nPour le budget 2026-2027, l'État consacre environ 19,8 milliards de roupies aux soins de santé gratuits. S'y ajoutent environ 1,5 milliard de roupies pour moderniser et étendre les infrastructures, y compris la construction du nouvel hôpital SSRN.\n\nPour les opérations, la liste d'attente a augmenté pour la première fois après trois ans de baisse : 4 293 cas fin 2025 contre 3 474 un an plus tôt, mais 7 999 en 2021. Seuls 761 avaient déjà une date, et le délai moyen était de 6,5 semaines selon le rapport annuel du ministère. Dans le même temps, 5 031 des 18 227 créneaux opératoires disponibles n'ont pas été utilisés, souvent parce que la salle est restée inoccupée ou qu'aucun patient n'était inscrit. Pour les médicaments, le ministère s'installe dans un entrepôt loué à Phoenix afin de corriger des problèmes de stockage signalés depuis des années.\n\nLes germes résistant à de nombreux médicaments posent aussi problème. Le guide de surveillance du ministère de la Santé, en vigueur depuis début décembre 2026, constate qu’ils sont endémiques dans plusieurs services hospitaliers publics ; certaines flambées durent depuis plus de trois ans. Le manque de personnel et le retard du système informatique des laboratoires freinent notamment l’extension de la surveillance. Une étude parue en décembre associe par ailleurs les nuits chaudes, le régime des pluies, l’humidité et les voyages aux flambées de dengue, l’effet de la météo se manifestant souvent des semaines plus tard.",
+    "en": "The public system consists of health centres, Area Health Centres, regional and district hospitals, and specialised clinics. According to the Ministry of Health, 3,831 beds were available in June 2025, up from 3,604 in June 2024.\n\nFor the 2026-27 budget, the state allocates about Rs 19.8 billion to free healthcare. A further Rs 1.5 billion is planned to modernise and expand infrastructure, including construction of the new SSRN Hospital.\n\nThe waiting list for operations grew again after three years of decline: 4,293 cases at the end of 2025, up from 3,474 a year earlier, though there were 7,999 in 2021. Only 761 already had a date, and the average wait was 6.5 weeks according to the ministry's annual report. At the same time 5,031 of 18,227 available theatre sessions went unused, often because the theatre stayed unoccupied or no patient was listed. For medicines, the ministry is moving into a rented warehouse in Phoenix to remedy storage problems reported for years.\n\nGerms resistant to many drugs are another problem. The Health Ministry’s surveillance guide, in force since early December 2026, records that they are endemic in several public hospital units; some outbreaks have lasted more than three years. Staff shortages and a laboratory information system that is not yet in place are among the things holding back wider surveillance. A study published in December also links warm nights, rainfall patterns, humidity and travel to dengue outbreaks, with the effect of the weather often showing only weeks later."
    },
    "chronik": [
     {
@@ -4724,6 +4724,19 @@
       "en": "In June 2025, available beds rise to 3,831 and wards to 176."
      },
      "quelle": "https://health.govmu.org/health/wp-content/uploads/2025/10/Final-MOHW-Annual-Report-on-Performance-FY-2024-2025.pdf"
+    },
+    {
+     "datum": "Ende 2025",
+     "datumI18n": {
+      "fr": "fin 2025",
+      "en": "end 2025"
+     },
+     "text": {
+      "de": "4.293 Fälle warten in staatlichen Krankenhäusern auf eine Operation, 23,6 Prozent mehr als ein Jahr zuvor.",
+      "fr": "4 293 cas attendent une opération dans les hôpitaux publics, 23,6 % de plus qu’un an plus tôt.",
+      "en": "4,293 cases await surgery in public hospitals, 23.6% more than a year earlier."
+     },
+     "quelle": "https://defimedia.info/sante-publique-blocs-operatoires-plus-de-5-000-creneaux-inutilises-malgre-des-listes-dattente-qui"
     },
     {
      "datum": "2026",
@@ -4759,6 +4772,19 @@
       "en": "Doctors’ and nurses’ representatives complain of too few cleaning staff and too many visitors on wards."
      },
      "quelle": "https://defimedia.info/hygiene-et-desinfection-le-manque-de-moyens-decrie"
+    },
+    {
+     "datum": "28. Dez. 2026",
+     "datumI18n": {
+      "fr": "28 déc. 2026",
+      "en": "28 Dec 2026"
+     },
+     "text": {
+      "de": "Der Gesundheitsminister besucht das neue Medikamentenlager in Phoenix; der Umzug läuft.",
+      "fr": "Le ministre de la Santé visite le nouvel entrepôt pharmaceutique de Phoenix, où le transfert est en cours.",
+      "en": "The health minister visits the new medicines warehouse in Phoenix as the move gets under way."
+     },
+     "quelle": "https://defimedia.info/stockage-des-medicaments-anil-bachoo-annonce-de-nouvelles-infrastructures"
     }
    ],
    "akteure": [
@@ -4769,9 +4795,9 @@
       "en": "Ministry of Health and Wellness"
      },
      "position": {
-      "de": "Verantwortlich für öffentliche Krankenhäuser, Gesundheitszentren und Vorsorge. Veröffentlicht die Bettenzahlen in seinem Jahresbericht.",
-      "fr": "Responsable des hôpitaux publics, des centres de santé et de la prévention. Publie les chiffres des lits dans son rapport annuel.",
-      "en": "Responsible for public hospitals, health centres and preventive care. Publishes bed numbers in its annual report."
+      "de": "Verantwortlich für öffentliche Krankenhäuser, Gesundheitszentren und Vorsorge. Veröffentlicht die Bettenzahlen in seinem Jahresbericht. Minister Anil Bachoo will zudem ein eigenes Lager mit Privatpartnern bauen und Ärzte im Ausland anwerben.",
+      "fr": "Responsable des hôpitaux publics, des centres de santé et de la prévention. Publie les chiffres des lits dans son rapport annuel. Le ministre Anil Bachoo veut aussi construire un entrepôt permanent avec le privé et recruter des médecins à l’étranger.",
+      "en": "Responsible for public hospitals, health centres and preventive care. Publishes bed numbers in its annual report. Minister Anil Bachoo also plans a permanent warehouse with private partners and wants to recruit doctors abroad."
      }
     },
     {
@@ -4840,6 +4866,45 @@
       "en": "How long some outbreaks of resistant germs have persisted in the same unit."
      },
      "quelle": "https://defimedia.info/sante-publique-lhopital-des-superbacteries-deviennent-endemiques"
+    },
+    {
+     "wert": {
+      "de": "4.293",
+      "fr": "4 293",
+      "en": "4,293"
+     },
+     "text": {
+      "de": "Fälle warteten Ende 2025 auf eine Operation; mittlere Wartezeit 6,5 Wochen.",
+      "fr": "Cas en attente d’opération fin 2025 ; délai moyen de 6,5 semaines.",
+      "en": "Cases awaiting surgery at the end of 2025; average wait 6.5 weeks."
+     },
+     "quelle": "https://defimedia.info/sante-publique-blocs-operatoires-plus-de-5-000-creneaux-inutilises-malgre-des-listes-dattente-qui"
+    },
+    {
+     "wert": {
+      "de": "27,6 %",
+      "fr": "27,6 %",
+      "en": "27.6%"
+     },
+     "text": {
+      "de": "der verfügbaren OP-Termine blieben 2025 ungenutzt (5.031 von 18.227).",
+      "fr": "des créneaux opératoires disponibles non utilisés en 2025 (5 031 sur 18 227).",
+      "en": "of available theatre sessions went unused in 2025 (5,031 of 18,227)."
+     },
+     "quelle": "https://defimedia.info/sante-publique-blocs-operatoires-plus-de-5-000-creneaux-inutilises-malgre-des-listes-dattente-qui"
+    },
+    {
+     "wert": {
+      "de": "7.499",
+      "fr": "7 499",
+      "en": "7,499"
+     },
+     "text": {
+      "de": "im Land erworbene Dengue-Fälle von 2014 bis 2024 laut einer neuen Studie.",
+      "fr": "cas de dengue contractés sur place de 2014 à 2024 selon une nouvelle étude.",
+      "en": "locally acquired dengue cases from 2014 to 2024 according to a new study."
+     },
+     "quelle": "https://defimedia.info/dengue-la-temperature-et-la-pluie-associees-une-hausse-de-la-transmission"
     }
    ],
    "grafiken": [
@@ -4887,13 +4952,70 @@
       }
      ],
      "quelle": "Ministry of Health and Wellness"
+    },
+    {
+     "art": "balken",
+     "einheit": {
+      "de": "Fälle",
+      "fr": "cas",
+      "en": "cases"
+     },
+     "titel": {
+      "de": "Warteliste für Operationen (Jahresende)",
+      "fr": "Liste d’attente pour une opération (fin d’année)",
+      "en": "Surgery waiting list (year end)"
+     },
+     "werte": [
+      {
+       "wert": 7999,
+       "label": {
+        "de": "2021",
+        "fr": "2021",
+        "en": "2021"
+       }
+      },
+      {
+       "wert": 5070,
+       "label": {
+        "de": "2022",
+        "fr": "2022",
+        "en": "2022"
+       }
+      },
+      {
+       "wert": 4735,
+       "label": {
+        "de": "2023",
+        "fr": "2023",
+        "en": "2023"
+       }
+      },
+      {
+       "wert": 3474,
+       "label": {
+        "de": "2024",
+        "fr": "2024",
+        "en": "2024"
+       }
+      },
+      {
+       "wert": 4293,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       },
+       "hervor": true
+      }
+     ],
+     "quelle": "Ministry of Health (laut Defimedia)"
     }
    ],
    "offen": [
     {
-     "de": "Wie lang sind die Wartezeiten für Operationen in staatlichen Krankenhäusern? Dafür habe ich bisher keine aktuellen Zahlen gefunden.",
-     "fr": "Quels sont les délais d'attente pour les opérations dans les hôpitaux publics ? Je n'ai pas trouvé de chiffres récents.",
-     "en": "How long are waiting times for surgery in public hospitals? I have not found recent figures."
+     "de": "Warum blieben 2025 so viele OP-Termine ungenutzt, während die Warteliste wuchs? Einen Zusammenhang belegt der Jahresbericht laut Presse nicht.",
+     "fr": "Pourquoi tant de créneaux sont-ils restés inutilisés en 2025 alors que la liste d’attente s’allongeait ? Le lien n’est pas établi par le rapport, selon la presse.",
+     "en": "Why did so many theatre sessions go unused in 2025 while the waiting list grew? According to press coverage, the report does not establish a link."
     },
     {
      "de": "Wann wird das neue SSRN-Krankenhaus fertig, und was kostet es?",
@@ -4907,7 +5029,10 @@
     }
    ],
    "themen": [
-    "resistente-keime-krankenhaus"
+    "resistente-keime-krankenhaus",
+    "operationen-warteliste-2025",
+    "dengue-studie-2026",
+    "medikamentenlager-phoenix"
    ],
    "stichworte": [
     "Gesundheit",
@@ -4921,7 +5046,10 @@
     "health",
     "Antibiotikaresistenz",
     "bactéries résistantes",
-    "superbugs"
+    "superbugs",
+    "Operation",
+    "Warteliste",
+    "Dengue"
    ],
    "quellen": [
     {
@@ -4947,6 +5075,22 @@
     {
      "name": "Defimedia (24.12.2026) – Hygiene",
      "url": "https://defimedia.info/hygiene-et-desinfection-le-manque-de-moyens-decrie"
+    },
+    {
+     "name": "Defimedia: blocs opératoires, plus de 5 000 créneaux inutilisés",
+     "url": "https://defimedia.info/sante-publique-blocs-operatoires-plus-de-5-000-creneaux-inutilises-malgre-des-listes-dattente-qui"
+    },
+    {
+     "name": "Defimedia: dengue, température et pluie",
+     "url": "https://defimedia.info/dengue-la-temperature-et-la-pluie-associees-une-hausse-de-la-transmission"
+    },
+    {
+     "name": "Defimedia: stockage des médicaments, nouvelles infrastructures",
+     "url": "https://defimedia.info/stockage-des-medicaments-anil-bachoo-annonce-de-nouvelles-infrastructures"
+    },
+    {
+     "name": "Defimedia: Anil Bachoo et le recrutement de médecins",
+     "url": "https://defimedia.info/personne-nest-indispensable-anil-bachoo-reagit-au-depart-de-deux-senior-advisors"
     }
    ],
    "video": {
