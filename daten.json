@@ -1,8 +1,146 @@
 {
  "schema": 1,
- "stand": "2026-12-28T06:06:00+04:00",
- "laeufe": 185,
+ "stand": "2026-12-28T09:38:00+04:00",
+ "laeufe": 186,
  "topics": [
+  {
+   "id": "kreol-im-parlament",
+   "rubrik": "politik",
+   "titel": "Kreol im Parlament: Partei Lalit wirbt auch für Bhojpuri",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T07:00:00+04:00",
+   "aktualisiert": "2026-12-28T07:00:00+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-28T07:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Kreol im Parlament: Partei Lalit wirbt auch für Bhojpuri",
+     "text": "Ein Ausschuss des Parlaments prüft, ob Abgeordnete künftig auch Kreol sprechen dürfen. Die Partei Lalit sprach sich vor dem Gremium dafür aus. Kreol ist die am weitesten verbreitete Muttersprache auf Mauritius. In ihr könnten Menschen genauer denken und diskutieren, argumentiert Lindsey Collen.\n\nAuch Bhojpuri soll nach dem Willen der Partei erlaubt werden, mit demselben Rang wie Französisch. Vorsitzende des Ausschusses ist Vizepremierministerin Arianne Navarre-Marie.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/langue-maternelle-consultations-km-au-parlement-lalit-depose-devant-le-select-committee/726508/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le kreol au Parlement : Lalit plaide aussi pour le bhojpuri",
+       "text": "Une commission parlementaire examine si les députés pourront aussi s’exprimer en kreol. Le parti Lalit a défendu cette idée devant elle. Le kreol est la langue maternelle la plus répandue à Maurice. Elle permet de penser et de débattre avec plus de précision, affirme Lindsey Collen.\n\nLe parti souhaite que le bhojpuri soit également autorisé, avec le même statut que le français. La commission est présidée par la Deputy Prime Minister Arianne Navarre-Marie."
+      },
+      "en": {
+       "titel": "Creole in Parliament: Lalit also calls for Bhojpuri",
+       "text": "A parliamentary committee is examining whether MPs should also be allowed to speak Creole. The Lalit party argued in favour before the committee. Creole is the most widespread mother tongue in Mauritius. It allows people to think and debate more precisely, says Lindsey Collen.\n\nThe party also wants Bhojpuri to be permitted, with the same status as French. The committee is chaired by Deputy Prime Minister Arianne Navarre-Marie."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Parlament von Mauritius könnte künftig auch Kreol gesprochen werden. Ein Ausschuss hört dazu Parteien und Verbände an. Die Partei Lalit unterstützt die Idee. Sie möchte, dass auch Bhojpuri erlaubt wird, so wie heute schon Französisch.",
+       "stichpunkte": [
+        "Ausschuss prüft Kreol als Parlamentssprache",
+        "Kreol ist die häufigste Muttersprache",
+        "Lalit will auch Bhojpuri zulassen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le kreol pourrait bientôt être parlé au Parlement mauricien. Une commission entend à ce sujet des partis et des organisations. Le parti Lalit soutient l’idée. Il souhaite que le bhojpuri soit aussi autorisé, comme l’est déjà le français.",
+       "stichpunkte": [
+        "Une commission étudie le kreol au Parlement",
+        "Le kreol, langue maternelle la plus répandue",
+        "Lalit veut aussi autoriser le bhojpuri"
+       ]
+      },
+      "en": {
+       "sprechtext": "Creole could soon be spoken in the Mauritian Parliament. A committee is hearing parties and organisations on the matter. The Lalit party supports the idea. It would also like Bhojpuri to be allowed, as French already is.",
+       "stichpunkte": [
+        "Committee examines Creole in Parliament",
+        "Creole is the most common mother tongue",
+        "Lalit also wants Bhojpuri allowed"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "serge-clair-gestorben",
+   "rubrik": "politik",
+   "titel": "Serge Clair, Vater der Autonomie von Rodrigues, ist gestorben",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T09:30:50+04:00",
+   "aktualisiert": "2026-12-28T09:30:50+04:00",
+   "ort": "Rodrigues",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-28T09:30:50+04:00",
+     "nurDatum": false,
+     "titel": "Serge Clair, Vater der Autonomie von Rodrigues, ist gestorben",
+     "text": "Serge Clair ist am Morgen des 28. Dezember mit 86 Jahren gestorben. Er gilt als Vater der Autonomie von Rodrigues. Der frühere Priester gründete 1976 die Partei OPR und kämpfte mehr als 25 Jahre dafür, dass die Insel sich selbst verwaltet. 2002 war es so weit. Von 2003 bis 2006 und von 2012 bis 2022 führte er die Regionalregierung.\n\nDer frühere Premierminister Pravind Jugnauth würdigte ihn als „Monument“. Die Trauerfeier könnte am Mittwoch stattfinden, der Termin ist noch nicht bestätigt. Am 7. Februar wählt Rodrigues eine neue Regionalversammlung.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/rodrigues-en-deuil-serge-clair-est-mort-une-vie-consacree-a-son-ile-et-a-son-autonomie/726708/"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rodrigues-deces-de-serge-clair-lage-de-86-ans"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/deces-de-serge-clair-pravind-jugnauth-rend-hommage-une-figure-marquante-de-rodrigues"
+      },
+      {
+       "name": "newsmoris",
+       "url": "https://newsmoris.com/serge-clair-father-of-rodrigues-autonomy-dies-aged-86/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Serge Clair, père de l’autonomie de Rodrigues, est mort",
+       "text": "Serge Clair est mort le 28 décembre au matin, à 86 ans. Il est considéré comme le père de l’autonomie de Rodrigues. Ancien prêtre, il a fondé le parti OPR en 1976 et s’est battu plus de 25 ans pour que l’île se gouverne elle-même. Ce fut chose faite en 2002. Il a dirigé l’exécutif régional de 2003 à 2006, puis de 2012 à 2022.\n\nL’ancien Premier ministre Pravind Jugnauth a salué « un monument ». Les funérailles pourraient avoir lieu mercredi, mais la date n’est pas confirmée. Rodrigues élira une nouvelle Assemblée régionale le 7 février."
+      },
+      "en": {
+       "titel": "Serge Clair, father of Rodrigues autonomy, has died",
+       "text": "Serge Clair died on the morning of 28 December, aged 86. He is regarded as the father of Rodrigues autonomy. The former priest founded the OPR party in 1976 and campaigned for more than 25 years for the island to govern itself. That came about in 2002. He led the regional government from 2003 to 2006 and from 2012 to 2022.\n\nFormer prime minister Pravind Jugnauth paid tribute to him as a “monument”. The funeral could take place on Wednesday, but the date is not confirmed. Rodrigues elects a new Regional Assembly on 7 February."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Rodrigues trauert um Serge Clair. Der frühere Chef der Inselregierung ist am Montagmorgen mit 86 Jahren gestorben. Er gilt als Vater der Autonomie, die Rodrigues seit 2002 hat. 1976 hatte er die Partei OPR gegründet. Die Trauerfeier könnte am Mittwoch sein, bestätigt ist das noch nicht.",
+       "stichpunkte": [
+        "Serge Clair stirbt mit 86 Jahren",
+        "1976 Gründer der Partei OPR",
+        "2002: Rodrigues wird autonom",
+        "Regierungschef der Insel 2003–2006 und 2012–2022"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Rodrigues est en deuil de Serge Clair. L’ancien chef commissaire de l’île est mort lundi matin à 86 ans. Il est considéré comme le père de l’autonomie, acquise en 2002. En 1976, il avait fondé le parti OPR. Les funérailles pourraient avoir lieu mercredi, ce qui reste à confirmer.",
+       "stichpunkte": [
+        "Serge Clair meurt à 86 ans",
+        "Fondateur du parti OPR en 1976",
+        "2002 : Rodrigues devient autonome",
+        "Chef commissaire 2003-2006 et 2012-2022"
+       ]
+      },
+      "en": {
+       "sprechtext": "Rodrigues is mourning Serge Clair. The former head of the island’s government died on Monday morning aged 86. He is regarded as the father of the autonomy that Rodrigues gained in 2002. In 1976 he founded the OPR party. The funeral could be held on Wednesday, but this has not been confirmed.",
+       "stichpunkte": [
+        "Serge Clair dies aged 86",
+        "Founder of the OPR party in 1976",
+        "2002: Rodrigues becomes autonomous",
+        "Chief Commissioner 2003–2006 and 2012–2022"
+       ]
+      }
+     }
+    }
+   ],
+   "top": true,
+   "warTop": true,
+   "topSeit": "2026-12-28T09:38:00+04:00"
+  },
   {
    "id": "boerse-rekord-dezember-2026",
    "rubrik": "wirtschaft",
@@ -449,13 +587,68 @@
   {
    "id": "todesfall-polizeigewahrsam-dezember-2026",
    "rubrik": "justiz",
-   "titel": "Mann stirbt in Polizeigewahrsam: Zwei unabhängige Stellen ermitteln",
+   "titel": "Tod in Gewahrsam: Kontrollstelle lädt Polizisten für Montag vor",
    "status": "aktiv",
    "erstellt": "2026-12-26T12:00:00+04:00",
-   "aktualisiert": "2026-12-26T12:00:00+04:00",
+   "aktualisiert": "2026-12-28T09:00:00+04:00",
    "ort": "Rivière-du-Rempart",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-28T09:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Tod in Gewahrsam: Kontrollstelle lädt Polizisten für Montag vor",
+     "text": "Die Beschwerdestelle für die Polizei IPCC hat zum Todesfall in der Polizeistation von Rivière-du-Rempart Stellung genommen. Sie hat die betroffenen Polizisten für den 28. Dezember vorgeladen. Am 25. Dezember sicherte sie auf der Wache Unterlagen und Kamerabilder. Auch Angehörige sollen aussagen, ein Termin steht noch aus.\n\nLaut IPCC wurde Anwälten nicht verboten, den Ort aus der Entfernung anzusehen. In den abgesperrten Bereich dürfen aber nur die Ermittler.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3454"
+      },
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3453"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mort en détention : l’IPCC convoque des policiers lundi",
+       "text": "L’organisme chargé des plaintes contre la police, l’IPCC, s’est exprimé sur la mort survenue au poste de Rivière-du-Rempart. Il a convoqué les policiers concernés pour le 28 décembre. Le 25 décembre, il a saisi sur place des documents et des images de caméras. Un proche doit aussi témoigner, à une date encore à fixer.\n\nSelon l’IPCC, il n’a jamais été interdit aux avocats de voir les lieux à distance. Seuls les enquêteurs peuvent toutefois entrer dans la zone bouclée."
+      },
+      "en": {
+       "titel": "Death in custody: watchdog summons officers for Monday",
+       "text": "The police complaints body, the IPCC, has issued a statement on the death at Rivière-du-Rempart police station. It has summoned the officers concerned for 28 December. On 25 December it secured documents and camera footage at the station. A relative is also due to give evidence, on a date yet to be set.\n\nThe IPCC says lawyers were never forbidden from viewing the scene from a distance. However, only investigators may enter the cordoned-off area."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach dem Tod eines Mannes in Polizeigewahrsam müssen die betroffenen Polizisten am Montag bei der Kontrollstelle IPCC erscheinen. Die Ermittler haben Unterlagen und Kamerabilder der Wache in Rivière-du-Rempart gesichert. Auch Angehörige sollen befragt werden. Zuvor hatte schon die Menschenrechtskommission die Kamerabilder geprüft.",
+       "stichpunkte": [
+        "Polizisten für 28. Dezember vorgeladen",
+        "Unterlagen und Kamerabilder gesichert",
+        "Auch Angehörige sollen aussagen",
+        "Abgesperrter Bereich nur für Ermittler"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après la mort d’un homme en détention policière, les policiers concernés doivent se présenter lundi devant l’IPCC. Les enquêteurs ont saisi des documents et des images de caméras au poste de Rivière-du-Rempart. Un proche doit aussi être entendu. Auparavant, la commission des droits humains avait déjà vérifié les images.",
+       "stichpunkte": [
+        "Policiers convoqués le 28 décembre",
+        "Documents et images de caméras saisis",
+        "Un proche doit aussi témoigner",
+        "Zone bouclée réservée aux enquêteurs"
+       ]
+      },
+      "en": {
+       "sprechtext": "Following the death of a man in police custody, the officers concerned must appear before the IPCC on Monday. Investigators have secured documents and camera footage from the station in Rivière-du-Rempart. A relative is also to be interviewed. Earlier, the human rights commission had already checked the footage.",
+       "stichpunkte": [
+        "Officers summoned for 28 December",
+        "Documents and camera footage secured",
+        "A relative is also due to give evidence",
+        "Cordoned-off area for investigators only"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T12:00:00+04:00",
      "nurDatum": true,
@@ -1661,7 +1854,7 @@
    "id": "genossenschaften-rodrigues",
    "rubrik": "wirtschaft",
    "titel": "Rodrigues gründet 23 neue Genossenschaften in drei Monaten",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T07:00:00+04:00",
    "aktualisiert": "2026-12-25T07:00:00+04:00",
    "ort": "Rodrigues",
@@ -1721,7 +1914,7 @@
    "id": "weihnachtsbotschaft-bischof-2026",
    "rubrik": "soziales",
    "titel": "Weihnachtsbotschaft: Bischof ruft zu mehr Dialog auf",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T09:00:00+04:00",
    "aktualisiert": "2026-12-25T09:00:00+04:00",
    "ort": "Port-Louis",
@@ -10239,8 +10432,7 @@
    "topSeit": "2026-12-27T21:36:00+04:00",
    "dossier": "wasserversorgung",
    "gewicht": 5,
-   "ort": "Mauritius",
-   "top": true
+   "ort": "Mauritius"
   },
   {
    "id": "wirtschaftsstandort",
@@ -16613,13 +16805,76 @@
   {
    "id": "rodrigues-regionalwahl-2027",
    "rubrik": "politik",
-   "titel": "Rodrigues: Partei OPR tritt ohne Bündnis zur Regionalwahl an",
-   "status": "archiv",
+   "titel": "Rodrigues: Parteien melden sich Anfang Januar zur Wahl an",
+   "status": "aktiv",
    "erstellt": "2026-12-17T17:14:00+04:00",
-   "aktualisiert": "2026-12-24T12:00:00+04:00",
+   "aktualisiert": "2026-12-28T09:30:00+04:00",
    "ort": "Rodrigues",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-28T09:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Rodrigues: Parteien melden sich Anfang Januar zur Wahl an",
+     "text": "Für die Regionalwahl auf Rodrigues stehen die nächsten Termine fest. Parteien und Bündnisse melden sich am 4. und 5. Januar an. Kandidaten werden am 16. Januar aufgestellt, gewählt wird am 7. Februar. 34.140 Menschen dürfen abstimmen.\n\nRegierungschef Franceau Grandcourt will mit seiner Partei UPR in einem Bündnis antreten. Über eine Allianz von drei Parteien wird gesprochen, bestätigt ist nichts. Die Partei OPR dürfte allein antreten.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/politique/rodrigues-des-alliances-se-redessinent-les-regions-3-et-5-au-coeur-dune-bataille-electorale-sous-haute-tension/726705/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rodrigues : les partis s’enregistrent début janvier",
+       "text": "Les prochaines étapes de l’élection régionale à Rodrigues sont fixées. Partis et alliances s’enregistrent les 4 et 5 janvier. Les candidatures seront déposées le 16 janvier et le vote aura lieu le 7 février. L’île compte 34 140 électeurs.\n\nLe chef commissaire Franceau Grandcourt veut se présenter avec son parti, l’UPR, au sein d’une alliance. Un accord à trois est évoqué, mais rien n’est confirmé. L’OPR devrait se présenter seule."
+      },
+      "en": {
+       "titel": "Rodrigues: parties register for election in early January",
+       "text": "The next dates for the regional election in Rodrigues are set. Parties and alliances register on 4 and 5 January. Candidates are nominated on 16 January, and voting takes place on 7 February. The island has 34,140 registered voters.\n\nChief Commissioner Franceau Grandcourt wants to run with his party, the UPR, as part of an alliance. A three-party pact is being discussed, but nothing has been confirmed. The OPR is likely to stand alone."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Rodrigues beginnt Anfang Januar die Anmeldung zur Regionalwahl. Parteien und Bündnisse haben dafür zwei Tage Zeit. Gewählt wird am 7. Februar, mehr als 34.000 Menschen dürfen abstimmen. Über mögliche Bündnisse wird noch verhandelt. Zuvor hatte die Partei OPR angekündigt, ohne Partner anzutreten.",
+       "stichpunkte": [
+        "Anmeldung der Parteien am 4. und 5. Januar",
+        "Kandidaten werden am 16. Januar aufgestellt",
+        "Wahl am 7. Februar 2027",
+        "34.140 Wahlberechtigte"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Rodrigues, les partis s’enregistrent début janvier pour l’élection régionale. Ils ont deux jours pour le faire. Le vote aura lieu le 7 février et plus de 34 000 électeurs sont inscrits. Des alliances sont encore en discussion. Auparavant, l’OPR avait annoncé qu’elle se présenterait sans partenaire.",
+       "stichpunkte": [
+        "Enregistrement des partis les 4 et 5 janvier",
+        "Dépôt des candidatures le 16 janvier",
+        "Vote le 7 février 2027",
+        "34 140 électeurs inscrits"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Rodrigues, parties register for the regional election in early January. They have two days to do so. Voting is on 7 February, with more than 34,000 people registered. Possible alliances are still being negotiated. Earlier, the OPR had announced that it would stand without a partner.",
+       "stichpunkte": [
+        "Party registration on 4 and 5 January",
+        "Candidates nominated on 16 January",
+        "Election on 7 February 2027",
+        "34,140 registered voters"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "34.140",
+       "fr": "34 140",
+       "en": "34,140"
+      },
+      "text": {
+       "de": "Menschen dürfen am 7. Februar 2027 auf Rodrigues wählen",
+       "fr": "électeurs inscrits à Rodrigues pour le vote du 7 février 2027",
+       "en": "people can vote in Rodrigues on 7 February 2027"
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T12:00:00+04:00",
      "nurDatum": true,
@@ -19259,10 +19514,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-28T06:06:00+04:00",
-  "de": "Der größte Stausee Mare-aux-Vacoas ist nur noch zu 28,9 Prozent gefüllt, der zweitniedrigste Stand seit 29 Jahren. Am Montag sind an der Küste wieder bis zu 35 Grad möglich, die raue See beruhigt sich in der Nacht. Nach der Störung im Umspannwerk Wooton haben alle betroffenen Haushalte wieder Strom.",
-  "fr": "Le plus grand réservoir, Mare-aux-Vacoas, n’est plus rempli qu’à 28,9 %, le deuxième niveau le plus bas en 29 ans. Jusqu’à 35 °C sont encore possibles lundi sur le littoral et la mer, forte, se calmera dans la nuit. Après la panne à la sous-station de Wooton, tous les foyers touchés ont retrouvé l’électricité.",
-  "en": "The largest reservoir, Mare-aux-Vacoas, is only 28.9% full, the second-lowest level in 29 years. Up to 35°C is possible again on the coast on Monday, and rough seas will ease overnight. All homes affected by the fault at the Wooton substation have power again."
+  "zeit": "2026-12-28T09:38:00+04:00",
+  "de": "Serge Clair, der Vater der Autonomie von Rodrigues, ist mit 86 Jahren gestorben. Der größte Stausee Mare-aux-Vacoas ist nur noch zu 28,9 Prozent gefüllt. Nach dem Tod eines Mannes in Polizeigewahrsam hat die Kontrollstelle IPCC die betroffenen Polizisten für Montag vorgeladen.",
+  "fr": "Serge Clair, père de l’autonomie de Rodrigues, est mort à 86 ans. Le plus grand réservoir, Mare-aux-Vacoas, n’est plus rempli qu’à 28,9 %. Après la mort d’un homme en détention policière, l’IPCC a convoqué les policiers concernés pour lundi.",
+  "en": "Serge Clair, the father of Rodrigues autonomy, has died aged 86. The largest reservoir, Mare-aux-Vacoas, is only 28.9% full. Following the death of a man in police custody, the police complaints body IPCC has summoned the officers concerned for Monday."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
