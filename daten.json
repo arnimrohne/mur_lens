@@ -1,8 +1,140 @@
 {
  "schema": 1,
- "stand": "2026-12-28T17:22:00+04:00",
- "laeufe": 189,
+ "stand": "2026-12-28T21:37:00+04:00",
+ "laeufe": 190,
  "topics": [
+  {
+   "id": "dengue-studie-2026",
+   "rubrik": "soziales",
+   "titel": "Dengue auf Mauritius: Warme Nächte und Regen erhöhen das Risiko",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T15:00:00+04:00",
+   "aktualisiert": "2026-12-28T15:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-28T15:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Dengue auf Mauritius: Warme Nächte und Regen erhöhen das Risiko",
+     "text": "Dengue-Fieber breitet sich auf Mauritius stärker aus, wenn es nachts warm ist und regnet. Das zeigt eine Studie mit Daten aus den Jahren 2014 bis 2024. In dieser Zeit wurden 7.499 Fälle gezählt, bei denen sich Menschen im Land angesteckt hatten. Auch hohe Luftfeuchtigkeit und Reisen aus dem Ausland spielen eine Rolle.\n\nDie Wirkung des Wetters zeigt sich oft erst nach mehreren Wochen. Die Studie erschien im Dezember in einer Fachzeitschrift für Tropenkrankheiten.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/dengue-la-temperature-et-la-pluie-associees-une-hausse-de-la-transmission"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Dengue à Maurice : nuits chaudes et pluie augmentent le risque",
+       "text": "À Maurice, la dengue se propage davantage quand les nuits sont chaudes et qu’il pleut. C’est ce que montre une étude portant sur les années 2014 à 2024. Durant cette période, 7 499 cas de contamination dans le pays ont été recensés. L’humidité et les arrivées de l’étranger jouent aussi un rôle.\n\nL’effet de la météo n’apparaît souvent qu’après plusieurs semaines. L’étude est parue en décembre dans une revue spécialisée dans les maladies tropicales."
+      },
+      "en": {
+       "titel": "Dengue in Mauritius: warm nights and rain raise the risk",
+       "text": "Dengue fever spreads more in Mauritius when nights are warm and it rains. That is shown by a study using data from 2014 to 2024. During that time, 7,499 cases of infection within the country were recorded. High humidity and arrivals from abroad also play a part.\n\nThe effect of the weather often appears only after several weeks. The study was published in December in a journal on tropical diseases."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Warme Nächte und Regen begünstigen Dengue-Fieber auf Mauritius. Das zeigt eine neue Studie. Forscher haben Daten aus zehn Jahren ausgewertet. Die Folgen des Wetters zeigen sich oft erst Wochen später. Auch Reisende bringen das Virus ins Land.",
+       "stichpunkte": [
+        "Daten von 2014 bis 2024 ausgewertet",
+        "7.499 Ansteckungen im Land",
+        "Wetter wirkt oft erst nach Wochen",
+        "Virus kommt meist durch Reisende ins Land"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les nuits chaudes et la pluie favorisent la dengue à Maurice. C’est ce que montre une nouvelle étude. Des chercheurs ont analysé dix ans de données. Les effets de la météo se font souvent sentir des semaines plus tard. Les voyageurs introduisent aussi le virus.",
+       "stichpunkte": [
+        "Données de 2014 à 2024 analysées",
+        "7 499 contaminations dans le pays",
+        "Effet de la météo souvent après des semaines",
+        "Le virus arrive surtout avec des voyageurs"
+       ]
+      },
+      "en": {
+       "sprechtext": "Warm nights and rain encourage dengue fever in Mauritius. That is shown by a new study. Researchers analysed ten years of data. The effects of the weather often appear weeks later. Travellers also bring the virus into the country.",
+       "stichpunkte": [
+        "Data from 2014 to 2024 analysed",
+        "7,499 infections within the country",
+        "Weather often takes effect after weeks",
+        "Virus mostly arrives with travellers"
+       ]
+      }
+     }
+    }
+   ],
+   "dossier": "gesundheit"
+  },
+  {
+   "id": "medikamentenlager-phoenix",
+   "rubrik": "soziales",
+   "titel": "Neues Lager in Phoenix soll Medikamente besser schützen",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T18:51:53+04:00",
+   "aktualisiert": "2026-12-28T18:51:53+04:00",
+   "ort": "Phoenix",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-28T18:51:53+04:00",
+     "nurDatum": false,
+     "titel": "Neues Lager in Phoenix soll Medikamente besser schützen",
+     "text": "Das Gesundheitsministerium zieht mit seinen Medikamenten in ein neues Lager in Phoenix um. Minister Anil Bachoo besuchte es am Montag. Damit sollen Mängel bei der Lagerung behoben werden, die seit Jahren bekannt sind.\n\nDas Gebäude ist gemietet. Später will die Regierung gemeinsam mit Privatfirmen ein eigenes Lager bauen. Im nächsten Jahr soll auch der Bau eines modernen Labors beginnen. Für die Krankenhäuser sucht das Ministerium Ärzte im Ausland.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/stockage-des-medicaments-anil-bachoo-annonce-de-nouvelles-infrastructures"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/personne-nest-indispensable-anil-bachoo-reagit-au-depart-de-deux-senior-advisors"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Un nouvel entrepôt à Phoenix pour mieux conserver les médicaments",
+       "text": "Le ministère de la Santé transfère ses médicaments dans un nouvel entrepôt à Phoenix. Le ministre Anil Bachoo l’a visité lundi. Il s’agit de corriger des problèmes de stockage signalés depuis des années.\n\nLe bâtiment est loué. Plus tard, le gouvernement veut construire son propre entrepôt avec le secteur privé. La construction d’un laboratoire moderne doit aussi débuter l’an prochain. Le ministère cherche par ailleurs des médecins à l’étranger pour les hôpitaux."
+      },
+      "en": {
+       "titel": "New warehouse in Phoenix to store medicines better",
+       "text": "The health ministry is moving its medicines to a new warehouse in Phoenix. Minister Anil Bachoo visited it on Monday. The aim is to fix storage problems that have been reported for years.\n\nThe building is rented. Later, the government wants to build its own warehouse together with private companies. Work on a modern laboratory is also due to start next year. The ministry is looking for doctors abroad to work in hospitals."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Medikamente für die staatlichen Krankenhäuser auf Mauritius werden künftig in Phoenix gelagert. Das neue Gebäude soll seit Jahren bekannte Mängel beheben. Der Umzug läuft schon. Später ist ein eigenes Lager geplant. Außerdem sucht das Ministerium Ärzte im Ausland.",
+       "stichpunkte": [
+        "Umzug der Medikamente nach Phoenix läuft",
+        "Gebäude ist gemietet, Neubau geplant",
+        "Modernes Labor: Baubeginn im nächsten Jahr",
+        "Ministerium sucht Ärzte im Ausland"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les médicaments des hôpitaux publics mauriciens seront désormais stockés à Phoenix. Le nouveau bâtiment doit corriger des problèmes connus depuis des années. Le transfert est en cours. Un entrepôt permanent est prévu plus tard. Le ministère cherche aussi des médecins à l’étranger.",
+       "stichpunkte": [
+        "Transfert des médicaments vers Phoenix en cours",
+        "Bâtiment loué, construction prévue plus tard",
+        "Laboratoire moderne : travaux dès l’an prochain",
+        "Le ministère recrute des médecins à l’étranger"
+       ]
+      },
+      "en": {
+       "sprechtext": "Medicines for public hospitals in Mauritius will now be stored in Phoenix. The new building is meant to fix problems known for years. The move is already under way. A permanent warehouse is planned for later. The ministry is also looking for doctors abroad.",
+       "stichpunkte": [
+        "Move of medicines to Phoenix under way",
+        "Building is rented, new one planned",
+        "Modern laboratory: work to start next year",
+        "Ministry looking for doctors abroad"
+       ]
+      }
+     }
+    }
+   ],
+   "dossier": "gesundheit"
+  },
   {
    "id": "kokain-flughafen-dezember-2026",
    "rubrik": "justiz",
@@ -1216,13 +1348,61 @@
   {
    "id": "todesfall-polizeigewahrsam-dezember-2026",
    "rubrik": "justiz",
-   "titel": "Tod in Gewahrsam: Kontrollstelle lädt Polizisten für Montag vor",
+   "titel": "Tod in Gewahrsam: Familie reicht Beschwerde bei der IPCC ein",
    "status": "aktiv",
    "erstellt": "2026-12-26T12:00:00+04:00",
-   "aktualisiert": "2026-12-28T09:00:00+04:00",
+   "aktualisiert": "2026-12-28T17:30:31+04:00",
    "ort": "Rivière-du-Rempart",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-28T17:30:31+04:00",
+     "nurDatum": false,
+     "titel": "Tod in Gewahrsam: Familie reicht Beschwerde bei der IPCC ein",
+     "text": "Nach dem Tod eines 23-Jährigen in der Polizeistation von Rivière-du-Rempart ist am Montag bei der Kontrollstelle IPCC eine Beschwerde eingegangen. Der Anwalt der Familie, Sanjeev Teeluckdharry, sieht noch viele offene Fragen. Er verlangt eine vollständige Aufklärung.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/deces-de-donatello-augustin-en-detention-une-plainte-deposee-aupres-de-lipcc"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mort en détention : une plainte déposée auprès de l’IPCC",
+       "text": "Après la mort d’un homme de 23 ans au poste de police de Rivière-du-Rempart, une plainte a été déposée lundi auprès de l’IPCC. L’avocat de la famille, Sanjeev Teeluckdharry, estime que de nombreuses questions restent sans réponse. Il demande que toute la lumière soit faite."
+      },
+      "en": {
+       "titel": "Death in custody: complaint filed with the IPCC",
+       "text": "Following the death of a 23-year-old man at Rivière-du-Rempart police station, a complaint was filed with the IPCC on Monday. The family’s lawyer, Sanjeev Teeluckdharry, says many questions remain unanswered. He is demanding a full investigation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Fall des Mannes, der in Polizeigewahrsam starb, liegt der Kontrollstelle IPCC jetzt eine Beschwerde vor. Der Anwalt der Familie sieht viele offene Fragen. Er fordert eine vollständige Aufklärung. Zuvor hatte die IPCC die betroffenen Polizisten vorgeladen und Kamerabilder gesichert.",
+       "stichpunkte": [
+        "Beschwerde am 28. Dezember eingereicht",
+        "Anwalt der Familie sieht offene Fragen",
+        "Forderung: vollständige Aufklärung"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans l’affaire de l’homme mort en détention policière, l’IPCC est désormais saisi d’une plainte. L’avocat de la famille évoque de nombreuses zones d’ombre. Il demande toute la vérité. Auparavant, l’IPCC avait convoqué les policiers concernés et saisi les images des caméras.",
+       "stichpunkte": [
+        "Plainte déposée le 28 décembre",
+        "L’avocat de la famille voit des zones d’ombre",
+        "Il demande toute la lumière sur les faits"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the case of the man who died in police custody, a complaint has now been lodged with the IPCC. The family’s lawyer says there are many open questions. He is demanding a full investigation. Earlier, the IPCC summoned the officers concerned and secured camera footage.",
+       "stichpunkte": [
+        "Complaint filed on 28 December",
+        "Family’s lawyer sees open questions",
+        "Demand: a full investigation"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T09:00:00+04:00",
      "nurDatum": true,
@@ -1994,7 +2174,7 @@
    "id": "cannabis-la-nicoliere",
    "rubrik": "justiz",
    "titel": "La Nicolière: Polizei zerstört 1.150 Cannabispflanzen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T18:18:00+04:00",
    "aktualisiert": "2026-12-25T18:18:00+04:00",
    "ort": "La Nicolière",
@@ -3026,13 +3206,61 @@
   {
    "id": "vermisste-arbeiterin-bangladesch",
    "rubrik": "soziales",
-   "titel": "Vermisste Arbeitsmigrantin: Anwalt fordert intensivere Suche",
-   "status": "archiv",
+   "titel": "Vermisste Frau aus Bangladesch: Keine Hinweise auf eine Ausreise",
+   "status": "aktiv",
    "erstellt": "2026-12-24T12:00:00+04:00",
-   "aktualisiert": "2026-12-24T12:00:00+04:00",
+   "aktualisiert": "2026-12-28T19:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-28T19:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Vermisste Frau aus Bangladesch: Keine Hinweise auf eine Ausreise",
+     "text": "Die seit acht Monaten vermisste Frau aus Bangladesch hat Mauritius offenbar nicht über den Flughafen verlassen. Das teilte die Polizei auf Anfrage mit. Die Suche geht weiter.\n\nAnwalt Rama Valayden vermutet, dass sie sich aus Angst vor einer Abschiebung verstecken könnte. Belegt ist das nicht. Das Arbeitsministerium hatte im Mai erklärt, eine Untersuchung habe keine Hinweise auf Ausbeutung ergeben.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/faits-divers/disparition-inquietante-mounawwar-begum-un-bien-etrange-silence/726739/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Bangladaise disparue : aucun départ du pays enregistré",
+       "text": "La femme bangladaise disparue depuis huit mois n’aurait pas quitté Maurice par l’aéroport, indique la police, interrogée par la presse. Les recherches se poursuivent.\n\nL’avocat Rama Valayden suppose qu’elle pourrait se cacher par peur d’être expulsée. Rien ne le prouve. En mai, le ministre du Travail avait déclaré qu’une enquête n’avait trouvé aucun signe d’exploitation."
+      },
+      "en": {
+       "titel": "Missing Bangladeshi woman: no record of her leaving",
+       "text": "The Bangladeshi woman missing for eight months does not appear to have left Mauritius through the airport, police said when asked by the press. The search continues.\n\nLawyer Rama Valayden suspects she may be hiding for fear of deportation. There is no proof of this. In May, the labour minister said an investigation had found no sign of exploitation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Eine Frau aus Bangladesch wird auf Mauritius seit acht Monaten vermisst. Laut Polizei ist sie nicht über den Flughafen ausgereist. Die Ermittler suchen weiter. Zuvor hatte ein Anwalt den Premierminister um eine größere Suche gebeten.",
+       "stichpunkte": [
+        "Seit 8 Monaten vermisst",
+        "Keine Ausreise am Flughafen erfasst",
+        "Polizei sucht weiter"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Une femme bangladaise a disparu à Maurice depuis huit mois. Selon la police, elle n’a pas quitté le pays par l’aéroport. Les enquêteurs poursuivent leurs recherches. Auparavant, un avocat avait demandé au Premier ministre d’intensifier les recherches.",
+       "stichpunkte": [
+        "Disparue depuis 8 mois",
+        "Aucun départ enregistré à l’aéroport",
+        "La police poursuit ses recherches"
+       ]
+      },
+      "en": {
+       "sprechtext": "A Bangladeshi woman has been missing in Mauritius for eight months. According to police, she did not leave the country through the airport. Investigators are still searching. Earlier, a lawyer asked the prime minister for a bigger search.",
+       "stichpunkte": [
+        "Missing for 8 months",
+        "No departure recorded at the airport",
+        "Police continue to search"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T12:00:00+04:00",
      "nurDatum": true,
@@ -18499,13 +18727,64 @@
   {
    "id": "cyber-task-force",
    "rubrik": "politik",
-   "titel": "Regierung richtet Task Force für Cybersicherheit und KI ein",
-   "status": "archiv",
+   "titel": "Cyberangriffe: Regierung gibt Betreibern wichtiger Netze neue Vorgaben",
+   "status": "aktiv",
    "erstellt": "2026-12-18T12:00:00+04:00",
-   "aktualisiert": "2026-12-18T12:00:00+04:00",
+   "aktualisiert": "2026-12-28T12:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-28T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Cyberangriffe: Regierung gibt Betreibern wichtiger Netze neue Vorgaben",
+     "text": "Die Task Force für Cybersicherheit hat am 28. Dezember zum zweiten Mal getagt. Betreiber wichtiger Netze sollen laut Regierung Krisenteams bilden, Angriffe üben und ihr Personal schulen. Das betrifft Banken, Behörden, Telekommunikation, Energie, Wasser und Verkehr. Systeme, die kein Internet brauchen, sollen möglichst davon getrennt werden.\n\nFür andere Firmen gibt es einen Leitfaden im Internet. Die Bevölkerung soll über die Feiertage besonders wachsam sein und Passwörter, Bankdaten oder Einmalcodes niemals weitergeben.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3464"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Cyberattaques : nouvelles consignes pour les infrastructures critiques",
+       "text": "La Task Force sur la cybersécurité s’est réunie pour la deuxième fois le 28 décembre. Selon le gouvernement, les opérateurs d’infrastructures critiques doivent créer des comités de crise, s’entraîner à des attaques et former leur personnel. Sont concernés les banques, les services publics, les télécoms, l’énergie, l’eau et les transports. Les systèmes qui n’ont pas besoin d’Internet devraient, si possible, en être isolés.\n\nUn guide est disponible en ligne pour les autres entreprises. Le public est appelé à la vigilance pendant les fêtes et ne doit jamais communiquer mots de passe, données bancaires ou codes à usage unique."
+      },
+      "en": {
+       "titel": "Cyberattacks: government issues guidance to critical operators",
+       "text": "The Cybersecurity Task Force met for the second time on 28 December. According to the government, operators of critical networks should set up crisis teams, practise for attacks and train their staff. This covers banks, public services, telecoms, energy, water and transport. Systems that do not need the internet should be isolated from it where possible.\n\nA guide is available online for other companies. The public is urged to be especially vigilant over the holidays and never to share passwords, bank details or one-time codes."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung von Mauritius will wichtige Netze besser vor Cyberangriffen schützen. Banken, Energieversorger und Verkehrsbetriebe sollen Krisenteams bilden und den Ernstfall üben. Für kleinere Firmen gibt es einen Leitfaden. Auch die Bevölkerung soll vorsichtig sein. Bereits am 18. Dezember hatte das Kabinett die Einrichtung einer Task Force bekannt gegeben.",
+       "stichpunkte": [
+        "Krisenteams und Übungen für wichtige Betreiber",
+        "Betroffen: Banken, Energie, Wasser, Verkehr",
+        "Leitfaden für andere Firmen im Internet",
+        "Passwörter und Einmalcodes nie weitergeben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement mauricien veut mieux protéger les réseaux essentiels contre les cyberattaques. Banques, fournisseurs d’énergie et transports doivent créer des comités de crise et s’exercer. Un guide est proposé aux autres entreprises. Le public est aussi appelé à la prudence. Déjà le 18 décembre, le cabinet avait annoncé la création d’une Task Force.",
+       "stichpunkte": [
+        "Comités de crise et exercices recommandés",
+        "Concernés : banques, énergie, eau, transports",
+        "Guide en ligne pour les autres entreprises",
+        "Ne jamais donner mot de passe ni code unique"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government of Mauritius wants to protect essential networks better against cyberattacks. Banks, energy suppliers and transport operators are to set up crisis teams and hold drills. A guide is available for other companies. The public is also asked to be careful. Already on 18 December, the cabinet announced that a task force would be set up.",
+       "stichpunkte": [
+        "Crisis teams and drills for key operators",
+        "Covers banks, energy, water and transport",
+        "Online guide for other companies",
+        "Never share passwords or one-time codes"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-18T12:00:00+04:00",
      "nurDatum": true,
@@ -20645,10 +20924,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-28T17:22:00+04:00",
-  "de": "Serge Clair wird am Mittwoch auf Rodrigues beigesetzt, Premierminister Navin Ramgoolam reist selbst an. 1,39 Millionen Touristen haben Mauritius in diesem Jahr bis Mitte Dezember besucht, 3,8 Prozent mehr als im Vorjahr. Die Notenbank warnt vor Betrügern, die mit künstlicher Intelligenz an Bankdaten kommen wollen.",
-  "fr": "Serge Clair sera inhumé mercredi à Rodrigues ; le Premier ministre Navin Ramgoolam fera le déplacement. Maurice a accueilli 1,39 million de touristes jusqu’à la mi-décembre, soit 3,8 % de plus que l’an dernier. La Banque de Maurice met en garde contre des escrocs qui utilisent l’intelligence artificielle pour obtenir des données bancaires.",
-  "en": "Serge Clair will be laid to rest in Rodrigues on Wednesday, with Prime Minister Navin Ramgoolam attending in person. Mauritius welcomed 1.39 million tourists up to mid-December, 3.8% more than last year. The central bank is warning of fraudsters using artificial intelligence to obtain bank details."
+  "zeit": "2026-12-28T21:37:00+04:00",
+  "de": "Serge Clair wird am Mittwoch auf Rodrigues beigesetzt, Premierminister Navin Ramgoolam reist selbst an. Nach dem Tod eines Mannes in Polizeigewahrsam liegt der Kontrollstelle IPCC nun eine Beschwerde vor. Die Regierung ruft Betreiber wichtiger Netze auf, sich besser gegen Cyberangriffe zu schützen.",
+  "fr": "Serge Clair sera inhumé mercredi à Rodrigues ; le Premier ministre Navin Ramgoolam fera le déplacement. Après la mort d’un homme en détention policière, une plainte a été déposée auprès de l’IPCC. Le gouvernement appelle les opérateurs d’infrastructures critiques à mieux se protéger contre les cyberattaques.",
+  "en": "Serge Clair will be laid to rest in Rodrigues on Wednesday, with Prime Minister Navin Ramgoolam attending in person. Following the death of a man in police custody, a complaint has been filed with the police complaints body IPCC. The government is calling on operators of critical networks to protect themselves better against cyberattacks."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
