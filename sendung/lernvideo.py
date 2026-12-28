@@ -634,11 +634,18 @@ class ElevenLabsSprecher:
             return datei.getnframes() / datei.getframerate()
 
 
+# Standardstimme aller Lernvideos und Shorts (Wunsch des Herausgebers, 28.12.2026): Deutsch mit ElevenLabs
+# „Helmut – Clear and Confident“, Tempo 1,06; EN und FR weiter mit Piper. Ein Modul kann das mit eigenem
+# ELEVENLABS überschreiben (ELEVENLABS = {} heißt: Piper, z. B. für Videos, die mit Piper veröffentlicht sind).
+STANDARD_ELEVENLABS = {'de': 'Cqbq4nsuUe1we6J45miU'}
+STANDARD_EINSTELLUNGEN = {'speed': 1.06}
+
+
 def sprecher_fuer(video, sprache: str, stimmen: Path):
-    """ElevenLabs, wenn das Modul für die Sprache eine Stimme festlegt, sonst Piper wie bisher."""
-    eleven = getattr(video, 'ELEVENLABS', {}).get(sprache)
+    """ElevenLabs (Standard für Deutsch oder die Stimme des Moduls), sonst Piper."""
+    eleven = getattr(video, 'ELEVENLABS', STANDARD_ELEVENLABS).get(sprache)
     if eleven:
-        return ElevenLabsSprecher(eleven, sprache, getattr(video, 'ELEVENLABS_EINSTELLUNGEN', None),
+        return ElevenLabsSprecher(eleven, sprache, getattr(video, 'ELEVENLABS_EINSTELLUNGEN', STANDARD_EINSTELLUNGEN),
                                   getattr(video, 'ELEVENLABS_SPRECHEN', {}).get(sprache))
     return es.Sprecher(stimmen / f'{es.STIMMEN[sprache][0]}.onnx', sprache)
 
