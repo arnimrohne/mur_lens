@@ -5479,5 +5479,18 @@
    }
   }
  ],
- "vorschlaege": []
+ "vorschlaege": [
+  {
+   "id": "tourismus",
+   "titel": "Tourismus",
+   "rubrik": "wirtschaft",
+   "grund": "Ankünfte, Einnahmen und neue Flugverbindungen kommen in den Meldungen regelmäßig vor; Statistics Mauritius veröffentlicht die Zahlen monatlich und zum Jahresende.",
+   "themen": [
+    "tourismus-zahlen",
+    "flug-usbekistan-mauritius"
+   ],
+   "rhythmus": "jaehrlich",
+   "vorgeschlagen": "2026-12-28T17:22:00+04:00"
+  }
+ ]
 }

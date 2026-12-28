@@ -1,8 +1,134 @@
 {
  "schema": 1,
- "stand": "2026-12-28T15:53:00+04:00",
- "laeufe": 188,
+ "stand": "2026-12-28T17:22:00+04:00",
+ "laeufe": 189,
  "topics": [
+  {
+   "id": "kokain-flughafen-dezember-2026",
+   "rubrik": "justiz",
+   "titel": "Flughafen: Passagierin schmuggelt Kokain für 13,6 Millionen Rupien im Körper",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T16:28:46+04:00",
+   "aktualisiert": "2026-12-28T16:28:46+04:00",
+   "ort": "Plaisance",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-28T16:28:46+04:00",
+     "nurDatum": false,
+     "titel": "Flughafen: Passagierin schmuggelt Kokain für 13,6 Millionen Rupien im Körper",
+     "text": "Am Flughafen Plaisance ist am 23. Dezember eine Passagierin aus dem Ausland gestoppt worden. Sie hatte offenbar Kokain im Körper. Im Krankenhaus kamen 60 Päckchen zum Vorschein, ihr Wert wird auf 13,6 Millionen Rupien geschätzt.\n\nDie Frau sitzt in Polizeihaft. Für wen die Drogen auf Mauritius bestimmt waren, konnte die Drogenpolizei ADSU bisher nicht klären.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/plaisance-une-passagere-interceptee-avec-rs-136-millions-de-cocaine"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Aéroport : une passagère transportait Rs 13,6 millions de cocaïne dans son corps",
+       "text": "À l’aéroport de Plaisance, une passagère étrangère a été interceptée le 23 décembre. Elle transportait apparemment de la cocaïne dans son corps. À l’hôpital, 60 boulettes ont été récupérées, d’une valeur estimée à Rs 13,6 millions.\n\nLa femme est en détention policière. La brigade antidrogue ADSU n’a pas encore pu établir à qui la drogue était destinée à Maurice."
+      },
+      "en": {
+       "titel": "Airport: passenger carried Rs 13.6 million of cocaine inside her body",
+       "text": "A foreign passenger was stopped at Plaisance airport on 23 December. She was apparently carrying cocaine inside her body. At hospital, 60 pellets were recovered, with an estimated value of Rs 13.6 million.\n\nThe woman is in police custody. The drug squad ADSU has not yet been able to establish who the drugs were intended for in Mauritius."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Flughafen von Mauritius hat die Polizei eine mutmaßliche Drogenkurierin gestoppt. Sie trug 60 Päckchen Kokain im Körper. Der Wert liegt bei 13,6 Millionen Rupien. Die Frau ist in Haft. Der Empfänger ist noch unbekannt.",
+       "stichpunkte": [
+        "60 Päckchen Kokain sichergestellt",
+        "Wert: Rs 13,6 Millionen",
+        "Festnahme am 23. Dezember in Plaisance",
+        "Empfänger noch unbekannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À l’aéroport de Maurice, la police a intercepté une passeuse présumée. Elle transportait 60 boulettes de cocaïne dans son corps. Leur valeur atteint 13,6 millions de roupies. La femme est en détention. Le destinataire reste inconnu.",
+       "stichpunkte": [
+        "60 boulettes de cocaïne saisies",
+        "Valeur : Rs 13,6 millions",
+        "Interceptée le 23 décembre à Plaisance",
+        "Destinataire encore inconnu"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police at the airport in Mauritius have stopped a suspected drug courier. She was carrying 60 pellets of cocaine inside her body. They are worth 13.6 million rupees. The woman is in custody. The recipient is still unknown.",
+       "stichpunkte": [
+        "60 pellets of cocaine seized",
+        "Value: Rs 13.6 million",
+        "Stopped on 23 December in Plaisance",
+        "Recipient still unknown"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "vermisstensuche-bambous-2026",
+   "rubrik": "justiz",
+   "titel": "Bambous: Polizei sucht Jonathan Adam, vermisst seit 12. Dezember",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T16:51:02+04:00",
+   "aktualisiert": "2026-12-28T16:51:02+04:00",
+   "ort": "Bambous",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-28T16:51:02+04:00",
+     "nurDatum": false,
+     "titel": "Bambous: Polizei sucht Jonathan Adam, vermisst seit 12. Dezember",
+     "text": "Die Polizei bittet um Hilfe bei der Suche nach Jonathan Adam. Der 35-Jährige aus Bambous wird seit dem 12. Dezember vermisst. Als er verschwand, trug er grüne Sandalen und einen schwarzen Rucksack.\n\nWer ihn gesehen hat, soll sich bei der nächsten Polizeistation melden oder 999, 468 0034 oder 468 0035 anrufen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/bambous-jonathan-adam-35-ans-porte-disparu-depuis-le-12-decembre"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Bambous : la police recherche Jonathan Adam, disparu depuis le 12 décembre",
+       "text": "La police demande de l’aide pour retrouver Jonathan Adam. Cet homme de 35 ans, de Bambous, est porté disparu depuis le 12 décembre. Il portait alors des sandales vertes et un sac à dos noir.\n\nToute personne qui l’aurait vu peut contacter le poste de police le plus proche ou appeler le 999, le 468 0034 ou le 468 0035."
+      },
+      "en": {
+       "titel": "Bambous: police search for Jonathan Adam, missing since 12 December",
+       "text": "Police are asking for help in finding Jonathan Adam. The 35-year-old from Bambous has been missing since 12 December. When he disappeared he was wearing green sandals and carrying a black rucksack.\n\nAnyone who has seen him should contact the nearest police station or call 999, 468 0034 or 468 0035."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius sucht den 35 Jahre alten Jonathan Adam aus Bambous. Er wird seit dem 12. Dezember vermisst. Zuletzt trug er grüne Sandalen und einen schwarzen Rucksack. Hinweise nimmt jede Polizeistation entgegen.",
+       "stichpunkte": [
+        "Jonathan Adam, 35, aus Bambous",
+        "Vermisst seit 12. Dezember",
+        "Grüne Sandalen, schwarzer Rucksack",
+        "Hinweise: 999, 468 0034 oder 468 0035"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police mauricienne recherche Jonathan Adam, 35 ans, de Bambous. Il a disparu depuis le 12 décembre. Il portait des sandales vertes et un sac à dos noir. Tous les postes de police recueillent les informations.",
+       "stichpunkte": [
+        "Jonathan Adam, 35 ans, de Bambous",
+        "Disparu depuis le 12 décembre",
+        "Sandales vertes, sac à dos noir",
+        "Appeler le 999, 468 0034 ou 468 0035"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius are searching for 35-year-old Jonathan Adam from Bambous. He has been missing since 12 December. He was wearing green sandals and carrying a black rucksack. Any police station will take information.",
+       "stichpunkte": [
+        "Jonathan Adam, 35, from Bambous",
+        "Missing since 12 December",
+        "Green sandals, black rucksack",
+        "Call 999, 468 0034 or 468 0035"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "sozialpaket-ngo-2026",
    "rubrik": "soziales",
@@ -1271,13 +1397,61 @@
   {
    "id": "finanzaufsicht-cyberwarnung",
    "rubrik": "wirtschaft",
-   "titel": "Finanzaufsicht warnt vor Betrug mit geklonten Stimmen und falschen Videos",
+   "titel": "Notenbank warnt Bankkunden vor Betrug mit künstlicher Intelligenz",
    "status": "aktiv",
    "erstellt": "2026-12-26T17:15:15+04:00",
-   "aktualisiert": "2026-12-26T17:15:15+04:00",
+   "aktualisiert": "2026-12-28T16:45:52+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-28T16:45:52+04:00",
+     "nurDatum": false,
+     "titel": "Notenbank warnt Bankkunden vor Betrug mit künstlicher Intelligenz",
+     "text": "Auch die Bank of Mauritius warnt vor Betrug im Internet. Verdächtige Anrufe, Nachrichten, E-Mails und Links können dazu dienen, an Bankdaten zu kommen. Betrüger nutzen dabei künstliche Intelligenz.\n\nDie Notenbank rät: Zugangsdaten nie an Unbekannte geben und immer prüfen, wer Geld oder Daten verlangt. Wer eine verdächtige Zahlung bemerkt, soll sofort seine Bank und die Behörden informieren.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/fraudes-bancaires-la-banque-de-maurice-met-en-garde-contre-les-arnaques-liees-a-lintelligence-artificielle/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Banque de Maurice alerte sur les arnaques à l’intelligence artificielle",
+       "text": "La Banque de Maurice met elle aussi en garde contre les fraudes en ligne. Des appels, messages, courriels et liens suspects peuvent servir à obtenir des données bancaires. Les escrocs ont recours à l’intelligence artificielle.\n\nSes conseils : ne jamais donner ses identifiants à un inconnu et toujours vérifier qui demande de l’argent ou des données. En cas de transaction suspecte, il faut prévenir aussitôt sa banque et les autorités."
+      },
+      "en": {
+       "titel": "Central bank warns customers of AI scams",
+       "text": "The Bank of Mauritius is also warning of online fraud. Suspicious calls, messages, emails and links may be used to obtain bank details. Fraudsters are using artificial intelligence.\n\nThe central bank’s advice: never give login details to strangers and always check who is asking for money or data. Anyone who notices a suspicious transaction should tell their bank and the authorities at once."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Notenbank von Mauritius warnt vor Betrügern, die künstliche Intelligenz nutzen. Sie versuchen, per Anruf, Nachricht oder E-Mail an Bankdaten zu kommen. Zugangsdaten sollte man nie an Unbekannte weitergeben. Bei verdächtigen Zahlungen hilft ein sofortiger Anruf bei der Bank. Zuvor hatte die Finanzaufsicht die Firmen zu besserem Schutz aufgerufen.",
+       "stichpunkte": [
+        "Vorsicht bei Anrufen, Nachrichten und Links",
+        "Zugangsdaten nie an Unbekannte geben",
+        "Verdächtige Zahlung sofort der Bank melden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice met en garde contre des escrocs qui utilisent l’intelligence artificielle. Ils cherchent à obtenir des données bancaires par appel, message ou courriel. Il ne faut jamais donner ses identifiants à un inconnu. En cas de paiement suspect, il faut appeler aussitôt sa banque. Auparavant, le régulateur financier avait demandé aux sociétés de mieux se protéger.",
+       "stichpunkte": [
+        "Méfiance face aux appels, messages et liens",
+        "Ne jamais donner ses identifiants à un inconnu",
+        "Signaler aussitôt tout paiement suspect"
+       ]
+      },
+      "en": {
+       "sprechtext": "The central bank of Mauritius is warning of fraudsters who use artificial intelligence. They try to obtain bank details by phone, message or email. Never give login details to strangers. If a payment looks suspicious, call your bank at once. Earlier, the financial regulator had urged firms to improve their protection.",
+       "stichpunkte": [
+        "Be wary of calls, messages and links",
+        "Never give login details to strangers",
+        "Report suspicious payments to your bank at once"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T17:15:15+04:00",
      "nurDatum": false,
@@ -1885,7 +2059,7 @@
    "id": "dangote-finanzplatz",
    "rubrik": "wirtschaft",
    "titel": "Dangote-Konzern prüft Mauritius als Finanzplatz für Afrika-Pläne",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T17:00:00+04:00",
    "aktualisiert": "2026-12-25T17:00:00+04:00",
    "ort": "Mauritius",
@@ -9670,12 +9844,141 @@
   },
   {
    "id": "tourismus-zahlen",
-   "aktualisiert": "2026-12-11T12:00:00+04:00",
+   "aktualisiert": "2026-12-28T16:31:20+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "archiv",
-   "titel": "Tourismuseinnahmen bis Oktober um 16,4 Prozent gestiegen",
+   "status": "aktiv",
+   "titel": "1,39 Millionen Touristen in diesem Jahr, im Dezember aber weniger",
    "updates": [
+    {
+     "zeit": "2026-12-28T16:31:20+04:00",
+     "nurDatum": false,
+     "titel": "1,39 Millionen Touristen in diesem Jahr, im Dezember aber weniger",
+     "text": "Vom Jahresbeginn bis zum 15. Dezember sind 1.392.402 Touristen nach Mauritius gekommen. Das sind 3,8 Prozent mehr als im gleichen Zeitraum 2025, meldet Statistics Mauritius. In der ersten Dezemberhälfte ging die Zahl jedoch um 3,4 Prozent auf 64.033 zurück.\n\nDie meisten Gäste kommen aus Frankreich. Danach folgen Großbritannien, Deutschland mit 129.528 Besuchern und La Réunion.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/tourisme-maurice-franchit-le-cap-des-139-million-darrivees-au-15-decembre"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "1,39 million de touristes cette année, mais un début décembre en recul",
+       "text": "Du début de l’année au 15 décembre, 1 392 402 touristes sont venus à Maurice. C’est 3,8 % de plus que sur la même période en 2025, selon Statistics Mauritius. Durant la première quinzaine de décembre, leur nombre a toutefois baissé de 3,4 %, à 64 033.\n\nLa plupart viennent de France. Suivent le Royaume-Uni, l’Allemagne avec 129 528 visiteurs et La Réunion."
+      },
+      "en": {
+       "titel": "1.39 million tourists this year, but fewer in early December",
+       "text": "From the start of the year to 15 December, 1,392,402 tourists came to Mauritius. That is 3.8% more than in the same period of 2025, according to Statistics Mauritius. In the first half of December, however, the number fell by 3.4% to 64,033.\n\nMost visitors come from France. The United Kingdom, Germany with 129,528 visitors and Réunion follow."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Fast 1,4 Millionen Touristen haben Mauritius in diesem Jahr besucht. Das sind 3,8 Prozent mehr als im Vorjahr. In der ersten Dezemberhälfte kamen allerdings etwas weniger Gäste. Die meisten reisen aus Frankreich an, Deutschland liegt auf Platz drei. Zuvor war gemeldet worden, dass die Einnahmen aus dem Tourismus bis Oktober um 16,4 Prozent gestiegen sind.",
+       "stichpunkte": [
+        "3,8 % mehr Gäste als im Vorjahr",
+        "Erste Dezemberhälfte: minus 3,4 %",
+        "Frankreich vor Großbritannien und Deutschland"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Près de 1,4 million de touristes ont visité Maurice cette année. C’est 3,8 pour cent de plus que l’an dernier. Ils ont toutefois été un peu moins nombreux début décembre. La plupart viennent de France ; l’Allemagne est troisième. Auparavant, on avait appris que les recettes du tourisme avaient augmenté de 16,4 pour cent jusqu’en octobre.",
+       "stichpunkte": [
+        "3,8 % de visiteurs de plus que l’an dernier",
+        "Première quinzaine de décembre : -3,4 %",
+        "La France devant le Royaume-Uni et l’Allemagne"
+       ]
+      },
+      "en": {
+       "sprechtext": "Almost 1.4 million tourists have visited Mauritius this year. That is 3.8 per cent more than last year. However, slightly fewer came in the first half of December. Most travel from France, with Germany in third place. Earlier, it was reported that tourism earnings had risen by 16.4 per cent up to October.",
+       "stichpunkte": [
+        "3.8% more visitors than last year",
+        "First half of December: down 3.4%",
+        "France ahead of the UK and Germany"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "1,39 Mio.",
+       "fr": "1,39 million",
+       "en": "1.39 million"
+      },
+      "text": {
+       "de": "Touristen kamen 2026 bis zum 15. Dezember nach Mauritius",
+       "fr": "de touristes à Maurice du 1er janvier au 15 décembre 2026",
+       "en": "tourists visited Mauritius in 2026 up to 15 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Gäste",
+       "fr": "visiteurs",
+       "en": "visitors"
+      },
+      "titel": {
+       "de": "Touristen nach Herkunft, 2026 bis 15. Dezember",
+       "fr": "Touristes par origine, 2026 au 15 décembre",
+       "en": "Tourists by origin, 2026 to 15 December"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "1,39 Mio.",
+        "fr": "1,39 million",
+        "en": "1.39 million"
+       },
+       "text": {
+        "de": "Touristen kamen 2026 bis zum 15. Dezember nach Mauritius",
+        "fr": "de touristes à Maurice du 1er janvier au 15 décembre 2026",
+        "en": "tourists visited Mauritius in 2026 up to 15 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 318880,
+        "hervor": true,
+        "label": {
+         "de": "Frankreich",
+         "fr": "France",
+         "en": "France"
+        }
+       },
+       {
+        "wert": 135789,
+        "label": {
+         "de": "Großbritannien",
+         "fr": "Royaume-Uni",
+         "en": "United Kingdom"
+        }
+       },
+       {
+        "wert": 129528,
+        "label": {
+         "de": "Deutschland",
+         "fr": "Allemagne",
+         "en": "Germany"
+        }
+       },
+       {
+        "wert": 123690,
+        "label": {
+         "de": "La Réunion",
+         "fr": "La Réunion",
+         "en": "Réunion"
+        }
+       },
+       {
+        "wert": 108056,
+        "label": {
+         "de": "Südafrika",
+         "fr": "Afrique du Sud",
+         "en": "South Africa"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-11T12:00:00+04:00",
      "nurDatum": true,
@@ -17903,7 +18206,7 @@
    "id": "drogenfund-port-louis-see",
    "rubrik": "justiz",
    "titel": "Drogenfund auf See: Aufschriften auf den Paketen geben Rätsel auf",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-19T10:30:00+04:00",
    "aktualisiert": "2026-12-25T16:59:00+04:00",
    "ort": "Port-Louis",
@@ -18256,13 +18559,73 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Bis Neujahr 34 bis 35 Grad, aber weniger drückend als zuletzt",
+   "titel": "Dienstag wieder bis 35 Grad, auf dem Meer wird es ruhiger",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-28T11:01:25+04:00",
+   "aktualisiert": "2026-12-28T16:30:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-28T16:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Dienstag wieder bis 35 Grad, auf dem Meer wird es ruhiger",
+     "text": "Am Dienstag, 29. Dezember, liegen die Temperaturen auf Mauritius 2 bis 3 Grad über dem Üblichen. An der Küste werden 32 bis 35 Grad erwartet, im Hochland 28 bis 30 Grad. Nachmittags sind im Westen einzelne Schauer möglich.\n\nDie Wellen von etwa 2,50 Metern lassen in der Nacht zum Dienstag allmählich nach. Für Montagabend rät der Wetterdienst noch von Fahrten aufs offene Meer ab.",
+     "quellen": [
+      {
+       "name": "Mauritius Meteorological Services",
+       "url": "https://metservice.intnet.mu/forecast-bulletin-english-mauritius.php"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mardi encore jusqu’à 35 °C, la mer se calme",
+       "text": "Mardi 29 décembre, les températures dépasseront la normale de 2 à 3 °C à Maurice. On attend de 32 à 35 °C sur le littoral et de 28 à 30 °C sur les hauteurs. Quelques averses sont possibles l’après-midi dans l’Ouest.\n\nLa houle, d’environ 2,50 mètres, diminuera peu à peu dans la nuit de lundi à mardi. Pour lundi soir, la météo déconseille encore les sorties au large."
+      },
+      "en": {
+       "titel": "Tuesday up to 35°C again, seas calming",
+       "text": "On Tuesday 29 December, temperatures in Mauritius will be 2 to 3°C above normal. Between 32 and 35°C is expected on the coast and 28 to 30°C on the high ground. Isolated showers are possible in the west in the afternoon.\n\nSwells of about 2.5 metres will gradually ease overnight into Tuesday. For Monday evening, the weather service still advises against trips to the open sea."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Dienstag wird es auf Mauritius wieder bis zu 35 Grad heiß. Nachmittags kann es im Westen kurz regnen. Das Meer beruhigt sich in der Nacht. Zuvor hatte der Wetterdienst erklärt, dass die Hitze bis Neujahr bleibt, aber weniger drückend wird.",
+       "stichpunkte": [
+        "Küste 32 bis 35 °C, Hochland 28 bis 30 °C",
+        "Nachmittags einzelne Schauer im Westen",
+        "Seegang lässt in der Nacht nach"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Mardi, il fera de nouveau jusqu’à 35 degrés à Maurice. De courtes averses sont possibles l’après-midi dans l’Ouest. La mer se calmera dans la nuit. Auparavant, la météo avait expliqué que la chaleur durerait jusqu’au Nouvel An, mais en étant moins étouffante.",
+       "stichpunkte": [
+        "Littoral 32 à 35 °C, plateau 28 à 30 °C",
+        "Averses isolées l’après-midi dans l’Ouest",
+        "La mer se calmera dans la nuit"
+       ]
+      },
+      "en": {
+       "sprechtext": "Tuesday will again bring up to 35 degrees in Mauritius. Brief showers are possible in the west in the afternoon. Seas will calm down overnight. Earlier, the weather service said the heat would last until New Year but feel less oppressive.",
+       "stichpunkte": [
+        "Coast 32 to 35°C, plateau 28 to 30°C",
+        "Isolated afternoon showers in the west",
+        "Seas easing overnight"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "35 °C",
+       "fr": "35 °C",
+       "en": "35°C"
+      },
+      "text": {
+       "de": "sind laut Wetterdienst am 29. Dezember an der Küste möglich",
+       "fr": "possibles sur le littoral le 29 décembre, selon la météo",
+       "en": "possible on the coast on 29 December, says the weather service"
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T11:01:25+04:00",
      "nurDatum": false,
@@ -20282,10 +20645,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-28T15:53:00+04:00",
-  "de": "Serge Clair wird am Mittwoch auf Rodrigues beigesetzt. Premierminister Navin Ramgoolam reist selbst an, die Flaggen hängen bis dahin auf halbmast. In den staatlichen Krankenhäusern warten mehr Menschen auf eine Operation, obwohl viele OP-Termine ungenutzt bleiben. Für den Küstenschutz bekommt Mauritius 2,3 Millionen Euro von Frankreich und der EU.",
-  "fr": "Serge Clair sera inhumé mercredi à Rodrigues. Le Premier ministre Navin Ramgoolam fera le déplacement et les drapeaux sont en berne d’ici là. Dans les hôpitaux publics, plus de patients attendent une opération, alors que de nombreuses sessions restent inutilisées. Maurice reçoit 2,3 millions d’euros de la France et de l’UE pour protéger ses côtes.",
-  "en": "Serge Clair will be laid to rest in Rodrigues on Wednesday. Prime Minister Navin Ramgoolam will attend, and flags are at half-mast until then. In public hospitals, more people are waiting for surgery even though many operating sessions go unused. Mauritius is receiving 2.3 million euros from France and the EU to protect its coasts."
+  "zeit": "2026-12-28T17:22:00+04:00",
+  "de": "Serge Clair wird am Mittwoch auf Rodrigues beigesetzt, Premierminister Navin Ramgoolam reist selbst an. 1,39 Millionen Touristen haben Mauritius in diesem Jahr bis Mitte Dezember besucht, 3,8 Prozent mehr als im Vorjahr. Die Notenbank warnt vor Betrügern, die mit künstlicher Intelligenz an Bankdaten kommen wollen.",
+  "fr": "Serge Clair sera inhumé mercredi à Rodrigues ; le Premier ministre Navin Ramgoolam fera le déplacement. Maurice a accueilli 1,39 million de touristes jusqu’à la mi-décembre, soit 3,8 % de plus que l’an dernier. La Banque de Maurice met en garde contre des escrocs qui utilisent l’intelligence artificielle pour obtenir des données bancaires.",
+  "en": "Serge Clair will be laid to rest in Rodrigues on Wednesday, with Prime Minister Navin Ramgoolam attending in person. Mauritius welcomed 1.39 million tourists up to mid-December, 3.8% more than last year. The central bank is warning of fraudsters using artificial intelligence to obtain bank details."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
