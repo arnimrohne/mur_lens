@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-28T12:40:00+04:00",
+ "stand": "2026-12-28T16:25:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -2809,7 +2809,7 @@
   {
    "id": "kuestenerosion",
    "rubrik": "umwelt",
-   "stand": "2026-12-01T12:00:00+04:00",
+   "stand": "2026-12-28T16:25:00+04:00",
    "bild": {
     "src": "/bilder/kuestenerosion.jpg",
     "breite": 1920,
@@ -2840,9 +2840,9 @@
     "en": "For Mauritius, beaches are a living space, a protective barrier and an economic foundation at once: tourism depends on them, and hotels, homes and roads often stand close to the water. When a beach loses width, the people and businesses right behind it are hit first. Heavy waves, such as those after Cyclone Belal in January 2024, left erosion scarps on several beaches.\n\nThere is also a question of fairness: only about 15% of the coastline is officially public beach. One owner's protective works can alter sand and currents and shift the problem to the neighbouring stretch."
    },
    "entwicklung": {
-    "de": "Warum verschwinden Strände? Sandstrände sind kein festes Land, sondern ein Vorrat aus Sand, der ständig bewegt wird. Dünung, Gezeiten, Zyklone und Strömungen tragen Sand ab und lagern ihn wieder an. Solange der Vorrat im Gleichgewicht bleibt, bleibt der Strand. Der Meeresspiegel steigt auf Mauritius seit etwa drei Jahrzehnten um rund 4 bis 6 Millimeter im Jahr (Port-Louis 1987–2020: 4,7 mm).\n\nKorallenriffe sind die natürliche Wellenbrecher der Insel. Sie bremsen die Wellenenergie, bevor sie den Strand erreichen. Wenn Riffe durch Korallenbleiche geschädigt werden, kommt mehr Energie an die Küste; in Flic-en-Flac gelten die Riffe als degradiert. Dünen und Küstenvegetation halten den Sand fest.\n\nMenschliche Eingriffe wirken zusätzlich: Gebäude auf oder direkt hinter Dünen, entfernte Vegetation, Fahrzeuge auf dem Sand sowie Mauern und Steinschüttungen, die den Sandtransport entlang der Küste stören. Die Berichte nennen Urbanisierung und touristische Infrastruktur ausdrücklich als Faktoren; Klimawandel und „menschliche Entscheidungen“ wirken zusammen.\n\nAuch Pflanzen im und am Wasser spielen eine Rolle. Der Bericht von L'Express nennt die Zerstörung von Mangroven und Dünen ausdrücklich als eine Ursache der Erosion. Seegraswiesen tragen laut einem Bericht vom 5. Juli 2026 dazu bei, sandige Strände zu schützen, indem sie die Küstenerosion begrenzen. In Roches-Noires läuft seit Juli 2025 ein Seegras-Versuch mit drei Techniken (Leitung: Reef Conservation, Finanzierung: EU, Partner u. a. Hotelgruppen); nach etwa zehn Monaten Beobachtung heißt es, die ersten Ergebnisse seien ermutigend.\n\nKann man Strände retten? Die gebräuchlichen Mittel sind Steinschüttungen, Sandsäcke, Gabionen, Mauern, Sand- oder Kiesaufspülung und Dünenstabilisierung mit Pflanzen. Die Bilanz ist gemischt: In Flic-en-Flac gewann der Strand zwischen 2009 und 2018 durch Aufspülung rund 6 571 m² hinzu; in Mont-Choisy ging der Strand trotz Eingriffen weiter zurück, und Kritiker bemängeln, dass wiederholte Aufspülungen nicht dauerhaft sind. Schutzbauten können die Erosion zudem auf Nachbarabschnitte verlagern. MauRisCot empfiehlt deshalb, die Pufferzone von heute 30 m auf bis zu 100 m ab der Hochwasserlinie zu erweitern und Gebäude dort, wo es geht, zurückzuverlegen.",
-    "fr": "Pourquoi les plages disparaissent-elles ? Une plage de sable n'est pas une terre fixe, mais un stock de sable sans cesse déplacé. Houle, marées, cyclones et courants emportent du sable et le redéposent. Tant que ce stock reste en équilibre, la plage subsiste. À Maurice, le niveau de la mer monte depuis environ trois décennies d'environ 4 à 6 millimètres par an (Port-Louis 1987–2020 : 4,7 mm).\n\nLes récifs coralliens sont les brise-lames naturels de l'île. Ils freinent l'énergie des vagues avant qu'elles n'atteignent la plage. Quand les récifs sont abîmés par le blanchissement des coraux, davantage d'énergie arrive sur la côte ; à Flic-en-Flac les récifs sont jugés dégradés. Les dunes et la végétation littorale retiennent le sable.\n\nLes interventions humaines s'y ajoutent : bâtiments sur ou juste derrière les dunes, végétation retirée, véhicules sur le sable, murs et enrochements qui perturbent le transport du sable le long de la côte. Les rapports citent expressément l'urbanisation et les infrastructures touristiques ; le changement climatique et les « choix humains » agissent ensemble.\n\nLes plantes dans et au bord de l'eau jouent aussi un rôle. L'article de L'Express cite expressément la destruction des mangroves et des dunes parmi les causes de l'érosion. Selon un article du 5 juillet 2026, les herbiers marins contribuent à protéger les plages sableuses en limitant l'érosion côtière. À Roches-Noires, un essai sur les herbiers est en cours depuis juillet 2025 avec trois techniques (pilotage : Reef Conservation, financement : UE, partenaires dont des groupes hôteliers) ; après environ dix mois de suivi, les premiers résultats sont jugés encourageants.\n\nPeut-on sauver les plages ? Les moyens courants sont les enrochements, sacs de sable, gabions, murs, rechargement en sable ou en galets et stabilisation des dunes par la végétation. Le bilan est mitigé : à Flic-en-Flac, la plage a gagné environ 6 571 m² entre 2009 et 2018 grâce au rechargement ; à Mont-Choisy elle a continué de reculer malgré les interventions, et des critiques jugent les rechargements répétés non durables. Les ouvrages de protection peuvent en outre déplacer l'érosion vers les tronçons voisins. MauRisCot recommande donc de porter la zone tampon de 30 m actuels à jusqu'à 100 m depuis la limite des hautes eaux et de reculer les bâtiments là où c'est possible.",
-    "en": "Why do beaches disappear? A sandy beach is not fixed land but a stock of sand that is constantly moved. Swell, tides, cyclones and currents carry sand away and deposit it again. As long as that stock stays in balance, the beach stays. In Mauritius sea level has been rising by roughly 4 to 6 millimetres a year for about three decades (Port Louis 1987–2020: 4.7 mm).\n\nCoral reefs are the island's natural breakwaters. They slow the wave energy before it reaches the beach. When reefs are damaged by coral bleaching, more energy reaches the coast; at Flic-en-Flac the reefs are described as degraded. Dunes and coastal vegetation hold the sand in place.\n\nHuman interference adds to this: buildings on or just behind dunes, removed vegetation, vehicles on the sand, and walls and rock revetments that disturb the movement of sand along the coast. The reports expressly name urbanisation and tourist infrastructure as factors; climate change and \"human choices\" act together.\n\nPlants in and beside the water also play a role. The L'Express report expressly names the destruction of mangroves and dunes as one cause of erosion. According to a report of 5 July 2026, seagrass meadows help protect sandy beaches by limiting coastal erosion. At Roches-Noires a seagrass trial with three techniques has been running since July 2025 (led by Reef Conservation, funded by the EU, with hotel groups among the partners); after about ten months of monitoring, the first results are described as encouraging.\n\nCan beaches be saved? The usual tools are rock revetments, sandbags, gabions, walls, sand or gravel replenishment and dune stabilisation with plants. The record is mixed: at Flic-en-Flac the beach gained about 6,571 m² between 2009 and 2018 through replenishment; at Mont-Choisy it kept retreating despite interventions, and critics say repeated replenishment is not lasting. Protective works can also shift erosion to neighbouring stretches. MauRisCot therefore recommends widening the buffer zone from today's 30 m to up to 100 m from the high-water line and moving buildings back where possible."
+    "de": "Warum verschwinden Strände? Sandstrände sind kein festes Land, sondern ein Vorrat aus Sand, der ständig bewegt wird. Dünung, Gezeiten, Zyklone und Strömungen tragen Sand ab und lagern ihn wieder an. Solange der Vorrat im Gleichgewicht bleibt, bleibt der Strand. Der Meeresspiegel steigt auf Mauritius seit etwa drei Jahrzehnten um rund 4 bis 6 Millimeter im Jahr (Port-Louis 1987–2020: 4,7 mm).\n\nKorallenriffe sind die natürliche Wellenbrecher der Insel. Sie bremsen die Wellenenergie, bevor sie den Strand erreichen. Wenn Riffe durch Korallenbleiche geschädigt werden, kommt mehr Energie an die Küste; in Flic-en-Flac gelten die Riffe als degradiert. Dünen und Küstenvegetation halten den Sand fest.\n\nMenschliche Eingriffe wirken zusätzlich: Gebäude auf oder direkt hinter Dünen, entfernte Vegetation, Fahrzeuge auf dem Sand sowie Mauern und Steinschüttungen, die den Sandtransport entlang der Küste stören. Die Berichte nennen Urbanisierung und touristische Infrastruktur ausdrücklich als Faktoren; Klimawandel und „menschliche Entscheidungen“ wirken zusammen.\n\nAuch Pflanzen im und am Wasser spielen eine Rolle. Der Bericht von L'Express nennt die Zerstörung von Mangroven und Dünen ausdrücklich als eine Ursache der Erosion. Seegraswiesen tragen laut einem Bericht vom 5. Juli 2026 dazu bei, sandige Strände zu schützen, indem sie die Küstenerosion begrenzen. In Roches-Noires läuft seit Juli 2025 ein Seegras-Versuch mit drei Techniken (Leitung: Reef Conservation, Finanzierung: EU, Partner u. a. Hotelgruppen); nach etwa zehn Monaten Beobachtung heißt es, die ersten Ergebnisse seien ermutigend.\n\nKann man Strände retten? Die gebräuchlichen Mittel sind Steinschüttungen, Sandsäcke, Gabionen, Mauern, Sand- oder Kiesaufspülung und Dünenstabilisierung mit Pflanzen. Die Bilanz ist gemischt: In Flic-en-Flac gewann der Strand zwischen 2009 und 2018 durch Aufspülung rund 6 571 m² hinzu; in Mont-Choisy ging der Strand trotz Eingriffen weiter zurück, und Kritiker bemängeln, dass wiederholte Aufspülungen nicht dauerhaft sind. Schutzbauten können die Erosion zudem auf Nachbarabschnitte verlagern. MauRisCot empfiehlt deshalb, die Pufferzone von heute 30 m auf bis zu 100 m ab der Hochwasserlinie zu erweitern und Gebäude dort, wo es geht, zurückzuverlegen. Ende Dezember 2026 wurde bekannt, dass eine neue nationale Strategie für das Küstenmanagement entstehen soll: Das französische Büro Artelia untersucht dafür von Januar 2027 bis Januar 2028 die Küsten von Mauritius und Rodrigues. Die AFD stellt für die Studie 300.000 Euro bereit, die EU 2 Millionen Euro für die Umsetzung der Empfehlungen.",
+    "fr": "Pourquoi les plages disparaissent-elles ? Une plage de sable n'est pas une terre fixe, mais un stock de sable sans cesse déplacé. Houle, marées, cyclones et courants emportent du sable et le redéposent. Tant que ce stock reste en équilibre, la plage subsiste. À Maurice, le niveau de la mer monte depuis environ trois décennies d'environ 4 à 6 millimètres par an (Port-Louis 1987–2020 : 4,7 mm).\n\nLes récifs coralliens sont les brise-lames naturels de l'île. Ils freinent l'énergie des vagues avant qu'elles n'atteignent la plage. Quand les récifs sont abîmés par le blanchissement des coraux, davantage d'énergie arrive sur la côte ; à Flic-en-Flac les récifs sont jugés dégradés. Les dunes et la végétation littorale retiennent le sable.\n\nLes interventions humaines s'y ajoutent : bâtiments sur ou juste derrière les dunes, végétation retirée, véhicules sur le sable, murs et enrochements qui perturbent le transport du sable le long de la côte. Les rapports citent expressément l'urbanisation et les infrastructures touristiques ; le changement climatique et les « choix humains » agissent ensemble.\n\nLes plantes dans et au bord de l'eau jouent aussi un rôle. L'article de L'Express cite expressément la destruction des mangroves et des dunes parmi les causes de l'érosion. Selon un article du 5 juillet 2026, les herbiers marins contribuent à protéger les plages sableuses en limitant l'érosion côtière. À Roches-Noires, un essai sur les herbiers est en cours depuis juillet 2025 avec trois techniques (pilotage : Reef Conservation, financement : UE, partenaires dont des groupes hôteliers) ; après environ dix mois de suivi, les premiers résultats sont jugés encourageants.\n\nPeut-on sauver les plages ? Les moyens courants sont les enrochements, sacs de sable, gabions, murs, rechargement en sable ou en galets et stabilisation des dunes par la végétation. Le bilan est mitigé : à Flic-en-Flac, la plage a gagné environ 6 571 m² entre 2009 et 2018 grâce au rechargement ; à Mont-Choisy elle a continué de reculer malgré les interventions, et des critiques jugent les rechargements répétés non durables. Les ouvrages de protection peuvent en outre déplacer l'érosion vers les tronçons voisins. MauRisCot recommande donc de porter la zone tampon de 30 m actuels à jusqu'à 100 m depuis la limite des hautes eaux et de reculer les bâtiments là où c'est possible. Fin décembre 2026, on a appris qu'une nouvelle stratégie nationale de gestion du trait de côte doit être élaborée : le cabinet français Artelia étudiera les côtes de Maurice et de Rodrigues de janvier 2027 à janvier 2028. L'AFD apporte 300 000 euros pour l'étude, l'UE 2 millions d'euros pour la mise en œuvre des recommandations.",
+    "en": "Why do beaches disappear? A sandy beach is not fixed land but a stock of sand that is constantly moved. Swell, tides, cyclones and currents carry sand away and deposit it again. As long as that stock stays in balance, the beach stays. In Mauritius sea level has been rising by roughly 4 to 6 millimetres a year for about three decades (Port Louis 1987–2020: 4.7 mm).\n\nCoral reefs are the island's natural breakwaters. They slow the wave energy before it reaches the beach. When reefs are damaged by coral bleaching, more energy reaches the coast; at Flic-en-Flac the reefs are described as degraded. Dunes and coastal vegetation hold the sand in place.\n\nHuman interference adds to this: buildings on or just behind dunes, removed vegetation, vehicles on the sand, and walls and rock revetments that disturb the movement of sand along the coast. The reports expressly name urbanisation and tourist infrastructure as factors; climate change and \"human choices\" act together.\n\nPlants in and beside the water also play a role. The L'Express report expressly names the destruction of mangroves and dunes as one cause of erosion. According to a report of 5 July 2026, seagrass meadows help protect sandy beaches by limiting coastal erosion. At Roches-Noires a seagrass trial with three techniques has been running since July 2025 (led by Reef Conservation, funded by the EU, with hotel groups among the partners); after about ten months of monitoring, the first results are described as encouraging.\n\nCan beaches be saved? The usual tools are rock revetments, sandbags, gabions, walls, sand or gravel replenishment and dune stabilisation with plants. The record is mixed: at Flic-en-Flac the beach gained about 6,571 m² between 2009 and 2018 through replenishment; at Mont-Choisy it kept retreating despite interventions, and critics say repeated replenishment is not lasting. Protective works can also shift erosion to neighbouring stretches. MauRisCot therefore recommends widening the buffer zone from today's 30 m to up to 100 m from the high-water line and moving buildings back where possible. In late December 2026 it emerged that a new national shoreline management strategy is to be drawn up: the French firm Artelia will study the coasts of Mauritius and Rodrigues from January 2027 to January 2028. The AFD is providing 300,000 euros for the study and the EU 2 million euros to implement the recommendations."
    },
    "chronik": [
     {
@@ -2925,6 +2925,19 @@
       "en": "The MauRisCot maps are published online (30 July and 7 August 2026)."
      },
      "quelle": "https://defimedia.info/erosion-jusquou-retenir-la-mer"
+    },
+    {
+     "datum": "12/2026",
+     "datumI18n": {
+      "fr": "12/2026",
+      "en": "12/2026"
+     },
+     "text": {
+      "de": "Frankreich und die EU sagen zusammen 2,3 Millionen Euro für eine neue Küstenstrategie und deren Umsetzung zu; die Studie soll im Januar 2027 beginnen.",
+      "fr": "La France et l'UE annoncent au total 2,3 millions d'euros pour une nouvelle stratégie du littoral et sa mise en œuvre ; l'étude doit démarrer en janvier 2027.",
+      "en": "France and the EU announce a total of 2.3 million euros for a new shoreline strategy and its implementation; the study is due to start in January 2027."
+     },
+     "quelle": "https://defimedia.info/erosion-cotiere-maurice-lance-une-strategie-nationale-avec-un-appui-de-rs-117-m"
     }
    ],
    "akteure": [
@@ -3018,32 +3031,6 @@
     },
     {
      "wert": {
-      "de": "23 %",
-      "fr": "23 %",
-      "en": "23%"
-     },
-     "text": {
-      "de": "der Strände waren 2015 bereits von Erosion betroffen",
-      "fr": "des plages étaient déjà touchées par l'érosion en 2015",
-      "en": "of beaches were already affected by erosion in 2015"
-     },
-     "quelle": "https://defimedia.info/erosion-jusquou-retenir-la-mer"
-    },
-    {
-     "wert": {
-      "de": "ca. 15 %",
-      "fr": "env. 15 %",
-      "en": "about 15%"
-     },
-     "text": {
-      "de": "der Küste sind offiziell öffentliche Strände",
-      "fr": "du littoral sont officiellement des plages publiques",
-      "en": "of the coastline is officially public beach"
-     },
-     "quelle": "https://fr.allafrica.com/stories/202604250220.html"
-    },
-    {
-     "wert": {
       "de": "4,7 mm/Jahr",
       "fr": "4,7 mm/an",
       "en": "4.7 mm/year"
@@ -3080,6 +3067,19 @@
       "en": "current buffer zone and width recommended by MauRisCot from the high-water line"
      },
      "quelle": "https://defimedia.info/erosion-jusquou-retenir-la-mer"
+    },
+    {
+     "wert": {
+      "de": "2,3 Mio. €",
+      "fr": "2,3 millions d'euros",
+      "en": "€2.3 million"
+     },
+     "text": {
+      "de": "Für die neue Küstenstrategie und ihre Umsetzung: 300.000 € von der AFD, 2 Mio. € von der EU (rund Rs 117 Mio.).",
+      "fr": "Pour la nouvelle stratégie du littoral et sa mise en œuvre : 300 000 € de l'AFD, 2 millions d'euros de l'UE (environ Rs 117 millions).",
+      "en": "For the new shoreline strategy and its implementation: €300,000 from the AFD and €2 million from the EU (about Rs 117 million)."
+     },
+     "quelle": "https://defimedia.info/erosion-cotiere-maurice-lance-une-strategie-nationale-avec-un-appui-de-rs-117-m"
     }
    ],
    "grafiken": [
@@ -3195,11 +3195,6 @@
      "en": "How far could the coast retreat? One report speaks of over 200 m in places, another of at most around 150 m (Bel Ombre) and 75–120 m at Flic-en-Flac by 2100."
     },
     {
-     "de": "Die 23 % werden einmal dem UNDP, einmal MauRisCot zugeschrieben (Stand 2015).",
-     "fr": "Les 23 % sont attribués tantôt à l'UNDP, tantôt à MauRisCot (état 2015).",
-     "en": "The 23% is attributed once to UNDP, once to MauRisCot (as of 2015)."
-    },
-    {
      "de": "Rs 5 Mrd für 31 km oder Rs 4 Mrd für 11,5 km: Es ist nicht geklärt, ob dies dasselbe Programm beschreibt.",
      "fr": "Rs 5 Md pour 31 km ou Rs 4 Md pour 11,5 km : on ne sait pas s'il s'agit du même programme.",
      "en": "Rs 5 billion for 31 km or Rs 4 billion for 11.5 km: it is unclear whether these describe the same programme."
@@ -3208,14 +3203,11 @@
      "de": "Was löste die Erosion in Tamarin aus? Ein Bericht nennt zuerst Starkregen und Dünung, andere den ungenehmigten Kanal.",
      "fr": "Qu'est-ce qui a déclenché l'érosion à Tamarin ? Un article cite d'abord fortes pluies et houle, d'autres le canal non autorisé.",
      "en": "What triggered the erosion at Tamarin? One report names heavy rain and swell first, others the unauthorised channel."
-    },
-    {
-     "de": "Der MauRisCot-Bericht, die NDC 3.0 und der Bericht des National Audit Office wurden bisher nur über Sekundärquellen ausgewertet.",
-     "fr": "Le rapport MauRisCot, la NDC 3.0 et le rapport du National Audit Office n'ont été exploités que via des sources secondaires.",
-     "en": "The MauRisCot report, NDC 3.0 and the National Audit Office report have so far only been evaluated through secondary sources."
     }
    ],
-   "themen": [],
+   "themen": [
+    "kuestenschutz-strategie-2027"
+   ],
    "stichworte": [
     "Küstenerosion",
     "Strände",
@@ -3257,6 +3249,10 @@
     {
      "name": "L'Express/allAfrica – Des solutions pour renforcer la résilience des zones côtières (5.7.2026)",
      "url": "https://fr.allafrica.com/stories/202607060577.html"
+    },
+    {
+     "name": "Defimedia: érosion côtière, une stratégie nationale avec un appui de Rs 117 M",
+     "url": "https://defimedia.info/erosion-cotiere-maurice-lance-une-strategie-nationale-avec-un-appui-de-rs-117-m"
     }
    ],
    "video": {
