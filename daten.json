@@ -1,8 +1,251 @@
 {
  "schema": 1,
- "stand": "2026-12-29T15:54:00+04:00",
- "laeufe": 194,
+ "stand": "2026-12-29T17:22:00+04:00",
+ "laeufe": 195,
  "topics": [
+  {
+   "id": "offene-stellen-gemeinden-2026",
+   "rubrik": "politik",
+   "titel": "Beau-Bassin–Rose-Hill: Über 80 Stellen sollen unbesetzt sein",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T17:17:00+04:00",
+   "aktualisiert": "2026-12-29T17:17:00+04:00",
+   "ort": "Beau-Bassin–Rose-Hill",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-29T17:17:00+04:00",
+     "nurDatum": false,
+     "titel": "Beau-Bassin–Rose-Hill: Über 80 Stellen sollen unbesetzt sein",
+     "text": "In der Stadtverwaltung von Beau-Bassin–Rose-Hill sind laut Patrick Belcourt mehr als 80 Stellen frei. Der Chef der Partei En Avant Moris fordert eine Erklärung von Minister Ranjiv Woochit. Es fehlten Fahrer, Inspektoren und Büropersonal, andere müssten Überstunden machen.\n\nIm Mai 2025 hätten in Städten und Gemeinden mehr als 1.300 Beschäftigte ihre Arbeit verloren. In Beau-Bassin–Rose-Hill sei nur etwa die Hälfte wieder eingestellt worden. Eine Antwort des Ministeriums enthält der Bericht nicht.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/municipalite-de-beau-bassin-rose-hill-patrick-belcourt-dimoun-pe-rod-travay-me-80-post-res-vakan/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Beau-Bassin–Rose-Hill : plus de 80 postes seraient vacants",
+       "text": "Selon Patrick Belcourt, plus de 80 postes sont vacants à la municipalité de Beau-Bassin–Rose-Hill. Le leader du parti En Avant Moris demande des explications au ministre Ranjiv Woochit. Il manquerait des chauffeurs, des inspecteurs et des employés de bureau, et d’autres devraient faire des heures supplémentaires.\n\nEn mai 2025, plus de 1 300 employés des villes et villages auraient perdu leur travail. À Beau-Bassin–Rose-Hill, environ la moitié seulement aurait été reprise. L’article ne contient pas de réponse du ministère."
+      },
+      "en": {
+       "titel": "Beau-Bassin–Rose-Hill: more than 80 posts said to be vacant",
+       "text": "More than 80 posts are vacant at the Beau-Bassin–Rose-Hill municipality, according to Patrick Belcourt. The leader of the En Avant Moris party is asking Minister Ranjiv Woochit for an explanation. He says drivers, inspectors and office staff are lacking, and others have to work overtime.\n\nIn May 2025, he says, more than 1,300 workers in towns and villages lost their jobs. In Beau-Bassin–Rose-Hill, only about half have been taken back. The report contains no reply from the ministry."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Stadtverwaltung von Beau-Bassin–Rose-Hill fehlt nach Angaben eines Parteichefs viel Personal. Patrick Belcourt spricht von mehr als 80 freien Stellen. Zugleich suchten viele Menschen Arbeit. Er fordert eine Erklärung der Regierung.",
+       "stichpunkte": [
+        "Kritik von Patrick Belcourt, En Avant Moris",
+        "Es fehlen Fahrer, Inspektoren, Büropersonal",
+        "2025 verloren laut Belcourt 1.300 ihre Stelle"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Selon le leader d’un parti, la municipalité de Beau-Bassin–Rose-Hill manque de personnel. Patrick Belcourt parle de plus de 80 postes vacants. Dans le même temps, beaucoup de gens chercheraient du travail. Il demande des explications au gouvernement.",
+       "stichpunkte": [
+        "Critique de Patrick Belcourt, En Avant Moris",
+        "Manquent : chauffeurs, inspecteurs, employés",
+        "2025 : 1 300 emplois perdus, selon Belcourt"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Beau-Bassin–Rose-Hill municipality is short of staff, according to a party leader. Patrick Belcourt speaks of more than 80 vacant posts. At the same time, he says, many people are looking for work. He is asking the government for an explanation.",
+       "stichpunkte": [
+        "Criticism from Patrick Belcourt, En Avant Moris",
+        "Drivers, inspectors, office staff lacking",
+        "2025: 1,300 jobs lost, says Belcourt"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "auslaendische-ermittler-verhoere",
+   "rubrik": "justiz",
+   "titel": "Polizei verzichtet in einem Fall auf ausländische Ermittler",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T16:41:47+04:00",
+   "aktualisiert": "2026-12-29T16:41:47+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-29T16:41:47+04:00",
+     "nurDatum": false,
+     "titel": "Polizei verzichtet in einem Fall auf ausländische Ermittler",
+     "text": "Die Polizei will einen Mann nicht mehr im Beisein ausländischer Ermittler befragen. Das sagte sie am 29. Dezember vor dem Obersten Gericht zu. Er hatte dagegen geklagt und schon in der Woche davor einen vorläufigen Erfolg erzielt.\n\nDie Regierung hatte in diesem Jahr Fachleute aus Großbritannien geholt, um bei schwierigen und alten Fällen zu helfen. Im Oktober räumte der Premierminister ein, dass es frühere Beamte von Scotland Yard sind. Ob ausländische Ermittler überhaupt an Verhören teilnehmen dürfen, entschied das Gericht nicht.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/feuilleton-lilram-deal-police-cour-supreme-plus-aucun-enqueteur-etranger-dans-ses-interrogatoires/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La police renonce aux enquêteurs étrangers dans une affaire",
+       "text": "La police n’interrogera plus un homme en présence d’enquêteurs étrangers. Elle s’y est engagée le 29 décembre devant la Cour suprême. L’intéressé avait saisi la justice et déjà obtenu une mesure provisoire la semaine précédente.\n\nCette année, le gouvernement a fait venir des spécialistes britanniques pour aider dans des affaires difficiles ou anciennes. En octobre, le Premier ministre a reconnu qu’il s’agissait d’anciens policiers de Scotland Yard. La Cour n’a pas tranché la question de savoir si des enquêteurs étrangers peuvent participer à des interrogatoires."
+      },
+      "en": {
+       "titel": "Police drop foreign investigators from questioning in one case",
+       "text": "Police will no longer question a man in the presence of foreign investigators. They gave this undertaking to the Supreme Court on 29 December. He had taken legal action and won an interim order the week before.\n\nThis year the government brought in specialists from the United Kingdom to help with difficult and old cases. In October, the prime minister acknowledged that they are former Scotland Yard officers. The court did not decide whether foreign investigators may take part in questioning at all."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius verzichtet in einem Fall auf ausländische Ermittler beim Verhör. Das hat sie dem Obersten Gericht zugesagt. Ein Mann hatte dagegen geklagt. Ob solche Ermittler grundsätzlich dabei sein dürfen, bleibt offen.",
+       "stichpunkte": [
+        "Zusage vor dem Obersten Gericht am 29. Dezember",
+        "Es geht um frühere Beamte von Scotland Yard",
+        "Grundsatzfrage bleibt ungeklärt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans une affaire, la police mauricienne renonce aux enquêteurs étrangers lors des interrogatoires. Elle s’y est engagée devant la Cour suprême. Un homme avait saisi la justice. La question de principe reste ouverte.",
+       "stichpunkte": [
+        "Engagement devant la Cour suprême le 29 décembre",
+        "Il s’agit d’anciens policiers de Scotland Yard",
+        "La question de principe n’est pas tranchée"
+       ]
+      },
+      "en": {
+       "sprechtext": "In one case, police in Mauritius will no longer use foreign investigators during questioning. They gave the Supreme Court this undertaking. A man had taken legal action. Whether such investigators may be present in general remains open.",
+       "stichpunkte": [
+        "Undertaking to the Supreme Court on 29 December",
+        "They are former Scotland Yard officers",
+        "Question of principle remains open"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "luchmun-roy-gestorben",
+   "rubrik": "politik",
+   "titel": "Frühere Abgeordnete Subhasnee Luchmun Roy gestorben",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T17:16:05+04:00",
+   "aktualisiert": "2026-12-29T17:16:05+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-29T17:16:05+04:00",
+     "nurDatum": false,
+     "titel": "Frühere Abgeordnete Subhasnee Luchmun Roy gestorben",
+     "text": "Die frühere MSM-Abgeordnete Subhasnee Luchmun Roy ist am Dienstag, 29. Dezember, gestorben. Viele kannten ihre Stimme aus dem Radio: Sie moderierte bei Radio Plus und der MBC.\n\n2019 ging sie in die Politik und vertrat den Wahlkreis Port-Louis Nord und Montagne-Longue. 2023 wurde sie Parliamentary Private Secretary. Sie setzte sich dafür ein, dass Frauen wirtschaftlich selbstständiger werden. Zur Todesursache macht der Bericht keine Angaben.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/obituaire-deces-de-lancienne-deputee-pps-et-animatrice-subhasnee-luchmun-roy"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "L’ancienne députée Subhasnee Luchmun Roy est décédée",
+       "text": "Subhasnee Luchmun Roy, ancienne députée du MSM, est décédée mardi 29 décembre. Beaucoup connaissaient sa voix : elle avait été animatrice à Radio Plus et à la MBC.\n\nEntrée en politique en 2019, elle représentait la circonscription de Port-Louis Nord et Montagne-Longue. En 2023, elle était devenue Parliamentary Private Secretary. Elle s’était engagée pour l’autonomie économique des femmes. L’article ne précise pas la cause du décès."
+      },
+      "en": {
+       "titel": "Former MP Subhasnee Luchmun Roy has died",
+       "text": "Subhasnee Luchmun Roy, a former MP for the MSM, died on Tuesday 29 December. Many knew her voice from the radio: she was a presenter on Radio Plus and the MBC.\n\nShe entered politics in 2019 and represented the constituency of Port-Louis North and Montagne-Longue. In 2023 she became a Parliamentary Private Secretary. She campaigned for women’s economic independence. The report does not give a cause of death."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die frühere Abgeordnete Subhasnee Luchmun Roy ist tot. Bekannt wurde sie als Moderatorin im Radio. 2019 zog sie für die Partei MSM ins Parlament ein. Dort setzte sie sich besonders für Frauen ein.",
+       "stichpunkte": [
+        "Gestorben am 29. Dezember",
+        "Moderatorin bei Radio Plus und MBC",
+        "Seit 2019 in der Politik, ab 2023 PPS"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’ancienne députée Subhasnee Luchmun Roy est décédée. Elle s’était fait connaître comme animatrice de radio. En 2019, elle était entrée au Parlement pour le MSM. Elle s’y était surtout engagée pour les femmes.",
+       "stichpunkte": [
+        "Décédée le 29 décembre",
+        "Animatrice à Radio Plus et à la MBC",
+        "En politique depuis 2019, PPS dès 2023"
+       ]
+      },
+      "en": {
+       "sprechtext": "Former MP Subhasnee Luchmun Roy has died. She became known as a radio presenter. In 2019 she entered parliament for the MSM party. There she campaigned especially for women.",
+       "stichpunkte": [
+        "Died on 29 December",
+        "Presenter on Radio Plus and MBC",
+        "In politics since 2019, PPS from 2023"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "geldtransport-vermisst-2026",
+   "rubrik": "justiz",
+   "titel": "Port-Louis: Geldbote und 5 Millionen Rupien verschwunden",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T16:33:34+04:00",
+   "aktualisiert": "2026-12-29T16:33:34+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-29T16:33:34+04:00",
+     "nurDatum": false,
+     "titel": "Port-Louis: Geldbote und 5 Millionen Rupien verschwunden",
+     "text": "Die Polizei sucht seit Montag einen 36-jährigen Geldboten und rund 5 Millionen Rupien. Der Sicherheitsmann sollte das Geld in Port-Louis abholen und zu seiner Firma nach Palma bringen. Dort kam er nicht an.\n\nSein Dienstwagen stand verlassen in La Chaumière. Ein Kollege sollte eigentlich mitfahren, wurde nach eigener Aussage aber nie abgeholt. Was passiert ist, ist noch offen. Spurensicherung und Hundestaffel sind im Einsatz.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/disparition-port-louis-un-convoyeur-de-fonds-et-rs-5-millions-recherches"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Port-Louis : un convoyeur et 5 millions de roupies disparus",
+       "text": "La police recherche depuis lundi un convoyeur de fonds de 36 ans et environ 5 millions de roupies. L’agent de sécurité devait récupérer l’argent à Port-Louis et le ramener à son entreprise, à Palma. Il n’y est jamais arrivé.\n\nSon véhicule de service a été retrouvé abandonné à La Chaumière. Un collègue devait l’accompagner, mais affirme que personne n’est venu le chercher. On ignore encore ce qui s’est passé. La police scientifique et l’unité canine sont mobilisées."
+      },
+      "en": {
+       "titel": "Port-Louis: cash courier and 5 million rupees missing",
+       "text": "Police have been searching since Monday for a 36-year-old cash courier and around 5 million rupees. The security guard was due to collect the money in Port-Louis and take it to his company in Palma. He never arrived.\n\nHis company vehicle was found abandoned in La Chaumière. A colleague was supposed to travel with him but says he was never picked up. It is not yet known what happened. Forensic officers and the dog unit are involved."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius fehlt von einem Geldboten und 5 Millionen Rupien jede Spur. Er war am Montag in Port-Louis unterwegs. Seinen Wagen fand die Polizei verlassen in La Chaumière. Was passiert ist, weiß derzeit niemand.",
+       "stichpunkte": [
+        "Seit Montag, 28. Dezember, vermisst",
+        "Rund Rs 5 Millionen fehlen",
+        "Dienstwagen in La Chaumière gefunden",
+        "Hintergründe noch unklar"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, un convoyeur de fonds et 5 millions de roupies sont introuvables. Il était en mission lundi à Port-Louis. Son véhicule a été retrouvé abandonné à La Chaumière. On ne sait pas encore ce qui s’est passé.",
+       "stichpunkte": [
+        "Disparu depuis lundi 28 décembre",
+        "Environ Rs 5 millions manquent",
+        "Véhicule retrouvé à La Chaumière",
+        "Circonstances encore inconnues"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Mauritius, there is no trace of a cash courier and 5 million rupees. He was on a job in Port-Louis on Monday. Police found his vehicle abandoned in La Chaumière. It is not yet known what happened.",
+       "stichpunkte": [
+        "Missing since Monday 28 December",
+        "About Rs 5 million missing",
+        "Company vehicle found in La Chaumière",
+        "Circumstances still unclear"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "kuehlgeraete-regeln-2026",
    "rubrik": "wirtschaft",
@@ -736,13 +979,61 @@
   {
    "id": "brand-ferienhaus-grand-baie",
    "rubrik": "alltag",
-   "titel": "Grand-Baie: Zwei Frauen bei Küchenbrand schwer verletzt",
+   "titel": "Küchenbrand in Pereybère: Zuvor roch es nach Gas",
    "status": "aktiv",
    "erstellt": "2026-12-28T15:53:35+04:00",
-   "aktualisiert": "2026-12-28T15:53:35+04:00",
+   "aktualisiert": "2026-12-29T17:00:00+04:00",
    "ort": "Grand-Baie",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-29T17:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Küchenbrand in Pereybère: Zuvor roch es nach Gas",
+     "text": "Vor dem Küchenbrand, bei dem am Samstag zwei Frauen schwer verletzt wurden, hatte es nach Gas gerochen. Das geht laut Le Mauricien aus einer Aussage bei der Polizei hervor. Das Problem galt demnach als behoben. Der Brand geschah in einer Ferienwohnung in Pereybère bei Grand-Baie.\n\nEine Explosion gab es laut der Aussage nicht. Auch die zwei Gasflaschen in der Wohnung sind nicht explodiert. Die Ursache steht noch nicht fest.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/pereybere-grievement-brulees-des-vacances-virent-au-cauchemar-pour-mere-et-fille/726866/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Incendie à Pereybère : une odeur de gaz avant le feu",
+       "text": "Avant l’incendie de cuisine qui a gravement blessé deux femmes samedi, il y avait une odeur de gaz. C’est ce que révèle, selon Le Mauricien, une déposition à la police. Le problème semblait alors réglé. Le feu a pris dans un logement de vacances à Pereybère, près de Grand-Baie.\n\nD’après ce témoignage, il n’y a pas eu d’explosion. Les deux bonbonnes de gaz du logement n’ont pas explosé. La cause n’est pas encore établie."
+      },
+      "en": {
+       "titel": "Pereybère kitchen fire: smell of gas beforehand",
+       "text": "There was a smell of gas before the kitchen fire that badly injured two women on Saturday. According to Le Mauricien, this emerges from a statement to police. The problem was thought to have been solved. The fire broke out in a holiday flat in Pereybère near Grand-Baie.\n\nAccording to the statement, there was no explosion. Neither of the two gas cylinders in the flat exploded. The cause has not yet been established."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach dem schweren Küchenbrand bei Grand-Baie gibt es einen ersten Hinweis. Vor dem Feuer hatte es in der Küche nach Gas gerochen. Eine Explosion gab es offenbar nicht. Die Polizei ermittelt weiter. Bereits am 26. Dezember waren zwei Frauen dabei schwer verletzt worden.",
+       "stichpunkte": [
+        "Gasgeruch vor dem Brand bemerkt",
+        "2 Gasflaschen gefunden, keine explodiert",
+        "Brandursache noch nicht geklärt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un premier indice apparaît après le grave incendie de cuisine près de Grand-Baie. Avant le feu, une odeur de gaz avait été sentie. Il n’y aurait pas eu d’explosion. La police poursuit son enquête. Déjà le 26 décembre, deux femmes y avaient été grièvement brûlées.",
+       "stichpunkte": [
+        "Odeur de gaz remarquée avant le feu",
+        "2 bonbonnes trouvées, aucune n’a explosé",
+        "Origine du feu pas encore établie"
+       ]
+      },
+      "en": {
+       "sprechtext": "There is a first clue after the serious kitchen fire near Grand-Baie. A smell of gas had been noticed before the fire. There was apparently no explosion. Police are continuing to investigate. Already on 26 December, two women were badly burned there.",
+       "stichpunkte": [
+        "Smell of gas noticed before the fire",
+        "2 gas cylinders found, neither exploded",
+        "Cause of the fire not yet established"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T15:53:35+04:00",
      "nurDatum": false,
@@ -2509,7 +2800,7 @@
    "id": "eu-esa-wirtschaftsforum-2027",
    "rubrik": "wirtschaft",
    "titel": "Mauritius richtet im April Wirtschaftsforum mit der EU aus",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-26T16:00:00+04:00",
    "aktualisiert": "2026-12-26T16:00:00+04:00",
    "ort": "Mauritius",
@@ -11427,12 +11718,75 @@
   },
   {
    "id": "tourismus-zahlen",
-   "aktualisiert": "2026-12-28T16:31:20+04:00",
+   "aktualisiert": "2026-12-29T16:30:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "1,39 Millionen Touristen in diesem Jahr, im Dezember aber weniger",
+   "titel": "Kleine Hotels sind bis Ende Januar zu 80 Prozent belegt",
    "updates": [
+    {
+     "zeit": "2026-12-29T16:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Kleine Hotels sind bis Ende Januar zu 80 Prozent belegt",
+     "text": "Die kleinen und mittleren Hotels auf Mauritius rechnen bis Ende Januar mit einer Belegung von 80 Prozent. Das sagt ihr Verbandschef Bissoon Mungroo. Es ist etwas weniger als im Dezember 2025. Seit dem 18. Dezember läuft die Hochsaison, viele Flugzeuge sind laut Branche voll.\n\nVon Januar bis September kamen deutlich mehr Gäste aus Deutschland, Indien und Südafrika. Aus Großbritannien waren es 10 Prozent weniger.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/petits-hotels-un-taux-doccupation-de-80-attendu-jusqua-fin-janvier"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Petits hôtels : 80 % d’occupation jusqu’à fin janvier",
+       "text": "Les petits et moyens hôtels de Maurice prévoient un taux d’occupation de 80 % jusqu’à fin janvier. C’est ce qu’indique le président de leur association, Bissoon Mungroo. C’est un peu moins qu’en décembre 2025. La haute saison a commencé le 18 décembre et, selon le secteur, beaucoup d’avions sont pleins.\n\nDe janvier à septembre, les visiteurs d’Allemagne, d’Inde et d’Afrique du Sud ont été nettement plus nombreux. Ceux du Royaume-Uni ont reculé de 10 %."
+      },
+      "en": {
+       "titel": "Small hotels 80% full until the end of January",
+       "text": "Small and medium-sized hotels in Mauritius expect to be 80% full until the end of January. So says the head of their association, Bissoon Mungroo. That is slightly less than in December 2025. The high season began on 18 December, and the industry says many planes are full.\n\nFrom January to September, far more visitors came from Germany, India and South Africa. Arrivals from the United Kingdom were down 10%."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die kleinen Hotels auf Mauritius sind gut gebucht. Bis Ende Januar rechnen sie mit einer Belegung von 80 Prozent. Seit Mitte Dezember läuft die Hochsaison. Zuvor hatte die Statistikbehörde für dieses Jahr fast 1,4 Millionen Touristen gemeldet.",
+       "stichpunkte": [
+        "Etwas weniger als im Dezember 2025",
+        "Hochsaison seit 18. Dezember",
+        "Mehr Gäste aus Deutschland und Indien",
+        "Weniger Gäste aus Großbritannien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les petits hôtels de Maurice sont bien remplis. Ils prévoient un taux d’occupation de 80 pour cent jusqu’à fin janvier. La haute saison dure depuis la mi-décembre. Auparavant, les statistiques officielles faisaient état de près de 1,4 million de touristes cette année.",
+       "stichpunkte": [
+        "Un peu moins qu’en décembre 2025",
+        "Haute saison depuis le 18 décembre",
+        "Plus de visiteurs d’Allemagne et d’Inde",
+        "Moins de visiteurs du Royaume-Uni"
+       ]
+      },
+      "en": {
+       "sprechtext": "Small hotels in Mauritius are well booked. They expect to be 80 per cent full until the end of January. The high season has been under way since mid-December. Earlier, official figures showed almost 1.4 million tourists this year.",
+       "stichpunkte": [
+        "Slightly less than in December 2025",
+        "High season since 18 December",
+        "More visitors from Germany and India",
+        "Fewer visitors from the United Kingdom"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "80 %",
+       "fr": "80 %",
+       "en": "80%"
+      },
+      "text": {
+       "de": "erwartete Belegung kleiner Hotels auf Mauritius bis Ende Januar",
+       "fr": "occupation prévue des petits hôtels mauriciens jusqu’à fin janvier",
+       "en": "expected occupancy of small hotels in Mauritius to end of January"
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T16:31:20+04:00",
      "nurDatum": false,
@@ -11728,7 +12082,8 @@
     }
    ],
    "ort": "Mauritius",
-   "gewicht": 3
+   "gewicht": 3,
+   "dossier": "tourismus"
   },
   {
    "id": "unwetter-gesetz",
@@ -22877,10 +23232,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-29T15:54:00+04:00",
-  "de": "Zum Jahreswechsel wird es auf Mauritius noch heißer, Anfang Januar sind bis zu 37 Grad möglich. In La Caverne sind manche Familien seit Weihnachten ohne Wasser. Der Commonwealth-Gipfel 2028 geht nach Kenia und nicht auf die Malediven, das wertet die Regierung als Erfolg.",
-  "fr": "La chaleur va encore monter à Maurice pour le Nouvel An, avec jusqu’à 37 °C possibles début janvier. À La Caverne, certaines familles sont sans eau depuis Noël. Le sommet du Commonwealth de 2028 ira au Kenya et non aux Maldives, un succès selon le gouvernement.",
-  "en": "It will get even hotter in Mauritius over the New Year, with up to 37°C possible in early January. In La Caverne, some families have been without water since Christmas. The 2028 Commonwealth summit will go to Kenya rather than the Maldives, which the government sees as a success."
+  "zeit": "2026-12-29T17:22:00+04:00",
+  "de": "Anfang Januar sind auf Mauritius bis zu 37 Grad möglich, und das Wasser bleibt knapp. In Port-Louis fehlt von einem Geldboten und rund 5 Millionen Rupien jede Spur. Die kleinen Hotels rechnen bis Ende Januar mit einer Belegung von 80 Prozent.",
+  "fr": "Jusqu’à 37 °C sont possibles à Maurice début janvier, et l’eau reste rare. À Port-Louis, un convoyeur de fonds et environ 5 millions de roupies sont introuvables. Les petits hôtels prévoient un taux d’occupation de 80 % jusqu’à fin janvier.",
+  "en": "Up to 37°C is possible in Mauritius in early January, and water remains scarce. In Port-Louis, there is no trace of a cash courier and around 5 million rupees. Small hotels expect to be 80% full until the end of January."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
