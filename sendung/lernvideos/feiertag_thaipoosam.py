@@ -200,7 +200,7 @@ def szene_murugan(t: float, s: Szene) -> Image.Image:
     strahlen(c, MITTE, 560, 340, sieg)
     vel(c, MITTE, 1000, 640, phase(t, 0.3, 1.4))
     bild = zu_pil(fl)
-    text(bild, (MITTE, 1060), 'Murugan', es.titel_schrift(110), anker='ma', deckkraft=phase(t, T(s, 1.76), 0.5))
+    text(bild, (MITTE, 1060), L('Murugan'), es.titel_schrift(110), anker='ma', deckkraft=phase(t, T(s, 1.76), 0.5))
     text(bild, (MITTE, 1210), L('Sieg über den Dämon Surapadman'), es.titel_schrift(52), es.HELLBLAU, 'ma',
          phase(t, T(s, 3.38), 0.5))  # „Dämon“
     text(bild, (MITTE + 30, 925), L('Lanze „Vel“').upper(), es.mono(28, True), AKZENT_PIL, 'la',
@@ -442,7 +442,7 @@ def szene_prozession(t: float, s: Szene) -> Image.Image:
             pilger(c, MITTE - 250 + p * (430 - k * 105), 1000, 36, min(1.0, p * 6))
     bild = zu_pil(fl)
     text(bild, (MITTE, 300), L('Am Festtag'), es.titel_schrift(80), anker='ma', deckkraft=phase(t, T(s, 0.78), 0.5))
-    text(bild, (MITTE - 365, 1170), L('Bad im Fluss').upper(), es.mono(24, True), es.HELLBLAU, 'ma',
+    text(bild, (MITTE - 365, 1235), L('Bad im Fluss').upper(), es.mono(24, True), es.HELLBLAU, 'ma',
          phase(t, T(s, 2.04), 0.5))
     text(bild, (MITTE + 330, 1090), L('Tempel').upper(), es.mono(24, True), es.HELLBLAU, 'ma',
          phase(t, T(s, 5.0), 0.5))  # „Tempel“
@@ -600,7 +600,7 @@ def szene_geschichte(t: float, s: Szene) -> Image.Image:
     bild = zu_pil(fl)
     text(bild, (MITTE, 280), L('ab 1835'), es.titel_schrift(96), AKZENT_PIL, 'ma', phase(t, T(s, 2.04), 0.5))
     text(bild, (ix + 75, iy + 330), L('Indien').upper(), es.mono(24, True), es.HELLBLAU, 'ma', karte)
-    text(bild, (mx, my + 40), 'Mauritius'.upper(), es.mono(24, True), es.HELLBLAU, 'ma', karte)
+    text(bild, (mx, my + 40), L('Mauritius').upper(), es.mono(24, True), es.HELLBLAU, 'ma', karte)
     text(bild, (MITTE, 860), L('als Vertragsarbeiter'), es.titel_schrift(52), anker='ma',
          deckkraft=phase(t, T(s, 3.42), 0.5))
     text(bild, (px + 85, py - 75), '¼', es.titel_schrift(64), es.NAVY, 'mm', phase(t, T(s, 5.46) + 0.5, 0.4))
@@ -726,3 +726,123 @@ ELEVENLABS_EINSTELLUNGEN = {'speed': 1.10}  # ausnahmsweise schneller als bei Ne
 # Helmut spricht „Cavadee“ sonst wie „Kawadé“; auf Mauritius sagt man „Kawadi“ (Kavadi)
 ELEVENLABS_SPRECHEN = {'de': {'Cavadee': 'Kawadi', '64.000': 'vierundsechzigtausend',  # Zahl las er falsch
                               '2027': 'Zweitausendsiebenundzwanzig'}}  # Jahreszahl sonst verschluckt
+
+TEXTE = {
+    'en': {
+        1: 'Thaipoosam Cavadee, the most important festival of the Tamils in Mauritius.',
+        2: 'It celebrates the victory of the god Murugan over the demon Surapadman.',
+        3: 'It is celebrated at the full moon of the Tamil month of Thai.',
+        4: 'Ten days before, the temple raises a flag. The devotees fast, pray and sleep on the floor.',
+        5: 'They carry the cavadee, a decorated arch of wood and bamboo, and ask Murugan for help, often for sick '
+           'relatives.',
+        6: 'On the day of the festival, they bathe in the river and walk barefoot, often in silence, to the temple.',
+        7: 'Some pierce their tongue and body with small lances. At the temple, milk is poured over the statue of '
+           'Murugan.',
+        8: 'The largest procession goes to Kovil Montagne.',
+        9: 'Most Tamils came after 1835 as indentured labourers. A quarter of all Indian indentured labourers came '
+           'from the Madras region.',
+        10: 'In 2022, around 64,000 people gave Tamil or Tamil Hindu as their religion.',
+        11: 'On the public holiday, government offices, schools and bank branches are closed. Anyone who has to work '
+            'gets at least double pay.',
+        12: 'In 2027, the festival falls on Friday, 22 January. You can find all public holidays in the explainer at '
+            'gazet.morisyen.de.',
+    },
+    'fr': {
+        1: 'Thaipoosam Cavadee, la fête la plus importante des Tamouls à Maurice.',
+        2: 'Elle célèbre la victoire du dieu Muruga sur le démon Surapadman.',
+        3: 'On la fête à la pleine lune du mois tamoul de Thai.',
+        4: 'Dix jours avant, au temple, on hisse un drapeau. Les fidèles jeûnent, prient et dorment par terre.',
+        5: "Ils portent le cavadee, une arche décorée en bois et en bambou, et demandent l'aide de Muruga, souvent "
+           'pour des proches malades.',
+        6: "Le jour de la fête, ils se baignent à la rivière et marchent pieds nus, souvent en silence, jusqu'au "
+           'temple.',
+        7: 'Certains se percent la langue et le corps avec de petites lances. Au temple, on verse du lait sur la '
+           'statue de Muruga.',
+        8: 'La plus grande procession se rend au Kovil Montagne.',
+        9: 'La plupart des Tamouls sont arrivés après 1835 comme travailleurs engagés. Un quart de tous les engagés '
+           'indiens venaient de la région de Madras.',
+        10: 'En 2022, environ 64 000 personnes ont indiqué Tamil ou Tamil Hindu comme religion.',
+        11: 'Ce jour férié, les administrations, les écoles et les agences bancaires sont fermées. Qui doit '
+            'travailler est payé au moins le double.',
+        12: 'En 2027, la fête tombe le vendredi 22 janvier. Tous les jours fériés sont dans le dossier sur '
+            'gazet.morisyen.de.',
+    },
+}
+
+# Wort-Anker je Szene (deutsch, englisch, französisch) in Wortfolge; bilden die deutschen Einsatzzeiten ab (lernvideo.T)
+ANKER: dict[int, list[tuple[str, str, str]]] = {
+    1: [('Tamilen', 'Tamils', 'Tamouls')],
+    2: [('Sieg', 'victory', 'victoire'), ('Dämon', 'demon', 'démon')],
+    3: [('Vollmond', 'full', 'lune'), ('Monat', 'month', '')],
+    4: [('Tempel', 'temple', 'temple'), ('Fahne', 'flag', 'drapeau'), ('Fasten', 'fast', 'jeunes'),  # Erkennung schreibt „jeunes“
+        ('beten', 'pray', 'prient'), ('schlafen', 'sleep', 'dorment')],
+    5: [('geschmückten', 'decorated', ''), ('Bogen', 'arch', 'arche'), ('Holz', 'wood', 'bois'),
+        ('Bambus', 'bamboo', 'bambou'), ('Hilfe', 'help', 'aide'), ('kranke', 'sick', 'malades')],
+    6: [('Fluss', 'river', 'rivière'), ('barfuß', 'barefoot', 'pieds'), ('schweigend', 'silence', 'silence'),
+        ('Tempel', 'temple', 'temple')],
+    7: [('durchstechen', 'pierce', 'percent'), ('Zunge', 'tongue', 'langue'), ('kleinen', 'small', 'petites'),
+        ('Tempel', 'temple', 'temple'), ('Milch', 'milk', 'lait'), ('über', 'over', 'sur'),
+        ('Statue', 'statue', 'statue')],
+    8: [('Prozession', 'procession', 'procession')],
+    9: [('Tamilen', 'Tamils', 'Tamouls'), ('1835', '1835', '1835'), ('Vertragsarbeiter', 'labourers', 'engagés'),
+        ('Viertel', 'quarter', 'quart'), ('indischen', 'Indian', 'indiens'), ('Region', 'Madras', 'région')],
+    10: [('Menschen', 'people', 'personnes'), ('Religion', 'religion', 'religion')],
+    11: [('Behörden', 'offices', 'administrations'), ('Schulen', 'schools', 'écoles'),
+         ('Bankfilialen', 'bank', 'agences'), ('geschlossen', 'closed', 'fermées'), ('bekommt', 'gets', 'payer'),  # Erkennung schreibt „payer“
+         ('doppelten', 'double', 'double')],
+    12: [('2027', '2027', '2027'), ('Freitag', 'Friday', 'vendredi'), ('Alle', 'all', 'Tous')],
+}
+
+UI: dict[str, dict[str, str]] = {
+    'en': {
+        'Das Fest der Tamilen': 'The festival of the Tamils', 'Sieg über den Dämon Surapadman':
+        'Victory over the demon Surapadman', 'Lanze „Vel“': 'Lance "Vel"', 'Vollmond': 'Full moon',
+        'Januar': 'January', 'Februar': 'February', 'tamilischer Monat': 'Tamil month',
+        '10 Tage vorher': '10 days before', 'Fahne am Tempel (Kodi Ettram)': 'Flag at the temple (Kodi Ettram)',
+        'fasten': 'fast', 'beten': 'pray', 'am Boden schlafen': 'sleep on the floor', 'Der Cavadee': 'The cavadee',
+        'Bogen aus Holz und Bambus': 'Arch of wood and bamboo', 'Bitte um Hilfe': 'Asking for help',
+        'oft für kranke Angehörige': 'often for sick relatives', 'Am Festtag': 'On the day', 'Bad im Fluss':
+        'Bath in the river', 'Tempel': 'Temple', 'barfuß': 'barefoot', 'oft schweigend': 'often in silence',
+        'Manche durchstechen': 'Some pierce', 'Zunge und Körper mit kleinen Lanzen':
+        'tongue and body with small lances', 'Am Tempel': 'At the temple', 'Milch über Murugans Statue':
+        "Milk over Murugan's statue", 'Die größte Prozession': 'The largest procession', 'ab 1835': 'from 1835',
+        'Indien': 'India', 'als Vertragsarbeiter': 'as indentured labourers', 'aus der Region Madras':
+        'from the Madras region', 'aller indischen Vertragsarbeiter': 'of all Indian indentured labourers',
+        'Volkszählung 2022': 'Census 2022', 'Religion: „Tamil“ oder „Tamil Hindu“':
+        'Religion: "Tamil" or "Tamil Hindu"', '1 Figur = 1.000 Menschen': '1 figure = 1,000 people',
+        'Am Feiertag geschlossen': 'Closed on the holiday', 'Behörden': 'Government offices', 'Schulen': 'Schools',
+        'Bankfilialen': 'Bank branches', 'Arbeit am Feiertag': 'Working on the holiday',
+        'mindestens doppelter Lohn': 'at least double pay', 'Thaipoosam Cavadee 2027': 'Thaipoosam Cavadee 2027',
+        'Freitag': 'Friday', 'Dossier Feiertage auf Mauritius': 'Explainer: public holidays in Mauritius',
+        'Stand: 27.12.2026': 'As of 27 Dec 2026', 'Dossier Feiertage': 'Explainer: public holidays',
+        'Büro des Premierministers': "Prime Minister's Office",
+        'Statistics Mauritius, Volkszählung 2022': 'Statistics Mauritius, Census 2022',
+    },
+    'fr': {
+        'Das Fest der Tamilen': 'La fête des Tamouls', 'Sieg über den Dämon Surapadman':
+        'Victoire sur le démon Surapadman', 'Lanze „Vel“': 'Lance « Vel »', 'Vollmond': 'Pleine lune',
+        'Januar': 'Janvier', 'Februar': 'Février', 'tamilischer Monat': 'mois tamoul',
+        '10 Tage vorher': '10 jours avant', 'Fahne am Tempel (Kodi Ettram)': 'Drapeau au temple (Kodi Ettram)',
+        'fasten': 'jeûner', 'beten': 'prier', 'am Boden schlafen': 'dormir par terre', 'Der Cavadee': 'Le cavadee',
+        'Bogen aus Holz und Bambus': 'Arche en bois et bambou', 'Bitte um Hilfe': "Demander de l'aide",
+        'oft für kranke Angehörige': 'souvent pour des proches malades', 'Am Festtag': 'Le jour de la fête',
+        'Bad im Fluss': 'Bain à la rivière', 'Tempel': 'Temple', 'barfuß': 'pieds nus',
+        'oft schweigend': 'souvent en silence', 'Manche durchstechen': 'Certains se percent',
+        'Zunge und Körper mit kleinen Lanzen': 'la langue et le corps avec de petites lances',
+        'Am Tempel': 'Au temple', 'Milch über Murugans Statue': 'Du lait sur la statue de Muruga',
+        'Die größte Prozession': 'La plus grande procession', 'ab 1835': 'dès 1835', 'Indien': 'Inde',
+        'als Vertragsarbeiter': 'comme travailleurs engagés', 'aus der Region Madras': 'de la région de Madras',
+        'aller indischen Vertragsarbeiter': 'de tous les engagés indiens', 'Volkszählung 2022':
+        'Recensement 2022', 'Religion: „Tamil“ oder „Tamil Hindu“': 'Religion : « Tamil » ou « Tamil Hindu »',
+        '1 Figur = 1.000 Menschen': '1 figure = 1 000 personnes', 'Am Feiertag geschlossen':
+        'Fermé le jour férié', 'Behörden': 'Administrations', 'Schulen': 'Écoles', 'Bankfilialen':
+        'Agences bancaires', 'Arbeit am Feiertag': 'Travail un jour férié',
+        'mindestens doppelter Lohn': 'au moins le double du salaire',
+        'Thaipoosam Cavadee 2027': 'Thaipoosam Cavadee 2027', 'Freitag': 'Vendredi',
+        'Dossier Feiertage auf Mauritius': 'Dossier : les jours fériés à Maurice',
+        'Stand: 27.12.2026': 'Situation au 27/12/2026', 'Dossier Feiertage': 'Dossier jours fériés',
+        'Büro des Premierministers': 'Bureau du Premier ministre',
+        'Statistics Mauritius, Volkszählung 2022': 'Statistics Mauritius, recensement 2022',
+        'Murugan': 'Muruga', 'Mauritius': 'Maurice',
+    },
+}
