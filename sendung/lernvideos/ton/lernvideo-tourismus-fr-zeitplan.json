@@ -1,0 +1,280 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 17.686258503401362,
+  "saetze": [
+   [
+    0.5,
+    4.389342403628118,
+    "Le tourisme est l'une des principales sources de devises de Maurice."
+   ],
+   [
+    5.1893424036281175,
+    10.170022675736961,
+    "En 2025, environ 1,44 million de visiteurs sont venus."
+   ],
+   [
+    10.970022675736962,
+    12.618639455782311,
+    "Où en est le secteur aujourd'hui ?"
+   ],
+   [
+    13.418639455782312,
+    16.286303854875282,
+    "Situation à la fin décembre 2026."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 17.686258503401362,
+  "dauer": 15.62562358276644,
+  "saetze": [
+   [
+    0.5,
+    7.512426303854876,
+    "Les hôtels et les restaurants vivent du tourisme, mais aussi les commerçants, les chauffeurs et de nombreux petits prestataires."
+   ],
+   [
+    8.312426303854876,
+    14.82562358276644,
+    "En moyenne, un visiteur a dépensé environ 74 200 roupies en 2025."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 33.3118820861678,
+  "dauer": 20.40784580498866,
+  "saetze": [
+   [
+    0.5,
+    3.611473922902494,
+    "Après la pandémie, l'activité s'est vite redressée."
+   ],
+   [
+    4.411473922902494,
+    14.651473922902493,
+    "En 2022, un peu moins d'un million de visiteurs sont venus, en 2023 environ 1,3 million et en 2024 environ 1,38 million."
+   ],
+   [
+    15.451473922902494,
+    19.60784580498866,
+    "En 2025, ils étaient 1,44 million."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 53.71972789115646,
+  "dauer": 11.477097505668935,
+  "saetze": [
+   [
+    0.5,
+    5.097551020408163,
+    "La même année, les recettes ont dépassé pour la première fois 100 milliards de roupies."
+   ],
+   [
+    5.897551020408163,
+    10.077142857142857,
+    "Au final, elles ont atteint environ 103 milliards, un record."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 65.1968253968254,
+  "dauer": 9.692925170068028,
+  "saetze": [
+   [
+    0.5,
+    2.6362358276643993,
+    "Mais le secteur est vulnérable."
+   ],
+   [
+    3.436235827664399,
+    8.892925170068027,
+    "Presque tous les visiteurs arrivent en avion, et les crises lointaines se font vite sentir sur l'île."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 74.88975056689343,
+  "dauer": 15.763854875283446,
+  "saetze": [
+   [
+    0.5,
+    2.438866213151927,
+    "On l'a vu en 2026."
+   ],
+   [
+    3.2388662131519275,
+    8.277596371882085,
+    "Fin février, le conflit au Moyen-Orient a commencé et a perturbé les liaisons aériennes."
+   ],
+   [
+    9.077596371882086,
+    14.963854875283445,
+    "Le deuxième trimestre a été plus faible, puis les chiffres sont repartis à la hausse à partir de juillet."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 90.65360544217687,
+  "dauer": 13.663537414965987,
+  "saetze": [
+   [
+    0.5,
+    7.001587301587302,
+    "La promotion a été réorientée vers des marchés plus proches, comme l'Inde, l'Afrique du Sud et La Réunion."
+   ],
+   [
+    7.801587301587301,
+    12.863537414965986,
+    "La plupart des visiteurs viennent toujours de France, devant le Royaume-Uni et l'Allemagne."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 104.31714285714285,
+  "dauer": 16.411337868480725,
+  "saetze": [
+   [
+    0.5,
+    8.615374149659862,
+    "Au 15 décembre, 1,39 million d'arrivées avaient été enregistrées, soit 3,8 pour cent de plus qu'un an plus tôt."
+   ],
+   [
+    9.415374149659863,
+    15.011383219954649,
+    "Dans la première moitié de décembre, toutefois, il y a eu 3,4 pour cent de visiteurs en moins."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 120.72848072562358,
+  "dauer": 18.132290249433108,
+  "saetze": [
+   [
+    0.5,
+    3.228344671201814,
+    "Les recettes ont progressé plus vite que les arrivées."
+   ],
+   [
+    4.028344671201814,
+    11.075600907029477,
+    "De janvier à octobre, elles ont atteint 94,5 milliards de roupies, soit 16,4 pour cent de plus."
+   ],
+   [
+    11.875600907029478,
+    17.332290249433107,
+    "Le président de l'association des hôteliers rappelle qu'il faut tenir compte du taux de change et des coûts."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 138.86077097505668,
+  "dauer": 16.15859410430839,
+  "saetze": [
+   [
+    0.5,
+    2.4853061224489794,
+    "Que veulent les responsables politiques ?"
+   ],
+   [
+    3.2853061224489797,
+    10.924671201814059,
+    "Le ministre du Tourisme veut un plan B face aux crises, davantage de valeur créée dans le pays et de meilleurs salaires dans les hôtels."
+   ],
+   [
+    11.72467120181406,
+    15.358594104308388,
+    "La qualité doit compter davantage que le nombre d'arrivées."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 155.0193650793651,
+  "dauer": 14.869886621315192,
+  "saetze": [
+   [
+    0.5,
+    4.749251700680272,
+    "L'association des hôteliers réclame des règles prévisibles pour les prélèvements."
+   ],
+   [
+    5.549251700680272,
+    9.682403628117914,
+    "Les hébergements informels doivent être recensés et encadrés."
+   ],
+   [
+    10.482403628117915,
+    14.069886621315192,
+    "Elle annonce aussi un engagement volontaire pour économiser l'eau."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 169.88925170068026,
+  "dauer": 20.082766439909296,
+  "saetze": [
+   [
+    0.5,
+    5.492290249433107,
+    "Pour les prochaines années, un plan d'action allant jusqu'en 2031 est en préparation."
+   ],
+   [
+    6.2922902494331066,
+    11.934739229024943,
+    "La culture, le patrimoine et les excursions à l'intérieur de l'île doivent prendre plus de place."
+   ],
+   [
+    12.734739229024944,
+    19.282766439909295,
+    "De nouvelles liaisons aériennes doivent ouvrir d'autres marchés, avec dernièrement le premier vol direct depuis l'Ouzbékistan."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 189.97201814058957,
+  "dauer": 16.6540589569161,
+  "saetze": [
+   [
+    0.5,
+    5.817369614512472,
+    "L'île atteindra-t-elle en 2026 le chiffre attendu de près de 1,5 million de visiteurs ?"
+   ],
+   [
+    6.617369614512472,
+    9.125124716553287,
+    "Quand le plan d'action définitif sera-t-il prêt ?"
+   ],
+   [
+    9.925124716553288,
+    15.254104308390023,
+    "Et quel effet la sécheresse et les pénuries d'électricité auront-elles sur les hôtels et les visiteurs ?"
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 206.62607709750566,
+  "dauer": 9.408707482993197,
+  "saetze": [
+   [
+    0.5,
+    6.908707482993197,
+    "Vous trouverez tous les chiffres, les sources et les dernières informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

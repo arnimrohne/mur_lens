@@ -35,19 +35,19 @@ ELEVENLABS_SPRECHEN = {'de': {
 # Einsatzzeiten der Grafiken je Szene (Sekunden ab Szenenbeginn, an der deutschen Tonspur); lernvideo.T bildet sie über
 # ANKER auf EN/FR ab.
 CUES: dict[int, list[float]] = {
-    1: [0.5, 4.0, 8.0, 11.0],
-    2: [0.5, 1.0, 2.0, 3.0, 4.0, 5.0, 7.0],
-    3: [0.5, 3.0, 6.0, 8.0, 11.0],
-    4: [0.5, 2.0, 6.0],
-    5: [0.5, 2.5, 5.0],
-    6: [0.5, 2.0, 7.0, 9.0],
-    7: [0.5, 5.0, 7.0, 8.0, 9.0, 1.0],
-    8: [0.5, 1.5, 9.0],
-    9: [0.5, 3.0, 4.0, 6.0, 8.0],
-    10: [0.5, 2.5, 5.0, 7.0, 9.0],
-    11: [0.5, 1.0, 4.0, 8.0],
-    12: [0.5, 1.0, 4.0, 8.0],
-    14: [0.5, 3.7, 0.9, 4.4],
+    1: [0.5, 7.3, 11.2, 13.7],
+    2: [0.5, 1.7, 2.5, 3.7, 4.5, 5.7, 10.3],
+    3: [0.5, 4.3, 8.3, 12.2, 17.2],
+    4: [0.5, 2.5, 6.8],
+    5: [0.5, 3.2, 5.4],
+    6: [0.5, 3.7, 9.3, 11.6],
+    7: [0.5, 9.4, 10.5, 11.5, 11.9, 2.1],
+    8: [0.5, 3.6, 11.6],
+    9: [0.5, 4.1, 6.3, 8.6, 11.8],
+    10: [0.5, 4.6, 6.4, 8.0, 11.0],
+    11: [0.5, 1.9, 4.6, 8.9],
+    12: [0.5, 0.9, 5.7, 11.6],
+    14: [0.5, 3.3, 0.9, 4.1],
 }
 
 
@@ -260,9 +260,10 @@ def szene_09(t: float, s: Szene) -> Image.Image:
     for (label, wert, hervor), (xm, yy, p) in zip(werte, lage):
         if p <= 0:
             continue
-        text(bild, (xm, yy - 80), mrd(wert), es.titel_schrift(48), GELB_PIL if hervor else es.WEISS, 'ma', min(1, p * 2))
+        kurz = f'Rs {zahl_de(wert, 1)} bn' if lv.SPRACHE == 'en' else f'{zahl_de(wert, 1)} {"Md" if lv.SPRACHE == "fr" else "Mrd."}'
+        text(bild, (xm, yy - 80), kurz, es.titel_schrift(48), GELB_PIL if hervor else es.WEISS, 'ma', min(1, p * 2))
         text(bild, (xm, 805), label, es.mono(34, True), es.HELLBLAU, 'ma', min(1, p * 2))
-    etikett(bild, (300, 250), 'JANUAR BIS OKTOBER', 26, es.HELLBLAU, phase(t, Z(s, 1), 0.5), 'la')
+    etikett(bild, (300, 250), 'JANUAR BIS OKTOBER, IN RUPIEN', 26, es.HELLBLAU, phase(t, Z(s, 1), 0.5), 'la')
     passend(bild, (1380, 420), pz1(16.4, '+ '), 480, 110, GELB_PIL, 'ma', q)
     passend(bild, (1380, 580), L('gegenüber dem Vorjahr'), 480, 36, es.HELLBLAU, 'ma', q, schrift=es.text_schrift)
     passend(bild, (B / 2, 880), L('Hotelverband: Wechselkurs und Kosten mitrechnen'), 1600, 40, MINT_PIL, 'ma',
@@ -377,10 +378,10 @@ TEXT_EN: dict[int, str] = {
        'billion, a record.',
     5: 'But the business is vulnerable. Almost all visitors arrive by plane, and crises far away are quickly felt on '
        'the island.',
-    6: 'That became clear in 2026. At the end of February, the conflict in the Middle East began and disrupted '
+    6: 'This became clear in 2026. At the end of February, the conflict in the Middle East began and disrupted '
        'flights. The second quarter was weaker, and from July the numbers rose again.',
     7: 'Promotion was shifted towards markets closer by, such as India, South Africa and Reunion Island. Most visitors '
-       'still come from France, ahead of Britain and Germany.',
+       'still come from France, followed by Britain and Germany.',
     8: 'By the 15th of December, 1.39 million arrivals had been counted, 3.8 percent more than a year earlier. In the '
        'first half of December, however, 3.4 percent fewer visitors came.',
     9: 'Earnings grew faster than arrivals. From January to October, they came to 94.5 billion rupees, 16.4 percent '
@@ -435,7 +436,22 @@ TEXT_FR: dict[int, str] = {
 
 TEXTE: dict[str, dict[int, str]] = {'en': TEXT_EN, 'fr': TEXT_FR}
 
-ANKER: dict[int, list[tuple[str, str, str]]] = {}
+ANKER: dict[int, list[tuple[str, str, str]]] = {
+    1: [('rund', 'around', '')],
+    2: [('Hotels', '', 'hôtels'), ('Restaurants', 'restaurants', 'restaurants'), ('Händler', 'traders', 'commerçants'),
+        ('Fahrer', 'drivers', 'chauffeurs'), ('kleine', 'small', 'petits'), ('rund', 'around', 'environ')],
+    3: [('2023', '2023', '2023'), ('2024', '2024', '2024')],
+    4: [('erstmals', 'first', 'première'), ('rund', 'around', 'environ')],
+    5: [('Flugzeug', 'plane', 'avion')],
+    6: [('ab', 'from', 'puis')],
+    7: [('nähere', 'markets', 'marchés'), ('Frankreich', 'France', 'France'), ('Großbritannien', 'Britain', 'Royaume'),
+        ('Deutschland', 'Germany', 'Allemagne')],
+    8: [('Millionen', 'million', 'million'), ('allerdings', 'however', 'toutefois')],
+    9: [('94', '94', '94'), ('16', '16', '16')],
+    10: [('Plan', 'plan', 'plan'), ('mehr', 'more', 'davantage'), ('bessere', 'better', 'meilleurs')],
+    11: [('berechenbare', 'predictable', 'règles')],
+    14: [('im', 'in', 'dans')],
+}
 
 UI_EN: dict[str, str] = {
     'Gäste im Jahr 2025': 'visitors in 2025', 'Tourismus auf Mauritius': 'Tourism in Mauritius',
@@ -465,7 +481,7 @@ UI_EN: dict[str, str] = {
     'Ankünfte bis 15. Dezember, 3,8 % mehr als im Vorjahr': 'arrivals up to 15 December, 3.8% more than a year earlier',
     'Erste Dezemberhälfte, weniger Gäste als ein Jahr zuvor': 'first half of December, fewer visitors than a year earlier',
     'Wo steht 2026?': 'Where does 2026 stand?',
-    'Die Einnahmen wachsen schneller': 'Earnings are growing faster', 'JANUAR BIS OKTOBER': 'JANUARY TO OCTOBER',
+    'Die Einnahmen wachsen schneller': 'Earnings are growing faster', 'JANUAR BIS OKTOBER, IN RUPIEN': 'JANUARY TO OCTOBER, IN RUPEES',
     'gegenüber dem Vorjahr': 'compared with a year earlier',
     'Hotelverband: Wechselkurs und Kosten mitrechnen': 'Hotel association: take the exchange rate and costs into account',
     'Was der Tourismusminister will': 'What the tourism minister wants',
@@ -523,7 +539,7 @@ UI_FR: dict[str, str] = {
     'Ankünfte bis 15. Dezember, 3,8 % mehr als im Vorjahr': "arrivées au 15 décembre, 3,8 % de plus qu'un an plus tôt",
     'Erste Dezemberhälfte, weniger Gäste als ein Jahr zuvor': "première moitié de décembre, moins de visiteurs qu'un an plus tôt",
     'Wo steht 2026?': 'Où en est 2026 ?',
-    'Die Einnahmen wachsen schneller': 'Les recettes progressent plus vite', 'JANUAR BIS OKTOBER': 'JANVIER À OCTOBRE',
+    'Die Einnahmen wachsen schneller': 'Les recettes progressent plus vite', 'JANUAR BIS OKTOBER, IN RUPIEN': 'JANVIER À OCTOBRE, EN ROUPIES',
     'gegenüber dem Vorjahr': "par rapport à l'an dernier",
     'Hotelverband: Wechselkurs und Kosten mitrechnen': 'Hôteliers : tenir compte du taux de change et des coûts',
     'Was der Tourismusminister will': 'Ce que veut le ministre du Tourisme',
