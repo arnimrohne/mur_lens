@@ -672,11 +672,11 @@ def szene_geschlossen(t: float, s: Szene) -> Image.Image:
 
 def szene_termin(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    weg = 1 - phase(t, T(s, 5.82), 0.6)  # Schlusskarte, „Alle Feiertage …“
+    weg = 1 - phase(t, T(s, 6.83), 0.6)  # Schlusskarte, „Alle Feiertage …“
     x, y, b, h = MITTE - 230, 560, 460, 520
-    a = phase(t, T(s, 0.92), 0.5) * weg  # „2027“
-    kalenderblatt(c, x, y, b, h, a, kreis=phase(t, T(s, 3.58), 0.8))  # „22.“
-    schluss = phase(t, T(s, 5.82), 0.7)
+    a = phase(t, T(s, 1.02), 0.5) * weg  # „2027“
+    kalenderblatt(c, x, y, b, h, a, kreis=phase(t, T(s, 4.54), 0.8))  # „22.“
+    schluss = phase(t, T(s, 6.83), 0.7)
     if schluss > 0:
         c.set_source_rgba(*AKZENT, schluss)
         runde_box(c, MITTE - 60, 1180, 120, 10, 5)
@@ -686,7 +686,7 @@ def szene_termin(t: float, s: Szene) -> Image.Image:
         blatt_text(bild, x, y, b, h, '22', L('Januar'), a)
     text(bild, (MITTE, 300), L('Thaipoosam Cavadee 2027'), es.titel_schrift(60), anker='ma', deckkraft=a)
     text(bild, (MITTE, 1140), L('Freitag'), es.titel_schrift(72), AKZENT_PIL, 'ma',
-         phase(t, T(s, 2.62), 0.5) * weg)  # „Freitag“
+         phase(t, T(s, 3.5), 0.5) * weg)  # „Freitag“
     if schluss > 0:  # Schlusskarte: Logo, Adresse, Dossier mit Stand
         logo = es.logo_weiss(220, round(schluss, 2))
         bild.paste(logo, (MITTE - 110, 560), logo)
@@ -716,7 +716,7 @@ SZENEN = [
           'Statistics Mauritius, Volkszählung 2022', szene_zahl),
     Szene(11, 'Am Feiertag haben Behörden, Schulen und Bankfilialen geschlossen. Wer arbeiten muss, bekommt '
               'mindestens den doppelten Lohn.', "Workers' Rights Act 2019", szene_geschlossen, pause_nach=1.2),
-    Szene(12, '2027 fällt das Fest auf Freitag, den 22. Januar. Alle Feiertage finden Sie im Dossier auf '
+    Szene(12, 'Im Jahr 2027 fällt das Fest auf Freitag, den 22. Januar. Alle Feiertage finden Sie im Dossier auf '
               'gazet.morisyen.de.', 'Büro des Premierministers', szene_termin, pause_nach=1.4),
 ]
 
@@ -724,4 +724,5 @@ SZENEN = [
 ELEVENLABS = {'de': 'Cqbq4nsuUe1we6J45miU'}
 ELEVENLABS_EINSTELLUNGEN = {'speed': 1.10}  # ausnahmsweise schneller als bei Neujahr (1,06), damit es bei rund 90 s bleibt
 # Helmut spricht „Cavadee“ sonst wie „Kawadé“; auf Mauritius sagt man „Kawadi“ (Kavadi)
-ELEVENLABS_SPRECHEN = {'de': {'Cavadee': 'Kawadi', '64.000': 'vierundsechzigtausend'}}  # Zahl las er falsch
+ELEVENLABS_SPRECHEN = {'de': {'Cavadee': 'Kawadi', '64.000': 'vierundsechzigtausend',  # Zahl las er falsch
+                              '2027': 'Zweitausendsiebenundzwanzig'}}  # Jahreszahl sonst verschluckt
