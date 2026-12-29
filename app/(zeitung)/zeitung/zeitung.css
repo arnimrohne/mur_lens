@@ -395,6 +395,14 @@ html:has(.gazet) { background: #fdfaf5; }
 .gz-statistik-zeitraum a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--fg); text-decoration: none; font-size: 1rem; }
 .gz-statistik-zeitraum a[aria-current] { background: var(--lagoon); border-color: var(--lagoon); color: var(--on-lagoon); }
 .gz-statistik-zeitraum .gz-statistik-csv { margin-left: auto; color: var(--lagoon); }
+.gz-statistik-blaettern { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 16px 0; scroll-margin-top: 16px; }
+.gz-statistik-blaettern > a, .gz-statistik-blaettern > span { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 50%; font-size: 1.25rem; text-decoration: none; }
+.gz-statistik-blaettern > a { color: var(--lagoon); }
+.gz-statistik-blaettern > a:hover { border-color: var(--lagoon); }
+.gz-statistik-blaettern > span { color: var(--muted); opacity: .4; }
+.gz-statistik-blaettern p { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 2px 12px; margin: 0; text-align: center; }
+.gz-statistik-blaettern small { color: var(--muted); }
+.gz-statistik-blaettern p a { padding: 8px 0; color: var(--lagoon); }
 .gz-statistik-schalter { margin: 16px 0; }
 .gz-statistik-schalter button { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--fg); font: inherit; font-size: 1rem; text-align: left; cursor: pointer; }
 .gz-statistik-regler { position: relative; flex: none; width: 44px; height: 24px; border-radius: 999px; background: var(--muted); transition: background .15s; }

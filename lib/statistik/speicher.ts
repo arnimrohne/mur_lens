@@ -73,11 +73,17 @@ export function tagesZahlen(tag: string, hash: Record<string, unknown>): TagesZa
   return z;
 }
 
-/** Alle Tage ab `ab` (JJJJ-MM-TT, leer = alle), aufsteigend. */
-export async function ladeTage(ab = ''): Promise<TagesZahlen[]> {
+/** Erster Tag mit Daten (JJJJ-MM-TT); undefined, wenn es noch keine gibt. */
+export async function ersterTag(): Promise<string | undefined> {
+  const tage = (await datenbank()?.smembers(TAGE)) as string[] | undefined;
+  return tage?.sort().at(0);
+}
+
+/** Alle Tage von `ab` (JJJJ-MM-TT, leer = alle) bis `bis` (leer = ohne Ende), aufsteigend. */
+export async function ladeTage(ab = '', bis = ''): Promise<TagesZahlen[]> {
   const db = datenbank();
   if (!db) return [];
-  const tage = ((await db.smembers(TAGE)) as string[]).filter((t) => t >= ab).sort();
+  const tage = ((await db.smembers(TAGE)) as string[]).filter((t) => t >= ab && (bis === '' || t <= bis)).sort();
   if (tage.length === 0) return [];
   const p = db.pipeline();
   for (const tag of tage) p.hgetall(TAG_SCHLUESSEL(tag));

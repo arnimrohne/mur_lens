@@ -41,28 +41,36 @@ export function tageZwischen(von: string, bis: string): number {
   return Math.round((Date.parse(`${bis}T00:00:00Z`) - Date.parse(`${von}T00:00:00Z`)) / TAG_MS) + 1;
 }
 
+const TAGE_JE_ZEITRAUM = { tag: 1, woche: 7, '30': 30, '365': 365 } as const;
+
 /**
  * Der gewählte Zeitraum. „eigen“ braucht zwei gültige Tage (die Reihenfolge wird getauscht, falls nötig);
- * fehlt etwas, gilt der Vorgabewert „30“.
+ * fehlt etwas, gilt der Vorgabewert „30“. Die festen Zeiträume enden heute oder, beim Zurückblättern, am Tag `bis`.
  */
 export function bereich(zeitraum: Zeitraum, heute: string, von?: string, bis?: string): Bereich {
-  switch (zeitraum) {
-    case 'tag':
-      return { von: heute, bis: heute };
-    case 'woche':
-      return { von: addTage(heute, -6), bis: heute };
-    case '365':
-      return { von: addTage(heute, -364), bis: heute };
-    case 'alle':
-      return { von: '', bis: heute };
-    case 'eigen':
-      if (istDatum(von) && istDatum(bis)) {
-        return von <= bis ? { von, bis } : { von: bis, bis: von };
-      }
-      return { von: addTage(heute, -29), bis: heute };
-    default:
-      return { von: addTage(heute, -29), bis: heute };
+  if (zeitraum === 'alle') return { von: '', bis: heute };
+  if (zeitraum === 'eigen') {
+    if (istDatum(von) && istDatum(bis)) return von <= bis ? { von, bis } : { von: bis, bis: von };
+    return bereich('30', heute);
   }
+  const ende = istDatum(bis) && bis < heute ? bis : heute;
+  return { von: addTage(ende, 1 - TAGE_JE_ZEITRAUM[zeitraum]), bis: ende };
+}
+
+/**
+ * Der gleich lange Zeitraum direkt davor (-1) oder danach (1).
+ * Nach vorn endet er spätestens heute. null = dort gibt es keine Daten mehr (vor `ersterTag` oder nach heute).
+ */
+export function blaettern(b: Bereich, richtung: -1 | 1, heute: string, ersterTag: string | undefined): Bereich | null {
+  if (b.von === '') return null;
+  const laenge = tageZwischen(b.von, b.bis);
+  if (richtung === -1) {
+    return ersterTag !== undefined && ersterTag < b.von ? { von: addTage(b.von, -laenge), bis: addTage(b.von, -1) } : null;
+  }
+  if (b.bis >= heute) return null;
+  const naechstes = addTage(b.bis, laenge);
+  const bis = naechstes < heute ? naechstes : heute;
+  return { von: addTage(bis, 1 - laenge), bis };
 }
 
 /** Erster Tag des Zeitraums (leer = alle). */
