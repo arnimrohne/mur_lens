@@ -23,6 +23,15 @@ STAMM = 'lernvideo-tourismus'
 STAND_DATUM = dt.date(2026, 12, 28)
 DOSSIER_URL = 'https://gazet.morisyen.de/dossier/tourismus'
 
+# Helmut (ElevenLabs) verkürzt manche Zahlen („74.200“ klang wie „7.200“, Jahreszahlen wie „2020“): ausgeschrieben
+# übergeben, ebenso Dezimalzahlen mit zwei Nachkommastellen. Bild und Untertitel behalten die Ziffern.
+ELEVENLABS_SPRECHEN = {'de': {
+    '74.200': 'vierundsiebzigtausendzweihundert',
+    '1,44': 'eins Komma vier vier', '1,38': 'eins Komma drei acht', '1,39': 'eins Komma drei neun',
+    '2022': 'zweitausendzweiundzwanzig', '2023': 'zweitausenddreiundzwanzig', '2024': 'zweitausendvierundzwanzig',
+    '2025': 'zweitausendfünfundzwanzig', '2026': 'zweitausendsechsundzwanzig', '2031': 'zweitausendeinunddreißig',
+}}
+
 # Einsatzzeiten der Grafiken je Szene (Sekunden ab Szenenbeginn, an der deutschen Tonspur); lernvideo.T bildet sie über
 # ANKER auf EN/FR ab.
 CUES: dict[int, list[float]] = {
