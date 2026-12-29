@@ -846,3 +846,103 @@ UI: dict[str, dict[str, str]] = {
         'Murugan': 'Muruga', 'Mauritius': 'Maurice',
     },
 }
+
+QUELLEN = [
+    ('Le Mauricien – Thaipoosam Cavadee : ferveur et dévotion pour Muruga (11.2.2025)',
+     'https://www.lemauricien.com/actualites/societe/religion-et-fete-thaipoosam-cavadee-ferveur-et-devotion-pour-muruga/665352/'),
+    ('Le Mauricien – Thaipoosam Cavadee : le temps des prières et de la dévotion (31.1.2026)',
+     'https://www.lemauricien.com/actualites/societe/religion-thaipoosam-cavadee-le-temps-des-prieres-et-de-la-devotion/698149/'),
+    ('Defimedia – Thaipoosam Cavadee : quand la foi marche pieds nus vers Muruga (1.2.2026)',
+     'https://defimedia.info/thaipoosam-cavadee-quand-la-foi-marche-pieds-nus-vers-muruga'),
+    ('Statistics Mauritius – 2022 Housing and Population Census, Vol. II',
+     'https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol2_Demography_Yr22.pdf'),
+    ("Workers' Rights Act 2019 (consolidated, 9 August 2025)",
+     "https://labour.govmu.org/Documents/Legislations/THE%20WORKERS%20RIGHTS%20Act%202019/"
+     "A%20Consolidated%20Version%20of%20the%20Workers'%20Rights%20Act%202019%20as%20at%209%20August%202025.pdf"),
+    ("Prime Minister's Office – Public Holidays 2027", 'https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf'),
+]
+
+VORSCHAU_FOTO = None  # gezeichnet, siehe vorschau_grafik()
+VORSCHAU = {
+    'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Thaipoosam', 'Cavadee'], 'zahl': '22.1.2027',
+           'zahl_text': 'das Fest der Tamilen', 'stand': 'FEIERTAGE AUF MAURITIUS', 'foto': ''},
+    'en': {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['Thaipoosam', 'Cavadee'], 'zahl': '22 Jan 2027',
+           'zahl_text': 'the Tamil festival', 'stand': 'PUBLIC HOLIDAYS IN MAURITIUS', 'foto': ''},
+    'fr': {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Thaipoosam', 'Cavadee'], 'zahl': '22/01/2027',
+           'zahl_text': 'la fête des Tamouls', 'stand': 'JOURS FÉRIÉS À MAURICE', 'foto': ''},
+}
+
+
+def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
+    """Bildteil des Vorschaubilds: geschmückter Cavadee unter dem Vollmond."""
+    fl = cairo.ImageSurface(cairo.FORMAT_ARGB32, breite, hoehe)
+    c = cairo.Context(fl)
+    verlauf = cairo.LinearGradient(0, 0, 0, hoehe)
+    verlauf.add_color_stop_rgb(0, *lv.hex_rgb(es.NAVY))
+    verlauf.add_color_stop_rgb(1, *lv.hex_rgb(es.NAVY_TIEF))
+    c.set_source(verlauf)
+    c.paint()
+    m = min(breite, hoehe) / 720
+    c.scale(m, m)
+    mx, my = breite / m / 2, hoehe / m / 2
+    schein = cairo.RadialGradient(mx, my - 40, 0, mx, my - 40, 300)
+    schein.add_color_stop_rgba(0, 1, 0.95, 0.75, 0.25)
+    schein.add_color_stop_rgba(1, 1, 0.95, 0.75, 0)
+    c.set_source(schein)
+    c.arc(mx, my - 40, 300, 0, 2 * math.pi)
+    c.fill()
+    mond(c, mx, my - 40, 120, 1.0, 1.0)
+    cavadee(c, mx, my + 120, 480, 1.0, 1.0, 1.0, federn=1.0)
+    fl.flush()
+    return Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
+
+
+_SERIE = {'de': 'Feiertage auf Mauritius', 'en': 'Public holidays in Mauritius', 'fr': 'Les jours fériés à Maurice'}
+YOUTUBE = {
+    'de': {
+        'datei': STAMM,
+        'titel': 'Thaipoosam Cavadee: das Fest der Tamilen auf Mauritius #Shorts | Gazet Morisyen erklärt',
+        'text': ('Thaipoosam Cavadee, das wichtigste Fest der Tamilen auf Mauritius: zehn Tage Fasten, der '
+                 'geschmückte Cavadee, die Prozession barfuß vom Fluss zum Tempel und die Milch für Murugan. '
+                 'Dazu Geschichte, Zahlen und was am Feiertag gilt.\n\n'
+                 f'Reihe „{_SERIE["de"]}“. Alle Feiertage, Termine und Quellen im Dossier (Stand: 27.12.2026):\n'
+                 f'{DOSSIER_URL}'),
+        'quellen': 'Quellen',
+        'foto': '',
+        'ki': ('Hinweis: Die Sprecherstimme ist synthetisch (ElevenLabs, Stimme „Helmut“). Grafiken und Animationen: '
+               'Gazet Morisyen.'),
+        'tags': ['Mauritius', 'Thaipoosam', 'Cavadee', 'Thaipusam', 'Tamilen', 'Feiertage', 'Shorts',
+                 'Gazet Morisyen'],
+        'untertitel': 'Deutsch',
+    },
+    'en': {
+        'datei': f'{STAMM}-en',
+        'titel': 'Thaipoosam Cavadee: the Tamil festival in Mauritius #Shorts | Gazet Morisyen explains',
+        'text': ('Thaipoosam Cavadee, the most important festival of the Tamils in Mauritius: ten days of fasting, '
+                 'the decorated cavadee, the barefoot procession from the river to the temple and the milk for '
+                 'Murugan. Plus history, figures and what applies on the public holiday.\n\n'
+                 f'Series "{_SERIE["en"]}". All public holidays, dates and sources in our explainer '
+                 f'(as of 27 December 2026):\n{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': '',
+        'ki': 'Note: the narration uses a synthetic voice (Piper, voice "Cori"). Graphics and animation: Gazet Morisyen.',
+        'tags': ['Mauritius', 'Thaipoosam', 'Cavadee', 'Thaipusam', 'Tamil', 'public holidays', 'Shorts',
+                 'Gazet Morisyen'],
+        'untertitel': 'English',
+    },
+    'fr': {
+        'datei': f'{STAMM}-fr',
+        'titel': 'Thaipoosam Cavadee : la fête des Tamouls à Maurice #Shorts | Gazet Morisyen explique',
+        'text': ('Thaipoosam Cavadee, la fête la plus importante des Tamouls à Maurice : dix jours de jeûne, le '
+                 'cavadee décoré, la procession pieds nus de la rivière au temple et le lait pour Muruga. Avec '
+                 "l'histoire, les chiffres et ce qui s'applique ce jour férié."
+                 f'\n\nSérie « {_SERIE["fr"]} ». Tous les jours fériés, dates et sources dans notre dossier '
+                 f'(situation au 27 décembre 2026) :\n{DOSSIER_URL}'),
+        'quellen': 'Sources',
+        'foto': '',
+        'ki': 'Remarque : la voix est synthétique (Piper, voix « SIWIS »). Graphiques et animations : Gazet Morisyen.',
+        'tags': ['Maurice', 'Thaipoosam', 'Cavadee', 'Thaipusam', 'Tamouls', 'jours fériés', 'Shorts',
+                 'Gazet Morisyen'],
+        'untertitel': 'Français',
+    },
+}
