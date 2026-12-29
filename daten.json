@@ -77,7 +77,7 @@
      "zeit": "2026-12-29T17:30:00+04:00",
      "nurDatum": false,
      "titel": "Mauritius führt 68 Prozent weniger Feuerwerk ein",
-     "text": "Vor Silvester kommt deutlich weniger Feuerwerk nach Mauritius. Von Januar bis November 2026 waren es 242,6 Tonnen Knaller und anderes Feuerwerk. 2025 waren es 763,4 Tonnen. Das ist ein Rückgang um 68 Prozent. Warum das so ist, ist bisher nicht bekannt.",
+     "text": "Vor Silvester kommt deutlich weniger Feuerwerk nach Mauritius. Von Januar bis November 2026 waren es 242,6 Tonnen Knaller und anderes Feuerwerk. 2025 waren es 763,4 Tonnen. Das ist ein Rückgang um 68 Prozent.",
      "quellen": [
       {
        "name": "Défi Media",
@@ -87,36 +87,33 @@
      "i18n": {
       "fr": {
        "titel": "Feux d’artifice : 68 % d’importations en moins",
-       "text": "Avant le Nouvel An, Maurice importe nettement moins de feux d’artifice. De janvier à novembre 2026, 242,6 tonnes de pétards et de feux d’artifice sont arrivées dans le pays. En 2025, il y en avait 763,4 tonnes. C’est une baisse de 68 %. On n’en connaît pas encore les raisons."
+       "text": "Avant le Nouvel An, Maurice importe nettement moins de feux d’artifice. De janvier à novembre 2026, 242,6 tonnes de pétards et de feux d’artifice sont arrivées dans le pays. En 2025, il y en avait 763,4 tonnes. C’est une baisse de 68 %."
       },
       "en": {
        "titel": "Mauritius imports 68% fewer fireworks",
-       "text": "Ahead of New Year, far fewer fireworks are being brought into Mauritius. From January to November 2026, 242.6 tonnes of firecrackers and other fireworks were imported. In 2025 the figure was 763.4 tonnes. That is a drop of 68%. The reasons are not yet known."
+       "text": "Ahead of New Year, far fewer fireworks are being brought into Mauritius. From January to November 2026, 242.6 tonnes of firecrackers and other fireworks were imported. In 2025 the figure was 763.4 tonnes. That is a drop of 68%."
       }
      },
      "sendung": {
       "de": {
-       "sprechtext": "Mauritius hat in diesem Jahr viel weniger Feuerwerk eingeführt. Bis November waren es rund 243 Tonnen. Im Jahr davor kamen noch mehr als 760 Tonnen ins Land. Warum die Menge so stark gesunken ist, ist bisher nicht bekannt.",
+       "sprechtext": "Mauritius hat in diesem Jahr viel weniger Feuerwerk eingeführt. Bis November waren es rund 243 Tonnen. Im Jahr davor kamen noch mehr als 760 Tonnen ins Land. Das ist ein Rückgang um 68 Prozent.",
        "stichpunkte": [
         "Rückgang um 68 %",
-        "Zahlen von Januar bis November 2026",
-        "Gründe bisher nicht bekannt"
+        "Zahlen von Januar bis November 2026"
        ]
       },
       "fr": {
-       "sprechtext": "Maurice a importé beaucoup moins de feux d’artifice cette année. Jusqu’en novembre, il y en avait environ 243 tonnes. L’année précédente, plus de 760 tonnes étaient entrées dans le pays. On ne connaît pas encore les raisons de cette forte baisse.",
+       "sprechtext": "Maurice a importé beaucoup moins de feux d’artifice cette année. Jusqu’en novembre, il y en avait environ 243 tonnes. L’année précédente, plus de 760 tonnes étaient entrées dans le pays. C’est une baisse de 68 pour cent.",
        "stichpunkte": [
         "Baisse de 68 %",
-        "Chiffres de janvier à novembre 2026",
-        "Raisons pas encore connues"
+        "Chiffres de janvier à novembre 2026"
        ]
       },
       "en": {
-       "sprechtext": "Mauritius has imported far fewer fireworks this year. By November the total was about 243 tonnes. The year before, more than 760 tonnes entered the country. It is not yet known why the amount has fallen so sharply.",
+       "sprechtext": "Mauritius has imported far fewer fireworks this year. By November the total was about 243 tonnes. The year before, more than 760 tonnes entered the country. That is a drop of 68 per cent.",
        "stichpunkte": [
         "Drop of 68%",
-        "Figures from January to November 2026",
-        "Reasons not yet known"
+        "Figures from January to November 2026"
        ]
       }
      },
