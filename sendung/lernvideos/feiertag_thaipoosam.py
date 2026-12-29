@@ -14,7 +14,8 @@ from PIL import Image, ImageDraw
 
 import erzeuge_sendung as es
 import lernvideo as lv
-from lernvideo import HELL, L, ROT, Szene, T, WEISS, leinwand, phase, runde_box, text, zu_pil
+from lernvideo import GRAU, HELL, L, ROT, Szene, T, WEISS, leinwand, phase, runde_box, text, zu_pil
+from lernvideos.feiertag_neujahr import blatt_text, figur, gebaeude, kalenderblatt, schloss
 
 STAMM = 'lernvideo-feiertag-thaipoosam'
 STAND_DATUM = dt.date(2026, 12, 27)
@@ -389,6 +390,313 @@ def szene_tragen(t: float, s: Szene) -> Image.Image:
     return bild
 
 
+WASSER = (0.3, 0.6, 0.9)
+
+
+def pilger(c: cairo.Context, x: float, y: float, gr: float, a: float) -> None:
+    """Pilger mit kleinem Cavadee-Bogen über den Schultern."""
+    if a <= 0:
+        return
+    figur(c, x, y, gr, AKZENT, a)
+    c.set_source_rgba(*HOLZ, a)
+    c.set_line_width(gr * 0.14)
+    c.arc(x, y - gr * 0.05, gr * 0.8, math.pi * 1.05, math.pi * 1.95)
+    c.stroke()
+    for k in range(5):
+        w = math.pi * (1.1 + 0.2 * k)
+        c.set_source_rgba(*BLUMEN[k % 4], a)
+        c.arc(x + math.cos(w) * gr * 0.8, y - gr * 0.05 + math.sin(w) * gr * 0.8, gr * 0.1, 0, 2 * math.pi)
+        c.fill()
+
+
+def fluss(c: cairo.Context, x: float, y: float, b: float, h: float, t: float, a: float) -> None:
+    if a <= 0:
+        return
+    c.set_source_rgba(*WASSER, 0.35 * a)
+    runde_box(c, x, y, b, h, 30)
+    c.fill()
+    c.set_source_rgba(*WASSER, a)
+    c.set_line_width(5)
+    for k in range(5):
+        yy = y + 40 + k * (h - 80) / 4
+        c.move_to(x + 20, yy)
+        for j in range(1, 21):
+            u = j / 20
+            c.line_to(x + 20 + (b - 40) * u, yy + 7 * math.sin(u * 9 + t * 3 + k))
+        c.stroke()
+
+
+def szene_prozession(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    fluss(c, MITTE - 440, 760, 150, 380, t, phase(t, T(s, 2.04), 0.5))  # „Fluss“
+    tempel(c, MITTE + 330, 1060, 220, phase(t, 0.2, 0.5))
+    weg = phase(t, T(s, 2.58), 0.5)  # „ziehen“
+    c.set_source_rgba(1, 1, 1, 0.25 * weg)
+    runde_box(c, MITTE - 280, 1050, 500, 16, 8)
+    c.fill()
+    for k in range(9):  # Menschen am Wegrand
+        figur(c, MITTE - 250 + k * 56, 1180, 22, GRAU, 0.8 * phase(t, T(s, 2.58) + 0.4 + k * 0.05, 0.4))
+    for k in range(4):  # Pilger vom Fluss zum Tempel
+        p = glatt(phase(t, T(s, 2.58) + k * 0.45, 3.0))
+        if p > 0:
+            pilger(c, MITTE - 250 + p * (430 - k * 105), 1000, 36, min(1.0, p * 6))
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 300), L('Am Festtag'), es.titel_schrift(80), anker='ma', deckkraft=phase(t, T(s, 0.78), 0.5))
+    text(bild, (MITTE - 365, 1170), L('Bad im Fluss').upper(), es.mono(24, True), es.HELLBLAU, 'ma',
+         phase(t, T(s, 2.04), 0.5))
+    text(bild, (MITTE + 330, 1090), L('Tempel').upper(), es.mono(24, True), es.HELLBLAU, 'ma',
+         phase(t, T(s, 5.0), 0.5))  # „Tempel“
+    text(bild, (MITTE, 430), L('barfuß'), es.titel_schrift(56), AKZENT_PIL, 'ma', phase(t, T(s, 2.86), 0.5))
+    text(bild, (MITTE, 520), L('oft schweigend'), es.text_schrift(44), es.WEISS, 'ma', phase(t, T(s, 4.06), 0.5))
+    return bild
+
+
+def szene_milch(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    weg = 1 - phase(t, T(s, 4.4), 0.5)  # „Am Tempel“
+    for k, dx in enumerate((-200, 0, 200)):
+        vel(c, MITTE + dx, 1000, 380, phase(t, T(s, 2.68) + k * 0.15, 0.8), weg)  # „kleinen Lanzen“
+    st = phase(t, T(s, 4.6), 0.6)  # „Tempel“
+    if st > 0:
+        c.set_source_rgba(*HELL, 0.35 * st)
+        runde_box(c, MITTE - 150, 1150, 300, 50, 12)
+        c.fill()
+        figur(c, MITTE, 1025, 140, (0.85, 0.65, 0.25), st)
+    kipp = phase(t, T(s, 5.18), 0.6)  # „Milch“
+    kx, ky, kg, w = MITTE - 200, 650, 46, 1.3 * glatt(kipp)
+    c.save()
+    c.translate(kx, ky)
+    c.rotate(w)
+    krug(c, 0, 0, kg, st)
+    c.restore()
+    fluss_p = phase(t, T(s, 5.62), 0.9)  # „über“
+    if fluss_p > 0:
+        mx, my = kx + 1.5 * kg * math.sin(w), ky - 1.5 * kg * math.cos(w)
+        zx, zy = MITTE, 885
+        c.set_source_rgba(*MILCH, 0.95 * st)
+        c.set_line_width(14)
+        c.set_line_cap(cairo.LINE_CAP_ROUND)
+        n = 30
+        for j in range(int(n * fluss_p) + 1):
+            u = j / n
+            x = (1 - u) ** 2 * mx + 2 * (1 - u) * u * (zx - 40) + u * u * zx
+            y = (1 - u) ** 2 * my + 2 * (1 - u) * u * (my - 60) + u * u * zy
+            if j == 0:
+                c.move_to(x, y)
+            else:
+                c.line_to(x, y)
+        c.stroke()
+        ueber = phase(t, T(s, 6.34), 0.8)  # Milch läuft über die Statue („Statue“)
+        if ueber > 0:
+            c.set_source_rgba(*MILCH, 0.85 * ueber * st)
+            c.arc(MITTE, 945, 50, math.pi, 2 * math.pi)
+            c.fill()
+            for dx in (-70, -25, 25, 70):
+                runde_box(c, MITTE + dx - 7, 1000, 14, 120 * ueber, 7)
+                c.fill()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 300), L('Manche durchstechen'), es.titel_schrift(64), anker='ma',
+         deckkraft=phase(t, T(s, 1.04), 0.5) * weg)
+    text(bild, (MITTE, 395), L('Zunge und Körper mit kleinen Lanzen'), es.text_schrift(44), es.HELLBLAU, 'ma',
+         phase(t, T(s, 1.6), 0.5) * weg)  # „Zunge“
+    text(bild, (MITTE, 300), L('Am Tempel'), es.titel_schrift(80), anker='ma', deckkraft=st)
+    text(bild, (MITTE, 1260), L('Milch über Murugans Statue'), es.text_schrift(46), es.WEISS, 'ma',
+         phase(t, T(s, 6.34), 0.5))  # „Statue“
+    return bild
+
+
+def szene_montagne(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    tempel(c, MITTE, 1060, 460, phase(t, 0.0, 0.6))
+    start = T(s, 1.2)  # „Prozession“
+    an = phase(t, start, 0.6)
+    if an > 0:
+        for i in range(36):
+            seite = -1 if i % 2 else 1
+            p = ((t - start) * 0.32 + i / 36) % 1.0
+            x0, y0 = MITTE + seite * 540, 1150
+            x1, y1 = MITTE + seite * 30, 1045
+            x = (1 - p) ** 2 * x0 + 2 * (1 - p) * p * (MITTE + seite * 300) + p * p * x1
+            y = (1 - p) ** 2 * y0 + 2 * (1 - p) * p * 1050 + p * p * y1
+            c.set_source_rgba(*(AKZENT if i % 3 else WEISS), an * min(1.0, (1 - p) * 5))
+            c.arc(x, y, 11, 0, 2 * math.pi)
+            c.fill()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 300), L('Die größte Prozession'), es.titel_schrift(64), anker='ma',
+         deckkraft=phase(t, T(s, 0.78), 0.5))
+    text(bild, (MITTE, 1210), 'Kovil Montagne', es.titel_schrift(76), AKZENT_PIL, 'ma', phase(t, T(s, 2.06), 0.5))
+    return bild
+
+
+def schiff(c: cairo.Context, x: float, y: float, gr: float, a: float) -> None:
+    if a <= 0:
+        return
+    c.set_source_rgba(*WEISS, a)
+    c.move_to(x - gr, y)
+    c.line_to(x + gr, y)
+    c.line_to(x + gr * 0.7, y + gr * 0.4)
+    c.line_to(x - gr * 0.7, y + gr * 0.4)
+    c.close_path()
+    c.fill()
+    c.set_line_width(4)
+    c.move_to(x, y)
+    c.line_to(x, y - gr * 1.2)
+    c.stroke()
+    c.set_source_rgba(*HELL, a)
+    c.move_to(x + 4, y - gr * 1.15)
+    c.line_to(x + gr * 0.75, y - gr * 0.2)
+    c.line_to(x + 4, y - gr * 0.2)
+    c.close_path()
+    c.fill()
+
+
+INDIEN = [(0, 0), (60, -20), (120, 10), (170, 70), (130, 150), (95, 240), (70, 300), (40, 230), (10, 140), (-20, 60)]
+
+
+def szene_geschichte(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    ix, iy = MITTE - 380, 440
+    karte = phase(t, 0.0, 0.6)
+    c.set_source_rgba(*GRAU, 0.6 * karte)
+    c.move_to(ix + INDIEN[0][0], iy + INDIEN[0][1])
+    for x, y in INDIEN[1:]:
+        c.line_to(ix + x, iy + y)
+    c.close_path()
+    c.fill()
+    madras = phase(t, T(s, 8.4), 0.5)  # „Region Madras“
+    c.set_source_rgba(*AKZENT, madras)
+    c.arc(ix + 120, iy + 175, 16, 0, 2 * math.pi)
+    c.fill()
+    mx, my = MITTE + 300, 760
+    c.set_source_rgba(*BLATT, karte)
+    c.arc(mx, my, 24, 0, 2 * math.pi)
+    c.fill()
+    fahrt = glatt(phase(t, T(s, 1.02), T(s, 3.42) - T(s, 1.02)))  # „Tamilen“ … „Vertragsarbeiter“
+    sx0, sy0 = ix + 130, iy + 300
+    c.set_source_rgba(1, 1, 1, 0.5 * karte)
+    c.set_line_width(3)
+    c.set_dash([10, 10])
+    c.move_to(sx0, sy0)
+    c.curve_to(sx0 + 150, sy0 + 150, mx - 200, my + 20, mx - 40, my)
+    c.stroke()
+    c.set_dash([])
+    u = fahrt
+    bx = (1 - u) ** 3 * sx0 + 3 * (1 - u) ** 2 * u * (sx0 + 150) + 3 * (1 - u) * u * u * (mx - 200) + u ** 3 * (mx - 40)
+    by = (1 - u) ** 3 * sy0 + 3 * (1 - u) ** 2 * u * (sy0 + 150) + 3 * (1 - u) * u * u * (my + 20) + u ** 3 * my
+    schiff(c, bx, by - 10, 34, phase(t, T(s, 1.02), 0.4))
+    viertel = phase(t, T(s, 5.28), 0.5)  # „Ein Viertel“
+    px, py, r = MITTE, 1120, 150
+    if viertel > 0:
+        c.set_source_rgba(*GRAU, 0.5 * viertel)
+        c.arc(px, py, r, 0, 2 * math.pi)
+        c.fill()
+        q = glatt(phase(t, T(s, 5.46), 0.8))
+        if q > 0:
+            c.set_source_rgba(*AKZENT, viertel)
+            c.move_to(px, py)
+            c.arc(px, py, r, -math.pi / 2, -math.pi / 2 + math.pi / 2 * q)
+            c.close_path()
+            c.fill()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 280), L('ab 1835'), es.titel_schrift(96), AKZENT_PIL, 'ma', phase(t, T(s, 2.04), 0.5))
+    text(bild, (ix + 75, iy + 330), L('Indien').upper(), es.mono(24, True), es.HELLBLAU, 'ma', karte)
+    text(bild, (mx, my + 40), 'Mauritius'.upper(), es.mono(24, True), es.HELLBLAU, 'ma', karte)
+    text(bild, (MITTE, 860), L('als Vertragsarbeiter'), es.titel_schrift(52), anker='ma',
+         deckkraft=phase(t, T(s, 3.42), 0.5))
+    text(bild, (px + 85, py - 75), '¼', es.titel_schrift(64), es.NAVY, 'mm', phase(t, T(s, 5.46) + 0.5, 0.4))
+    text(bild, (MITTE, 1300), L('aus der Region Madras'), es.titel_schrift(52), AKZENT_PIL, 'ma', madras)
+    text(bild, (MITTE, 1375), L('aller indischen Vertragsarbeiter').upper(), es.mono(26, True), es.WEISS, 'ma',
+         phase(t, T(s, 6.06), 0.5))  # „indischen“
+    return bild
+
+
+def szene_zahl(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    zaehl = glatt(phase(t, T(s, 2.6), T(s, 3.82) - T(s, 2.6)))  # „64“ … „Menschen“
+    x0, y0, z = MITTE - 4 * 80, 620, 80
+    for i in range(64):
+        a = glatt(zaehl * 1.3 - i / 64 * 0.3)
+        figur(c, x0 + (i % 8) * z + z / 2, y0 + (i // 8) * z + z / 2, 30, AKZENT, a)
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 250), L('Volkszählung 2022').upper(), es.mono(32, True), es.HELLBLAU, 'ma',
+         phase(t, T(s, 0.5), 0.5))
+    if zaehl > 0:
+        text(bild, (MITTE, 310), lv.zahl_de(round(64 * zaehl) * 1000, 0), es.titel_schrift(150), AKZENT_PIL, 'ma',
+             phase(t, T(s, 2.6), 0.3))
+    zentriert(bild, 500, L('Religion: „Tamil“ oder „Tamil Hindu“'), es.text_schrift(42), es.WEISS,
+              phase(t, T(s, 4.18), 0.5), breite=880)  # „Tamil“
+    text(bild, (MITTE, 1300), L('1 Figur = 1.000 Menschen').upper(), es.mono(26, True), es.HELLBLAU, 'ma',
+         phase(t, T(s, 3.82), 0.5))
+    return bild
+
+
+WORT_GEBAEUDE = (1.56, 2.28, 2.74)  # „Behörden“, „Schulen“, „Bankfilialen“
+
+
+def szene_geschlossen(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    arten = (('amt', 'Behörden'), ('schule', 'Schulen'), ('bank', 'Bankfilialen'))
+    xs = (MITTE - 290, MITTE, MITTE + 290)
+    for i, (art, _) in enumerate(arten):
+        gebaeude(c, art, xs[i], 680, phase(t, T(s, WORT_GEBAEUDE[i]), 0.5))
+        schloss(c, xs[i] + 80, 500, phase(t, T(s, 3.64) + i * 0.2, 0.4))  # „geschlossen“
+    zwei = phase(t, T(s, 5.12), 0.6)  # „Wer arbeiten muss …“
+    for k in range(6):
+        for j, x in enumerate((MITTE - 90, MITTE + 90)):
+            h = phase(t, T(s, 6.26) + j * 0.5 + k * 0.06, 0.25)  # „bekommt“
+            if h > 0:
+                for fuellen in (True, False):
+                    c.save()
+                    c.translate(x, 1220 - k * 34)
+                    c.scale(1, 0.32)
+                    c.arc(0, 0, 72, 0, 2 * math.pi)
+                    c.restore()
+                    if fuellen:
+                        c.set_source_rgba(*AKZENT, h * zwei)
+                        c.fill()
+                    else:
+                        c.set_source_rgba(0.55, 0.4, 0.1, h * zwei)
+                        c.set_line_width(2)
+                        c.stroke()
+    bild = zu_pil(fl)
+    text(bild, (MITTE, 330), L('Am Feiertag geschlossen'), es.titel_schrift(56), anker='ma',
+         deckkraft=phase(t, T(s, 0.8), 0.5))  # „Feiertag“
+    for i, (_, name) in enumerate(arten):
+        text(bild, (xs[i], 720), L(name), es.mono(28, True), es.HELLBLAU, 'ma', phase(t, T(s, WORT_GEBAEUDE[i]), 0.5))
+    text(bild, (MITTE, 860), L('Arbeit am Feiertag'), es.titel_schrift(56), anker='ma', deckkraft=zwei)
+    text(bild, (MITTE + 210, 1040), '2×', es.titel_schrift(110), AKZENT_PIL, 'la', phase(t, T(s, 7.32), 0.5))
+    text(bild, (MITTE, 1290), L('mindestens doppelter Lohn'), es.text_schrift(48), es.WEISS, 'ma',
+         phase(t, T(s, 7.32), 0.5))  # „doppelten“
+    return bild
+
+
+def szene_termin(t: float, s: Szene) -> Image.Image:
+    fl, c = leinwand()
+    weg = 1 - phase(t, T(s, 5.82), 0.6)  # Schlusskarte, „Alle Feiertage …“
+    x, y, b, h = MITTE - 230, 560, 460, 520
+    a = phase(t, T(s, 0.92), 0.5) * weg  # „2027“
+    kalenderblatt(c, x, y, b, h, a, kreis=phase(t, T(s, 3.58), 0.8))  # „22.“
+    schluss = phase(t, T(s, 5.82), 0.7)
+    if schluss > 0:
+        c.set_source_rgba(*AKZENT, schluss)
+        runde_box(c, MITTE - 60, 1180, 120, 10, 5)
+        c.fill()
+    bild = zu_pil(fl)
+    if a > 0:
+        blatt_text(bild, x, y, b, h, '22', L('Januar'), a)
+    text(bild, (MITTE, 300), L('Thaipoosam Cavadee 2027'), es.titel_schrift(60), anker='ma', deckkraft=a)
+    text(bild, (MITTE, 1140), L('Freitag'), es.titel_schrift(72), AKZENT_PIL, 'ma',
+         phase(t, T(s, 2.62), 0.5) * weg)  # „Freitag“
+    if schluss > 0:  # Schlusskarte: Logo, Adresse, Dossier mit Stand
+        logo = es.logo_weiss(220, round(schluss, 2))
+        bild.paste(logo, (MITTE - 110, 560), logo)
+        text(bild, (MITTE, 860), 'gazet.morisyen.de', es.titel_schrift(76), anker='ma', deckkraft=schluss)
+        text(bild, (MITTE, 980), L('Dossier Feiertage auf Mauritius'), es.text_schrift(44), es.HELLBLAU, 'ma',
+             schluss)
+        text(bild, (MITTE, 1060), L('Stand: 27.12.2026').upper(), es.mono(28, True), AKZENT_PIL, 'ma', schluss)
+    return bild
+
+
 SZENEN = [
     Szene(1, 'Thaipoosam Cavadee, das wichtigste Fest der Tamilen auf Mauritius.', '', szene_titel),
     Szene(2, 'Es feiert den Sieg des Gottes Murugan über den Dämon Surapadman.', 'Dossier Feiertage', szene_murugan),
@@ -398,18 +706,18 @@ SZENEN = [
              'Boden.', 'Le Mauricien', szene_fahne),
     Szene(5, 'Sie tragen den Cavadee, einen geschmückten Bogen aus Holz und Bambus, und bitten Murugan um Hilfe, '
              'oft für kranke Angehörige.', 'Le Mauricien', szene_tragen),
-    Szene(6, 'Am Festtag baden sie im Fluss und ziehen barfuß, oft schweigend, zum Tempel.', 'Defimedia', platzhalter),
+    Szene(6, 'Am Festtag baden sie im Fluss und ziehen barfuß, oft schweigend, zum Tempel.', 'Defimedia', szene_prozession),
     Szene(7, 'Manche durchstechen Zunge und Körper mit kleinen Lanzen. Am Tempel wird Milch über Murugans Statue '
-             'gegossen.', 'Le Mauricien', platzhalter),
-    Szene(8, 'Die größte Prozession führt zum Kovil Montagne.', 'Dossier Feiertage', platzhalter),
+             'gegossen.', 'Le Mauricien', szene_milch),
+    Szene(8, 'Die größte Prozession führt zum Kovil Montagne.', 'Dossier Feiertage', szene_montagne),
     Szene(9, 'Die meisten Tamilen kamen nach 1835 als Vertragsarbeiter. Ein Viertel aller indischen '
-             'Vertragsarbeiter kam aus der Region Madras.', 'Dossier Feiertage', platzhalter),
+             'Vertragsarbeiter kam aus der Region Madras.', 'Dossier Feiertage', szene_geschichte),
     Szene(10, '2022 gaben rund 64.000 Menschen Tamil oder Tamil Hindu als Religion an.',
-          'Statistics Mauritius, Volkszählung 2022', platzhalter),
+          'Statistics Mauritius, Volkszählung 2022', szene_zahl),
     Szene(11, 'Am Feiertag haben Behörden, Schulen und Bankfilialen geschlossen. Wer arbeiten muss, bekommt '
-              'mindestens den doppelten Lohn.', "Workers' Rights Act 2019", platzhalter, pause_nach=1.2),
+              'mindestens den doppelten Lohn.', "Workers' Rights Act 2019", szene_geschlossen, pause_nach=1.2),
     Szene(12, '2027 fällt das Fest auf Freitag, den 22. Januar. Alle Feiertage finden Sie im Dossier auf '
-              'gazet.morisyen.de.', 'Büro des Premierministers', platzhalter, pause_nach=1.4),
+              'gazet.morisyen.de.', 'Büro des Premierministers', szene_termin, pause_nach=1.4),
 ]
 
 # Sprecherstimme Deutsch wie beim Neujahr-Short: ElevenLabs „Helmut – Clear and Confident“; EN/FR Piper.
