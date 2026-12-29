@@ -1,8 +1,249 @@
 {
  "schema": 1,
- "stand": "2026-12-28T21:37:00+04:00",
- "laeufe": 190,
+ "stand": "2026-12-29T06:07:00+04:00",
+ "laeufe": 191,
  "topics": [
+  {
+   "id": "cavadee-vorbereitung-2027",
+   "rubrik": "alltag",
+   "titel": "Thaipoosam Cavadee: Behörden bereiten das Fest vor",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T20:26:24+04:00",
+   "aktualisiert": "2026-12-28T20:26:24+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-28T20:26:24+04:00",
+     "nurDatum": false,
+     "titel": "Thaipoosam Cavadee: Behörden bereiten das Fest vor",
+     "text": "Behörden, Gemeinden, Polizei, Feuerwehr und der Stromversorger CEB haben am 28. Dezember in Port-Louis über das Fest Thaipoosam Cavadee beraten. Unter anderem sollen Flussufer gereinigt und Abfälle eingesammelt werden.\n\nDie Sitzung leitete der Junior Minister für Kommunen, Fawzi Allymun. Für das Fest Maha Shivaratree ist ein eigenes Treffen geplant.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/thaipoosam-cavadee-2027-une-reunion-pour-passer-en-revue-les-travaux-preparatoires/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Thaipoosam Cavadee : les autorités préparent la fête",
+       "text": "Autorités, collectivités, police, pompiers et le fournisseur d’électricité CEB se sont réunis le 28 décembre à Port-Louis pour préparer le Thaipoosam Cavadee. Il s’agit notamment de nettoyer les berges et de ramasser les déchets.\n\nLa réunion était présidée par le Junior Minister aux Collectivités locales, Fawzi Allymun. Une réunion séparée est prévue pour Maha Shivaratree."
+      },
+      "en": {
+       "titel": "Thaipoosam Cavadee: authorities prepare for the festival",
+       "text": "Authorities, councils, police, fire services and the power company CEB met in Port-Louis on 28 December to prepare for Thaipoosam Cavadee. Plans include cleaning river banks and collecting rubbish.\n\nThe meeting was chaired by the Junior Minister for Local Government, Fawzi Allymun. A separate meeting is planned for Maha Shivaratree."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius laufen die Vorbereitungen für das Fest Thaipoosam Cavadee. Behörden, Polizei und Feuerwehr haben sich in Port-Louis abgestimmt. Flussufer sollen gereinigt und Abfälle eingesammelt werden. Für Maha Shivaratree gibt es ein eigenes Treffen.",
+       "stichpunkte": [
+        "Treffen am 28. Dezember in Port-Louis",
+        "Flussufer werden gereinigt",
+        "Eigenes Treffen für Maha Shivaratree"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les préparatifs du Thaipoosam Cavadee avancent à Maurice. Autorités, police et pompiers se sont concertés à Port-Louis. Les berges seront nettoyées et les déchets ramassés. Une réunion distincte sera consacrée à Maha Shivaratree.",
+       "stichpunkte": [
+        "Réunion le 28 décembre à Port-Louis",
+        "Nettoyage des berges prévu",
+        "Réunion séparée pour Maha Shivaratree"
+       ]
+      },
+      "en": {
+       "sprechtext": "Preparations for the Thaipoosam Cavadee festival are under way in Mauritius. Authorities, police and fire services met in Port-Louis. River banks are to be cleaned and rubbish collected. A separate meeting will deal with Maha Shivaratree.",
+       "stichpunkte": [
+        "Meeting on 28 December in Port-Louis",
+        "River banks to be cleaned",
+        "Separate meeting for Maha Shivaratree"
+       ]
+      }
+     }
+    }
+   ],
+   "dossier": "feiertage"
+  },
+  {
+   "id": "cannabis-drei-funde-dezember-2026",
+   "rubrik": "justiz",
+   "titel": "Polizei findet 110 Cannabispflanzen an drei Orten",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T20:19:11+04:00",
+   "aktualisiert": "2026-12-28T20:19:11+04:00",
+   "ort": "Curepipe",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-28T20:19:11+04:00",
+     "nurDatum": false,
+     "titel": "Polizei findet 110 Cannabispflanzen an drei Orten",
+     "text": "Die Drogenpolizei ADSU hat am Sonntag, 27. Dezember, 110 Cannabispflanzen ausgerissen. Die meisten, 87 Stück, wuchsen in einem Waldstück in Forest-Side. Auf zwei verlassenen Grundstücken in Mont-Choisy und Solitude fanden die Beamten weitere 18 und 5 Pflanzen.\n\nWer sie angebaut hat, ist nicht bekannt. Die Ermittlungen laufen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/mont-choisy-forest-side-et-solitude-110-plantes-de-cannabis-deracinees-lors-de-trois-operations-de-ladsu/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La police arrache 110 plants de cannabis à trois endroits",
+       "text": "La brigade antidrogue ADSU a arraché 110 plants de cannabis le dimanche 27 décembre. La plupart, soit 87, poussaient dans une zone boisée de Forest-Side. Sur deux terrains abandonnés, à Mont-Choisy et à Solitude, les agents en ont trouvé 18 et 5 autres.\n\nOn ignore qui les cultivait. L’enquête suit son cours."
+      },
+      "en": {
+       "titel": "Police uproot 110 cannabis plants at three sites",
+       "text": "The anti-drug unit ADSU uprooted 110 cannabis plants on Sunday 27 December. Most of them, 87, were growing in woodland in Forest-Side. Officers found another 18 and 5 plants on two abandoned plots in Mont-Choisy and Solitude.\n\nIt is not known who grew them. Investigations continue."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Drogenpolizei hat auf Mauritius an drei Orten Cannabis gefunden. Insgesamt riss sie 110 Pflanzen aus. Die meisten standen in einem Waldstück in Forest-Side. Wem sie gehörten, ist noch unklar.",
+       "stichpunkte": [
+        "Forest-Side: 87 Pflanzen im Wald",
+        "Mont-Choisy: 18, Solitude: 5",
+        "Anbauer noch nicht bekannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La brigade antidrogue a trouvé du cannabis à trois endroits de Maurice. Au total, elle a arraché 110 plants. La plupart se trouvaient dans une zone boisée à Forest-Side. On ne sait pas encore à qui ils appartenaient.",
+       "stichpunkte": [
+        "Forest-Side : 87 plants dans un bois",
+        "Mont-Choisy : 18, Solitude : 5",
+        "Cultivateurs encore inconnus"
+       ]
+      },
+      "en": {
+       "sprechtext": "The anti-drug unit has found cannabis at three sites in Mauritius. It uprooted 110 plants in total. Most were in woodland in Forest-Side. It is not yet clear who they belonged to.",
+       "stichpunkte": [
+        "Forest-Side: 87 plants in woodland",
+        "Mont-Choisy: 18, Solitude: 5",
+        "Growers not yet identified"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "brand-ferienhaus-grand-baie",
+   "rubrik": "alltag",
+   "titel": "Grand-Baie: Zwei Frauen bei Küchenbrand schwer verletzt",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T15:53:35+04:00",
+   "aktualisiert": "2026-12-28T15:53:35+04:00",
+   "ort": "Grand-Baie",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-28T15:53:35+04:00",
+     "nurDatum": false,
+     "titel": "Grand-Baie: Zwei Frauen bei Küchenbrand schwer verletzt",
+     "text": "Bei einem Brand in einem Ferienhaus in Grand-Baie sind am 26. Dezember zwei Frauen schwer verletzt worden. Das Feuer brach in der Küche aus. Die beiden sprangen in den Pool.\n\nSie liegen im Krankenhaus von Candos, eine von ihnen auf der Intensivstation. Wie der Brand entstand, wird noch untersucht.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/grand-baie-une-femme-de-51-ans-et-sa-fille-de-19-ans-grievement-brulees-apres-quun-incendie-sest-declare-dans-la-cuisine/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Grand-Baie : deux femmes grièvement brûlées dans une cuisine",
+       "text": "Deux femmes ont été grièvement brûlées le 26 décembre dans l’incendie d’une maison de vacances à Grand-Baie. Le feu a pris dans la cuisine. Elles se sont jetées dans la piscine.\n\nElles sont hospitalisées à Candos, l’une d’elles en soins intensifs. Une enquête doit établir l’origine du feu."
+      },
+      "en": {
+       "titel": "Grand-Baie: two women badly burned in kitchen fire",
+       "text": "Two women were badly burned in a fire at a holiday home in Grand-Baie on 26 December. The fire broke out in the kitchen. They jumped into the pool.\n\nBoth are in hospital in Candos, one of them in intensive care. The cause of the fire is being investigated."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In einem Ferienhaus in Grand-Baie hat es in der Küche gebrannt. Zwei Frauen wurden dabei schwer verletzt. Sie retteten sich in den Pool. Beide werden im Krankenhaus von Candos behandelt. Die Brandursache ist noch unklar.",
+       "stichpunkte": [
+        "Feuer am 26. Dezember im Ferienhaus",
+        "Eine Frau liegt auf der Intensivstation",
+        "Brandursache wird untersucht"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un incendie s’est déclaré dans la cuisine d’une maison de vacances à Grand-Baie. Deux femmes ont été grièvement brûlées. Elles se sont réfugiées dans la piscine. Toutes deux sont soignées à l’hôpital de Candos. L’origine du feu reste inconnue.",
+       "stichpunkte": [
+        "Feu le 26 décembre dans une maison de vacances",
+        "L’une des femmes est en soins intensifs",
+        "Enquête ouverte sur l’origine du feu"
+       ]
+      },
+      "en": {
+       "sprechtext": "A fire broke out in the kitchen of a holiday home in Grand-Baie. Two women were badly burned. They took refuge in the pool. Both are being treated at Candos hospital. The cause of the fire is not yet known.",
+       "stichpunkte": [
+        "Fire on 26 December at a holiday home",
+        "One woman is in intensive care",
+        "Cause of the fire under investigation"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hochwasser-vorsorge-2026",
+   "rubrik": "umwelt",
+   "titel": "Vor der Regenzeit: Behörde ruft zu sauberen Abflüssen auf",
+   "status": "aktiv",
+   "erstellt": "2026-12-28T12:10:03+04:00",
+   "aktualisiert": "2026-12-28T12:10:03+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-28T12:10:03+04:00",
+     "nurDatum": false,
+     "titel": "Vor der Regenzeit: Behörde ruft zu sauberen Abflüssen auf",
+     "text": "Die Entwässerungsbehörde Land Drainage Authority bereitet das Land auf die Regenzeit vor. Eine Kampagne soll zeigen, wie sich Schäden durch Überschwemmungen verringern lassen.\n\nDie wichtigste Bitte: keinen Müll in Abflüsse, Flüsse oder Bäche werfen. Außerdem sollen sich alle informieren, welche Gefahren es in ihrem Wohnort gibt. Laut der Behörde müssen Ämter, Gemeinden und Bevölkerung dabei besser zusammenarbeiten.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/inondations-la-land-drainage-authority-lance-une-campagne-de-sensibilisation/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Avant les pluies : appel à garder les drains propres",
+       "text": "La Land Drainage Authority prépare le pays à la saison des pluies. Une campagne explique comment limiter les dégâts des inondations.\n\nPrincipale consigne : ne pas jeter de déchets dans les drains, les rivières ou les ruisseaux. Chacun est aussi invité à se renseigner sur les dangers dans sa localité. Selon l’organisme, les services publics, les collectivités et les habitants doivent mieux travailler ensemble."
+      },
+      "en": {
+       "titel": "Ahead of the rains: public urged to keep drains clear",
+       "text": "The Land Drainage Authority is preparing the country for the rainy season. A campaign explains how to limit flood damage.\n\nThe main request is not to throw rubbish into drains, rivers or streams. People are also asked to find out about the risks where they live. According to the authority, public bodies, local councils and residents need to work together more closely."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius beginnt bald die Regenzeit, und die Entwässerungsbehörde wirbt jetzt für Vorsorge. Müll in Abflüssen und Flüssen kann Überschwemmungen verschlimmern. Deshalb sollen alle sie sauber halten. Die Behörde rät auch, sich über Gefahren am eigenen Wohnort zu informieren.",
+       "stichpunkte": [
+        "Kampagne der Land Drainage Authority",
+        "Kein Müll in Abflüsse und Flüsse",
+        "Über Gefahren am Wohnort informieren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La saison des pluies approche à Maurice et la Land Drainage Authority appelle à la prévention. Les déchets dans les drains et les rivières peuvent aggraver les inondations. Chacun doit donc les garder propres. L’organisme conseille aussi de se renseigner sur les risques près de chez soi.",
+       "stichpunkte": [
+        "Campagne de la Land Drainage Authority",
+        "Pas de déchets dans les drains et rivières",
+        "S’informer sur les risques dans sa localité"
+       ]
+      },
+      "en": {
+       "sprechtext": "The rainy season is approaching in Mauritius, and the drainage authority is calling for precautions. Rubbish in drains and rivers can make flooding worse. Everyone is therefore asked to keep them clear. The authority also advises people to find out about risks where they live.",
+       "stichpunkte": [
+        "Campaign by the Land Drainage Authority",
+        "No rubbish in drains and rivers",
+        "Find out about risks where you live"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "dengue-studie-2026",
    "rubrik": "soziales",
@@ -2111,7 +2352,7 @@
    "id": "politik-rueckblick-2026",
    "rubrik": "politik",
    "titel": "Rückblick 2026: Bérenger verlässt die Regierung, neuer Oppositionsführer",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-26T05:00:00+04:00",
    "aktualisiert": "2026-12-26T05:00:00+04:00",
    "ort": "Mauritius",
@@ -4356,13 +4597,114 @@
   {
    "id": "arbeitslosigkeit-q3-2026",
    "rubrik": "wirtschaft",
-   "titel": "Arbeitslose: Drei Viertel haben Berufserfahrung, Arbeitswoche wird kürzer",
-   "status": "archiv",
+   "titel": "Jeder zweite Arbeitslose hat keinen SC-Abschluss",
+   "status": "aktiv",
    "erstellt": "2026-12-24T11:25:00+04:00",
-   "aktualisiert": "2026-12-25T05:00:00+04:00",
+   "aktualisiert": "2026-12-29T05:00:24+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-29T05:00:24+04:00",
+     "nurDatum": false,
+     "titel": "Jeder zweite Arbeitslose hat keinen SC-Abschluss",
+     "text": "Ohne Schulabschluss ist es auf Mauritius schwer, eine Stelle zu finden. 52 Prozent der Arbeitslosen haben kein School Certificate, das sind rund 16.200 Menschen. 3.300 von ihnen haben nicht einmal die Grundschulprüfung bestanden.\n\nAuch Jüngere haben es schwerer: 11.100 Menschen zwischen 16 und 24 Jahren waren von Juli bis September ohne Arbeit. Ihre Quote liegt bei 19 Prozent, im ganzen Land sind es 5,3 Prozent. 5.300 Arbeitslose suchen schon länger als ein Jahr. Die Zahlen stammen von Statistics Mauritius.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/marche-du-travail-les-jeunes-et-les-sans-diplome-restent-les-plus-vulnerables/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Un chômeur sur deux n’a pas le School Certificate",
+       "text": "Sans diplôme, il est difficile de trouver un emploi à Maurice. 52 % des chômeurs n’ont pas le School Certificate, soit environ 16 200 personnes. Parmi elles, 3 300 n’ont même pas réussi l’examen de fin de primaire.\n\nLes jeunes ont aussi plus de mal : 11 100 personnes de 16 à 24 ans étaient sans emploi de juillet à septembre. Leur taux de chômage est de 19 %, contre 5,3 % dans l’ensemble du pays. 5 300 chômeurs cherchent depuis plus d’un an. Ces chiffres proviennent de Statistics Mauritius."
+      },
+      "en": {
+       "titel": "Half of the unemployed have no School Certificate",
+       "text": "Finding a job in Mauritius is hard without school qualifications. Some 52% of the unemployed have no School Certificate, around 16,200 people. Of these, 3,300 did not even pass the primary school exam.\n\nYoung people also struggle: 11,100 people aged 16 to 24 were out of work from July to September. Their unemployment rate is 19%, compared with 5.3% nationwide. Some 5,300 have been looking for more than a year. The figures come from Statistics Mauritius."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mehr als die Hälfte der Arbeitslosen auf Mauritius hat kein School Certificate. Das zeigen Zahlen der Statistikbehörde. Auch junge Menschen finden schwerer eine Stelle. Bei ihnen liegt die Quote bei 19 Prozent. Zuvor war bekannt geworden, dass die Arbeitslosigkeit im ganzen Land auf 5,3 Prozent gesunken ist.",
+       "stichpunkte": [
+        "16.200 Arbeitslose ohne School Certificate",
+        "11.100 Arbeitslose sind 16 bis 24 Jahre alt",
+        "5.300 suchen länger als ein Jahr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Plus de la moitié des chômeurs mauriciens n’ont pas le School Certificate. C’est ce que montrent les chiffres officiels. Les jeunes trouvent aussi plus difficilement un emploi. Leur taux de chômage est de 19 pour cent. Auparavant, on avait appris que le chômage était descendu à 5,3 pour cent dans l’ensemble du pays.",
+       "stichpunkte": [
+        "16 200 chômeurs sans School Certificate",
+        "11 100 chômeurs ont entre 16 et 24 ans",
+        "5 300 cherchent depuis plus d’un an"
+       ]
+      },
+      "en": {
+       "sprechtext": "More than half of the unemployed in Mauritius have no School Certificate. That is shown by official figures. Young people also find it harder to get a job. Their unemployment rate is 19 per cent. Earlier figures showed that unemployment nationwide had fallen to 5.3 per cent.",
+       "stichpunkte": [
+        "16,200 unemployed without School Certificate",
+        "11,100 of the unemployed are aged 16 to 24",
+        "5,300 have been looking for over a year"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "19 %",
+       "fr": "19 %",
+       "en": "19%"
+      },
+      "text": {
+       "de": "Arbeitslosenquote der 16- bis 24-Jährigen von Juli bis September 2026",
+       "fr": "Chômage des 16-24 ans de juillet à septembre 2026",
+       "en": "Unemployment among 16- to 24-year-olds, July to September 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Arbeitslosenquote Juli bis September 2026",
+       "fr": "Taux de chômage, juillet à septembre 2026",
+       "en": "Unemployment rate, July to September 2026"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "19 %",
+        "fr": "19 %",
+        "en": "19%"
+       },
+       "text": {
+        "de": "Arbeitslosenquote der 16- bis 24-Jährigen von Juli bis September 2026",
+        "fr": "Chômage des 16-24 ans de juillet à septembre 2026",
+        "en": "Unemployment among 16- to 24-year-olds, July to September 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 19,
+        "hervor": true,
+        "label": {
+         "de": "16 bis 24 Jahre",
+         "fr": "16 à 24 ans",
+         "en": "Aged 16 to 24"
+        }
+       },
+       {
+        "wert": 5.3,
+        "label": {
+         "de": "Alle",
+         "fr": "Ensemble",
+         "en": "Overall"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-25T05:00:00+04:00",
      "nurDatum": false,
@@ -10587,12 +10929,125 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-27T12:00:00+04:00",
+   "aktualisiert": "2026-12-28T20:38:58+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Mare-aux-Vacoas nur noch zu 28,9 Prozent gefüllt",
+   "titel": "Stauseen nur noch zu 39,2 Prozent gefüllt",
    "updates": [
+    {
+     "zeit": "2026-12-28T20:38:58+04:00",
+     "nurDatum": false,
+     "titel": "Stauseen nur noch zu 39,2 Prozent gefüllt",
+     "text": "Die sieben großen Stauseen von Mauritius waren am 28. Dezember zusammen nur noch zu 39,2 Prozent gefüllt. Vor einem Jahr waren es 64,9 Prozent. Üblich sind zu dieser Jahreszeit 51,6 Prozent.\n\nAm niedrigsten steht La Ferme mit 23 Prozent. Mare-aux-Vacoas liegt weiter bei 28,9 Prozent, Bagatelle bei 37,2 Prozent. Besser als üblich gefüllt sind Mare-Longue und La Nicolière. An den Messstellen fielen am 28. Dezember höchstens 5,5 Millimeter Regen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/reservoirs-le-taux-de-remplissage-chute-a-392-mare-aux-vacoas-a-289/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les réservoirs ne sont plus remplis qu’à 39,2 %",
+       "text": "Les sept grands réservoirs de Maurice n’étaient plus remplis qu’à 39,2 % au total le 28 décembre. Un an plus tôt, ce taux était de 64,9 %. La normale pour la saison est de 51,6 %.\n\nLa Ferme est au plus bas, avec 23 %. Mare-aux-Vacoas reste à 28,9 % et Bagatelle est à 37,2 %. Mare-Longue et La Nicolière dépassent leur niveau habituel. Les stations de mesure n’ont pas relevé plus de 5,5 millimètres de pluie le 28 décembre."
+      },
+      "en": {
+       "titel": "Reservoirs down to 39.2% full",
+       "text": "The seven main reservoirs in Mauritius were only 39.2% full overall on 28 December. A year earlier the figure was 64.9%. The usual level for this time of year is 51.6%.\n\nLa Ferme is lowest at 23%. Mare-aux-Vacoas remains at 28.9% and Bagatelle is at 37.2%. Mare-Longue and La Nicolière are above their usual levels. Measuring stations recorded no more than 5.5 millimetres of rain on 28 December."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Stauseen auf Mauritius leeren sich weiter. Zusammen sind sie nur noch zu 39,2 Prozent gefüllt. Vor einem Jahr waren es fast 65 Prozent. Regen fiel zuletzt kaum. Zuvor war der größte Stausee, Mare-aux-Vacoas, auf 28,9 Prozent gesunken.",
+       "stichpunkte": [
+        "La Ferme am niedrigsten: 23 %",
+        "Mare-aux-Vacoas weiter bei 28,9 %",
+        "Mare-Longue und La Nicolière über dem Üblichen",
+        "Kaum Regen: höchstens 5,5 Millimeter"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les réservoirs mauriciens continuent de se vider. Ensemble, ils ne sont plus remplis qu’à 39,2 pour cent. Il y a un an, ils l’étaient à près de 65 pour cent. Il n’a presque pas plu. Auparavant, le plus grand réservoir, Mare-aux-Vacoas, était descendu à 28,9 pour cent.",
+       "stichpunkte": [
+        "La Ferme au plus bas : 23 %",
+        "Mare-aux-Vacoas toujours à 28,9 %",
+        "Mare-Longue et La Nicolière au-dessus du normal",
+        "Peu de pluie : 5,5 millimètres au maximum"
+       ]
+      },
+      "en": {
+       "sprechtext": "Reservoirs in Mauritius are still emptying. Together they are only 39.2 per cent full. A year ago they were almost 65 per cent full. There has been hardly any rain. Earlier, the largest reservoir, Mare-aux-Vacoas, had fallen to 28.9 per cent.",
+       "stichpunkte": [
+        "La Ferme lowest at 23%",
+        "Mare-aux-Vacoas still at 28.9%",
+        "Mare-Longue and La Nicolière above usual levels",
+        "Little rain: 5.5 millimetres at most"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "39,2 %",
+       "fr": "39,2 %",
+       "en": "39.2%"
+      },
+      "text": {
+       "de": "Füllstand aller großen Stauseen auf Mauritius am 28. Dezember",
+       "fr": "Remplissage des grands réservoirs de Maurice au 28 décembre",
+       "en": "Level of the main reservoirs in Mauritius on 28 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand aller großen Stauseen",
+       "fr": "Remplissage des grands réservoirs",
+       "en": "Level of the main reservoirs"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "39,2 %",
+        "fr": "39,2 %",
+        "en": "39.2%"
+       },
+       "text": {
+        "de": "Füllstand aller großen Stauseen auf Mauritius am 28. Dezember",
+        "fr": "Remplissage des grands réservoirs de Maurice au 28 décembre",
+        "en": "Level of the main reservoirs in Mauritius on 28 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 39.2,
+        "hervor": true,
+        "label": {
+         "de": "28. Dezember 2026",
+         "fr": "28 décembre 2026",
+         "en": "28 December 2026"
+        }
+       },
+       {
+        "wert": 64.9,
+        "label": {
+         "de": "Vor einem Jahr",
+         "fr": "Un an plus tôt",
+         "en": "A year earlier"
+        }
+       },
+       {
+        "wert": 51.6,
+        "label": {
+         "de": "Üblich zu dieser Zeit",
+         "fr": "Normale de saison",
+         "en": "Usual for the season"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "Water Resources Commission"
+     }
+    },
     {
      "zeit": "2026-12-27T12:00:00+04:00",
      "nurDatum": true,
@@ -18838,13 +19293,73 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Dienstag wieder bis 35 Grad, auf dem Meer wird es ruhiger",
+   "titel": "Dienstag bis 35 Grad, Wellen nur noch 2 Meter hoch",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-28T16:30:00+04:00",
+   "aktualisiert": "2026-12-29T04:30:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-29T04:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Dienstag bis 35 Grad, Wellen nur noch 2 Meter hoch",
+     "text": "Am 29. Dezember bleibt es auf Mauritius heiß: 32 bis 35 Grad an der Küste, 28 bis 30 Grad im Hochland. Das sind 2 bis 3 Grad mehr als üblich. Am Nachmittag kann es im Westen und im Hochland örtlich regnen.\n\nDie Wellen vor den Riffen sind noch rund 2 Meter hoch. In der Nacht ziehen im Osten und im Hochland gelegentlich Schauer durch. An der Küste kühlt es nur auf 25 bis 27 Grad ab.",
+     "quellen": [
+      {
+       "name": "Wetterdienst Mauritius",
+       "url": "https://metservice.intnet.mu/forecast-bulletin-english-mauritius.php"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mardi : jusqu’à 35 °C, vagues réduites à 2 mètres",
+       "text": "Il fait toujours chaud à Maurice ce 29 décembre : 32 à 35 °C sur la côte et 28 à 30 °C sur les hauteurs. C’est 2 à 3 °C de plus que la normale. L’après-midi, des averses locales sont possibles à l’ouest et sur le plateau central.\n\nAu-delà des récifs, les vagues atteignent encore environ 2 mètres. La nuit, quelques averses passeront à l’est et sur les hauteurs. Sur la côte, le thermomètre ne descendra qu’à 25 à 27 °C."
+      },
+      "en": {
+       "titel": "Tuesday: up to 35°C, waves down to 2 metres",
+       "text": "It remains hot in Mauritius on 29 December: 32 to 35°C on the coast and 28 to 30°C on the high ground. That is 2 to 3°C above normal. Local showers are possible in the west and on the central plateau in the afternoon.\n\nWaves beyond the reefs are still about 2 metres high. Occasional showers will cross the east and the high ground overnight. On the coast it will only cool to 25 to 27°C."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auch am Dienstag wird es auf Mauritius sehr warm, mit bis zu 35 Grad an der Küste. Am Nachmittag sind im Westen einzelne Schauer möglich. Das Meer ist ruhiger als am Wochenende. Zuvor hatte der Wetterdienst wegen hoher Wellen von Fahrten aufs offene Meer abgeraten.",
+       "stichpunkte": [
+        "Küste 32 bis 35 Grad, Hochland 28 bis 30 Grad",
+        "Nachmittags örtlich Schauer im Westen",
+        "Wellen noch rund 2 Meter hoch"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Mardi, il fera encore très chaud à Maurice, avec jusqu’à 35 degrés sur la côte. Quelques averses sont possibles à l’ouest dans l’après-midi. La mer est plus calme que ce week-end. Auparavant, la météo avait déconseillé les sorties en haute mer à cause des fortes vagues.",
+       "stichpunkte": [
+        "Côte : 32 à 35 °C, hauteurs : 28 à 30 °C",
+        "Averses locales à l’ouest l’après-midi",
+        "Vagues d’environ 2 mètres"
+       ]
+      },
+      "en": {
+       "sprechtext": "Tuesday will again be very warm in Mauritius, with up to 35 degrees on the coast. A few showers are possible in the west in the afternoon. The sea is calmer than at the weekend. Earlier, the weather service had advised against going out to the open sea because of high waves.",
+       "stichpunkte": [
+        "Coast 32 to 35°C, high ground 28 to 30°C",
+        "Local afternoon showers in the west",
+        "Waves still about 2 metres high"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "35 °C",
+       "fr": "35 °C",
+       "en": "35°C"
+      },
+      "text": {
+       "de": "Höchstwert an der Küste von Mauritius am 29. Dezember",
+       "fr": "Maximum prévu sur la côte mauricienne le 29 décembre",
+       "en": "Forecast high on the coast of Mauritius on 29 December"
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T16:30:00+04:00",
      "nurDatum": false,
@@ -20924,10 +21439,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-28T21:37:00+04:00",
-  "de": "Serge Clair wird am Mittwoch auf Rodrigues beigesetzt, Premierminister Navin Ramgoolam reist selbst an. Nach dem Tod eines Mannes in Polizeigewahrsam liegt der Kontrollstelle IPCC nun eine Beschwerde vor. Die Regierung ruft Betreiber wichtiger Netze auf, sich besser gegen Cyberangriffe zu schützen.",
-  "fr": "Serge Clair sera inhumé mercredi à Rodrigues ; le Premier ministre Navin Ramgoolam fera le déplacement. Après la mort d’un homme en détention policière, une plainte a été déposée auprès de l’IPCC. Le gouvernement appelle les opérateurs d’infrastructures critiques à mieux se protéger contre les cyberattaques.",
-  "en": "Serge Clair will be laid to rest in Rodrigues on Wednesday, with Prime Minister Navin Ramgoolam attending in person. Following the death of a man in police custody, a complaint has been filed with the police complaints body IPCC. The government is calling on operators of critical networks to protect themselves better against cyberattacks."
+  "zeit": "2026-12-29T06:07:00+04:00",
+  "de": "Die Stauseen auf Mauritius sind nur noch zu 39,2 Prozent gefüllt, vor einem Jahr waren es 64,9 Prozent. Mehr als die Hälfte der Arbeitslosen hat kein School Certificate, wie neue Zahlen zeigen. Am Mittwoch wird auf Rodrigues Serge Clair beigesetzt.",
+  "fr": "Les réservoirs mauriciens ne sont plus remplis qu’à 39,2 %, contre 64,9 % il y a un an. Plus de la moitié des chômeurs n’ont pas le School Certificate, selon de nouveaux chiffres. Serge Clair sera inhumé mercredi à Rodrigues.",
+  "en": "Reservoirs in Mauritius are only 39.2% full, down from 64.9% a year ago. New figures show that more than half of the unemployed have no School Certificate. Serge Clair will be laid to rest in Rodrigues on Wednesday."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
