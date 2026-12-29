@@ -1,8 +1,161 @@
 {
  "schema": 1,
- "stand": "2026-12-29T17:22:00+04:00",
- "laeufe": 195,
+ "stand": "2026-12-29T21:37:00+04:00",
+ "laeufe": 196,
  "topics": [
+  {
+   "id": "finette-constantin-gestorben",
+   "rubrik": "alltag",
+   "titel": "Mauritische Opernsängerin Natacha Finette-Constantin gestorben",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T17:58:26+04:00",
+   "aktualisiert": "2026-12-29T17:58:26+04:00",
+   "ort": "Mauritius",
+   "gewicht": 1,
+   "updates": [
+    {
+     "zeit": "2026-12-29T17:58:26+04:00",
+     "nurDatum": false,
+     "titel": "Mauritische Opernsängerin Natacha Finette-Constantin gestorben",
+     "text": "Die mauritische Sopranistin Natacha Finette-Constantin ist am 29. Dezember in Frankreich gestorben. Sie wurde 46 Jahre alt. 1998 zog sie nach Frankreich und studierte in Toulouse Gesang.\n\nSpäter trat sie unter anderem an der Pariser Oper und in Venedig auf. Zu ihren Rollen gehörten Aida und Madama Butterfly. Sie arbeitete auch als Gesangslehrerin.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/la-chanteuse-lyrique-natacha-finette-constantin-est-decedee"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La soprano mauricienne Natacha Finette-Constantin est morte",
+       "text": "La soprano mauricienne Natacha Finette-Constantin est décédée le 29 décembre en France, à l’âge de 46 ans. Installée en France depuis 1998, elle avait étudié le chant à Toulouse.\n\nElle s’est ensuite produite notamment à l’Opéra de Paris et à Venise. Parmi ses rôles figuraient Aida et Madama Butterfly. Elle enseignait aussi le chant."
+      },
+      "en": {
+       "titel": "Mauritian opera singer Natacha Finette-Constantin has died",
+       "text": "The Mauritian soprano Natacha Finette-Constantin died in France on 29 December, aged 46. She moved to France in 1998 and studied singing in Toulouse.\n\nShe went on to perform at venues including the Paris Opera and in Venice. Her roles included Aida and Madama Butterfly. She also worked as a singing teacher."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die mauritische Opernsängerin Natacha Finette-Constantin ist mit 46 Jahren gestorben. Sie lebte seit vielen Jahren in Frankreich. Dort sang sie auch an der Pariser Oper. Zu ihren Rollen zählten Aida und Madama Butterfly.",
+       "stichpunkte": [
+        "Gestorben am 29. Dezember in Frankreich",
+        "Auftritte an der Pariser Oper und in Venedig",
+        "Arbeitete auch als Gesangslehrerin"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La chanteuse d’opéra mauricienne Natacha Finette-Constantin est morte à 46 ans. Elle vivait en France depuis de nombreuses années. Elle y avait chanté à l’Opéra de Paris. Aida et Madama Butterfly comptaient parmi ses rôles.",
+       "stichpunkte": [
+        "Décédée le 29 décembre en France",
+        "S’est produite à l’Opéra de Paris et à Venise",
+        "Également professeure de chant"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritian opera singer Natacha Finette-Constantin has died at the age of 46. She had lived in France for many years. There she also sang at the Paris Opera. Her roles included Aida and Madama Butterfly.",
+       "stichpunkte": [
+        "Died on 29 December in France",
+        "Performed at the Paris Opera and in Venice",
+        "Also worked as a singing teacher"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "feuerwerk-importe-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Mauritius führt 68 Prozent weniger Feuerwerk ein",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T17:30:00+04:00",
+   "aktualisiert": "2026-12-29T17:30:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-29T17:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Mauritius führt 68 Prozent weniger Feuerwerk ein",
+     "text": "Vor Silvester kommt deutlich weniger Feuerwerk nach Mauritius. Von Januar bis November 2026 waren es 242,6 Tonnen Knaller und anderes Feuerwerk. 2025 waren es 763,4 Tonnen. Das ist ein Rückgang um 68 Prozent. Warum das so ist, ist bisher nicht bekannt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/petards-et-feux-dartifice-les-importations-plongent-de-68"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Feux d’artifice : 68 % d’importations en moins",
+       "text": "Avant le Nouvel An, Maurice importe nettement moins de feux d’artifice. De janvier à novembre 2026, 242,6 tonnes de pétards et de feux d’artifice sont arrivées dans le pays. En 2025, il y en avait 763,4 tonnes. C’est une baisse de 68 %. On n’en connaît pas encore les raisons."
+      },
+      "en": {
+       "titel": "Mauritius imports 68% fewer fireworks",
+       "text": "Ahead of New Year, far fewer fireworks are being brought into Mauritius. From January to November 2026, 242.6 tonnes of firecrackers and other fireworks were imported. In 2025 the figure was 763.4 tonnes. That is a drop of 68%. The reasons are not yet known."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius hat in diesem Jahr viel weniger Feuerwerk eingeführt. Bis November waren es rund 243 Tonnen. Im Jahr davor kamen noch mehr als 760 Tonnen ins Land. Warum die Menge so stark gesunken ist, ist bisher nicht bekannt.",
+       "stichpunkte": [
+        "Rückgang um 68 %",
+        "Zahlen von Januar bis November 2026",
+        "Gründe bisher nicht bekannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice a importé beaucoup moins de feux d’artifice cette année. Jusqu’en novembre, il y en avait environ 243 tonnes. L’année précédente, plus de 760 tonnes étaient entrées dans le pays. On ne connaît pas encore les raisons de cette forte baisse.",
+       "stichpunkte": [
+        "Baisse de 68 %",
+        "Chiffres de janvier à novembre 2026",
+        "Raisons pas encore connues"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius has imported far fewer fireworks this year. By November the total was about 243 tonnes. The year before, more than 760 tonnes entered the country. It is not yet known why the amount has fallen so sharply.",
+       "stichpunkte": [
+        "Drop of 68%",
+        "Figures from January to November 2026",
+        "Reasons not yet known"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Tonnen",
+       "fr": "tonnes",
+       "en": "tonnes"
+      },
+      "titel": {
+       "de": "Einfuhr von Feuerwerk",
+       "fr": "Importations de feux d’artifice",
+       "en": "Fireworks imports"
+      },
+      "werte": [
+       {
+        "wert": 242.6,
+        "hervor": true,
+        "label": {
+         "de": "2026, Januar bis November",
+         "fr": "2026, janvier à novembre",
+         "en": "2026, January to November"
+        }
+       },
+       {
+        "wert": 763.4,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       }
+      ],
+      "quelle": "Défi Media"
+     }
+    }
+   ]
+  },
   {
    "id": "offene-stellen-gemeinden-2026",
    "rubrik": "politik",
@@ -2544,7 +2697,7 @@
    "id": "neujahr-geschenke-2026",
    "rubrik": "alltag",
    "titel": "Neujahr: Deutlich mehr Menschen wollen Geschenke machen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-26T18:00:00+04:00",
    "aktualisiert": "2026-12-26T18:00:00+04:00",
    "ort": "Mauritius",
@@ -2862,13 +3015,68 @@
   {
    "id": "finanzaufsicht-cyberwarnung",
    "rubrik": "wirtschaft",
-   "titel": "Notenbank warnt Bankkunden vor Betrug mit künstlicher Intelligenz",
+   "titel": "Notenbank warnt vor gefälschtem Brief: 845 Dollar gefordert",
    "status": "aktiv",
    "erstellt": "2026-12-26T17:15:15+04:00",
-   "aktualisiert": "2026-12-28T16:45:52+04:00",
+   "aktualisiert": "2026-12-29T19:36:47+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-29T19:36:47+04:00",
+     "nurDatum": false,
+     "titel": "Notenbank warnt vor gefälschtem Brief: 845 Dollar gefordert",
+     "text": "Betrüger verschicken einen gefälschten Brief im Namen der Bank of Mauritius. Darin geht es um eine angebliche „Infinite Digital Bank“. Die Empfänger sollen 845 US-Dollar zahlen, um ein Geschäft zu ihren Gunsten abzuschließen. Unter dem Brief stehen angeblich die Unterschriften der Bankspitze.\n\nDie Notenbank stellt klar: Das Schreiben ist eine Fälschung. Wer unsicher ist, soll vor jeder Zahlung unter 202 3800 nachfragen. Opfer sollen sofort zur Polizei gehen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/tentative-descroquerie-la-banque-de-maurice-alerte-le-public-sur-un-faux-courrier"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/banque-de-maurice-mise-en-garde-contre-une-fausse-lettre-au-nom-dinfinite-digital-bank/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Banque de Maurice : alerte à un faux courrier réclamant 845 dollars",
+       "text": "Des escrocs diffusent un faux courrier au nom de la Banque de Maurice. Il est question d’une prétendue « Infinite Digital Bank ». Les destinataires doivent verser 845 dollars américains pour finaliser une transaction en leur faveur. Le courrier porte soi-disant les signatures de la direction.\n\nLa Banque de Maurice est claire : il s’agit d’un faux. En cas de doute, il faut appeler le 202 3800 avant tout paiement. Les victimes doivent se rendre immédiatement à la police."
+      },
+      "en": {
+       "titel": "Central bank warns of fake letter demanding 845 dollars",
+       "text": "Fraudsters are circulating a fake letter in the name of the Bank of Mauritius. It refers to a supposed “Infinite Digital Bank”. Recipients are told to pay 845 US dollars to complete a transaction in their favour. The letter appears to carry the signatures of the bank’s leadership.\n\nThe central bank is clear: the letter is a forgery. Anyone in doubt should call 202 3800 before paying anything. Victims should go to the police immediately."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Notenbank von Mauritius warnt vor einem gefälschten Brief. Er trägt ihren Namen und verlangt 845 Dollar für ein angebliches Geldgeschäft. Wer so ein Schreiben bekommt, soll nichts zahlen und nachfragen. Zuvor hatte die Notenbank schon vor Betrug mit künstlicher Intelligenz gewarnt.",
+       "stichpunkte": [
+        "Falscher Brief nennt „Infinite Digital Bank“",
+        "Gefordert werden 845 US-Dollar",
+        "Logo und Unterschrift sind kein Beweis",
+        "Bei Zweifeln anrufen: 202 3800"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice met en garde contre un faux courrier. Il porte son nom et réclame 845 dollars pour une prétendue transaction. Il ne faut rien payer et se renseigner. Auparavant, la banque avait déjà alerté sur les fraudes utilisant l’intelligence artificielle.",
+       "stichpunkte": [
+        "Faux courrier au nom d’« Infinite Digital Bank »",
+        "845 dollars américains réclamés",
+        "Logo et signature ne prouvent rien",
+        "En cas de doute : appeler le 202 3800"
+       ]
+      },
+      "en": {
+       "sprechtext": "The central bank of Mauritius is warning about a fake letter. It carries the bank’s name and demands 845 dollars for a supposed transaction. Anyone who receives it should pay nothing and check. Earlier, the bank had already warned about fraud using artificial intelligence.",
+       "stichpunkte": [
+        "Fake letter mentions “Infinite Digital Bank”",
+        "845 US dollars demanded",
+        "Logo and signature prove nothing",
+        "If in doubt, call 202 3800"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T16:45:52+04:00",
      "nurDatum": false,
@@ -10592,12 +10800,63 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-12-26T11:29:00+04:00",
+   "aktualisiert": "2026-12-29T18:30:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "archiv",
-   "titel": "Importe kosten 20,5 Prozent mehr als vor einem Jahr",
+   "status": "aktiv",
+   "titel": "Verbraucherschützer erwarten auch 2027 ein schweres Jahr",
    "updates": [
+    {
+     "zeit": "2026-12-29T18:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Verbraucherschützer erwarten auch 2027 ein schweres Jahr",
+     "text": "Viele Familien auf Mauritius können sich weniger leisten als früher. Das sagt Claude Canabady von der Consumers’ Eye Association. Viele kaufen weniger oder nur noch das Billigste. Besonders teuer seien eingeführtes Fleisch, Fisch und Milchprodukte. Auch 2027 werde für Haushalte schwierig.\n\nStaatliche Zuschüsse helfen nach Einschätzung des Verbands etwas, reichen aber nicht aus. Der Verband fordert klare Gesetze für Rabattaktionen. Sein Rat: Einkaufslisten schreiben und zuerst Geld für den Schulanfang zurücklegen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/claude-canabady-secretaire-de-consumers-eye-association-2027-sannonce-tout-aussi-difficile-pour-les"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les consommateurs s’attendent à une année 2027 difficile",
+       "text": "De nombreuses familles mauriciennes ont moins de moyens qu’avant, selon Claude Canabady, de la Consumers’ Eye Association. Beaucoup achètent moins ou se limitent aux produits les moins chers. La viande, le poisson et les produits laitiers importés pèsent particulièrement lourd. L’année 2027 s’annonce aussi difficile.\n\nLes subventions aident un peu, estime l’association, mais ne suffisent pas. Elle demande des lois claires pour les promotions. Son conseil : faire une liste d’achats et garder d’abord de l’argent pour la rentrée."
+      },
+      "en": {
+       "titel": "Consumer group expects 2027 to be tough as well",
+       "text": "Many families in Mauritius can afford less than before, says Claude Canabady of the Consumers’ Eye Association. Many are buying less or only the cheapest products. Imported meat, fish and dairy are especially expensive. 2027 will also be difficult for households.\n\nState subsidies help a little, the association says, but are not enough. It is calling for clear laws on promotions. Its advice: write shopping lists and set money aside first for the new school year."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Leben auf Mauritius bleibt teuer, und 2027 wird es laut Verbraucherschützern kaum besser. Viele Familien kaufen weniger ein. Der Verband Consumers’ Eye fordert klare Regeln für Rabatte. Zuvor hatten Zahlen gezeigt, dass Importe 20,5 Prozent mehr kosten als vor einem Jahr.",
+       "stichpunkte": [
+        "Viele Haushalte kaufen weniger oder billiger",
+        "Teuer: Fleisch, Fisch und Milchprodukte",
+        "Verband fordert Gesetz für Rabattaktionen",
+        "Tipp: Geld für den Schulanfang zurücklegen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La vie reste chère à Maurice, et 2027 ne s’annonce guère meilleure selon une association de consommateurs. Beaucoup de familles achètent moins. Consumers’ Eye demande des règles claires pour les promotions. Auparavant, des chiffres avaient montré que les importations coûtent 20,5 pour cent de plus qu’il y a un an.",
+       "stichpunkte": [
+        "Beaucoup de ménages achètent moins ou moins cher",
+        "Chers : viande, poisson, produits laitiers",
+        "L’association veut une loi sur les promotions",
+        "Conseil : garder de l’argent pour la rentrée"
+       ]
+      },
+      "en": {
+       "sprechtext": "Life in Mauritius remains expensive, and a consumer group expects little improvement in 2027. Many families are buying less. Consumers’ Eye is calling for clear rules on promotions. Earlier figures showed that imports cost 20.5 per cent more than a year ago.",
+       "stichpunkte": [
+        "Many households buy less or cheaper",
+        "Expensive: meat, fish and dairy products",
+        "Group wants a law on promotions",
+        "Tip: set money aside for the school year"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T11:29:00+04:00",
      "nurDatum": false,
@@ -12297,12 +12556,122 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-29T13:00:00+04:00",
+   "aktualisiert": "2026-12-29T19:34:25+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "La Caverne: Familien seit Weihnachten ohne Wasser",
+   "titel": "Stauseen fallen weiter: Nur noch 38,9 Prozent Wasser",
    "updates": [
+    {
+     "zeit": "2026-12-29T19:34:25+04:00",
+     "nurDatum": false,
+     "titel": "Stauseen fallen weiter: Nur noch 38,9 Prozent Wasser",
+     "text": "Die Stauseen auf Mauritius sind am 29. Dezember auf 38,9 Prozent gefallen. Am Tag zuvor waren es 39,2 Prozent, vor einem Jahr 64,6 Prozent. Der langjährige Durchschnitt liegt bei 51,5 Prozent.\n\nMare-aux-Vacoas ist noch zu 28,7 Prozent gefüllt, La Ferme zu 22,7 Prozent. Am besten gefüllt ist Mare-Longue mit 55,9 Prozent.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/reservoirs-le-taux-de-remplissage-tombe-a-389/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les réservoirs baissent encore : 38,9 %",
+       "text": "Le 29 décembre, les réservoirs mauriciens sont descendus à 38,9 %. La veille, ils étaient à 39,2 %, et à 64,6 % un an plus tôt. La moyenne sur le long terme est de 51,5 %.\n\nMare-aux-Vacoas est encore rempli à 28,7 % et La Ferme à 22,7 %. Mare-Longue est le mieux rempli, avec 55,9 %."
+      },
+      "en": {
+       "titel": "Reservoirs keep falling: down to 38.9%",
+       "text": "Reservoirs in Mauritius fell to 38.9% on 29 December. The day before they stood at 39.2%, and a year earlier at 64.6%. The long-term average is 51.5%.\n\nMare-aux-Vacoas is still 28.7% full and La Ferme 22.7%. Mare-Longue is the fullest at 55.9%."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Wasser in den Stauseen auf Mauritius wird weiter weniger. Zusammen sind sie nur noch zu 38,9 Prozent gefüllt. Üblich wäre in dieser Zeit gut die Hälfte. Zuvor hatten Familien in La Caverne berichtet, dass sie seit Weihnachten kein Wasser haben.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas: 28,7 %",
+        "La Ferme am niedrigsten: 22,7 %",
+        "Mare-Longue am besten gefüllt: 55,9 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’eau continue de baisser dans les réservoirs mauriciens. Ensemble, ils ne sont plus remplis qu’à 38,9 pour cent. À cette période, un peu plus de la moitié serait normal. Auparavant, des familles de La Caverne avaient raconté être sans eau depuis Noël.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas : 28,7 %",
+        "La Ferme au plus bas : 22,7 %",
+        "Mare-Longue le mieux rempli : 55,9 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "Water in the reservoirs of Mauritius continues to drop. Together they are only 38.9 per cent full. Just over half would be normal for this time of year. Earlier, families in La Caverne said they had been without water since Christmas.",
+       "stichpunkte": [
+        "Mare-aux-Vacoas: 28.7%",
+        "La Ferme lowest at 22.7%",
+        "Mare-Longue fullest at 55.9%"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "38,9 %",
+       "fr": "38,9 %",
+       "en": "38.9%"
+      },
+      "text": {
+       "de": "Füllstand aller großen Stauseen auf Mauritius am 29. Dezember",
+       "fr": "Remplissage des grands réservoirs de Maurice au 29 décembre",
+       "en": "Level of the main reservoirs in Mauritius on 29 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand aller großen Stauseen",
+       "fr": "Remplissage des grands réservoirs",
+       "en": "Level of the main reservoirs"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "38,9 %",
+        "fr": "38,9 %",
+        "en": "38.9%"
+       },
+       "text": {
+        "de": "Füllstand aller großen Stauseen auf Mauritius am 29. Dezember",
+        "fr": "Remplissage des grands réservoirs de Maurice au 29 décembre",
+        "en": "Level of the main reservoirs in Mauritius on 29 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 38.9,
+        "hervor": true,
+        "label": {
+         "de": "29. Dezember 2026",
+         "fr": "29 décembre 2026",
+         "en": "29 December 2026"
+        }
+       },
+       {
+        "wert": 64.6,
+        "label": {
+         "de": "Vor einem Jahr",
+         "fr": "Un an plus tôt",
+         "en": "A year earlier"
+        }
+       },
+       {
+        "wert": 51.5,
+        "label": {
+         "de": "Langjähriger Schnitt",
+         "fr": "Moyenne historique",
+         "en": "Long-term average"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "ION News"
+     }
+    },
     {
      "zeit": "2026-12-29T13:00:00+04:00",
      "nurDatum": false,
@@ -22456,7 +22825,7 @@
    "id": "flug-usbekistan-mauritius",
    "rubrik": "wirtschaft",
    "titel": "Erster Direktflug aus Usbekistan gelandet",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T11:35:00+04:00",
    "aktualisiert": "2026-12-26T19:45:00+04:00",
    "warTop": false,
@@ -22566,7 +22935,7 @@
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
    "titel": "Hotels und Banken treiben die Wirtschaft, Textilbranche bricht ein",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
    "aktualisiert": "2026-12-26T18:00:00+04:00",
    "warTop": false,
@@ -23232,10 +23601,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-29T17:22:00+04:00",
-  "de": "Anfang Januar sind auf Mauritius bis zu 37 Grad möglich, und das Wasser bleibt knapp. In Port-Louis fehlt von einem Geldboten und rund 5 Millionen Rupien jede Spur. Die kleinen Hotels rechnen bis Ende Januar mit einer Belegung von 80 Prozent.",
-  "fr": "Jusqu’à 37 °C sont possibles à Maurice début janvier, et l’eau reste rare. À Port-Louis, un convoyeur de fonds et environ 5 millions de roupies sont introuvables. Les petits hôtels prévoient un taux d’occupation de 80 % jusqu’à fin janvier.",
-  "en": "Up to 37°C is possible in Mauritius in early January, and water remains scarce. In Port-Louis, there is no trace of a cash courier and around 5 million rupees. Small hotels expect to be 80% full until the end of January."
+  "zeit": "2026-12-29T21:37:00+04:00",
+  "de": "Die Stauseen auf Mauritius sind auf 38,9 Prozent gefallen, vor einem Jahr waren es 64,6 Prozent. Rodrigues bereitet sich auf das Staatsbegräbnis für Serge Clair am Mittwoch vor. Die Notenbank warnt vor einem gefälschten Brief, der 845 Dollar verlangt.",
+  "fr": "Les réservoirs mauriciens sont descendus à 38,9 %, contre 64,6 % il y a un an. Rodrigues se prépare aux funérailles nationales de Serge Clair, mercredi. La Banque de Maurice met en garde contre un faux courrier réclamant 845 dollars.",
+  "en": "Reservoirs in Mauritius have fallen to 38.9%, down from 64.6% a year ago. Rodrigues is preparing for the state funeral of Serge Clair on Wednesday. The central bank is warning about a fake letter demanding 845 dollars."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
