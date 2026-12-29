@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-29T06:07:00+04:00",
- "laeufe": 191,
+ "stand": "2026-12-29T09:37:00+04:00",
+ "laeufe": 192,
  "topics": [
+  {
+   "id": "privatschulen-zuschuesse-2027",
+   "rubrik": "soziales",
+   "titel": "Alpha College klagt gegen das Ende der staatlichen Zuschüsse",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T07:05:12+04:00",
+   "aktualisiert": "2026-12-29T07:05:12+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-29T07:05:12+04:00",
+     "nurDatum": false,
+     "titel": "Alpha College klagt gegen das Ende der staatlichen Zuschüsse",
+     "text": "Das private Alpha College in Port-Louis soll ab Januar 2027 kein Geld mehr vom Staat bekommen. Dagegen klagt es vor dem Obersten Gericht. Die Schulbehörde PSEA verlangt mindestens 175 Schüler. Ende 2025 waren es laut Schule nur 139. Die Leitung hält die Grenze für überholt, weil es immer weniger Kinder gibt. Ohne Zuschüsse droht nach ihren Angaben die Schließung.\n\nDie Sache geht am 4. Januar weiter. Auch das Saint Bartholomew’s College wehrt sich. Dort bleiben die Zuschüsse vorerst erhalten: Das Gericht hat den Stopp bis zum 5. Februar ausgesetzt. Die Schule hat 93 Schüler.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/apres-le-saint-bartholomews-college-retrait-des-subventions-alpha-college-saisit-la-cour-supreme"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Alpha College conteste en justice la fin de ses subventions",
+       "text": "Alpha College, un établissement privé de Port-Louis, ne doit plus recevoir d’argent de l’État à partir de janvier 2027. Il conteste cette décision devant la Cour suprême. L’autorité PSEA exige au moins 175 élèves. Fin 2025, le collège en comptait 139, selon lui. La direction juge ce seuil dépassé, car il y a de moins en moins d’enfants. Sans subventions, elle craint la fermeture.\n\nL’affaire reprendra le 4 janvier. Le Saint Bartholomew’s College se défend aussi. Il garde ses subventions pour l’instant : la justice a suspendu leur retrait jusqu’au 5 février. L’établissement compte 93 élèves."
+      },
+      "en": {
+       "titel": "Alpha College goes to court over loss of state funding",
+       "text": "Alpha College, a private school in Port-Louis, is due to lose its state funding from January 2027. It is challenging this in the Supreme Court. The schools authority PSEA requires at least 175 pupils. The school says it had 139 at the end of 2025. Management considers the limit outdated because there are fewer and fewer children. Without funding, it says, it faces closure.\n\nThe case resumes on 4 January. Saint Bartholomew’s College is also fighting back. It keeps its funding for now: the court has suspended the withdrawal until 5 February. That school has 93 pupils."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Eine Privatschule in Port-Louis zieht vor das Oberste Gericht. Das Alpha College soll ab Januar keine staatlichen Zuschüsse mehr erhalten, weil es zu wenige Schüler hat. Die Schule fürchtet das Aus. Am 4. Januar geht es vor Gericht weiter. Eine zweite Schule, das Saint Bartholomew’s College, bekommt vorerst weiter Geld.",
+       "stichpunkte": [
+        "Behörde verlangt mindestens 175 Schüler",
+        "Alpha College: 139 Schüler Ende 2025",
+        "Nächster Termin am 4. Januar 2027",
+        "Saint Bartholomew’s: Aufschub bis 5. Februar"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un collège privé de Port-Louis saisit la Cour suprême. Alpha College ne doit plus recevoir de subventions publiques à partir de janvier, faute d’élèves en nombre suffisant. L’école craint de devoir fermer. L’affaire reprendra le 4 janvier. Un autre établissement, le Saint Bartholomew’s College, garde ses subventions pour l’instant.",
+       "stichpunkte": [
+        "L’autorité exige au moins 175 élèves",
+        "Alpha College : 139 élèves fin 2025",
+        "Prochaine audience le 4 janvier 2027",
+        "Saint Bartholomew’s : sursis jusqu’au 5 février"
+       ]
+      },
+      "en": {
+       "sprechtext": "A private school in Port-Louis is going to the Supreme Court. Alpha College is due to lose its state funding from January because it has too few pupils. The school fears it will have to close. The case resumes on 4 January. Another school, Saint Bartholomew’s College, keeps its funding for now.",
+       "stichpunkte": [
+        "Authority requires at least 175 pupils",
+        "Alpha College: 139 pupils at the end of 2025",
+        "Next hearing on 4 January 2027",
+        "Saint Bartholomew’s: reprieve until 5 February"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "cavadee-vorbereitung-2027",
    "rubrik": "alltag",
@@ -1008,13 +1071,61 @@
   {
    "id": "serge-clair-gestorben",
    "rubrik": "politik",
-   "titel": "Ramgoolam reist am Mittwoch zur Beerdigung von Serge Clair",
+   "titel": "Mont-Lubin: Rodriguer nehmen Abschied von Serge Clair",
    "status": "aktiv",
    "erstellt": "2026-12-28T09:30:50+04:00",
-   "aktualisiert": "2026-12-28T14:31:24+04:00",
+   "aktualisiert": "2026-12-29T09:26:15+04:00",
    "ort": "Rodrigues",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-29T09:26:15+04:00",
+     "nurDatum": false,
+     "titel": "Mont-Lubin: Rodriguer nehmen Abschied von Serge Clair",
+     "text": "Auf Rodrigues kommen Menschen zum Haus von Serge Clair in Mont-Lubin, um sich zu verabschieden. Vor der Tür liegt ein Kondolenzbuch aus. Am Mittwoch wird er beigesetzt.\n\nIn Port-Mathurin und anderswo auf der Insel hängen die Flaggen auf halbmast, zum Beispiel am Gericht, an der Regionalversammlung und an allen fünf Polizeistationen. In Mont-Lubin hatte Clair 2022 auch erklärt, nicht mehr zu kandidieren.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/deces-de-serge-clair-mont-lubin-un-dernier-mot-pour-le-pere-de-lautonomie"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mont-Lubin : les Rodriguais disent adieu à Serge Clair",
+       "text": "À Rodrigues, des habitants se rendent à la maison de Serge Clair, à Mont-Lubin, pour lui dire adieu. Un livre de condoléances est ouvert devant la porte. Il sera inhumé mercredi.\n\nÀ Port-Mathurin et ailleurs dans l’île, les drapeaux sont en berne, notamment au tribunal, à l’Assemblée régionale et dans les cinq postes de police. C’est aussi à Mont-Lubin que Serge Clair avait annoncé en 2022 qu’il ne se représenterait pas."
+      },
+      "en": {
+       "titel": "Mont-Lubin: Rodriguans pay their respects to Serge Clair",
+       "text": "People in Rodrigues are visiting Serge Clair’s home in Mont-Lubin to say goodbye. A book of condolence has been placed outside. He will be buried on Wednesday.\n\nIn Port-Mathurin and elsewhere on the island, flags are at half-mast, including at the court, the Regional Assembly and all five police stations. It was also in Mont-Lubin that Clair said in 2022 that he would not stand again."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Rodrigues nehmen die Menschen Abschied von Serge Clair. Sie kommen zu seinem Haus in Mont-Lubin und schreiben in ein Kondolenzbuch. Auf der ganzen Insel hängen Flaggen auf halbmast. Die Beerdigung ist am Mittwoch. Zuvor hatte Premierminister Navin Ramgoolam angekündigt, selbst anzureisen.",
+       "stichpunkte": [
+        "Kondolenzbuch vor dem Haus in Mont-Lubin",
+        "Flaggen auf halbmast bis Mittwoch, 18 Uhr",
+        "Beerdigung am 30. Dezember"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Rodrigues, la population fait ses adieux à Serge Clair. Les habitants se rendent chez lui, à Mont-Lubin, et signent un livre de condoléances. Dans toute l’île, les drapeaux sont en berne. Les funérailles ont lieu mercredi. Auparavant, le Premier ministre Navin Ramgoolam avait annoncé qu’il ferait le déplacement.",
+       "stichpunkte": [
+        "Livre de condoléances à Mont-Lubin",
+        "Drapeaux en berne jusqu’à mercredi 18 heures",
+        "Funérailles le 30 décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "People in Rodrigues are saying goodbye to Serge Clair. They are visiting his home in Mont-Lubin and signing a book of condolence. Flags are at half-mast across the island. The funeral is on Wednesday. Earlier, Prime Minister Navin Ramgoolam announced that he would attend in person.",
+       "stichpunkte": [
+        "Book of condolence in Mont-Lubin",
+        "Flags at half-mast until 6 pm on Wednesday",
+        "Funeral on 30 December"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T14:31:24+04:00",
      "nurDatum": false,
@@ -2212,7 +2323,7 @@
    "id": "afrobarometer-sorgen",
    "rubrik": "soziales",
    "titel": "Umfrage: Hohe Preise und Drogen sind die größten Sorgen auf Mauritius",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-26T08:17:00+04:00",
    "aktualisiert": "2026-12-26T08:17:00+04:00",
    "ort": "Mauritius",
@@ -3667,13 +3778,64 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "42 Fahrer müssen nach dem Wochenende den Führerschein abgeben",
+   "titel": "Ohne Gurt gefahren: 79 Autofahrer müssen 1.000 Rupien zahlen",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-28T13:36:08+04:00",
+   "aktualisiert": "2026-12-29T06:30:24+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-29T06:30:24+04:00",
+     "nurDatum": false,
+     "titel": "Ohne Gurt gefahren: 79 Autofahrer müssen 1.000 Rupien zahlen",
+     "text": "Die Verkehrspolizei hat vom 25. bis zum 27. Dezember 79 Fahrer bestraft, weil sie nicht angeschnallt waren. Jeder zahlt 1.000 Rupien und verliert zwei bis vier Punkte. Für die Zahlung bleiben 28 Tage.\n\nFür Mitfahrer ohne Gurt ist es teurer, sie zahlen 2.000 Rupien. Zur Erinnerung: Ein normaler Führerschein startet mit 15 Punkten, ein vorläufiger mit 10. Gezählt wird über drei Jahre.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/non-port-de-la-ceinture-amende-de-rs-1-000-et-retrait-de-2-a-4-points-pour-79-chauffeurs/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Sans ceinture : 79 conducteurs doivent payer 1 000 roupies",
+       "text": "Du 25 au 27 décembre, la police de la route a sanctionné 79 conducteurs qui ne portaient pas leur ceinture. Chacun paiera 1 000 roupies et perdra deux à quatre points. Le délai de paiement est de 28 jours.\n\nPour les passagers non attachés, c’est plus cher : 2 000 roupies. Pour rappel, un permis ordinaire compte 15 points au départ et un permis provisoire 10. Le décompte porte sur trois ans."
+      },
+      "en": {
+       "titel": "No seat belt: 79 drivers fined 1,000 rupees",
+       "text": "Between 25 and 27 December, traffic police penalised 79 drivers for not wearing a seat belt. Each must pay 1,000 rupees and will lose two to four points. They have 28 days to pay.\n\nIt costs more for passengers without a belt: 2,000 rupees. As a reminder, a standard licence starts with 15 points and a provisional one with 10. Points are counted over three years."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "79 Autofahrer auf Mauritius sind über Weihnachten ohne Gurt erwischt worden. Sie zahlen 1.000 Rupien und verlieren Punkte. Für Mitfahrer kostet es sogar 2.000 Rupien. Zuvor hatte die Polizei 42 Fahrer wegen Alkohol oder Drogen gestoppt.",
+       "stichpunkte": [
+        "Kontrollen vom 25. bis 27. Dezember",
+        "Fahrer: Rs 1.000 und 2 bis 4 Punkte weniger",
+        "Mitfahrer ohne Gurt: Rs 2.000",
+        "28 Tage Zeit zum Bezahlen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, 79 automobilistes ont été surpris sans ceinture pendant Noël. Ils paieront 1 000 roupies et perdront des points. Pour les passagers, l’amende monte à 2 000 roupies. Auparavant, la police avait arrêté 42 conducteurs sous l’effet de l’alcool ou de drogues.",
+       "stichpunkte": [
+        "Contrôles du 25 au 27 décembre",
+        "Conducteurs : Rs 1 000 et 2 à 4 points en moins",
+        "Passagers sans ceinture : Rs 2 000",
+        "28 jours pour payer"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Mauritius, 79 motorists were caught without a seat belt over Christmas. They must pay 1,000 rupees and will lose points. For passengers the fine is 2,000 rupees. Earlier, police stopped 42 drivers under the influence of alcohol or drugs.",
+       "stichpunkte": [
+        "Checks from 25 to 27 December",
+        "Drivers: Rs 1,000 and 2 to 4 points lost",
+        "Passengers without a belt: Rs 2,000",
+        "28 days to pay"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T13:36:08+04:00",
      "nurDatum": false,
@@ -5116,7 +5278,7 @@
    "id": "schulstart-2027",
    "rubrik": "soziales",
    "titel": "Schule beginnt am 11. Januar, Minister setzt bei Mobbing auf Hilfe statt Strafe",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T11:55:00+04:00",
    "aktualisiert": "2026-12-26T07:00:00+04:00",
    "ort": "Mauritius",
@@ -10929,12 +11091,118 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-28T20:38:58+04:00",
+   "aktualisiert": "2026-12-29T08:00:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Stauseen nur noch zu 39,2 Prozent gefüllt",
+   "titel": "Wassermangel: Längere Abschaltungen sind im Gespräch",
    "updates": [
+    {
+     "zeit": "2026-12-29T08:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Wassermangel: Längere Abschaltungen sind im Gespräch",
+     "text": "Wenn es nicht bald regnet, könnte das Wasser länger abgestellt werden. Das ist laut Défi Media eine der Möglichkeiten, die beim Versorger CWA geprüft werden. Die Zeitung beruft sich auf eine nicht genannte Quelle. Beschlossen ist nichts.\n\nDer Stausee Mare-aux-Vacoas war am 28. Dezember zu 28,85 Prozent gefüllt, ein Jahr zuvor zu 62,8 Prozent. In Sadally, Vacoas und Eau-Coulée kommt laut Le Mauricien in manchen Häusern nur ein bis zwei Stunden lang ein dünner Strahl. Familien bleiben nachts wach, um Eimer zu füllen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/eau-potable-mare-aux-vacoas-plonge-sous-les-30"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/reservoirs-39-au-global-lhypothese-dun-remake-de-2022-se-precise/726767/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Pénurie d’eau : des coupures plus longues à l’étude",
+       "text": "S’il ne pleut pas bientôt, les coupures d’eau pourraient s’allonger. Selon Défi Media, c’est l’une des options étudiées à la CWA. Le journal cite une source anonyme. Rien n’est décidé.\n\nLe 28 décembre, Mare-aux-Vacoas était rempli à 28,85 %, contre 62,8 % un an plus tôt. À Sadally, Vacoas et Eau-Coulée, certaines maisons ne reçoivent qu’un mince filet d’eau pendant une à deux heures, rapporte Le Mauricien. Des familles veillent la nuit pour remplir des seaux."
+      },
+      "en": {
+       "titel": "Water shortage: longer cuts under consideration",
+       "text": "If it does not rain soon, water cuts could become longer. According to Défi Media, this is one of the options being studied at the water company CWA. The paper cites an unnamed source. Nothing has been decided.\n\nThe Mare-aux-Vacoas reservoir was 28.85% full on 28 December, compared with 62.8% a year earlier. In Sadally, Vacoas and Eau-Coulée, some homes get only a trickle for one to two hours, Le Mauricien reports. Families stay up at night to fill buckets."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius könnte das Wasser künftig länger abgestellt werden. Das berichtet eine Zeitung über Pläne beim Versorger CWA. Entschieden ist noch nichts. Schon jetzt bleiben Familien nachts wach, um ein paar Eimer zu füllen. Zuvor waren alle großen Stauseen zusammen auf 39,2 Prozent gefallen.",
+       "stichpunkte": [
+        "CWA prüft weitere Maßnahmen, noch kein Beschluss",
+        "Sadally, Vacoas, Eau-Coulée besonders betroffen",
+        "Teils nur 1 bis 2 Stunden Wasser"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, les coupures d’eau pourraient s’allonger. C’est ce que rapporte un journal à propos de mesures étudiées à la CWA. Rien n’est encore décidé. Des familles veillent déjà la nuit pour remplir quelques seaux. Auparavant, l’ensemble des grands réservoirs était descendu à 39,2 pour cent.",
+       "stichpunkte": [
+        "La CWA étudie des mesures, rien de décidé",
+        "Sadally, Vacoas et Eau-Coulée très touchés",
+        "Parfois 1 à 2 heures d’eau seulement"
+       ]
+      },
+      "en": {
+       "sprechtext": "Water cuts in Mauritius could become longer. A newspaper reports that this is being studied at the water company CWA. Nothing has been decided yet. Families are already staying up at night to fill a few buckets. Earlier, the main reservoirs together had fallen to 39.2 per cent.",
+       "stichpunkte": [
+        "CWA studying further measures, no decision yet",
+        "Sadally, Vacoas and Eau-Coulée hit hard",
+        "Some homes get water for just 1 to 2 hours"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "28,85 %",
+       "fr": "28,85 %",
+       "en": "28.85%"
+      },
+      "text": {
+       "de": "Füllstand im Stausee Mare-aux-Vacoas am 28. Dezember",
+       "fr": "Remplissage de Mare-aux-Vacoas au 28 décembre",
+       "en": "Level of the Mare-aux-Vacoas reservoir on 28 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand von Mare-aux-Vacoas",
+       "fr": "Remplissage de Mare-aux-Vacoas",
+       "en": "Level of Mare-aux-Vacoas"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "28,85 %",
+        "fr": "28,85 %",
+        "en": "28.85%"
+       },
+       "text": {
+        "de": "Füllstand im Stausee Mare-aux-Vacoas am 28. Dezember",
+        "fr": "Remplissage de Mare-aux-Vacoas au 28 décembre",
+        "en": "Level of the Mare-aux-Vacoas reservoir on 28 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 28.85,
+        "hervor": true,
+        "label": {
+         "de": "28. Dezember 2026",
+         "fr": "28 décembre 2026",
+         "en": "28 December 2026"
+        }
+       },
+       {
+        "wert": 62.8,
+        "label": {
+         "de": "Vor einem Jahr",
+         "fr": "Un an plus tôt",
+         "en": "A year earlier"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "Water Resources Commission"
+     }
+    },
     {
      "zeit": "2026-12-28T20:38:58+04:00",
      "nurDatum": false,
@@ -12396,7 +12664,7 @@
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
    "titel": "1.000 Rupien mehr Lohn für 469.600 Beschäftigte, Firmen fürchten Kosten",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
    "aktualisiert": "2026-12-26T07:08:00+04:00",
    "warTop": false,
@@ -13437,7 +13705,7 @@
    "id": "rentenreform",
    "rubrik": "soziales",
    "titel": "6.011 Menschen weniger beziehen Altersrente als vor einem Jahr",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-11-28T12:00:00+04:00",
    "aktualisiert": "2026-12-26T09:01:00+04:00",
    "warTop": true,
@@ -21439,10 +21707,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-29T06:07:00+04:00",
-  "de": "Die Stauseen auf Mauritius sind nur noch zu 39,2 Prozent gefüllt, vor einem Jahr waren es 64,9 Prozent. Mehr als die Hälfte der Arbeitslosen hat kein School Certificate, wie neue Zahlen zeigen. Am Mittwoch wird auf Rodrigues Serge Clair beigesetzt.",
-  "fr": "Les réservoirs mauriciens ne sont plus remplis qu’à 39,2 %, contre 64,9 % il y a un an. Plus de la moitié des chômeurs n’ont pas le School Certificate, selon de nouveaux chiffres. Serge Clair sera inhumé mercredi à Rodrigues.",
-  "en": "Reservoirs in Mauritius are only 39.2% full, down from 64.9% a year ago. New figures show that more than half of the unemployed have no School Certificate. Serge Clair will be laid to rest in Rodrigues on Wednesday."
+  "zeit": "2026-12-29T09:37:00+04:00",
+  "de": "Beim Wasserversorger CWA sind nach einem Zeitungsbericht längere Abschaltungen im Gespräch, beschlossen ist nichts. Auf Rodrigues nehmen die Menschen in Mont-Lubin Abschied von Serge Clair, der am Mittwoch beigesetzt wird. Das Alpha College in Port-Louis klagt gegen das Ende seiner staatlichen Zuschüsse.",
+  "fr": "Selon la presse, des coupures d’eau plus longues sont à l’étude à la CWA, mais rien n’est décidé. À Rodrigues, la population dit adieu à Serge Clair à Mont-Lubin, avant ses funérailles mercredi. À Port-Louis, Alpha College conteste en justice la fin de ses subventions publiques.",
+  "en": "Longer water cuts are under consideration at the water company CWA, according to a press report, but nothing has been decided. In Rodrigues, people are saying goodbye to Serge Clair in Mont-Lubin ahead of his funeral on Wednesday. Alpha College in Port-Louis is going to court over the loss of its state funding."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
