@@ -569,8 +569,11 @@ class ElevenLabsSprecher:
     MODELL = 'eleven_multilingual_v2'
     RATE = 24000  # pcm_44100 erst ab dem Pro-Tarif; 24 kHz reicht für Sprache
 
-    def __init__(self, stimme: str, sprache: str, einstellungen: dict | None = None):
+    def __init__(self, stimme: str, sprache: str, einstellungen: dict | None = None,
+                 ersetzen: dict[str, str] | None = None):
         import os
+
+        self.ersetzen = ersetzen or {}  # Schreibweise für die Stimme, z. B. {'Cavadee': 'Kawadi'} (nur gesprochen)
 
         self.stimme, self.sprache, self.rate = stimme, sprache, self.RATE
         self.schluessel = os.environ.get('ELEVENLABS_API_KEY', '')
@@ -586,6 +589,8 @@ class ElevenLabsSprecher:
         for z in '«»„“"':
             text = text.replace(z, '')
         text = text.replace(' – ', ', ').replace(' — ', ', ')
+        for wort, gesprochen in self.ersetzen.items():
+            text = re.sub(rf'\b{re.escape(wort)}\b', gesprochen, text)
         return es.daten_sprechen(re.sub(r'\s+', ' ', text).strip(), self.sprache)
 
     def _schneiden(self, pcm: bytes, schwelle: int = 300, rand: float = 0.04) -> bytes:
@@ -629,11 +634,19 @@ class ElevenLabsSprecher:
             return datei.getnframes() / datei.getframerate()
 
 
+# Standardstimme aller Lernvideos und Shorts (Wunsch des Herausgebers, 28.12.2026): Deutsch mit ElevenLabs
+# „Helmut – Clear and Confident“, Tempo 1,06; EN und FR weiter mit Piper. Ein Modul kann das mit eigenem
+# ELEVENLABS überschreiben (ELEVENLABS = {} heißt: Piper, z. B. für Videos, die mit Piper veröffentlicht sind).
+STANDARD_ELEVENLABS = {'de': 'Cqbq4nsuUe1we6J45miU'}
+STANDARD_EINSTELLUNGEN = {'speed': 1.06}
+
+
 def sprecher_fuer(video, sprache: str, stimmen: Path):
-    """ElevenLabs, wenn das Modul für die Sprache eine Stimme festlegt, sonst Piper wie bisher."""
-    eleven = getattr(video, 'ELEVENLABS', {}).get(sprache)
+    """ElevenLabs (Standard für Deutsch oder die Stimme des Moduls), sonst Piper."""
+    eleven = getattr(video, 'ELEVENLABS', STANDARD_ELEVENLABS).get(sprache)
     if eleven:
-        return ElevenLabsSprecher(eleven, sprache, getattr(video, 'ELEVENLABS_EINSTELLUNGEN', None))
+        return ElevenLabsSprecher(eleven, sprache, getattr(video, 'ELEVENLABS_EINSTELLUNGEN', STANDARD_EINSTELLUNGEN),
+                                  getattr(video, 'ELEVENLABS_SPRECHEN', {}).get(sprache))
     return es.Sprecher(stimmen / f'{es.STIMMEN[sprache][0]}.onnx', sprache)
 
 

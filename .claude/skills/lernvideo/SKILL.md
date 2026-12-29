@@ -6,7 +6,7 @@ description: Produziert aus einem Dossier der Gazet Morisyen ein vertontes Lernv
 # Lernvideo „Gazet Morisyen erklärt“
 
 Ein Lernvideo erklärt ein Dossier (`dossiers.json` auf dem Branch `zeitung-daten`) in einigen Minuten:
-Sprecherstimme (Piper, wie in der Sendung), jede Aussage eine eigene Grafik-Animation, leiser Musikteppich,
+Sprecherstimme (Deutsch: ElevenLabs „Helmut“, EN/FR: Piper), jede Aussage eine eigene Grafik-Animation, leiser Musikteppich,
 Vor- und Abspann der Sendung, Untertitel als SRT. Drei Sprachfassungen (DE, EN, FR) mit eigenem Vorschaubild.
 
 **Fertige Videos (Referenz für Code und Stil):**
@@ -55,9 +55,16 @@ etwas hochgeladen wird. Es geht nie Ungeprüftes online.
    übernehmen (Python, `ensure_ascii=False, indent=1`, nur dieses Dossier, `stand` aktualisieren), dann ins Video.
    Neutral, nur Belegtes, jede Seite mit ihrer eigenen Position.
 4. **Deutscher Ton – Prüfung mit zwei Erkennungsmodellen (Pflicht):**
-   - Vorher gezielt: alle Eigennamen, Orts- und Fremdwörter, Abkürzungen, Zahlen und Daten des Textes auflisten und
-     je die Phoneme (`PiperVoice.phonemize`) gegen die erwartete Aussprache prüfen; fehlende Einträge in
-     `aussprache.json` (espeak-Stil) ergänzen.
+   - **Stimme:** Deutsch spricht immer ElevenLabs „Helmut – Clear and Confident“ (`lernvideo.STANDARD_ELEVENLABS`,
+     Tempo 1,06; Wunsch des Herausgebers vom 28.12.2026, für Dossier-Videos und Shorts). In der Cloud-Sitzung mit
+     `ELEVENLABS_API_KEY=proxy-injected` aufrufen (der Proxy setzt den Schlüssel ein; nie einen Schlüssel in den Chat).
+     Ein anderes Tempo nur ausnahmsweise im Modul (`ELEVENLABS_EINSTELLUNGEN`). Fehlt der Zugang, abbrechen statt mit
+     Piper weiterzumachen.
+   - Vorher gezielt: alle Eigennamen, Orts- und Fremdwörter, Abkürzungen, Zahlen und Daten des Textes auflisten.
+     Helmut liest keine Lautschrift aus `aussprache.json`: Spricht er ein Wort falsch, im Modul eine gesprochene
+     Schreibweise setzen (`ELEVENLABS_SPRECHEN = {'de': {'Cavadee': 'Kawadi', '64.000': 'vierundsechzigtausend'}}`;
+     Bild und Untertitel behalten die richtige Schreibweise). Für EN/FR (Piper) die Phoneme
+     (`PiperVoice.phonemize`) prüfen und fehlende Einträge in `aussprache.json` (espeak-Stil) ergänzen.
    - Tonspur mit `--nur-ton` erzeugen und **dieselbe Aufnahme zweimal prüfen**:
      `lernvideo_pruefen.py aussprache --sprache de --ton … --zeitplan …` (Whisper `medium`) und noch einmal mit
      `--modell large-v3` (auf der CPU über 10 Minuten für ein langes Video: im Hintergrund oder mit langem Timeout).
@@ -68,7 +75,7 @@ etwas hochgeladen wird. Es geht nie Ungeprüftes online.
    - Nicht als Fehler zählen, auch wenn beide Modelle sie melden: reine Schreibweisen (Zahl- und Datumsformate,
      Getrennt-/Zusammenschreibung, gleich klingende Wörter wie „alerter“/„alertez“), die Webadresse und Eigennamen,
      deren Phoneme geprüft und richtig sind.
-   - Je Fehler: Ursache suchen (Phoneme), `aussprache.json` ergänzen oder Satz umformulieren, Ton neu, erneut mit
+   - Je Fehler: Ursache suchen, gesprochene Schreibweise (DE) bzw. `aussprache.json` (EN/FR) ergänzen oder Satz umformulieren, Ton neu, erneut mit
      beiden Modellen prüfen. Höchstens 4 Runden je Satz. Bleibt danach ein Fehler: nicht hochladen, abbrechen.
    - Im Bericht nennen: die behobenen Stellen und alle Stellen, die nach dieser Regel stehen geblieben sind.
    - Rhythmus: keine Sätze über ca. 25 Wörter, kein Doppelpunkt nach Lautschrift, `pause_nach` 1,2–1,6 s vor neuen
@@ -108,7 +115,7 @@ erstellt); das Video folgt dem Dossier, nie umgekehrt.
 | `sendung/lernvideo_pruefen.py` | Prüfungen: `satzzahl`, `kontaktbogen`, `timing`, `transkript`, `aussprache`, `worte`, `wortsync`, `layout` |
 | `sendung/lernvideo_upload.py` | Upload direkt in den Kanal (keine Playlist), Vorschaubild, Sichtbarkeit |
 | `.github/workflows/lernvideo.yml` | von Hand starten: `video`, `sprachen`, `hochladen`, `sichtbarkeit`, `nur_sichtbarkeit` |
-| `sendung/aussprache.json` | Aussprache-Verzeichnis (gilt auch für die Sendung): deutsch, `franzoesisch`, `englisch`, `nicht_trennen` |
+| `sendung/aussprache.json` | Aussprache-Verzeichnis für Piper (Sendung, EN/FR der Videos): deutsch, `franzoesisch`, `englisch`, `nicht_trennen` |
 | `sendung/erzeuge_sendung.py` | liefert Sprecher (`Sprecher`), Zahlen- und Datumsaussprache, `lautschrift_bereinigen`, Farben, Schriften |
 | `lib/zeitung/orte.json`, `inseln.json` | Orte und Inselumrisse (Natural Earth, gemeinfrei) für Karten |
 | `sendung/requirements-lernvideo.txt` | Pakete (pycairo, qrcode, mido …); System: ffmpeg, fluidsynth, fluid-soundfont-gm, libcairo2-dev |
@@ -278,6 +285,9 @@ python3 lernvideo_pruefen.py wortsync --video <name> --sprache <de|en|fr> [--zei
 - Die Spracherkennung liefert je Lauf leicht andere Wörter; Anker nie auf Eigennamen setzen, die sie verhört.
 
 ## Aussprache (Stolperfallen)
+
+- Deutsch (Helmut, ElevenLabs): Lautschrift wirkt nicht. Falsch gesprochene Wörter über `ELEVENLABS_SPRECHEN` im
+  Modul lösen; Zahlen, die er falsch liest, ausgeschrieben übergeben. Die Punkte unten gelten für Piper (EN/FR).
 
 - Lautschrift in `aussprache.json` nur im **espeak-Stil**, wie die Stimme trainiert wurde (`r` statt `ʁ`; z. B.
   „Tarife“ `[[ tarˈiːfə ]]`, „Großbritannien“ `[[ ɡrˈoːsbritˈaniən ]]`). Vorher mit `PiperVoice.phonemize` vergleichen.

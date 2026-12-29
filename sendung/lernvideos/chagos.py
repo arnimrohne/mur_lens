@@ -1686,3 +1686,6 @@ YOUTUBE = {
         'untertitel': 'Français',
     },
 }
+
+# Mit Piper veröffentlicht, ohne abgelegte Tonspur: bei neuem Rendern weiter Piper statt der Standardstimme
+ELEVENLABS = {}
