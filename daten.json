@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-29T09:37:00+04:00",
- "laeufe": 192,
+ "stand": "2026-12-29T11:37:00+04:00",
+ "laeufe": 193,
  "topics": [
+  {
+   "id": "diebstahl-pomponette-dezember-2026",
+   "rubrik": "justiz",
+   "titel": "Strand Pomponette: Touristen aus dem Mietwagen bestohlen",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T10:54:05+04:00",
+   "aktualisiert": "2026-12-29T10:54:05+04:00",
+   "ort": "Savanne",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-29T10:54:05+04:00",
+     "nurDatum": false,
+     "titel": "Strand Pomponette: Touristen aus dem Mietwagen bestohlen",
+     "text": "Am Strand von Pomponette im Süden sind am Sonntag, 27. Dezember, zwei Touristen aus Italien bestohlen worden. Während sie am Strand waren, nahmen Unbekannte ihre Taschen aus dem Mietwagen. Der Schaden liegt bei etwa 30.000 Rupien.\n\nEinen Teil der Sachen fand die Polizei in einem Gebüsch. Bargeld und zwei Kameras fehlen noch. Überwachungskameras gibt es an der Stelle nicht, das erschwert die Suche nach den Tätern.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/pomponette-des-touristes-italiens-depouilles-sur-la-plage"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plage de Pomponette : des touristes volés dans leur voiture",
+       "text": "Deux touristes italiens ont été volés le dimanche 27 décembre à la plage de Pomponette, dans le Sud. Pendant qu’ils étaient sur le sable, des inconnus ont pris leurs sacs dans leur voiture de location. Le préjudice est d’environ 30 000 roupies.\n\nLa police a retrouvé une partie des affaires dans un buisson. De l’argent et deux appareils photo manquent encore. L’endroit n’a pas de caméras de surveillance, ce qui complique l’enquête."
+      },
+      "en": {
+       "titel": "Pomponette beach: tourists robbed from their hire car",
+       "text": "Two Italian tourists had their belongings stolen on Sunday 27 December at Pomponette beach in the south. While they were on the beach, thieves took their bags from their hire car. The loss is put at around 30,000 rupees.\n\nPolice found some of the items in a bush. Cash and two cameras are still missing. There are no security cameras at the site, which makes the search for the thieves harder."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zwei Touristen sind am Strand von Pomponette bestohlen worden. Ihre Taschen lagen im Mietwagen. Die Polizei fand einen Teil der Sachen in der Nähe wieder. Vom Täter fehlt jede Spur, denn Kameras gibt es dort nicht.",
+       "stichpunkte": [
+        "Tat am 27. Dezember gegen 11 Uhr",
+        "Schaden: rund Rs 30.000",
+        "Teil der Beute im Gebüsch gefunden",
+        "Keine Überwachungskameras am Ort"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Deux touristes ont été volés à la plage de Pomponette. Leurs sacs se trouvaient dans leur voiture de location. La police a retrouvé une partie des affaires à proximité. L’auteur reste inconnu, car il n’y a pas de caméras sur place.",
+       "stichpunkte": [
+        "Vol le 27 décembre vers 11 heures",
+        "Préjudice : environ Rs 30 000",
+        "Une partie du butin retrouvée dans un buisson",
+        "Pas de caméras de surveillance sur place"
+       ]
+      },
+      "en": {
+       "sprechtext": "Two tourists have been robbed at Pomponette beach. Their bags were in their hire car. Police found some of the items nearby. The thief has not been identified, as there are no cameras there.",
+       "stichpunkte": [
+        "Theft on 27 December at around 11 am",
+        "Loss: about Rs 30,000",
+        "Some items found in a bush",
+        "No security cameras at the site"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "privatschulen-zuschuesse-2027",
    "rubrik": "soziales",
@@ -2149,7 +2212,7 @@
    "id": "fcc-rechtshilfe-2026",
    "rubrik": "justiz",
    "titel": "Finanzermittler bitten zwölf Rechtsgebiete um Hilfe",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-26T10:48:56+04:00",
    "aktualisiert": "2026-12-26T10:48:56+04:00",
    "ort": "Mauritius",
@@ -3778,13 +3841,68 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Ohne Gurt gefahren: 79 Autofahrer müssen 1.000 Rupien zahlen",
+   "titel": "Silvester: Polizei kontrolliert auch tagsüber auf Alkohol",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-29T06:30:24+04:00",
+   "aktualisiert": "2026-12-29T11:00:00+04:00",
    "ort": "Mauritius",
-   "gewicht": 2,
+   "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-29T11:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Silvester: Polizei kontrolliert auch tagsüber auf Alkohol",
+     "text": "Über den Jahreswechsel sind auf Mauritius mehr Polizisten unterwegs. Auch Beamte aus der Verwaltung und die Spezialeinheit SMF helfen mit. Alkoholtests gibt es nicht nur nachts, sondern auch am Tag. Mehr Streifen fahren in Wohngebieten und in der Nähe von Banken. Auch gegen laute Musik in der Nacht und falsch geparkte Autos geht die Polizei vor.\n\nVom 25. bis zum 27. Dezember wurden 33 Fahrer mit dem Handy am Steuer erwischt. Sie zahlen je 3.000 Rupien und verlieren fünf bis zehn Punkte.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/les-services-essentiels-en-periode-festive-la-force-policiere-mobilise-le-maximum-dofficiers-2/726780/"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/du-25-au-27-decembre-telephone-au-volant-amende-de-rs-3-000-et-retrait-de-5-a-10-points-pour-33-chauffeurs/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nouvel An : contrôles d’alcoolémie aussi en journée",
+       "text": "La police mauricienne renforce sa présence pour le passage à la nouvelle année. Des agents administratifs et la SMF prêtent main-forte. Les tests d’alcoolémie ont lieu la nuit, mais aussi en journée. Il y aura plus de patrouilles dans les quartiers résidentiels et près des banques. La police interviendra aussi contre la musique trop forte la nuit et le stationnement illégal.\n\nDu 25 au 27 décembre, 33 conducteurs ont été surpris avec leur téléphone au volant. Chacun paiera 3 000 roupies et perdra cinq à dix points."
+      },
+      "en": {
+       "titel": "New Year: police to test for alcohol during the day too",
+       "text": "More police officers will be on duty in Mauritius over the New Year. Office staff and the SMF special unit are helping out. Alcohol tests will take place not only at night but also during the day. There will be more patrols in residential areas and near banks. Police will also act against loud music at night and illegal parking.\n\nBetween 25 and 27 December, 33 drivers were caught using a phone at the wheel. Each must pay 3,000 rupees and will lose five to ten points."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zum Jahreswechsel verstärkt die Polizei auf Mauritius ihre Kontrollen. Autofahrer müssen auch tagsüber mit Alkoholtests rechnen. Mehr Streifen gibt es außerdem in Wohngebieten und bei Banken. Zuvor waren über Weihnachten 79 Fahrer ohne Gurt bestraft worden.",
+       "stichpunkte": [
+        "Alkoholtests auch am Tag",
+        "Mehr Streifen in Wohngebieten und bei Banken",
+        "33 Fahrer mit Handy am Steuer erwischt",
+        "Handy am Steuer: Rs 3.000 und Punkte weg"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour le Nouvel An, la police mauricienne renforce ses contrôles. Les automobilistes peuvent être testés à l’alcool même en journée. Il y aura aussi plus de patrouilles dans les quartiers résidentiels et près des banques. Auparavant, 79 conducteurs avaient été sanctionnés à Noël pour non-port de la ceinture.",
+       "stichpunkte": [
+        "Tests d’alcoolémie aussi en journée",
+        "Plus de patrouilles : quartiers et banques",
+        "33 conducteurs surpris avec leur téléphone",
+        "Téléphone au volant : Rs 3 000 et des points"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius are stepping up checks for the New Year. Motorists can expect alcohol tests during the day as well. There will also be more patrols in residential areas and near banks. Earlier, 79 drivers were penalised over Christmas for not wearing a seat belt.",
+       "stichpunkte": [
+        "Alcohol tests during the day too",
+        "More patrols in residential areas, near banks",
+        "33 drivers caught using a phone",
+        "Phone at the wheel: Rs 3,000 and points lost"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T06:30:24+04:00",
      "nurDatum": false,
@@ -4257,7 +4375,7 @@
    "id": "versicherungssteuer-2027",
    "rubrik": "wirtschaft",
    "titel": "Versicherungssteuer: Lebensversicherungen und Rentenpläne sind ausgenommen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T12:00:00+04:00",
    "aktualisiert": "2026-12-26T11:16:00+04:00",
    "ort": "Mauritius",
@@ -9453,7 +9571,7 @@
    "aktualisiert": "2026-12-26T11:29:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Importe kosten 20,5 Prozent mehr als vor einem Jahr",
    "updates": [
     {
@@ -14900,12 +15018,75 @@
   {
    "id": "devisen-zufluesse",
    "rubrik": "wirtschaft",
-   "titel": "Bank of Mauritius verkaufte Devisen für 235 Millionen US-Dollar",
-   "status": "archiv",
+   "titel": "Rupie gewinnt an Wert, vor allem gegenüber dem Euro",
+   "status": "aktiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-12T12:00:00+04:00",
+   "aktualisiert": "2026-12-29T10:54:04+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-29T10:54:04+04:00",
+     "nurDatum": false,
+     "titel": "Rupie gewinnt an Wert, vor allem gegenüber dem Euro",
+     "text": "Die Rupie ist in den vergangenen Monaten stärker geworden. Im November kostete ein Dollar im Schnitt 47,80 Rupien, ein Euro 52,80 Rupien. Über sechs Monate legte die Rupie gegenüber dem Dollar um 1 Prozent zu, gegenüber dem Euro um 5 Prozent. Das geht aus einem Bericht der Ratingagentur CareEdge hervor.\n\nDie Notenbank verkaufte von Januar bis November 185 Millionen Dollar, um den Markt zu stützen. Die Agentur warnt aber: Mauritius muss viel einführen, vor allem Treibstoff. Das könnte die Rupie wieder schwächen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/la-roupie-se-renforce-face-au-dollar-et-leuro"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La roupie se raffermit, surtout face à l’euro",
+       "text": "La roupie s’est renforcée ces derniers mois. En novembre, un dollar coûtait en moyenne 47,80 roupies et un euro 52,80 roupies. En six mois, la roupie a gagné 1 % face au dollar et 5 % face à l’euro. C’est ce qui ressort d’un rapport de l’agence de notation CareEdge.\n\nDe janvier à novembre, la Banque de Maurice a vendu 185 millions de dollars pour soutenir le marché. L’agence met toutefois en garde : Maurice importe beaucoup, surtout du carburant. Cela pourrait de nouveau affaiblir la roupie."
+      },
+      "en": {
+       "titel": "Rupee gains ground, especially against the euro",
+       "text": "The rupee has strengthened in recent months. In November, a dollar cost an average of 47.80 rupees and a euro 52.80 rupees. Over six months, the rupee gained 1% against the dollar and 5% against the euro. The figures come from a report by the rating agency CareEdge.\n\nFrom January to November, the central bank sold 185 million dollars to support the market. But the agency warns that Mauritius imports a great deal, especially fuel. This could weaken the rupee again."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die mauritische Rupie hat zuletzt an Wert gewonnen. Ein Euro kostete im November im Schnitt 52,80 Rupien, ein Dollar 47,80 Rupien. Fachleute warnen aber, dass der Aufschwung nicht sicher ist. Das Land muss viele Waren einführen. Zuvor hatte der Premierminister einigen Händlern vorgeworfen, Dollar zu horten.",
+       "stichpunkte": [
+        "Rupie in 6 Monaten 5 % stärker zum Euro",
+        "Zum Dollar beträgt das Plus 1 %",
+        "Notenbank verkaufte 185 Millionen Dollar",
+        "Risiko: hohe Kosten für Importe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La roupie mauricienne a repris de la valeur. En novembre, un euro coûtait en moyenne 52,80 roupies et un dollar 47,80 roupies. Les experts préviennent que cette embellie reste incertaine. Le pays doit importer beaucoup de produits. Auparavant, le Premier ministre avait accusé certains opérateurs de stocker des dollars.",
+       "stichpunkte": [
+        "Roupie : + 5 % face à l’euro en 6 mois",
+        "Face au dollar, le gain est de 1 %",
+        "La Banque centrale a vendu 185 millions USD",
+        "Risque : coût élevé des importations"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Mauritian rupee has gained in value. In November, a euro cost an average of 52.80 rupees and a dollar 47.80 rupees. Experts warn that the recovery is not certain. The country has to import many goods. Earlier, the prime minister accused some traders of hoarding dollars.",
+       "stichpunkte": [
+        "Rupee up 5% against the euro in 6 months",
+        "The gain against the dollar is 1%",
+        "Central bank sold 185 million dollars",
+        "Risk: high cost of imports"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "52,80 Rs",
+       "fr": "52,80 Rs",
+       "en": "Rs 52.80"
+      },
+      "text": {
+       "de": "kostete ein Euro im November 2026 im Durchschnitt",
+       "fr": "prix moyen d’un euro en novembre 2026",
+       "en": "average price of one euro in November 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-12T12:00:00+04:00",
      "nurDatum": true,
@@ -15141,7 +15322,8 @@
     }
    ],
    "gewicht": 4,
-   "ort": "Mauritius"
+   "ort": "Mauritius",
+   "dossier": "inflation-rupie"
   },
   {
    "id": "flughafen-umstrukturierung",
@@ -15580,12 +15762,67 @@
   {
    "id": "muelldeponie-mare-chicose",
    "rubrik": "umwelt",
-   "status": "archiv",
+   "status": "aktiv",
    "gewicht": 3,
-   "titel": "Mülldeponie Mare-Chicose: Vertrag mit Betreiber vor der Kündigung",
+   "titel": "Feuer auf der Deponie Mare-Chicose ist gelöscht",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-18T10:00:00+04:00",
+   "aktualisiert": "2026-12-29T11:33:56+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-29T11:33:56+04:00",
+     "nurDatum": false,
+     "titel": "Feuer auf der Deponie Mare-Chicose ist gelöscht",
+     "text": "Auf der Mülldeponie Mare-Chicose hat es in der Nacht zum Dienstag gebrannt. Das Feuer brach laut Umweltministerium gegen 1 Uhr 46 aus. Rund drei Stunden später war es gelöscht. Die Feuerwehr war mit Tankwagen im Einsatz, der Betreiber half mit Baggern und Wasser.\n\nDie Lage wird weiter beobachtet. Ab Mittag soll die Deponie wieder normal arbeiten. Zur Ursache macht das Ministerium keine Angaben.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3467"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/mare-chicose-lincendie-eteint-les-activites-reprennent-a-midi/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mare-Chicose : l’incendie de la décharge est éteint",
+       "text": "Un feu s’est déclaré dans la nuit de lundi à mardi à la décharge de Mare-Chicose. Selon le ministère de l’Environnement, il a commencé vers 1 h 46. Il était éteint environ trois heures plus tard. Les pompiers sont intervenus avec des camions-citernes, et l’exploitant a fourni des pelleteuses et de l’eau.\n\nLe site reste sous surveillance. Il doit reprendre une activité normale à partir de midi. Le ministère ne donne pas d’information sur la cause."
+      },
+      "en": {
+       "titel": "Fire at Mare-Chicose landfill has been put out",
+       "text": "A fire broke out overnight into Tuesday at the Mare-Chicose landfill. According to the environment ministry, it started at around 1:46 am. It was out about three hours later. Firefighters used water tankers, and the operator helped with excavators and water.\n\nThe site is still being monitored. It is due to return to normal operations from midday. The ministry gives no information about the cause."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf der Mülldeponie Mare-Chicose ist in der Nacht ein Feuer ausgebrochen. Die Feuerwehr konnte es nach rund drei Stunden löschen. Ab Mittag soll der Betrieb wieder normal laufen. Zuvor war bekannt geworden, dass das Umweltministerium den Vertrag mit dem Betreiber auflösen will.",
+       "stichpunkte": [
+        "Feuer am 29. Dezember gegen 1:46 Uhr",
+        "Gegen 4:30 Uhr gelöscht",
+        "Normaler Betrieb ab Mittag",
+        "Keine Angaben zur Ursache"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un feu s’est déclaré cette nuit à la décharge de Mare-Chicose. Les pompiers l’ont éteint en trois heures environ. Le site doit fonctionner normalement à partir de midi. Auparavant, on avait appris que le ministère de l’Environnement voulait mettre fin au contrat de l’exploitant.",
+       "stichpunkte": [
+        "Feu le 29 décembre vers 1 h 46",
+        "Éteint vers 4 h 30",
+        "Reprise normale à partir de midi",
+        "Aucune information sur la cause"
+       ]
+      },
+      "en": {
+       "sprechtext": "A fire broke out overnight at the Mare-Chicose landfill. Firefighters put it out in about three hours. The site is due to run normally again from midday. Earlier, it emerged that the environment ministry wants to end the contract with the operator.",
+       "stichpunkte": [
+        "Fire on 29 December at around 1:46 am",
+        "Out by around 4:30 am",
+        "Normal operations from midday",
+        "No information about the cause"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-18T10:00:00+04:00",
      "nurDatum": false,
@@ -15734,7 +15971,7 @@
      }
     }
    ],
-   "ort": "Mauritius"
+   "ort": "Mare-Chicose"
   },
   {
    "id": "aerzte-unbezahlter-urlaub",
@@ -21707,10 +21944,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-29T09:37:00+04:00",
-  "de": "Beim Wasserversorger CWA sind nach einem Zeitungsbericht längere Abschaltungen im Gespräch, beschlossen ist nichts. Auf Rodrigues nehmen die Menschen in Mont-Lubin Abschied von Serge Clair, der am Mittwoch beigesetzt wird. Das Alpha College in Port-Louis klagt gegen das Ende seiner staatlichen Zuschüsse.",
-  "fr": "Selon la presse, des coupures d’eau plus longues sont à l’étude à la CWA, mais rien n’est décidé. À Rodrigues, la population dit adieu à Serge Clair à Mont-Lubin, avant ses funérailles mercredi. À Port-Louis, Alpha College conteste en justice la fin de ses subventions publiques.",
-  "en": "Longer water cuts are under consideration at the water company CWA, according to a press report, but nothing has been decided. In Rodrigues, people are saying goodbye to Serge Clair in Mont-Lubin ahead of his funeral on Wednesday. Alpha College in Port-Louis is going to court over the loss of its state funding."
+  "zeit": "2026-12-29T11:37:00+04:00",
+  "de": "Auf der Mülldeponie Mare-Chicose hat es in der Nacht gebrannt, das Feuer ist gelöscht. Die Rupie hat in den vergangenen Monaten gegenüber Euro und Dollar an Wert gewonnen. Zum Jahreswechsel kontrolliert die Polizei auch tagsüber auf Alkohol am Steuer.",
+  "fr": "Un feu s’est déclaré cette nuit à la décharge de Mare-Chicose ; il est éteint. La roupie s’est renforcée ces derniers mois face à l’euro et au dollar. Pour le Nouvel An, la police contrôlera aussi l’alcool au volant en journée.",
+  "en": "A fire broke out overnight at the Mare-Chicose landfill and has been put out. The rupee has gained in value against the euro and the dollar in recent months. Over the New Year, police will also test drivers for alcohol during the day."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
