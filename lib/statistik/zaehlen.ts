@@ -43,7 +43,7 @@ export function seiteUndSprache(pfad: string): { seite: string; sprache: string 
     p = p.slice(3) || '/';
   }
   if (p.length > 1) p = p.replace(/\/$/, '');
-  return { seite: SEITEN.some((m) => m.test(p)) ? p : 'andere', sprache };
+  return { seite: SEITEN.some((m) => m.test(p)) ? p : ANDERE, sprache };
 }
 
 const QUELLEN: [RegExp, string][] = [
@@ -83,6 +83,12 @@ export function herkunft(referrer: string, eigenerHost: string): { herkunft: str
   return { herkunft: /^[a-z0-9.-]{1,60}$/.test(host) ? host : 'andere', intern: false };
 }
 
+/**
+ * Cookie für Geräte der Redaktion: Die Middleware setzt es nur nach dem Passwort für Statistik oder Kanal,
+ * /api/zaehler zählt solche Geräte nicht mit. Leser bekommen es nie.
+ */
+export const EIGENES_GERAET = 'gazet-nicht-zaehlen';
+
 const BOT = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|monitor|curl|wget|python|vercel/i;
 
 export function istBot(ua: string): boolean {
@@ -119,9 +125,15 @@ export function anzeigenFeld(platz: unknown, ereignis: unknown, id: unknown, bek
   return `anzeige:${platz}|${ereignis}|${id}`;
 }
 
+/** Sammelname für interne Seiten (Kanal, Statistik) und unbekannte Adressen. */
+export const ANDERE = 'andere';
+/** Vorsatz der zweiten Zählung für diese Seiten, damit die Statistik sie überall abziehen kann. */
+export const ANDERE_VORSATZ = '~';
+
 /** Felder, die für einen Aufruf im Tages-Hash hochgezählt werden. */
 export function felder(a: Aufruf): string[] {
   const liste = ['aufrufe', `seite:${a.seite}`, `sprache:${a.sprache}`, `geraet:${a.geraet}`];
   if (a.besuch) liste.push('besuche', `herkunft:${a.herkunft}`, `land:${a.land}`, `stadt:${a.stadt}`);
+  if (a.seite === ANDERE) liste.push(...liste.map((f) => ANDERE_VORSATZ + f));
   return liste;
 }

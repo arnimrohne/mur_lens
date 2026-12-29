@@ -150,6 +150,12 @@ describe('Lernvideo im Dossier', () => {
     expect(f.video).toEqual({ youtube: { de: 'abcdefghijk' }, vorschau: { de: '/bilder/lernvideo-feiertag-weihnachten-de.jpg' } });
   });
 
+  it('übernimmt das Kurzvideo eines Dossiers neben dem Lernvideo', () => {
+    const roh = { ...dossierDatei.dossiers[0], kurzvideo: { youtube: { de: '1e2B2MxrKP0' }, vorschau: { de: '/bilder/lernvideo-stromausfall-short-de.jpg' } } };
+    expect(parseDossiers({ dossiers: [roh] })[0].kurzvideo).toEqual({ youtube: { de: '1e2B2MxrKP0' }, vorschau: { de: '/bilder/lernvideo-stromausfall-short-de.jpg' } });
+    expect(parseDossiers(dossierDatei)[0].kurzvideo).toBeUndefined();
+  });
+
   it('verwirft ein Video ohne gültige ID', () => {
     expect(parseDossierVideo({ youtube: { de: 'x' } })).toBeUndefined();
     expect(parseDossierVideo(undefined)).toBeUndefined();

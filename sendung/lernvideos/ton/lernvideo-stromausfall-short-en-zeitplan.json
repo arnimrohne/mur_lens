@@ -1,0 +1,106 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 6.257460317460318,
+  "saetze": [
+   [
+    0.5,
+    5.457460317460318,
+    "On the 27th of December, thousands of homes in Mauritius were without power."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 6.257460317460318,
+  "dauer": 7.63795918367347,
+  "saetze": [
+   [
+    0.5,
+    3.077414965986394,
+    "The cause was a fault at the Wooton substation."
+   ],
+   [
+    3.8774149659863943,
+    6.83795918367347,
+    "Vacoas and Curepipe were among the areas hit."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 13.895419501133787,
+  "dauer": 8.908662131519275,
+  "saetze": [
+   [
+    0.5,
+    4.900181405895692,
+    "By the evening, the electricity board said everyone had power again."
+   ],
+   [
+    5.700181405895692,
+    7.708707482993197,
+    "But repairs were still under way."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 22.804081632653062,
+  "dauer": 8.839002267573695,
+  "saetze": [
+   [
+    0.5,
+    3.181904761904762,
+    "The north had already suffered cuts over Christmas."
+   ],
+   [
+    3.981904761904762,
+    7.639047619047619,
+    "According to the board, the network was overloaded in the heat."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 31.643083900226756,
+  "dauer": 11.904036281179138,
+  "saetze": [
+   [
+    0.5,
+    3.750793650793651,
+    "The 22nd of December showed how thin the margin is."
+   ],
+   [
+    4.550793650793651,
+    10.704081632653061,
+    "Demand hit a record 606 megawatts, with just 9 megawatts in reserve."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 43.547120181405894,
+  "dauer": 6.355555555555555,
+  "saetze": [
+   [
+    0.5,
+    5.155600907029479,
+    "From the 28th of December, the board expects more pressure on the grid again."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 49.90267573696145,
+  "dauer": 5.208798185941043,
+  "saetze": [
+   [
+    0.5,
+    3.8088435374149663,
+    "More in our explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]

@@ -64,6 +64,17 @@ export function DossierVideoBlock({ video, sprache, texte }: VideoProps) {
   );
 }
 
+/** Kurzvideo (Short, Hochformat) im Dossier, zusätzlich zum Lernvideo. */
+export function DossierKurzvideoBlock({ video, sprache, texte }: VideoProps) {
+  if (!Object.values(video.youtube).some(Boolean)) return null;
+  return (
+    <section id="kurzvideo" className="gz-dossier-abschnitt gz-dossier-video gz-dossier-kurzvideo" aria-labelledby="h-dossier-kurzvideo">
+      <h2 id="h-dossier-kurzvideo">{texte.feiertagVideo}</h2>
+      <VideoFlaeche video={video} sprache={sprache} texte={texte} titel={texte.feiertagVideo} hochformat />
+    </section>
+  );
+}
+
 /** Short-Video im Eintrag eines Feiertags (Hochformat). */
 export function FeiertagVideo({ video, sprache, texte, name }: VideoProps & { name: string }) {
   if (!Object.values(video.youtube).some(Boolean)) return null;

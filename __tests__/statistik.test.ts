@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { abTag, alsCsv, bereich, istDatum, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
+import { abTag, alsCsv, bereich, istDatum, letzterUngetrennterTag, ohneAndere, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
+import { tagesZahlen } from '@/lib/statistik/speicher';
 import type { TagesZahlen } from '@/lib/statistik/speicher';
 import { felder, geraet, herkunft, istBot, mauritiusTag, seiteUndSprache, stadt } from '@/lib/statistik/zaehlen';
 
@@ -40,6 +41,32 @@ describe('zählen', () => {
     const basis = { tag: '2026-12-20', seite: '/', herkunft: 'Google', land: 'DE', stadt: 'DE|Berlin', geraet: 'Handy', sprache: 'de' };
     expect(felder({ ...basis, besuch: false })).not.toContain('herkunft:Google');
     expect(felder({ ...basis, besuch: true })).toEqual(expect.arrayContaining(['besuche', 'herkunft:Google', 'land:DE', 'stadt:DE|Berlin']));
+  });
+});
+
+describe('ohne interne und sonstige Seiten', () => {
+  const zaehle = (tag: string, aufrufe: Parameters<typeof felder>[0][], getrennt = true) => {
+    const hash: Record<string, number> = {};
+    for (const a of aufrufe) for (const f of felder(a)) if (getrennt || !f.startsWith('~')) hash[f] = (hash[f] ?? 0) + 1;
+    return tagesZahlen(tag, hash);
+  };
+  const leser = { tag: '', besuch: true, seite: '/', herkunft: 'Google', land: 'MU', stadt: 'MU|Moka', geraet: 'Handy', sprache: 'de' };
+  const ich = { ...leser, seite: 'andere', herkunft: 'direkt', land: 'DE', stadt: 'DE|Berlin', geraet: 'Computer' };
+
+  it('zieht sie aus allen Zahlen ab, als wären sie nie gezählt worden', () => {
+    const mit = zaehle('2026-12-30', [leser, ich, { ...ich, besuch: false }, { ...leser, land: 'DE', stadt: 'DE|Berlin' }]);
+    expect(mit.aufrufe).toBe(4);
+    expect(ohneAndere([mit])).toEqual([zaehle('2026-12-30', [leser, { ...leser, land: 'DE', stadt: 'DE|Berlin' }])]);
+    expect(letzterUngetrennterTag([mit])).toBeUndefined();
+    expect(alsCsv([mit])).not.toContain('~');
+  });
+
+  it('ältere Tage: Aufrufe genau, Besuche höchstens so viele wie Aufrufe', () => {
+    const alt = zaehle('2026-12-20', [leser, ich, ich], false);
+    const [ohne] = ohneAndere([alt]);
+    expect(ohne).toMatchObject({ aufrufe: 1, besuche: 1 });
+    expect(ohne.merkmale.seite).toEqual({ '/': 1 });
+    expect(letzterUngetrennterTag([alt, zaehle('2026-12-30', [ich])])).toBe('2026-12-20');
   });
 });
 

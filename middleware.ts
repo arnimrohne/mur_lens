@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
+import { EIGENES_GERAET } from '@/lib/statistik/zaehlen';
 import { SEITEN_HOST } from '@/lib/zeitung/seite';
 
 const ZEITUNG_PFAD = '/zeitung';
@@ -18,8 +19,15 @@ export function middleware(anfrage: NextRequest): NextResponse {
   if (/^\/(zeitung\/)?(statistik|kanal)(\/|$)/.test(anfrage.nextUrl.pathname)) {
     const gesperrt = statistikGesperrt(anfrage);
     if (gesperrt) return gesperrt;
+    // Wer das Passwort kennt, gehört zur Redaktion: Dieses Gerät zählt in der Statistik nicht mehr mit.
+    const antwort = weiterleiten(anfrage);
+    antwort.cookies.set(EIGENES_GERAET, '1', { path: '/', maxAge: 400 * 86400, httpOnly: true, sameSite: 'lax', secure: anfrage.nextUrl.protocol === 'https:' });
+    return antwort;
   }
+  return weiterleiten(anfrage);
+}
 
+function weiterleiten(anfrage: NextRequest): NextResponse {
   const host = (anfrage.headers.get('host') ?? '').split(':')[0].toLowerCase();
   if (host !== SEITEN_HOST) return NextResponse.next();
 
