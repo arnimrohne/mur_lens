@@ -1,8 +1,491 @@
 {
  "schema": 1,
- "stand": "2026-12-29T11:37:00+04:00",
- "laeufe": 193,
+ "stand": "2026-12-29T15:54:00+04:00",
+ "laeufe": 194,
  "topics": [
+  {
+   "id": "kuehlgeraete-regeln-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Kühlgeräte: Bis zu 1 Million Rupien Strafe bei Verstößen",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T15:37:09+04:00",
+   "aktualisiert": "2026-12-29T15:37:09+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-29T15:37:09+04:00",
+     "nurDatum": false,
+     "titel": "Kühlgeräte: Bis zu 1 Million Rupien Strafe bei Verstößen",
+     "text": "Für Kühlgeräte gelten auf Mauritius strengere Regeln. Wer gegen die Vorgaben zum Stromverbrauch verstößt, zahlt deutlich mehr als bisher. Die Höchststrafen steigen von 100.000 auf 500.000 Rupien und je nach Fall von 200.000 auf 1 Million Rupien.\n\nDie Änderung gilt rückwirkend seit dem 24. Dezember. Neu geregelt sind auch Weinkühlschränke, Minibars und besonders leise Geräte.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/appareils-frigorifiques-les-amendes-multipliees-par-cinq-de-nouvelles-normes-introduites/"
+      },
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3474"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Appareils frigorifiques : jusqu’à Rs 1 million d’amende",
+       "text": "Les règles se durcissent à Maurice pour les appareils frigorifiques. Ceux qui ne respectent pas les normes de consommation d’électricité paieront bien plus qu’avant. Les amendes maximales passent de 100 000 à 500 000 roupies et, dans certains cas, de 200 000 à 1 million de roupies.\n\nLa modification s’applique rétroactivement depuis le 24 décembre. Les caves à vin, les minibars et les appareils très silencieux font aussi l’objet de nouvelles règles."
+      },
+      "en": {
+       "titel": "Fridges: fines of up to Rs 1 million for breaches",
+       "text": "Stricter rules now apply to refrigerating appliances in Mauritius. Anyone who breaks the energy consumption standards will pay far more than before. Maximum fines rise from 100,000 to 500,000 rupees and, in some cases, from 200,000 to 1 million rupees.\n\nThe change applies retroactively from 24 December. There are also new rules for wine coolers, minibars and very quiet appliances."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius verschärft die Regeln für Kühlgeräte. Bei Verstößen gegen die Energieregeln drohen fünfmal so hohe Strafen wie bisher. Im Höchstfall ist es 1 Million Rupien. Die Regeln gelten schon seit dem 24. Dezember.",
+       "stichpunkte": [
+        "Höchststrafen verfünffacht",
+        "Bis zu Rs 1 Million je nach Fall",
+        "Gültig seit 24. Dezember 2026"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice durcit les règles pour les appareils frigorifiques. En cas de non-respect des normes d’énergie, les amendes sont multipliées par cinq. Elles peuvent atteindre 1 million de roupies. Les règles s’appliquent depuis le 24 décembre.",
+       "stichpunkte": [
+        "Amendes maximales multipliées par 5",
+        "Jusqu’à Rs 1 million selon les cas",
+        "En vigueur depuis le 24 décembre 2026"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is tightening the rules for refrigerating appliances. Fines for breaking energy standards are now five times higher. They can reach 1 million rupees. The rules have applied since 24 December.",
+       "stichpunkte": [
+        "Maximum fines increased fivefold",
+        "Up to Rs 1 million depending on the case",
+        "In force since 24 December 2026"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "angriff-polizist-saint-pierre-2026",
+   "rubrik": "justiz",
+   "titel": "Saint-Pierre: Polizist bei Verkehrskontrolle mit Helm geschlagen",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T12:52:19+04:00",
+   "aktualisiert": "2026-12-29T12:52:19+04:00",
+   "ort": "Moka",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-29T12:52:19+04:00",
+     "nurDatum": false,
+     "titel": "Saint-Pierre: Polizist bei Verkehrskontrolle mit Helm geschlagen",
+     "text": "Bei einer Verkehrskontrolle in Saint-Pierre im Bezirk Moka ist am Montag ein Polizist verletzt worden. Eine 21-Jährige soll mit dem Motorroller auf ihn zugefahren sein und ihn dann mit dem Helm geschlagen haben. Passanten halfen, sie festzuhalten.\n\nDer Polizist wurde im Krankenhaus behandelt und ist wieder zu Hause. Der Alkoholtest der Fahrerin war positiv, einen Führerschein konnte sie nicht zeigen. Sie wurde festgenommen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/saint-pierre-une-motocycliste-de-21-ans-agresse-un-sergent-de-police-coups-de-casque"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Saint-Pierre : un policier frappé à coups de casque",
+       "text": "Un policier a été blessé lundi lors d’un contrôle routier à Saint-Pierre, dans le district de Moka. Une femme de 21 ans aurait foncé sur lui avec son scooter, puis l’aurait frappé avec son casque. Des passants ont aidé à la maîtriser.\n\nLe policier a été soigné à l’hôpital et a pu rentrer chez lui. L’alcootest de la conductrice était positif et elle n’a pas pu présenter de permis. Elle a été arrêtée."
+      },
+      "en": {
+       "titel": "Saint-Pierre: police officer hit with helmet at road check",
+       "text": "A police officer was injured on Monday at a road check in Saint-Pierre in the Moka district. A 21-year-old woman is alleged to have driven her scooter at him and then hit him with her helmet. Passers-by helped to restrain her.\n\nThe officer was treated in hospital and has returned home. The rider tested positive for alcohol and could not show a licence. She was arrested."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Saint-Pierre bei Moka ist ein Polizist bei einer Verkehrskontrolle verletzt worden. Eine junge Fahrerin soll ihn mit ihrem Helm geschlagen haben. Der Alkoholtest bei ihr war positiv. Sie wurde festgenommen.",
+       "stichpunkte": [
+        "Vorfall am Montag, 28. Dezember",
+        "Alkoholtest bei der Fahrerin positiv",
+        "Polizist nach Behandlung wieder zu Hause"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Saint-Pierre, près de Moka, un policier a été blessé lors d’un contrôle routier. Une jeune conductrice l’aurait frappé avec son casque. Son alcootest était positif. Elle a été arrêtée.",
+       "stichpunkte": [
+        "Faits survenus lundi 28 décembre",
+        "Alcootest positif pour la conductrice",
+        "Le policier est rentré chez lui après des soins"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Saint-Pierre near Moka, a police officer was injured at a road check. A young rider is alleged to have hit him with her helmet. She tested positive for alcohol. She was arrested.",
+       "stichpunkte": [
+        "Incident on Monday 28 December",
+        "Rider tested positive for alcohol",
+        "Officer back home after treatment"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "le-bouchon-smart-city",
+   "rubrik": "umwelt",
+   "titel": "Le Bouchon: Hotelprojekt darf weitergehen, Düne wird geschützt",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T11:35:00+04:00",
+   "aktualisiert": "2026-12-29T11:35:00+04:00",
+   "ort": "Grand-Port",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-29T11:35:00+04:00",
+     "nurDatum": false,
+     "titel": "Le Bouchon: Hotelprojekt darf weitergehen, Düne wird geschützt",
+     "text": "Die Umweltorganisation Eco-Sud ist mit ihrer Klage gegen ein Hotelprojekt in Le Bouchon gescheitert. Das Umweltgericht ELUAT entschied am 23. Dezember, dass die Genehmigung im Wesentlichen den Regeln entspricht. Geplant ist ein Fünf-Sterne-Hotel, später eine größere Siedlung.\n\nEinen Fehler sah das Gericht aber: Eine geschützte Sanddüne fehlte auf dem Lageplan. Das Umweltministerium soll nun festlegen, dass auf der Düne nicht gebaut wird.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/environnement-le-bouchon-smart-city-leluat-rejette-la-plainte-deco-sud-mais-prone-la-protection-de-la-dune/726808/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le Bouchon : le projet d’hôtel validé, la dune protégée",
+       "text": "L’ONG Eco-Sud a perdu son recours contre un projet d’hôtel à Le Bouchon. Le tribunal de l’environnement ELUAT a jugé le 23 décembre que le permis respectait les règles pour l’essentiel. Un hôtel cinq étoiles est prévu, puis un ensemble plus vaste.\n\nLe tribunal relève toutefois une faute : une dune protégée ne figurait pas sur le plan. Le ministère de l’Environnement doit maintenant préciser qu’aucune construction n’est permise sur la dune."
+      },
+      "en": {
+       "titel": "Le Bouchon: hotel project can proceed, dune protected",
+       "text": "The environmental group Eco-Sud has lost its case against a hotel project in Le Bouchon. The environment tribunal ELUAT ruled on 23 December that the permit largely complied with the rules. A five-star hotel is planned, followed by a larger development.\n\nThe tribunal did find one fault: a protected sand dune was missing from the site plan. The environment ministry must now specify that nothing may be built on the dune."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Umweltschützer sind mit einer Klage gegen ein Hotelprojekt in Le Bouchon gescheitert. Das Umweltgericht hält die Genehmigung für gültig. Eine Sanddüne muss aber geschützt werden. Auf dem Lageplan hatte sie gefehlt.",
+       "stichpunkte": [
+        "Urteil des Umweltgerichts vom 23. Dezember",
+        "Geplant ist ein 5-Sterne-Hotel",
+        "Kein Bau auf der Sanddüne"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Des défenseurs de l’environnement ont perdu leur recours contre un projet d’hôtel à Le Bouchon. Le tribunal juge le permis valable. Une dune doit cependant être protégée. Elle ne figurait pas sur le plan.",
+       "stichpunkte": [
+        "Décision du tribunal du 23 décembre",
+        "Un hôtel 5 étoiles est prévu",
+        "Aucune construction sur la dune"
+       ]
+      },
+      "en": {
+       "sprechtext": "Environmentalists have lost a case against a hotel project in Le Bouchon. The tribunal considers the permit valid. But a sand dune must be protected. It had been missing from the site plan.",
+       "stichpunkte": [
+        "Tribunal ruling of 23 December",
+        "A 5-star hotel is planned",
+        "No building on the sand dune"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlta-service-2026",
+   "rubrik": "alltag",
+   "titel": "Nach Beschwerden: Verkehrsamt NLTA soll besser werden",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T12:00:00+04:00",
+   "aktualisiert": "2026-12-29T12:00:00+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-29T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Nach Beschwerden: Verkehrsamt NLTA soll besser werden",
+     "text": "Beim Verkehrsamt NLTA in Port-Louis soll der Service besser werden. Verkehrsminister Osman Mahomed besuchte die Behörde unangemeldet, weil sich viele Menschen beschwert hatten. Er stellte rund zehn Maßnahmen vor.\n\nAuf den Wartenummern stehen künftig Uhrzeit und Schalter. Leere Schalter werden geschlossen, damit niemand vergeblich ansteht. Anrufe sollen eigene Mitarbeiter annehmen, der Vertrag mit dem externen Callcenter endet. Pflanzer und Taxifahrer können ab dem 1. Januar online bezahlen.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3475"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Après des plaintes, la NLTA doit améliorer son service",
+       "text": "Le service doit s’améliorer à la NLTA, l’autorité des transports à Port-Louis. Le ministre Osman Mahomed s’y est rendu à l’improviste après de nombreuses plaintes. Il a présenté une dizaine de mesures.\n\nLes tickets d’attente indiqueront l’heure et le guichet. Les guichets sans personnel seront fermés pour éviter toute confusion. Des employés de la NLTA répondront au téléphone, et le contrat du centre d’appels externe prendra fin. Planteurs et chauffeurs de taxi pourront payer en ligne dès le 1er janvier."
+      },
+      "en": {
+       "titel": "After complaints, transport authority NLTA must improve",
+       "text": "Service is to improve at the NLTA, the transport authority in Port-Louis. Transport Minister Osman Mahomed paid an unannounced visit after many complaints. He presented about ten measures.\n\nQueue tickets will show the time and counter. Counters without staff will be closed to avoid confusion. NLTA employees will answer the phones, and the contract with the external call centre will end. Planters and taxi drivers will be able to pay online from 1 January."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Verkehrsamt NLTA in Port-Louis soll Besucher besser bedienen. Der Verkehrsminister hat dort unangemeldet vorbeigeschaut. Er will klare Wartenummern und besser erreichbare Telefone. Einige Zahlungen gehen ab Januar auch im Internet.",
+       "stichpunkte": [
+        "Rund 10 Maßnahmen angekündigt",
+        "Wartenummern mit Uhrzeit und Schalter",
+        "Eigene Mitarbeiter statt externes Callcenter",
+        "Mehr Online-Zahlungen ab 1. Januar"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La NLTA, à Port-Louis, doit mieux accueillir le public. Le ministre des Transports y a fait une visite surprise. Il veut des tickets plus clairs et un meilleur accueil téléphonique. Certains paiements pourront aussi se faire en ligne dès janvier.",
+       "stichpunkte": [
+        "Une dizaine de mesures annoncées",
+        "Tickets avec heure et guichet",
+        "Employés de la NLTA au téléphone",
+        "Plus de paiements en ligne dès le 1er janvier"
+       ]
+      },
+      "en": {
+       "sprechtext": "The NLTA in Port-Louis is to serve the public better. The transport minister made a surprise visit. He wants clearer queue tickets and a better phone service. Some payments can also be made online from January.",
+       "stichpunkte": [
+        "About 10 measures announced",
+        "Queue tickets with time and counter",
+        "NLTA staff instead of external call centre",
+        "More online payments from 1 January"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "akademien-wechsel-2027",
+   "rubrik": "soziales",
+   "titel": "Grade 10: Neue Anträge für Akademien am 6. und 7. Januar",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T12:39:17+04:00",
+   "aktualisiert": "2026-12-29T12:39:17+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-29T12:39:17+04:00",
+     "nurDatum": false,
+     "titel": "Grade 10: Neue Anträge für Akademien am 6. und 7. Januar",
+     "text": "Eltern können für das Schuljahr 2027 noch einmal einen Platz an einer Akademie beantragen. Das gilt für Kinder in Grade 10, die keinen Platz bekommen haben oder an eine andere Akademie wechseln möchten. Anträge sind nur am 6. und 7. Januar möglich, von 9 bis 15 Uhr.\n\nDie Formulare gibt es an vier Schulen: Royal College Port-Louis, Queen Elizabeth College in Rose-Hill, Sookdeo Bissoondoyal State College in Rose-Belle und Quatre Bornes State Secondary School. Nötig sind Geburtsurkunde, Ausweis eines Elternteils und das NCE-Zeugnis 2026.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3456"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/grade-10-en-2027-les-parents-invites-a-soumettre-de-nouvelles-demandes-de-transfert-vers-les-academies/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Grade 10 : nouvelles demandes pour les académies les 6 et 7 janvier",
+       "text": "Les parents peuvent de nouveau demander une place dans une académie pour l’année scolaire 2027. Cela concerne les élèves de Grade 10 qui n’ont pas obtenu de place ou qui veulent changer d’académie. Les demandes se font uniquement les 6 et 7 janvier, de 9 h à 15 h.\n\nIl faut se rendre dans l’une de ces quatre écoles : Royal College Port-Louis, Queen Elizabeth College à Rose-Hill, Sookdeo Bissoondoyal State College à Rose-Belle ou Quatre Bornes State Secondary School. Il faut l’acte de naissance, la carte d’identité d’un parent et les résultats du NCE 2026."
+      },
+      "en": {
+       "titel": "Grade 10: new academy applications on 6 and 7 January",
+       "text": "Parents can apply again for a place at an academy for the 2027 school year. This is for Grade 10 pupils who did not get a place or want to move to another academy. Applications are accepted only on 6 and 7 January, from 9 am to 3 pm.\n\nThey must be made at one of four schools: Royal College Port-Louis, Queen Elizabeth College in Rose-Hill, Sookdeo Bissoondoyal State College in Rose-Belle or Quatre Bornes State Secondary School. Parents need the birth certificate, their identity card and the NCE 2026 results."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Eltern auf Mauritius können ihr Kind noch einmal für eine Akademie anmelden. Es geht um Grade 10 im Schuljahr 2027. Die Anträge werden nur am 6. und 7. Januar angenommen. Wer später kommt, geht leer aus.",
+       "stichpunkte": [
+        "Anträge nur am 6. und 7. Januar, 9 bis 15 Uhr",
+        "4 Annahmestellen auf der Insel",
+        "Für Wechsel und für Kinder ohne Platz",
+        "Mehrere Akademien dürfen gewählt werden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, les parents peuvent de nouveau inscrire leur enfant dans une académie. Il s’agit du Grade 10 pour l’année 2027. Les demandes ne sont acceptées que les 6 et 7 janvier. Après, il sera trop tard.",
+       "stichpunkte": [
+        "Demandes les 6 et 7 janvier, de 9 h à 15 h",
+        "4 centres dans l’île",
+        "Pour un transfert ou un élève sans place",
+        "Plusieurs académies peuvent être choisies"
+       ]
+      },
+      "en": {
+       "sprechtext": "Parents in Mauritius can apply once more for a place at an academy for their child. This concerns Grade 10 in 2027. Applications are accepted only on 6 and 7 January. After that it will be too late.",
+       "stichpunkte": [
+        "Applications on 6 and 7 January, 9 am to 3 pm",
+        "4 centres across the island",
+        "For transfers and pupils without a place",
+        "Parents may choose several academies"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "spezialoperationen-mauritius-2027",
+   "rubrik": "soziales",
+   "titel": "Gehirn-Operationen sollen bald auf Mauritius möglich sein",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T12:00:00+04:00",
+   "aktualisiert": "2026-12-29T12:00:00+04:00",
+   "ort": "Ebène",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-29T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Gehirn-Operationen sollen bald auf Mauritius möglich sein",
+     "text": "Patienten sollen für bestimmte schwere Operationen bald nicht mehr ins Ausland reisen müssen. Gesundheitsminister Anil Bachoo kündigte in Ebène an, dass neurochirurgische Eingriffe in den kommenden Monaten auf Mauritius stattfinden. Fachleute aus Indien sollen dabei helfen. Ab Januar kommt auch ein Chirurg für Krebspatienten.\n\nRund 1.000 Menschen wurden laut Regierung von Januar 2025 bis Dezember 2026 im Ausland behandelt. Etwa 560 Patienten warten auf eine Gewebeprobe, weil Fachärzte fehlen. Mehr als 2.000 warten auf eine Operation am Grauen Star.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3476"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Neurochirurgie : des opérations bientôt possibles à Maurice",
+       "text": "Pour certaines opérations lourdes, les patients ne devraient bientôt plus devoir partir à l’étranger. À Ebène, le ministre de la Santé Anil Bachoo a annoncé que des interventions de neurochirurgie seraient réalisées à Maurice dans les prochains mois. Des spécialistes indiens apporteront leur aide. Un chirurgien du cancer arrivera aussi en janvier.\n\nSelon le gouvernement, environ 1 000 personnes ont été soignées à l’étranger entre janvier 2025 et décembre 2026. Quelque 560 patients attendent une biopsie, faute de spécialistes. Plus de 2 000 attendent une opération de la cataracte."
+      },
+      "en": {
+       "titel": "Brain surgery soon to be available in Mauritius",
+       "text": "Patients should soon no longer have to travel abroad for certain major operations. In Ebène, Health Minister Anil Bachoo announced that neurosurgery will be performed in Mauritius in the coming months. Specialists from India are to help. A cancer surgeon will also arrive in January.\n\nAccording to the government, around 1,000 people were treated abroad between January 2025 and December 2026. Some 560 patients are waiting for biopsies because of a shortage of specialists. More than 2,000 are waiting for cataract surgery."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Schwierige Operationen am Gehirn sollen bald auch auf Mauritius möglich sein. Das hat der Gesundheitsminister angekündigt. Ärzte aus Indien sollen dabei helfen. Bisher müssen Patienten dafür ins Ausland. Ab Januar kommt außerdem ein Chirurg für Krebserkrankungen ins Land.",
+       "stichpunkte": [
+        "Neurochirurgie in den kommenden Monaten geplant",
+        "Unterstützung durch Fachleute aus Indien",
+        "Krebschirurg ab Januar im Land",
+        "Rund 560 Patienten warten auf Biopsien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Des opérations délicates du cerveau devraient bientôt être possibles à Maurice. C’est ce qu’a annoncé le ministre de la Santé. Des médecins indiens apporteront leur aide. Jusqu’ici, les patients doivent partir à l’étranger. Un chirurgien du cancer arrivera aussi en janvier.",
+       "stichpunkte": [
+        "Neurochirurgie prévue dans les prochains mois",
+        "Appui de spécialistes indiens",
+        "Un chirurgien du cancer dès janvier",
+        "Environ 560 patients attendent une biopsie"
+       ]
+      },
+      "en": {
+       "sprechtext": "Difficult brain operations should soon be possible in Mauritius. The health minister has announced this. Doctors from India are to help. Until now, patients have had to go abroad. A cancer surgeon will also arrive in January.",
+       "stichpunkte": [
+        "Neurosurgery planned in the coming months",
+        "Support from Indian specialists",
+        "Cancer surgeon in the country from January",
+        "Some 560 patients waiting for biopsies"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "rund 1.000",
+       "fr": "environ 1 000",
+       "en": "about 1,000"
+      },
+      "text": {
+       "de": "Patienten aus Mauritius wurden 2025 und 2026 im Ausland behandelt",
+       "fr": "patients mauriciens soignés à l’étranger en 2025 et 2026",
+       "en": "patients from Mauritius were treated abroad in 2025 and 2026"
+      }
+     }
+    }
+   ],
+   "dossier": "gesundheit"
+  },
+  {
+   "id": "infektionen-krankenhaus-2025",
+   "rubrik": "soziales",
+   "titel": "Infektionen sind häufigste Todesursache in Krankenhäusern",
+   "status": "aktiv",
+   "erstellt": "2026-12-29T14:30:00+04:00",
+   "aktualisiert": "2026-12-29T14:30:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-29T14:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Infektionen sind häufigste Todesursache in Krankenhäusern",
+     "text": "In den staatlichen Krankenhäusern sind Infektionen inzwischen die häufigste Todesursache. 2025 waren es 32,8 Prozent aller Todesfälle. Herz- und Kreislauferkrankungen folgen mit 28,6 Prozent. 2021 war es noch umgekehrt. Die Zahlen stehen im Jahresbericht des Gesundheitsministeriums.\n\nAuf Intensivstationen fand das Ministerium seit 2021 immer wieder Keime, gegen die viele Medikamente nicht wirken. Ob sie zu dem Anstieg beitragen, lässt sich aus den Zahlen nicht ablesen. Für mehr Kontrollen fehlt Personal.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/sante-publique-les-maladies-infectieuses-en-tete-des-deces-hospitaliers"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les infections, première cause de décès à l’hôpital",
+       "text": "Dans les hôpitaux publics, les infections sont désormais la première cause de décès. En 2025, elles représentaient 32,8 % des décès. Les maladies cardiaques et circulatoires suivent avec 28,6 %. En 2021, c’était l’inverse. Ces chiffres figurent dans le rapport annuel du ministère de la Santé.\n\nDepuis 2021, le ministère a trouvé à plusieurs reprises, en soins intensifs, des microbes résistants à de nombreux médicaments. Les chiffres ne permettent pas de dire s’ils expliquent la hausse. Le personnel manque pour étendre les contrôles."
+      },
+      "en": {
+       "titel": "Infections are the leading cause of death in hospitals",
+       "text": "Infections are now the leading cause of death in public hospitals. In 2025 they accounted for 32.8% of all deaths. Heart and circulatory diseases follow at 28.6%. In 2021 it was the other way round. The figures come from the health ministry’s annual report.\n\nSince 2021, the ministry has repeatedly found germs in intensive care units that resist many medicines. The figures do not show whether they contribute to the rise. There are not enough staff to extend checks."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In den staatlichen Krankenhäusern auf Mauritius sind Infektionen die häufigste Todesursache. Damit liegen sie vor Herz- und Kreislauferkrankungen. Auf Intensivstationen gibt es zudem Keime, die gegen viele Mittel resistent sind. Ob das zusammenhängt, ist nicht belegt. Für mehr Kontrollen fehlt Personal.",
+       "stichpunkte": [
+        "Infektionen seit 2023 auf Platz 1",
+        "Resistente Keime auf Intensivstationen",
+        "Zusammenhang ist nicht belegt",
+        "Zu wenig Personal für mehr Kontrollen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans les hôpitaux publics de Maurice, les infections sont la première cause de décès. Elles devancent les maladies cardiaques et circulatoires. Des microbes très résistants sont aussi présents en soins intensifs. Le lien entre les deux n’est pas établi. Le personnel manque pour davantage de contrôles.",
+       "stichpunkte": [
+        "Les infections en tête depuis 2023",
+        "Microbes résistants en soins intensifs",
+        "Aucun lien établi",
+        "Trop peu de personnel pour les contrôles"
+       ]
+      },
+      "en": {
+       "sprechtext": "In public hospitals in Mauritius, infections cause more deaths than anything else. They are ahead of heart and circulatory diseases. Intensive care units also have germs that resist many medicines. No link between the two has been proven. There are not enough staff for more checks.",
+       "stichpunkte": [
+        "Infections in first place since 2023",
+        "Resistant germs in intensive care units",
+        "No proven link between the two",
+        "Too few staff for more checks"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Todesfälle in staatlichen Krankenhäusern 2025",
+       "fr": "Décès dans les hôpitaux publics en 2025",
+       "en": "Deaths in public hospitals in 2025"
+      },
+      "werte": [
+       {
+        "wert": 32.8,
+        "hervor": true,
+        "label": {
+         "de": "Infektionen",
+         "fr": "Infections",
+         "en": "Infections"
+        }
+       },
+       {
+        "wert": 28.6,
+        "label": {
+         "de": "Herz und Kreislauf",
+         "fr": "Cœur et circulation",
+         "en": "Heart and circulation"
+        }
+       }
+      ],
+      "quelle": "Gesundheitsministerium"
+     }
+    }
+   ],
+   "dossier": "gesundheit"
+  },
   {
    "id": "diebstahl-pomponette-dezember-2026",
    "rubrik": "justiz",
@@ -1134,13 +1617,61 @@
   {
    "id": "serge-clair-gestorben",
    "rubrik": "politik",
-   "titel": "Mont-Lubin: Rodriguer nehmen Abschied von Serge Clair",
+   "titel": "Rodrigues bereitet Staatsbegräbnis für Serge Clair vor",
    "status": "aktiv",
    "erstellt": "2026-12-28T09:30:50+04:00",
-   "aktualisiert": "2026-12-29T09:26:15+04:00",
+   "aktualisiert": "2026-12-29T15:34:58+04:00",
    "ort": "Rodrigues",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-29T15:34:58+04:00",
+     "nurDatum": false,
+     "titel": "Rodrigues bereitet Staatsbegräbnis für Serge Clair vor",
+     "text": "Am Mittwoch bekommt Serge Clair auf Rodrigues ein Staatsbegräbnis. Am Dienstagmorgen zog ein Trauerzug durch Port-Mathurin und hielt an der Regionalversammlung. Danach wurde der Sarg zu seiner Familie nach Mont-Lubin gebracht.\n\nOppositionspolitiker Pravind Jugnauth und Vizepremierministerin Arianne Navarre-Marie werden am Dienstagabend erwartet. Premierminister Navin Ramgoolam kommt am Mittwochmorgen. Auch politische Gegner wie Franceau Grandcourt würdigten Clair.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rodrigues-une-ile-en-deuil-apres-la-mort-de-serge-clair-les-arrivees-officielles-senchainent"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rodrigues prépare les funérailles nationales de Serge Clair",
+       "text": "Serge Clair aura des funérailles nationales mercredi à Rodrigues. Mardi matin, un cortège funèbre a traversé Port-Mathurin et s’est arrêté à l’Assemblée régionale. Le cercueil a ensuite été ramené auprès de sa famille, à Mont-Lubin.\n\nPravind Jugnauth, figure de l’opposition, et la Deputy Prime Minister Arianne Navarre-Marie sont attendus mardi soir. Le Premier ministre Navin Ramgoolam arrivera mercredi matin. Des adversaires politiques comme Franceau Grandcourt ont aussi salué sa mémoire."
+      },
+      "en": {
+       "titel": "Rodrigues prepares state funeral for Serge Clair",
+       "text": "Serge Clair will be given a state funeral in Rodrigues on Wednesday. On Tuesday morning, a funeral procession passed through Port-Mathurin and stopped at the Regional Assembly. The coffin was then taken to his family home in Mont-Lubin.\n\nOpposition politician Pravind Jugnauth and Deputy Prime Minister Arianne Navarre-Marie are expected on Tuesday evening. Prime Minister Navin Ramgoolam will arrive on Wednesday morning. Political opponents such as Franceau Grandcourt also paid tribute."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Rodrigues nimmt am Mittwoch mit einem Staatsbegräbnis Abschied von Serge Clair. Schon am Dienstag zog ein Trauerzug durch Port-Mathurin. Politiker aus Regierung und Opposition reisen an. Zuvor hatten viele Menschen in Mont-Lubin in das Kondolenzbuch geschrieben.",
+       "stichpunkte": [
+        "Staatsbegräbnis am 30. Dezember",
+        "Trauerzug durch Port-Mathurin am Dienstag",
+        "Premierminister kommt am Mittwochmorgen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Rodrigues dira adieu à Serge Clair mercredi, lors de funérailles nationales. Dès mardi, un cortège a traversé Port-Mathurin. Des responsables du gouvernement et de l’opposition font le déplacement. Auparavant, de nombreux habitants avaient signé le livre de condoléances à Mont-Lubin.",
+       "stichpunkte": [
+        "Funérailles nationales le 30 décembre",
+        "Cortège à Port-Mathurin mardi",
+        "Le Premier ministre arrive mercredi matin"
+       ]
+      },
+      "en": {
+       "sprechtext": "Rodrigues will say goodbye to Serge Clair at a state funeral on Wednesday. A procession already passed through Port-Mathurin on Tuesday. Politicians from government and opposition are travelling to the island. Earlier, many people signed the book of condolence in Mont-Lubin.",
+       "stichpunkte": [
+        "State funeral on 30 December",
+        "Procession through Port-Mathurin on Tuesday",
+        "Prime minister arrives on Wednesday morning"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T09:26:15+04:00",
      "nurDatum": false,
@@ -1532,13 +2063,61 @@
   {
    "id": "grossmarkt-preise-dezember-2026",
    "rubrik": "wirtschaft",
-   "titel": "Großmarkt an Heiligabend: Karotten meist 60, Tomaten 80 Rupien je Kilo",
+   "titel": "Großmarkt öffnet am Mittwoch, ab Neujahr drei Tage zu",
    "status": "aktiv",
    "erstellt": "2026-12-27T05:00:00+04:00",
-   "aktualisiert": "2026-12-27T05:00:00+04:00",
+   "aktualisiert": "2026-12-29T12:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-29T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Großmarkt öffnet am Mittwoch, ab Neujahr drei Tage zu",
+     "text": "Der nationale Großmarkt für Obst und Gemüse öffnet am Mittwoch, 30. Dezember, ausnahmsweise. Es gibt zwei Versteigerungen: von 5 Uhr 30 bis 9 Uhr 30 und von 11 Uhr bis 13 Uhr 30. Danach bleibt der Markt vom 1. bis zum 3. Januar geschlossen. Händler können sich also vorher noch eindecken.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3477"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Marché de gros ouvert mercredi, puis fermé trois jours",
+       "text": "Le marché national de gros ouvrira exceptionnellement mercredi 30 décembre. Deux ventes aux enchères sont prévues : de 5 h 30 à 9 h 30 et de 11 h à 13 h 30. Le marché sera ensuite fermé du 1er au 3 janvier. Les marchands peuvent donc s’approvisionner avant."
+      },
+      "en": {
+       "titel": "Wholesale market open Wednesday, then closed three days",
+       "text": "The National Wholesale Market will open on Wednesday 30 December as a one-off. There will be two auctions: from 5:30 am to 9:30 am and from 11 am to 1:30 pm. The market will then be closed from 1 to 3 January. Traders can therefore stock up beforehand."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der nationale Großmarkt öffnet am Mittwoch ausnahmsweise. Händler können Obst und Gemüse an diesem Tag in zwei Runden ersteigern. Vom 1. bis zum 3. Januar ist der Markt geschlossen. Bereits an Heiligabend waren dort die Preise für Karotten und Tomaten bekannt geworden.",
+       "stichpunkte": [
+        "Sonderöffnung am 30. Dezember",
+        "2 Versteigerungen: ab 5:30 Uhr und ab 11 Uhr",
+        "Geschlossen vom 1. bis 3. Januar"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le marché national de gros ouvre exceptionnellement mercredi. Les marchands pourront acheter fruits et légumes lors de deux ventes. Le marché sera fermé du 1er au 3 janvier. Déjà la veille de Noël, les prix des carottes et des tomates y avaient été relevés.",
+       "stichpunkte": [
+        "Ouverture spéciale le 30 décembre",
+        "2 ventes : dès 5 h 30 et dès 11 h",
+        "Fermé du 1er au 3 janvier"
+       ]
+      },
+      "en": {
+       "sprechtext": "The National Wholesale Market will open on Wednesday as a one-off. Traders can buy fruit and vegetables at two auctions that day. The market will be closed from 1 to 3 January. Already on Christmas Eve, prices for carrots and tomatoes there had been reported.",
+       "stichpunkte": [
+        "Special opening on 30 December",
+        "2 auctions: from 5:30 am and from 11 am",
+        "Closed from 1 to 3 January"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T05:00:00+04:00",
      "nurDatum": false,
@@ -3432,13 +4011,64 @@
   {
    "id": "feuerwerk-tierschutz-2026",
    "rubrik": "alltag",
-   "titel": "Feuerwerk: Tierschützer raten, Haustiere im Haus zu lassen",
-   "status": "archiv",
+   "titel": "Silvester: Tierärztin rät von Beruhigungsmitteln ohne Rezept ab",
+   "status": "aktiv",
    "erstellt": "2026-12-24T18:36:00+04:00",
-   "aktualisiert": "2026-12-24T18:36:00+04:00",
+   "aktualisiert": "2026-12-29T15:30:00+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-29T15:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Silvester: Tierärztin rät von Beruhigungsmitteln ohne Rezept ab",
+     "text": "Vor der Silvesternacht gibt eine Tierärztin Tipps für Haustiere. Hunde und Katzen sollten vor Einbruch der Dunkelheit im Haus sein. Fenster und Türen bleiben zu, Musik oder ein Ventilator überdecken den Lärm. Eine Marke mit Telefonnummer hilft, falls ein Tier wegläuft.\n\nBeruhigungsmittel sollte niemand ohne Tierarzt geben. Manche Medikamente für Menschen und auch natürliche Mittel sind für Tiere giftig.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/dr-priya-ragoonath-medecin-veterinaire-le-danger-ne-vient-pas-seulement-du-petard"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Pétards : pas de calmants sans ordonnance pour les animaux",
+       "text": "Avant la nuit du Nouvel An, une vétérinaire donne ses conseils. Chiens et chats doivent être rentrés avant la tombée de la nuit. Il faut fermer portes et fenêtres ; de la musique ou un ventilateur couvrent le bruit. Une médaille avec un numéro de téléphone aide si l’animal s’échappe.\n\nIl ne faut jamais donner de calmant sans avis vétérinaire. Certains médicaments pour humains, et même des produits naturels, sont toxiques pour les animaux."
+      },
+      "en": {
+       "titel": "Fireworks: vet warns against giving pets sedatives",
+       "text": "Ahead of New Year’s Eve, a vet has shared advice for pet owners. Dogs and cats should be indoors before nightfall. Keep doors and windows closed; music or a fan will mask the noise. A tag with a phone number helps if a pet runs away.\n\nNo one should give sedatives without consulting a vet. Some human medicines, and even natural remedies, are poisonous to animals."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zu Silvester brauchen Haustiere besonderen Schutz vor Feuerwerk. Eine Tierärztin rät, sie schon vor dem Dunkelwerden ins Haus zu holen. Vor Beruhigungsmitteln ohne ärztlichen Rat warnt sie. Zuvor hatte schon die Organisation NouZanimo empfohlen, Tiere in einem ruhigen Raum zu halten.",
+       "stichpunkte": [
+        "Tiere vor Einbruch der Dunkelheit ins Haus",
+        "Musik oder Ventilator gegen den Lärm",
+        "Marke mit Telefonnummer anbringen",
+        "Keine Beruhigungsmittel ohne Tierarzt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Au Nouvel An, les animaux doivent être protégés des pétards. Une vétérinaire conseille de les rentrer avant la nuit. Cette spécialiste met en garde contre les calmants donnés sans avis médical. Auparavant, l’organisation NouZanimo avait déjà conseillé de garder les animaux dans une pièce calme.",
+       "stichpunkte": [
+        "Rentrer les animaux avant la nuit",
+        "Musique ou ventilateur contre le bruit",
+        "Médaille avec numéro de téléphone",
+        "Pas de calmant sans vétérinaire"
+       ]
+      },
+      "en": {
+       "sprechtext": "Pets need special protection from fireworks at New Year. A vet advises bringing them indoors before dark. The vet also warns against giving sedatives without medical advice. Earlier, the organisation NouZanimo had already advised keeping animals in a quiet room.",
+       "stichpunkte": [
+        "Bring pets indoors before nightfall",
+        "Music or a fan to mask the noise",
+        "Fit a tag with a phone number",
+        "No sedatives without a vet"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T18:36:00+04:00",
      "nurDatum": false,
@@ -4661,13 +5291,61 @@
   {
    "id": "loehne-la-tour-koenig",
    "rubrik": "soziales",
-   "titel": "Real Garments: Bonus hängt an Geld aus dem Ausland",
+   "titel": "Real Garments: Lohn und Bonus kommen erst am Mittwoch",
    "status": "aktiv",
    "erstellt": "2026-12-24T14:28:00+04:00",
-   "aktualisiert": "2026-12-27T10:59:00+04:00",
+   "aktualisiert": "2026-12-29T15:15:00+04:00",
    "ort": "La Tour Koenig",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-29T15:15:00+04:00",
+     "nurDatum": false,
+     "titel": "Real Garments: Lohn und Bonus kommen erst am Mittwoch",
+     "text": "Die Beschäftigten von Real Garments müssen noch einen Tag warten. Lohn und Jahresbonus sollen nun am Mittwoch, 30. Dezember, kommen. Das teilte die Partei FMP mit, die den Fall begleitet.\n\nDie Firma erklärt die Verspätung mit Geld eines ausländischen Käufers. Es sei überwiesen, wegen der Zeitverschiebung und geschlossener Banken aber noch nicht da. Betroffen sind mehr als 500 Familien. Vom Arbeitsministerium hat die FMP nach eigenen Angaben noch keine Antwort.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/real-garments-les-employes-devront-attendre-jusqua-ce-mercredi-pour-toucher-leur-salaire-et-leur"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Real Garments : salaire et boni reportés à mercredi",
+       "text": "Les employés de Real Garments doivent patienter encore un jour. Leur salaire et leur boni de fin d’année sont désormais annoncés pour mercredi 30 décembre. C’est ce qu’indique le parti FMP, qui suit le dossier.\n\nL’entreprise explique ce retard par les fonds d’un acheteur étranger. L’argent aurait été viré, mais le décalage horaire et la fermeture des banques l’auraient retardé. Plus de 500 familles sont concernées. Le FMP dit n’avoir toujours pas reçu de réponse du ministère du Travail."
+      },
+      "en": {
+       "titel": "Real Garments: pay and bonus delayed until Wednesday",
+       "text": "Workers at Real Garments have to wait another day. Their pay and annual bonus are now due on Wednesday 30 December. This was announced by the FMP party, which is following the case.\n\nThe company blames the delay on funds from a foreign buyer. It says the money has been sent but was held up by the time difference and closed banks. More than 500 families are affected. The FMP says it has still had no reply from the labour ministry."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Beschäftigten der Textilfabrik Real Garments warten weiter auf ihr Geld. Lohn und Bonus sollen nun am Mittwoch kommen. Die Firma spricht von einer verspäteten Überweisung aus dem Ausland. Zuvor war der 29. Dezember als Zahltag genannt worden.",
+       "stichpunkte": [
+        "Neuer Termin: Mittwoch, 30. Dezember",
+        "Mehr als 500 Familien betroffen",
+        "Firma: Überweisung aus dem Ausland verspätet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les employés de l’usine textile Real Garments attendent toujours leur argent. Le salaire et le boni sont désormais prévus mercredi. L’entreprise évoque un virement de l’étranger arrivé en retard. Auparavant, le paiement était annoncé pour le 29 décembre.",
+       "stichpunkte": [
+        "Nouvelle date : mercredi 30 décembre",
+        "Plus de 500 familles concernées",
+        "L’entreprise évoque un virement retardé"
+       ]
+      },
+      "en": {
+       "sprechtext": "Workers at the textile factory Real Garments are still waiting for their money. Pay and bonus are now due on Wednesday. The company blames a late transfer from abroad. Earlier, 29 December had been named as payday.",
+       "stichpunkte": [
+        "New date: Wednesday 30 December",
+        "More than 500 families affected",
+        "Company blames late transfer from abroad"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T10:59:00+04:00",
      "nurDatum": false,
@@ -8367,12 +9045,67 @@
   },
   {
    "id": "chagos",
-   "aktualisiert": "2026-12-22T10:50:00+04:00",
+   "aktualisiert": "2026-12-29T14:30:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "archiv",
-   "titel": "Staatspräsident Gokhool: Bemühungen um eine Einigung zu Chagos laufen",
+   "status": "aktiv",
+   "titel": "Commonwealth-Gipfel 2028 in Kenia statt auf den Malediven",
    "updates": [
+    {
+     "zeit": "2026-12-29T14:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Commonwealth-Gipfel 2028 in Kenia statt auf den Malediven",
+     "text": "Das nächste Gipfeltreffen des Commonwealth findet 2028 in Nairobi statt. Die Malediven hatten sich ebenfalls beworben. Premierminister Navin Ramgoolam war wegen des Streits um die Chagos-Inseln dagegen. Die Regierung von Mauritius sieht die Entscheidung als Erfolg.\n\nDie Malediven hatten die Inseln früher als mauritisch anerkannt, erheben inzwischen aber selbst Anspruch darauf. Seit dem 27. Februar ruhen deshalb die diplomatischen Beziehungen.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3471"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/commonwealth-maurice-obtient-gain-de-cause-le-kenya-accueillera-le-sommet-de-2028"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Commonwealth : le sommet de 2028 au Kenya, pas aux Maldives",
+       "text": "Le prochain sommet du Commonwealth se tiendra à Nairobi en 2028. Les Maldives étaient aussi candidates. Le Premier ministre Navin Ramgoolam s’y opposait à cause du différend sur les Chagos. Le gouvernement mauricien considère cette décision comme un succès.\n\nLes Maldives avaient autrefois reconnu que l’archipel était mauricien, mais elles le revendiquent désormais elles-mêmes. Les relations diplomatiques sont donc suspendues depuis le 27 février."
+      },
+      "en": {
+       "titel": "Commonwealth summit 2028 goes to Kenya, not the Maldives",
+       "text": "The next Commonwealth summit will be held in Nairobi in 2028. The Maldives had also applied. Prime Minister Navin Ramgoolam opposed this because of the dispute over the Chagos Islands. The government of Mauritius sees the decision as a success.\n\nThe Maldives once recognised the islands as Mauritian but now claims them for itself. Diplomatic relations have therefore been suspended since 27 February."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Kenia richtet 2028 den Gipfel des Commonwealth aus. Mauritius hatte sich gegen die Malediven als Gastgeber gestellt. Grund ist der Streit um die Chagos-Inseln. Die Regierung wertet die Wahl als Erfolg. Zuvor hatte Präsident Gokhool erklärt, die Bemühungen um eine Einigung zu Chagos gingen weiter.",
+       "stichpunkte": [
+        "Commonwealth-Gipfel 2028 in Nairobi",
+        "Mauritius war gegen die Bewerbung der Malediven",
+        "Malediven erheben Anspruch auf Chagos",
+        "Beziehungen ruhen seit 27. Februar"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Kenya accueillera le sommet du Commonwealth en 2028. Maurice s’était opposée à la candidature des Maldives. En cause, le différend sur les Chagos. Le gouvernement y voit un succès. Auparavant, le président Gokhool avait déclaré que les efforts pour un accord sur les Chagos se poursuivaient.",
+       "stichpunkte": [
+        "Sommet du Commonwealth 2028 à Nairobi",
+        "Maurice était opposée à la candidature maldivienne",
+        "Les Maldives revendiquent les Chagos",
+        "Relations suspendues depuis le 27 février"
+       ]
+      },
+      "en": {
+       "sprechtext": "Kenya will host the Commonwealth summit in 2028. Mauritius had opposed the Maldives as host. The reason is the dispute over the Chagos Islands. The government sees the choice as a success. Earlier, President Gokhool said efforts to reach an agreement on Chagos were continuing.",
+       "stichpunkte": [
+        "Commonwealth summit 2028 in Nairobi",
+        "Mauritius opposed the Maldives’ bid",
+        "The Maldives claims the Chagos Islands",
+        "Relations suspended since 27 February"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-22T10:50:00+04:00",
      "nurDatum": false,
@@ -11209,12 +11942,60 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-29T08:00:00+04:00",
+   "aktualisiert": "2026-12-29T13:00:00+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Wassermangel: Längere Abschaltungen sind im Gespräch",
+   "titel": "La Caverne: Familien seit Weihnachten ohne Wasser",
    "updates": [
+    {
+     "zeit": "2026-12-29T13:00:00+04:00",
+     "nurDatum": false,
+     "titel": "La Caverne: Familien seit Weihnachten ohne Wasser",
+     "text": "In La Caverne bei Vacoas kommt in manchen Häusern seit dem 25. Dezember kein Wasser mehr aus dem Hahn. Bei anderen fließt es nur nachts und so schwach, dass es den Wassertank nicht erreicht. Bewohner bleiben bis 2 oder 4 Uhr wach, um Fässer und Eimer zu füllen.\n\nEinige kochen mit Wasser aus Flaschen, ein älterer Mann wäscht seine Kleidung im Fluss. Anwohner kritisieren, die Politik hätte früher vorsorgen müssen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/penurie-deau-quand-les-nuits-se-passent-remplir-des-seaux"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Caverne : des familles sans eau depuis Noël",
+       "text": "À La Caverne, près de Vacoas, certains robinets sont à sec depuis le 25 décembre. Ailleurs, l’eau ne coule que la nuit, avec trop peu de pression pour atteindre le réservoir. Des habitants veillent jusqu’à 2 ou 4 heures du matin pour remplir des barils et des seaux.\n\nCertains cuisinent avec de l’eau en bouteille, un homme âgé lave son linge à la rivière. Des riverains estiment que les responsables auraient dû anticiper."
+      },
+      "en": {
+       "titel": "La Caverne: families without water since Christmas",
+       "text": "In La Caverne near Vacoas, some homes have had no tap water since 25 December. In others it flows only at night, and too weakly to reach the tank. Residents stay up until 2 or 4 am to fill barrels and buckets.\n\nSome are cooking with bottled water, and one elderly man washes his clothes in the river. Residents say politicians should have planned ahead."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In La Caverne bei Vacoas sitzen Familien seit Weihnachten ohne Wasser da. Andere bekommen nachts nur ein dünnes Rinnsal. Sie bleiben wach, um Eimer zu füllen. Manche kochen inzwischen mit Wasser aus Flaschen. Zuvor war bekannt geworden, dass der Versorger CWA längere Abschaltungen prüft.",
+       "stichpunkte": [
+        "Manche Häuser seit 25. Dezember ohne Wasser",
+        "Nachts zu wenig Druck für die Tanks",
+        "Bewohner kochen mit Flaschenwasser"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À La Caverne, près de Vacoas, des familles sont sans eau depuis Noël. D’autres ne reçoivent qu’un filet d’eau la nuit. Elles restent éveillées pour remplir des seaux. Certaines cuisinent désormais avec de l’eau en bouteille. Auparavant, on avait appris que la CWA étudiait des coupures plus longues.",
+       "stichpunkte": [
+        "Certaines maisons sans eau depuis le 25 décembre",
+        "Pression trop faible la nuit pour les réservoirs",
+        "Des habitants cuisinent à l’eau en bouteille"
+       ]
+      },
+      "en": {
+       "sprechtext": "In La Caverne near Vacoas, families have been without water since Christmas. Others get only a trickle at night. They stay awake to fill buckets. Some are now cooking with bottled water. Earlier, it emerged that the water company CWA is studying longer cuts.",
+       "stichpunkte": [
+        "Some homes without water since 25 December",
+        "Night pressure too low to fill tanks",
+        "Residents cooking with bottled water"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T08:00:00+04:00",
      "nurDatum": false,
@@ -15971,7 +16752,7 @@
      }
     }
    ],
-   "ort": "Mare-Chicose"
+   "ort": "Grand-Port"
   },
   {
    "id": "aerzte-unbezahlter-urlaub",
@@ -16783,11 +17564,100 @@
    "id": "verkehrstote-punktesystem",
    "rubrik": "alltag",
    "status": "aktiv",
-   "gewicht": 3,
-   "titel": "Haute-Rive: 19-Jähriger stirbt bei Motorradunfall",
+   "gewicht": 4,
+   "titel": "157 Verkehrstote in diesem Jahr, mehr als im ganzen Jahr 2025",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-28T12:22:11+04:00",
+   "aktualisiert": "2026-12-29T13:01:43+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-29T13:01:43+04:00",
+     "nurDatum": false,
+     "titel": "157 Verkehrstote in diesem Jahr, mehr als im ganzen Jahr 2025",
+     "text": "Auf den Straßen von Mauritius sind in diesem Jahr bis zum 27. Dezember 157 Menschen gestorben. Im gleichen Zeitraum 2025 waren es 121. Das ist ein Anstieg um rund 30 Prozent. Im gesamten Jahr 2025 gab es 124 Verkehrstote. Die 157 Menschen starben bei 151 Unfällen.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/accidents-de-la-route-en-2026-157-morts/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "157 morts sur les routes, plus que durant toute l’année 2025",
+       "text": "Sur les routes de Maurice, 157 personnes sont mortes cette année jusqu’au 27 décembre. À la même période en 2025, elles étaient 121. La hausse est d’environ 30 %. Sur toute l’année 2025, on avait compté 124 morts. Ces 157 personnes ont perdu la vie dans 151 accidents."
+      },
+      "en": {
+       "titel": "157 road deaths this year, more than in all of 2025",
+       "text": "On the roads of Mauritius, 157 people had died this year by 27 December. In the same period of 2025 the figure was 121. That is a rise of about 30%. There were 124 road deaths in the whole of 2025. The 157 people died in 151 accidents."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sind in diesem Jahr deutlich mehr Menschen im Straßenverkehr gestorben. Bis zum 27. Dezember waren es 157. Das sind rund 30 Prozent mehr als ein Jahr zuvor. Zuvor war am Sonntag ein 19-jähriger Motorradfahrer in Haute-Rive tödlich verunglückt.",
+       "stichpunkte": [
+        "Anstieg um rund 30 %",
+        "151 tödliche Unfälle bis 27. Dezember",
+        "Schon mehr Tote als im ganzen Jahr 2025"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les routes mauriciennes ont fait nettement plus de morts cette année. On en comptait 157 au 27 décembre. C’est environ 30 pour cent de plus qu’un an plus tôt. Auparavant, un motocycliste de 19 ans avait perdu la vie dimanche à Haute-Rive.",
+       "stichpunkte": [
+        "Hausse d’environ 30 %",
+        "151 accidents mortels au 27 décembre",
+        "Déjà plus de morts que sur toute l’année 2025"
+       ]
+      },
+      "en": {
+       "sprechtext": "Many more people have died on the roads of Mauritius this year. By 27 December there were 157 deaths. That is about 30 per cent more than a year earlier. Earlier, a 19-year-old motorcyclist was killed in Haute-Rive on Sunday.",
+       "stichpunkte": [
+        "Rise of about 30%",
+        "151 fatal accidents by 27 December",
+        "Already more deaths than in all of 2025"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Tote",
+       "fr": "morts",
+       "en": "deaths"
+      },
+      "titel": {
+       "de": "Verkehrstote auf Mauritius",
+       "fr": "Morts sur les routes à Maurice",
+       "en": "Road deaths in Mauritius"
+      },
+      "werte": [
+       {
+        "wert": 157,
+        "hervor": true,
+        "label": {
+         "de": "2026 bis 27. Dezember",
+         "fr": "2026 au 27 décembre",
+         "en": "2026 to 27 December"
+        }
+       },
+       {
+        "wert": 121,
+        "label": {
+         "de": "2025, gleicher Zeitraum",
+         "fr": "2025, même période",
+         "en": "2025, same period"
+        }
+       },
+       {
+        "wert": 124,
+        "label": {
+         "de": "2025, ganzes Jahr",
+         "fr": "2025, année entière",
+         "en": "2025, full year"
+        }
+       }
+      ],
+      "quelle": "ION News"
+     }
+    },
     {
      "zeit": "2026-12-28T12:22:11+04:00",
      "nurDatum": false,
@@ -19798,13 +20668,76 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Dienstag bis 35 Grad, Wellen nur noch 2 Meter hoch",
+   "titel": "Heißer Jahreswechsel: Bis zu 37 Grad Anfang Januar",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-29T04:30:00+04:00",
+   "aktualisiert": "2026-12-29T12:47:23+04:00",
    "ort": "Mauritius",
-   "gewicht": 4,
+   "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-29T12:47:23+04:00",
+     "nurDatum": false,
+     "titel": "Heißer Jahreswechsel: Bis zu 37 Grad Anfang Januar",
+     "text": "Zum Jahreswechsel wird es auf Mauritius noch heißer. Vom 31. Dezember bis zum 3. Januar bringt warme Luft aus dem Norden feuchte Hitze. An der Küste sind ab dem 2. Januar bis zu 37 Grad möglich, rund 4 Grad mehr als üblich. Nachts kühlt es dort kaum unter 28 Grad ab.\n\nBis Neujahr bleibt es meist schön, mit einzelnen Schauern. Ab dem 2. Januar regnet es nachmittags und nachts häufiger. Auf Rodrigues werden bis zu 33 Grad erwartet. Der Wetterdienst rät zur Vorsicht.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/previsions-meteo-jusqua-37-degc-maurice-et-33-degc-rodrigues-pour-le-nouvel"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nouvel An très chaud : jusqu’à 37 °C début janvier",
+       "text": "La chaleur va encore monter à Maurice pour le Nouvel An. Du 31 décembre au 3 janvier, de l’air chaud venu du nord apportera une chaleur humide. Sur la côte, on pourra atteindre 37 °C à partir du 2 janvier, soit environ 4 °C de plus que la normale. La nuit, la température n’y descendra guère sous 28 °C.\n\nLe temps restera surtout beau jusqu’au 1er janvier, avec quelques averses. À partir du 2 janvier, il pleuvra plus souvent l’après-midi et la nuit. À Rodrigues, on attend jusqu’à 33 °C. La météo appelle à la prudence."
+      },
+      "en": {
+       "titel": "Hot New Year: up to 37°C in early January",
+       "text": "It will get even hotter in Mauritius over the New Year. From 31 December to 3 January, warm air from the north will bring humid heat. On the coast, up to 37°C is possible from 2 January, about 4°C above normal. Nights there will hardly drop below 28°C.\n\nThe weather will be mostly fine until New Year’s Day, with a few showers. From 2 January, rain is more likely in the afternoon and at night. Rodrigues can expect up to 33°C. The weather service advises caution."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Jahreswechsel auf Mauritius wird sehr heiß. Anfang Januar sind an der Küste bis zu 37 Grad möglich. Dazu kommt feuchte Luft aus dem Norden. Auch nachts bleibt es warm. Zuvor hatte der Wetterdienst bis zum 2. Januar noch höchstens 35 Grad erwartet.",
+       "stichpunkte": [
+        "Feuchte Hitze vom 31. Dezember bis 3. Januar",
+        "Rund 4 Grad mehr als üblich ab 2. Januar",
+        "Mehr Schauer nachmittags und nachts ab 2. Januar",
+        "Rodrigues: bis 33 Grad"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le passage à la nouvelle année sera très chaud à Maurice. Début janvier, on pourra atteindre 37 degrés sur la côte. De l’air humide arrivera du nord. Même la nuit, il fera chaud. Auparavant, la météo prévoyait au maximum 35 degrés jusqu’au 2 janvier.",
+       "stichpunkte": [
+        "Chaleur humide du 31 décembre au 3 janvier",
+        "Environ 4 °C de plus que la normale dès le 2",
+        "Plus d’averses l’après-midi et la nuit dès le 2",
+        "Rodrigues : jusqu’à 33 °C"
+       ]
+      },
+      "en": {
+       "sprechtext": "The New Year will be very hot in Mauritius. Up to 37 degrees is possible on the coast in early January. Humid air will arrive from the north. Nights will stay warm too. Earlier, forecasters had expected no more than 35 degrees up to 2 January.",
+       "stichpunkte": [
+        "Humid heat from 31 December to 3 January",
+        "About 4°C above normal from 2 January",
+        "More showers in afternoons, nights from 2 January",
+        "Rodrigues: up to 33°C"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37 °C",
+       "fr": "37 °C",
+       "en": "37°C"
+      },
+      "text": {
+       "de": "möglicher Höchstwert an der Küste von Mauritius ab 2. Januar",
+       "fr": "maximum possible sur la côte mauricienne dès le 2 janvier",
+       "en": "possible high on the coast of Mauritius from 2 January"
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T04:30:00+04:00",
      "nurDatum": false,
@@ -21944,10 +22877,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-29T11:37:00+04:00",
-  "de": "Auf der Mülldeponie Mare-Chicose hat es in der Nacht gebrannt, das Feuer ist gelöscht. Die Rupie hat in den vergangenen Monaten gegenüber Euro und Dollar an Wert gewonnen. Zum Jahreswechsel kontrolliert die Polizei auch tagsüber auf Alkohol am Steuer.",
-  "fr": "Un feu s’est déclaré cette nuit à la décharge de Mare-Chicose ; il est éteint. La roupie s’est renforcée ces derniers mois face à l’euro et au dollar. Pour le Nouvel An, la police contrôlera aussi l’alcool au volant en journée.",
-  "en": "A fire broke out overnight at the Mare-Chicose landfill and has been put out. The rupee has gained in value against the euro and the dollar in recent months. Over the New Year, police will also test drivers for alcohol during the day."
+  "zeit": "2026-12-29T15:54:00+04:00",
+  "de": "Zum Jahreswechsel wird es auf Mauritius noch heißer, Anfang Januar sind bis zu 37 Grad möglich. In La Caverne sind manche Familien seit Weihnachten ohne Wasser. Der Commonwealth-Gipfel 2028 geht nach Kenia und nicht auf die Malediven, das wertet die Regierung als Erfolg.",
+  "fr": "La chaleur va encore monter à Maurice pour le Nouvel An, avec jusqu’à 37 °C possibles début janvier. À La Caverne, certaines familles sont sans eau depuis Noël. Le sommet du Commonwealth de 2028 ira au Kenya et non aux Maldives, un succès selon le gouvernement.",
+  "en": "It will get even hotter in Mauritius over the New Year, with up to 37°C possible in early January. In La Caverne, some families have been without water since Christmas. The 2028 Commonwealth summit will go to Kenya rather than the Maldives, which the government sees as a success."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
