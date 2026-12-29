@@ -151,6 +151,9 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
         Eigene Zählung ohne Cookies, Stand {heute} (Tage nach Mauritius-Zeit). Ein Besuch = Aufruf von außerhalb der
         Gazet; Herkunft, Land und Stadt werden nur für Besuche gezählt. Die Stadt ist ungefähr (bei Handys oft der Sitz des Mobilfunkanbieters).
       </p>
+      <p className="gz-statistik-hinweis">
+        Dieses Gerät zählt ab jetzt nicht mehr mit. Auf jedem weiteren eigenen Gerät und in jedem Browser reicht es, diese Seite einmal zu öffnen.
+      </p>
       {!verbunden && <p className="gz-statistik-leer">Die Datenbank ist noch nicht verbunden (Upstash in Vercel).</p>}
 
       <nav className="gz-statistik-zeitraum" aria-label="Zeitraum">

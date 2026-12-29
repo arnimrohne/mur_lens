@@ -83,6 +83,12 @@ export function herkunft(referrer: string, eigenerHost: string): { herkunft: str
   return { herkunft: /^[a-z0-9.-]{1,60}$/.test(host) ? host : 'andere', intern: false };
 }
 
+/**
+ * Cookie für Geräte der Redaktion: Die Middleware setzt es nur nach dem Passwort für Statistik oder Kanal,
+ * /api/zaehler zählt solche Geräte nicht mit. Leser bekommen es nie.
+ */
+export const EIGENES_GERAET = 'gazet-nicht-zaehlen';
+
 const BOT = /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|monitor|curl|wget|python|vercel/i;
 
 export function istBot(ua: string): boolean {
