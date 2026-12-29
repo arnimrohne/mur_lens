@@ -1350,7 +1350,7 @@
   {
    "id": "feiertage",
    "rubrik": "alltag",
-   "stand": "2026-12-27T03:08:00+04:00",
+   "stand": "2026-12-29T11:13:00+04:00",
    "titel": {
     "de": "Feiertage auf Mauritius",
     "fr": "Les jours fériés à Maurice",
@@ -1773,7 +1773,19 @@
        "name": "Defimedia – Quand la foi marche pieds nus vers Muruga (1.2.2026)",
        "url": "https://defimedia.info/thaipoosam-cavadee-quand-la-foi-marche-pieds-nus-vers-muruga"
       }
-     ]
+     ],
+     "video": {
+      "youtube": {
+       "de": "CCKkrN28Spg",
+       "en": "RPHwf6jqPlg",
+       "fr": "sWuMJRvAWnk"
+      },
+      "vorschau": {
+       "de": "/bilder/lernvideo-feiertag-thaipoosam-de.jpg",
+       "en": "/bilder/lernvideo-feiertag-thaipoosam-en.jpg",
+       "fr": "/bilder/lernvideo-feiertag-thaipoosam-fr.jpg"
+      }
+     }
     },
     {
      "id": "abschaffung-sklaverei",
