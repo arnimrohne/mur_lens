@@ -6151,7 +6151,19 @@
      "name": "Defimedia: liaison Ouzbékistan-Maurice",
      "url": "https://defimedia.info/tourisme-ouzbekistan-maurice-une-premiere-liaison-aerienne-directe-lancee-le-26-decembre"
     }
-   ]
+   ],
+   "video": {
+    "youtube": {
+     "de": "4FbnUpfAY2U",
+     "en": "GcD_Tz2XFrc",
+     "fr": "5-8MOM1jXv4"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-tourismus-de.jpg",
+     "en": "/bilder/lernvideo-tourismus-en.jpg",
+     "fr": "/bilder/lernvideo-tourismus-fr.jpg"
+    }
+   }
   }
  ],
  "vorschlaege": []
