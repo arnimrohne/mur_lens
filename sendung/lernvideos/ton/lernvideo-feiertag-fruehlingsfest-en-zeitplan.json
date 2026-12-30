@@ -1,0 +1,169 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 5.618911564625851,
+  "saetze": [
+   [
+    0.5,
+    4.818911564625851,
+    "The Chinese Spring Festival, the New Year of the Sino-Mauritians."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 5.618911564625851,
+  "dauer": 3.5987755102040815,
+  "saetze": [
+   [
+    0.5,
+    2.7987755102040817,
+    "It follows the Chinese lunar calendar."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 9.217687074829932,
+  "dauer": 10.099274376417233,
+  "saetze": [
+   [
+    0.5,
+    5.074331065759638,
+    "Before the festival, the house is cleaned and old things are thrown out."
+   ],
+   [
+    5.8743310657596375,
+    9.299274376417232,
+    "Decorations and clothes are red, the colour of luck."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 19.316961451247167,
+  "dauer": 8.648027210884354,
+  "saetze": [
+   [
+    0.5,
+    3.112244897959184,
+    "On the eve, the whole family eats together."
+   ],
+   [
+    3.9122448979591837,
+    7.8480272108843545,
+    "Afterwards, firecrackers chase away evil spirits."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 27.964988662131518,
+  "dauer": 7.917687074829932,
+  "saetze": [
+   [
+    0.5,
+    7.117687074829933,
+    "In the morning, many people pray in the pagodas, for example at the Kwan Tee pagoda in Port Louis, the capital."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 35.88267573696145,
+  "dauer": 5.363492063492063,
+  "saetze": [
+   [
+    0.5,
+    4.563492063492063,
+    "The elders give the children red envelopes with money, the fung pao."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 41.24616780045351,
+  "dauer": 5.38671201814059,
+  "saetze": [
+   [
+    0.5,
+    4.58671201814059,
+    "Friends and neighbours receive gato lasir, the wax cake."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 46.632879818594105,
+  "dauer": 9.117641723356009,
+  "saetze": [
+   [
+    0.5,
+    3.576643990929705,
+    "The lion dance is meant to bring luck and protection."
+   ],
+   [
+    4.376643990929705,
+    7.917687074829932,
+    "Beforehand, the eyes of new lions are painted red."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 55.750521541950114,
+  "dauer": 11.114557823129251,
+  "saetze": [
+   [
+    0.5,
+    4.47061224489796,
+    "The first Chinese came in the 1780s, from Canton."
+   ],
+   [
+    5.2706122448979595,
+    9.914603174603174,
+    "Mauritius is the only country in Africa where the festival is a public holiday."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 66.86507936507937,
+  "dauer": 11.079727891156463,
+  "saetze": [
+   [
+    0.5,
+    6.072789115646259,
+    "On the public holiday, government offices, schools and bank branches are closed."
+   ],
+   [
+    6.872789115646259,
+    9.879773242630385,
+    "Anyone who has to work gets at least double pay."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 77.94480725623583,
+  "dauer": 15.040272108843537,
+  "saetze": [
+   [
+    0.5,
+    5.561950113378685,
+    "In 2027, the festival falls on Saturday, 6 February."
+   ],
+   [
+    6.361950113378684,
+    8.265986394557823,
+    "Then the Year of the Goat begins."
+   ],
+   [
+    9.065986394557823,
+    13.64031746031746,
+    "You can find all public holidays in the explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]
