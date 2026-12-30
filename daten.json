@@ -1,8 +1,199 @@
 {
  "schema": 1,
- "stand": "2026-12-30T11:36:00+04:00",
- "laeufe": 199,
+ "stand": "2026-12-30T15:53:00+04:00",
+ "laeufe": 200,
  "topics": [
+  {
+   "id": "russland-verkehr-abkommen",
+   "rubrik": "politik",
+   "titel": "Mauritius und Russland arbeiten beim Verkehr zusammen",
+   "status": "aktiv",
+   "erstellt": "2026-12-30T12:00:00+04:00",
+   "aktualisiert": "2026-12-30T12:00:00+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-30T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Mauritius und Russland arbeiten beim Verkehr zusammen",
+     "text": "Mauritius und Russland wollen beim Verkehr enger zusammenarbeiten. In Port-Louis unterschrieben sie eine Absichtserklärung. Mauritius möchte laut Regierung von Moskau lernen, zum Beispiel bei Elektrobussen und beim Ausbau der Bahn Metro Express.\n\nVerkehrsminister Osman Mahomed nannte auch eine Plattform, auf der sich bisher nicht gemeldete Taxis registrieren sollen. Ziel sind weniger Staus, weniger Unfälle und weniger Abgase. Kosten und Termine nennt die Mitteilung nicht.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4042&id=3483"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Transports : Maurice et la Russie signent un accord",
+       "text": "Maurice et la Russie veulent coopérer davantage dans les transports. Elles ont signé un protocole d’accord à Port-Louis. Selon le gouvernement, Maurice souhaite s’inspirer de Moscou, par exemple pour les bus électriques et l’extension du Metro Express.\n\nLe ministre Osman Mahomed a aussi évoqué une plateforme pour enregistrer les taxis non déclarés. L’objectif : moins d’embouteillages, d’accidents et de pollution. Le communiqué ne précise ni coûts ni calendrier."
+      },
+      "en": {
+       "titel": "Mauritius and Russia agree to cooperate on transport",
+       "text": "Mauritius and Russia want to work more closely on transport. They signed a memorandum of understanding in Port-Louis. According to the government, Mauritius wants to learn from Moscow, for example on electric buses and expanding the Metro Express.\n\nTransport Minister Osman Mahomed also mentioned a platform for registering taxis that currently operate unregistered. The aim is less congestion, fewer accidents and less pollution. The statement gives no costs or dates."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius und Russland haben eine Zusammenarbeit beim Verkehr vereinbart. Es geht um Elektrobusse, den Metro Express und Taxis. Mauritius will dabei Erfahrungen aus Moskau nutzen. Wann etwas umgesetzt wird, ist noch offen.",
+       "stichpunkte": [
+        "Absichtserklärung in Port-Louis unterschrieben",
+        "Themen: Elektrobusse und Metro Express",
+        "Plattform für nicht gemeldete Taxis geplant",
+        "Kosten und Termine nicht genannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice et la Russie vont coopérer dans les transports. Il s’agit de bus électriques, du Metro Express et des taxis. Maurice veut profiter de l’expérience de Moscou. Aucun calendrier n’est encore connu.",
+       "stichpunkte": [
+        "Protocole d’accord signé à Port-Louis",
+        "Sujets : bus électriques et Metro Express",
+        "Plateforme pour les taxis non déclarés",
+        "Ni coûts ni calendrier précisés"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius and Russia have agreed to cooperate on transport. It is about electric buses, the Metro Express and taxis. Mauritius wants to draw on Moscow’s experience. No timetable is known yet.",
+       "stichpunkte": [
+        "Memorandum signed in Port-Louis",
+        "Topics: electric buses and Metro Express",
+        "Platform for unregistered taxis planned",
+        "No costs or dates given"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "online-pakete-gebuehr-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Einkaufen im Internet: Fast 1,8 Millionen Pakete in einem Jahr",
+   "status": "aktiv",
+   "erstellt": "2026-12-30T14:11:09+04:00",
+   "aktualisiert": "2026-12-30T14:11:09+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-30T14:11:09+04:00",
+     "nurDatum": false,
+     "titel": "Einkaufen im Internet: Fast 1,8 Millionen Pakete in einem Jahr",
+     "text": "Immer mehr Menschen auf Mauritius bestellen im Ausland. 2025 kamen 1.784.515 Pakete für den Privatgebrauch an, 2024 waren es 918.414 und 2023 erst 410.163. Im ersten Halbjahr 2026 zählte die Steuerbehörde MRA 920.868 Pakete.\n\nSeit dem 1. September kostet jedes Paket, das per Post oder Kurier kommt, 150 Rupien Gebühr. Das Geld soll laut MRA mehr Personal, Scanner und Spürhunde bezahlen. Bei kleinen Bestellungen fällt die Gebühr besonders ins Gewicht. Manche Kunden holen ihr Paket deshalb nicht ab.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612300160.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Achats en ligne : près de 1,8 million de colis en un an",
+       "text": "De plus en plus de Mauriciens commandent à l’étranger. En 2025, 1 784 515 colis personnels sont arrivés, contre 918 414 en 2024 et 410 163 en 2023. Au premier semestre 2026, la MRA en a compté 920 868.\n\nDepuis le 1er septembre, chaque colis livré par la poste ou par messagerie coûte 150 roupies de redevance. Selon la MRA, cet argent doit financer des agents, des scanners et des chiens renifleurs. La redevance pèse surtout sur les petites commandes. Certains clients ne retirent donc plus leur colis."
+      },
+      "en": {
+       "titel": "Online shopping: almost 1.8 million parcels in a year",
+       "text": "More and more people in Mauritius are ordering from abroad. In 2025, 1,784,515 parcels for personal use arrived, compared with 918,414 in 2024 and 410,163 in 2023. In the first half of 2026, the revenue authority MRA counted 920,868 parcels.\n\nSince 1 September, every parcel arriving by post or courier has cost a fee of 150 rupees. According to the MRA, the money is to pay for more staff, scanners and sniffer dogs. The fee weighs most on small orders. Some customers therefore do not collect their parcels."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Menschen auf Mauritius kaufen immer mehr im Internet. Im vergangenen Jahr kamen fast 1,8 Millionen Pakete an. Seit September kostet jedes davon 150 Rupien Gebühr. Einige Kunden lassen ihre Bestellung deshalb zurückgehen.",
+       "stichpunkte": [
+        "Rund 4.900 Pakete pro Tag im Jahr 2025",
+        "150 Rupien Gebühr je Paket seit 1. September",
+        "Geld für Personal, Scanner und Spürhunde",
+        "Manche Kunden holen Pakete nicht mehr ab"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les Mauriciens achètent de plus en plus en ligne. L’an dernier, près de 1,8 million de colis sont arrivés. Depuis septembre, chacun coûte 150 roupies de redevance. Certains clients laissent donc repartir leur commande.",
+       "stichpunkte": [
+        "Environ 4 900 colis par jour en 2025",
+        "Redevance de 150 roupies depuis le 1er septembre",
+        "Pour des agents, scanners et chiens renifleurs",
+        "Certains clients ne retirent plus leurs colis"
+       ]
+      },
+      "en": {
+       "sprechtext": "People in Mauritius are buying more and more online. Last year almost 1.8 million parcels arrived. Since September, each one has cost a fee of 150 rupees. Some customers are therefore letting their orders go back.",
+       "stichpunkte": [
+        "About 4,900 parcels a day in 2025",
+        "Fee of 150 rupees per parcel since 1 September",
+        "Money for staff, scanners and sniffer dogs",
+        "Some customers no longer collect parcels"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "1,78 Mio.",
+       "fr": "1,78 million",
+       "en": "1.78 million"
+      },
+      "text": {
+       "de": "Pakete für den Privatgebrauch kamen 2025 nach Mauritius",
+       "fr": "de colis personnels importés à Maurice en 2025",
+       "en": "parcels for personal use were imported to Mauritius in 2025"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Pakete",
+       "fr": "colis",
+       "en": "parcels"
+      },
+      "titel": {
+       "de": "Importierte Pakete pro Jahr",
+       "fr": "Colis importés par an",
+       "en": "Imported parcels per year"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "1,78 Mio.",
+        "fr": "1,78 million",
+        "en": "1.78 million"
+       },
+       "text": {
+        "de": "Pakete für den Privatgebrauch kamen 2025 nach Mauritius",
+        "fr": "de colis personnels importés à Maurice en 2025",
+        "en": "parcels for personal use were imported to Mauritius in 2025"
+       }
+      },
+      "werte": [
+       {
+        "wert": 1784515,
+        "hervor": true,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       },
+       {
+        "wert": 918414,
+        "label": {
+         "de": "2024",
+         "fr": "2024",
+         "en": "2024"
+        }
+       },
+       {
+        "wert": 410163,
+        "label": {
+         "de": "2023",
+         "fr": "2023",
+         "en": "2023"
+        }
+       }
+      ],
+      "quelle": "MRA"
+     }
+    }
+   ]
+  },
   {
    "id": "schuss-camp-levieux-anklage",
    "rubrik": "justiz",
@@ -316,13 +507,64 @@
   {
    "id": "feuerwerk-importe-2026",
    "rubrik": "wirtschaft",
-   "titel": "Mauritius führt 68 Prozent weniger Feuerwerk ein",
+   "titel": "Weniger Feuerwerk: Krieg im Nahen Osten bremst Lieferungen",
    "status": "aktiv",
    "erstellt": "2026-12-29T17:30:00+04:00",
-   "aktualisiert": "2026-12-29T17:30:00+04:00",
+   "aktualisiert": "2026-12-30T13:32:56+04:00",
    "ort": "Mauritius",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-30T13:32:56+04:00",
+     "nurDatum": false,
+     "titel": "Weniger Feuerwerk: Krieg im Nahen Osten bremst Lieferungen",
+     "text": "Für den starken Rückgang beim Feuerwerk gibt es nun eine Erklärung. Ein Händler nennt den Krieg im Nahen Osten und Probleme bei der Schifffahrt. Manche Lieferungen kommen erst im Januar. Viele Läden verkaufen deshalb Ware aus ihrem Lager.\n\nWeil es weniger gibt, sind viele Produkte teurer geworden. Die Preise reichen von 25 bis 25.000 Rupien. Das meiste Feuerwerk kommt aus China und Kambodscha.",
+     "quellen": [
+      {
+       "name": "News Moris",
+       "url": "https://newsmoris.com/mauritius-firecracker-and-fireworks-imports-plunge-68-amid-shipping-disruptions/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Moins de feux d’artifice : le transport maritime perturbé",
+       "text": "La forte baisse des feux d’artifice a désormais une explication. Un commerçant cite la guerre au Moyen-Orient et les perturbations du transport maritime. Certaines livraisons n’arriveront qu’en janvier. Beaucoup de magasins vendent donc leurs stocks.\n\nComme l’offre est réduite, de nombreux produits ont augmenté. Les prix vont de 25 à 25 000 roupies. La plupart des feux d’artifice viennent de Chine et du Cambodge."
+      },
+      "en": {
+       "titel": "Fewer fireworks: Middle East war disrupts deliveries",
+       "text": "There is now an explanation for the sharp drop in fireworks. A trader cites the war in the Middle East and shipping problems. Some deliveries will not arrive until January. Many shops are therefore selling existing stock.\n\nWith supply reduced, many products have become more expensive. Prices range from 25 to 25,000 rupees. Most fireworks come from China and Cambodia."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zu Silvester ist Feuerwerk auf Mauritius knapper und teurer. Schuld sind nach Angaben eines Händlers der Krieg im Nahen Osten und verspätete Schiffe. Viele Läden verkaufen Reste aus dem Lager. Zuvor war bekannt geworden, dass 68 Prozent weniger Feuerwerk eingeführt wurde.",
+       "stichpunkte": [
+        "Lieferungen verspätet, teils erst im Januar",
+        "Läden verkaufen Ware aus dem Lager",
+        "Preise von 25 bis 25.000 Rupien",
+        "Herkunft: vor allem China und Kambodscha"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour le Nouvel An, les feux d’artifice sont plus rares et plus chers à Maurice. Selon un commerçant, la guerre au Moyen-Orient et les retards des navires en sont la cause. Beaucoup de magasins écoulent leurs stocks. Auparavant, on avait appris que les importations avaient baissé de 68 pour cent.",
+       "stichpunkte": [
+        "Livraisons en retard, parfois en janvier",
+        "Les magasins écoulent leurs stocks",
+        "Prix de 25 à 25 000 roupies",
+        "Origine : surtout Chine et Cambodge"
+       ]
+      },
+      "en": {
+       "sprechtext": "For New Year, fireworks are scarcer and more expensive in Mauritius. According to a trader, the war in the Middle East and shipping delays are to blame. Many shops are selling old stock. Earlier, it emerged that fireworks imports had fallen by 68 per cent.",
+       "stichpunkte": [
+        "Deliveries late, some not until January",
+        "Shops selling existing stock",
+        "Prices from 25 to 25,000 rupees",
+        "Origin: mainly China and Cambodia"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T17:30:00+04:00",
      "nurDatum": false,
@@ -2359,13 +2601,69 @@
   {
    "id": "serge-clair-gestorben",
    "rubrik": "politik",
-   "titel": "Serge Clair: So läuft der Abschied heute ab",
+   "titel": "Ramgoolam ist zur Beisetzung von Serge Clair auf Rodrigues",
    "status": "aktiv",
    "erstellt": "2026-12-28T09:30:50+04:00",
-   "aktualisiert": "2026-12-30T09:30:00+04:00",
+   "aktualisiert": "2026-12-30T13:21:17+04:00",
    "ort": "Rodrigues",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-30T13:21:17+04:00",
+     "nurDatum": false,
+     "titel": "Ramgoolam ist zur Beisetzung von Serge Clair auf Rodrigues",
+     "text": "Premierminister Navin Ramgoolam ist zur Beisetzung von Serge Clair auf Rodrigues eingetroffen. Regierungschef Franceau Grandcourt empfing ihn. Vor dem Gottesdienst nahmen viele Menschen in Malabar Abschied. Dort hatte Clair früher oft zu seinen Anhängern gesprochen.\n\nAuch der frühere Premierminister Pravind Jugnauth und Olivier Bancoult, Sprecher der Chagos-Flüchtlinge, gehören zu den Gästen. Der Gottesdienst war für 14 Uhr in der Kathedrale Saint-Gabriel angesetzt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/en-images-funerailles-de-serge-clair-le-premier-ministre-et-son-epouse-sont-arrives-rodrigues"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/dernier-hommage-serge-clair-moments-de-recueillement-malabar"
+      },
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612300150.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Ramgoolam à Rodrigues pour les funérailles de Serge Clair",
+       "text": "Le Premier ministre Navin Ramgoolam est arrivé à Rodrigues pour les funérailles de Serge Clair. Le chef commissaire Franceau Grandcourt l’a accueilli. Avant la messe, beaucoup de monde s’est recueilli à Malabar. Serge Clair y avait souvent parlé à ses partisans.\n\nL’ancien Premier ministre Pravind Jugnauth et Olivier Bancoult, du Groupe réfugiés Chagos, sont aussi parmi les invités. La messe était prévue à 14 h à la cathédrale Saint-Gabriel."
+      },
+      "en": {
+       "titel": "Ramgoolam in Rodrigues for Serge Clair’s funeral",
+       "text": "Prime Minister Navin Ramgoolam has arrived in Rodrigues for Serge Clair’s funeral. Chief Commissioner Franceau Grandcourt welcomed him. Before the service, many people paid their respects in Malabar. Clair had often addressed his supporters there.\n\nFormer prime minister Pravind Jugnauth and Olivier Bancoult of the Chagos Refugees Group are also among the guests. The service was scheduled for 2 pm at Saint-Gabriel Cathedral."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zur Beisetzung von Serge Clair ist auch der Premierminister nach Rodrigues gekommen. In Malabar verabschiedeten sich vorher viele Menschen. Für 14 Uhr war der Gottesdienst in der Kathedrale Saint-Gabriel angesetzt. Zuvor war der Sarg aus Mont-Lubin nach Malabar gebracht worden.",
+       "stichpunkte": [
+        "Navin Ramgoolam am Mittwoch eingetroffen",
+        "Viele Menschen nahmen in Malabar Abschied",
+        "Auch Jugnauth und Bancoult unter den Gästen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Premier ministre est aussi venu à Rodrigues pour les funérailles de Serge Clair. À Malabar, beaucoup de monde s’est recueilli avant la cérémonie. La messe était prévue à 14 heures à la cathédrale Saint-Gabriel. Auparavant, le cercueil avait été conduit de Mont-Lubin à Malabar.",
+       "stichpunkte": [
+        "Navin Ramgoolam est arrivé mercredi",
+        "Beaucoup de monde à Malabar",
+        "Jugnauth et Bancoult parmi les invités"
+       ]
+      },
+      "en": {
+       "sprechtext": "The prime minister has also come to Rodrigues for Serge Clair’s funeral. Many people paid their respects in Malabar beforehand. The service was scheduled for 2 pm at Saint-Gabriel Cathedral. Earlier, the coffin was taken from Mont-Lubin to Malabar.",
+       "stichpunkte": [
+        "Navin Ramgoolam arrived on Wednesday",
+        "Many people paid respects in Malabar",
+        "Jugnauth and Bancoult among the guests"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T09:30:00+04:00",
      "nurDatum": false,
@@ -2833,7 +3131,7 @@
    "id": "thunfischflotte-2027",
    "rubrik": "wirtschaft",
    "titel": "Mauritius sucht Betreiber für neue Thunfischboote",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-27T13:59:00+04:00",
    "aktualisiert": "2026-12-27T13:59:00+04:00",
    "ort": "Mauritius",
@@ -6005,13 +6303,76 @@
   {
    "id": "versicherungssteuer-2027",
    "rubrik": "wirtschaft",
-   "titel": "Versicherungssteuer: Lebensversicherungen und Rentenpläne sind ausgenommen",
-   "status": "archiv",
+   "titel": "Versicherungssteuer: Prämien, die vor Neujahr eingehen, sind frei",
+   "status": "aktiv",
    "erstellt": "2026-12-24T12:00:00+04:00",
-   "aktualisiert": "2026-12-26T11:16:00+04:00",
+   "aktualisiert": "2026-12-30T12:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-30T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Versicherungssteuer: Prämien, die vor Neujahr eingehen, sind frei",
+     "text": "Ab dem 1. Januar 2027 kommt auf viele Versicherungen eine Steuer von 5 Prozent. Die Steuerbehörde MRA nennt jetzt die genauen Regeln. Die Steuer fällt nur an, wenn der Vertrag am oder nach dem 1. Januar beginnt und auch die Prämie erst dann eingeht.\n\nWer also noch im Dezember zahlt, bleibt für diese Prämie steuerfrei. Auch für Verträge, die vor Neujahr begonnen haben, gilt die Steuer nicht. Lebensversicherungen sind ausgenommen. Bei Fragen hilft die MRA unter 207 6000.",
+     "quellen": [
+      {
+       "name": "MRA",
+       "url": "https://www.mra.mu/download/ComInsurance301226.pdf"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Taxe sur les assurances : primes de décembre exemptées",
+       "text": "Dès le 1er janvier 2027, une taxe de 5 % s’appliquera à de nombreuses assurances. La MRA en précise maintenant les règles. La taxe n’est due que si le contrat commence le 1er janvier ou après et si la prime est aussi reçue à partir de cette date.\n\nCeux qui paient encore en décembre ne sont donc pas taxés sur cette prime. Les contrats commencés avant le Nouvel An ne sont pas concernés non plus. L’assurance-vie est exemptée. La MRA répond aux questions au 207 6000."
+      },
+      "en": {
+       "titel": "Insurance tax: no tax on premiums paid before New Year",
+       "text": "From 1 January 2027, a 5% tax will apply to many insurance policies. The revenue authority MRA has now set out the exact rules. The tax is due only if the policy starts on or after 1 January and the premium is also received from that date.\n\nAnyone who pays in December is therefore not taxed on that premium. Policies that started before New Year are not affected either. Life insurance is exempt. The MRA answers questions on 207 6000."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die neue Steuer auf Versicherungen startet am 1. Januar. Wer seine Prämie noch in diesem Jahr bezahlt, zahlt darauf keine Steuer. Das stellt die Steuerbehörde MRA klar. Auch laufende Verträge sind nicht betroffen. Zuvor hatte es geheißen, dass nur der Beginn des Vertrags zählt.",
+       "stichpunkte": [
+        "5 % Steuer ab 1. Januar 2027",
+        "Steuerfrei: Prämien, die vorher eingehen",
+        "Steuerfrei: Verträge, die schon laufen",
+        "Lebensversicherungen sind ausgenommen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La nouvelle taxe sur les assurances commence le 1er janvier. Ceux qui paient leur prime encore cette année ne seront pas taxés. La MRA le précise. Les contrats en cours ne sont pas concernés non plus. Auparavant, il avait été dit que seule la date de début du contrat comptait.",
+       "stichpunkte": [
+        "Taxe de 5 % dès le 1er janvier 2027",
+        "Sans taxe : primes reçues avant cette date",
+        "Sans taxe : contrats déjà en cours",
+        "L’assurance-vie est exemptée"
+       ]
+      },
+      "en": {
+       "sprechtext": "The new insurance tax starts on 1 January. Anyone who pays their premium this year will not be taxed on it. The revenue authority MRA has made this clear. Existing policies are not affected either. Earlier, it was reported that only the start date of the policy counted.",
+       "stichpunkte": [
+        "5% tax from 1 January 2027",
+        "Tax-free: premiums received before then",
+        "Tax-free: policies already running",
+        "Life insurance is exempt"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "5 %",
+       "fr": "5 %",
+       "en": "5%"
+      },
+      "text": {
+       "de": "Steuer auf viele Versicherungen auf Mauritius ab 1. Januar 2027",
+       "fr": "taxe sur de nombreuses assurances à Maurice dès le 1er janvier 2027",
+       "en": "tax on many insurance policies in Mauritius from 1 January 2027"
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T11:16:00+04:00",
      "nurDatum": false,
@@ -7074,13 +7435,61 @@
   {
    "id": "schulstart-2027",
    "rubrik": "soziales",
-   "titel": "Schule beginnt am 11. Januar, Minister setzt bei Mobbing auf Hilfe statt Strafe",
-   "status": "archiv",
+   "titel": "Dürre: Anwalt fordert saubere Wassertanks in den Schulen",
+   "status": "aktiv",
    "erstellt": "2026-12-23T11:55:00+04:00",
-   "aktualisiert": "2026-12-26T07:00:00+04:00",
+   "aktualisiert": "2026-12-30T13:01:14+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-30T13:01:14+04:00",
+     "nurDatum": false,
+     "titel": "Dürre: Anwalt fordert saubere Wassertanks in den Schulen",
+     "text": "Vor dem Schulbeginn am 11. Januar sollen alle Wassertanks an Schulen gereinigt und gefüllt werden. Das fordert der Anwalt Rama Valayden in einem Brief an Bildungsminister Mahend Gungapersad. Bei Hitze und Dürre müssten die Kinder genug trinken können.\n\nEltern sollten ihren Kindern abgekochtes Wasser mitgeben. Schulhöfe sollten so gesäubert werden, dass sich dort keine Mücken vermehren. Sie können Chikungunya übertragen. Eine Antwort des Ministeriums enthält der Bericht nicht.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/rentree-scolaire-me-rama-valayden-demande-le-nettoyage-et-la-desinfection-des-reservoirs-deau-dans"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Sécheresse : des réservoirs d’eau propres réclamés dans les écoles",
+       "text": "Avant la rentrée du 11 janvier, tous les réservoirs d’eau des écoles devraient être nettoyés et remplis. C’est ce que demande l’avocat Rama Valayden dans une lettre au ministre de l’Éducation Mahend Gungapersad. Avec la chaleur et la sécheresse, les enfants doivent pouvoir boire suffisamment.\n\nLes parents devraient donner de l’eau bouillie à leurs enfants. Les cours d’école devraient être nettoyées pour éviter la reproduction des moustiques, qui peuvent transmettre le chikungunya. L’article ne contient pas de réponse du ministère."
+      },
+      "en": {
+       "titel": "Drought: lawyer calls for clean water tanks in schools",
+       "text": "Before school starts on 11 January, all water tanks at schools should be cleaned and filled. That is what lawyer Rama Valayden is asking for in a letter to Education Minister Mahend Gungapersad. In the heat and drought, he says, children must be able to drink enough.\n\nParents should give their children boiled water. School yards should be cleaned so that mosquitoes, which can spread chikungunya, do not breed there. The report contains no reply from the ministry."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "An den Schulen auf Mauritius sollen die Wassertanks vor dem Unterrichtsbeginn gereinigt werden. Das verlangt der Anwalt Rama Valayden vom Bildungsminister. Wegen der Dürre fürchtet er, dass Kinder zu wenig trinken. Zuvor war der 11. Januar als erster Schultag bestätigt worden.",
+       "stichpunkte": [
+        "Tanks reinigen, desinfizieren und füllen",
+        "Eltern sollen abgekochtes Wasser mitgeben",
+        "Schulhöfe gegen Mücken säubern"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans les écoles mauriciennes, les réservoirs d’eau devraient être nettoyés avant la rentrée. L’avocat Rama Valayden le demande au ministre de l’Éducation. À cause de la sécheresse, il craint que les enfants ne boivent pas assez. Auparavant, la rentrée avait été confirmée pour le 11 janvier.",
+       "stichpunkte": [
+        "Nettoyer, désinfecter et remplir les réservoirs",
+        "Donner de l’eau bouillie aux enfants",
+        "Nettoyer les cours contre les moustiques"
+       ]
+      },
+      "en": {
+       "sprechtext": "Water tanks at schools in Mauritius should be cleaned before lessons start. Lawyer Rama Valayden is asking the education minister for this. Because of the drought, he fears children will not drink enough. Earlier, 11 January was confirmed as the first day of school.",
+       "stichpunkte": [
+        "Clean, disinfect and fill the tanks",
+        "Parents should provide boiled water",
+        "Clean school yards to stop mosquitoes"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T07:00:00+04:00",
      "nurDatum": false,
@@ -11302,12 +11711,79 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-12-29T21:20:54+04:00",
+   "aktualisiert": "2026-12-30T15:46:47+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Jahresboni: Rund 75 Milliarden Rupien sind im Umlauf",
+   "titel": "Preise 6,5 Prozent höher als vor einem Jahr, Benzin bleibt teuer",
    "updates": [
+    {
+     "zeit": "2026-12-30T15:46:47+04:00",
+     "nurDatum": false,
+     "titel": "Preise 6,5 Prozent höher als vor einem Jahr, Benzin bleibt teuer",
+     "text": "Das Leben auf Mauritius ist im Laufe des Jahres Monat für Monat teurer geworden. Im November lagen die Preise 6,5 Prozent höher als ein Jahr zuvor. Das zeigt das neue Heft der Bank of Mauritius. Im Durchschnitt der letzten zwölf Monate sind es 4,5 Prozent.\n\nAuch Treibstoff bleibt teuer. Ein Liter Benzin kostet 77,70 Rupien. Damit liegt Mauritius in Afrika auf Platz acht der teuersten Länder. Ein Fass Rohöl kostete im November im Schnitt 94,90 Dollar, 2025 waren es 68,20 Dollar.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/inflation-pourquoi-le-panier-des-menages-reste-sous-surveillance-en-cette-fin-dannee/"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/prix-des-carburants-maurice-parmi-les-dix-pays-africains-ou-lessence-est-la-plus-chere"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Prix : + 6,5 % en un an, l’essence reste chère",
+       "text": "À Maurice, la vie est devenue plus chère de mois en mois cette année. En novembre, les prix étaient supérieurs de 6,5 % à ceux d’un an plus tôt, selon le nouveau bulletin de la Banque de Maurice. En moyenne sur douze mois, la hausse est de 4,5 %.\n\nLe carburant reste cher lui aussi. Le litre d’essence coûte 77,70 roupies, ce qui place Maurice au huitième rang des pays les plus chers d’Afrique. En novembre, le baril de pétrole coûtait en moyenne 94,90 dollars, contre 68,20 dollars en 2025."
+      },
+      "en": {
+       "titel": "Prices up 6.5% in a year, petrol still expensive",
+       "text": "Life in Mauritius has become more expensive month by month this year. In November, prices were 6.5% higher than a year earlier, according to the latest bulletin from the Bank of Mauritius. Averaged over twelve months, the rise is 4.5%.\n\nFuel also remains expensive. A litre of petrol costs 77.70 rupees, making Mauritius the eighth most expensive country in Africa. A barrel of crude oil cost an average of 94.90 dollars in November, compared with 68.20 dollars in 2025."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius steigen die Preise weiter. Im November war das Leben 6,5 Prozent teurer als ein Jahr zuvor. Auch Benzin kostet viel, 77 Rupien 70 pro Liter. Nur in sieben Ländern Afrikas ist es teurer. Zuvor war bekannt geworden, dass wegen der Jahresboni besonders viel Geld im Umlauf ist.",
+       "stichpunkte": [
+        "Preise stiegen 2026 Monat für Monat",
+        "Durchschnitt über 12 Monate: 4,5 %",
+        "Benzin: 77,70 Rupien je Liter",
+        "Platz 8 der teuersten Länder in Afrika"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les prix continuent d’augmenter à Maurice. En novembre, la vie coûtait 6,5 pour cent de plus qu’un an plus tôt. L’essence aussi est chère, à 77 roupies 70 le litre. Elle n’est plus chère que dans sept pays d’Afrique. Auparavant, on avait appris que beaucoup d’argent circulait en raison des bonis.",
+       "stichpunkte": [
+        "Hausse des prix chaque mois en 2026",
+        "Moyenne sur 12 mois : 4,5 %",
+        "Essence : 77,70 roupies le litre",
+        "8e pays le plus cher d’Afrique"
+       ]
+      },
+      "en": {
+       "sprechtext": "Prices in Mauritius are still rising. In November, life cost 6.5 per cent more than a year earlier. Petrol is expensive too, at 77 rupees 70 a litre. It costs more in only seven African countries. Earlier, it emerged that a lot of money is in circulation because of year-end bonuses.",
+       "stichpunkte": [
+        "Prices rose month by month in 2026",
+        "12-month average: 4.5%",
+        "Petrol: 77.70 rupees a litre",
+        "8th most expensive country in Africa"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "6,5 %",
+       "fr": "6,5 %",
+       "en": "6.5%"
+      },
+      "text": {
+       "de": "höhere Preise auf Mauritius im November 2026 als ein Jahr zuvor",
+       "fr": "de hausse des prix à Maurice en un an, en novembre 2026",
+       "en": "rise in prices in Mauritius in the year to November 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T21:20:54+04:00",
      "nurDatum": false,
@@ -13242,12 +13718,63 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-30T09:36:21+04:00",
+   "aktualisiert": "2026-12-30T12:19:15+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Stauseen leerer als in der Wasserkrise vom Dezember 2022",
+   "titel": "Krisensitzung: Neue Zeiten für die Wasserversorgung erwartet",
    "updates": [
+    {
+     "zeit": "2026-12-30T12:19:15+04:00",
+     "nurDatum": false,
+     "titel": "Krisensitzung: Neue Zeiten für die Wasserversorgung erwartet",
+     "text": "Energieminister Patrick Assirvaden hat am Mittwoch zu einer Krisensitzung wegen der sinkenden Wasservorräte geladen. Mehrere Gebiete könnten künftig zu anderen Zeiten Wasser bekommen. Die neuen Pläne sollten noch am Nachmittag bekannt gegeben werden.\n\nIn Teilen der Plaines Wilhems gelten schon geänderte Zeiten. In den nächsten Tagen könnten weitere Gebiete folgen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reserves-deau-en-baisse-une-reunion-de-crise-au-ministere-de-lenergie"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Réunion de crise : de nouveaux horaires d’eau attendus",
+       "text": "Le ministre de l’Énergie Patrick Assirvaden a tenu mercredi une réunion de crise sur la baisse des réserves d’eau. Plusieurs régions pourraient recevoir l’eau à d’autres heures. Les nouveaux horaires devaient être annoncés dans l’après-midi.\n\nDans une partie des Plaines-Wilhems, les horaires ont déjà changé. D’autres régions pourraient suivre dans les prochains jours."
+      },
+      "en": {
+       "titel": "Crisis meeting: new water supply hours expected",
+       "text": "Energy Minister Patrick Assirvaden held a crisis meeting on Wednesday over falling water reserves. Several areas could receive water at different times. The new schedules were due to be announced in the afternoon.\n\nIn parts of Plaines Wilhems, hours have already changed. Other areas could follow in the coming days."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Wegen der leeren Stauseen hat es im Energieministerium eine Krisensitzung gegeben. In mehreren Gebieten könnte das Wasser bald zu anderen Zeiten fließen. Die neuen Pläne wurden für Mittwochnachmittag angekündigt. Zuvor war bekannt geworden, dass die Stauseen leerer sind als vor der Rationierung im Dezember 2022.",
+       "stichpunkte": [
+        "Sitzung unter Leitung von Patrick Assirvaden",
+        "Neue Wasserzeiten für mehrere Gebiete möglich",
+        "Plaines Wilhems: Zeiten schon geändert",
+        "Weitere Änderungen in den nächsten Tagen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Face à la baisse des réservoirs, une réunion de crise s’est tenue au ministère de l’Énergie. Dans plusieurs régions, l’eau pourrait bientôt couler à d’autres heures. Les nouveaux horaires étaient annoncés pour mercredi après-midi. Auparavant, on avait appris que les réservoirs étaient plus bas qu’avant le rationnement de décembre 2022.",
+       "stichpunkte": [
+        "Réunion présidée par Patrick Assirvaden",
+        "Nouveaux horaires possibles dans des régions",
+        "Plaines-Wilhems : horaires déjà modifiés",
+        "D’autres changements dans les prochains jours"
+       ]
+      },
+      "en": {
+       "sprechtext": "With reservoirs running low, a crisis meeting was held at the energy ministry. In several areas, water could soon flow at different times. The new schedules were announced for Wednesday afternoon. Earlier, it emerged that reservoirs are lower than before the rationing of December 2022.",
+       "stichpunkte": [
+        "Meeting chaired by Patrick Assirvaden",
+        "New supply hours possible in several areas",
+        "Plaines Wilhems: hours already changed",
+        "More changes in the coming days"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T09:36:21+04:00",
      "nurDatum": false,
@@ -17367,12 +17894,72 @@
   {
    "id": "devisen-zufluesse",
    "rubrik": "wirtschaft",
-   "titel": "Rupie gewinnt an Wert, vor allem gegenüber dem Euro",
+   "titel": "Notenbank verkauft weitere 15 Millionen Dollar",
    "status": "aktiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
-   "aktualisiert": "2026-12-29T10:54:04+04:00",
+   "aktualisiert": "2026-12-30T14:20:01+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2026-12-30T14:20:01+04:00",
+     "nurDatum": false,
+     "titel": "Notenbank verkauft weitere 15 Millionen Dollar",
+     "text": "Die Bank of Mauritius hat am Mittwoch 15 Millionen Dollar verkauft. Der Kurs lag bei 46,60 Rupien je Dollar. Es war der 14. Verkauf in diesem Jahr, zusammen sind es nun 200 Millionen Dollar.\n\nMit solchen Verkäufen sorgt die Notenbank dafür, dass Firmen genug Dollar bekommen, etwa um Waren aus dem Ausland zu bezahlen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/marche-des-changes-la-banque-de-maurice-injecte-200-millions-de-dollars-en-14-interventions"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La Banque de Maurice vend encore 15 millions de dollars",
+       "text": "La Banque de Maurice a vendu 15 millions de dollars mercredi. Le taux était de 46,60 roupies pour un dollar. C’est la 14e vente de l’année, pour un total de 200 millions de dollars.\n\nPar ces ventes, la Banque centrale fait en sorte que les entreprises disposent d’assez de dollars, par exemple pour payer leurs importations."
+      },
+      "en": {
+       "titel": "Central bank sells another 15 million dollars",
+       "text": "The Bank of Mauritius sold 15 million dollars on Wednesday. The rate was 46.60 rupees to the dollar. It was the 14th sale this year, bringing the total to 200 million dollars.\n\nThrough such sales, the central bank makes sure that companies have enough dollars, for example to pay for imports."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Notenbank von Mauritius hat wieder Dollar verkauft, diesmal 15 Millionen. Ein Dollar kostete dabei 46,60 Rupien. Seit Januar sind es insgesamt 200 Millionen Dollar. Zuvor hatte ein Bericht gezeigt, dass die Rupie in den vergangenen Monaten stärker geworden ist.",
+       "stichpunkte": [
+        "15 Millionen Dollar am 30. Dezember",
+        "14. Verkauf in diesem Jahr",
+        "Insgesamt 200 Millionen Dollar 2026"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice a de nouveau vendu des dollars, cette fois 15 millions. Un dollar valait 46,60 roupies. Depuis janvier, le total atteint 200 millions de dollars. Auparavant, un rapport avait montré que la roupie s’était renforcée ces derniers mois.",
+       "stichpunkte": [
+        "15 millions de dollars le 30 décembre",
+        "14e vente de l’année",
+        "200 millions de dollars au total en 2026"
+       ]
+      },
+      "en": {
+       "sprechtext": "The central bank of Mauritius has sold dollars again, this time 15 million. One dollar cost 46.60 rupees. Since January the total has reached 200 million dollars. Earlier, a report showed that the rupee has strengthened in recent months.",
+       "stichpunkte": [
+        "15 million dollars on 30 December",
+        "14th sale this year",
+        "200 million dollars in total in 2026"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "46,60 Rs",
+       "fr": "46,60 Rs",
+       "en": "Rs 46.60"
+      },
+      "text": {
+       "de": "je Dollar beim Verkauf der Notenbank am 30. Dezember 2026",
+       "fr": "par dollar, vente de la Banque centrale du 30 décembre 2026",
+       "en": "per dollar at the central bank’s sale on 30 December 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T10:54:04+04:00",
      "nurDatum": false,
@@ -21099,7 +21686,7 @@
    "id": "tamarind-falls-pumpstopp",
    "rubrik": "umwelt",
    "titel": "Rivière Tamarin: Zwei Pumpen helfen rund 150.000 Menschen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-17T12:00:00+04:00",
    "aktualisiert": "2026-12-27T12:00:00+04:00",
    "ort": "Black River",
@@ -24556,10 +25143,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-30T11:36:00+04:00",
-  "de": "Vier Polizisten sind nach dem Schuss auf eine junge Frau in Camp-Levieux angeklagt. Die Stauseen auf Mauritius sind leerer als vor der Rationierung im Dezember 2022. Auf Rodrigues beginnt um 14 Uhr der Gottesdienst für Serge Clair.",
-  "fr": "Quatre policiers sont inculpés après le tir qui a blessé une jeune femme à Camp-Levieux. Les réservoirs mauriciens sont plus bas qu’avant le rationnement de décembre 2022. À Rodrigues, la messe pour Serge Clair commence à 14 h.",
-  "en": "Four police officers have been charged over the shooting of a young woman in Camp-Levieux. Reservoirs in Mauritius are lower than before the rationing of December 2022. In Rodrigues, the service for Serge Clair begins at 2 pm."
+  "zeit": "2026-12-30T15:53:00+04:00",
+  "de": "Wegen der leeren Stauseen gab es im Energieministerium eine Krisensitzung, neue Zeiten für die Wasserversorgung sind angekündigt. Auf Rodrigues wird heute Serge Clair beigesetzt, Premierminister Navin Ramgoolam ist angereist. Wer Versicherungsprämien noch vor Neujahr bezahlt, muss darauf keine neue Steuer zahlen.",
+  "fr": "Face à la baisse des réservoirs, une réunion de crise s’est tenue au ministère de l’Énergie ; de nouveaux horaires d’eau sont annoncés. Serge Clair est inhumé aujourd’hui à Rodrigues, en présence du Premier ministre Navin Ramgoolam. Les primes d’assurance payées avant le Nouvel An échappent à la nouvelle taxe.",
+  "en": "With reservoirs running low, a crisis meeting was held at the energy ministry, and new water supply hours have been announced as coming. Serge Clair is being buried in Rodrigues today, with Prime Minister Navin Ramgoolam attending. Insurance premiums paid before New Year are not subject to the new tax."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
