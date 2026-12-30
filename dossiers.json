@@ -1396,7 +1396,7 @@
   {
    "id": "feiertage",
    "rubrik": "alltag",
-   "stand": "2026-12-30T12:37:00+04:00",
+   "stand": "2026-12-30T14:17:00+04:00",
    "titel": {
     "de": "Feiertage auf Mauritius",
     "fr": "Les jours fériés à Maurice",
@@ -1955,7 +1955,19 @@
        "name": "South China Morning Post – Year of the Fire Goat 2027",
        "url": "https://www.scmp.com/lifestyle/chinese-zodiac/article/3378645/why-year-fire-goat-2027-could-be-one-crisis-or-prosperity"
       }
-     ]
+     ],
+     "video": {
+      "youtube": {
+       "de": "GiQtxwMEy8I",
+       "en": "IRS0q4QXE-M",
+       "fr": "bq2d0f9_haA"
+      },
+      "vorschau": {
+       "de": "/bilder/lernvideo-feiertag-fruehlingsfest-de.jpg",
+       "en": "/bilder/lernvideo-feiertag-fruehlingsfest-en.jpg",
+       "fr": "/bilder/lernvideo-feiertag-fruehlingsfest-fr.jpg"
+      }
+     }
     },
     {
      "id": "maha-shivaratree",
