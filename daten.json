@@ -1,8 +1,75 @@
 {
  "schema": 1,
- "stand": "2026-12-30T09:38:00+04:00",
- "laeufe": 198,
+ "stand": "2026-12-30T11:36:00+04:00",
+ "laeufe": 199,
  "topics": [
+  {
+   "id": "schuss-camp-levieux-anklage",
+   "rubrik": "justiz",
+   "titel": "Schuss auf 27-Jährige: Vier Polizisten sind angeklagt",
+   "status": "aktiv",
+   "erstellt": "2026-12-30T11:00:00+04:00",
+   "aktualisiert": "2026-12-30T11:00:00+04:00",
+   "ort": "Beau-Bassin–Rose-Hill",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-30T11:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Schuss auf 27-Jährige: Vier Polizisten sind angeklagt",
+     "text": "Nach dem Schuss auf eine 27-Jährige in Camp-Levieux sind vier Polizisten angeklagt. Die Beschwerdestelle für die Polizei IPCC reichte die Anklage am 30. Dezember beim Gericht ein. Einem Polizisten wird vorgeworfen, mit seiner Waffe gedroht und geschossen zu haben. Allen vier wirft die IPCC außerdem vor, nicht so gehandelt zu haben, wie es ihre Pflicht gewesen wäre.\n\nDie Frau war in der Nacht zum 10. Oktober bei einer Verkehrskontrolle schwer verletzt worden. Danach gab es Proteste und Unruhen, zeitweise galt in einigen Gebieten eine Ausgangssperre. Über Schuld oder Unschuld entscheidet nun das Gericht.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3482"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/law-and-order-2026-la-force-policiere-depassee-et-ballottee-entre-doute-et-defiance/726662/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Femme blessée par balle : quatre policiers inculpés",
+       "text": "Après le tir qui a blessé une femme de 27 ans à Camp-Levieux, quatre policiers sont inculpés. La commission de plaintes contre la police, l’IPCC, a déposé les accusations au tribunal le 30 décembre. Un policier est accusé d’avoir menacé avec son arme et d’avoir tiré. L’IPCC reproche aussi aux quatre de ne pas avoir agi comme ils le devaient.\n\nLa femme avait été grièvement blessée dans la nuit du 9 au 10 octobre, lors d’un contrôle routier. Des manifestations et des violences avaient suivi, avec un couvre-feu temporaire dans certaines régions. La justice doit maintenant se prononcer sur leur culpabilité."
+      },
+      "en": {
+       "titel": "Woman shot at road check: four police officers charged",
+       "text": "Four police officers have been charged over the shooting of a 27-year-old woman in Camp-Levieux. The police complaints commission IPCC lodged the charges in court on 30 December. One officer is accused of threatening with his gun and firing it. The IPCC also accuses all four of failing to act as they should have.\n\nThe woman was seriously injured at a road check on the night of 9 to 10 October. Protests and unrest followed, and a curfew applied for a time in some areas. The court will now decide on guilt or innocence."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Vier Polizisten müssen sich wegen eines Schusses in Camp-Levieux vor Gericht verantworten. Eine junge Frau war dort im Oktober schwer verletzt worden. Einer der Männer soll geschossen haben. Der Fall hatte im ganzen Land Proteste und Unruhen ausgelöst. Nun entscheidet das Gericht.",
+       "stichpunkte": [
+        "Anklage am 30. Dezember eingereicht",
+        "1 Polizist: Drohung und Schuss mit der Waffe",
+        "Alle 4: Vorwurf der Untätigkeit",
+        "Untersuchung durch die IPCC"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Quatre policiers devront répondre devant la justice d’un tir à Camp-Levieux. Une jeune femme y avait été grièvement blessée en octobre. L’un des policiers est accusé d’avoir tiré. L’affaire avait provoqué des manifestations et des violences dans le pays. La justice doit maintenant trancher.",
+       "stichpunkte": [
+        "Accusations déposées le 30 décembre",
+        "1 policier : menace et tir avec son arme",
+        "Les 4 : omission coupable",
+        "Enquête menée par l’IPCC"
+       ]
+      },
+      "en": {
+       "sprechtext": "Four police officers will have to answer in court over a shooting in Camp-Levieux. A young woman was seriously injured there in October. One of the officers is accused of firing the shot. The case had triggered protests and unrest across the country. The court will now decide.",
+       "stichpunkte": [
+        "Charges lodged on 30 December",
+        "1 officer: threatening with and firing a gun",
+        "All 4: accused of failing to act",
+        "Investigation by the IPCC"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "ethiopian-airlines-mauritius",
    "rubrik": "wirtschaft",
@@ -1128,13 +1195,64 @@
   {
    "id": "privatschulen-zuschuesse-2027",
    "rubrik": "soziales",
-   "titel": "Alpha College klagt gegen das Ende der staatlichen Zuschüsse",
+   "titel": "Saint Bartholomew’s College öffnet am 11. Januar wie geplant",
    "status": "aktiv",
    "erstellt": "2026-12-29T07:05:12+04:00",
-   "aktualisiert": "2026-12-29T07:05:12+04:00",
+   "aktualisiert": "2026-12-30T10:00:00+04:00",
    "ort": "Port-Louis",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-30T10:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Saint Bartholomew’s College öffnet am 11. Januar wie geplant",
+     "text": "Das Saint Bartholomew’s College in Port-Louis kann am 11. Januar normal ins neue Schuljahr starten. Das Gericht hat das Ende der staatlichen Zuschüsse bis zum 5. Februar ausgesetzt. Bücher und Uniformen sind laut Schule schon verteilt.\n\nDie Behörde PSEA wollte die Zuschüsse streichen, weil die Schule zu wenige Schüler hat. Mitte November sah es kurz nach einer Einigung aus. Das Kabinett lehnte sie im Dezember aber ab. Dagegen hat die Schule ein zweites Verfahren begonnen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/education-decision-de-la-cour-le-saint-bartholomews-college-ne-fermera-pas-pour-le-moment/726907/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le Saint Bartholomew’s College rouvrira le 11 janvier",
+       "text": "Le Saint Bartholomew’s College, à Port-Louis, pourra faire sa rentrée normalement le 11 janvier. La justice a suspendu l’arrêt des subventions jusqu’au 5 février. Selon l’école, les élèves ont déjà leurs livres et leurs uniformes.\n\nLa PSEA voulait supprimer les subventions, car l’école a trop peu d’élèves. À la mi-novembre, un accord semblait possible. Mais le cabinet l’a refusé en décembre. L’école a donc engagé une deuxième procédure."
+      },
+      "en": {
+       "titel": "Saint Bartholomew’s College to reopen on 11 January as planned",
+       "text": "Saint Bartholomew’s College in Port-Louis can start the new school year as normal on 11 January. The court has suspended the end of state funding until 5 February. According to the school, pupils already have their books and uniforms.\n\nThe PSEA wanted to stop the funding because the school has too few pupils. In mid-November an agreement seemed possible. But the cabinet rejected it in December. The school has now started a second case."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Saint Bartholomew’s College in Port-Louis bleibt vorerst offen. Der Unterricht beginnt am 11. Januar. Ein Gericht hat das Ende der Zuschüsse aufgeschoben. Zuvor hatte auch das Alpha College gegen das Aus der Förderung geklagt.",
+       "stichpunkte": [
+        "Schulbeginn am 11. Januar gesichert",
+        "Aufschub bis 5. Februar 2027",
+        "Kabinett lehnte Zuschüsse im Dezember ab",
+        "Schule klagt in einem 2. Verfahren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Saint Bartholomew’s College de Port-Louis reste ouvert pour l’instant. Les cours reprennent le 11 janvier. La justice a suspendu l’arrêt des subventions. Auparavant, Alpha College avait aussi saisi la justice contre la fin de son financement.",
+       "stichpunkte": [
+        "Rentrée assurée le 11 janvier",
+        "Sursis jusqu’au 5 février 2027",
+        "Refus du cabinet en décembre",
+        "L’école engage une 2e procédure"
+       ]
+      },
+      "en": {
+       "sprechtext": "Saint Bartholomew’s College in Port-Louis is staying open for now. Lessons begin on 11 January. A court has suspended the end of its funding. Earlier, Alpha College also went to court over the loss of its funding.",
+       "stichpunkte": [
+        "School start on 11 January secured",
+        "Reprieve until 5 February 2027",
+        "Cabinet refused funding in December",
+        "School has started a 2nd case"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T07:05:12+04:00",
      "nurDatum": false,
@@ -13124,12 +13242,122 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-29T19:34:25+04:00",
+   "aktualisiert": "2026-12-30T09:36:21+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Stauseen fallen weiter: Nur noch 38,9 Prozent Wasser",
+   "titel": "Stauseen leerer als in der Wasserkrise vom Dezember 2022",
    "updates": [
+    {
+     "zeit": "2026-12-30T09:36:21+04:00",
+     "nurDatum": false,
+     "titel": "Stauseen leerer als in der Wasserkrise vom Dezember 2022",
+     "text": "Die Stauseen auf Mauritius sind leerer als bei der letzten großen Krise. Am 29. Dezember waren sie zu 38,9 Prozent gefüllt. Mitte Dezember 2022 waren es 41,7 Prozent. Damals wurde das Wasser bald darauf stärker rationiert: In manchen Gebieten floss es nur noch 10 statt 18 Stunden am Tag.\n\nSunil Dowarkasing sieht in einer Analyse Fehler bei der alten und der neuen Regierung. Das Wetter lasse sich nicht steuern, sagt er. Für undichte Leitungen und verspätete Projekte sei aber die Politik verantwortlich.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/crise-hydrique-la-situation-des-reservoirs-ravive-les-craintes-de-2022"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Réservoirs : un niveau plus bas qu’en décembre 2022",
+       "text": "Les réservoirs mauriciens sont plus bas que lors de la dernière grande crise. Le 29 décembre, ils étaient remplis à 38,9 %. À la mi-décembre 2022, ils l’étaient à 41,7 %. Peu après, l’eau avait été davantage rationnée : dans certaines régions, elle ne coulait plus que 10 heures par jour au lieu de 18.\n\nSunil Dowarkasing pointe des erreurs de l’ancien et du nouveau gouvernement. On ne peut pas contrôler la météo, dit-il. Mais les fuites et les projets en retard relèvent de la responsabilité politique."
+      },
+      "en": {
+       "titel": "Reservoirs lower than in the water crisis of December 2022",
+       "text": "Reservoirs in Mauritius are lower than in the last major crisis. On 29 December they were 38.9% full. In mid-December 2022 the figure was 41.7%. Soon afterwards, water was rationed more strictly: in some areas it flowed for only 10 hours a day instead of 18.\n\nSunil Dowarkasing sees mistakes by both the previous and the current government. The weather cannot be controlled, he says. But politicians are responsible for leaking pipes and delayed projects."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Wasserlage auf Mauritius ist schlechter als vor der Rationierung im Dezember 2022. Die Stauseen sind heute leerer als damals. Vor vier Jahren wurde das Wasser in einigen Gebieten auf 10 Stunden am Tag begrenzt. Zuvor war bekannt geworden, dass der Versorger CWA auch jetzt längere Abschaltungen prüft.",
+       "stichpunkte": [
+        "2022: Wasser teils nur 10 Stunden am Tag",
+        "Kritik an undichten Leitungen",
+        "Kritik an verspäteten Projekten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La situation de l’eau à Maurice est moins bonne qu’avant le rationnement de décembre 2022. Les réservoirs sont plus bas qu’à l’époque. Il y a quatre ans, certaines régions n’avaient plus d’eau que 10 heures par jour. Auparavant, on avait appris que la CWA étudiait aussi des coupures plus longues.",
+       "stichpunkte": [
+        "2022 : parfois 10 heures d’eau par jour",
+        "Critiques sur les fuites du réseau",
+        "Critiques sur les projets en retard"
+       ]
+      },
+      "en": {
+       "sprechtext": "The water situation in Mauritius is worse than before the rationing of December 2022. The reservoirs are lower now than they were then. Four years ago, some areas had water for only 10 hours a day. Earlier, it emerged that the water company CWA is now also studying longer cuts.",
+       "stichpunkte": [
+        "2022: water for only 10 hours a day in places",
+        "Criticism of leaking pipes",
+        "Criticism of delayed projects"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "38,9 %",
+       "fr": "38,9 %",
+       "en": "38.9%"
+      },
+      "text": {
+       "de": "Füllstand aller großen Stauseen auf Mauritius am 29. Dezember",
+       "fr": "Remplissage des grands réservoirs de Maurice au 29 décembre",
+       "en": "Level of the main reservoirs in Mauritius on 29 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Füllstand der großen Stauseen",
+       "fr": "Remplissage des grands réservoirs",
+       "en": "Level of the main reservoirs"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "38,9 %",
+        "fr": "38,9 %",
+        "en": "38.9%"
+       },
+       "text": {
+        "de": "Füllstand aller großen Stauseen auf Mauritius am 29. Dezember",
+        "fr": "Remplissage des grands réservoirs de Maurice au 29 décembre",
+        "en": "Level of the main reservoirs in Mauritius on 29 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 38.9,
+        "hervor": true,
+        "label": {
+         "de": "29. Dezember 2026",
+         "fr": "29 décembre 2026",
+         "en": "29 December 2026"
+        }
+       },
+       {
+        "wert": 41.7,
+        "label": {
+         "de": "Mitte Dezember 2022",
+         "fr": "Mi-décembre 2022",
+         "en": "Mid-December 2022"
+        }
+       },
+       {
+        "wert": 37.2,
+        "label": {
+         "de": "Februar 2025",
+         "fr": "Février 2025",
+         "en": "February 2025"
+        }
+       }
+      ],
+      "max": 100,
+      "quelle": "Défi Media"
+     }
+    },
     {
      "zeit": "2026-12-29T19:34:25+04:00",
      "nurDatum": false,
@@ -24328,10 +24556,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-30T09:38:00+04:00",
-  "de": "Auf Rodrigues wird heute Serge Clair beigesetzt, der Gottesdienst beginnt um 14 Uhr. Wegen Hitze und Wassermangel könnte manches Gemüse bis Ende Januar teurer werden. Die Regierung arbeitet an neuen Regeln für Knaller und bittet zu Silvester um Rücksicht.",
-  "fr": "Serge Clair est inhumé aujourd’hui à Rodrigues ; la messe commence à 14 h. À cause de la chaleur et du manque d’eau, certains légumes pourraient coûter plus cher d’ici fin janvier. Le gouvernement prépare de nouvelles règles sur les pétards et appelle au respect des autres pour le Nouvel An.",
-  "en": "Serge Clair is being buried in Rodrigues today, with the service starting at 2 pm. Heat and water shortages could make some vegetables more expensive by the end of January. The government is working on new rules for firecrackers and is asking for consideration at New Year."
+  "zeit": "2026-12-30T11:36:00+04:00",
+  "de": "Vier Polizisten sind nach dem Schuss auf eine junge Frau in Camp-Levieux angeklagt. Die Stauseen auf Mauritius sind leerer als vor der Rationierung im Dezember 2022. Auf Rodrigues beginnt um 14 Uhr der Gottesdienst für Serge Clair.",
+  "fr": "Quatre policiers sont inculpés après le tir qui a blessé une jeune femme à Camp-Levieux. Les réservoirs mauriciens sont plus bas qu’avant le rationnement de décembre 2022. À Rodrigues, la messe pour Serge Clair commence à 14 h.",
+  "en": "Four police officers have been charged over the shooting of a young woman in Camp-Levieux. Reservoirs in Mauritius are lower than before the rationing of December 2022. In Rodrigues, the service for Serge Clair begins at 2 pm."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
