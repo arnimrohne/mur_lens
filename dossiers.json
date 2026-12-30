@@ -1396,7 +1396,7 @@
   {
    "id": "feiertage",
    "rubrik": "alltag",
-   "stand": "2026-12-30T14:44:00+04:00",
+   "stand": "2026-12-30T16:05:00+04:00",
    "titel": {
     "de": "Feiertage auf Mauritius",
     "fr": "Les jours fériés à Maurice",
@@ -1929,7 +1929,19 @@
        "name": "Prime Minister's Office – Public Holidays 2027",
        "url": "https://pmo.govmu.org/Communique/Public_Holidays_2027.pdf"
       }
-     ]
+     ],
+     "video": {
+      "youtube": {
+       "de": "QgF0YblGxlU",
+       "en": "-ul5HF8fE_0",
+       "fr": "1Sk1L9iDH-A"
+      },
+      "vorschau": {
+       "de": "/bilder/lernvideo-feiertag-sklaverei-de.jpg",
+       "en": "/bilder/lernvideo-feiertag-sklaverei-en.jpg",
+       "fr": "/bilder/lernvideo-feiertag-sklaverei-fr.jpg"
+      }
+     }
     },
     {
      "id": "fruehlingsfest",
