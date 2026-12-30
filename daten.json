@@ -1,8 +1,191 @@
 {
  "schema": 1,
- "stand": "2026-12-30T06:07:00+04:00",
- "laeufe": 197,
+ "stand": "2026-12-30T09:38:00+04:00",
+ "laeufe": 198,
  "topics": [
+  {
+   "id": "ethiopian-airlines-mauritius",
+   "rubrik": "wirtschaft",
+   "titel": "Ethiopian Airlines fliegt bis Juni 2027 weiter nach Mauritius",
+   "status": "aktiv",
+   "erstellt": "2026-12-30T08:26:21+04:00",
+   "aktualisiert": "2026-12-30T08:26:21+04:00",
+   "ort": "Plaisance",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-30T08:26:21+04:00",
+     "nurDatum": false,
+     "titel": "Ethiopian Airlines fliegt bis Juni 2027 weiter nach Mauritius",
+     "text": "Ethiopian Airlines fliegt bis Ende Juni 2027 weiter zwischen Mauritius und Addis Abeba. Die Behörden haben die Genehmigung nach Angaben der Fluglinie vorläufig verlängert. Eine dauerhafte Erlaubnis steht noch aus.\n\nEs gibt drei Flüge pro Woche: mittwochs, freitags und sonntags, jeweils in beide Richtungen. Von Addis Abeba aus erreicht die Gesellschaft mehr als 145 Städte, davon über 65 in Afrika.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/ethiopian-airlines-prolonge-ses-vols-entre-maurice-et-addis-abeba-jusquen-juin-2027/726920/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Ethiopian Airlines maintient ses vols jusqu’en juin 2027",
+       "text": "Ethiopian Airlines continue de relier Maurice et Addis-Abeba jusqu’à fin juin 2027. Selon la compagnie, les autorités ont prolongé son permis à titre provisoire. L’autorisation permanente n’a pas encore été accordée.\n\nTrois vols sont prévus par semaine, les mercredis, vendredis et dimanches, dans les deux sens. Depuis Addis-Abeba, la compagnie dessert plus de 145 villes, dont plus de 65 en Afrique."
+      },
+      "en": {
+       "titel": "Ethiopian Airlines to keep flying to Mauritius until June 2027",
+       "text": "Ethiopian Airlines will continue flying between Mauritius and Addis Ababa until the end of June 2027. According to the airline, the authorities have extended its permit temporarily. Permanent approval is still pending.\n\nThere are three flights a week, on Wednesdays, Fridays and Sundays, in both directions. From Addis Ababa, the airline serves more than 145 cities, over 65 of them in Africa."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Fluglinie Ethiopian Airlines bleibt Mauritius erhalten, zunächst bis Ende Juni 2027. Sie fliegt dreimal in der Woche nach Addis Abeba. Von dort gibt es viele Verbindungen in Afrika. Eine dauerhafte Genehmigung fehlt noch.",
+       "stichpunkte": [
+        "Flüge mittwochs, freitags und sonntags",
+        "Genehmigung nur vorläufig verlängert",
+        "Anschluss an über 65 Städte in Afrika"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La compagnie Ethiopian Airlines reste à Maurice, au moins jusqu’à fin juin 2027. Elle vole trois fois par semaine vers Addis-Abeba. De là, de nombreuses correspondances existent en Afrique. Il manque encore une autorisation permanente.",
+       "stichpunkte": [
+        "Vols les mercredis, vendredis et dimanches",
+        "Permis prolongé à titre provisoire",
+        "Correspondances vers plus de 65 villes d’Afrique"
+       ]
+      },
+      "en": {
+       "sprechtext": "Ethiopian Airlines is staying in Mauritius, for now until the end of June 2027. It flies to Addis Ababa three times a week. From there, many connections are available in Africa. Permanent approval is still pending.",
+       "stichpunkte": [
+        "Flights on Wednesdays, Fridays and Sundays",
+        "Permit extended only temporarily",
+        "Connections to over 65 cities in Africa"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cannabis-paket-curepipe-2026",
+   "rubrik": "justiz",
+   "titel": "Curepipe: Polizei liefert Drogenpaket aus und nimmt Empfänger fest",
+   "status": "aktiv",
+   "erstellt": "2026-12-30T06:40:37+04:00",
+   "aktualisiert": "2026-12-30T06:40:37+04:00",
+   "ort": "Curepipe",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-30T06:40:37+04:00",
+     "nurDatum": false,
+     "titel": "Curepipe: Polizei liefert Drogenpaket aus und nimmt Empfänger fest",
+     "text": "Ein 23-Jähriger aus Vacoas ist am Montag in Curepipe festgenommen worden. Er wollte an einer Bushaltestelle ein Paket mit 1,5 Kilo Cannabis abholen. Die Boten waren in Wirklichkeit Polizisten.\n\nDer Zoll hatte das Paket am 22. Dezember in Pailles beim Durchleuchten entdeckt. Gegen den Mann läuft ein Verfahren wegen Drogenhandels.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/importation-de-15-kg-de-cannabis-un-indien-arrete-lors-dune-livraison-controlee"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Curepipe : arrêté en venant chercher un colis de cannabis",
+       "text": "Un homme de 23 ans, habitant Vacoas, a été arrêté lundi à Curepipe. Il venait récupérer à un arrêt de bus un colis contenant 1,5 kg de cannabis. Les livreurs étaient en réalité des policiers.\n\nLa douane avait repéré le colis au scanner le 22 décembre à Pailles. L’homme fait l’objet d’une accusation provisoire de trafic de drogue."
+      },
+      "en": {
+       "titel": "Curepipe: man arrested collecting cannabis parcel",
+       "text": "A 23-year-old man from Vacoas was arrested in Curepipe on Monday. He had come to a bus stop to collect a parcel containing 1.5 kg of cannabis. The couriers were in fact police officers.\n\nCustoms had discovered the parcel with a scanner in Pailles on 22 December. The man faces a provisional charge of drug trafficking."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Drogenpolizei hat in Curepipe einen jungen Mann festgenommen. Er wollte ein Paket mit Cannabis abholen. Übergeben haben es ihm verdeckte Polizisten. Der Zoll hatte die Drogen schon vorher entdeckt.",
+       "stichpunkte": [
+        "1,5 Kilo Cannabis im Paket",
+        "Zoll entdeckte es am 22. Dezember in Pailles",
+        "Festnahme am 28. Dezember in Curepipe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La brigade antidrogue a arrêté un jeune homme à Curepipe. Il venait chercher un colis de cannabis. Des policiers sous couverture le lui ont remis. La douane avait déjà découvert la drogue.",
+       "stichpunkte": [
+        "1,5 kg de cannabis dans le colis",
+        "Repéré par la douane le 22 décembre à Pailles",
+        "Arrestation le 28 décembre à Curepipe"
+       ]
+      },
+      "en": {
+       "sprechtext": "The anti-drug unit has arrested a young man in Curepipe. He wanted to collect a parcel of cannabis. Undercover officers handed it to him. Customs had already discovered the drugs.",
+       "stichpunkte": [
+        "1.5 kg of cannabis in the parcel",
+        "Found by customs in Pailles on 22 December",
+        "Arrest in Curepipe on 28 December"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "gemuese-knappheit-2027",
+   "rubrik": "umwelt",
+   "titel": "Dürre: Einige Gemüsesorten könnten im Januar teurer werden",
+   "status": "aktiv",
+   "erstellt": "2026-12-30T06:35:24+04:00",
+   "aktualisiert": "2026-12-30T06:35:24+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2026-12-30T06:35:24+04:00",
+     "nurDatum": false,
+     "titel": "Dürre: Einige Gemüsesorten könnten im Januar teurer werden",
+     "text": "Manches Gemüse könnte bis Ende Januar teurer werden. Davor warnt Kreepalloo Sunghoon vom Verband der Kleinbauern. Viele Bauern bauen wegen Hitze, fehlendem Regen und knappem Wasser weniger an oder haben ganz aufgehört. Zum Teil sind die Samen nicht aufgegangen.\n\nEinen allgemeinen Mangel erwartet er nicht. Einzelne Sorten könnten aber seltener werden. Ab dem 2. Januar soll es noch heißer werden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/kreepalloo-sunghoon-certains-legumes-se-vendront-plus-cher-dici-fin-janvier"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Sécheresse : certains légumes plus chers d’ici fin janvier",
+       "text": "Certains légumes pourraient coûter plus cher d’ici fin janvier. C’est l’avertissement de Kreepalloo Sunghoon, de la Small Planters Association. Chaleur, manque de pluie et restrictions d’eau poussent beaucoup de planteurs à réduire ou à arrêter leur production. Par endroits, les semences n’ont pas germé.\n\nIl ne prévoit pas de pénurie générale. Mais certains légumes pourraient se faire rares. À partir du 2 janvier, la chaleur doit encore augmenter."
+      },
+      "en": {
+       "titel": "Drought: some vegetables could cost more in January",
+       "text": "Some vegetables could become more expensive by the end of January. That is the warning from Kreepalloo Sunghoon of the Small Planters Association. Because of heat, lack of rain and limited water, many farmers are growing less or have stopped altogether. In places, seeds have not sprouted.\n\nHe does not expect a general shortage. But certain vegetables could become scarcer. It is forecast to get even hotter from 2 January."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius könnte Gemüse bald mehr kosten. Den Bauern fehlt Wasser, und die Hitze schadet den Pflanzen. Viele haben den Anbau deshalb verringert. Der Verband der Kleinbauern rechnet bis Ende Januar mit höheren Preisen für einige Sorten. Ein allgemeiner Mangel wird nicht erwartet.",
+       "stichpunkte": [
+        "Hitze und Wassermangel treffen die Bauern",
+        "Viele bauen weniger oder gar nichts mehr an",
+        "Höhere Preise bis Ende Januar möglich",
+        "Kein allgemeiner Mangel erwartet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, les légumes pourraient bientôt coûter plus cher. Les planteurs manquent d’eau et la chaleur abîme les cultures. Beaucoup ont donc réduit leur production. L’association des petits planteurs s’attend à des prix plus élevés pour certains légumes d’ici fin janvier. Elle ne prévoit pas de pénurie générale.",
+       "stichpunkte": [
+        "Chaleur et manque d’eau touchent les planteurs",
+        "Beaucoup produisent moins, ou plus du tout",
+        "Hausse des prix possible d’ici fin janvier",
+        "Pas de pénurie générale attendue"
+       ]
+      },
+      "en": {
+       "sprechtext": "Vegetables in Mauritius could soon cost more. Farmers lack water, and the heat is damaging crops. Many have therefore cut production. The small planters’ association expects higher prices for some vegetables by the end of January. No general shortage is expected.",
+       "stichpunkte": [
+        "Heat and lack of water hit farmers",
+        "Many growing less or nothing at all",
+        "Higher prices possible by end of January",
+        "No general shortage expected"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "finette-constantin-gestorben",
    "rubrik": "alltag",
@@ -2058,13 +2241,64 @@
   {
    "id": "serge-clair-gestorben",
    "rubrik": "politik",
-   "titel": "Trauerfeier für Serge Clair am Mittwoch um 14 Uhr",
+   "titel": "Serge Clair: So läuft der Abschied heute ab",
    "status": "aktiv",
    "erstellt": "2026-12-28T09:30:50+04:00",
-   "aktualisiert": "2026-12-29T16:33:00+04:00",
+   "aktualisiert": "2026-12-30T09:30:00+04:00",
    "ort": "Rodrigues",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-30T09:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Serge Clair: So läuft der Abschied heute ab",
+     "text": "Rodrigues nimmt heute Abschied von Serge Clair. Um 11 Uhr 30 verlässt der Sarg das Haus in Mont-Lubin. Bis 13 Uhr 30 können die Menschen auf dem Volleyballplatz in Malabar Abschied nehmen. Um 14 Uhr beginnt der Gottesdienst in der Kathedrale Saint-Gabriel mit Bischof Michel Moura.\n\nDanach wird Clair auf dem Friedhof der Gemeinde beigesetzt. Auch Oppositionsführer Chetan Baboolall wird erwartet. Die Partei OPR bittet um Ruhe und Ordnung.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/rodrigues-deces-du-pere-de-lautonomie-hommage-unanime-a-un-digne-fils-de-la-republique-a-une-specificite-a-la-rodriguaise/726910/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Serge Clair : le programme des adieux aujourd’hui",
+       "text": "Rodrigues fait aujourd’hui ses adieux à Serge Clair. À 11 h 30, le cercueil quittera la maison de Mont-Lubin. Jusqu’à 13 h 30, le public pourra se recueillir au terrain de volley-ball de Malabar. La messe commence à 14 h à la cathédrale Saint-Gabriel, avec l’évêque Michel Moura.\n\nSerge Clair sera ensuite inhumé au cimetière de la paroisse. Le leader de l’opposition, Chetan Baboolall, est aussi attendu. L’OPR appelle au calme et à la discipline."
+      },
+      "en": {
+       "titel": "Serge Clair: how today’s farewell will unfold",
+       "text": "Rodrigues is saying goodbye to Serge Clair today. At 11:30 am the coffin will leave the house in Mont-Lubin. Until 1:30 pm people can pay their respects at the volleyball ground in Malabar. The service begins at 2 pm at Saint-Gabriel Cathedral with Bishop Michel Moura.\n\nClair will then be buried in the parish cemetery. Opposition leader Chetan Baboolall is also expected. The OPR party is asking for calm and order."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Rodrigues wird heute Serge Clair beigesetzt. Vor dem Gottesdienst können sich die Menschen in Malabar von ihm verabschieden. Um 14 Uhr beginnt die Feier in der Kathedrale Saint-Gabriel. Zuvor hatten schon viele das Haus der Familie in Mont-Lubin besucht.",
+       "stichpunkte": [
+        "11:30 Uhr: Abfahrt in Mont-Lubin",
+        "Bis 13:30 Uhr: Abschied in Malabar",
+        "14 Uhr: Gottesdienst in Saint-Gabriel",
+        "Danach Beisetzung auf dem Friedhof"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Serge Clair est inhumé aujourd’hui à Rodrigues. Avant la messe, la population peut se recueillir à Malabar. La cérémonie commence à 14 heures à la cathédrale Saint-Gabriel. Auparavant, beaucoup s’étaient déjà rendus à la maison familiale de Mont-Lubin.",
+       "stichpunkte": [
+        "11 h 30 : départ de Mont-Lubin",
+        "Jusqu’à 13 h 30 : recueillement à Malabar",
+        "14 h : messe à Saint-Gabriel",
+        "Puis inhumation au cimetière"
+       ]
+      },
+      "en": {
+       "sprechtext": "Serge Clair is being buried in Rodrigues today. Before the service, people can pay their respects in Malabar. The ceremony begins at 2 pm at Saint-Gabriel Cathedral. Earlier, many had already visited the family home in Mont-Lubin.",
+       "stichpunkte": [
+        "11:30 am: departure from Mont-Lubin",
+        "Until 1:30 pm: farewell in Malabar",
+        "2 pm: service at Saint-Gabriel",
+        "Then burial at the cemetery"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T16:33:00+04:00",
      "nurDatum": false,
@@ -3398,7 +3632,7 @@
    "id": "cim-datenleck",
    "rubrik": "wirtschaft",
    "titel": "CIM-Datenleck: Kontaktdaten betroffen, keine Passwörter oder PINs",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-26T12:32:41+04:00",
    "aktualisiert": "2026-12-27T08:13:15+04:00",
    "ort": "Mauritius",
@@ -3902,13 +4136,64 @@
   {
    "id": "cannabis-fracht-indien",
    "rubrik": "justiz",
-   "titel": "Cannabis in Tischen: Polizei vermutet gestohlene Identität des Empfängers",
+   "titel": "101 Kilo Cannabis: Polizei sucht einen Schiffsmakler",
    "status": "aktiv",
    "erstellt": "2026-12-25T11:50:00+04:00",
-   "aktualisiert": "2026-12-28T11:29:00+04:00",
+   "aktualisiert": "2026-12-30T08:00:00+04:00",
    "ort": "Baie-du-Tombeau",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-30T08:00:00+04:00",
+     "nurDatum": false,
+     "titel": "101 Kilo Cannabis: Polizei sucht einen Schiffsmakler",
+     "text": "Im Fall der 101,2 Kilo Cannabis in Holztischen sucht die Drogenpolizei ADSU einen Schiffsmakler. Er soll die Möbel im Internet bestellt haben. Welche Rolle er genau spielte, ist noch offen.\n\nLe Mauricien nennt wieder Indien als Herkunft: Die Tische kamen demnach mit einem Schiff aus Mumbai. Die Drogen sollen rund 300 Millionen Rupien wert sein. Zwei Verdächtige sind festgenommen, weitere Festnahmen sind möglich.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/adsu-saisie-de-1012-kg-de-cannabis-jean-marc-courtier-maritime-wanted/726860/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "101 kg de cannabis : un courtier maritime recherché",
+       "text": "Dans l’affaire des 101,2 kg de cannabis cachés dans des tables en bois, la brigade antidrogue ADSU recherche un courtier maritime. Il aurait commandé les meubles en ligne. Son rôle exact reste à établir.\n\nLe Mauricien cite de nouveau l’Inde comme origine : les tables seraient arrivées par bateau de Mumbai. La drogue vaudrait environ 300 millions de roupies. Deux suspects sont arrêtés et d’autres arrestations sont possibles."
+      },
+      "en": {
+       "titel": "101 kg of cannabis: police looking for a shipping broker",
+       "text": "In the case of 101.2 kg of cannabis hidden in wooden tables, the anti-drug unit ADSU is looking for a shipping broker. He is thought to have ordered the furniture online. His exact role is not yet clear.\n\nLe Mauricien again names India as the origin: it says the tables arrived on a ship from Mumbai. The drugs are said to be worth about 300 million rupees. Two suspects have been arrested and more arrests are possible."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach dem großen Cannabisfund in Holztischen sucht die Polizei einen weiteren Mann. Es ist ein Schiffsmakler, der die Möbel bestellt haben soll. Die Ermittler wollen herausfinden, wer hinter der Lieferung steckt. Zuvor war bekannt geworden, dass der Name des Empfängers wohl missbraucht wurde.",
+       "stichpunkte": [
+        "Schiffsmakler wird gesucht",
+        "Tische kamen laut Bericht aus Mumbai",
+        "Wert: rund Rs 300 Millionen",
+        "Bisher 2 Festnahmen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après la grosse saisie de cannabis dans des tables en bois, la police recherche un autre homme. Il s’agit d’un courtier maritime qui aurait commandé les meubles. Les enquêteurs veulent savoir qui se cache derrière la livraison. Auparavant, on avait appris que le nom du destinataire aurait été usurpé.",
+       "stichpunkte": [
+        "Un courtier maritime est recherché",
+        "Tables venues de Mumbai, selon l’article",
+        "Valeur : environ Rs 300 millions",
+        "2 arrestations à ce jour"
+       ]
+      },
+      "en": {
+       "sprechtext": "After the large cannabis find in wooden tables, police are looking for another man. He is a shipping broker who is thought to have ordered the furniture. Investigators want to find out who is behind the shipment. Earlier, it emerged that the recipient’s name had probably been misused.",
+       "stichpunkte": [
+        "Shipping broker wanted",
+        "Tables came from Mumbai, report says",
+        "Value: about Rs 300 million",
+        "2 arrests so far"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T11:29:00+04:00",
      "nurDatum": false,
@@ -4558,13 +4843,64 @@
   {
    "id": "feuerwerk-tierschutz-2026",
    "rubrik": "alltag",
-   "titel": "Silvester: Tierärztin rät von Beruhigungsmitteln ohne Rezept ab",
+   "titel": "Minister kündigt neue Regeln für Knaller an",
    "status": "aktiv",
    "erstellt": "2026-12-24T18:36:00+04:00",
-   "aktualisiert": "2026-12-29T15:30:00+04:00",
+   "aktualisiert": "2026-12-30T07:32:53+04:00",
    "ort": "Mauritius",
-   "gewicht": 2,
+   "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-30T07:32:53+04:00",
+     "nurDatum": false,
+     "titel": "Minister kündigt neue Regeln für Knaller an",
+     "text": "Die Regierung arbeitet an neuen Regeln für Knaller. Das sagte Umweltminister Rajesh Bhagwan. Einen Termin nannte er nicht. Die Vorschriften müssten sich auch durchsetzen lassen, deshalb werde noch beraten.\n\nZu Silvester bittet er, nur zu vernünftigen Zeiten zu knallen und Abstand zu Krankenhäusern zu halten. Lärm belaste Babys, Kranke, ältere Menschen und autistische Kinder. Rauch könne Asthma verschlimmern. Den Müll soll jeder selbst einsammeln.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/petarades-rajesh-bhagwan-une-fete-ne-doit-pas-etre-le-cauchemar-dautrui"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Pétards : le ministre prépare une nouvelle réglementation",
+       "text": "Le gouvernement prépare de nouvelles règles sur les pétards, a annoncé le ministre de l’Environnement Rajesh Bhagwan. Il n’a pas donné de date. Les règles devront pouvoir être appliquées, c’est pourquoi les consultations continuent.\n\nPour le Nouvel An, il demande de limiter les pétards à des heures raisonnables et loin des hôpitaux. Le bruit gêne les bébés, les malades, les personnes âgées et les enfants autistes. La fumée peut aggraver l’asthme. Chacun doit ramasser ses déchets."
+      },
+      "en": {
+       "titel": "Minister plans new rules on firecrackers",
+       "text": "The government is working on new rules for firecrackers, said Environment Minister Rajesh Bhagwan. He gave no date. The rules must be enforceable, he said, so consultations are continuing.\n\nFor New Year, he is asking people to use firecrackers only at reasonable hours and away from hospitals. The noise distresses babies, the sick, older people and autistic children. Smoke can make asthma worse. Everyone should clear up their own litter."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für Knaller soll es auf Mauritius neue Regeln geben. Daran arbeitet laut Umweltminister Rajesh Bhagwan sein Ministerium. Zu Silvester ruft er zur Rücksicht auf. Es soll nicht vor Krankenhäusern und nicht zu jeder Uhrzeit geknallt werden. Zuvor hatte eine Tierärztin erklärt, wie man Haustiere schützt.",
+       "stichpunkte": [
+        "Neue Vorschriften in Arbeit, noch kein Termin",
+        "Abstand zu Krankenhäusern halten",
+        "Kinder beaufsichtigen, Tiere schützen",
+        "Abfälle selbst einsammeln"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice prépare de nouvelles règles pour les pétards. Le ministère de Rajesh Bhagwan y travaille. Pour le Nouvel An, le ministre appelle au respect des autres. Il demande d’éviter les abords des hôpitaux et les heures déraisonnables. Auparavant, une vétérinaire avait expliqué comment protéger les animaux.",
+       "stichpunkte": [
+        "Nouvelles règles en préparation, sans date",
+        "Rester loin des hôpitaux",
+        "Surveiller les enfants, protéger les animaux",
+        "Ramasser ses déchets"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is to get new rules on firecrackers. Environment Minister Rajesh Bhagwan says his ministry is working on them. For New Year, he is calling for consideration. People should avoid hospitals and unreasonable hours. Earlier, a vet explained how to protect pets.",
+       "stichpunkte": [
+        "New rules in preparation, no date yet",
+        "Keep away from hospitals",
+        "Supervise children, protect animals",
+        "Clear up your own litter"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T15:30:00+04:00",
      "nurDatum": false,
@@ -10848,12 +11184,133 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-12-29T18:30:00+04:00",
+   "aktualisiert": "2026-12-29T21:20:54+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Verbraucherschützer erwarten auch 2027 ein schweres Jahr",
+   "titel": "Jahresboni: Rund 75 Milliarden Rupien sind im Umlauf",
    "updates": [
+    {
+     "zeit": "2026-12-29T21:20:54+04:00",
+     "nurDatum": false,
+     "titel": "Jahresboni: Rund 75 Milliarden Rupien sind im Umlauf",
+     "text": "Auf Mauritius sind im Dezember rund 75 Milliarden Rupien im Umlauf. Im November waren es 73,8 Milliarden, im Dezember 2025 gut 72 Milliarden. Grund sind vor allem die Jahresboni. Viele Haushalte kaufen auch früher ein, weil sie 2027 höhere Preise erwarten.\n\nFachleute sehen weiter ein Risiko für steigende Preise. Für dieses Jahr wird eine Teuerung von 4,7 Prozent erwartet, für Dezember 2027 sind es 5 Prozent. 2022 lag sie bei 10,8 Prozent.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612290439.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Bonis de fin d’année : 75 milliards de roupies en circulation",
+       "text": "À Maurice, environ 75 milliards de roupies circulent en décembre. En novembre, c’était 73,8 milliards, et un peu plus de 72 milliards en décembre 2025. La cause principale est le versement des bonis. Beaucoup de ménages avancent aussi leurs achats, car ils s’attendent à des prix plus élevés en 2027.\n\nLes spécialistes voient toujours un risque de hausse des prix. L’inflation est estimée à 4,7 % cette année et à 5 % en décembre 2027. En 2022, elle atteignait 10,8 %."
+      },
+      "en": {
+       "titel": "Year-end bonuses push money in circulation to 75 billion rupees",
+       "text": "Around 75 billion rupees are in circulation in Mauritius in December. In November it was 73.8 billion, and just over 72 billion in December 2025. The main reason is year-end bonuses. Many households are also buying early because they expect higher prices in 2027.\n\nExperts still see a risk of rising prices. Inflation is expected to be 4.7% this year and 5% in December 2027. In 2022 it was 10.8%."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zum Jahresende ist auf Mauritius besonders viel Geld im Umlauf, rund 75 Milliarden Rupien. Der Grund sind die Jahresboni. Viele kaufen früher ein, weil sie steigende Preise erwarten. Zuvor hatte ein Verbraucherverband gewarnt, dass auch 2027 schwierig wird.",
+       "stichpunkte": [
+        "Mehr Geld durch Jahresboni",
+        "Erwartete Teuerung 2026: 4,7 %",
+        "Prognose für Dezember 2027: 5 %"
+       ]
+      },
+      "fr": {
+       "sprechtext": "En cette fin d’année, beaucoup d’argent circule à Maurice, environ 75 milliards de roupies. Les bonis en sont la cause. Beaucoup achètent plus tôt, car ils craignent une hausse des prix. Auparavant, une association de consommateurs avait averti que 2027 serait aussi difficile.",
+       "stichpunkte": [
+        "Plus d’argent grâce aux bonis",
+        "Inflation attendue en 2026 : 4,7 %",
+        "Prévision pour décembre 2027 : 5 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "A lot of money is in circulation in Mauritius at the end of the year, around 75 billion rupees. The reason is year-end bonuses. Many people are buying early because they expect prices to rise. Earlier, a consumer group warned that 2027 would also be difficult.",
+       "stichpunkte": [
+        "More money due to year-end bonuses",
+        "Expected inflation in 2026: 4.7%",
+        "Forecast for December 2027: 5%"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "75 Mrd. Rs",
+       "fr": "Rs 75 mds",
+       "en": "Rs 75 billion"
+      },
+      "text": {
+       "de": "Geld, das im Dezember 2026 etwa auf Mauritius im Umlauf ist",
+       "fr": "argent en circulation à Maurice en décembre 2026, environ",
+       "en": "approximate money in circulation in Mauritius in December 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rupien",
+       "fr": "milliards de roupies",
+       "en": "billion rupees"
+      },
+      "titel": {
+       "de": "Geld im Umlauf",
+       "fr": "Argent en circulation",
+       "en": "Money in circulation"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "75 Mrd. Rs",
+        "fr": "Rs 75 mds",
+        "en": "Rs 75 billion"
+       },
+       "text": {
+        "de": "Geld, das im Dezember 2026 etwa auf Mauritius im Umlauf ist",
+        "fr": "argent en circulation à Maurice en décembre 2026, environ",
+        "en": "approximate money in circulation in Mauritius in December 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 75,
+        "hervor": true,
+        "label": {
+         "de": "Dezember 2026 (etwa)",
+         "fr": "Décembre 2026 (environ)",
+         "en": "December 2026 (approx.)"
+        }
+       },
+       {
+        "wert": 73.8,
+        "label": {
+         "de": "November 2026",
+         "fr": "Novembre 2026",
+         "en": "November 2026"
+        }
+       },
+       {
+        "wert": 53.6,
+        "label": {
+         "de": "2022",
+         "fr": "2022",
+         "en": "2022"
+        }
+       },
+       {
+        "wert": 46.5,
+        "label": {
+         "de": "Dezember 2020",
+         "fr": "Décembre 2020",
+         "en": "December 2020"
+        }
+       }
+      ],
+      "quelle": "Bank of Mauritius, L’Express"
+     }
+    },
     {
      "zeit": "2026-12-29T18:30:00+04:00",
      "nurDatum": false,
@@ -12025,12 +12482,75 @@
   },
   {
    "id": "tourismus-zahlen",
-   "aktualisiert": "2026-12-29T16:30:00+04:00",
+   "aktualisiert": "2026-12-29T21:20:55+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Kleine Hotels sind bis Ende Januar zu 80 Prozent belegt",
+   "titel": "Tourismus: Mehr als 103 Milliarden Rupien Einnahmen erwartet",
    "updates": [
+    {
+     "zeit": "2026-12-29T21:20:55+04:00",
+     "nurDatum": false,
+     "titel": "Tourismus: Mehr als 103 Milliarden Rupien Einnahmen erwartet",
+     "text": "Der Tourismus soll Mauritius in diesem Jahr mehr als 103 Milliarden Rupien einbringen. So schätzt es das Tourismusministerium. Es erwartet mehr als 1.436.250 Besucher.\n\nDie Tourismusbehörde hat 731 neue Lizenzen vergeben. Übernachtungen im Freien sind eine der neuen Kategorien. Delfin- und Walbeobachtungen werden auf See stärker kontrolliert. Ein neuer Plan für die Branche soll im Januar 2027 fertig werden.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612290441.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Tourisme : plus de Rs 103 milliards de recettes attendues",
+       "text": "Le tourisme devrait rapporter plus de 103 milliards de roupies à Maurice cette année, selon le ministère du Tourisme. Il attend plus de 1 436 250 visiteurs.\n\nLa Tourism Authority a délivré 731 nouvelles licences. L’hébergement de plein air fait partie des nouvelles catégories. L’observation des dauphins et des baleines est davantage contrôlée en mer. Un nouveau plan pour le secteur doit être prêt en janvier 2027."
+      },
+      "en": {
+       "titel": "Tourism: more than Rs 103 billion in earnings expected",
+       "text": "Tourism is expected to earn Mauritius more than 103 billion rupees this year, according to the tourism ministry. It expects more than 1,436,250 visitors.\n\nThe Tourism Authority has issued 731 new licences. Outdoor accommodation is among the new categories. Dolphin and whale watching is being monitored more closely at sea. A new plan for the industry is due to be ready in January 2027."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius rechnet in diesem Jahr mit mehr als 103 Milliarden Rupien aus dem Tourismus. So schätzt es das Ministerium. Für 2027 ist ein neuer Plan für die Branche angekündigt. Zuvor hatten kleine Hotels eine Belegung von 80 Prozent bis Ende Januar gemeldet.",
+       "stichpunkte": [
+        "Mehr als 1.436.250 Besucher erwartet",
+        "731 neue Lizenzen vergeben",
+        "Mehr Kontrollen bei Delfin- und Waltouren",
+        "Neuer Tourismusplan für Januar 2027 geplant"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice attend plus de 103 milliards de roupies du tourisme cette année. C’est l’estimation du ministère. Un nouveau plan pour le secteur est annoncé pour 2027. Auparavant, les petits hôtels avaient annoncé un taux d’occupation de 80 pour cent jusqu’à fin janvier.",
+       "stichpunkte": [
+        "Plus de 1 436 250 visiteurs attendus",
+        "731 nouvelles licences délivrées",
+        "Plus de contrôles : dauphins et baleines",
+        "Nouveau plan attendu en janvier 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius expects more than 103 billion rupees from tourism this year. That is the ministry’s estimate. A new plan for the industry is announced for 2027. Earlier, small hotels reported being 80 per cent full until the end of January.",
+       "stichpunkte": [
+        "More than 1,436,250 visitors expected",
+        "731 new licences issued",
+        "More checks on dolphin and whale tours",
+        "New tourism plan due in January 2027"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "103 Mrd. Rs",
+       "fr": "Rs 103 mds",
+       "en": "Rs 103 billion"
+      },
+      "text": {
+       "de": "Einnahmen aus dem Tourismus 2026, geschätzt vom Ministerium",
+       "fr": "recettes du tourisme en 2026, estimation du ministère",
+       "en": "tourism earnings in 2026, estimated by the ministry"
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T16:30:00+04:00",
      "nurDatum": false,
@@ -12389,7 +12909,7 @@
     }
    ],
    "ort": "Mauritius",
-   "gewicht": 3,
+   "gewicht": 4,
    "dossier": "tourismus"
   },
   {
@@ -14072,12 +14592,60 @@
   },
   {
    "id": "world-knits",
-   "aktualisiert": "2026-12-24T12:54:00+04:00",
+   "aktualisiert": "2026-12-30T07:41:35+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
-   "status": "archiv",
-   "titel": "World Knits: Spendensammlung läuft bis 5. Januar, Genehmigung bis Montag erwartet",
+   "status": "aktiv",
+   "titel": "World Knits: Polizei will heute über Spendensammlung entscheiden",
    "updates": [
+    {
+     "zeit": "2026-12-30T07:41:35+04:00",
+     "nurDatum": false,
+     "titel": "World Knits: Polizei will heute über Spendensammlung entscheiden",
+     "text": "Die Beschäftigten von World Knits warten weiter auf die Erlaubnis für ihre Spendensammlung. Die Polizei will am Mittwoch, 30. Dezember, über die eingereichten Unterlagen entscheiden. Kontoauszüge und Papiere der Buchhalter liegen ihr laut Gewerkschaft schon vor.\n\nMehr als 1 Million Rupien sind bereits zusammengekommen. Die 557 Beschäftigten, darunter 124 aus dem Ausland, haben seit fast sechs Monaten keinen Lohn erhalten. Auch der Jahresbonus blieb aus.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/collecte-de-fonds-les-employes-de-world-knits-attendent-toujours-le-feu-vert-de-la-police"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "World Knits : la police doit se prononcer sur la collecte",
+       "text": "Les employés de World Knits attendent toujours l’autorisation pour leur collecte de fonds. La police doit se prononcer mercredi 30 décembre sur les documents remis. Selon le syndicat, elle dispose déjà des relevés bancaires et des papiers des comptables.\n\nPlus de 1 million de roupies ont déjà été réunies. Les 557 employés, dont 124 étrangers, n’ont pas reçu de salaire depuis près de six mois. Le boni de fin d’année n’a pas été versé non plus."
+      },
+      "en": {
+       "titel": "World Knits: police to decide on fundraising today",
+       "text": "Workers at World Knits are still waiting for permission for their fundraising. Police intend to decide on the submitted documents on Wednesday 30 December. According to the union, they already have the bank statements and accountants’ papers.\n\nMore than 1 million rupees have already been raised. The 557 workers, including 124 from abroad, have not been paid for almost six months. They did not receive their annual bonus either."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Spendensammlung für die Beschäftigten von World Knits ist noch nicht genehmigt. Die Polizei will an diesem Mittwoch entscheiden. Die 557 Betroffenen haben seit fast sechs Monaten keinen Lohn bekommen. Bisher sollte die Genehmigung schon am 28. Dezember vorliegen.",
+       "stichpunkte": [
+        "Entscheidung für 30. Dezember angekündigt",
+        "Mehr als Rs 1 Million gesammelt",
+        "557 Beschäftigte ohne Lohn und Bonus"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La collecte pour les employés de World Knits n’est pas encore autorisée. La police doit se prononcer ce mercredi. Les 557 personnes concernées n’ont pas reçu de salaire depuis près de six mois. Jusqu’ici, l’autorisation était attendue pour le 28 décembre.",
+       "stichpunkte": [
+        "Décision annoncée pour le 30 décembre",
+        "Plus de Rs 1 million récolté",
+        "557 employés sans salaire ni boni"
+       ]
+      },
+      "en": {
+       "sprechtext": "The fundraising for World Knits workers has not yet been approved. Police intend to decide this Wednesday. The 557 people affected have had no pay for almost six months. Previously, approval had been expected by 28 December.",
+       "stichpunkte": [
+        "Decision announced for 30 December",
+        "More than Rs 1 million raised",
+        "557 workers without pay or bonus"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T12:54:00+04:00",
      "nurDatum": false,
@@ -20643,13 +21211,64 @@
   {
    "id": "rodrigues-regionalwahl-2027",
    "rubrik": "politik",
-   "titel": "Rodrigues: Parteien melden sich Anfang Januar zur Wahl an",
+   "titel": "Rodrigues: 102 Menschen haben sich nachträglich zur Wahl eingetragen",
    "status": "aktiv",
    "erstellt": "2026-12-17T17:14:00+04:00",
-   "aktualisiert": "2026-12-28T09:30:00+04:00",
+   "aktualisiert": "2026-12-29T16:33:04+04:00",
    "ort": "Rodrigues",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-29T16:33:04+04:00",
+     "nurDatum": false,
+     "titel": "Rodrigues: 102 Menschen haben sich nachträglich zur Wahl eingetragen",
+     "text": "Für die Regionalwahl am 7. Februar haben sich auf Rodrigues 102 weitere Menschen eintragen lassen. Dafür hatten sie vom 18. bis zum 22. Dezember Zeit.\n\nWer als Beamter aus Rodrigues auf Mauritius arbeitet, kann jemanden auf der Insel für sich wählen lassen. Das Formular dafür gibt es bei der Wahlkommission in Port-Louis. Die bevollmächtigte Person reicht es auf Rodrigues ein.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612290313.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rodrigues : 102 électeurs inscrits en plus",
+       "text": "À Rodrigues, 102 personnes de plus se sont inscrites pour les élections régionales du 7 février. Elles avaient jusqu’au 22 décembre, à partir du 18.\n\nLes fonctionnaires rodriguais qui travaillent à Maurice peuvent faire voter quelqu’un à leur place dans l’île. Le formulaire est disponible à la Commission électorale, à Port-Louis. La personne mandatée le remet ensuite à Rodrigues."
+      },
+      "en": {
+       "titel": "Rodrigues: 102 more voters register",
+       "text": "Another 102 people in Rodrigues have registered to vote in the regional election on 7 February. They had from 18 to 22 December to do so.\n\nCivil servants from Rodrigues who work in Mauritius can have someone on the island vote for them. The form is available from the electoral commission in Port-Louis. The person appointed then hands it in on Rodrigues."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Rodrigues dürfen bei der Regionalwahl 102 Menschen mehr abstimmen. Sie haben sich im Dezember nachträglich eingetragen. Beamte, die auf Mauritius arbeiten, können per Vollmacht wählen. Bereits am 28. Dezember war bekannt geworden, dass sich die Parteien am 4. und 5. Januar anmelden.",
+       "stichpunkte": [
+        "Eintragung vom 18. bis 22. Dezember",
+        "Wahl per Vollmacht für Beamte auf Mauritius",
+        "Formular bei der Wahlkommission in Port-Louis",
+        "Wahltag: 7. Februar 2027"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Rodrigues, 102 personnes de plus pourront voter aux élections régionales. Elles se sont inscrites en décembre. Les fonctionnaires qui travaillent à Maurice peuvent voter par procuration. Déjà le 28 décembre, on avait appris que les partis s’enregistreraient les 4 et 5 janvier.",
+       "stichpunkte": [
+        "Inscription du 18 au 22 décembre",
+        "Procuration pour les fonctionnaires à Maurice",
+        "Formulaire à la Commission électorale",
+        "Jour du vote : 7 février 2027"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Rodrigues, 102 more people can vote in the regional election. They registered in December. Civil servants working in Mauritius can vote by proxy. Already on 28 December, it was reported that parties will register on 4 and 5 January.",
+       "stichpunkte": [
+        "Registration from 18 to 22 December",
+        "Proxy vote for civil servants in Mauritius",
+        "Form from the electoral commission",
+        "Polling day: 7 February 2027"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T09:30:00+04:00",
      "nurDatum": false,
@@ -21440,13 +22059,73 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Heißer Jahreswechsel: Bis zu 37 Grad Anfang Januar",
+   "titel": "Mittwoch bis 35 Grad, nachmittags Schauer im Osten und Süden",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-29T12:47:23+04:00",
+   "aktualisiert": "2026-12-30T06:29:18+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-30T06:29:18+04:00",
+     "nurDatum": false,
+     "titel": "Mittwoch bis 35 Grad, nachmittags Schauer im Osten und Süden",
+     "text": "Am 30. Dezember liegen die Temperaturen auf Mauritius wieder 2 bis 3 Grad über dem Üblichen. An der Küste werden 32 bis 35 Grad erreicht, im Hochland 28 bis 30 Grad. Am Nachmittag regnet es im Osten, im Süden und im Hochland zeitweise.\n\nDie Nacht bleibt meist trocken und warm, an der Küste mit 25 bis 27 Grad. Das Meer ist vor den Riffen rau, die Wellen sind rund 2 Meter hoch.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-des-averses-attendues-dans-lest-le-sud-et-sur-le-plateau-central-1"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mercredi : jusqu’à 35 °C, averses à l’est et au sud",
+       "text": "Le 30 décembre, il fait encore 2 à 3 °C de plus que la normale à Maurice. On attend 32 à 35 °C sur la côte et 28 à 30 °C sur les hauteurs. L’après-midi, il pleuvra par moments à l’est, au sud et sur le plateau central.\n\nLa nuit sera surtout sèche et chaude, avec 25 à 27 °C sur la côte. La mer est agitée au-delà des récifs, avec des vagues d’environ 2 mètres."
+      },
+      "en": {
+       "titel": "Wednesday: up to 35°C, showers in the east and south",
+       "text": "On 30 December, temperatures in Mauritius are again 2 to 3°C above normal. Highs of 32 to 35°C are expected on the coast and 28 to 30°C on the high ground. In the afternoon there will be showers at times in the east, the south and on the central plateau.\n\nThe night will be mostly dry and warm, with 25 to 27°C on the coast. The sea is rough beyond the reefs, with waves of about 2 metres."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Mittwoch bleibt es auf Mauritius heiß, an der Küste mit bis zu 35 Grad. Nachmittags ziehen Schauer durch den Osten und Süden. Vor den Riffen ist das Meer rau. Zuvor hatte der Wetterdienst für Anfang Januar bis zu 37 Grad angekündigt.",
+       "stichpunkte": [
+        "Küste 32 bis 35 Grad, Hochland 28 bis 30 Grad",
+        "Schauer im Osten, im Süden und im Hochland",
+        "Rund 2 Meter hohe Wellen vor den Riffen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Mercredi, il fait toujours chaud à Maurice, jusqu’à 35 degrés sur la côte. Des averses passeront l’après-midi à l’est et au sud. La mer est agitée au-delà des récifs. Auparavant, la météo avait annoncé jusqu’à 37 degrés pour début janvier.",
+       "stichpunkte": [
+        "Côte : 32 à 35 °C, hauteurs : 28 à 30 °C",
+        "Averses à l’est, au sud et sur les hauteurs",
+        "Vagues d’environ 2 mètres au-delà des récifs"
+       ]
+      },
+      "en": {
+       "sprechtext": "Wednesday remains hot in Mauritius, with up to 35 degrees on the coast. Showers will cross the east and south in the afternoon. The sea is rough beyond the reefs. Earlier, forecasters announced up to 37 degrees for early January.",
+       "stichpunkte": [
+        "Coast 32 to 35°C, high ground 28 to 30°C",
+        "Showers in the east, south and high ground",
+        "Waves of about 2 metres beyond the reefs"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "35 °C",
+       "fr": "35 °C",
+       "en": "35°C"
+      },
+      "text": {
+       "de": "Höchstwert an der Küste von Mauritius am 30. Dezember",
+       "fr": "Maximum prévu sur la côte mauricienne le 30 décembre",
+       "en": "Forecast high on the coast of Mauritius on 30 December"
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T12:47:23+04:00",
      "nurDatum": false,
@@ -23649,10 +24328,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-30T06:07:00+04:00",
-  "de": "Auf Rodrigues beginnt heute um 14 Uhr die Trauerfeier für Serge Clair, auch Premierminister Navin Ramgoolam reist an. Die Stauseen auf Mauritius waren am Dienstag nur noch zu 38,9 Prozent gefüllt. Ab dem 2. Januar sind an der Küste bis zu 37 Grad möglich.",
-  "fr": "Les funérailles de Serge Clair commencent aujourd’hui à 14 h à Rodrigues, en présence annoncée du Premier ministre Navin Ramgoolam. Mardi, les réservoirs mauriciens n’étaient plus remplis qu’à 38,9 %. Jusqu’à 37 °C sont possibles sur la côte dès le 2 janvier.",
-  "en": "The funeral of Serge Clair begins at 2 pm today in Rodrigues, with Prime Minister Navin Ramgoolam due to attend. Reservoirs in Mauritius were only 38.9% full on Tuesday. Up to 37°C is possible on the coast from 2 January."
+  "zeit": "2026-12-30T09:38:00+04:00",
+  "de": "Auf Rodrigues wird heute Serge Clair beigesetzt, der Gottesdienst beginnt um 14 Uhr. Wegen Hitze und Wassermangel könnte manches Gemüse bis Ende Januar teurer werden. Die Regierung arbeitet an neuen Regeln für Knaller und bittet zu Silvester um Rücksicht.",
+  "fr": "Serge Clair est inhumé aujourd’hui à Rodrigues ; la messe commence à 14 h. À cause de la chaleur et du manque d’eau, certains légumes pourraient coûter plus cher d’ici fin janvier. Le gouvernement prépare de nouvelles règles sur les pétards et appelle au respect des autres pour le Nouvel An.",
+  "en": "Serge Clair is being buried in Rodrigues today, with the service starting at 2 pm. Heat and water shortages could make some vegetables more expensive by the end of January. The government is working on new rules for firecrackers and is asking for consideration at New Year."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
