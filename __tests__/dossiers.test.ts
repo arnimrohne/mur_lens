@@ -44,6 +44,22 @@ describe('parseDossiers', () => {
     expect(dossiers.map((d) => d.id)).toEqual(['test-dossier']);
   });
 
+  it('verwirft doppelte Quellen-URLs (React-Key) im Dossier und im Feiertag', () => {
+    const url = 'https://en.wikipedia.org/wiki/Mauritian_Creoles';
+    const quellen = [
+      { name: 'Wikipedia – Mauritian Creoles', url },
+      { name: 'Andere', url: 'https://example.org/a' },
+      { name: 'Wikipedia – Mauritian Creoles', url },
+    ];
+    const [d] = parseDossiers({ dossiers: [{ ...minimal, quellen }] });
+    expect(d.quellen.map((q) => q.url)).toEqual([url, 'https://example.org/a']);
+    expect(d.quellen[0].name).toBe('Wikipedia – Mauritian Creoles');
+    const [f] = parseFeiertage([{
+      id: 'weihnachten', gruppe: 'christlich', name: t('Weihnachten'), text: t('x'), quellen,
+    }]);
+    expect(f.quellen?.map((q) => q.url)).toEqual([url, 'https://example.org/a']);
+  });
+
   it('liefert bei Unsinn eine leere Liste', () => {
     expect(parseDossiers(null)).toEqual([]);
     expect(parseDossiers({ dossiers: 'nein' })).toEqual([]);

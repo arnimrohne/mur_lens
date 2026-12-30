@@ -53,12 +53,16 @@ export function sichereUrl(wert: unknown): string | undefined {
   return typeof wert === 'string' && wert.startsWith('https://') ? wert : undefined;
 }
 
+/** Quellen mit gültiger URL; doppelte URLs werden verworfen (die URL dient beim Rendern als React-Key). */
 function parseQuellen(wert: unknown): Quelle[] {
   if (!Array.isArray(wert)) return [];
+  const gesehen = new Set<string>();
   return wert.flatMap((eintrag): Quelle[] => {
     if (!istObjekt(eintrag)) return [];
     const url = sichereUrl(eintrag.url);
-    return url ? [{ name: text(eintrag.name) ?? 'Quelle', url }] : [];
+    if (!url || gesehen.has(url)) return [];
+    gesehen.add(url);
+    return [{ name: text(eintrag.name) ?? 'Quelle', url }];
   });
 }
 
