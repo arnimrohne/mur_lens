@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-30T17:22:00+04:00",
- "laeufe": 201,
+ "stand": "2026-12-30T21:38:00+04:00",
+ "laeufe": 202,
  "topics": [
+  {
+   "id": "falscher-vandalismus-phoenix",
+   "rubrik": "justiz",
+   "titel": "Phoenix: Überfall im Imbiss war nur Werbung, Chef festgenommen",
+   "status": "aktiv",
+   "erstellt": "2026-12-30T20:00:00+04:00",
+   "aktualisiert": "2026-12-30T20:00:00+04:00",
+   "ort": "Phoenix",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-30T20:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Phoenix: Überfall im Imbiss war nur Werbung, Chef festgenommen",
+     "text": "Vier Vermummte verwüsten einen Imbiss in Phoenix: Dieses Video verbreitete sich ab dem 20. Dezember auf Facebook. In Wahrheit war alles gespielt. Der Chef des Ladens, 28 Jahre alt, wollte damit Werbung machen.\n\nDie Polizei nahm ihn fest. Ihm wird ein Verstoß gegen das Gesetz über digitale Kommunikation vorgeworfen. Gegen 8.000 Rupien Kaution kam er frei. Die Polizei warnt davor, irreführende Videos zu teilen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/phoenix-faux-vandalisme-une-campagne-publicitaire-conduit-un-entrepreneur-en-justice/726943/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Phoenix : un faux saccage pour faire de la publicité",
+       "text": "Quatre personnes masquées saccagent un fast-food à Phoenix : cette vidéo a circulé sur Facebook dès le 20 décembre. En réalité, tout était joué. Le patron, âgé de 28 ans, voulait faire de la publicité.\n\nLa police l’a arrêté. Il est accusé d’avoir enfreint la loi sur les communications numériques. Il a été libéré contre une caution de 8 000 roupies. La police met en garde contre le partage de vidéos trompeuses."
+      },
+      "en": {
+       "titel": "Phoenix: fake raid on fast-food shop was an advert",
+       "text": "Four masked people wreck a fast-food shop in Phoenix: this video spread on Facebook from 20 December. In reality, it was all staged. The 28-year-old owner wanted to advertise his business.\n\nPolice arrested him. He is accused of breaching the law on digital communications. He was released on bail of 8,000 rupees. Police warn against sharing misleading videos."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ein angeblicher Überfall auf einen Imbiss in Phoenix war nur gespielt. Der Chef wollte im Internet Aufmerksamkeit bekommen. Das Video wurde oft geteilt. Nun hat er Ärger mit der Justiz. Gegen Kaution ist er wieder frei.",
+       "stichpunkte": [
+        "Video vom 20. Dezember war inszeniert",
+        "28-Jähriger wollte damit werben",
+        "Frei gegen 8.000 Rupien Kaution",
+        "Polizei warnt vor irreführenden Videos"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un prétendu saccage dans un fast-food de Phoenix n’était qu’une mise en scène. Le patron voulait attirer l’attention sur Internet. La vidéo a été beaucoup partagée. Il a maintenant affaire à la justice. Il est libre sous caution.",
+       "stichpunkte": [
+        "La vidéo du 20 décembre était mise en scène",
+        "Un homme de 28 ans voulait se faire connaître",
+        "Libre contre une caution de 8 000 roupies",
+        "La police met en garde contre ces vidéos"
+       ]
+      },
+      "en": {
+       "sprechtext": "A supposed raid on a fast-food shop in Phoenix was staged. The owner wanted attention online. The video was widely shared. Now he is in trouble with the law. He has been released on bail.",
+       "stichpunkte": [
+        "Video from 20 December was staged",
+        "28-year-old wanted publicity",
+        "Released on bail of 8,000 rupees",
+        "Police warn about misleading videos"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "lebensmittel-hitze-silvester-2026",
    "rubrik": "alltag",
@@ -3101,7 +3164,6 @@
      }
     }
    ],
-   "top": true,
    "warTop": true,
    "topSeit": "2026-12-28T09:38:00+04:00"
   },
@@ -3181,7 +3243,7 @@
    "id": "illegales-gluecksspiel-bois-cheri",
    "rubrik": "justiz",
    "titel": "Bois-Chéri: Polizei hebt illegale Spielstätte aus",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-27T17:42:44+04:00",
    "aktualisiert": "2026-12-27T17:42:44+04:00",
    "ort": "Bois-Chéri",
@@ -3599,13 +3661,64 @@
   {
    "id": "todesfall-polizeigewahrsam-dezember-2026",
    "rubrik": "justiz",
-   "titel": "Tod in Gewahrsam: Familie reicht Beschwerde bei der IPCC ein",
+   "titel": "Tod in Gewahrsam: Anwalt fordert eine Untersuchung durch die Justiz",
    "status": "aktiv",
    "erstellt": "2026-12-26T12:00:00+04:00",
-   "aktualisiert": "2026-12-28T17:30:31+04:00",
+   "aktualisiert": "2026-12-30T21:24:29+04:00",
    "ort": "Rivière-du-Rempart",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-30T21:24:29+04:00",
+     "nurDatum": false,
+     "titel": "Tod in Gewahrsam: Anwalt fordert eine Untersuchung durch die Justiz",
+     "text": "Im Fall des 23-Jährigen, der in Polizeigewahrsam starb, fordert der Anwalt der Mutter eine gerichtliche Untersuchung. Sanjeev Teeluckdharry schrieb deshalb an den obersten Staatsanwalt. Nach seinen Angaben hat die Mutter Verletzungen am Körper ihres Sohnes gesehen.\n\nEr verlangt, dass alle Kamerabilder und Einträge der Polizei gesichert werden. Die Polizei geht davon aus, dass der Mann sich selbst das Leben nahm. Eine Antwort der Staatsanwaltschaft steht noch aus.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612300298.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Mort en détention : l’avocat réclame une enquête judiciaire",
+       "text": "Dans l’affaire de l’homme de 23 ans mort en détention policière, l’avocat de la mère réclame une enquête judiciaire. Sanjeev Teeluckdharry a écrit au directeur des poursuites publiques. Selon lui, la mère a vu des blessures sur le corps de son fils.\n\nIl demande que toutes les images des caméras et les registres de police soient préservés. La police part du principe que l’homme s’est donné la mort. Le DPP n’a pas encore répondu."
+      },
+      "en": {
+       "titel": "Death in custody: lawyer calls for judicial inquiry",
+       "text": "In the case of the 23-year-old man who died in police custody, the mother’s lawyer is calling for a judicial inquiry. Sanjeev Teeluckdharry has written to the Director of Public Prosecutions. He says the mother saw injuries on her son’s body.\n\nHe wants all camera footage and police records to be preserved. Police believe the man took his own life. The prosecutor’s office has yet to reply."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach dem Tod eines Mannes in Polizeigewahrsam verlangt seine Familie eine gerichtliche Untersuchung. Ihr Anwalt hat an den obersten Staatsanwalt geschrieben. Er will auch, dass alle Kamerabilder gesichert werden. Zuvor war bei der Kontrollstelle IPCC eine Beschwerde eingegangen.",
+       "stichpunkte": [
+        "Brief an den obersten Staatsanwalt",
+        "Mutter berichtet laut Anwalt von Verletzungen",
+        "Forderung: Kamerabilder und Akten sichern",
+        "Antwort steht noch aus"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après la mort d’un homme en détention policière, sa famille réclame une enquête judiciaire. Son avocat a écrit au directeur des poursuites publiques. Il veut aussi que toutes les images des caméras soient préservées. Auparavant, une plainte avait été déposée auprès de l’IPCC.",
+       "stichpunkte": [
+        "Lettre au directeur des poursuites publiques",
+        "La mère évoque des blessures, selon l’avocat",
+        "Demande : préserver images et registres",
+        "Réponse encore attendue"
+       ]
+      },
+      "en": {
+       "sprechtext": "After the death of a man in police custody, his family is calling for a judicial inquiry. Their lawyer has written to the Director of Public Prosecutions. He also wants all camera footage to be preserved. Earlier, a complaint was filed with the IPCC.",
+       "stichpunkte": [
+        "Letter to the Director of Public Prosecutions",
+        "Mother reports injuries, says lawyer",
+        "Demand: preserve footage and records",
+        "Reply still awaited"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-28T17:30:31+04:00",
      "nurDatum": false,
@@ -8605,7 +8718,7 @@
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
    "titel": "Nach der Störung in Wooton haben alle Haushalte wieder Strom",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
    "aktualisiert": "2026-12-27T18:40:11+04:00",
    "gewicht": 5,
@@ -13833,12 +13946,75 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-30T12:19:15+04:00",
+   "aktualisiert": "2026-12-30T18:04:35+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Krisensitzung: Neue Zeiten für die Wasserversorgung erwartet",
+   "titel": "Ab 4. Januar: In Teilen des Südens und Westens Wasser nur jeden zweiten Tag",
    "updates": [
+    {
+     "zeit": "2026-12-30T18:04:35+04:00",
+     "nurDatum": false,
+     "titel": "Ab 4. Januar: In Teilen des Südens und Westens Wasser nur jeden zweiten Tag",
+     "text": "Ab dem 4. Januar wird das Wasser in Teilen des Südens und Westens stark begrenzt. Es fließt dann nur noch jeden zweiten Tag, jeweils sieben Stunden lang. Betroffen sind Nouvelle-France, Chemin-Grenier, Chamouny und mehrere Orte im Westen. Das ist das Ergebnis der Krisensitzung vom Mittwoch.\n\nDie Stauseen sind auf 38,5 Prozent gefallen, vor einem Jahr waren es fast 65 Prozent. Auch das Grundwasser im Süden und Westen ist um mehr als 40 Prozent gesunken. Der Versorger CWA will Haushalte zusätzlich mit Tankwagen beliefern.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/crise-de-leau-sept-heures-de-distribution-un-jour-sur-deux-des-le-4-janvier-des-regions-du-sud-et-de"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Dès le 4 janvier : de l’eau un jour sur deux dans le Sud et l’Ouest",
+       "text": "À partir du 4 janvier, l’eau sera fortement limitée dans une partie du Sud et de l’Ouest. Elle ne coulera plus qu’un jour sur deux, pendant sept heures. Sont concernés Nouvelle-France, Chemin-Grenier, Chamouny et plusieurs localités de l’Ouest. C’est le résultat de la réunion de crise de mercredi.\n\nLes réservoirs sont descendus à 38,5 %, contre près de 65 % il y a un an. Les nappes souterraines du Sud et de l’Ouest ont aussi baissé de plus de 40 %. La CWA veut envoyer en plus des camions-citernes."
+      },
+      "en": {
+       "titel": "From 4 January: water only every other day in parts of the south and west",
+       "text": "From 4 January, water will be severely limited in parts of the south and west. It will flow only every other day, for seven hours at a time. Nouvelle-France, Chemin-Grenier, Chamouny and several places in the west are affected. This is the outcome of Wednesday’s crisis meeting.\n\nReservoirs have fallen to 38.5%, compared with almost 65% a year ago. Groundwater in the south and west has also dropped by more than 40%. The water company CWA plans to send tanker trucks as well."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Teilen des Südens und Westens von Mauritius gibt es ab dem 4. Januar nur noch jeden zweiten Tag Wasser. Dann läuft es sieben Stunden lang. Grund sind die leeren Stauseen und das sinkende Grundwasser. Tankwagen sollen helfen. Zuvor hatte Energieminister Patrick Assirvaden zu einer Krisensitzung geladen.",
+       "stichpunkte": [
+        "7 Stunden Wasser an jedem 2. Tag",
+        "Nouvelle-France, Chemin-Grenier, Chamouny",
+        "Auch mehrere Orte im Westen betroffen",
+        "Grundwasser um mehr als 40 % gesunken"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans une partie du Sud et de l’Ouest de Maurice, il n’y aura de l’eau qu’un jour sur deux dès le 4 janvier. Elle coulera alors pendant sept heures. En cause : la baisse des réservoirs et des nappes souterraines. Des camions-citernes doivent aider. Auparavant, le ministre de l’Énergie Patrick Assirvaden avait tenu une réunion de crise.",
+       "stichpunkte": [
+        "7 heures d’eau, 1 jour sur 2",
+        "Nouvelle-France, Chemin-Grenier, Chamouny",
+        "Plusieurs localités de l’Ouest aussi",
+        "Nappes souterraines : baisse de plus de 40 %"
+       ]
+      },
+      "en": {
+       "sprechtext": "In parts of the south and west of Mauritius, there will be water only every other day from 4 January. It will then flow for seven hours. The reasons are low reservoirs and falling groundwater. Tanker trucks are to help. Earlier, Energy Minister Patrick Assirvaden held a crisis meeting.",
+       "stichpunkte": [
+        "7 hours of water every 2nd day",
+        "Nouvelle-France, Chemin-Grenier, Chamouny",
+        "Several places in the west also affected",
+        "Groundwater down by more than 40%"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "38,5 %",
+       "fr": "38,5 %",
+       "en": "38.5%"
+      },
+      "text": {
+       "de": "Füllstand aller großen Stauseen auf Mauritius am 30. Dezember",
+       "fr": "Remplissage des grands réservoirs de Maurice au 30 décembre",
+       "en": "Level of the main reservoirs in Mauritius on 30 December"
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T12:19:15+04:00",
      "nurDatum": false,
@@ -15401,10 +15577,11 @@
     }
    ],
    "warTop": true,
-   "topSeit": "2026-12-27T21:36:00+04:00",
+   "topSeit": "2026-12-30T21:38:00+04:00",
    "dossier": "wasserversorgung",
    "gewicht": 5,
-   "ort": "Mauritius"
+   "ort": "Mauritius",
+   "top": true
   },
   {
    "id": "wirtschaftsstandort",
@@ -25410,47 +25587,47 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-30T17:22:00+04:00",
-  "de": "Auf Rodrigues haben viele Menschen Abschied von Serge Clair genommen, auch Premierminister Navin Ramgoolam war dabei. Beim Arbeitsministerium liegen 97 Beschwerden wegen nicht gezahlter Jahresboni. Nach einer Krisensitzung zur Wasserversorgung stehen die angekündigten neuen Zeiten noch aus.",
-  "fr": "À Rodrigues, beaucoup de monde a dit adieu à Serge Clair, en présence du Premier ministre Navin Ramgoolam. Le ministère du Travail a reçu 97 plaintes pour des bonis impayés. Après une réunion de crise sur l’eau, les nouveaux horaires annoncés se font encore attendre.",
-  "en": "In Rodrigues, many people said farewell to Serge Clair, with Prime Minister Navin Ramgoolam attending. The labour ministry has received 97 complaints about unpaid year-end bonuses. After a crisis meeting on water, the new supply hours that were announced are still awaited."
+  "zeit": "2026-12-30T21:38:00+04:00",
+  "de": "In Teilen des Südens und Westens gibt es ab dem 4. Januar nur noch jeden zweiten Tag Wasser, jeweils sieben Stunden lang. Die Stauseen sind auf 38,5 Prozent gefallen. Auf Rodrigues haben viele Menschen Abschied von Serge Clair genommen.",
+  "fr": "Dans une partie du Sud et de l’Ouest, il n’y aura de l’eau qu’un jour sur deux dès le 4 janvier, pendant sept heures. Les réservoirs sont descendus à 38,5 %. À Rodrigues, beaucoup de monde a dit adieu à Serge Clair.",
+  "en": "In parts of the south and west, there will be water only every other day from 4 January, for seven hours at a time. Reservoirs have fallen to 38.5%. In Rodrigues, many people said farewell to Serge Clair."
  },
  "wochenrueckblick": {
-  "zeit": "2026-12-25T21:37:00+04:00",
+  "zeit": "2026-12-30T21:38:00+04:00",
   "einleitung": {
-   "de": "Hitze und Trockenheit prägen Weihnachten auf Mauritius: Die Stauseen sind nur noch zu 40,4 Prozent gefüllt, in Riche-Terre wurden 38 Grad gemessen. Nach Stromausfällen am Mittwochabend rechnet der Versorger CEB bis Jahresende mit genug Reserve. Ab dem 1. Januar werden viele Versicherungen teurer.",
-   "fr": "La chaleur et la sécheresse marquent Noël à Maurice : les réservoirs ne sont plus remplis qu’à 40,4 pour cent et il a fait 38 degrés à Riche-Terre. Après des coupures mercredi soir, le CEB prévoit une réserve suffisante jusqu’à la fin de l’année. Dès le 1er janvier, de nombreuses assurances coûteront plus cher.",
-   "en": "Heat and drought mark Christmas in Mauritius: reservoirs are only 40.4 per cent full, and 38 degrees was recorded at Riche-Terre. After power cuts on Wednesday evening, the supplier CEB expects enough reserve until the end of the year. From 1 January, many insurance policies will cost more."
+   "de": "Das Wasser wird knapp: Ab dem 4. Januar bekommen Teile des Südens und Westens nur noch jeden zweiten Tag Wasser. Rodrigues hat Abschied von Serge Clair genommen, dem Vater der Autonomie. Und zum Jahreswechsel ändern sich Löhne, Renten und Versicherungen.",
+   "fr": "L’eau se fait rare : dès le 4 janvier, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux. Rodrigues a dit adieu à Serge Clair, le père de l’autonomie. Et avec la nouvelle année, les salaires, les pensions et les assurances changent.",
+   "en": "Water is running short: from 4 January, parts of the south and west will have water only every other day. Rodrigues has said farewell to Serge Clair, the father of its autonomy. And with the new year, wages, pensions and insurance will change."
   },
   "themen": [
    {
     "id": "wasserkrise",
     "sendung": {
      "de": {
-      "sprechtext": "Das Wasser auf Mauritius wird immer knapper. Am 24. Dezember waren die sieben großen Stauseen zusammen nur noch zu 40,4 Prozent gefüllt. Ein Jahr zuvor waren es 65,8 Prozent. Mare-aux-Vacoas, der wichtigste Stausee, ist unter 30 Prozent gefallen. In einigen Regionen wird das Wasser abwechselnd verteilt. Der Versorger CWA will Ausfälle über die Feiertage möglichst vermeiden und bittet alle, sparsam zu sein.",
+      "sprechtext": "Die Wasserkrise auf Mauritius spitzt sich zu. Die Stauseen sind auf 38,5 Prozent gefallen, vor einem Jahr waren es fast 65 Prozent. Der größte, Mare-aux-Vacoas, ist nicht einmal mehr zu 30 Prozent gefüllt. In La Caverne haben manche Familien seit Weihnachten kein Wasser. Nach einer Krisensitzung wird nun strenger rationiert. Ab dem 4. Januar gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser.",
       "stichpunkte": [
-       "Stauseen nur noch zu 40,4 % gefüllt",
-       "Mare-aux-Vacoas bei 29,5 %",
-       "Wasser wird teils abwechselnd verteilt",
-       "CWA bittet um sparsamen Verbrauch"
+       "Ab 4. Januar: 7 Stunden Wasser an jedem 2. Tag",
+       "Nouvelle-France, Chemin-Grenier, Chamouny",
+       "Stauseen: 38,5 % statt fast 65 %",
+       "Tankwagen sollen helfen"
       ]
      },
      "fr": {
-      "sprechtext": "L’eau se fait de plus en plus rare à Maurice. Au 24 décembre, les sept grands réservoirs n’étaient plus remplis qu’à 40,4 pour cent. Un an plus tôt, ils l’étaient à 65,8 pour cent. Mare-aux-Vacoas, le plus important, est passé sous les 30 pour cent. Dans certaines régions, l’eau est distribuée en alternance. La CWA veut éviter autant que possible les coupures pendant les fêtes et appelle chacun à économiser.",
+      "sprechtext": "La crise de l’eau s’aggrave à Maurice. Les réservoirs sont descendus à 38,5 pour cent, contre près de 65 pour cent il y a un an. Le plus grand, Mare-aux-Vacoas, est rempli à moins de 30 pour cent. À La Caverne, des familles sont sans eau depuis Noël. Après une réunion de crise, le rationnement est renforcé. Dès le 4 janvier, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux.",
       "stichpunkte": [
-       "Réservoirs remplis à 40,4 % seulement",
-       "Mare-aux-Vacoas à 29,5 %",
-       "Distribution alternée dans certaines régions",
-       "La CWA appelle à économiser l’eau"
+       "Dès le 4 janvier : 7 heures d’eau, 1 jour sur 2",
+       "Nouvelle-France, Chemin-Grenier, Chamouny",
+       "Réservoirs : 38,5 % au lieu de près de 65 %",
+       "Des camions-citernes en renfort"
       ]
      },
      "en": {
-      "sprechtext": "Water in Mauritius is getting scarcer. On 24 December, the seven main reservoirs were only 40.4 per cent full in total. A year earlier it was 65.8 per cent. Mare-aux-Vacoas, the most important reservoir, has fallen below 30 per cent. In some areas, water is supplied in rotation. The water authority CWA wants to avoid cuts over the holidays as far as possible and asks everyone to save water.",
+      "sprechtext": "The water crisis in Mauritius is getting worse. Reservoirs have fallen to 38.5 per cent, compared with almost 65 per cent a year ago. The largest, Mare-aux-Vacoas, is less than 30 per cent full. In La Caverne, some families have had no water since Christmas. After a crisis meeting, rationing is being tightened. From 4 January, parts of the south and west will have water only every other day.",
       "stichpunkte": [
-       "Reservoirs only 40.4% full",
-       "Mare-aux-Vacoas at 29.5%",
-       "Rotating supply in some areas",
-       "CWA asks people to save water"
+       "From 4 January: 7 hours of water every 2nd day",
+       "Nouvelle-France, Chemin-Grenier, Chamouny",
+       "Reservoirs: 38.5% instead of almost 65%",
+       "Tanker trucks to help"
       ]
      }
     }
@@ -25459,30 +25636,30 @@
     "id": "hitzewelle-dezember-2026",
     "sendung": {
      "de": {
-      "sprechtext": "Weihnachten war auf Mauritius außergewöhnlich heiß. An Heiligabend wurden in Riche-Terre 38 Grad gemessen. Das ist mehr als an jedem Tag des Jahres 2025. Auch für den Weihnachtstag waren an der Küste bis zu 37 Grad vorhergesagt. Die hohe Luftfeuchtigkeit macht die Hitze noch belastender. Nach Angaben des Wetterdienstes dauert sie bis Samstag.",
+      "sprechtext": "Die Hitze bleibt. An der Küste wurden in den vergangenen Tagen bis zu 35 Grad vorhergesagt. Auch nachts kühlt es dort kaum ab. Anfang Januar wird es noch heißer. Ab dem 2. Januar sind bis zu 37 Grad möglich, rund 4 Grad mehr als üblich. Auf Rodrigues werden bis zu 33 Grad erwartet.",
       "stichpunkte": [
-       "38 °C in Riche-Terre an Heiligabend",
-       "Höchstwert 2025 lag bei 36,9 °C",
-       "Rund 4 °C über den üblichen Werten",
-       "Hitze dauert bis Samstag an"
+       "Ab 2. Januar bis zu 37 Grad möglich",
+       "Rund 4 Grad mehr als üblich",
+       "Rodrigues: bis 33 Grad",
+       "Ab 2. Januar mehr Schauer"
       ]
      },
      "fr": {
-      "sprechtext": "Noël a été exceptionnellement chaud à Maurice. La veille, 38 degrés ont été relevés à Riche-Terre. C’est plus que n’importe quel jour de 2025. Pour le jour de Noël aussi, jusqu’à 37 degrés étaient prévus sur le littoral. L’humidité rend la chaleur encore plus pénible. Selon les services météo, elle durera jusqu’à samedi.",
+      "sprechtext": "La chaleur persiste. Sur la côte, on prévoyait jusqu’à 35 degrés ces derniers jours. Même la nuit, il n’y fait guère plus frais. Début janvier, la chaleur va encore monter. Dès le 2 janvier, 37 degrés sont possibles, soit environ 4 degrés de plus que la normale. À Rodrigues, on attend jusqu’à 33 degrés.",
       "stichpunkte": [
-       "38 °C à Riche-Terre la veille de Noël",
-       "Le maximum de 2025 était de 36,9 °C",
-       "Environ 4 °C au-dessus de la normale",
-       "La chaleur dure jusqu’à samedi"
+       "Jusqu’à 37 °C possibles dès le 2 janvier",
+       "Environ 4 °C de plus que la normale",
+       "Rodrigues : jusqu’à 33 °C",
+       "Plus d’averses dès le 2 janvier"
       ]
      },
      "en": {
-      "sprechtext": "Christmas was exceptionally hot in Mauritius. On Christmas Eve, 38 degrees was recorded at Riche-Terre. That is more than on any day in 2025. For Christmas Day too, up to 37 degrees was forecast on the coast. High humidity makes the heat even harder to bear. According to the weather service, it will last until Saturday.",
+      "sprechtext": "The heat is here to stay. Up to 35 degrees was forecast on the coast in recent days. Even at night it hardly cools down there. It will get even hotter in early January. From 2 January, up to 37 degrees is possible, about 4 degrees above normal. Rodrigues can expect up to 33 degrees.",
       "stichpunkte": [
-       "38°C at Riche-Terre on Christmas Eve",
-       "The 2025 maximum was 36.9°C",
+       "Up to 37°C possible from 2 January",
        "About 4°C above normal",
-       "Heat lasts until Saturday"
+       "Rodrigues: up to 33°C",
+       "More showers from 2 January"
       ]
      }
     }
@@ -25491,62 +25668,62 @@
     "id": "stromnetz-alarmstufe",
     "sendung": {
      "de": {
-      "sprechtext": "Am Mittwochabend ist in mehreren Teilen von Mauritius der Strom ausgefallen. Der Versorger CEB hat nach eigenen Angaben nicht gezielt abgeschaltet. Einzelne Transformatoren waren durch viele Klimaanlagen überlastet. Der CEB baut nun stärkere Geräte ein. Bis Jahresende rechnet er mit rund 60 Megawatt Reserve. Zwischen 18 und 22 Uhr sollen alle weiter Strom sparen.",
+      "sprechtext": "Das Stromnetz auf Mauritius steht unter Druck. In der Weihnachtsnacht fiel in Pereybère und Bain-Bœuf der Strom aus. Am Sonntag gab es eine Störung im Umspannwerk Wooton. Tausende Haushalte waren ohne Strom, von Vacoas bis Rose-Belle. Am Abend hatten alle wieder Strom. Der Versorger CEB bittet, neue Klimaanlagen und Boiler zu melden.",
       "stichpunkte": [
-       "Ausfälle am Mittwochabend in mehreren Regionen",
-       "Ursache: überlastete Transformatoren",
-       "Rund 60 Megawatt Reserve bis Jahresende",
-       "Strom sparen zwischen 18 und 22 Uhr"
+       "Störung in Wooton am 27. Dezember",
+       "Tausende Haushalte ohne Strom",
+       "Ausfälle im Norden wegen Überlastung",
+       "CEB: große neue Geräte bitte melden"
       ]
      },
      "fr": {
-      "sprechtext": "Mercredi soir, plusieurs régions de Maurice ont été privées de courant. Le CEB assure n’avoir procédé à aucun délestage. Des transformateurs ont été surchargés par les nombreux climatiseurs. Le CEB installe maintenant des équipements plus puissants. Il prévoit une réserve d’environ 60 mégawatts jusqu’à la fin de l’année. Entre 18 heures et 22 heures, chacun est toujours invité à limiter sa consommation.",
+      "sprechtext": "Le réseau électrique mauricien est sous pression. La nuit de Noël, le courant a été coupé à Pereybère et Bain-Bœuf. Dimanche, une panne a touché la sous-station de Wooton. Des milliers de foyers ont été privés d’électricité, de Vacoas à Rose-Belle. Le soir, tous étaient de nouveau alimentés. Le CEB demande de signaler les nouveaux climatiseurs et chauffe-eau.",
       "stichpunkte": [
-       "Coupures mercredi soir dans plusieurs régions",
-       "En cause : des transformateurs surchargés",
-       "Environ 60 MW de réserve jusqu’à fin décembre",
-       "Limiter la consommation entre 18 h et 22 h"
+       "Panne à Wooton le 27 décembre",
+       "Des milliers de foyers sans électricité",
+       "Coupures dans le Nord dues à la surcharge",
+       "CEB : signaler les gros appareils neufs"
       ]
      },
      "en": {
-      "sprechtext": "On Wednesday evening, power went out in several parts of Mauritius. The supplier CEB says it did not switch off power deliberately. Individual transformers were overloaded by the many air conditioners in use. The CEB is now fitting more powerful equipment. It expects a reserve of about 60 megawatts until the end of the year. People are still asked to save electricity between 6 pm and 10 pm.",
+      "sprechtext": "The power grid in Mauritius is under pressure. On Christmas night, the power went out in Pereybère and Bain-Bœuf. On Sunday there was a fault at the Wooton substation. Thousands of homes lost power, from Vacoas to Rose-Belle. By evening everyone was reconnected. The power company CEB is asking people to report new air conditioners and water heaters.",
       "stichpunkte": [
-       "Power cuts on Wednesday evening in several areas",
-       "Cause: overloaded transformers",
-       "About 60 MW in reserve until year-end",
-       "Save electricity between 6 pm and 10 pm"
+       "Fault at Wooton on 27 December",
+       "Thousands of homes without power",
+       "Cuts in the north due to overload",
+       "CEB: please report large new appliances"
       ]
      }
     }
    },
    {
-    "id": "versicherungssteuer-2027",
+    "id": "compensation-salariale-2027",
     "sendung": {
      "de": {
-      "sprechtext": "Ab dem 1. Januar 2027 werden viele Versicherungen auf Mauritius teurer. Dann gilt eine Steuer von 5 Prozent auf allgemeine Versicherungen. Sie betrifft neue und verlängerte Verträge, zum Beispiel für Auto und Haus. Für ein Auto sind das nach einer Beispielrechnung rund 600 Rupien mehr im Jahr. Bei zwei Autos und einem Haus können es 2.000 bis 3.000 Rupien sein.",
+      "sprechtext": "Zum neuen Jahr gibt es mehr Geld für viele Beschäftigte. Ab dem 1. Januar bekommen 469.600 Menschen 1.000 Rupien mehr im Monat. Auch die Basisrenten steigen, und zwar um 4,7 Prozent. Der Verbraucherverband APEC hält das für zu wenig. Kleine Firmen könnten Mühe haben, die Kosten zu tragen.",
       "stichpunkte": [
-       "5 % Steuer ab 1. Januar 2027",
-       "Neue und verlängerte Verträge betroffen",
-       "Ein Auto: rund Rs 600 mehr im Jahr",
-       "Zwei Autos und Haus: Rs 2.000 bis 3.000"
+       "1.000 Rupien mehr Lohn im Monat",
+       "469.600 Beschäftigte profitieren",
+       "Basisrenten steigen um 4,7 %",
+       "Kosten: 6,4 Milliarden Rupien im Jahr"
       ]
      },
      "fr": {
-      "sprechtext": "À partir du 1er janvier 2027, de nombreuses assurances coûteront plus cher à Maurice. Une taxe de 5 pour cent s’appliquera aux assurances générales. Elle concerne les nouveaux contrats et les renouvellements, par exemple pour l’auto et l’habitation. Pour une voiture, cela représenterait environ 600 roupies de plus par an. Pour deux voitures et une maison, ce serait entre 2 000 et 3 000 roupies.",
+      "sprechtext": "La nouvelle année apporte plus d’argent à de nombreux employés. Dès le 1er janvier, 469 600 personnes recevront 1 000 roupies de plus par mois. Les pensions de base augmentent aussi, de 4,7 pour cent. L’association de consommateurs APEC juge cela insuffisant. Les petites entreprises pourraient avoir du mal à supporter ces coûts.",
       "stichpunkte": [
-       "Taxe de 5 % dès le 1er janvier 2027",
-       "Nouveaux contrats et renouvellements concernés",
-       "Une voiture : environ Rs 600 de plus par an",
-       "Deux voitures et maison : Rs 2 000 à 3 000"
+       "1 000 roupies de plus par mois",
+       "469 600 employés concernés",
+       "Pensions de base : + 4,7 %",
+       "Coût : 6,4 milliards de roupies par an"
       ]
      },
      "en": {
-      "sprechtext": "From 1 January 2027, many insurance policies in Mauritius will cost more. A tax of 5 per cent will then apply to general insurance. It covers new and renewed policies, for example for cars and homes. For one car, that is estimated at about 600 rupees more a year. For two cars and a house, it could be 2,000 to 3,000 rupees.",
+      "sprechtext": "The new year brings more money for many workers. From 1 January, 469,600 people will receive an extra 1,000 rupees a month. Basic pensions will also rise, by 4.7 per cent. The consumer group APEC says this is not enough. Small companies could struggle to bear the costs.",
       "stichpunkte": [
-       "5% tax from 1 January 2027",
-       "New and renewed policies affected",
-       "One car: about Rs 600 more a year",
-       "Two cars and a house: Rs 2,000 to 3,000"
+       "1,000 rupees more pay a month",
+       "469,600 workers benefit",
+       "Basic pensions up 4.7%",
+       "Cost: 6.4 billion rupees a year"
       ]
      }
     }
@@ -25555,178 +25732,184 @@
     "id": "inflation-zinsen",
     "sendung": {
      "de": {
-      "sprechtext": "Die hohen Preise belasten viele Haushalte auf Mauritius. Im November lag die Teuerung bei 6,5 Prozent. Der Verbraucherverband APEC kritisiert, dass Subventionen in Milliardenhöhe zu wenig helfen. Gefrorenes Rindfleisch sei in einem Jahr um 21,2 Prozent teurer geworden, Babymilch um 8,6 Prozent. Der Verband fordert eine App, mit der man Preise aktuell vergleichen kann.",
+      "sprechtext": "Das Leben auf Mauritius bleibt teuer. Im November lagen die Preise 6,5 Prozent höher als ein Jahr zuvor. Waren aus dem Ausland kosten sogar 20,5 Prozent mehr. Ein Liter Benzin kostet 77 Rupien 70. Damit gehört Mauritius zu den teuersten Ländern Afrikas. Verbraucherschützer erwarten auch für 2027 ein schweres Jahr.",
       "stichpunkte": [
-       "Teuerung im November: 6,5 %",
-       "Rindfleisch laut APEC 21,2 % teurer",
-       "Kritik: Subventionen helfen zu wenig",
-       "Forderung: App für Preisvergleich"
+       "Preise im November: 6,5 % höher",
+       "Importe: 20,5 % teurer",
+       "Benzin: 77,70 Rupien je Liter",
+       "Rund 75 Milliarden Rupien im Umlauf"
       ]
      },
      "fr": {
-      "sprechtext": "La vie chère pèse sur de nombreux ménages mauriciens. En novembre, l’inflation était de 6,5 pour cent. L’association de consommateurs APEC estime que des milliards de subventions n’aident pas assez. En un an, le bœuf surgelé aurait augmenté de 21,2 pour cent et le lait infantile de 8,6 pour cent. L’association réclame un outil pour comparer les prix en temps réel.",
+      "sprechtext": "La vie reste chère à Maurice. En novembre, les prix étaient supérieurs de 6,5 pour cent à ceux d’un an plus tôt. Les produits importés coûtent même 20,5 pour cent de plus. Le litre d’essence est à 77 roupies 70. Maurice fait ainsi partie des pays les plus chers d’Afrique. Les associations de consommateurs s’attendent aussi à une année 2027 difficile.",
       "stichpunkte": [
-       "Inflation en novembre : 6,5 %",
-       "Bœuf surgelé : +21,2 % selon l’APEC",
-       "Critique : des subventions peu efficaces",
-       "Demande : un comparateur de prix"
+       "Prix en novembre : + 6,5 %",
+       "Importations : + 20,5 %",
+       "Essence : 77,70 roupies le litre",
+       "Environ 75 milliards de roupies en circulation"
       ]
      },
      "en": {
-      "sprechtext": "High prices are weighing on many households in Mauritius. In November, inflation stood at 6.5 per cent. The consumer association APEC says billions in subsidies are not helping enough. Over a year, frozen beef is said to have risen by 21.2 per cent and infant milk by 8.6 per cent. The association wants a tool for comparing prices in real time.",
+      "sprechtext": "Life in Mauritius remains expensive. In November, prices were 6.5 per cent higher than a year earlier. Goods from abroad cost as much as 20.5 per cent more. A litre of petrol costs 77 rupees 70. That makes Mauritius one of the most expensive countries in Africa. Consumer groups expect 2027 to be a difficult year too.",
       "stichpunkte": [
-       "Inflation in November: 6.5%",
-       "Frozen beef up 21.2%, says APEC",
-       "Criticism: subsidies not helping enough",
-       "Call for a price comparison tool"
+       "Prices in November: up 6.5%",
+       "Imports: 20.5% more expensive",
+       "Petrol: 77.70 rupees a litre",
+       "About 75 billion rupees in circulation"
       ]
      }
     }
    },
    {
-    "id": "resistente-keime-krankenhaus",
+    "id": "versicherungssteuer-2027",
     "sendung": {
      "de": {
-      "sprechtext": "In öffentlichen Krankenhäusern auf Mauritius halten sich widerstandsfähige Keime seit Jahren. Das steht in einem neuen Leitfaden des Gesundheitsministeriums. Einige Ausbrüche dauern schon länger als drei Jahre. Ärzte und Pflegekräfte beklagen, dass Reinigungspersonal fehlt. Sie wollen außerdem weniger Besucher in den Krankensälen. Laut Ministerium gehen einige Keime auf Intensivstationen langsam zurück.",
+      "sprechtext": "Ab dem 1. Januar gilt auf Mauritius eine neue Steuer auf viele Versicherungen. Sie beträgt 5 Prozent. Betroffen sind zum Beispiel Versicherungen für Autos, Häuser und Reisen. Lebensversicherungen sind ausgenommen. Die Steuerbehörde MRA stellt klar: Wer noch in diesem Jahr bezahlt, muss auf diese Prämie keine Steuer zahlen.",
       "stichpunkte": [
-       "Ausbrüche dauern teils länger als 3 Jahre",
-       "Zu wenig Personal für die Reinigung",
-       "Forderung: höchstens 1 bis 2 Besucher je Patient"
+       "5 % Steuer ab 1. Januar 2027",
+       "Auto-, Haus- und Reiseversicherung betroffen",
+       "Lebensversicherungen sind ausgenommen",
+       "Prämien, die vor Neujahr eingehen, sind frei"
       ]
      },
      "fr": {
-      "sprechtext": "Dans les hôpitaux publics de Maurice, des germes résistants persistent depuis des années. C’est ce qu’indique un nouveau guide du ministère de la Santé. Certaines flambées durent depuis plus de trois ans. Médecins et infirmiers dénoncent le manque de personnel de nettoyage. Ils souhaitent aussi moins de visiteurs dans les salles. Selon le ministère, certains germes reculent lentement en soins intensifs.",
+      "sprechtext": "Dès le 1er janvier, une nouvelle taxe s’applique à de nombreuses assurances à Maurice. Elle est de 5 pour cent. Elle concerne par exemple les assurances auto, habitation et voyage. L’assurance-vie est exemptée. La MRA le précise : ceux qui paient encore cette année ne sont pas taxés sur cette prime.",
       "stichpunkte": [
-       "Certaines flambées durent depuis plus de 3 ans",
-       "Trop peu de personnel de nettoyage",
-       "Demande : 1 à 2 visiteurs au plus par patient"
+       "Taxe de 5 % dès le 1er janvier 2027",
+       "Assurances auto, habitation et voyage",
+       "L’assurance-vie est exemptée",
+       "Primes reçues avant le Nouvel An : sans taxe"
       ]
      },
      "en": {
-      "sprechtext": "In public hospitals in Mauritius, resistant germs have persisted for years. This is stated in a new guide from the health ministry. Some outbreaks have lasted more than three years. Doctors and nurses complain that there are too few cleaners. They also want fewer visitors on the wards. According to the ministry, some germs are slowly declining in intensive care.",
+      "sprechtext": "From 1 January, a new tax applies to many insurance policies in Mauritius. It is 5 per cent. It affects car, home and travel insurance, for example. Life insurance is exempt. The revenue authority MRA has made clear that anyone who pays this year will not be taxed on that premium.",
       "stichpunkte": [
-       "Some outbreaks have lasted over 3 years",
-       "Too few cleaning staff",
-       "Call for no more than 1 to 2 visitors per patient"
+       "5% tax from 1 January 2027",
+       "Car, home and travel insurance affected",
+       "Life insurance is exempt",
+       "Premiums received before New Year are tax-free"
       ]
      }
     }
    },
    {
-    "id": "arbeitslosigkeit-q3-2026",
+    "id": "rentenreform",
     "sendung": {
      "de": {
-      "sprechtext": "Die Arbeitslosenquote auf Mauritius ist auf 5,3 Prozent gesunken. Das gilt für die Monate Juli bis September. Ein Jahr zuvor waren es 5,6 Prozent. Mehr Menschen in Arbeit gibt es aber nicht, ihre Zahl ging um 6.000 zurück. Bei den 16- bis 24-Jährigen liegt die Quote bei 19 Prozent. Drei von vier Arbeitslosen haben schon einmal gearbeitet.",
+      "sprechtext": "Auf Mauritius bekommen weniger Menschen eine Altersrente als vor einem Jahr. Im November waren es 273.310 Personen. Das sind 6.011 weniger als im November 2025. Der Rückgang beträgt 2,1 Prozent. Die Zahlen stammen von der Statistikbehörde.",
       "stichpunkte": [
-       "Quote sinkt von 5,6 auf 5,3 %",
-       "6.000 Beschäftigte weniger als vor einem Jahr",
-       "16 bis 24 Jahre: 19 % arbeitslos"
+       "273.310 Menschen mit Altersrente",
+       "6.011 weniger als vor einem Jahr",
+       "Rückgang um 2,1 %"
       ]
      },
      "fr": {
-      "sprechtext": "Le taux de chômage à Maurice est tombé à 5,3 pour cent. Ce chiffre porte sur les mois de juillet à septembre. Un an plus tôt, il était de 5,6 pour cent. Le nombre de personnes en emploi n’a pourtant pas augmenté : il a reculé de 6 000. Chez les 16-24 ans, le taux atteint 19 pour cent. Trois chômeurs sur quatre ont déjà travaillé.",
+      "sprechtext": "À Maurice, moins de personnes touchent une pension de vieillesse qu’il y a un an. En novembre, elles étaient 273 310. C’est 6 011 de moins qu’en novembre 2025. La baisse est de 2,1 pour cent. Ces chiffres proviennent de Statistics Mauritius.",
       "stichpunkte": [
-       "Le taux passe de 5,6 à 5,3 %",
-       "6 000 personnes en emploi de moins sur un an",
-       "16-24 ans : 19 % de chômage"
+       "273 310 bénéficiaires d’une pension",
+       "6 011 de moins qu’il y a un an",
+       "Baisse de 2,1 %"
       ]
      },
      "en": {
-      "sprechtext": "The unemployment rate in Mauritius has fallen to 5.3 per cent. The figure covers July to September. A year earlier it was 5.6 per cent. But there are not more people in work: their number fell by 6,000. Among 16 to 24-year-olds, the rate is 19 per cent. Three out of four unemployed people have worked before.",
+      "sprechtext": "Fewer people in Mauritius receive an old-age pension than a year ago. In November there were 273,310. That is 6,011 fewer than in November 2025. The drop is 2.1 per cent. The figures come from the statistics office.",
       "stichpunkte": [
-       "Rate falls from 5.6 to 5.3%",
-       "6,000 fewer people in work than a year ago",
-       "Ages 16 to 24: 19% unemployed"
+       "273,310 people with an old-age pension",
+       "6,011 fewer than a year ago",
+       "Drop of 2.1%"
       ]
      }
     }
    },
    {
-    "id": "tamarind-falls-pumpstopp",
+    "id": "serge-clair-gestorben",
     "sendung": {
      "de": {
-      "sprechtext": "An den Tamarind Falls wird wieder Wasser gepumpt. Zwei Pumpen stehen nun weiter flussaufwärts und liefern rund 11.000 Kubikmeter am Tag. Laut Energieministerium hat sich die Versorgung in Plaines Wilhems deutlich verbessert. Analysen hätten bestätigt, dass das Wasser nutzbar ist. Ein Verbraucherschützer verlangt dafür wissenschaftliche Belege. Zuvor waren die Pumpen wegen grünlich verfärbten Wassers gestoppt worden.",
+      "sprechtext": "Rodrigues trauert um Serge Clair. Der Vater der Autonomie starb am 28. Dezember mit 86 Jahren. Er gründete die Partei OPR und führte die Insel viele Jahre. Am Mittwoch wurde er mit einem Staatsbegräbnis verabschiedet. Premierminister Navin Ramgoolam und viele andere Politiker reisten an. Ramgoolam nannte ihn einen großen Mann.",
       "stichpunkte": [
-       "Rund 11.000 Kubikmeter Wasser am Tag",
-       "Versorgung in Plaines Wilhems verbessert",
-       "Verbraucherschützer fordert Belege"
+       "Gestorben am 28. Dezember mit 86 Jahren",
+       "Gründer der Partei OPR",
+       "Staatsbegräbnis am 30. Dezember",
+       "Rodrigues ist seit 2002 autonom"
       ]
      },
      "fr": {
-      "sprechtext": "Le pompage a repris à Tamarind Falls. Deux pompes, installées plus haut sur la rivière, fournissent environ 11 000 mètres cubes par jour. Selon le ministère de l’Énergie, l’approvisionnement des Plaines Wilhems s’est nettement amélioré. Des analyses auraient confirmé que l’eau est exploitable. Un défenseur des consommateurs réclame des preuves scientifiques. Auparavant, le pompage avait été arrêté en raison d’une eau verdâtre.",
+      "sprechtext": "Rodrigues pleure Serge Clair. Le père de l’autonomie est décédé le 28 décembre à l’âge de 86 ans. Il avait fondé l’OPR et dirigé l’île pendant de nombreuses années. Mercredi, il a eu des funérailles nationales. Le Premier ministre Navin Ramgoolam et de nombreux politiques ont fait le déplacement. Navin Ramgoolam a salué un grand homme.",
       "stichpunkte": [
-       "Environ 11 000 mètres cubes d’eau par jour",
-       "Amélioration dans les Plaines Wilhems",
-       "Un défenseur des consommateurs veut des preuves"
+       "Décédé le 28 décembre à 86 ans",
+       "Fondateur du parti OPR",
+       "Funérailles nationales le 30 décembre",
+       "Rodrigues est autonome depuis 2002"
       ]
      },
      "en": {
-      "sprechtext": "Pumping has resumed at Tamarind Falls. Two pumps now stand further upstream and supply about 11,000 cubic metres a day. According to the energy ministry, supply in Plaines Wilhems has improved markedly. Tests are said to have confirmed that the water can be used. A consumer advocate is demanding scientific proof. Earlier, pumping had been stopped because the water had turned greenish.",
+      "sprechtext": "Rodrigues is mourning Serge Clair. The father of its autonomy died on 28 December at the age of 86. He founded the OPR party and led the island for many years. On Wednesday he was given a state funeral. Prime Minister Navin Ramgoolam and many other politicians travelled there. Ramgoolam called him a great man.",
       "stichpunkte": [
-       "About 11,000 cubic metres of water a day",
-       "Supply in Plaines Wilhems improved",
-       "Consumer advocate demands proof"
+       "Died on 28 December at the age of 86",
+       "Founder of the OPR party",
+       "State funeral on 30 December",
+       "Rodrigues has been autonomous since 2002"
       ]
      }
     }
    },
    {
-    "id": "blaue-wirtschaft",
+    "id": "schuss-camp-levieux-anklage",
     "sendung": {
      "de": {
-      "sprechtext": "Mauritius will mehr Geld mit dem Meer verdienen. Minister Arvin Boolell hat dafür eine Strategie bis 2035 vorgestellt. Sie umfasst 124 Empfehlungen und soll 325 Millionen US-Dollar kosten. Es geht um Fischerei, Häfen, Tourismus und Energie aus dem Meer. Der Anteil an der Wirtschaft soll von gut 10 auf 25 Prozent steigen. Ein eigenes Gesetz ist in Vorbereitung.",
+      "sprechtext": "Nach dem Schuss auf eine junge Frau in Camp-Levieux sind vier Polizisten angeklagt. Die Frau war im Oktober bei einer Verkehrskontrolle schwer verletzt worden. Einem Polizisten wird vorgeworfen, geschossen zu haben. Der Fall hatte Proteste und Unruhen ausgelöst. Nun muss das Gericht entscheiden.",
       "stichpunkte": [
-       "Strategie bis 2035 mit 124 Empfehlungen",
-       "Kosten: 325 Millionen US-Dollar",
-       "Ziel: 25 % der Wirtschaftsleistung",
-       "Eigenes Gesetz in Vorbereitung"
+       "Anklage am 30. Dezember eingereicht",
+       "Frau im Oktober schwer verletzt",
+       "Untersuchung durch die Kontrollstelle IPCC"
       ]
      },
      "fr": {
-      "sprechtext": "Maurice veut tirer davantage de revenus de l’océan. Le ministre Arvin Boolell a présenté une stratégie jusqu’en 2035. Elle comprend 124 recommandations et coûterait 325 millions de dollars. Elle porte sur la pêche, les ports, le tourisme et l’énergie marine. La part dans l’économie doit passer d’un peu plus de 10 à 25 pour cent. Une loi spécifique est en préparation.",
+      "sprechtext": "Après le tir qui a blessé une jeune femme à Camp-Levieux, quatre policiers sont inculpés. La femme avait été grièvement blessée en octobre lors d’un contrôle routier. Un policier est accusé d’avoir tiré. L’affaire avait provoqué des manifestations et des violences. La justice doit maintenant trancher.",
       "stichpunkte": [
-       "Stratégie jusqu’en 2035, 124 recommandations",
-       "Coût : 325 millions de dollars",
-       "Objectif : 25 % du PIB",
-       "Une loi spécifique en préparation"
+       "Accusations déposées le 30 décembre",
+       "Femme grièvement blessée en octobre",
+       "Enquête menée par l’IPCC"
       ]
      },
      "en": {
-      "sprechtext": "Mauritius wants to earn more from the ocean. Minister Arvin Boolell has presented a strategy to 2035. It contains 124 recommendations and is expected to cost 325 million US dollars. It covers fishing, ports, tourism and ocean energy. The share of the economy is to rise from just over 10 to 25 per cent. A dedicated law is being drafted.",
+      "sprechtext": "Four police officers have been charged over the shooting of a young woman in Camp-Levieux. She was seriously injured at a road check in October. One officer is accused of firing the shot. The case had triggered protests and unrest. The court must now decide.",
       "stichpunkte": [
-       "Strategy to 2035 with 124 recommendations",
-       "Cost: 325 million US dollars",
-       "Target: 25% of GDP",
-       "Dedicated law being drafted"
+       "Charges lodged on 30 December",
+       "Woman seriously injured in October",
+       "Investigation by the watchdog IPCC"
       ]
      }
     }
    },
    {
-    "id": "drogenfund-port-louis-see",
+    "id": "infektionen-krankenhaus-2025",
     "sendung": {
      "de": {
-      "sprechtext": "Nach dem großen Drogenfund auf See suchen die Ermittler nach den Hintermännern. Auf den Paketen stehen feindselige Botschaften gegen die USA, Israel und Pakistan. Was sie bedeuten, ist unklar. Das Boot hatte weder Ortungssystem noch Logbuch. Nach ersten Erkenntnissen war die Ladung für Mauritius bestimmt. Bereits am 16. Dezember war das Boot mit fast 332 Kilo Crystal Meth gestoppt worden.",
+      "sprechtext": "In den staatlichen Krankenhäusern sind Infektionen inzwischen die häufigste Todesursache. 2025 waren sie für 32,8 Prozent der Todesfälle verantwortlich. Herz- und Kreislauferkrankungen folgen mit 28,6 Prozent. Auf Intensivstationen wurden auch Keime gefunden, gegen die viele Medikamente nicht wirken. Ob das zusammenhängt, ist nicht belegt.",
       "stichpunkte": [
-       "Aufschriften auf den Paketen geben Rätsel auf",
-       "Boot ohne Ortungssystem und Logbuch",
-       "Fast 332 Kilo Crystal Meth sichergestellt"
+       "Infektionen: 32,8 % der Todesfälle 2025",
+       "Herz und Kreislauf: 28,6 %",
+       "Resistente Keime auf Intensivstationen",
+       "Zu wenig Personal für mehr Kontrollen"
       ]
      },
      "fr": {
-      "sprechtext": "Après la grande saisie de drogue en mer, les enquêteurs recherchent les organisateurs. Les colis portent des messages hostiles aux États-Unis, à Israël et au Pakistan. Leur signification reste floue. Le bateau n’avait ni système de localisation ni journal de bord. Selon les premiers éléments, la cargaison était destinée à Maurice. Déjà le 16 décembre, le bateau avait été intercepté avec près de 332 kilos de crystal meth.",
+      "sprechtext": "Dans les hôpitaux publics, les infections sont désormais la première cause de décès. En 2025, elles représentaient 32,8 pour cent des décès. Les maladies cardiaques et circulatoires suivent avec 28,6 pour cent. En soins intensifs, on a aussi trouvé des microbes résistants à de nombreux médicaments. Le lien entre les deux n’est pas établi.",
       "stichpunkte": [
-       "Des inscriptions sur les colis intriguent",
-       "Bateau sans localisation ni journal de bord",
-       "Près de 332 kilos de crystal meth saisis"
+       "Infections : 32,8 % des décès en 2025",
+       "Cœur et circulation : 28,6 %",
+       "Microbes résistants en soins intensifs",
+       "Trop peu de personnel pour les contrôles"
       ]
      },
      "en": {
-      "sprechtext": "After the big drug seizure at sea, investigators are looking for the organisers. The packages carry messages hostile to the US, Israel and Pakistan. What they mean is unclear. The boat had neither a tracking system nor a logbook. Early findings suggest the cargo was bound for Mauritius. Already on 16 December, the boat had been stopped with almost 332 kilos of crystal meth.",
+      "sprechtext": "In public hospitals, infections are now the leading cause of death. In 2025 they accounted for 32.8 per cent of deaths. Heart and circulatory diseases follow at 28.6 per cent. Germs that resist many medicines have also been found in intensive care units. No link between the two has been proven.",
       "stichpunkte": [
-       "Writing on the packages puzzles police",
-       "Boat had no tracking system or logbook",
-       "Almost 332 kilos of crystal meth seized"
+       "Infections: 32.8% of deaths in 2025",
+       "Heart and circulation: 28.6%",
+       "Resistant germs in intensive care units",
+       "Too few staff for more checks"
       ]
      }
     }
@@ -25734,51 +25917,51 @@
   ],
   "kurz": [
    {
-    "id": "loehne-la-tour-koenig",
+    "id": "privatschulen-zuschuesse-2027",
     "text": {
-     "de": "Die 523 Beschäftigten der Textilfabrik Real Garments sollen am 29. Dezember Lohn und Bonus bekommen.",
-     "fr": "Les 523 employés de l’usine textile Real Garments devraient recevoir salaire et boni le 29 décembre.",
-     "en": "The 523 workers at the Real Garments textile factory are due to receive wages and bonus on 29 December."
+     "de": "Das Saint Bartholomew’s College in Port-Louis öffnet am 11. Januar, das Alpha College klagt gegen das Ende seiner Zuschüsse.",
+     "fr": "Le Saint Bartholomew’s College de Port-Louis rouvrira le 11 janvier, tandis qu’Alpha College conteste la fin de ses subventions.",
+     "en": "Saint Bartholomew’s College in Port-Louis will reopen on 11 January, while Alpha College is challenging the loss of its funding."
     }
    },
    {
     "id": "world-knits",
     "text": {
-     "de": "Die Spendensammlung für die Beschäftigten von World Knits läuft bis zum 5. Januar.",
-     "fr": "La collecte pour les employés de World Knits se poursuit jusqu’au 5 janvier.",
-     "en": "Fundraising for World Knits workers continues until 5 January."
-    }
-   },
-   {
-    "id": "sc-ergebnisse-2027",
-    "text": {
-     "de": "Die Ergebnisse der SC-Prüfungen erscheinen am 14. Januar ab 10 Uhr online.",
-     "fr": "Les résultats du SC seront en ligne le 14 janvier à partir de 10 heures.",
-     "en": "SC exam results will be online from 10 am on 14 January."
+     "de": "Für die Beschäftigten von World Knits wurden mehr als 1 Million Rupien gespendet, die Genehmigung der Sammlung stand zuletzt noch aus.",
+     "fr": "Plus de 1 million de roupies ont été données pour les employés de World Knits ; l’autorisation de la collecte était encore attendue.",
+     "en": "More than 1 million rupees have been donated for World Knits workers; approval of the fundraising was still pending."
     }
    },
    {
     "id": "cannabis-fracht-indien",
     "text": {
-     "de": "Der Zoll hat 101 Kilo Cannabis in Holztischen aus Indien entdeckt.",
-     "fr": "La douane a découvert 101 kilos de cannabis dans des tables en bois venues d’Inde.",
-     "en": "Customs found 101 kilos of cannabis in wooden tables from India."
+     "de": "Nach dem Fund von 101 Kilo Cannabis in Holztischen sucht die Polizei einen Schiffsmakler.",
+     "fr": "Après la découverte de 101 kilos de cannabis dans des tables en bois, la police recherche un courtier maritime.",
+     "en": "After 101 kilos of cannabis were found in wooden tables, police are looking for a shipping broker."
     }
    },
    {
-    "id": "casela-gepard-angriff",
+    "id": "finanzaufsicht-cyberwarnung",
     "text": {
-     "de": "Nach einem Gepardenangriff sind im Casela-Park mehrere Aktivitäten für drei Monate ausgesetzt.",
-     "fr": "Après l’attaque d’un guépard, plusieurs activités du parc de Casela sont suspendues pour trois mois.",
-     "en": "After a cheetah attack, several activities at Casela park are suspended for three months."
+     "de": "Die Notenbank warnt vor einem gefälschten Brief, der 845 Dollar verlangt.",
+     "fr": "La Banque de Maurice met en garde contre un faux courrier réclamant 845 dollars.",
+     "en": "The central bank is warning about a fake letter demanding 845 dollars."
+    }
+   },
+   {
+    "id": "feuerwerk-tierschutz-2026",
+    "text": {
+     "de": "Umweltminister Rajesh Bhagwan arbeitet an neuen Regeln für Knaller und bittet zu Silvester um Rücksicht.",
+     "fr": "Le ministre de l’Environnement Rajesh Bhagwan prépare de nouvelles règles sur les pétards et appelle au respect des autres pour le Nouvel An.",
+     "en": "Environment Minister Rajesh Bhagwan is working on new rules for firecrackers and is asking for consideration at New Year."
     }
    },
    {
     "id": "rodrigues-regionalwahl-2027",
     "text": {
-     "de": "Auf Rodrigues will die Partei OPR ohne Bündnis zur Regionalwahl antreten.",
-     "fr": "À Rodrigues, l’OPR se présentera sans alliance aux élections régionales.",
-     "en": "In Rodrigues, the OPR party will contest the regional election without an alliance."
+     "de": "Auf Rodrigues melden sich die Parteien am 4. und 5. Januar zur Regionalwahl an, gewählt wird am 7. Februar.",
+     "fr": "À Rodrigues, les partis s’enregistrent les 4 et 5 janvier pour les élections régionales du 7 février.",
+     "en": "In Rodrigues, parties register on 4 and 5 January for the regional election on 7 February."
     }
    }
   ]
