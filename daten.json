@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-30T15:53:00+04:00",
- "laeufe": 200,
+ "stand": "2026-12-30T17:22:00+04:00",
+ "laeufe": 201,
  "topics": [
+  {
+   "id": "lebensmittel-hitze-silvester-2026",
+   "rubrik": "alltag",
+   "titel": "Silvester bei Hitze: So bleibt das Essen sicher",
+   "status": "aktiv",
+   "erstellt": "2026-12-30T16:00:00+04:00",
+   "aktualisiert": "2026-12-30T16:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-30T16:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Silvester bei Hitze: So bleibt das Essen sicher",
+     "text": "Bei großer Hitze verdirbt Essen schneller. Eine Ernährungsberaterin gibt deshalb Tipps für Silvester. Speisen mit Ei, Meeresfrüchte und Cremes sollten höchstens zwei Stunden draußen stehen, bei mehr als 32 Grad nur eine Stunde.\n\nFür rohes Fleisch und Salat braucht man getrennte oder gut gewaschene Schneidebretter. Geflügel muss innen 74 Grad erreichen. Am Strand hilft eine Kühlbox im Schatten. Wer unsicher ist, sollte Reste wegwerfen, auch wenn sie noch gut riechen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/intoxications-alimentaires-le-risque-redoute-des-repas-de-fete"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Réveillon et chaleur : comment éviter les intoxications",
+       "text": "Par forte chaleur, les aliments s’abîment plus vite. Une diététicienne donne donc ses conseils pour le réveillon. Les plats aux œufs, les fruits de mer et les crèmes ne doivent pas rester plus de deux heures dehors, et une heure seulement au-delà de 32 °C.\n\nIl faut des planches séparées ou bien lavées pour la viande crue et les crudités. La volaille doit atteindre 74 °C à cœur. À la plage, une glacière à l’ombre est utile. En cas de doute, mieux vaut jeter les restes, même s’ils sentent bon."
+      },
+      "en": {
+       "titel": "New Year in the heat: how to keep food safe",
+       "text": "Food spoils faster in the heat. A dietitian has therefore given advice for New Year’s Eve. Egg dishes, seafood and creamy desserts should not be left out for more than two hours, or just one hour above 32°C.\n\nUse separate or well-washed chopping boards for raw meat and salad. Poultry must reach 74°C inside. At the beach, a cool box in the shade helps. If in doubt, throw leftovers away, even if they still smell fine."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zu Silvester ist es auf Mauritius sehr heiß, und Essen kann schnell verderben. Eine Ernährungsberaterin rät, Speisen nicht lange draußen stehen zu lassen. Fleisch muss gut durchgebraten sein. Reste gehören schnell in den Kühlschrank.",
+       "stichpunkte": [
+        "Höchstens 2 Stunden draußen, bei Hitze nur 1",
+        "Rohes Fleisch und Salat getrennt schneiden",
+        "Geflügel innen auf 74 Grad erhitzen",
+        "Reste schnell kühlen, im Zweifel wegwerfen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour le réveillon, il fait très chaud à Maurice et les aliments peuvent vite s’abîmer. Une diététicienne conseille de ne pas laisser les plats longtemps dehors. La viande doit être bien cuite. Les restes vont vite au réfrigérateur.",
+       "stichpunkte": [
+        "2 heures dehors au plus, 1 seule s’il fait chaud",
+        "Couper viande crue et crudités séparément",
+        "Volaille : 74 °C à cœur",
+        "Réfrigérer vite, jeter en cas de doute"
+       ]
+      },
+      "en": {
+       "sprechtext": "It is very hot in Mauritius for New Year’s Eve, and food can spoil quickly. A dietitian advises not leaving dishes out for long. Meat must be well cooked. Leftovers should go into the fridge quickly.",
+       "stichpunkte": [
+        "Out for 2 hours at most, only 1 in the heat",
+        "Cut raw meat and salad separately",
+        "Heat poultry to 74°C inside",
+        "Chill leftovers fast, discard if in doubt"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "russland-verkehr-abkommen",
    "rubrik": "politik",
@@ -2601,13 +2664,65 @@
   {
    "id": "serge-clair-gestorben",
    "rubrik": "politik",
-   "titel": "Ramgoolam ist zur Beisetzung von Serge Clair auf Rodrigues",
+   "titel": "Rodrigues nimmt Abschied von Serge Clair",
    "status": "aktiv",
    "erstellt": "2026-12-28T09:30:50+04:00",
-   "aktualisiert": "2026-12-30T13:21:17+04:00",
+   "aktualisiert": "2026-12-30T16:53:29+04:00",
    "ort": "Rodrigues",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-30T16:53:29+04:00",
+     "nurDatum": false,
+     "titel": "Rodrigues nimmt Abschied von Serge Clair",
+     "text": "Viele Menschen haben am Mittwoch auf Rodrigues Abschied von Serge Clair genommen. Der Trauerzug fuhr von Mont-Lubin über Malabar zur Kirche Saint-Gabriel. Dort begann gegen 14 Uhr 15 der Gottesdienst.\n\nPremierminister Navin Ramgoolam nannte ihn einen „großen Mann“. Clair habe fast ein halbes Jahrhundert für Rodrigues gearbeitet. Er habe gewollt, dass die Insel zur Republik Mauritius gehört, sich aber auf eigene Weise entwickelt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/funerailles-de-serge-clair-navin-ramgoolam-salue-le-parcours-dun-grand-homme"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/funerailles-de-serge-clair-lultime-adieu-de-rodrigues-lartisan-de-son-autonomie"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rodrigues a dit adieu à Serge Clair",
+       "text": "Beaucoup de monde a dit adieu à Serge Clair mercredi à Rodrigues. Le cortège est parti de Mont-Lubin et est passé par Malabar avant de rejoindre l’église Saint-Gabriel. La messe y a commencé vers 14 h 15.\n\nLe Premier ministre Navin Ramgoolam a parlé d’un « grand homme ». Selon lui, Serge Clair a travaillé près d’un demi-siècle pour Rodrigues. Il voulait que l’île reste dans la République de Maurice tout en se développant à sa manière."
+      },
+      "en": {
+       "titel": "Rodrigues says farewell to Serge Clair",
+       "text": "Many people said farewell to Serge Clair in Rodrigues on Wednesday. The procession went from Mont-Lubin via Malabar to Saint-Gabriel church. The service began there at around 2:15 pm.\n\nPrime Minister Navin Ramgoolam called him a “great man”. He said Clair had worked for Rodrigues for almost half a century. Clair wanted the island to remain part of the Republic of Mauritius but develop in its own way."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Rodrigues hat Abschied von Serge Clair genommen. In der Kirche Saint-Gabriel fand am Mittwochnachmittag der Gottesdienst statt. Premierminister Navin Ramgoolam würdigte ihn als großen Mann. Bereits am 28. Dezember war Clair im Alter von 86 Jahren gestorben.",
+       "stichpunkte": [
+        "Gottesdienst in Saint-Gabriel ab 14:15 Uhr",
+        "Politiker aus Mauritius und Rodrigues dabei",
+        "Ramgoolam lobt fast 50 Jahre Einsatz"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Rodrigues a fait ses adieux à Serge Clair. La messe a eu lieu mercredi après-midi à l’église Saint-Gabriel. Le Premier ministre Navin Ramgoolam a salué un grand homme. Déjà le 28 décembre, Serge Clair s’était éteint à l’âge de 86 ans.",
+       "stichpunkte": [
+        "Messe à Saint-Gabriel dès 14 h 15",
+        "Des politiques de Maurice et de Rodrigues présents",
+        "Ramgoolam salue près de 50 ans d’engagement"
+       ]
+      },
+      "en": {
+       "sprechtext": "Rodrigues has said farewell to Serge Clair. The service was held at Saint-Gabriel church on Wednesday afternoon. Prime Minister Navin Ramgoolam paid tribute to a great man. Already on 28 December, Clair had died at the age of 86.",
+       "stichpunkte": [
+        "Service at Saint-Gabriel from 2:15 pm",
+        "Politicians from Mauritius and Rodrigues present",
+        "Ramgoolam praises almost 50 years of work"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T13:21:17+04:00",
      "nurDatum": false,
@@ -3880,7 +3995,7 @@
    "id": "praesident-jahresbotschaft-2026",
    "rubrik": "politik",
    "titel": "Gokhool: Nachrichten erst prüfen, dann teilen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-26T13:30:00+04:00",
    "aktualisiert": "2026-12-27T16:42:17+04:00",
    "ort": "Mauritius",
@@ -21060,13 +21175,61 @@
   {
    "id": "13-monatsgehalt",
    "rubrik": "soziales",
-   "titel": "13. Monatsgehalt: 75 Prozent bis fünf Werktage vor Weihnachten fällig",
-   "status": "archiv",
+   "titel": "Jahresbonus nicht bezahlt: 97 Beschwerden beim Ministerium",
+   "status": "aktiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
-   "aktualisiert": "2026-12-16T12:00:00+04:00",
+   "aktualisiert": "2026-12-30T16:36:41+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-30T16:36:41+04:00",
+     "nurDatum": false,
+     "titel": "Jahresbonus nicht bezahlt: 97 Beschwerden beim Ministerium",
+     "text": "Einige Beschäftigte auf Mauritius warten noch immer auf ihren Jahresbonus. Beim Arbeitsministerium sind bisher 97 Beschwerden eingegangen. Zehn davon sind gelöst, zwei wurden zurückgezogen. Um die anderen 85 kümmert sich das Ministerium noch.\n\nEs droht Arbeitgebern mit einer Anzeige, wenn sie den Bonus nicht rechtzeitig zahlen. Der letzte Teil ist bis zum letzten Arbeitstag des Jahres fällig.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/boni-de-fin-dannee-impaye-97-plaintes-enregistrees-aupres-du-ministere-du-travail"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Boni impayé : 97 plaintes au ministère du Travail",
+       "text": "À Maurice, certains employés attendent toujours leur boni de fin d’année. Le ministère du Travail a reçu 97 plaintes à ce jour. Dix sont réglées et deux ont été retirées. Les 85 autres sont encore en cours de traitement.\n\nLe ministère menace de poursuivre les employeurs qui ne paient pas à temps. Le solde est dû au plus tard le dernier jour ouvrable de l’année."
+      },
+      "en": {
+       "titel": "Unpaid year-end bonus: 97 complaints to the ministry",
+       "text": "Some workers in Mauritius are still waiting for their year-end bonus. The labour ministry has received 97 complaints so far. Ten have been resolved and two withdrawn. The ministry is still dealing with the other 85.\n\nIt is threatening to prosecute employers who do not pay on time. The final part is due by the last working day of the year."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Beim Arbeitsministerium haben sich 97 Menschen beschwert, weil ihr Jahresbonus fehlt. Zehn Fälle sind gelöst, 85 noch offen. Arbeitgeber, die nicht zahlen, müssen mit einer Anzeige rechnen. Bereits am 16. Dezember hatte das Ministerium an die Fristen erinnert.",
+       "stichpunkte": [
+        "97 Beschwerden bis zum 30. Dezember",
+        "10 gelöst, 2 zurückgezogen, 85 offen",
+        "Ministerium droht mit Anzeigen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Au ministère du Travail, 97 plaintes ont été déposées pour des bonis impayés. Dix cas sont réglés et 85 restent ouverts. Les employeurs qui ne paient pas risquent des poursuites. Déjà le 16 décembre, le ministère avait rappelé les délais.",
+       "stichpunkte": [
+        "97 plaintes au 30 décembre",
+        "10 réglées, 2 retirées, 85 en cours",
+        "Le ministère menace de poursuites"
+       ]
+      },
+      "en": {
+       "sprechtext": "The labour ministry has received 97 complaints about unpaid year-end bonuses. Ten cases are resolved and 85 still open. Employers who do not pay face prosecution. Already on 16 December, the ministry had issued a reminder about the deadlines.",
+       "stichpunkte": [
+        "97 complaints by 30 December",
+        "10 resolved, 2 withdrawn, 85 open",
+        "Ministry threatens prosecution"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-16T12:00:00+04:00",
      "nurDatum": true,
@@ -24476,14 +24639,118 @@
   {
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
-   "titel": "Hotels und Banken treiben die Wirtschaft, Textilbranche bricht ein",
-   "status": "archiv",
+   "titel": "Prognose 2027: Etwas mehr Wachstum, aber höhere Preise",
+   "status": "aktiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
-   "aktualisiert": "2026-12-26T18:00:00+04:00",
+   "aktualisiert": "2026-12-30T15:53:00+04:00",
    "warTop": false,
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-30T15:53:00+04:00",
+     "nurDatum": false,
+     "titel": "Prognose 2027: Etwas mehr Wachstum, aber höhere Preise",
+     "text": "Die Wirtschaft auf Mauritius soll 2027 um 3,2 Prozent wachsen, nach 3 Prozent in diesem Jahr. Das steht in einem Bericht der Ratingagentur CareEdge, die sich auf den Währungsfonds IWF beruft. Die Preise könnten stärker steigen: um 5,5 Prozent, nach 4,7 Prozent 2026. Das wäre mehr als das Ziel der Notenbank von höchstens 5 Prozent.\n\nSorgen machen der Agentur sinkende Investitionen und die Schulden des Staates von knapp 80 Prozent der Wirtschaftsleistung. Positiv sieht sie Tourismus und Arbeitsmarkt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/careedge-africa-croissance-au-ralenti-vie-chere-maurice-face-au-test-de-2027/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Prévisions 2027 : un peu plus de croissance, des prix plus élevés",
+       "text": "L’économie mauricienne devrait croître de 3,2 % en 2027, après 3 % cette année. C’est ce qu’indique un rapport de l’agence CareEdge, qui cite le FMI. Les prix pourraient augmenter davantage : 5,5 %, contre 4,7 % en 2026. Ce serait au-dessus de l’objectif de la Banque de Maurice, fixé à 5 % au maximum.\n\nL’agence s’inquiète du recul des investissements et de la dette publique, proche de 80 % du PIB. Elle juge positifs le tourisme et l’emploi."
+      },
+      "en": {
+       "titel": "2027 forecast: slightly more growth but higher prices",
+       "text": "The Mauritian economy is expected to grow by 3.2% in 2027, after 3% this year. That is according to a report by the rating agency CareEdge, which cites the IMF. Prices could rise faster: by 5.5%, after 4.7% in 2026. That would exceed the central bank’s target of no more than 5%.\n\nThe agency is concerned about falling investment and public debt of almost 80% of GDP. It views tourism and the job market positively."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Wirtschaft auf Mauritius könnte im nächsten Jahr etwas stärker wachsen. Eine Ratingagentur rechnet mit 3,2 Prozent. Zugleich dürfte das Leben teurer werden. Auch die hohen Schulden des Staates bleiben ein Problem. Zuvor hatten Zahlen gezeigt, dass Hotels und Banken die Wirtschaft in diesem Jahr stützen.",
+       "stichpunkte": [
+        "Preise könnten 2027 um 5,5 % steigen",
+        "Staatsschulden: knapp 80 % der Wirtschaftskraft",
+        "Weniger Investitionen",
+        "Stützen: Tourismus und Arbeitsmarkt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’économie mauricienne pourrait croître un peu plus vite l’an prochain. Une agence de notation prévoit 3,2 pour cent. En même temps, la vie devrait devenir plus chère. La dette élevée de l’État reste aussi un problème. Auparavant, des chiffres avaient montré que les hôtels et les banques soutenaient l’économie cette année.",
+       "stichpunkte": [
+        "Hausse des prix possible de 5,5 % en 2027",
+        "Dette publique : près de 80 % du PIB",
+        "Recul des investissements",
+        "Points forts : tourisme et emploi"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Mauritian economy could grow slightly faster next year. A rating agency expects 3.2 per cent. At the same time, life is likely to become more expensive. High public debt also remains a problem. Earlier figures showed that hotels and banks are supporting the economy this year.",
+       "stichpunkte": [
+        "Prices could rise by 5.5% in 2027",
+        "Public debt: almost 80% of GDP",
+        "Falling investment",
+        "Strengths: tourism and jobs"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "3,2 %",
+       "fr": "3,2 %",
+       "en": "3.2%"
+      },
+      "text": {
+       "de": "erwartetes Wachstum der Wirtschaft auf Mauritius 2027",
+       "fr": "croissance attendue de l’économie mauricienne en 2027",
+       "en": "expected growth of the Mauritian economy in 2027"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": "%",
+      "titel": {
+       "de": "Wachstum der Wirtschaft",
+       "fr": "Croissance de l’économie",
+       "en": "Economic growth"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "3,2 %",
+        "fr": "3,2 %",
+        "en": "3.2%"
+       },
+       "text": {
+        "de": "erwartetes Wachstum der Wirtschaft auf Mauritius 2027",
+        "fr": "croissance attendue de l’économie mauricienne en 2027",
+        "en": "expected growth of the Mauritian economy in 2027"
+       }
+      },
+      "werte": [
+       {
+        "wert": 3.2,
+        "hervor": true,
+        "label": {
+         "de": "2027 (Prognose)",
+         "fr": "2027 (prévision)",
+         "en": "2027 (forecast)"
+        }
+       },
+       {
+        "wert": 3,
+        "label": {
+         "de": "2026 (erwartet)",
+         "fr": "2026 (estimation)",
+         "en": "2026 (expected)"
+        }
+       }
+      ],
+      "quelle": "IWF, CareEdge"
+     }
+    },
     {
      "zeit": "2026-12-26T18:00:00+04:00",
      "nurDatum": false,
@@ -25143,10 +25410,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-30T15:53:00+04:00",
-  "de": "Wegen der leeren Stauseen gab es im Energieministerium eine Krisensitzung, neue Zeiten für die Wasserversorgung sind angekündigt. Auf Rodrigues wird heute Serge Clair beigesetzt, Premierminister Navin Ramgoolam ist angereist. Wer Versicherungsprämien noch vor Neujahr bezahlt, muss darauf keine neue Steuer zahlen.",
-  "fr": "Face à la baisse des réservoirs, une réunion de crise s’est tenue au ministère de l’Énergie ; de nouveaux horaires d’eau sont annoncés. Serge Clair est inhumé aujourd’hui à Rodrigues, en présence du Premier ministre Navin Ramgoolam. Les primes d’assurance payées avant le Nouvel An échappent à la nouvelle taxe.",
-  "en": "With reservoirs running low, a crisis meeting was held at the energy ministry, and new water supply hours have been announced as coming. Serge Clair is being buried in Rodrigues today, with Prime Minister Navin Ramgoolam attending. Insurance premiums paid before New Year are not subject to the new tax."
+  "zeit": "2026-12-30T17:22:00+04:00",
+  "de": "Auf Rodrigues haben viele Menschen Abschied von Serge Clair genommen, auch Premierminister Navin Ramgoolam war dabei. Beim Arbeitsministerium liegen 97 Beschwerden wegen nicht gezahlter Jahresboni. Nach einer Krisensitzung zur Wasserversorgung stehen die angekündigten neuen Zeiten noch aus.",
+  "fr": "À Rodrigues, beaucoup de monde a dit adieu à Serge Clair, en présence du Premier ministre Navin Ramgoolam. Le ministère du Travail a reçu 97 plaintes pour des bonis impayés. Après une réunion de crise sur l’eau, les nouveaux horaires annoncés se font encore attendre.",
+  "en": "In Rodrigues, many people said farewell to Serge Clair, with Prime Minister Navin Ramgoolam attending. The labour ministry has received 97 complaints about unpaid year-end bonuses. After a crisis meeting on water, the new supply hours that were announced are still awaited."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
