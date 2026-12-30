@@ -39,6 +39,15 @@ GRUEN = (0.0, 0.65, 0.32)
 FLAGGE = [(0.92, 0.16, 0.22), (0.1, 0.24, 0.63), (1.0, 0.84, 0.0), (0.0, 0.65, 0.32)]  # Rot, Blau, Gelb, Grün
 
 
+def passend(inhalt: str, groesse: int, breite: int):
+    """Titelschrift, verkleinert bis der Text in die Breite passt (EN/FR sind länger)."""
+    f = es.titel_schrift(groesse)
+    while f.getlength(inhalt) > breite and groesse > 24:
+        groesse -= 2
+        f = es.titel_schrift(groesse)
+    return f
+
+
 def szene_titel(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
     x, y, b, h = MITTE - 170, 330, 340, 380
@@ -196,7 +205,7 @@ def szene_entschaedigung(t: float, s: Szene) -> Image.Image:
     zentriert(bild, 300, L('Entschädigung von Großbritannien'), es.titel_schrift(58), es.WEISS,
               phase(t, T(s, 1.94), 0.5), breite=880)  # „Großbritannien“
     text(bild, (lx, 520), L('Besitzer').upper(), es.mono(32, True), es.HELLBLAU, 'ma', phase(t, T(s, 0.82), 0.5))
-    text(bild, (lx, 1120), L('2,1 Mio. Pfund'), es.titel_schrift(60), GOLD_PIL, 'ma', phase(t, T(s, 4.26), 0.5))
+    text(bild, (lx, 1120), L('2,1 Mio. Pfund'), passend(L('2,1 Mio. Pfund'), 60, 400), GOLD_PIL, 'ma', phase(t, T(s, 4.26), 0.5))
     text(bild, (rx, 520), L('Versklavte').upper(), es.mono(32, True), es.HELLBLAU, 'ma', phase(t, T(s, 7.34), 0.5))
     text(bild, (rx, 1120), '0', es.titel_schrift(110), AKZENT_PIL, 'ma', phase(t, T(s, 8.48), 0.4))  # „nichts“
     return bild
@@ -278,7 +287,8 @@ def szene_le_morne(t: float, s: Szene) -> Image.Image:
     text(bild, (MITTE, 300), L('Zuflucht auf dem Berg'), es.titel_schrift(66), anker='ma',
          deckkraft=phase(t, T(s, 1.72), 0.5))
     text(bild, (MITTE, 470), 'Le Morne Brabant', es.titel_schrift(60), AKZENT_PIL, 'ma', phase(t, T(s, 2.78), 0.5))
-    text(bild, (MITTE, 1300), L('UNESCO-Welterbe seit 2008'), es.titel_schrift(50), GOLD_PIL, 'ma', unesco)
+    text(bild, (MITTE, 1300), L('UNESCO-Welterbe seit 2008'), passend(L('UNESCO-Welterbe seit 2008'), 50, 720), GOLD_PIL,
+         'ma', unesco)
     return bild
 
 
@@ -288,7 +298,7 @@ def szene_nachfahren(t: float, s: Szene) -> Image.Image:
     for i in range(20):
         r, sp = divmod(i, 5)
         x, y = MITTE - 320 + sp * 160, 560 + r * 190
-        an = phase(t, T(s, 0.92) + i * 0.03, 0.3)  # „Kreolen“
+        an = phase(t, T(s, 0.92) + i * 0.015, 0.3)  # „Kreolen“
         figur(c, x, y, 52, AKZENT if sp == 0 and hervor > 0.5 else (0.75, 0.8, 0.9), an)
     bild = zu_pil(fl)
     text(bild, (MITTE, 300), L('Kreolen'), es.titel_schrift(80), anker='ma', deckkraft=phase(t, T(s, 0.92), 0.5))
@@ -397,9 +407,10 @@ def szene_gedenken(t: float, s: Szene) -> Image.Image:
 
 def szene_termin(t: float, s: Szene) -> Image.Image:
     fl, c = leinwand()
-    schluss = phase(t, T(s, 6.9), 0.7)  # „Alle Feiertage …“
+    blatt_weg = 1 - phase(t, T(s, 6.9), 0.3)  # „Alle Feiertage …“
+    schluss = phase(t, T(s, 6.9) + 0.3, 0.6)
     x, y, b, h = MITTE - 230, 520, 460, 520
-    a = phase(t, T(s, 1.02), 0.5) * (1 - schluss)  # „2027“
+    a = phase(t, T(s, 1.02), 0.5) * blatt_weg  # „2027“
     kalenderblatt(c, x, y, b, h, a, kreis=phase(t, T(s, 5.1), 0.8))  # „1.“
     if schluss > 0:
         c.set_source_rgba(*AKZENT, schluss)
@@ -409,9 +420,9 @@ def szene_termin(t: float, s: Szene) -> Image.Image:
     if a > 0:
         blatt_text(bild, x, y, b, h, '1', L('Februar'), a)
     text(bild, (MITTE, 330), L('Gedenktag 2027'), es.titel_schrift(70), anker='ma',
-         deckkraft=phase(t, T(s, 1.02), 0.5) * (1 - schluss))
+         deckkraft=phase(t, T(s, 1.02), 0.5) * blatt_weg)
     text(bild, (MITTE, 1110), L('Montag'), es.titel_schrift(76), AKZENT_PIL, 'ma',
-         phase(t, T(s, 4.08), 0.5) * (1 - schluss))  # „Montag“
+         phase(t, T(s, 4.08), 0.5) * blatt_weg)  # „Montag“
     if schluss > 0:
         logo = es.logo_weiss(220, round(schluss, 2))
         bild.paste(logo, (MITTE - 110, 560), logo)
@@ -497,13 +508,13 @@ ANKER: dict[int, list[tuple[str, str, str]]] = {
         ('Entschädigung.', '', 'indemnisation'), ('nichts.', 'nothing', 'rien')],
     5: [('1839', '1839', '1839'), ('Lehrlinge', 'apprentices', 'apprentis'), ('unbezahlt', '', '')],
     6: [('Sklaven', 'slaves', 'esclaves'), ('flohen', 'fled', ''), ('UNESCO', 'UNESCO', 'UNESCO')],
-    7: [('Viertel', 'quarter', 'quart'), ('Bevölkerung,', 'population', 'population'),
+    7: [('Kreolen,', 'Creoles', 'Créoles'), ('Viertel', 'quarter', 'quart'), ('Bevölkerung,', 'population', 'population'),
         ('Nachfahren.', 'descendants', 'descendants')],
     8: [('Wahrheitskommission', 'commission', 'commission'), ('offizielle', 'official', 'excuses')],
-    9: [('Gedenken', 'remembrance', 'mémoire'), ('Feier', 'ceremony', 'cérémonie')],
+    9: [('Gedenken', '', 'mémoire'), ('niedergelegt.', 'laid', 'dépose'), ('Feier', 'ceremony', 'cérémonie')],
     10: [('Behörden', 'offices', 'administrations'), ('Schulen', 'schools', 'écoles'), ('Bankfilialen', 'bank', 'agences'),
          ('geschlossen', 'closed', 'fermées'), ('bekommt', 'gets', 'payer'), ('doppelten', 'double', 'double')],
-    11: [('2027', '2027', '2027'), ('Montag,', 'Monday', 'lundi'), ('Alle', 'all', 'Tous')],
+    11: [('2027', '2027', '2027'), ('Montag,', 'Monday', 'lundi'), ('Alle', 'all', '')],
 }
 
 UI: dict[str, dict[str, str]] = {
@@ -592,10 +603,12 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     c.scale(m, m)
     mx, my = breite / m / 2, hoehe / m / 2
     c.save()
-    c.translate(mx - MITTE, my - 900)
+    c.translate(mx, my + 60)
+    c.scale(0.62, 0.62)
+    c.translate(-MITTE, -1000)
     berg(c, 1.0)
     c.restore()
-    kranz(c, mx, my + 120, 120, 1.0)
+    kranz(c, mx, my + 150, 105, 1.0)
     fl.flush()
     return Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
 
