@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
-import { anzeigenErgebnisse, bereich, istDatum, letzterUngetrennterTag, ohneAndere, platzAufrufe, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
+import { anzeigenErgebnisse, bereich, blaettern, istDatum, letzterUngetrennterTag, ohneAndere, platzAufrufe, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
 import { TextBlock } from '@/components/zeitung/text-block';
-import type { Punkt, Zeitraum } from '@/lib/statistik/auswertung';
-import { datenbank, ladeTage } from '@/lib/statistik/speicher';
+import type { Bereich, Punkt, Zeitraum } from '@/lib/statistik/auswertung';
+import { datenbank, ersterTag, ladeTage } from '@/lib/statistik/speicher';
 import { ANDERE, mauritiusTag } from '@/lib/statistik/zaehlen';
 import { ANZEIGEN } from '@/lib/zeitung/anzeigen';
 import { ladeDossiers, ladeZeitung } from '@/lib/zeitung/lade-daten';
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const ZEITRAEUME: { wert: Zeitraum; text: string }[] = [
-  { wert: 'tag', text: 'Heute' },
+  { wert: 'tag', text: 'Tag' },
   { wert: 'woche', text: '7 Tage' },
   { wert: '30', text: '30 Tage' },
   { wert: '365', text: '12 Monate' },
@@ -28,6 +28,13 @@ const ZEITRAEUME: { wert: Zeitraum; text: string }[] = [
 function datumText(tag: string): string {
   const [j, m, t] = tag.split('-');
   return `${Number(t)}.${Number(m)}.${j}`;
+}
+
+const WOCHENTAG = new Intl.DateTimeFormat('de-DE', { weekday: 'long', timeZone: 'UTC' });
+
+/** Zeitraum für die Anzeige, ein einzelner Tag mit Wochentag. */
+function bereichText({ von, bis }: Bereich): string {
+  return von === bis ? `${WOCHENTAG.format(new Date(`${von}T00:00:00Z`))}, ${datumText(von)}` : `${datumText(von)} bis ${datumText(bis)}`;
 }
 
 const zahl = (n: number) => n.toLocaleString('de-DE');
@@ -113,13 +120,17 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
     : (ZEITRAEUME.map((z) => z.wert) as string[]).includes(gewaehlt ?? '') ? (gewaehlt as Zeitraum) : '30';
   const b = bereich(zeitraum, heute, vonParam, bisParam);
   const verbunden = datenbank() !== null;
-  const [alle, daten, dossiers] = await Promise.all([ladeTage(b.von), ladeZeitung(), ladeDossiers()]);
+  const [gezaehlt, erster, daten, dossiers] = await Promise.all([ladeTage(b.von, b.bis), ersterTag(), ladeZeitung(), ladeDossiers()]);
   const mitAnderen = andere === '1';
-  const gezaehlt = alle.filter((t) => t.tag <= b.bis);
   const tage = mitAnderen ? gezaehlt : ohneAndere(gezaehlt);
   const ungetrenntBis = mitAnderen ? undefined : letzterUngetrennterTag(gezaehlt);
   const zusatz = mitAnderen ? '&andere=1' : '';
   const punkte = verlauf(tage, b);
+  /** Adresse eines Zeitraums, der die gewählte Einheit behält. Der Anker hält beim Blättern die Position. */
+  const adresse = (ziel: Bereich) =>
+    `?${eigen ? `von=${ziel.von}&bis=${ziel.bis}` : `zeitraum=${zeitraum}${ziel.bis < heute ? `&bis=${ziel.bis}` : ''}`}${zusatz}#zahlen`;
+  const zurueck = blaettern(b, -1, heute, erster);
+  const vor = blaettern(b, 1, heute, erster);
   const taegig = punkte[0]?.schluessel.length === 10;
 
   const titel = new Map<string, string>();
@@ -174,7 +185,10 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
         {eigen ? (
           <><input type="hidden" name="von" value={b.von} /><input type="hidden" name="bis" value={b.bis} /></>
         ) : (
-          <input type="hidden" name="zeitraum" value={zeitraum} />
+          <>
+            <input type="hidden" name="zeitraum" value={zeitraum} />
+            {b.bis < heute && <input type="hidden" name="bis" value={b.bis} />}
+          </>
         )}
         {!mitAnderen && <input type="hidden" name="andere" value="1" />}
         <button type="submit" role="switch" aria-checked={!mitAnderen} aria-describedby="schalter-hinweis">
@@ -186,10 +200,27 @@ export default async function Statistik({ searchParams }: { searchParams: Promis
           {ungetrenntBis && ` Bis ${datumText(ungetrenntBis)} sind nur die Aufrufe genau bereinigt; Besuche, Herkunft, Orte, Geräte und Sprachen enthalten sie zum Teil noch.`}
         </p>
       </form>
-      <p className="gz-statistik-hinweis">
-        Gewählt: {b.von === '' ? 'alles bis' : `${datumText(b.von)} bis`} {datumText(b.bis)}
-        {' '}({b.von === '' ? `${tage.length} Tage mit Daten` : `${tageZwischen(b.von, b.bis)} Tage`}).
-      </p>
+      {b.von === '' ? (
+        <p className="gz-statistik-hinweis" id="zahlen">Gewählt: alles bis {datumText(b.bis)} ({tage.length} Tage mit Daten).</p>
+      ) : (
+        <nav className="gz-statistik-blaettern" id="zahlen" aria-label="Zeitraum blättern">
+          {zurueck ? (
+            <a href={adresse(zurueck)} aria-label={`Zurück: ${bereichText(zurueck)}`}>←</a>
+          ) : (
+            <span aria-hidden="true">←</span>
+          )}
+          <p>
+            <strong>{bereichText(b)}</strong>
+            {b.von !== b.bis && <small>{anzahlTage} Tage</small>}
+            {b.bis < heute && !eigen && <a href={adresse({ von: heute, bis: heute })}>Zu heute</a>}
+          </p>
+          {vor ? (
+            <a href={adresse(vor)} aria-label={`Weiter: ${bereichText(vor)}`}>→</a>
+          ) : (
+            <span aria-hidden="true">→</span>
+          )}
+        </nav>
+      )}
 
       <div className="gz-statistik-summen">
         <div><strong>{zahl(aufrufe)}</strong><span>Aufrufe</span></div>

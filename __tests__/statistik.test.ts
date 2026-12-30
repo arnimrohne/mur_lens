@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { abTag, alsCsv, bereich, istDatum, letzterUngetrennterTag, ohneAndere, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
+import { abTag, alsCsv, bereich, blaettern, istDatum, letzterUngetrennterTag, ohneAndere, rangliste, tageZwischen, verlauf } from '@/lib/statistik/auswertung';
 import { tagesZahlen } from '@/lib/statistik/speicher';
 import type { TagesZahlen } from '@/lib/statistik/speicher';
 import { felder, geraet, herkunft, istBot, mauritiusTag, seiteUndSprache, stadt } from '@/lib/statistik/zaehlen';
@@ -107,5 +107,28 @@ describe('auswertung', () => {
   it('Rangliste und CSV', () => {
     expect(rangliste(tage, 'seite')).toEqual([['/', 10], ['/thema/a', 4]]);
     expect(alsCsv(tage)).toContain('2026-12-19;seite;/thema/a;4');
+  });
+});
+
+describe('Blättern', () => {
+  const heute = '2027-01-02';
+  it('blättert tageweise über den Jahreswechsel, aber nicht über heute oder den ersten Tag hinaus', () => {
+    const tag = bereich('tag', heute);
+    const gestern = blaettern(tag, -1, heute, '2026-12-31');
+    expect(gestern).toEqual({ von: '2027-01-01', bis: '2027-01-01' });
+    expect(blaettern(gestern!, 1, heute, '2026-12-31')).toEqual(tag);
+    expect(blaettern(tag, 1, heute, '2026-12-31')).toBeNull();
+    expect(blaettern(bereich('tag', heute, undefined, '2026-12-31'), -1, heute, '2026-12-31')).toBeNull();
+  });
+  it('verschiebt feste und eigene Zeiträume lückenlos um ihre Länge', () => {
+    const woche = blaettern(bereich('woche', heute), -1, heute, '2026-01-01');
+    expect(woche).toEqual({ von: '2026-12-20', bis: '2026-12-26' });
+    expect(bereich('woche', heute, undefined, woche!.bis)).toEqual(woche);
+    expect(blaettern({ von: '2026-12-28', bis: '2026-12-31' }, 1, heute, '2026-01-01')).toEqual({ von: '2026-12-30', bis: heute });
+  });
+  it('blättert nicht ohne Daten und nicht bei „Alles“; ein Ende in der Zukunft gilt als heute', () => {
+    expect(blaettern(bereich('tag', heute), -1, heute, undefined)).toBeNull();
+    expect(blaettern(bereich('alle', heute), -1, heute, '2026-01-01')).toBeNull();
+    expect(bereich('tag', heute, undefined, '2027-05-01')).toEqual({ von: heute, bis: heute });
   });
 });
