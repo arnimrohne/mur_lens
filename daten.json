@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-29T21:37:00+04:00",
- "laeufe": 196,
+ "stand": "2026-12-30T06:07:00+04:00",
+ "laeufe": 197,
  "topics": [
   {
    "id": "finette-constantin-gestorben",
@@ -2058,13 +2058,64 @@
   {
    "id": "serge-clair-gestorben",
    "rubrik": "politik",
-   "titel": "Rodrigues bereitet Staatsbegräbnis für Serge Clair vor",
+   "titel": "Trauerfeier für Serge Clair am Mittwoch um 14 Uhr",
    "status": "aktiv",
    "erstellt": "2026-12-28T09:30:50+04:00",
-   "aktualisiert": "2026-12-29T15:34:58+04:00",
+   "aktualisiert": "2026-12-29T16:33:00+04:00",
    "ort": "Rodrigues",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-29T16:33:00+04:00",
+     "nurDatum": false,
+     "titel": "Trauerfeier für Serge Clair am Mittwoch um 14 Uhr",
+     "text": "Die Trauerfeier für Serge Clair beginnt am Mittwoch, 30. Dezember, um 14 Uhr in der Kathedrale Saint-Gabriel auf Rodrigues. Die Regionalverwaltung rechnet mit vielen Besuchern. Mit Polizei und Kirche hat sie die Sicherheit und den Ablauf besprochen.\n\nAuch aus Mauritius reisen Politiker und Angehörige an. Die Verwaltung hat dafür mit Air Mauritius Absprachen getroffen. Schon am Dienstag kamen viele Menschen nach Mont-Lubin, um sich zu verabschieden.",
+     "quellen": [
+      {
+       "name": "allAfrica",
+       "url": "https://fr.allafrica.com/stories/202612290309.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Funérailles de Serge Clair mercredi à 14 h",
+       "text": "Les funérailles de Serge Clair commencent mercredi 30 décembre à 14 h, à la cathédrale Saint-Gabriel, à Rodrigues. L’administration régionale attend beaucoup de monde. Elle a préparé la sécurité et le déroulement avec la police et l’Église.\n\nDes personnalités politiques et des proches viennent aussi de Maurice. L’administration s’est organisée avec Air Mauritius à cet effet. Dès mardi, une foule nombreuse s’était rendue à Mont-Lubin pour un dernier adieu."
+      },
+      "en": {
+       "titel": "Serge Clair’s funeral on Wednesday at 2 pm",
+       "text": "The funeral service for Serge Clair begins at 2 pm on Wednesday 30 December at Saint-Gabriel Cathedral in Rodrigues. The regional administration expects large numbers of people. It has discussed security and arrangements with the police and the Church.\n\nPoliticians and relatives are also travelling from Mauritius. The administration has made arrangements with Air Mauritius for this. On Tuesday, many people had already gone to Mont-Lubin to say goodbye."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Rodrigues verabschiedet sich am Mittwoch von Serge Clair. Die Trauerfeier beginnt um 14 Uhr in der Kathedrale Saint-Gabriel. Es werden sehr viele Menschen erwartet, auch aus Mauritius. Zuvor war der Sarg am Dienstag durch Port-Mathurin nach Mont-Lubin gebracht worden.",
+       "stichpunkte": [
+        "Beginn: 30. Dezember, 14 Uhr",
+        "Ort: Kathedrale Saint-Gabriel",
+        "Polizei und Kirche an der Planung beteiligt",
+        "Gäste reisen auch aus Mauritius an"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Rodrigues dit adieu à Serge Clair mercredi. La cérémonie commence à 14 heures à la cathédrale Saint-Gabriel. Beaucoup de monde est attendu, y compris de Maurice. Auparavant, le cercueil avait été conduit mardi à Mont-Lubin en passant par Port-Mathurin.",
+       "stichpunkte": [
+        "Début : 30 décembre, 14 heures",
+        "Lieu : cathédrale Saint-Gabriel",
+        "Police et Église associées aux préparatifs",
+        "Des invités viennent aussi de Maurice"
+       ]
+      },
+      "en": {
+       "sprechtext": "Rodrigues says goodbye to Serge Clair on Wednesday. The service begins at 2 pm at Saint-Gabriel Cathedral. Large numbers of people are expected, including from Mauritius. Earlier, on Tuesday, the coffin was taken through Port-Mathurin to Mont-Lubin.",
+       "stichpunkte": [
+        "Start: 30 December, 2 pm",
+        "Place: Saint-Gabriel Cathedral",
+        "Police and Church involved in planning",
+        "Guests also travelling from Mauritius"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T15:34:58+04:00",
      "nurDatum": false,
@@ -10482,7 +10533,7 @@
    "aktualisiert": "2026-12-27T05:00:00+04:00",
    "erstellt": "2026-11-24T12:00:00+04:00",
    "rubrik": "wirtschaft",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Exportpreise steigen um 5 Prozent, doch es wird weniger verkauft",
    "updates": [
     {
@@ -23598,10 +23649,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-29T21:37:00+04:00",
-  "de": "Die Stauseen auf Mauritius sind auf 38,9 Prozent gefallen, vor einem Jahr waren es 64,6 Prozent. Rodrigues bereitet sich auf das Staatsbegräbnis für Serge Clair am Mittwoch vor. Die Notenbank warnt vor einem gefälschten Brief, der 845 Dollar verlangt.",
-  "fr": "Les réservoirs mauriciens sont descendus à 38,9 %, contre 64,6 % il y a un an. Rodrigues se prépare aux funérailles nationales de Serge Clair, mercredi. La Banque de Maurice met en garde contre un faux courrier réclamant 845 dollars.",
-  "en": "Reservoirs in Mauritius have fallen to 38.9%, down from 64.6% a year ago. Rodrigues is preparing for the state funeral of Serge Clair on Wednesday. The central bank is warning about a fake letter demanding 845 dollars."
+  "zeit": "2026-12-30T06:07:00+04:00",
+  "de": "Auf Rodrigues beginnt heute um 14 Uhr die Trauerfeier für Serge Clair, auch Premierminister Navin Ramgoolam reist an. Die Stauseen auf Mauritius waren am Dienstag nur noch zu 38,9 Prozent gefüllt. Ab dem 2. Januar sind an der Küste bis zu 37 Grad möglich.",
+  "fr": "Les funérailles de Serge Clair commencent aujourd’hui à 14 h à Rodrigues, en présence annoncée du Premier ministre Navin Ramgoolam. Mardi, les réservoirs mauriciens n’étaient plus remplis qu’à 38,9 %. Jusqu’à 37 °C sont possibles sur la côte dès le 2 janvier.",
+  "en": "The funeral of Serge Clair begins at 2 pm today in Rodrigues, with Prime Minister Navin Ramgoolam due to attend. Reservoirs in Mauritius were only 38.9% full on Tuesday. Up to 37°C is possible on the coast from 2 January."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-25T21:37:00+04:00",
