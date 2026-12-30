@@ -54,7 +54,7 @@ jobs:
       - name: Werkzeuge installieren
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm libcairo2-dev pkg-config
+          sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm libcairo2-dev pkg-config fonts-wqy-zenhei
           pip install -r sendung/requirements-lernvideo.txt
 
       - name: Stimmen aus dem Cache

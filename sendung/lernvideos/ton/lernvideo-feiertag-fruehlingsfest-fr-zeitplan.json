@@ -1,0 +1,169 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 5.050022675736962,
+  "saetze": [
+   [
+    0.5,
+    4.250022675736962,
+    "La fête du Printemps chinoise, le Nouvel An des Sino-Mauriciens."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 5.050022675736962,
+  "dauer": 3.5755555555555554,
+  "saetze": [
+   [
+    0.5,
+    2.775555555555555,
+    "Elle suit le calendrier lunaire chinois."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 8.625578231292517,
+  "dauer": 9.414285714285715,
+  "saetze": [
+   [
+    0.5,
+    4.168752834467121,
+    "Avant la fête, on nettoie la maison et on jette les vieilles affaires."
+   ],
+   [
+    4.968752834467121,
+    8.614285714285714,
+    "Les décorations et les vêtements sont rouges, la couleur de la chance."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 18.039863945578233,
+  "dauer": 7.928208616780045,
+  "saetze": [
+   [
+    0.5,
+    3.344444444444445,
+    "La veille, toute la famille dîne ensemble."
+   ],
+   [
+    4.144444444444445,
+    7.128208616780046,
+    "Ensuite, des pétards chassent les mauvais esprits."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 25.968072562358277,
+  "dauer": 5.630521541950113,
+  "saetze": [
+   [
+    0.5,
+    4.830521541950113,
+    "Le matin, beaucoup prient dans les pagodes, par exemple à la pagode Kwan Tee à Port-Louis."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 31.59859410430839,
+  "dauer": 5.363492063492063,
+  "saetze": [
+   [
+    0.5,
+    4.563492063492063,
+    "Les aînés offrent aux enfants des enveloppes rouges avec de l'argent, les fung pao."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 36.96208616780045,
+  "dauer": 5.584081632653061,
+  "saetze": [
+   [
+    0.5,
+    4.784081632653061,
+    "Les amis et les voisins reçoivent du gato lasir, le gâteau la cire."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 42.54616780045352,
+  "dauer": 8.722902494331066,
+  "saetze": [
+   [
+    0.5,
+    3.646303854875284,
+    "La danse du lion doit apporter chance et protection."
+   ],
+   [
+    4.446303854875284,
+    7.522947845804988,
+    "Avant, les yeux des nouveaux lions sont peints en rouge."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 51.26907029478458,
+  "dauer": 10.313469387755102,
+  "saetze": [
+   [
+    0.5,
+    5.004671201814059,
+    "Les premiers Chinois sont arrivés dans les années 1780, de Canton."
+   ],
+   [
+    5.804671201814059,
+    9.113514739229025,
+    "Maurice est le seul pays d'Afrique où cette fête est fériée."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 61.58253968253968,
+  "dauer": 9.686530612244898,
+  "saetze": [
+   [
+    0.5,
+    5.341360544217688,
+    "Ce jour férié, les administrations, les écoles et les agences bancaires sont fermées."
+   ],
+   [
+    6.1413605442176875,
+    8.48657596371882,
+    "Qui doit travailler est payé au moins le double."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 71.26907029478458,
+  "dauer": 13.240725623582767,
+  "saetze": [
+   [
+    0.5,
+    4.563492063492063,
+    "En 2027, la fête tombe le samedi 6 février."
+   ],
+   [
+    5.363492063492063,
+    7.30235827664399,
+    "Commence alors l'année de la Chèvre."
+   ],
+   [
+    8.10235827664399,
+    11.840770975056689,
+    "Tous les jours fériés sont dans le dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

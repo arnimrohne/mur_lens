@@ -1,0 +1,169 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 5.14,
+  "saetze": [
+   [
+    0.5,
+    4.34,
+    "Das chinesische Frühlingsfest, das Neujahr der Sino-Mauritier."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 5.14,
+  "dauer": 3.38,
+  "saetze": [
+   [
+    0.5,
+    2.58,
+    "Es folgt dem chinesischen Mondkalender."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 8.52,
+  "dauer": 8.73,
+  "saetze": [
+   [
+    0.5,
+    3.62,
+    "Vor dem Fest wird das Haus geputzt, alte Sachen kommen weg."
+   ],
+   [
+    4.42,
+    7.930000000000001,
+    "Dekoration und Kleidung sind rot, die Farbe des Glücks."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 17.25,
+  "dauer": 7.65,
+  "saetze": [
+   [
+    0.5,
+    3.0199999999999996,
+    "Am Vorabend isst die ganze Familie zusammen."
+   ],
+   [
+    3.82,
+    6.8500000000000005,
+    "Danach vertreiben Knallkörper die bösen Geister."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 24.9,
+  "dauer": 6.72,
+  "saetze": [
+   [
+    0.5,
+    5.92,
+    "Am Morgen beten viele in den Pagoden, etwa in der Pagode Kwan Tee in Port-Louis."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 31.62,
+  "dauer": 5.66,
+  "saetze": [
+   [
+    0.5,
+    4.86,
+    "Die Älteren schenken den Kindern rote Umschläge mit Geld, die Fung Pao."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 37.28,
+  "dauer": 4.87,
+  "saetze": [
+   [
+    0.5,
+    4.07,
+    "Freunde und Nachbarn bekommen Gato lasir, den Wachskuchen."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 42.15,
+  "dauer": 7.489958333333333,
+  "saetze": [
+   [
+    0.5,
+    2.9400000000000004,
+    "Der Löwentanz soll Glück und Schutz bringen."
+   ],
+   [
+    3.74,
+    6.29,
+    "Vorher werden die Augen neuer Löwen rot bemalt."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 49.63995833333333,
+  "dauer": 12.299958333333333,
+  "saetze": [
+   [
+    0.5,
+    5.0,
+    "Die ersten Chinesen kamen in den 1780er-Jahren aus Kanton."
+   ],
+   [
+    5.8,
+    11.1,
+    "Mauritius ist das einzige Land Afrikas, in dem das Fest Feiertag ist."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 61.93991666666667,
+  "dauer": 9.779958333333333,
+  "saetze": [
+   [
+    0.5,
+    4.51,
+    "Am Feiertag haben Behörden, Schulen und Bankfilialen geschlossen."
+   ],
+   [
+    5.31,
+    8.58,
+    "Wer arbeiten muss, bekommt mindestens den doppelten Lohn."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 71.719875,
+  "dauer": 16.399958333333334,
+  "saetze": [
+   [
+    0.5,
+    5.82,
+    "Im Jahr 2027 fällt das Fest auf Samstag, den 6. Februar."
+   ],
+   [
+    6.62,
+    8.62,
+    "Dann beginnt das Jahr der Ziege."
+   ],
+   [
+    9.42,
+    15.0,
+    "Alle Feiertage finden Sie im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]
