@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-30T21:38:00+04:00",
- "laeufe": 202,
+ "stand": "2026-12-31T06:06:00+04:00",
+ "laeufe": 203,
  "topics": [
+  {
+   "id": "schulbegleiter-mangel-2026",
+   "rubrik": "soziales",
+   "titel": "Kinder mit Behinderung: An Schulen fehlen Begleiter",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T00:00:59+04:00",
+   "aktualisiert": "2026-12-31T00:00:59+04:00",
+   "ort": "Port-Louis",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-31T00:00:59+04:00",
+     "nurDatum": false,
+     "titel": "Kinder mit Behinderung: An Schulen fehlen Begleiter",
+     "text": "Für Kinder mit Behinderung fehlen auf Mauritius ausgebildete Begleiter an den Schulen. Das zeigt ein Fall aus Port-Louis. Ein Jugendlicher im Rollstuhl wartet seit Beginn des Schuljahrs auf Hilfe. Die Schule hat vorerst einen eigenen Mitarbeiter eingeteilt, hält das aber nicht für ausreichend.\n\nDas Bildungsministerium räumt Probleme ein. Es melden sich zu wenige Bewerber, vor allem Männer. Die Stellen sollen deshalb attraktiver werden. Bis dahin hat das Ministerium eine Übergangslösung angeboten.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612300348.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Handicap : les écoles manquent d’accompagnants",
+       "text": "À Maurice, les écoles manquent d’accompagnants formés pour les enfants en situation de handicap. Un cas à Port-Louis le montre. Un jeune en fauteuil roulant attend de l’aide depuis le début de l’année scolaire. L’école a désigné un de ses employés en attendant, mais juge cela insuffisant.\n\nLe ministère de l’Éducation reconnaît des difficultés. Trop peu de candidats se présentent, surtout chez les hommes. Il veut donc rendre ces postes plus attractifs. En attendant, il a proposé une solution temporaire."
+      },
+      "en": {
+       "titel": "Children with disabilities: schools lack carers",
+       "text": "Schools in Mauritius lack trained carers for children with disabilities. A case in Port-Louis shows this. A young wheelchair user has been waiting for help since the start of the school year. The school has assigned one of its own staff for now but does not consider this enough.\n\nThe education ministry acknowledges difficulties. Too few people apply, especially men. It therefore wants to make the jobs more attractive. In the meantime, it has offered a temporary solution."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "An den Schulen auf Mauritius fehlen Begleiter für Kinder mit Behinderung. In Port-Louis wartet ein Jugendlicher im Rollstuhl seit Monaten auf Hilfe. Das Ministerium findet zu wenige Bewerber. Die Arbeit soll nun attraktiver werden.",
+       "stichpunkte": [
+        "Jugendlicher im Rollstuhl wartet auf Hilfe",
+        "Schule hilft vorerst mit eigenem Personal",
+        "Zu wenige Bewerber, vor allem Männer fehlen",
+        "Ministerium will Stellen attraktiver machen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans les écoles mauriciennes, il manque des accompagnants pour les enfants handicapés. À Port-Louis, un jeune en fauteuil roulant attend de l’aide depuis des mois. Le ministère trouve trop peu de candidats. Il veut rendre ce travail plus attractif.",
+       "stichpunkte": [
+        "Un jeune en fauteuil attend de l’aide",
+        "L’école aide avec son propre personnel",
+        "Trop peu de candidats, surtout chez les hommes",
+        "Le ministère veut des postes plus attractifs"
+       ]
+      },
+      "en": {
+       "sprechtext": "Schools in Mauritius lack carers for children with disabilities. In Port-Louis, a young wheelchair user has been waiting for help for months. The ministry finds too few applicants. It now wants to make the work more attractive.",
+       "stichpunkte": [
+        "Young wheelchair user waiting for help",
+        "School is helping with its own staff for now",
+        "Too few applicants, especially men",
+        "Ministry wants to make jobs more attractive"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "falscher-vandalismus-phoenix",
    "rubrik": "justiz",
@@ -11939,12 +12002,63 @@
   },
   {
    "id": "inflation-zinsen",
-   "aktualisiert": "2026-12-30T15:46:47+04:00",
+   "aktualisiert": "2026-12-31T00:01:00+04:00",
    "erstellt": "2026-11-11T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Preise 6,5 Prozent höher als vor einem Jahr, Benzin bleibt teuer",
+   "titel": "Hohe Preise: Was die Regierung 2026 dagegen getan hat",
    "updates": [
+    {
+     "zeit": "2026-12-31T00:01:00+04:00",
+     "nurDatum": false,
+     "titel": "Hohe Preise: Was die Regierung 2026 dagegen getan hat",
+     "text": "Die Regierung hat 2026 mehrere Schritte gegen hohe Preise unternommen. Bei rund 700 Produkten fiel die Mehrwertsteuer weg. Im Juli kamen 485 weitere Produkte in den Hilfsfonds für stabile Preise, darunter Linsen, Nudeln und Babynahrung.\n\nSeit Juli zeigt das Zeichen „SP“ geförderte Waren an, „MRP“ steht für einen festen Höchstpreis. Mit der App „Ki Pri“ kann man den Strichcode scannen und den erlaubten Preis prüfen. Der Verbraucherverband ACIM hält das für nicht genug. Er kritisiert vor allem die teuren Kraftstoffe.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612300349.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Vie chère : les mesures prises par l’État en 2026",
+       "text": "En 2026, le gouvernement a pris plusieurs mesures contre la vie chère. La TVA a été supprimée sur environ 700 produits. En juillet, 485 produits de plus ont rejoint le fonds de stabilisation des prix, dont des lentilles, des pâtes et des aliments pour bébés.\n\nDepuis juillet, la mention « SP » signale les produits subventionnés et « MRP » un prix maximal. L’application « Ki Pri » permet de scanner le code-barres et de vérifier le prix autorisé. L’association de consommateurs ACIM juge cela insuffisant. Elle critique surtout la cherté des carburants."
+      },
+      "en": {
+       "titel": "High prices: what the government did in 2026",
+       "text": "The government took several steps against high prices in 2026. VAT was removed on around 700 products. In July, another 485 products were added to the price stabilisation fund, including lentils, pasta and baby food.\n\nSince July, the label “SP” has marked subsidised goods, while “MRP” stands for a fixed maximum price. The “Ki Pri” app lets shoppers scan a barcode and check the permitted price. The consumer association ACIM says this is not enough. It mainly criticises the high cost of fuel."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius hat 2026 einiges gegen hohe Preise unternommen. Auf rund 700 Produkte gibt es keine Mehrwertsteuer mehr. Weitere Lebensmittel werden vom Staat gefördert. Mit einer App kann jeder prüfen, ob ein Preis erlaubt ist. Zuvor hatten Zahlen gezeigt, dass das Leben trotzdem 6,5 Prozent teurer ist als vor einem Jahr.",
+       "stichpunkte": [
+        "Keine Mehrwertsteuer auf rund 700 Produkte",
+        "485 weitere Produkte gefördert",
+        "App „Ki Pri“ prüft den erlaubten Preis",
+        "SP: gefördert, MRP: fester Höchstpreis"
+       ]
+      },
+      "fr": {
+       "sprechtext": "En 2026, Maurice a pris des mesures contre la vie chère. Environ 700 produits sont désormais sans TVA. D’autres aliments sont subventionnés. Une application permet à chacun de vérifier si un prix est autorisé. Auparavant, des chiffres avaient montré que la vie coûte malgré tout 6,5 pour cent de plus qu’il y a un an.",
+       "stichpunkte": [
+        "Plus de TVA sur environ 700 produits",
+        "485 produits de plus subventionnés",
+        "L’appli « Ki Pri » vérifie le prix autorisé",
+        "SP : subventionné, MRP : prix maximal"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius took action against high prices in 2026. Around 700 products are now free of VAT. More foods are subsidised by the state. An app lets anyone check whether a price is allowed. Earlier figures showed that life is still 6.5 per cent more expensive than a year ago.",
+       "stichpunkte": [
+        "No VAT on around 700 products",
+        "485 more products subsidised",
+        "“Ki Pri” app checks the permitted price",
+        "SP: subsidised, MRP: fixed maximum price"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T15:46:47+04:00",
      "nurDatum": false,
@@ -21120,13 +21234,118 @@
   {
    "id": "haushaltsschulden",
    "rubrik": "wirtschaft",
-   "titel": "Haushaltsschulden auf Mauritius bei 308 Milliarden Rupien",
-   "status": "archiv",
+   "titel": "Haushalte leihen sich mehr Geld, vor allem fürs Wohnen",
+   "status": "aktiv",
    "erstellt": "2026-12-14T08:00:00+04:00",
-   "aktualisiert": "2026-12-14T08:00:00+04:00",
+   "aktualisiert": "2026-12-31T05:00:00+04:00",
    "ort": "Mauritius",
-   "gewicht": 3,
+   "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-31T05:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Haushalte leihen sich mehr Geld, vor allem fürs Wohnen",
+     "text": "Die Menschen auf Mauritius nehmen mehr Kredite auf. Ende Oktober schuldeten private Haushalte den Banken 222,96 Milliarden Rupien. Ein Jahr zuvor waren es 197,1 Milliarden. Der größte Teil sind Wohnkredite mit 156,5 Milliarden Rupien.\n\nAuch das Bezahlen mit dem Handy nimmt stark zu. Im Oktober gab es rund 13 Millionen solcher Vorgänge über zusammen 44,6 Milliarden Rupien. Vor einem Jahr waren es 30,2 Milliarden. Die Zahlen stammen von der Bank of Mauritius.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/credit-aux-menages-et-paiements-mobiles-la-banque-de-maurice-dresse-un-etat-des-lieux/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les ménages empruntent davantage, surtout pour se loger",
+       "text": "Les Mauriciens empruntent davantage. Fin octobre, les ménages devaient 222,96 milliards de roupies aux banques, contre 197,1 milliards un an plus tôt. L’essentiel concerne le logement, avec 156,5 milliards de roupies.\n\nLes paiements par téléphone progressent aussi fortement. En octobre, environ 13 millions d’opérations ont été enregistrées, pour 44,6 milliards de roupies. Un an plus tôt, c’était 30,2 milliards. Ces chiffres viennent de la Banque de Maurice."
+      },
+      "en": {
+       "titel": "Households are borrowing more, mainly for housing",
+       "text": "People in Mauritius are borrowing more. At the end of October, households owed banks 222.96 billion rupees, up from 197.1 billion a year earlier. Most of this is home loans, at 156.5 billion rupees.\n\nMobile payments are also rising sharply. In October there were around 13 million transactions worth a total of 44.6 billion rupees. A year earlier it was 30.2 billion. The figures come from the Bank of Mauritius."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Haushalte auf Mauritius verschulden sich stärker bei den Banken. Ende Oktober waren es fast 223 Milliarden Rupien. Das meiste Geld fließt in Häuser und Wohnungen. Immer mehr Menschen bezahlen auch mit dem Handy. Zuvor hatte die Notenbank gemeldet, dass 19,1 Prozent der Einkommen in die Rückzahlung von Krediten gehen.",
+       "stichpunkte": [
+        "Wohnkredite: 156,5 Milliarden Rupien",
+        "Handy-Zahlungen: rund 13 Millionen im Oktober",
+        "Zahlen der Bank of Mauritius"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les ménages mauriciens s’endettent davantage auprès des banques. Fin octobre, le total approchait 223 milliards de roupies. La plus grande part va au logement. De plus en plus de gens paient aussi avec leur téléphone. Auparavant, la Banque centrale avait indiqué que 19,1 pour cent des revenus servaient à rembourser des crédits.",
+       "stichpunkte": [
+        "Crédits logement : 156,5 milliards de roupies",
+        "Paiements mobiles : 13 millions en octobre",
+        "Chiffres de la Banque de Maurice"
+       ]
+      },
+      "en": {
+       "sprechtext": "Households in Mauritius are taking on more debt with banks. At the end of October the total was almost 223 billion rupees. Most of the money goes into homes. More and more people are also paying by phone. Earlier, the central bank reported that 19.1 per cent of incomes goes towards repaying loans.",
+       "stichpunkte": [
+        "Home loans: 156.5 billion rupees",
+        "Mobile payments: about 13 million in October",
+        "Figures from the Bank of Mauritius"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "222,96 Mrd. Rs",
+       "fr": "Rs 222,96 mds",
+       "en": "Rs 222.96 bn"
+      },
+      "text": {
+       "de": "Bankkredite der Haushalte auf Mauritius Ende Oktober 2026",
+       "fr": "crédits bancaires des ménages mauriciens fin octobre 2026",
+       "en": "bank loans to households in Mauritius at end of October 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rupien",
+       "fr": "milliards de roupies",
+       "en": "billion rupees"
+      },
+      "titel": {
+       "de": "Bankkredite der Haushalte",
+       "fr": "Crédits bancaires des ménages",
+       "en": "Bank loans to households"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "222,96 Mrd. Rs",
+        "fr": "Rs 222,96 mds",
+        "en": "Rs 222.96 bn"
+       },
+       "text": {
+        "de": "Bankkredite der Haushalte auf Mauritius Ende Oktober 2026",
+        "fr": "crédits bancaires des ménages mauriciens fin octobre 2026",
+        "en": "bank loans to households in Mauritius at end of October 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 222.96,
+        "hervor": true,
+        "label": {
+         "de": "Oktober 2026",
+         "fr": "Octobre 2026",
+         "en": "October 2026"
+        }
+       },
+       {
+        "wert": 197.1,
+        "label": {
+         "de": "Oktober 2025",
+         "fr": "Octobre 2025",
+         "en": "October 2025"
+        }
+       }
+      ],
+      "quelle": "Bank of Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-14T08:00:00+04:00",
      "nurDatum": false,
@@ -25587,10 +25806,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-30T21:38:00+04:00",
-  "de": "In Teilen des Südens und Westens gibt es ab dem 4. Januar nur noch jeden zweiten Tag Wasser, jeweils sieben Stunden lang. Die Stauseen sind auf 38,5 Prozent gefallen. Auf Rodrigues haben viele Menschen Abschied von Serge Clair genommen.",
-  "fr": "Dans une partie du Sud et de l’Ouest, il n’y aura de l’eau qu’un jour sur deux dès le 4 janvier, pendant sept heures. Les réservoirs sont descendus à 38,5 %. À Rodrigues, beaucoup de monde a dit adieu à Serge Clair.",
-  "en": "In parts of the south and west, there will be water only every other day from 4 January, for seven hours at a time. Reservoirs have fallen to 38.5%. In Rodrigues, many people said farewell to Serge Clair."
+  "zeit": "2026-12-31T06:06:00+04:00",
+  "de": "Ab dem 4. Januar gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser. Die Haushalte auf Mauritius leihen sich mehr Geld, vor allem für Häuser und Wohnungen. Ab dem 2. Januar sind an der Küste bis zu 37 Grad möglich.",
+  "fr": "Dès le 4 janvier, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux. Les ménages mauriciens empruntent davantage, surtout pour se loger. Jusqu’à 37 °C sont possibles sur la côte dès le 2 janvier.",
+  "en": "From 4 January, parts of the south and west will have water only every other day. Households in Mauritius are borrowing more, mainly for homes. Up to 37°C is possible on the coast from 2 January."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
