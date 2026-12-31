@@ -1,8 +1,172 @@
 {
  "schema": 1,
- "stand": "2026-12-31T11:36:00+04:00",
- "laeufe": 205,
+ "stand": "2026-12-31T15:53:00+04:00",
+ "laeufe": 206,
  "topics": [
+  {
+   "id": "datenschutz-regeln-2027",
+   "rubrik": "wirtschaft",
+   "titel": "Datenschutz: Ab Neujahr neue Pflichten und Gebühren für Firmen",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T12:00:00+04:00",
+   "aktualisiert": "2026-12-31T12:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-31T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Datenschutz: Ab Neujahr neue Pflichten und Gebühren für Firmen",
+     "text": "Für Firmen und Behörden auf Mauritius gelten ab dem 1. Januar 2027 neue Regeln beim Datenschutz. Sie müssen einen Datenschutzbeauftragten benennen, den das Datenschutzamt geprüft hat. Die Anmeldung für die Schulung ist laut Amt jetzt im Internet möglich.\n\nAuch die Gebühren werden neu festgelegt. Wer Daten verarbeitet, muss sich registrieren. Das kostet 1.400 Rupien bei bis zu 5 Beschäftigten, 2.100 Rupien bei 6 bis 25 und 3.500 Rupien bei mehr als 25.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3488"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Protection des données : nouvelles règles et nouveaux tarifs au 1er janvier",
+       "text": "À Maurice, de nouvelles règles de protection des données s’appliquent aux entreprises et aux administrations dès le 1er janvier 2027. Elles doivent désigner un délégué à la protection des données certifié par le Data Protection Office. Selon ce dernier, l’inscription à la formation est ouverte en ligne.\n\nLes tarifs changent aussi. Ceux qui traitent des données doivent s’enregistrer. Cela coûte 1 400 roupies jusqu’à 5 employés, 2 100 roupies de 6 à 25 et 3 500 roupies au-delà de 25."
+      },
+      "en": {
+       "titel": "Data protection: new duties and fees for firms from New Year",
+       "text": "New data protection rules apply to companies and public bodies in Mauritius from 1 January 2027. They must appoint a data protection officer certified by the Data Protection Office. According to the office, registration for the training is now open online.\n\nThe fees are also being revised. Anyone who processes data must register. This costs 1,400 rupees for up to 5 employees, 2,100 rupees for 6 to 25 and 3,500 rupees for more than 25."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Firmen und Behörden auf Mauritius bekommen zum Jahreswechsel neue Pflichten beim Datenschutz. Sie müssen eine geprüfte Fachperson dafür benennen. Auch die Gebühren für die Registrierung werden neu festgelegt. Sie richten sich nach der Zahl der Beschäftigten. Das teilt das Datenschutzamt mit.",
+       "stichpunkte": [
+        "Gilt ab 1. Januar 2027",
+        "Geprüfter Datenschutzbeauftragter ist Pflicht",
+        "Anmeldung zur Schulung im Internet"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les entreprises et administrations mauriciennes ont de nouvelles obligations de protection des données dès le Nouvel An. Elles doivent désigner une personne certifiée. Les tarifs d’enregistrement changent aussi. Ils dépendent du nombre d’employés. C’est ce qu’annonce le Data Protection Office.",
+       "stichpunkte": [
+        "En vigueur le 1er janvier 2027",
+        "Délégué certifié obligatoire",
+        "Inscription à la formation en ligne"
+       ]
+      },
+      "en": {
+       "sprechtext": "Companies and public bodies in Mauritius face new data protection duties from the New Year. They must appoint a certified officer. Registration fees are also being revised. They depend on the number of employees. This was announced by the Data Protection Office.",
+       "stichpunkte": [
+        "In force from 1 January 2027",
+        "Certified data protection officer required",
+        "Training registration open online"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Rupien",
+       "fr": "roupies",
+       "en": "rupees"
+      },
+      "titel": {
+       "de": "Gebühr für die Registrierung ab 2027",
+       "fr": "Frais d’enregistrement dès 2027",
+       "en": "Registration fee from 2027"
+      },
+      "werte": [
+       {
+        "wert": 1400,
+        "label": {
+         "de": "bis 5 Beschäftigte",
+         "fr": "jusqu’à 5 employés",
+         "en": "up to 5 employees"
+        }
+       },
+       {
+        "wert": 2100,
+        "label": {
+         "de": "6 bis 25",
+         "fr": "6 à 25",
+         "en": "6 to 25"
+        }
+       },
+       {
+        "wert": 3500,
+        "hervor": true,
+        "label": {
+         "de": "mehr als 25",
+         "fr": "plus de 25",
+         "en": "more than 25"
+        }
+       }
+      ],
+      "quelle": "Data Protection Office"
+     }
+    }
+   ]
+  },
+  {
+   "id": "handyverbot-schulen",
+   "rubrik": "soziales",
+   "titel": "Handyverbot an Schulen: Lehrer sehen mehr Ruhe im Unterricht",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T14:43:41+04:00",
+   "aktualisiert": "2026-12-31T14:43:41+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2026-12-31T14:43:41+04:00",
+     "nurDatum": false,
+     "titel": "Handyverbot an Schulen: Lehrer sehen mehr Ruhe im Unterricht",
+     "text": "Das Handyverbot an den Schulen auf Mauritius kommt bei Lehrern gut an. Zwei Gewerkschaften berichten nach dem ersten Trimester von ruhigerem Unterricht. In den Pausen sprechen die Schüler wieder mehr miteinander. Auch Eltern und Schülervertreter äußern sich laut Bildungsministerium meist positiv.\n\nKritik gibt es an der Umsetzung, denn jede Schule macht es anders. Unklar ist auch, wer haftet, wenn ein eingesammeltes Handy verloren geht. Die Gewerkschaft GSSTU fordert für 2027 einheitliche Regeln. Das Ministerium arbeitet an Leitlinien für die Schulen.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612310284.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Téléphones interdits à l’école : plus de calme en classe",
+       "text": "À Maurice, l’interdiction du téléphone à l’école est bien accueillie par les enseignants. Après le premier trimestre, deux syndicats constatent des cours plus calmes. À la récréation, les élèves se parlent davantage. Selon le ministère de l’Éducation, les parents et les représentants des élèves sont aussi plutôt favorables.\n\nLes critiques portent sur l’application, car chaque école procède à sa manière. On ne sait pas non plus qui est responsable si un téléphone confisqué est perdu. Le syndicat GSSTU demande des règles communes pour 2027. Le ministère prépare des consignes pour les écoles."
+      },
+      "en": {
+       "titel": "School phone ban: teachers report calmer classrooms",
+       "text": "The phone ban in schools in Mauritius is going down well with teachers. After the first term, two unions report calmer lessons. Pupils are talking to each other more during breaks. According to the education ministry, parents and pupil representatives are mostly positive too.\n\nThere is criticism of how it is applied, as every school does it differently. It is also unclear who is liable if a confiscated phone is lost. The GSSTU union wants uniform rules for 2027. The ministry is working on guidelines for schools."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "An den Schulen auf Mauritius bringt das Handyverbot mehr Ruhe in den Unterricht. Das berichten zwei Lehrergewerkschaften nach dem ersten Trimester. Jede Schule setzt das Verbot aber anders um. Deshalb fordert eine Gewerkschaft klare Regeln für 2027. Das Ministerium arbeitet daran.",
+       "stichpunkte": [
+        "Schüler sind aufmerksamer",
+        "In den Pausen wird wieder mehr geredet",
+        "Offen: Wer haftet für verlorene Handys?",
+        "Ministerium arbeitet an Leitlinien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans les écoles mauriciennes, l’interdiction du téléphone apporte plus de calme en classe. C’est ce que disent deux syndicats d’enseignants après le premier trimestre. Mais chaque école l’applique à sa façon. Un syndicat demande donc des règles claires pour 2027. Le ministère y travaille.",
+       "stichpunkte": [
+        "Des élèves plus attentifs",
+        "Plus d’échanges à la récréation",
+        "Qui est responsable d’un téléphone perdu ?",
+        "Le ministère prépare des consignes"
+       ]
+      },
+      "en": {
+       "sprechtext": "In schools in Mauritius, the phone ban is bringing more calm to lessons. That is what two teachers’ unions say after the first term. But every school applies the ban differently. One union is therefore calling for clear rules for 2027. The ministry is working on them.",
+       "stichpunkte": [
+        "Pupils are more attentive",
+        "More conversation during breaks",
+        "Open question: who is liable for lost phones?",
+        "Ministry is working on guidelines"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "beach-volley-flic-en-flac",
    "rubrik": "sport",
@@ -258,13 +422,76 @@
   {
    "id": "lebensmittel-hitze-silvester-2026",
    "rubrik": "alltag",
-   "titel": "Silvester bei Hitze: So bleibt das Essen sicher",
+   "titel": "Port-Louis: Kontrolleure prüfen Restaurants und Supermärkte",
    "status": "aktiv",
    "erstellt": "2026-12-30T16:00:00+04:00",
-   "aktualisiert": "2026-12-30T16:00:00+04:00",
-   "ort": "Mauritius",
+   "aktualisiert": "2026-12-31T14:43:06+04:00",
+   "ort": "Port-Louis",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2026-12-31T14:43:06+04:00",
+     "nurDatum": false,
+     "titel": "Port-Louis: Kontrolleure prüfen Restaurants und Supermärkte",
+     "text": "Am Silvestertag haben Kontrolleure Restaurants, Alouda-Stände und Supermärkte in Port-Louis überprüft. Sie kamen unangemeldet, schauten in die Küchen und kontrollierten das Haltbarkeitsdatum von Lebensmitteln.\n\nNach Angaben des Gesundheitsamts gab es in der Hauptstadt 2026 insgesamt 383 Lebensmittelkontrollen. 94 Betriebe wurden aufgefordert, Mängel zu beheben. Dazu kamen Kontrollen in 72 Schulkantinen. Im Dezember fanden wegen der Feiertage 54 zusätzliche Einsätze statt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/inspection-alimentaire-des-controles-renforces-dans-plusieurs-commerces-de-port-louis"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Port-Louis : restaurants et supermarchés contrôlés",
+       "text": "Le 31 décembre, des inspecteurs ont contrôlé des restaurants, des marchands d’alouda et des supermarchés à Port-Louis. Venus à l’improviste, ils ont visité les cuisines et vérifié les dates de péremption.\n\nSelon le bureau sanitaire, 383 inspections alimentaires ont eu lieu dans la capitale en 2026. À 94 reprises, il a été demandé de corriger des manquements. En outre, 72 cantines scolaires ont été contrôlées. En décembre, 54 opérations spéciales ont été menées en raison des fêtes."
+      },
+      "en": {
+       "titel": "Port-Louis: inspectors check restaurants and supermarkets",
+       "text": "On New Year’s Eve, inspectors checked restaurants, alouda stalls and supermarkets in Port-Louis. They came unannounced, looked into kitchens and checked the expiry dates of food.\n\nAccording to the health office, there were 383 food inspections in the capital in 2026. On 94 occasions, businesses were told to correct shortcomings. In addition, 72 school canteens were checked. In December there were 54 special operations because of the festive season."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Port-Louis haben Kontrolleure am Silvestertag Restaurants und Supermärkte geprüft. Sie schauten in die Küchen und auf das Haltbarkeitsdatum. Im ganzen Jahr gab es dort 383 solche Kontrollen. 94 Mal mussten Mängel behoben werden. Zuvor gab es Tipps, wie das Festessen bei Hitze sicher bleibt.",
+       "stichpunkte": [
+        "Unangemeldete Kontrollen am 31. Dezember",
+        "2026: 383 Kontrollen, 94 Mal Mängel",
+        "Auch 72 Schulkantinen geprüft",
+        "54 zusätzliche Einsätze im Dezember"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Port-Louis, des inspecteurs ont contrôlé des restaurants et des supermarchés le 31 décembre. Ils ont visité les cuisines et vérifié les dates de péremption. Sur l’année, il y a eu 383 inspections. À 94 reprises, des manquements ont dû être corrigés. Auparavant, des conseils avaient été donnés pour les repas de fête par forte chaleur.",
+       "stichpunkte": [
+        "Contrôles surprises le 31 décembre",
+        "2026 : 383 inspections, 94 avis de correction",
+        "72 cantines scolaires contrôlées",
+        "54 opérations spéciales en décembre"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Port-Louis, inspectors checked restaurants and supermarkets on New Year’s Eve. They looked into kitchens and at expiry dates. Over the whole year there were 383 such inspections. On 94 occasions, shortcomings had to be corrected. Earlier, tips were given on keeping festive food safe in the heat.",
+       "stichpunkte": [
+        "Unannounced checks on 31 December",
+        "2026: 383 inspections, 94 improvement notices",
+        "72 school canteens also checked",
+        "54 special operations in December"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "383",
+       "fr": "383",
+       "en": "383"
+      },
+      "text": {
+       "de": "Lebensmittelkontrollen gab es 2026 in Port-Louis",
+       "fr": "inspections alimentaires à Port-Louis en 2026",
+       "en": "food inspections took place in Port-Louis in 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T16:00:00+04:00",
      "nurDatum": false,
@@ -2096,7 +2323,7 @@
    "id": "hochwasser-vorsorge-2026",
    "rubrik": "umwelt",
    "titel": "Vor der Regenzeit: Behörde ruft zu sauberen Abflüssen auf",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T12:10:03+04:00",
    "aktualisiert": "2026-12-28T12:10:03+04:00",
    "ort": "Mauritius",
@@ -2156,7 +2383,7 @@
    "id": "dengue-studie-2026",
    "rubrik": "soziales",
    "titel": "Dengue auf Mauritius: Warme Nächte und Regen erhöhen das Risiko",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T15:00:00+04:00",
    "aktualisiert": "2026-12-28T15:00:00+04:00",
    "ort": "Mauritius",
@@ -2414,7 +2641,7 @@
    "id": "sozialpaket-ngo-2026",
    "rubrik": "soziales",
    "titel": "Sozialpaket: Bericht mit Vorschlägen von Hilfsorganisationen geht ans Kabinett",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T13:00:00+04:00",
    "aktualisiert": "2026-12-28T13:00:00+04:00",
    "ort": "Mauritius",
@@ -2474,7 +2701,7 @@
    "id": "kuestenschutz-strategie-2027",
    "rubrik": "umwelt",
    "titel": "Küstenschutz: Frankreich und EU unterstützen Mauritius mit 2,3 Millionen Euro",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T14:30:00+04:00",
    "aktualisiert": "2026-12-28T14:30:00+04:00",
    "ort": "Mauritius",
@@ -2550,7 +2777,7 @@
    "id": "operationen-warteliste-2025",
    "rubrik": "soziales",
    "titel": "Mehr Patienten warten auf Operation, während OP-Termine ungenutzt bleiben",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T12:30:00+04:00",
    "aktualisiert": "2026-12-28T12:30:00+04:00",
    "ort": "Mauritius",
@@ -10887,41 +11114,6 @@
    ]
   },
   {
-   "id": "cannabis-flughafen",
-   "aktualisiert": "2026-11-01T12:00:00+04:00",
-   "erstellt": "2026-11-01T12:00:00+04:00",
-   "rubrik": "justiz",
-   "status": "archiv",
-   "titel": "76 kg Cannabis am Flughafen",
-   "updates": [
-    {
-     "i18n": {
-      "en": {
-       "text": "Three Malaysian nationals were arrested after the find at the airport.",
-       "titel": "76 kg of cannabis at the airport",
-       "zeitText": "date unclear"
-      },
-      "fr": {
-       "text": "Trois ressortissants malaisiens ont été arrêtés après la découverte à l'aéroport.",
-       "titel": "76 kg de cannabis à l'aéroport",
-       "zeitText": "date incertaine"
-      }
-     },
-     "nurDatum": true,
-     "quellen": [
-      {
-       "name": "MauritiusNews",
-       "url": "https://mauritius-news.com/"
-      }
-     ],
-     "text": "Drei Malaysier wurden nach dem Fund am Flughafen festgenommen.",
-     "titel": "76 kg Cannabis am Flughafen",
-     "zeit": "2026-11-01T12:00:00+04:00",
-     "zeitText": "Datum unklar"
-    }
-   ]
-  },
-  {
    "id": "chagos",
    "aktualisiert": "2026-12-29T14:30:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
@@ -15995,8 +16187,7 @@
    "topSeit": "2026-12-30T21:38:00+04:00",
    "dossier": "wasserversorgung",
    "gewicht": 5,
-   "ort": "Mauritius",
-   "top": true
+   "ort": "Mauritius"
   },
   {
    "id": "wirtschaftsstandort",
@@ -16054,12 +16245,60 @@
   },
   {
    "id": "world-knits",
-   "aktualisiert": "2026-12-30T07:41:35+04:00",
+   "aktualisiert": "2026-12-31T12:42:32+04:00",
    "erstellt": "2026-11-13T12:00:00+04:00",
    "rubrik": "soziales",
    "status": "aktiv",
-   "titel": "World Knits: Polizei will heute über Spendensammlung entscheiden",
+   "titel": "World Knits: Polizei erlaubt die Spendensammlung",
    "updates": [
+    {
+     "zeit": "2026-12-31T12:42:32+04:00",
+     "nurDatum": false,
+     "titel": "World Knits: Polizei erlaubt die Spendensammlung",
+     "text": "Für die Beschäftigten von World Knits darf jetzt offiziell Geld gesammelt werden. Die Polizei hat die Genehmigung erteilt. Die Beschäftigten haben seit sechs Monaten keinen Lohn bekommen.\n\nDie Gewerkschaft lobt das schnelle Verfahren. Es dauerte weniger als eine Woche statt der erwarteten zwei bis drei Wochen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/world-knits-feu-vert-de-la-police-pour-une-collecte-de-fonds-en-faveur-des-employes"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "World Knits : la police autorise la collecte de fonds",
+       "text": "La collecte de fonds pour les employés de World Knits est désormais officielle. La police a donné son autorisation. Les employés n’ont pas reçu de salaire depuis six mois.\n\nLe syndicat salue la rapidité de la procédure. Elle a pris moins d’une semaine, au lieu des deux à trois semaines prévues."
+      },
+      "en": {
+       "titel": "World Knits: police approve the fundraising",
+       "text": "Money may now officially be collected for the employees of World Knits. Police have granted permission. The employees have not been paid for six months.\n\nThe union praises the speed of the process. It took less than a week instead of the expected two to three weeks."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei hat die Spendensammlung für die Beschäftigten von World Knits erlaubt. Sie warten seit sechs Monaten auf ihren Lohn. Die Genehmigung kam schneller als gedacht. Zuvor waren schon mehr als 1 Million Rupien zusammengekommen.",
+       "stichpunkte": [
+        "Polizei genehmigt die Sammlung",
+        "Seit 6 Monaten kein Lohn",
+        "Genehmigung in weniger als 1 Woche"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police a autorisé la collecte de fonds pour les employés de World Knits. Ils attendent leur salaire depuis six mois. L’autorisation est arrivée plus vite que prévu. Auparavant, plus de 1 million de roupies avaient déjà été réunies.",
+       "stichpunkte": [
+        "La police autorise la collecte",
+        "Pas de salaire depuis 6 mois",
+        "Autorisation en moins d’une semaine"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police have approved the fundraising for the employees of World Knits. They have been waiting for their wages for six months. Permission came sooner than expected. Earlier, more than 1 million rupees had already been raised.",
+       "stichpunkte": [
+        "Police approve the collection",
+        "No wages for 6 months",
+        "Permission granted in under a week"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T07:41:35+04:00",
      "nurDatum": false,
@@ -21627,7 +21866,8 @@
       "quelle": "MES (laut newsmoris)"
      }
     }
-   ]
+   ],
+   "dossier": "pruefungsergebnisse"
   },
   {
    "id": "amiante-ex-cha",
@@ -23781,7 +24021,7 @@
    "id": "cyber-task-force",
    "rubrik": "politik",
    "titel": "Cyberangriffe: Regierung gibt Betreibern wichtiger Netze neue Vorgaben",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-18T12:00:00+04:00",
    "aktualisiert": "2026-12-28T12:00:00+04:00",
    "ort": "Mauritius",
@@ -23891,13 +24131,84 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Silvester: bis 36 Grad an der Küste, raues Meer",
+   "titel": "Wetterdienst mahnt zur Vorsicht: bis zu 37 Grad über Neujahr",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-31T06:30:11+04:00",
+   "aktualisiert": "2026-12-31T13:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-31T13:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Wetterdienst mahnt zur Vorsicht: bis zu 37 Grad über Neujahr",
+     "text": "Der Wetterdienst hat am 31. Dezember eine Sondermitteilung zur Hitze herausgegeben. Es wird rund 4 Grad heißer als üblich, an der Küste sind bis zu 37 Grad möglich. ION News nennt dafür die Tage bis zum 2. Januar, Défi Media die Zeit ab dem 2. Januar. Dann sind nachmittags und abends auch Schauer möglich.\n\nEin Arzt rät, viel zu trinken und zwischen 10 und 16 Uhr die Sonne zu meiden. Kinder dürfen nie im Auto bleiben. Verwirrtheit, Krämpfe oder Ohnmacht können ein Hitzschlag sein: dann sofort die 114 anrufen und den Menschen kühlen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/nouvel-sous-une-chaleur-intense-jusqua-37-degc-prevus"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/forte-chaleur-4-degres-celsius-de-plus-a-partir-de-ce-jeudi-jusquau-2-janvier/"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/dr-h-shibchurn-un-coup-de-chaleur-peut-tuer-en-quelques-heures"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La météo appelle à la prudence : jusqu’à 37 °C au Nouvel An",
+       "text": "La station météo a publié le 31 décembre un communiqué spécial sur la chaleur. Il fera environ 4 °C de plus que la normale, avec jusqu’à 37 °C possibles sur la côte. ION News parle des jours jusqu’au 2 janvier, Défi Media de la période à partir du 2 janvier. Des averses sont alors possibles l’après-midi et le soir.\n\nUn médecin conseille de boire beaucoup et d’éviter le soleil entre 10 h et 16 h. Il ne faut jamais laisser un enfant dans une voiture. Confusion, convulsions ou perte de connaissance peuvent signaler un coup de chaleur : il faut appeler le 114 et rafraîchir la personne."
+      },
+      "en": {
+       "titel": "Forecasters urge caution: up to 37°C over New Year",
+       "text": "The weather service issued a special notice about the heat on 31 December. It will be about 4°C hotter than normal, with up to 37°C possible on the coast. ION News refers to the days up to 2 January, Défi Media to the period from 2 January. Showers are then also possible in the afternoon and evening.\n\nA doctor advises drinking plenty and avoiding the sun between 10 am and 4 pm. Children must never be left in a car. Confusion, convulsions or fainting can be signs of heatstroke: call 114 at once and cool the person down."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Über Neujahr wird es auf Mauritius noch heißer. Der Wetterdienst rechnet mit bis zu 37 Grad an der Küste und ruft zur Vorsicht auf. Ein Arzt rät, viel zu trinken und die Mittagssonne zu meiden. Wer verwirrt ist oder ohnmächtig wird, braucht sofort Hilfe unter der Nummer 114. Zuvor waren für Silvester bis zu 36 Grad gemeldet worden.",
+       "stichpunkte": [
+        "Rund 4 Grad heißer als üblich",
+        "Sonne von 10 bis 16 Uhr meiden, viel trinken",
+        "Kinder nie im Auto lassen",
+        "Verdacht auf Hitzschlag: 114 anrufen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Il fera encore plus chaud à Maurice pour le Nouvel An. La météo prévoit jusqu’à 37 degrés sur la côte et appelle à la prudence. Un médecin conseille de boire beaucoup et d’éviter le soleil de midi. Une personne confuse ou inconsciente a besoin d’aide immédiate, au numéro 114. Auparavant, jusqu’à 36 degrés avaient été annoncés pour le 31 décembre.",
+       "stichpunkte": [
+        "Environ 4 °C de plus que la normale",
+        "Éviter le soleil de 10 h à 16 h, boire beaucoup",
+        "Ne jamais laisser un enfant dans une voiture",
+        "Coup de chaleur : appeler le 114"
+       ]
+      },
+      "en": {
+       "sprechtext": "It will get even hotter in Mauritius over the New Year. Forecasters expect up to 37 degrees on the coast and are urging caution. A doctor advises drinking plenty and avoiding the midday sun. Anyone who is confused or faints needs help at once, on 114. Earlier, up to 36 degrees had been forecast for New Year’s Eve.",
+       "stichpunkte": [
+        "About 4°C hotter than normal",
+        "Avoid the sun from 10 am to 4 pm, drink plenty",
+        "Never leave children in a car",
+        "Suspected heatstroke: call 114"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37 °C",
+       "fr": "37 °C",
+       "en": "37°C"
+      },
+      "text": {
+       "de": "an der Küste von Mauritius über Neujahr 2027 möglich",
+       "fr": "possibles sur la côte mauricienne au Nouvel An 2027",
+       "en": "possible on the coast of Mauritius over New Year 2027"
+      }
+     }
+    },
     {
      "zeit": "2026-12-31T06:30:11+04:00",
      "nurDatum": false,
@@ -25159,7 +25470,10 @@
       }
      }
     }
-   ]
+   ],
+   "top": true,
+   "warTop": true,
+   "topSeit": "2026-12-31T15:53:00+04:00"
   },
   {
    "id": "kultur-jahresabschluesse",
@@ -26331,10 +26645,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-31T11:36:00+04:00",
-  "de": "Auf den Straßen von Mauritius starben 2026 vor allem Motorradfahrer und Fußgänger. Zwei Stauseen nähern sich der kritischen Marke von 20 Prozent. Die Ergebnisse der PSAC-Nachprüfung kommen am 6. Januar.",
-  "fr": "En 2026, les routes mauriciennes ont surtout tué des motocyclistes et des piétons. Deux réservoirs se rapprochent du seuil critique de 20 %. Les résultats du rattrapage du PSAC sont attendus le 6 janvier.",
-  "en": "In 2026, most of those killed on the roads of Mauritius were motorcyclists and pedestrians. Two reservoirs are nearing the critical 20% mark. PSAC resit results are due on 6 January."
+  "zeit": "2026-12-31T15:53:00+04:00",
+  "de": "Der Wetterdienst mahnt wegen großer Hitze über Neujahr zur Vorsicht, an der Küste sind bis zu 37 Grad möglich. Zwei Stauseen nähern sich der kritischen Marke von 20 Prozent. Für die Beschäftigten von World Knits darf jetzt offiziell gesammelt werden.",
+  "fr": "La météo appelle à la prudence face à la forte chaleur du Nouvel An, avec jusqu’à 37 °C possibles sur la côte. Deux réservoirs se rapprochent du seuil critique de 20 %. La collecte pour les employés de World Knits est désormais autorisée.",
+  "en": "Forecasters are urging caution over the New Year heat, with up to 37°C possible on the coast. Two reservoirs are nearing the critical 20% mark. Fundraising for the employees of World Knits is now officially allowed."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
