@@ -6418,5 +6418,17 @@
    }
   }
  ],
- "vorschlaege": []
+ "vorschlaege": [
+  {
+   "id": "pruefungsergebnisse",
+   "titel": "Schulprüfungen und Ergebnisse",
+   "rubrik": "soziales",
+   "grund": "PSAC, SC und HSC kehren jedes Jahr wieder und betreffen viele Familien; die Ergebnisse der PSAC-Nachprüfung kommen am 6. Januar 2027.",
+   "themen": [
+    "psac-2026"
+   ],
+   "rhythmus": "jaehrlich",
+   "vorgeschlagen": "2026-12-31T11:40:00+04:00"
+  }
+ ]
 }
