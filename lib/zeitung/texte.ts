@@ -133,7 +133,7 @@ const de: OberflaechenTexte = {
   leer: 'Noch keine Meldungen. Die erste Ausgabe erscheint beim nächsten automatischen Lauf.',
   fussnoten: [
     'Gazet Morisyen wird dreimal täglich automatisch aktualisiert. Jede Karte ist ein Thema: Sie sehen zuerst die neueste Meldung, ältere Stände liegen links davon. Sie erreichen sie durch Wischen oder mit dem Pfeil ‹. Themen, deren letzte Meldung von einem Vortag stammt, sind zugeklappt.',
-    'Die Texte sind automatisch erstellte, eigene Zusammenfassungen ohne Gewähr. Details stehen in den verlinkten Originalen. Themen ohne neue Meldung seit 3 Tagen wandern ins Archiv und werden nach 60 Tagen gelöscht.',
+    'Die Texte sind automatisch erstellte, eigene Zusammenfassungen ohne Gewähr. Details stehen in den verlinkten Originalen. Themen ohne neue Meldung seit 3 Tagen wandern ins Archiv und verschwinden nach 60 Tagen von der Startseite.',
   ],
   impressum: 'Impressum',
   datenschutz: 'Datenschutz',
@@ -233,7 +233,7 @@ const fr: OberflaechenTexte = {
   leer: "Pas encore d'articles. La première édition paraîtra lors de la prochaine mise à jour automatique.",
   fussnoten: [
     "Gazet Morisyen est mise à jour automatiquement trois fois par jour. Chaque carte est un sujet : vous voyez d'abord l'article le plus récent, les versions précédentes se trouvent à gauche. Faites glisser ou utilisez la flèche ‹. Les sujets dont le dernier article date d'un jour précédent sont repliés.",
-    'Les textes sont des résumés propres, générés automatiquement et sans garantie. Les détails figurent dans les originaux en lien. Les sujets sans nouvel article depuis 3 jours passent aux archives et sont supprimés après 60 jours.',
+    'Les textes sont des résumés propres, générés automatiquement et sans garantie. Les détails figurent dans les originaux en lien. Les sujets sans nouvel article depuis 3 jours passent aux archives et quittent la page d’accueil après 60 jours.',
   ],
   impressum: 'Mentions légales',
   datenschutz: 'Confidentialité',
@@ -333,7 +333,7 @@ const en: OberflaechenTexte = {
   leer: 'No reports yet. The first edition will appear at the next automatic update.',
   fussnoten: [
     'Gazet Morisyen updates automatically three times a day. Each card is a story: you see the newest report first, earlier updates sit to its left. Swipe or use the ‹ arrow to reach them. Stories whose latest report is from a previous day are collapsed.',
-    'The texts are our own automatically generated summaries, without guarantee. Details are in the linked originals. Stories with no new report for 3 days move to the archive and are deleted after 60 days.',
+    'The texts are our own automatically generated summaries, without guarantee. Details are in the linked originals. Stories with no new report for 3 days move to the archive and leave the home page after 60 days.',
   ],
   impressum: 'Legal notice',
   datenschutz: 'Privacy',

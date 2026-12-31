@@ -7,6 +7,7 @@
 
 import { RUBRIK_IDS } from './types';
 import type {
+  ArchivVerweis,
   Dossier,
   DossierAkteur,
   DossierBild,
@@ -140,7 +141,7 @@ function istRubrik(wert: unknown): wert is RubrikId {
   return typeof wert === 'string' && (RUBRIK_IDS as readonly string[]).includes(wert);
 }
 
-function parseThema(wert: unknown): Thema | undefined {
+export function parseThema(wert: unknown): Thema | undefined {
   if (!istObjekt(wert) || !istRubrik(wert.rubrik)) return undefined;
   const id = text(wert.id);
   const updates = Array.isArray(wert.updates)
@@ -257,6 +258,19 @@ export function parseZeitungDaten(roh: unknown): ZeitungDaten {
     videos,
   };
 }
+
+/** Verzeichnis der Themen, die nicht mehr in daten.json stehen (archiv/index.json). */
+export function parseArchivListe(roh: unknown): ArchivVerweis[] {
+  if (!istObjekt(roh) || !Array.isArray(roh.themen)) return [];
+  return roh.themen.flatMap((t): ArchivVerweis[] => {
+    if (!istObjekt(t) || !istGueltigeZeit(t.aktualisiert)) return [];
+    const id = text(t.id);
+    return id && THEMA_ID.test(id) ? [{ id, aktualisiert: t.aktualisiert }] : [];
+  });
+}
+
+/** Nur solche Kennungen werden als Dateiname im Archiv gesucht. */
+export const THEMA_ID = /^[a-z0-9][a-z0-9-]{0,80}$/;
 
 // ----------------------------------------------------------------- Dossiers
 

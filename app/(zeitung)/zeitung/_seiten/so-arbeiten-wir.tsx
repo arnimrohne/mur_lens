@@ -115,8 +115,8 @@ function Deutsch() {
 
       <h2>Aktualität und Archiv</h2>
       <p>
-        Themen ohne neue Meldung seit drei Tagen wandern ins Archiv, nach 60 Tagen werden sie gelöscht. Jede Meldung
-        trägt das Datum, an dem sie erschienen ist.
+        Themen ohne neue Meldung seit drei Tagen wandern ins Archiv. Nach 60 Tagen verschwinden sie von der
+        Startseite, bleiben aber unter ihrer Adresse lesbar. Jede Meldung trägt das Datum, an dem sie erschienen ist.
       </p>
 
       <h2>Fehler melden</h2>
@@ -202,8 +202,8 @@ function Franzoesisch() {
 
       <h2>Actualité et archives</h2>
       <p>
-        Les thèmes sans nouvelle brève depuis trois jours passent aux archives et sont supprimés au bout de 60 jours.
-        Chaque brève porte sa date de publication.
+        Les thèmes sans nouvelle brève depuis trois jours passent aux archives. Au bout de 60 jours, ils quittent
+        la page d’accueil mais restent lisibles à leur adresse. Chaque brève porte sa date de publication.
       </p>
 
       <h2>Signaler une erreur</h2>
@@ -286,8 +286,8 @@ function Englisch() {
 
       <h2>Timeliness and archive</h2>
       <p>
-        Topics with no new story for three days move to the archive and are deleted after 60 days. Every story
-        carries the date it was published.
+        Topics with no new story for three days move to the archive. After 60 days they leave the home page
+        but can still be read at their address. Every story carries the date it was published.
       </p>
 
       <h2>Report an error</h2>
