@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-31T06:06:00+04:00",
- "laeufe": 203,
+ "stand": "2026-12-31T09:37:00+04:00",
+ "laeufe": 204,
  "topics": [
+  {
+   "id": "fuehrerschein-betrug-grand-baie",
+   "rubrik": "justiz",
+   "titel": "Führerschein gegen Geld versprochen: Taxifahrer in Haft",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T08:45:00+04:00",
+   "aktualisiert": "2026-12-31T08:45:00+04:00",
+   "ort": "Grand-Baie",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-31T08:45:00+04:00",
+     "nurDatum": false,
+     "titel": "Führerschein gegen Geld versprochen: Taxifahrer in Haft",
+     "text": "Ein Taxifahrer aus Grand-Baie sitzt wegen Betrugsverdachts in Haft. Er soll einem 18-Jährigen einen Führerschein über angebliche Kontakte zur Polizei versprochen haben. Der junge Mann überwies nach eigenen Angaben rund 250.000 Rupien in einem Monat. Er sagt, ihm sei mit Gefängnis gedroht worden.\n\nDie Polizei ermittelt in zwei weiteren Fällen. Dabei geht es um Geld für ein Auto und für ein Handy. Der 52-Jährige kam am Mittwoch vor das Gericht in Pamplemousses. Ein Urteil gibt es noch nicht.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/grand-baie-un-chauffeur-de-taxi-soupconne-davoir-escroque-trois-personnes"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Permis promis contre de l’argent : un taximan en cellule",
+       "text": "Un chauffeur de taxi de Grand-Baie est en cellule, soupçonné d’escroquerie. Il aurait promis un permis de conduire à un jeune de 18 ans grâce à de prétendus contacts dans la police. Le jeune homme dit avoir versé environ 250 000 roupies en un mois. Il affirme avoir été menacé de prison.\n\nLa police enquête sur deux autres affaires. Il s’agit d’argent remis pour une voiture et pour un téléphone. L’homme de 52 ans a comparu mercredi devant le tribunal de Pamplemousses. Il n’a pas encore été jugé."
+      },
+      "en": {
+       "titel": "Driving licence promised for cash: taxi driver in custody",
+       "text": "A taxi driver from Grand-Baie is in custody on suspicion of fraud. He is alleged to have promised an 18-year-old a driving licence through supposed contacts in the police. The young man says he transferred around 250,000 rupees within a month. He says he was threatened with prison.\n\nPolice are investigating two other cases. They involve money for a car and for a mobile phone. The 52-year-old appeared before the court in Pamplemousses on Wednesday. There has been no verdict yet."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Grand-Baie ist ein Taxifahrer unter Betrugsverdacht festgenommen worden. Er soll einem 18-Jährigen einen Führerschein gegen Geld versprochen haben. Der junge Mann zahlte nach eigenen Angaben rund 250.000 Rupien. Zwei weitere Fälle werden geprüft. Ein Urteil gibt es noch nicht.",
+       "stichpunkte": [
+        "Rund 250.000 Rupien für einen Führerschein",
+        "18-Jähriger berichtet von Drohungen",
+        "Zwei weitere Fälle: ein Auto und ein Handy",
+        "Verdächtiger bleibt in Haft"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Grand-Baie, un chauffeur de taxi a été arrêté pour escroquerie présumée. Il aurait promis un permis de conduire contre de l’argent à un jeune de 18 ans. Celui-ci dit avoir payé environ 250 000 roupies. Deux autres affaires sont examinées. Il n’y a pas encore de jugement.",
+       "stichpunkte": [
+        "Environ 250 000 roupies pour un permis",
+        "Le jeune de 18 ans parle de menaces",
+        "Deux autres affaires : voiture et téléphone",
+        "Le suspect reste en cellule"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Grand-Baie, a taxi driver has been arrested on suspicion of fraud. He is alleged to have promised an 18-year-old a driving licence in return for money. The young man says he paid around 250,000 rupees. Two other cases are being examined. There has been no verdict yet.",
+       "stichpunkte": [
+        "Around 250,000 rupees for a licence",
+        "18-year-old reports threats",
+        "Two other cases: a car and a phone",
+        "Suspect remains in custody"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "schulbegleiter-mangel-2026",
    "rubrik": "soziales",
@@ -2731,7 +2794,7 @@
    "id": "kreol-im-parlament",
    "rubrik": "politik",
    "titel": "Kreol im Parlament: Partei Lalit wirbt auch für Bhojpuri",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T07:00:00+04:00",
    "aktualisiert": "2026-12-28T07:00:00+04:00",
    "ort": "Port-Louis",
@@ -6061,13 +6124,64 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Silvester: Polizei kontrolliert auch tagsüber auf Alkohol",
+   "titel": "Fünf Tage Kontrollen: 34 Fahrer mit Alkohol, 10 mit Drogen",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-29T11:00:00+04:00",
+   "aktualisiert": "2026-12-31T06:21:40+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-31T06:21:40+04:00",
+     "nurDatum": false,
+     "titel": "Fünf Tage Kontrollen: 34 Fahrer mit Alkohol, 10 mit Drogen",
+     "text": "Die Polizei hat vom 25. bis zum 29. Dezember 13.895 Fahrzeuge auf Mauritius kontrolliert. Bei 34 Fahrern fiel der Alkoholtest positiv aus, bei zehn weiteren der Drogentest. 306-mal war jemand zu schnell unterwegs.\n\nDie meisten Alkoholfälle gab es am ersten Weihnachtstag, nämlich 18. Auch über den Jahreswechsel wird kontrolliert, nachts und am Tag.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/controles-routiers-en-cinq-jours-34-conducteurs-positifs-lalcool-et-10-la-drogue"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Cinq jours de contrôles : 34 cas d’alcool, 10 de drogue",
+       "text": "Du 25 au 29 décembre, la police a contrôlé 13 895 véhicules à Maurice. L’alcootest était positif pour 34 conducteurs, et le test de drogue pour dix autres. En outre, 306 excès de vitesse ont été relevés.\n\nC’est le jour de Noël qu’il y a eu le plus de cas d’alcool, avec 18 conducteurs. Les contrôles continuent pour le Nouvel An, la nuit comme en journée."
+      },
+      "en": {
+       "titel": "Five days of checks: 34 drivers over alcohol, 10 over drugs",
+       "text": "From 25 to 29 December, police checked 13,895 vehicles in Mauritius. Alcohol tests were positive for 34 drivers, and drug tests for ten others. There were also 306 speeding offences.\n\nMost of the alcohol cases, 18 in all, were on Christmas Day. Checks continue over the New Year, both at night and during the day."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius hat an fünf Tagen fast 14.000 Fahrzeuge kontrolliert. 34 Fahrer hatten Alkohol getrunken, zehn weitere Drogen genommen. Mehr als 300 waren zu schnell. Zuvor hatte die Polizei angekündigt, an Silvester auch tagsüber auf Alkohol zu testen.",
+       "stichpunkte": [
+        "13.895 Fahrzeuge vom 25. bis 29. Dezember",
+        "34 Alkoholfälle, davon 18 am 25. Dezember",
+        "10 Fahrer positiv auf Drogen getestet",
+        "306-mal zu schnell gefahren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "En cinq jours, la police mauricienne a contrôlé près de 14 000 véhicules. L’alcootest était positif pour 34 conducteurs, le test de drogue pour dix autres. Plus de 300 excès de vitesse ont été relevés. Auparavant, la police avait annoncé des tests d’alcoolémie aussi en journée pour le Nouvel An.",
+       "stichpunkte": [
+        "13 895 véhicules du 25 au 29 décembre",
+        "34 cas d’alcool, dont 18 le 25 décembre",
+        "10 conducteurs positifs à la drogue",
+        "306 excès de vitesse"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius checked almost 14,000 vehicles in five days. Alcohol tests were positive for 34 drivers, drug tests for ten others. There were more than 300 speeding offences. Earlier, police had announced alcohol tests during the day as well for New Year’s Eve.",
+       "stichpunkte": [
+        "13,895 vehicles from 25 to 29 December",
+        "34 alcohol cases, 18 of them on 25 December",
+        "10 drivers tested positive for drugs",
+        "306 speeding offences"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T11:00:00+04:00",
      "nurDatum": false,
@@ -14060,12 +14174,136 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-30T18:04:35+04:00",
+   "aktualisiert": "2026-12-31T06:33:30+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Ab 4. Januar: In Teilen des Südens und Westens Wasser nur jeden zweiten Tag",
+   "titel": "Zwei Stauseen nähern sich der kritischen Marke von 20 Prozent",
    "updates": [
+    {
+     "zeit": "2026-12-31T06:33:30+04:00",
+     "nurDatum": false,
+     "titel": "Zwei Stauseen nähern sich der kritischen Marke von 20 Prozent",
+     "text": "Zwei Stauseen auf Mauritius sind bald zu leer für den normalen Betrieb. La Ferme war am 30. Dezember nur noch zu 22,6 Prozent gefüllt, Mare-aux-Vacoas zu 28,5 Prozent. Unter 20 Prozent kann beim Pumpen mehr Schlamm vom Boden mitkommen. Dann ist das Wasser schwerer aufzubereiten.\n\nAlle sieben großen Stauseen verlieren Wasser, zusammen etwa 300 Millionen Liter am Tag. Die letzten Schauer haben daran nichts geändert. Ab dem 4. Januar gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser, jeweils sieben Stunden lang.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/reserves-deau-la-ferme-et-mare-aux-vacoas-se-rapprochent-du-seuil-critique"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Deux réservoirs se rapprochent du seuil critique de 20 %",
+       "text": "À Maurice, deux réservoirs seront bientôt trop bas pour un fonctionnement normal. Le 30 décembre, La Ferme n’était plus remplie qu’à 22,6 % et Mare-aux-Vacoas à 28,5 %. Sous 20 %, le pompage risque d’entraîner plus de boue du fond. L’eau devient alors plus difficile à traiter.\n\nLes sept grands réservoirs baissent tous, d’environ 300 millions de litres par jour au total. Les dernières averses n’y ont rien changé. Dès le 4 janvier, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux, pendant sept heures."
+      },
+      "en": {
+       "titel": "Two reservoirs are nearing the critical 20% mark",
+       "text": "Two reservoirs in Mauritius will soon be too low for normal operation. On 30 December, La Ferme was only 22.6% full and Mare-aux-Vacoas 28.5%. Below 20%, pumping can draw up more mud from the bottom. The water is then harder to treat.\n\nAll seven main reservoirs are falling, by about 300 million litres a day in total. The latest showers have not changed that. From 4 January, parts of the south and west will have water only every other day, for seven hours at a time."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zwei Stauseen auf Mauritius nähern sich einer kritischen Marke. La Ferme ist nur noch zu 22,6 Prozent gefüllt, Mare-aux-Vacoas zu 28,5 Prozent. Unter 20 Prozent wird es schwierig, das Wasser aufzubereiten. Die Schauer der letzten Tage haben nicht geholfen. Bereits am Mittwoch war angekündigt worden, dass Teile des Südens und Westens ab dem 4. Januar nur noch jeden zweiten Tag Wasser bekommen.",
+       "stichpunkte": [
+        "La Ferme: 22,6 %, Mare-aux-Vacoas: 28,5 %",
+        "Kritisch wird es unter 20 %",
+        "300 Millionen Liter weniger pro Tag",
+        "Ab 4. Januar: teils nur jeden 2. Tag Wasser"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, deux réservoirs se rapprochent d’un seuil critique. La Ferme n’est plus remplie qu’à 22,6 pour cent, Mare-aux-Vacoas à 28,5 pour cent. Sous 20 pour cent, l’eau devient difficile à traiter. Les averses de ces derniers jours n’ont pas aidé. Mercredi déjà, il avait été annoncé qu’une partie du Sud et de l’Ouest n’aurait de l’eau qu’un jour sur deux dès le 4 janvier.",
+       "stichpunkte": [
+        "La Ferme : 22,6 %, Mare-aux-Vacoas : 28,5 %",
+        "Seuil critique : 20 %",
+        "300 millions de litres en moins par jour",
+        "Dès le 4 janvier : parfois 1 jour sur 2"
+       ]
+      },
+      "en": {
+       "sprechtext": "Two reservoirs in Mauritius are nearing a critical mark. La Ferme is only 22.6 per cent full, Mare-aux-Vacoas 28.5 per cent. Below 20 per cent the water becomes difficult to treat. The showers of recent days have not helped. On Wednesday it was already announced that parts of the south and west will get water only every other day from 4 January.",
+       "stichpunkte": [
+        "La Ferme: 22.6%, Mare-aux-Vacoas: 28.5%",
+        "It becomes critical below 20%",
+        "300 million litres less per day",
+        "From 4 January: every other day in places"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "28,5 %",
+       "fr": "28,5 %",
+       "en": "28.5%"
+      },
+      "text": {
+       "de": "Füllstand des Stausees Mare-aux-Vacoas am 30. Dezember",
+       "fr": "remplissage de Mare-aux-Vacoas le 30 décembre",
+       "en": "level of the Mare-aux-Vacoas reservoir on 30 December"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "% gefüllt",
+       "fr": "% de remplissage",
+       "en": "% full"
+      },
+      "titel": {
+       "de": "Füllstand am 30. Dezember 2026",
+       "fr": "Remplissage au 30 décembre 2026",
+       "en": "Reservoir levels on 30 December 2026"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "28,5 %",
+        "fr": "28,5 %",
+        "en": "28.5%"
+       },
+       "text": {
+        "de": "Füllstand des Stausees Mare-aux-Vacoas am 30. Dezember",
+        "fr": "remplissage de Mare-aux-Vacoas le 30 décembre",
+        "en": "level of the Mare-aux-Vacoas reservoir on 30 December"
+       }
+      },
+      "werte": [
+       {
+        "wert": 22.6,
+        "label": {
+         "de": "La Ferme",
+         "fr": "La Ferme",
+         "en": "La Ferme"
+        }
+       },
+       {
+        "wert": 28.5,
+        "hervor": true,
+        "label": {
+         "de": "Mare-aux-Vacoas",
+         "fr": "Mare-aux-Vacoas",
+         "en": "Mare-aux-Vacoas"
+        }
+       },
+       {
+        "wert": 38.5,
+        "label": {
+         "de": "Alle Stauseen",
+         "fr": "Tous les réservoirs",
+         "en": "All reservoirs"
+        }
+       },
+       {
+        "wert": 65,
+        "label": {
+         "de": "Alle, vor einem Jahr",
+         "fr": "Tous, il y a un an",
+         "en": "All, a year ago"
+        }
+       }
+      ],
+      "quelle": "Water Resources Commission"
+     }
+    },
     {
      "zeit": "2026-12-30T18:04:35+04:00",
      "nurDatum": false,
@@ -23433,13 +23671,80 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Mittwoch bis 35 Grad, nachmittags Schauer im Osten und Süden",
+   "titel": "Silvester: bis 36 Grad an der Küste, raues Meer",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-30T06:29:18+04:00",
+   "aktualisiert": "2026-12-31T06:30:11+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2026-12-31T06:30:11+04:00",
+     "nurDatum": false,
+     "titel": "Silvester: bis 36 Grad an der Küste, raues Meer",
+     "text": "Silvester wird auf Mauritius heiß. Es ist etwa 3 Grad wärmer als üblich. An der Küste werden 33 bis 36 Grad erreicht, im Hochland 28 bis 30 Grad. Am Nachmittag sind im Westen einzelne Schauer möglich, sonst bleibt es schön.\n\nIn der Nacht ziehen einige Wolken auf. Im Osten, im Süden und im Hochland kann es etwas regnen. Das Meer ist vor den Riffen rau, die Wellen sind rund 2,5 Meter hoch. Der Wetterdienst rät tagsüber von Fahrten aufs offene Meer ab. Am Abend wird es ruhiger.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-jusqua-36-degc-attendus-sur-les-regions-cotieres"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/meteo-maurice-quelques-averses-a-louest-cet-apres-midi/726948/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "31 décembre : jusqu’à 36 °C sur la côte, mer forte",
+       "text": "Le 31 décembre sera chaud à Maurice, avec environ 3 °C de plus que la normale. On attend 33 à 36 °C sur la côte et 28 à 30 °C sur le plateau central. L’après-midi, des averses isolées sont possibles à l’ouest. Ailleurs, il fera beau.\n\nLa nuit, quelques nuages arrivent. Il pourra pleuvoir un peu à l’est, au sud et sur les hauteurs. La mer est forte au-delà des récifs, avec des vagues d’environ 2,5 mètres. La météo déconseille les sorties en haute mer en journée. Le soir, la mer se calmera."
+      },
+      "en": {
+       "titel": "New Year’s Eve: up to 36°C on the coast, rough sea",
+       "text": "New Year’s Eve will be hot in Mauritius, about 3°C above normal. Highs of 33 to 36°C are expected on the coast and 28 to 30°C on the central plateau. Isolated showers are possible in the west in the afternoon. Elsewhere it will be fine.\n\nSome clouds will move in at night. There may be a little rain in the east, the south and on the high ground. The sea is rough beyond the reefs, with waves of about 2.5 metres. Forecasters advise against trips to the open sea during the day. It will calm down in the evening."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Jahr endet auf Mauritius mit Hitze. An der Küste sind bis zu 36 Grad möglich. In der Nacht kann es im Osten, im Süden und im Hochland etwas regnen. Vor den Riffen ist das Meer rau. Zuvor hatte der Wetterdienst für Anfang Januar bis zu 37 Grad angekündigt.",
+       "stichpunkte": [
+        "Küste 33 bis 36 Grad, Hochland 28 bis 30 Grad",
+        "Nachmittags einzelne Schauer im Westen",
+        "Nachts etwas Regen im Osten und Süden",
+        "2,5 Meter hohe Wellen: nicht aufs offene Meer"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’année se termine dans la chaleur à Maurice. Jusqu’à 36 degrés sont possibles sur la côte. La nuit, il pourra pleuvoir un peu à l’est, au sud et sur les hauteurs. La mer est forte au-delà des récifs. Auparavant, la météo avait annoncé jusqu’à 37 degrés pour début janvier.",
+       "stichpunkte": [
+        "Côte : 33 à 36 °C, hauteurs : 28 à 30 °C",
+        "Averses isolées à l’ouest l’après-midi",
+        "Un peu de pluie la nuit à l’est et au sud",
+        "Vagues de 2,5 m : éviter la haute mer"
+       ]
+      },
+      "en": {
+       "sprechtext": "The year ends with heat in Mauritius. Up to 36 degrees is possible on the coast. At night there may be a little rain in the east, the south and on the high ground. The sea is rough beyond the reefs. Earlier, forecasters announced up to 37 degrees for early January.",
+       "stichpunkte": [
+        "Coast 33 to 36°C, high ground 28 to 30°C",
+        "Isolated showers in the west in the afternoon",
+        "A little rain at night in the east and south",
+        "2.5-metre waves: avoid the open sea"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "36 °C",
+       "fr": "36 °C",
+       "en": "36°C"
+      },
+      "text": {
+       "de": "Höchstwert an der Küste von Mauritius am 31. Dezember",
+       "fr": "maximum attendu sur la côte mauricienne le 31 décembre",
+       "en": "expected high on the coast of Mauritius on 31 December"
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T06:29:18+04:00",
      "nurDatum": false,
@@ -25806,10 +26111,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-31T06:06:00+04:00",
-  "de": "Ab dem 4. Januar gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser. Die Haushalte auf Mauritius leihen sich mehr Geld, vor allem für Häuser und Wohnungen. Ab dem 2. Januar sind an der Küste bis zu 37 Grad möglich.",
-  "fr": "Dès le 4 janvier, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux. Les ménages mauriciens empruntent davantage, surtout pour se loger. Jusqu’à 37 °C sont possibles sur la côte dès le 2 janvier.",
-  "en": "From 4 January, parts of the south and west will have water only every other day. Households in Mauritius are borrowing more, mainly for homes. Up to 37°C is possible on the coast from 2 January."
+  "zeit": "2026-12-31T09:37:00+04:00",
+  "de": "Zwei Stauseen auf Mauritius nähern sich der kritischen Marke von 20 Prozent. Silvester wird heiß, an der Küste sind bis zu 36 Grad möglich. Die Polizei kontrolliert über den Jahreswechsel auch am Tag auf Alkohol.",
+  "fr": "À Maurice, deux réservoirs se rapprochent du seuil critique de 20 %. Le 31 décembre sera chaud, avec jusqu’à 36 °C sur la côte. Pour le Nouvel An, la police contrôle l’alcoolémie aussi en journée.",
+  "en": "Two reservoirs in Mauritius are nearing the critical 20% mark. New Year’s Eve will be hot, with up to 36°C on the coast. Police are testing for alcohol during the day as well over the New Year."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
