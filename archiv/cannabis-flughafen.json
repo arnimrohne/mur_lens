@@ -1,0 +1,35 @@
+{
+ "id": "cannabis-flughafen",
+ "aktualisiert": "2026-11-01T12:00:00+04:00",
+ "erstellt": "2026-11-01T12:00:00+04:00",
+ "rubrik": "justiz",
+ "status": "archiv",
+ "titel": "76 kg Cannabis am Flughafen",
+ "updates": [
+  {
+   "i18n": {
+    "en": {
+     "text": "Three Malaysian nationals were arrested after the find at the airport.",
+     "titel": "76 kg of cannabis at the airport",
+     "zeitText": "date unclear"
+    },
+    "fr": {
+     "text": "Trois ressortissants malaisiens ont été arrêtés après la découverte à l'aéroport.",
+     "titel": "76 kg de cannabis à l'aéroport",
+     "zeitText": "date incertaine"
+    }
+   },
+   "nurDatum": true,
+   "quellen": [
+    {
+     "name": "MauritiusNews",
+     "url": "https://mauritius-news.com/"
+    }
+   ],
+   "text": "Drei Malaysier wurden nach dem Fund am Flughafen festgenommen.",
+   "titel": "76 kg Cannabis am Flughafen",
+   "zeit": "2026-11-01T12:00:00+04:00",
+   "zeitText": "Datum unklar"
+  }
+ ]
+}
