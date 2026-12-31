@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2026-12-31T10:10:00+04:00",
+ "stand": "2026-12-31T13:00:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -6416,19 +6416,456 @@
     "lizenz": "CC BY 2.0",
     "lizenzUrl": "https://creativecommons.org/licenses/by/2.0"
    }
-  }
- ],
- "vorschlaege": [
+  },
   {
    "id": "pruefungsergebnisse",
-   "titel": "Schulprüfungen und Ergebnisse",
    "rubrik": "soziales",
-   "grund": "PSAC, SC und HSC kehren jedes Jahr wieder und betreffen viele Familien; die Ergebnisse der PSAC-Nachprüfung kommen am 6. Januar 2027.",
-   "themen": [
-    "psac-2026"
+   "stand": "2026-12-31T13:00:00+04:00",
+   "titel": {
+    "de": "Schulprüfungen und Ergebnisse",
+    "fr": "Examens scolaires et résultats",
+    "en": "School examinations and results"
+   },
+   "kurz": {
+    "de": "PSAC, NCE, School Certificate (SC) und Higher School Certificate (HSC) entscheiden auf Mauritius jedes Jahr über den weiteren Schulweg. Beim PSAC 2026 bestanden im ersten Durchgang 74,22 Prozent, weniger als in den beiden Vorjahren. Die Ergebnisse der Nachprüfung kommen am 6. Januar 2027, die des SC am 14. Januar.",
+    "fr": "Le PSAC, le NCE, le School Certificate (SC) et le Higher School Certificate (HSC) déterminent chaque année la suite du parcours scolaire à Maurice. Au PSAC 2026, 74,22 % des candidats ont réussi à la première session, moins que les deux années précédentes. Les résultats du rattrapage sont attendus le 6 janvier 2027, ceux du SC le 14 janvier.",
+    "en": "The PSAC, NCE, School Certificate (SC) and Higher School Certificate (HSC) decide every year how pupils in Mauritius move on. In PSAC 2026, 74.22% passed at the first sitting, fewer than in the two previous years. Resit results are due on 6 January 2027 and SC results on 14 January."
+   },
+   "warum": {
+    "de": "Das PSAC schließt die Grundschule ab, das NCE folgt nach Grade 9, SC und HSC sind die Cambridge-Abschlüsse der Sekundarschule. Die Ergebnisse bestimmen, wer in welche Klasse, welche Akademie oder welchen Ausbildungsweg wechselt, und betreffen damit jedes Jahr viele Familien.\n\nDie Quoten sind zugleich ein Gradmesser für die Schulen. Wer das PSAC nicht besteht, kann es wiederholen oder in ein Förderprogramm für Lese- und Schreibkenntnisse wechseln.",
+    "fr": "Le PSAC clôt le primaire, le NCE intervient après le Grade 9, et le SC et le HSC sont les diplômes Cambridge du secondaire. Les résultats décident de la classe, de l'académie ou de la filière suivante et concernent chaque année de nombreuses familles.\n\nLes taux de réussite servent aussi de baromètre pour l'école. Un élève qui n'obtient pas le PSAC peut redoubler ou rejoindre un programme de base en lecture et écriture.",
+    "en": "The PSAC ends primary school, the NCE follows Grade 9, and the SC and HSC are the Cambridge secondary qualifications. Results decide which class, academy or training path comes next, affecting many families every year.\n\nPass rates are also a gauge of how schools are doing. Pupils who do not pass the PSAC can repeat it or join a foundation programme in literacy."
+   },
+   "entwicklung": {
+    "de": "Beim PSAC lag die Quote im ersten Durchgang 2024 bei 76,66 Prozent, 2025 bei 76,90 und 2026 bei 74,22 Prozent; 10.163 von 13.693 Kindern bestanden. 2025 stieg der Wert mit der Nachprüfung auf 79,5 Prozent. Seit 2026 gehören die Modulprüfungen in Naturwissenschaft sowie Geschichte und Geografie nicht mehr dazu, was beim Jahresvergleich zu beachten ist. Mädchen schnitten 2026 mit 77,42 Prozent besser ab als Jungen (71,06), Rodrigues mit 81,71 Prozent besser als die Insel Mauritius (73,68).\n\nBeim School Certificate sank die Quote laut Statistics Mauritius von 73,7 Prozent (2023) über 72,7 (2024) auf 69,3 Prozent (2025). Beim HSC fiel sie von 84,4 Prozent (2023) auf 78,9 (2024) und lag 2025 bei 79,0 Prozent. Das NCE 2026 bestanden 70,2 Prozent, nach 70,43 Prozent im Vorjahr.\n\nDie Regierung arbeitet an einem Reformplan für das Bildungswesen. Zur Debatte standen unter anderem, ob das NCE bleibt, und eine neue neunstufige Notenskala für das PSAC; laut L’Express war der Plan im Dezember 2026 noch in der Beratung. Der Bildungsminister räumte im Parlament ein, dass rund 30 Prozent der PSAC-Kandidaten die Grundschule ohne sicheres Lesen und Schreiben verlassen. Im Oktober 2026 wurden zudem einzelne SC- und HSC-Prüfungen annulliert; für 10.225 Kandidaten gelten ersatzweise ermittelte Noten.",
+    "fr": "Au PSAC, le taux à la première session était de 76,66 % en 2024, 76,90 % en 2025 et 74,22 % en 2026, avec 10 163 reçus sur 13 693. En 2025, le rattrapage l'avait porté à 79,5 %. Depuis 2026, les évaluations modulaires en sciences et en histoire-géographie n'en font plus partie, ce qui compte pour les comparaisons. En 2026, les filles (77,42 %) ont fait mieux que les garçons (71,06 %), et Rodrigues (81,71 %) mieux que Maurice (73,68 %).\n\nAu School Certificate, selon Statistics Mauritius, le taux a reculé de 73,7 % (2023) à 72,7 % (2024) puis 69,3 % (2025). Au HSC, il est passé de 84,4 % (2023) à 78,9 % (2024), avant 79,0 % en 2025. Le NCE 2026 affiche 70,2 %, contre 70,43 % un an plus tôt.\n\nLe gouvernement prépare un Blueprint de réforme de l'éducation. Le maintien du NCE et une nouvelle notation du PSAC en neuf niveaux ont notamment été soumis au débat ; selon L'Express, le document était encore en consultation en décembre 2026. Le ministre de l'Éducation a reconnu au Parlement qu'environ 30 % des candidats au PSAC quittent le primaire sans maîtriser pleinement la lecture et l'écriture. En octobre 2026, des épreuves du SC et du HSC ont en outre été annulées ; des notes évaluées s'appliquent à 10 225 candidats.",
+    "en": "In the PSAC the first-sitting pass rate was 76.66% in 2024, 76.90% in 2025 and 74.22% in 2026, with 10,163 of 13,693 candidates passing. In 2025 the resit lifted it to 79.5%. Since 2026 the modular assessments in science and in history and geography are no longer included, which matters for comparisons. In 2026 girls (77.42%) did better than boys (71.06%), and Rodrigues (81.71%) better than the island of Mauritius (73.68%).\n\nIn the School Certificate, according to Statistics Mauritius, the rate fell from 73.7% (2023) to 72.7% (2024) and 69.3% (2025). In the HSC it went from 84.4% (2023) to 78.9% (2024) and 79.0% in 2025. NCE 2026 shows 70.2%, against 70.43% a year earlier.\n\nThe government is preparing an education reform blueprint. Questions put up for debate included whether to keep the NCE and a new nine-level PSAC grading scale; according to L’Express it was still under consultation in December 2026. The Education Minister acknowledged in Parliament that about 30% of PSAC candidates leave primary school without fully mastering reading and writing. In October 2026 some SC and HSC papers were also cancelled; assessed grades apply for 10,225 candidates."
+   },
+   "chronik": [
+    {
+     "datum": "2023",
+     "datumI18n": {
+      "fr": "2023",
+      "en": "2023"
+     },
+     "text": {
+      "de": "SC: 73,7 Prozent, HSC: 84,4 Prozent bestanden.",
+      "fr": "SC : 73,7 % de réussite ; HSC : 84,4 %.",
+      "en": "SC pass rate 73.7%; HSC 84.4%."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1953/Edu_Yr26_230926.pdf"
+    },
+    {
+     "datum": "2024",
+     "datumI18n": {
+      "fr": "2024",
+      "en": "2024"
+     },
+     "text": {
+      "de": "PSAC (erster Durchgang) 76,66 Prozent, SC 72,7, HSC 78,9 Prozent.",
+      "fr": "PSAC (première session) 76,66 %, SC 72,7 %, HSC 78,9 %.",
+      "en": "PSAC (first sitting) 76.66%, SC 72.7%, HSC 78.9%."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1953/Edu_Yr26_230926.pdf"
+    },
+    {
+     "datum": "2025",
+     "datumI18n": {
+      "fr": "2025",
+      "en": "2025"
+     },
+     "text": {
+      "de": "PSAC 76,9 Prozent (mit Nachprüfung 79,5), SC 69,3, HSC 79,0 Prozent.",
+      "fr": "PSAC 76,9 % (79,5 % avec rattrapage), SC 69,3 %, HSC 79,0 %.",
+      "en": "PSAC 76.9% (79.5% with resit), SC 69.3%, HSC 79.0%."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1953/Edu_Yr26_230926.pdf"
+    },
+    {
+     "datum": "13. Okt. 2026",
+     "datumI18n": {
+      "fr": "13 oct. 2026",
+      "en": "13 Oct 2026"
+     },
+     "text": {
+      "de": "Prüfungsteile von SC und HSC werden annulliert; später gelten ersatzweise ermittelte Noten.",
+      "fr": "Des épreuves du SC et du HSC sont annulées ; des notes évaluées sont ensuite retenues.",
+      "en": "Some SC and HSC papers are cancelled; assessed grades are later applied."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202612180461.html"
+    },
+    {
+     "datum": "11. Dez. 2026",
+     "datumI18n": {
+      "fr": "11 déc. 2026",
+      "en": "11 Dec 2026"
+     },
+     "text": {
+      "de": "PSAC: 74,22 Prozent bestehen im ersten Durchgang.",
+      "fr": "PSAC : 74,22 % de réussite à la première session.",
+      "en": "PSAC: 74.22% pass at the first sitting."
+     },
+     "quelle": "https://defimedia.info/psac-2026-le-taux-de-reussite-recule-7422-contre-7690-en-2025"
+    },
+    {
+     "datum": "17. Dez. 2026",
+     "datumI18n": {
+      "fr": "17 déc. 2026",
+      "en": "17 Dec 2026"
+     },
+     "text": {
+      "de": "NCE: 70,2 Prozent bestehen.",
+      "fr": "NCE : 70,2 % de réussite.",
+      "en": "NCE: pass rate of 70.2%."
+     },
+     "quelle": "https://defimedia.info/nce-2026-un-taux-de-reussite-de-702"
+    },
+    {
+     "datum": "6. Jan. 2027",
+     "datumI18n": {
+      "fr": "6 janv. 2027",
+      "en": "6 Jan 2027"
+     },
+     "text": {
+      "de": "Angekündigt: Ergebnisse der PSAC-Nachprüfung mit 3.072 Teilnehmenden.",
+      "fr": "Annoncé : résultats du rattrapage du PSAC, passé par 3 072 candidats.",
+      "en": "Scheduled: PSAC resit results for 3,072 candidates."
+     },
+     "quelle": "https://defimedia.info/psac-2026-les-resultats-du-resit-attendus-le-6-janvier"
+    },
+    {
+     "datum": "14. Jan. 2027",
+     "datumI18n": {
+      "fr": "14 janv. 2027",
+      "en": "14 Jan 2027"
+     },
+     "text": {
+      "de": "Angekündigt: vorläufige Ergebnisse von School Certificate und O Level, ab 10 Uhr online.",
+      "fr": "Annoncé : résultats provisoires du School Certificate et du O Level, en ligne dès 10 h.",
+      "en": "Scheduled: provisional School Certificate and O Level results, online from 10am."
+     },
+     "quelle": "https://defimedia.info/examens-du-sc-les-candidats-fixes-sur-leur-sort-le-14-janvier-2027"
+    }
    ],
-   "rhythmus": "jaehrlich",
-   "vorgeschlagen": "2026-12-31T11:40:00+04:00"
+   "akteure": [
+    {
+     "name": {
+      "de": "Mahend Gungapersad, Bildungsminister",
+      "fr": "Mahend Gungapersad, ministre de l’Éducation",
+      "en": "Mahend Gungapersad, Education Minister"
+     },
+     "position": {
+      "de": "Nennt für 2027 die Vorbeugung gegen Mobbing und einen besseren Zugang zur Mathematik als Schwerpunkte.",
+      "fr": "Fait de la prévention du harcèlement et d’un meilleur accès aux mathématiques ses priorités pour 2027.",
+      "en": "Names preventing bullying and better access to mathematics as priorities for 2027."
+     },
+     "quelle": "https://www.lemauricien.com/actualites/societe/education-rentree-scolaire-gungapersad-le-bullying-et-les-maths-2-priorites-pour-2027/726498/"
+    },
+    {
+     "name": {
+      "de": "Government Teachers’ Union (GTU)",
+      "fr": "Government Teachers’ Union (GTU)",
+      "en": "Government Teachers’ Union (GTU)"
+     },
+     "position": {
+      "de": "Präsident Vishal Baujeet hält den Lehrplan für veraltet, fordert frühe, individuelle Förderung und will nicht, dass Lehrkräfte allein verantwortlich gemacht werden.",
+      "fr": "Son président, Vishal Baujeet, juge le programme dépassé, réclame une remédiation précoce et individualisée et refuse que les enseignants portent seuls la responsabilité.",
+      "en": "Its president, Vishal Baujeet, considers the curriculum outdated, calls for early individual support and says teachers should not bear the blame alone."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202612140489.html"
+    },
+    {
+     "name": {
+      "de": "Government Hindi Teachers’ Union (GHTU)",
+      "fr": "Government Hindi Teachers’ Union (GHTU)",
+      "en": "Government Hindi Teachers’ Union (GHTU)"
+     },
+     "position": {
+      "de": "Verhandlungsführer Suttyhudeo Tengur verlangt Ergebnisse je Schule und Fach sowie einen Förderplan und fordert die Ablösung des Ministers.",
+      "fr": "Son négociateur, Suttyhudeo Tengur, demande les résultats par école et par matière et un plan de soutien, et réclame le remplacement du ministre.",
+      "en": "Its negotiator, Suttyhudeo Tengur, wants results by school and subject and a support plan, and calls for the minister to be replaced."
+     },
+     "quelle": "https://defimedia.info/psac-2026-derriere-le-recul-lecole-lepreuve-de-ses-priorites"
+    }
+   ],
+   "zahlen": [
+    {
+     "wert": {
+      "de": "74,22 %",
+      "fr": "74,22 %",
+      "en": "74.22%"
+     },
+     "text": {
+      "de": "bestanden das PSAC 2026 im ersten Durchgang (10.163 von 13.693).",
+      "fr": "de réussite au PSAC 2026 à la première session (10 163 sur 13 693).",
+      "en": "passed PSAC 2026 at the first sitting (10,163 of 13,693)."
+     },
+     "quelle": "https://defimedia.info/psac-2026-le-taux-de-reussite-recule-7422-contre-7690-en-2025"
+    },
+    {
+     "wert": {
+      "de": "3.072",
+      "fr": "3 072",
+      "en": "3,072"
+     },
+     "text": {
+      "de": "Kinder nahmen an der PSAC-Nachprüfung teil.",
+      "fr": "candidats au rattrapage du PSAC.",
+      "en": "candidates sat the PSAC resit."
+     },
+     "quelle": "https://defimedia.info/psac-2026-les-resultats-du-resit-attendus-le-6-janvier"
+    },
+    {
+     "wert": {
+      "de": "70,2 %",
+      "fr": "70,2 %",
+      "en": "70.2%"
+     },
+     "text": {
+      "de": "Bestehensquote beim NCE 2026.",
+      "fr": "de réussite au NCE 2026.",
+      "en": "pass rate in NCE 2026."
+     },
+     "quelle": "https://defimedia.info/nce-2026-un-taux-de-reussite-de-702"
+    },
+    {
+     "wert": {
+      "de": "69,3 %",
+      "fr": "69,3 %",
+      "en": "69.3%"
+     },
+     "text": {
+      "de": "Bestehensquote beim School Certificate 2025.",
+      "fr": "de réussite au School Certificate 2025.",
+      "en": "pass rate in School Certificate 2025."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1953/Edu_Yr26_230926.pdf"
+    },
+    {
+     "wert": {
+      "de": "79,0 %",
+      "fr": "79,0 %",
+      "en": "79.0%"
+     },
+     "text": {
+      "de": "Bestehensquote beim Higher School Certificate 2025.",
+      "fr": "de réussite au Higher School Certificate 2025.",
+      "en": "pass rate in Higher School Certificate 2025."
+     },
+     "quelle": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1953/Edu_Yr26_230926.pdf"
+    },
+    {
+     "wert": {
+      "de": "rund 30 %",
+      "fr": "environ 30 %",
+      "en": "about 30%"
+     },
+     "text": {
+      "de": "der PSAC-Kandidaten verlassen laut Minister die Grundschule ohne sicheres Lesen und Schreiben.",
+      "fr": "des candidats au PSAC quittent le primaire sans maîtriser pleinement la lecture et l’écriture, selon le ministre.",
+      "en": "of PSAC candidates leave primary school without fully mastering reading and writing, according to the minister."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202612180461.html"
+    }
+   ],
+   "grafiken": [
+    {
+     "art": "balken",
+     "einheit": "%",
+     "titel": {
+      "de": "PSAC: Bestehensquote im ersten Durchgang",
+      "fr": "PSAC : réussite à la première session",
+      "en": "PSAC: first-sitting pass rate"
+     },
+     "werte": [
+      {
+       "wert": 76.66,
+       "label": {
+        "de": "2024",
+        "fr": "2024",
+        "en": "2024"
+       }
+      },
+      {
+       "wert": 76.9,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       }
+      },
+      {
+       "wert": 74.22,
+       "label": {
+        "de": "2026",
+        "fr": "2026",
+        "en": "2026"
+       },
+       "hervor": true
+      }
+     ],
+     "max": 100,
+     "quelle": "Mauritius Examinations Syndicate (laut Defimedia, ION News)"
+    },
+    {
+     "art": "balken",
+     "einheit": "%",
+     "titel": {
+      "de": "School Certificate: Bestehensquote",
+      "fr": "School Certificate : taux de réussite",
+      "en": "School Certificate: pass rate"
+     },
+     "werte": [
+      {
+       "wert": 73.7,
+       "label": {
+        "de": "2023",
+        "fr": "2023",
+        "en": "2023"
+       }
+      },
+      {
+       "wert": 72.7,
+       "label": {
+        "de": "2024",
+        "fr": "2024",
+        "en": "2024"
+       }
+      },
+      {
+       "wert": 69.3,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       },
+       "hervor": true
+      }
+     ],
+     "max": 100,
+     "quelle": "Statistics Mauritius"
+    },
+    {
+     "art": "balken",
+     "einheit": "%",
+     "titel": {
+      "de": "Higher School Certificate: Bestehensquote",
+      "fr": "Higher School Certificate : taux de réussite",
+      "en": "Higher School Certificate: pass rate"
+     },
+     "werte": [
+      {
+       "wert": 84.4,
+       "label": {
+        "de": "2023",
+        "fr": "2023",
+        "en": "2023"
+       }
+      },
+      {
+       "wert": 78.9,
+       "label": {
+        "de": "2024",
+        "fr": "2024",
+        "en": "2024"
+       }
+      },
+      {
+       "wert": 79.0,
+       "label": {
+        "de": "2025",
+        "fr": "2025",
+        "en": "2025"
+       },
+       "hervor": true
+      }
+     ],
+     "max": 100,
+     "quelle": "Statistics Mauritius"
+    }
+   ],
+   "offen": [
+    {
+     "de": "Wie hoch ist die PSAC-Quote nach der Nachprüfung am 6. Januar?",
+     "fr": "Quel sera le taux du PSAC après le rattrapage, le 6 janvier ?",
+     "en": "What will the PSAC pass rate be after the resit on 6 January?"
+    },
+    {
+     "de": "Dreht sich beim SC 2026 (14. Januar) der Abwärtstrend, und wie wirken die ersatzweise ermittelten Noten?",
+     "fr": "Le recul au SC s’arrêtera-t-il avec la session 2026 (14 janvier), et quel sera l’effet des notes évaluées ?",
+     "en": "Will SC 2026 (14 January) halt the decline, and what effect will the assessed grades have?"
+    },
+    {
+     "de": "Wann kommen die HSC-Ergebnisse 2026? Die für 2025 erschienen am 10. Februar 2026.",
+     "fr": "Quand les résultats du HSC 2026 seront-ils publiés ? Ceux de 2025 l’avaient été le 10 février 2026.",
+     "en": "When will the HSC 2026 results be published? The 2025 results came out on 10 February 2026."
+    },
+    {
+     "de": "Wann liegt der fertige Reformplan vor, und was wird aus NCE und PSAC-Benotung?",
+     "fr": "Quand le Blueprint sera-t-il finalisé, et qu’adviendra-t-il du NCE et de la notation du PSAC ?",
+     "en": "When will the reform blueprint be finalised, and what happens to the NCE and PSAC grading?"
+    }
+   ],
+   "themen": [
+    "psac-2026",
+    "nce-2026-ergebnisse",
+    "sc-ergebnisse-2027"
+   ],
+   "stichworte": [
+    "PSAC",
+    "NCE",
+    "School Certificate",
+    "HSC",
+    "MES",
+    "Prüfungen",
+    "examens",
+    "exams",
+    "Gungapersad",
+    "Blueprint"
+   ],
+   "quellen": [
+    {
+     "name": "Statistics Mauritius: Education Statistics 2026",
+     "url": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1953/Edu_Yr26_230926.pdf"
+    },
+    {
+     "name": "Defimedia: PSAC 2026, taux de réussite",
+     "url": "https://defimedia.info/psac-2026-le-taux-de-reussite-recule-7422-contre-7690-en-2025"
+    },
+    {
+     "name": "Defimedia: PSAC 2026, résultats du resit le 6 janvier",
+     "url": "https://defimedia.info/psac-2026-les-resultats-du-resit-attendus-le-6-janvier"
+    },
+    {
+     "name": "Le Mauricien: PSAC 2026",
+     "url": "https://www.lemauricien.com/actualites/societe/education-fin-de-cycle-primaire-psac-2026-taux-de-reussite-de-7422/725489/"
+    },
+    {
+     "name": "Defimedia: NCE 2026",
+     "url": "https://defimedia.info/nce-2026-un-taux-de-reussite-de-702"
+    },
+    {
+     "name": "Defimedia: résultats du SC le 14 janvier 2027",
+     "url": "https://defimedia.info/examens-du-sc-les-candidats-fixes-sur-leur-sort-le-14-janvier-2027"
+    },
+    {
+     "name": "Defimedia: PSAC 2026, l’école à l’épreuve de ses priorités",
+     "url": "https://defimedia.info/psac-2026-derriere-le-recul-lecole-lepreuve-de-ses-priorites"
+    },
+    {
+     "name": "L’Express (via allAfrica): un système à revoir",
+     "url": "https://fr.allafrica.com/stories/202612140489.html"
+    },
+    {
+     "name": "L’Express (via allAfrica): bilan du ministre Gungapersad",
+     "url": "https://fr.allafrica.com/stories/202612180461.html"
+    },
+    {
+     "name": "Le Mauricien: rentrée 2027, priorités du ministre",
+     "url": "https://www.lemauricien.com/actualites/societe/education-rentree-scolaire-gungapersad-le-bullying-et-les-maths-2-priorites-pour-2027/726498/"
+    }
+   ]
   }
- ]
+ ],
+ "vorschlaege": []
 }
