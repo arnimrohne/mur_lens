@@ -1,8 +1,215 @@
 {
  "schema": 1,
- "stand": "2026-12-31T15:53:00+04:00",
- "laeufe": 206,
+ "stand": "2026-12-31T17:22:00+04:00",
+ "laeufe": 207,
  "topics": [
+  {
+   "id": "saebelangriff-bel-air",
+   "rubrik": "justiz",
+   "titel": "Bel-Air: 28-Jähriger bei Streit in Geschäft schwer verletzt",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T16:59:17+04:00",
+   "aktualisiert": "2026-12-31T16:59:17+04:00",
+   "ort": "Bel-Air-Rivière-Sèche",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-31T16:59:17+04:00",
+     "nurDatum": false,
+     "titel": "Bel-Air: 28-Jähriger bei Streit in Geschäft schwer verletzt",
+     "text": "In Bel-Air-Rivière-Sèche ist ein 28-Jähriger mit einem Säbel schwer verletzt worden. Er geriet am Montagabend gegen 23 Uhr 30 in einem Geschäft in Streit. Er liegt im Krankenhaus, sein Zustand gilt als ernst.\n\nDie Polizei sucht einen 33-Jährigen, dem das Geschäft gehört. Er war selbst verletzt und hatte das Krankenhaus am Dienstag verlassen. Wie es genau zu der Tat kam, wird noch ermittelt.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612310457.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Bel-Air : un homme de 28 ans gravement blessé dans un commerce",
+       "text": "À Bel-Air-Rivière-Sèche, un homme de 28 ans a été gravement blessé à coups de sabre. Une dispute avait éclaté lundi soir vers 23 h 30 dans un commerce. Il est hospitalisé et son état est jugé sérieux.\n\nLa police recherche un homme de 33 ans, propriétaire du commerce. Lui-même blessé, il avait quitté l’hôpital mardi. Les circonstances exactes font l’objet d’une enquête."
+      },
+      "en": {
+       "titel": "Bel-Air: man, 28, seriously injured in shop dispute",
+       "text": "In Bel-Air-Rivière-Sèche, a 28-year-old man was seriously injured with a sabre. He got into a dispute in a shop at about 11:30 pm on Monday. He is in hospital and his condition is described as serious.\n\nPolice are looking for a 33-year-old man who owns the shop. He was injured himself and left hospital on Tuesday. The exact circumstances are still being investigated."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Bei einem Streit in einem Geschäft in Bel-Air-Rivière-Sèche ist ein 28-Jähriger schwer verletzt worden. Er wurde mit einem Säbel angegriffen. Die Polizei sucht den Besitzer des Geschäfts. Die Ermittlungen laufen.",
+       "stichpunkte": [
+        "Streit am Montagabend gegen 23.30 Uhr",
+        "28-Jähriger liegt im Krankenhaus",
+        "Polizei sucht einen 33-Jährigen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Lors d’une dispute dans un commerce de Bel-Air-Rivière-Sèche, un homme de 28 ans a été gravement blessé. Il a été attaqué au sabre. La police recherche le propriétaire du commerce. L’enquête se poursuit.",
+       "stichpunkte": [
+        "Dispute lundi soir vers 23 h 30",
+        "L’homme de 28 ans est hospitalisé",
+        "La police recherche un homme de 33 ans"
+       ]
+      },
+      "en": {
+       "sprechtext": "A 28-year-old man was seriously injured in a dispute in a shop in Bel-Air-Rivière-Sèche. He was attacked with a sabre. Police are looking for the owner of the shop. Investigations are continuing.",
+       "stichpunkte": [
+        "Dispute on Monday at about 11:30 pm",
+        "28-year-old is in hospital",
+        "Police are looking for a 33-year-old man"
+       ]
+      }
+     }
+    }
+   ],
+   "koordinaten": {
+    "insel": "mauritius",
+    "lat": -20.258,
+    "lon": 57.75
+   }
+  },
+  {
+   "id": "digitale-nomaden-2026",
+   "rubrik": "wirtschaft",
+   "titel": "Digitale Nomaden: Mauritius liegt in Afrika auf Platz eins",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T17:00:00+04:00",
+   "aktualisiert": "2026-12-31T17:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-31T17:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Digitale Nomaden: Mauritius liegt in Afrika auf Platz eins",
+     "text": "Mauritius ist in Afrika das beste Land für digitale Nomaden. So heißen Menschen, die im Internet arbeiten und dabei im Ausland leben. Das ergibt eine Rangliste der Beratungsfirma Global Citizen Solutions. Weltweit liegt Mauritius auf Platz 21 von 56, noch vor Deutschland auf Platz 27.\n\nAuf Platz eins steht Spanien. Das nächste afrikanische Land ist Namibia auf Platz 44. Bewertet wurden zum Beispiel Einreise, Steuern, Lebensqualität und Technik.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/maurice-en-tete-des-destinations-africaines-pour-les-nomades-numeriques-en-2026"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nomades numériques : Maurice première en Afrique",
+       "text": "Maurice est le meilleur pays d’Afrique pour les nomades numériques. Ce sont des personnes qui travaillent en ligne en vivant à l’étranger. C’est ce que montre un classement du cabinet Global Citizen Solutions. Au niveau mondial, Maurice est 21e sur 56, devant l’Allemagne, 27e.\n\nL’Espagne occupe la première place. Le pays africain suivant est la Namibie, 44e. Le classement tient compte notamment de l’immigration, de la fiscalité, de la qualité de vie et de la technologie."
+      },
+      "en": {
+       "titel": "Digital nomads: Mauritius ranks first in Africa",
+       "text": "Mauritius is the best country in Africa for digital nomads. These are people who work online while living abroad. That is the result of a ranking by the consultancy Global Citizen Solutions. Worldwide, Mauritius is 21st out of 56, ahead of Germany in 27th place.\n\nSpain is in first place. The next African country is Namibia in 44th. The ranking looks at immigration, taxes, quality of life and technology, among other things."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius liegt in Afrika vorn, wenn es um Menschen geht, die von überall aus im Internet arbeiten. Das zeigt die Rangliste einer Beratungsfirma. Weltweit reicht es für Platz 21 von 56. Sieger ist Spanien.",
+       "stichpunkte": [
+        "Platz 21 von 56 weltweit, Platz 1 in Afrika",
+        "Nächstes afrikanisches Land: Namibia",
+        "Bewertet: Einreise, Steuern, Lebensqualität"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice est en tête en Afrique pour les personnes qui travaillent en ligne depuis l’étranger. C’est ce que montre le classement d’un cabinet de conseil. Au niveau mondial, l’île est 21e sur 56. L’Espagne est première.",
+       "stichpunkte": [
+        "21e sur 56 au monde, 1re en Afrique",
+        "Pays africain suivant : la Namibie",
+        "Critères : immigration, impôts, qualité de vie"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius leads Africa when it comes to people who work online from anywhere. That is shown by a consultancy’s ranking. Worldwide it comes 21st out of 56. Spain is the winner.",
+       "stichpunkte": [
+        "21st of 56 worldwide, 1st in Africa",
+        "Next African country: Namibia",
+        "Criteria: immigration, taxes, quality of life"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "Platz 21",
+       "fr": "21e place",
+       "en": "21st place"
+      },
+      "text": {
+       "de": "für Mauritius unter 56 Ländern für digitale Nomaden 2026",
+       "fr": "pour Maurice sur 56 pays pour nomades numériques en 2026",
+       "en": "for Mauritius among 56 countries for digital nomads in 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Punkte",
+       "fr": "points",
+       "en": "points"
+      },
+      "titel": {
+       "de": "Rangliste für digitale Nomaden 2026",
+       "fr": "Classement des nomades numériques 2026",
+       "en": "Digital nomad ranking 2026"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "Platz 21",
+        "fr": "21e place",
+        "en": "21st place"
+       },
+       "text": {
+        "de": "für Mauritius unter 56 Ländern für digitale Nomaden 2026",
+        "fr": "pour Maurice sur 56 pays pour nomades numériques en 2026",
+        "en": "for Mauritius among 56 countries for digital nomads in 2026"
+       }
+      },
+      "max": 100,
+      "werte": [
+       {
+        "wert": 85.36,
+        "label": {
+         "de": "Spanien",
+         "fr": "Espagne",
+         "en": "Spain"
+        }
+       },
+       {
+        "wert": 77,
+        "hervor": true,
+        "label": {
+         "de": "Mauritius",
+         "fr": "Maurice",
+         "en": "Mauritius"
+        }
+       },
+       {
+        "wert": 76.12,
+        "label": {
+         "de": "Deutschland",
+         "fr": "Allemagne",
+         "en": "Germany"
+        }
+       },
+       {
+        "wert": 72.62,
+        "label": {
+         "de": "Namibia",
+         "fr": "Namibie",
+         "en": "Namibia"
+        }
+       },
+       {
+        "wert": 69.42,
+        "label": {
+         "de": "Südafrika",
+         "fr": "Afrique du Sud",
+         "en": "South Africa"
+        }
+       }
+      ],
+      "quelle": "Global Citizen Solutions"
+     }
+    }
+   ]
+  },
   {
    "id": "datenschutz-regeln-2027",
    "rubrik": "wirtschaft",
@@ -739,13 +946,64 @@
   {
    "id": "schuss-camp-levieux-anklage",
    "rubrik": "justiz",
-   "titel": "Schuss auf 27-Jährige: Vier Polizisten sind angeklagt",
+   "titel": "Schuss von Camp-Levieux: Anwälte wollen einen zügigen Prozess",
    "status": "aktiv",
    "erstellt": "2026-12-30T11:00:00+04:00",
-   "aktualisiert": "2026-12-30T11:00:00+04:00",
+   "aktualisiert": "2026-12-31T16:47:35+04:00",
    "ort": "Beau-Bassin–Rose-Hill",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2026-12-31T16:47:35+04:00",
+     "nurDatum": false,
+     "titel": "Schuss von Camp-Levieux: Anwälte wollen einen zügigen Prozess",
+     "text": "Im Fall der angeschossenen 27-Jährigen aus Camp-Levieux dringen ihre Anwälte auf einen zügigen Prozess. Sie wenden sich damit an die Präsidentin des Gerichts. Der oberste Ankläger DPP soll den Fall außerdem selbst begleiten und einen erfahrenen Staatsanwalt einsetzen.\n\nDie Anwälte loben die Beschwerdestelle IPCC für ihre schnelle Arbeit. Angeklagt sind vier Polizisten. Über Schuld oder Unschuld hat das Gericht noch nicht entschieden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/coup-de-feu-camp-levieux-les-avocats-delodie-thomas-saluent-le-travail-de-lipcc"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Tir de Camp-Levieux : les avocats veulent un procès rapide",
+       "text": "Dans l’affaire de la femme de 27 ans blessée par balle à Camp-Levieux, ses avocats réclament un procès rapide. Ils s’adressent à la présidente du tribunal. Ils souhaitent aussi que le DPP suive lui-même le dossier et désigne un procureur expérimenté.\n\nLes avocats saluent la rapidité de la commission IPCC. Quatre policiers sont accusés. Le tribunal ne s’est pas encore prononcé sur leur culpabilité."
+      },
+      "en": {
+       "titel": "Camp-Levieux shooting: lawyers want a speedy trial",
+       "text": "In the case of the 27-year-old woman shot in Camp-Levieux, her lawyers are calling for a speedy trial. They are appealing to the president of the court. They also want the Director of Public Prosecutions to follow the case personally and appoint an experienced prosecutor.\n\nThe lawyers praise the police complaints commission IPCC for its quick work. Four police officers have been charged. The court has not yet ruled on guilt or innocence."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach dem Schuss auf eine junge Frau in Camp-Levieux fordern ihre Anwälte einen zügigen Prozess. Der oberste Ankläger soll den Fall selbst begleiten. Die Arbeit der Beschwerdestelle loben sie. Bereits am Mittwoch war bekannt geworden, dass vier Polizisten angeklagt sind.",
+       "stichpunkte": [
+        "Anwälte wenden sich an das Gericht",
+        "Wunsch: ein erfahrener Staatsanwalt",
+        "Lob für die Beschwerdestelle IPCC",
+        "Noch kein Urteil gegen die 4 Polizisten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Après le tir qui a blessé une jeune femme à Camp-Levieux, ses avocats demandent un procès rapide. Ils veulent que le DPP suive lui-même le dossier. Ils saluent le travail de la commission de plaintes. Déjà mercredi, on avait appris que quatre policiers étaient accusés.",
+       "stichpunkte": [
+        "Les avocats s’adressent au tribunal",
+        "Souhait : un procureur expérimenté",
+        "Hommage au travail de l’IPCC",
+        "Pas encore de jugement pour les 4 policiers"
+       ]
+      },
+      "en": {
+       "sprechtext": "After the shooting of a young woman in Camp-Levieux, her lawyers are calling for a speedy trial. They want the Director of Public Prosecutions to follow the case personally. They praise the work of the complaints commission. Already on Wednesday it emerged that four police officers had been charged.",
+       "stichpunkte": [
+        "Lawyers appeal to the court",
+        "They want an experienced prosecutor",
+        "Praise for the complaints commission IPCC",
+        "No verdict yet for the 4 officers"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T11:00:00+04:00",
      "nurDatum": true,
@@ -2515,7 +2773,7 @@
    "id": "kokain-flughafen-dezember-2026",
    "rubrik": "justiz",
    "titel": "Flughafen: Passagierin schmuggelt Kokain für 13,6 Millionen Rupien im Körper",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T16:28:46+04:00",
    "aktualisiert": "2026-12-28T16:28:46+04:00",
    "ort": "Plaisance",
@@ -2578,7 +2836,7 @@
    "id": "vermisstensuche-bambous-2026",
    "rubrik": "justiz",
    "titel": "Bambous: Polizei sucht Jonathan Adam, vermisst seit 12. Dezember",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T16:51:02+04:00",
    "aktualisiert": "2026-12-28T16:51:02+04:00",
    "ort": "Bambous",
@@ -9184,13 +9442,64 @@
   {
    "id": "stromnetz-alarmstufe",
    "rubrik": "wirtschaft",
-   "titel": "Nach der Störung in Wooton haben alle Haushalte wieder Strom",
-   "status": "archiv",
+   "titel": "Hitze belastet das Stromnetz: CEB bittet ums Sparen am Abend",
+   "status": "aktiv",
    "erstellt": "2026-12-07T18:00:00+04:00",
-   "aktualisiert": "2026-12-27T18:40:11+04:00",
-   "gewicht": 5,
+   "aktualisiert": "2026-12-31T16:33:46+04:00",
+   "gewicht": 4,
    "ort": "Mauritius",
    "updates": [
+    {
+     "zeit": "2026-12-31T16:33:46+04:00",
+     "nurDatum": false,
+     "titel": "Hitze belastet das Stromnetz: CEB bittet ums Sparen am Abend",
+     "text": "In einigen Haushalten auf Mauritius ist in den letzten Tagen der Strom ausgefallen. Nach Angaben des Versorgers CEB laufen wegen der Hitze viele Klimaanlagen gleichzeitig. Einige Transformatoren waren dadurch überlastet.\n\nDer CEB baut nun stärkere und zusätzliche Transformatoren ein. Einzelne Ausfälle sind trotzdem weiter möglich. Er bittet darum, vor allem zwischen 18 und 22 Uhr weniger Strom zu verbrauchen. Wer eine neue Klimaanlage hat, soll sie melden.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612310431.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chaleur : le réseau électrique souffre, le CEB appelle à la modération",
+       "text": "Ces derniers jours, des foyers mauriciens ont subi des coupures de courant. Selon le CEB, beaucoup de climatiseurs fonctionnent en même temps à cause de la chaleur. Certains transformateurs ont donc été surchargés.\n\nLe CEB installe des transformateurs plus puissants et en ajoute d’autres. Des coupures locales restent possibles. Il demande de consommer moins d’électricité, surtout entre 18 h et 22 h. Ceux qui ont un nouveau climatiseur sont invités à le déclarer."
+      },
+      "en": {
+       "titel": "Heat strains the power grid: CEB asks people to save in the evening",
+       "text": "Some households in Mauritius have had power cuts in recent days. According to the power company CEB, many air conditioners are running at the same time because of the heat. This overloaded some transformers.\n\nThe CEB is now installing more powerful transformers and adding others. Isolated cuts are still possible. It asks people to use less electricity, especially between 6 pm and 10 pm. Anyone with a new air conditioner is asked to report it."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Hitze macht dem Stromnetz auf Mauritius zu schaffen. In einigen Haushalten ist der Strom ausgefallen, weil viele Klimaanlagen gleichzeitig laufen. Der Versorger CEB verstärkt nun sein Netz. Er bittet darum, am Abend Strom zu sparen. Zuvor hatte es am Sonntag eine Störung im Umspannwerk Wooton gegeben.",
+       "stichpunkte": [
+        "Transformatoren durch Klimaanlagen überlastet",
+        "CEB baut stärkere Geräte ein",
+        "Bitte von 18 bis 22 Uhr Strom sparen",
+        "Neue Klimaanlagen beim CEB melden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La chaleur met à l’épreuve le réseau électrique mauricien. Des foyers ont subi des coupures, car beaucoup de climatiseurs tournent en même temps. Le CEB renforce son réseau. Il demande d’économiser l’électricité le soir. Auparavant, une panne avait touché dimanche la sous-station de Wooton.",
+       "stichpunkte": [
+        "Transformateurs surchargés par la climatisation",
+        "Le CEB installe du matériel plus puissant",
+        "Consommer moins de 18 h à 22 h",
+        "Déclarer les nouveaux climatiseurs au CEB"
+       ]
+      },
+      "en": {
+       "sprechtext": "The heat is putting the power grid in Mauritius under strain. Some households have had cuts because many air conditioners are running at once. The power company CEB is now strengthening its network. It asks people to save electricity in the evening. Earlier, on Sunday, there was a fault at the Wooton substation.",
+       "stichpunkte": [
+        "Transformers overloaded by air conditioners",
+        "CEB is installing more powerful equipment",
+        "Please save power from 6 pm to 10 pm",
+        "Report new air conditioners to the CEB"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-27T18:40:11+04:00",
      "nurDatum": false,
@@ -13787,12 +14096,120 @@
   },
   {
    "id": "tourismus-zahlen",
-   "aktualisiert": "2026-12-29T21:20:55+04:00",
+   "aktualisiert": "2026-12-31T16:59:16+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Tourismus: Mehr als 103 Milliarden Rupien Einnahmen erwartet",
+   "titel": "Mehr Touristen, aber kleine Händler verdienen kaum mehr",
    "updates": [
+    {
+     "zeit": "2026-12-31T16:59:16+04:00",
+     "nurDatum": false,
+     "titel": "Mehr Touristen, aber kleine Händler verdienen kaum mehr",
+     "text": "Der Tourismus auf Mauritius wächst, doch kleine Betriebe spüren davon wenig. Von Januar bis November kamen 1.328.369 Besucher, 4,2 Prozent mehr als im Vorjahr. Bis Ende Oktober brachten sie 94,5 Milliarden Rupien ein, nach 81,2 Milliarden im gleichen Zeitraum 2025.\n\nDer Branchenverband ATO verweist auf gestiegene Kosten und höhere Zinsen. Auch der starke Euro habe die Einnahmen in Rupien wachsen lassen. Eine Strandhändlerin im Norden sagt, es kämen mehr Touristen, aber sie kauften kaum mehr.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612310456.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plus de touristes, mais les petits commerçants en profitent peu",
+       "text": "Le tourisme progresse à Maurice, mais les petites entreprises en profitent peu. De janvier à novembre, 1 328 369 visiteurs sont venus, soit 4,2 % de plus que l’an dernier. Jusqu’à fin octobre, ils ont rapporté 94,5 milliards de roupies, contre 81,2 milliards sur la même période de 2025.\n\nL’association ATO souligne la hausse des coûts et des taux d’intérêt. L’euro fort a aussi gonflé les recettes en roupies. Une commerçante de plage du Nord dit voir plus de touristes, mais sans vendre davantage."
+      },
+      "en": {
+       "titel": "More tourists, but small traders see little benefit",
+       "text": "Tourism in Mauritius is growing, but small businesses see little of it. From January to November, 1,328,369 visitors came, 4.2% more than last year. By the end of October they had brought in 94.5 billion rupees, up from 81.2 billion in the same period of 2025.\n\nThe industry association ATO points to higher costs and interest rates. The strong euro has also boosted earnings in rupees. A beach trader in the north says more tourists are coming, but they are hardly buying more."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Nach Mauritius kommen mehr Touristen, doch viele kleine Betriebe merken davon wenig. Die Einnahmen der Branche sind stark gestiegen. Gleichzeitig wachsen Kosten und Zinsen. Zum Plus trägt auch der starke Euro bei. Zuvor hatte das Ministerium für das ganze Jahr mehr als 103 Milliarden Rupien erwartet.",
+       "stichpunkte": [
+        "1.328.369 Besucher von Januar bis November",
+        "4,2 % mehr als im Vorjahr",
+        "Verband klagt über Kosten und Zinsen",
+        "Besucher bleiben im Schnitt 11,2 Nächte"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice accueille plus de touristes, mais beaucoup de petites entreprises en profitent peu. Les recettes du secteur ont fortement augmenté. En même temps, les coûts et les taux montent. L’euro fort explique aussi une partie de la hausse. Auparavant, le ministère avait dit attendre plus de 103 milliards de roupies sur l’année.",
+       "stichpunkte": [
+        "1 328 369 visiteurs de janvier à novembre",
+        "4,2 % de plus que l’an dernier",
+        "L’association déplore les coûts et les taux",
+        "Séjour moyen : 11,2 nuits"
+       ]
+      },
+      "en": {
+       "sprechtext": "More tourists are coming to Mauritius, but many small businesses notice little of it. The industry’s earnings have risen sharply. At the same time, costs and interest rates are going up. The strong euro also contributes to the rise. Earlier, the ministry said it expected more than 103 billion rupees for the full year.",
+       "stichpunkte": [
+        "1,328,369 visitors from January to November",
+        "4.2% more than last year",
+        "Association complains of costs and rates",
+        "Average stay: 11.2 nights"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "94,5 Mrd. Rs",
+       "fr": "Rs 94,5 mds",
+       "en": "Rs 94.5 bn"
+      },
+      "text": {
+       "de": "Einnahmen aus dem Tourismus auf Mauritius, Januar bis Oktober 2026",
+       "fr": "recettes du tourisme à Maurice, de janvier à octobre 2026",
+       "en": "tourism earnings in Mauritius, January to October 2026"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rupien",
+       "fr": "milliards de roupies",
+       "en": "billion rupees"
+      },
+      "titel": {
+       "de": "Tourismus-Einnahmen, Januar bis Oktober",
+       "fr": "Recettes du tourisme, janvier à octobre",
+       "en": "Tourism earnings, January to October"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "94,5 Mrd. Rs",
+        "fr": "Rs 94,5 mds",
+        "en": "Rs 94.5 bn"
+       },
+       "text": {
+        "de": "Einnahmen aus dem Tourismus auf Mauritius, Januar bis Oktober 2026",
+        "fr": "recettes du tourisme à Maurice, de janvier à octobre 2026",
+        "en": "tourism earnings in Mauritius, January to October 2026"
+       }
+      },
+      "werte": [
+       {
+        "wert": 94.5,
+        "hervor": true,
+        "label": {
+         "de": "2026",
+         "fr": "2026",
+         "en": "2026"
+        }
+       },
+       {
+        "wert": 81.2,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       }
+      ],
+      "quelle": "Bank of Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-29T21:20:55+04:00",
      "nurDatum": false,
@@ -26645,10 +27062,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-31T15:53:00+04:00",
-  "de": "Der Wetterdienst mahnt wegen großer Hitze über Neujahr zur Vorsicht, an der Küste sind bis zu 37 Grad möglich. Zwei Stauseen nähern sich der kritischen Marke von 20 Prozent. Für die Beschäftigten von World Knits darf jetzt offiziell gesammelt werden.",
-  "fr": "La météo appelle à la prudence face à la forte chaleur du Nouvel An, avec jusqu’à 37 °C possibles sur la côte. Deux réservoirs se rapprochent du seuil critique de 20 %. La collecte pour les employés de World Knits est désormais autorisée.",
-  "en": "Forecasters are urging caution over the New Year heat, with up to 37°C possible on the coast. Two reservoirs are nearing the critical 20% mark. Fundraising for the employees of World Knits is now officially allowed."
+  "zeit": "2026-12-31T17:22:00+04:00",
+  "de": "Die Hitze belastet das Stromnetz, der Versorger CEB bittet ums Sparen zwischen 18 und 22 Uhr. Über Neujahr sind an der Küste bis zu 37 Grad möglich. Nach Mauritius kommen mehr Touristen, doch kleine Händler spüren davon wenig.",
+  "fr": "La chaleur pèse sur le réseau électrique : le CEB demande de consommer moins entre 18 h et 22 h. Jusqu’à 37 °C sont possibles sur la côte au Nouvel An. Les touristes sont plus nombreux, mais les petits commerçants en profitent peu.",
+  "en": "The heat is straining the power grid, and the CEB asks people to save electricity between 6 pm and 10 pm. Up to 37°C is possible on the coast over New Year. More tourists are coming, but small traders see little benefit."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
