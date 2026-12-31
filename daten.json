@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2026-12-31T09:37:00+04:00",
- "laeufe": 204,
+ "stand": "2026-12-31T11:36:00+04:00",
+ "laeufe": 205,
  "topics": [
+  {
+   "id": "beach-volley-flic-en-flac",
+   "rubrik": "sport",
+   "titel": "Beachvolleyball: Nationalteam darf nicht in Flic-en-Flac trainieren",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T11:00:00+04:00",
+   "aktualisiert": "2026-12-31T11:00:00+04:00",
+   "ort": "Flic-en-Flac",
+   "gewicht": 1,
+   "updates": [
+    {
+     "zeit": "2026-12-31T11:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Beachvolleyball: Nationalteam darf nicht in Flic-en-Flac trainieren",
+     "text": "Den Beachvolleyballern von Mauritius fehlt ein Trainingsplatz. Die Strandbehörde Beach Authority hat das Training am öffentlichen Strand von Flic-en-Flac abgelehnt. Dort fehlen nach ihrer Ansicht die nötigen Anlagen. Sie schlägt die Arena in Blue Bay vor.\n\nDer Volleyballverband kritisiert das als ungerecht, weil private Turniere am Strand erlaubt würden. Das Training sollte am 12. Januar beginnen. Im August 2027 stehen die Spiele der Inseln des Indischen Ozeans auf den Komoren an. Das Sportministerium hat Kontakt mit der Behörde aufgenommen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/sports/beach-volley-preparation-jioi-2027-le-debut-de-lentrainement-de-la-selection-de-maurice-hypotheque/726967/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Beach-volley : pas d’entraînement national à Flic-en-Flac",
+       "text": "L’équipe mauricienne de beach-volley n’a pas de terrain d’entraînement. La Beach Authority a refusé l’usage de la plage publique de Flic-en-Flac. Selon elle, il y manque les installations nécessaires. Elle propose plutôt l’arène de Blue-Bay.\n\nLa fédération de volley-ball juge cela injuste, car des tournois privés y seraient autorisés. L’entraînement devait débuter le 12 janvier. Les Jeux des îles de l’océan Indien auront lieu en août 2027 aux Comores. Le ministère des Sports a pris contact avec la Beach Authority."
+      },
+      "en": {
+       "titel": "Beach volleyball: national team barred from training at Flic-en-Flac",
+       "text": "The Mauritius beach volleyball team has nowhere to train. The Beach Authority has refused the use of the public beach at Flic-en-Flac. It says the necessary facilities are missing there. It suggests the arena at Blue Bay instead.\n\nThe volleyball federation calls this unfair, saying private tournaments are allowed on the beach. Training was due to start on 12 January. The Indian Ocean Island Games take place in Comoros in August 2027. The sports ministry has contacted the authority."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Beachvolleyballer von Mauritius dürfen nicht am Strand von Flic-en-Flac trainieren. Die Strandbehörde hat das abgelehnt und schlägt Blue Bay vor. Der Verband hält das für ungerecht. Die Zeit drängt, denn im August 2027 beginnen auf den Komoren die Inselspiele.",
+       "stichpunkte": [
+        "Beach Authority lehnt Training am Strand ab",
+        "Vorschlag: Arena in Blue Bay",
+        "Verband beklagt ungleiche Behandlung",
+        "Inselspiele im August 2027 auf den Komoren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les beach-volleyeurs mauriciens ne peuvent pas s’entraîner sur la plage de Flic-en-Flac. La Beach Authority a refusé et propose Blue-Bay. La fédération trouve cela injuste. Le temps presse, car les Jeux des îles ont lieu en août 2027 aux Comores.",
+       "stichpunkte": [
+        "La Beach Authority refuse la plage",
+        "Alternative proposée : l’arène de Blue-Bay",
+        "La fédération dénonce une inégalité",
+        "Jeux des îles en août 2027 aux Comores"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Mauritius beach volleyball players may not train on the beach at Flic-en-Flac. The Beach Authority has refused and suggests Blue Bay. The federation considers this unfair. Time is short, as the Island Games take place in Comoros in August 2027.",
+       "stichpunkte": [
+        "Beach Authority refuses training on the beach",
+        "Suggested alternative: arena at Blue Bay",
+        "Federation complains of unequal treatment",
+        "Island Games in August 2027 in Comoros"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "fuehrerschein-betrug-grand-baie",
    "rubrik": "justiz",
@@ -2605,7 +2668,7 @@
    "id": "wasserleitung-pierrefonds",
    "rubrik": "umwelt",
    "titel": "Pierrefonds: Feuer an Wasserleitung lässt Trinkwasser auslaufen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T09:47:51+04:00",
    "aktualisiert": "2026-12-28T09:47:51+04:00",
    "ort": "Pierrefonds",
@@ -2669,7 +2732,7 @@
    "id": "jobs-exportbetriebe-2026",
    "rubrik": "wirtschaft",
    "titel": "Exportbetriebe streichen in einem Jahr 2.709 Stellen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T11:00:00+04:00",
    "aktualisiert": "2026-12-28T11:00:00+04:00",
    "ort": "Mauritius",
@@ -20364,10 +20427,107 @@
    "rubrik": "alltag",
    "status": "aktiv",
    "gewicht": 4,
-   "titel": "157 Verkehrstote in diesem Jahr, mehr als im ganzen Jahr 2025",
+   "titel": "Verkehrstote 2026: Sieben von zehn waren zu Fuß oder mit dem Motorrad unterwegs",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-29T13:01:43+04:00",
+   "aktualisiert": "2026-12-31T11:30:00+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-31T11:30:00+04:00",
+     "nurDatum": false,
+     "titel": "Verkehrstote 2026: Sieben von zehn waren zu Fuß oder mit dem Motorrad unterwegs",
+     "text": "Motorradfahrer und Fußgänger sind auf den Straßen von Mauritius am stärksten gefährdet. Bis zum 29. Dezember starben in diesem Jahr 62 Motorradfahrer und 48 Fußgänger. Das sind rund 70 Prozent aller 157 Verkehrstoten. Im Jahr 2025 gab es insgesamt 124 Tote.\n\n56 der Opfer waren älter als 60 Jahre, zehn mehr als im Vorjahr. Die meisten tödlichen Unfälle passieren nicht nachts, sondern zwischen 12 und 18 Uhr. Die Zahlen stammen von der Polizei.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/insecurite-clignotant-au-rouge-la-route-de-tous-les-dangers-avec-157-victimes-en-2026/726970/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Morts sur la route en 2026 : sept sur dix étaient à pied ou à moto",
+       "text": "Les motocyclistes et les piétons sont les plus exposés sur les routes mauriciennes. Au 29 décembre, 62 motocyclistes et 48 piétons étaient morts cette année. Cela représente environ 70 % des 157 victimes. En 2025, on avait compté 124 morts au total.\n\nParmi les victimes, 56 avaient plus de 60 ans, soit dix de plus que l’an dernier. La plupart des accidents mortels n’arrivent pas la nuit, mais entre 12 h et 18 h. Ces chiffres viennent de la police."
+      },
+      "en": {
+       "titel": "Road deaths in 2026: seven in ten were on foot or on a motorbike",
+       "text": "Motorcyclists and pedestrians are most at risk on the roads of Mauritius. By 29 December, 62 motorcyclists and 48 pedestrians had died this year. That is around 70% of all 157 road deaths. In 2025 there were 124 deaths in total.\n\nOf the victims, 56 were over 60, ten more than last year. Most fatal accidents happen not at night but between noon and 6 pm. The figures come from the police."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf den Straßen von Mauritius sterben vor allem Menschen auf dem Motorrad und zu Fuß. Sie machen in diesem Jahr rund 70 Prozent der Verkehrstoten aus. Viele Opfer waren älter als 60 Jahre. Besonders gefährlich ist der Nachmittag. Bereits am Dienstag war gemeldet worden, dass es schon mehr Tote gibt als im ganzen Jahr 2025.",
+       "stichpunkte": [
+        "157 Tote bis zum 29. Dezember, 2025 waren es 124",
+        "56 Opfer waren älter als 60 Jahre",
+        "Gefährlichste Zeit: 12 bis 18 Uhr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Sur les routes mauriciennes, ce sont surtout des motocyclistes et des piétons qui meurent. Ils représentent cette année environ 70 pour cent des victimes. Beaucoup avaient plus de 60 ans. L’après-midi est particulièrement dangereux. Déjà mardi, on avait appris qu’il y avait plus de morts que durant toute l’année 2025.",
+       "stichpunkte": [
+        "157 morts au 29 décembre, contre 124 en 2025",
+        "56 victimes avaient plus de 60 ans",
+        "Heures les plus dangereuses : 12 h à 18 h"
+       ]
+      },
+      "en": {
+       "sprechtext": "On the roads of Mauritius, it is mainly motorcyclists and pedestrians who are dying. They make up around 70 per cent of road deaths this year. Many of the victims were over 60. Afternoons are especially dangerous. Already on Tuesday it was reported that there were more deaths than in all of 2025.",
+       "stichpunkte": [
+        "157 deaths by 29 December, up from 124 in 2025",
+        "56 victims were over 60",
+        "Most dangerous time: noon to 6 pm"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Tote",
+       "fr": "morts",
+       "en": "deaths"
+      },
+      "titel": {
+       "de": "Verkehrstote 2026 bis 29. Dezember",
+       "fr": "Morts sur la route en 2026, au 29 décembre",
+       "en": "Road deaths in 2026 to 29 December"
+      },
+      "werte": [
+       {
+        "wert": 62,
+        "hervor": true,
+        "label": {
+         "de": "Motorradfahrer",
+         "fr": "Motocyclistes",
+         "en": "Motorcyclists"
+        }
+       },
+       {
+        "wert": 48,
+        "label": {
+         "de": "Fußgänger",
+         "fr": "Piétons",
+         "en": "Pedestrians"
+        }
+       },
+       {
+        "wert": 22,
+        "label": {
+         "de": "Autofahrer",
+         "fr": "Conducteurs (4 roues)",
+         "en": "Drivers (4 wheels)"
+        }
+       },
+       {
+        "wert": 15,
+        "label": {
+         "de": "Mitfahrer im Auto",
+         "fr": "Passagers (4 roues)",
+         "en": "Passengers (4 wheels)"
+        }
+       }
+      ],
+      "quelle": "Police"
+     }
+    },
     {
      "zeit": "2026-12-29T13:01:43+04:00",
      "nurDatum": false,
@@ -21258,13 +21418,73 @@
   {
    "id": "psac-2026",
    "rubrik": "soziales",
-   "titel": "PSAC 2026: Rodrigues vor Mauritius bei Bestehensquote",
-   "status": "archiv",
+   "titel": "PSAC: Ergebnisse der Nachprüfung kommen am 6. Januar",
+   "status": "aktiv",
    "erstellt": "2026-12-11T12:00:00+04:00",
-   "aktualisiert": "2026-12-17T18:15:00+04:00",
+   "aktualisiert": "2026-12-31T09:57:21+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-31T09:57:21+04:00",
+     "nurDatum": false,
+     "titel": "PSAC: Ergebnisse der Nachprüfung kommen am 6. Januar",
+     "text": "Die Ergebnisse der PSAC-Nachprüfung werden am 6. Januar 2027 veröffentlicht. Nach Angaben des Prüfungsamts MES haben 3.072 Kinder daran teilgenommen. Die PSAC ist der Abschluss der Grundschule.\n\nBei der ersten Prüfung haben 74,22 Prozent bestanden, das sind 10.163 von 13.693 Kindern. Mit der Nachprüfung kann sich diese Quote noch ändern.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/psac-2026-les-resultats-du-resit-attendus-le-6-janvier"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "PSAC : résultats du rattrapage le 6 janvier",
+       "text": "Les résultats du rattrapage du PSAC seront publiés le 6 janvier 2027. Selon le Mauritius Examinations Syndicate (MES), 3 072 enfants y ont participé. Le PSAC marque la fin de l’école primaire.\n\nÀ la première session, 74,22 % des enfants ont réussi, soit 10 163 sur 13 693. Ce taux peut encore changer avec le rattrapage."
+      },
+      "en": {
+       "titel": "PSAC: resit results due on 6 January",
+       "text": "The results of the PSAC resits will be published on 6 January 2027. According to the examinations body MES, 3,072 children took part. The PSAC marks the end of primary school.\n\nIn the first exams, 74.22% passed, or 10,163 of 13,693 children. The resits may still change that rate."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Familien auf Mauritius erfahren am 6. Januar, wie die Nachprüfung zum Grundschulabschluss PSAC ausgegangen ist. 3.072 Kinder haben daran teilgenommen. Beim ersten Mal hatten gut 74 Prozent bestanden. Bereits am 11. Dezember waren die ersten Ergebnisse bekannt gegeben worden.",
+       "stichpunkte": [
+        "Ergebnisse am 6. Januar 2027",
+        "3.072 Kinder bei der Nachprüfung",
+        "Erste Prüfung: 74,22 % bestanden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les familles mauriciennes connaîtront le 6 janvier les résultats du rattrapage du PSAC, l’examen de fin de primaire. 3 072 enfants y ont participé. La première fois, un peu plus de 74 pour cent avaient réussi. Déjà le 11 décembre, les premiers résultats avaient été annoncés.",
+       "stichpunkte": [
+        "Résultats le 6 janvier 2027",
+        "3 072 enfants au rattrapage",
+        "Première session : 74,22 % de réussite"
+       ]
+      },
+      "en": {
+       "sprechtext": "Families in Mauritius will learn on 6 January how the resits for the PSAC, the primary school leaving exam, turned out. 3,072 children took part. The first time, just over 74 per cent passed. Already on 11 December the first results were announced.",
+       "stichpunkte": [
+        "Results on 6 January 2027",
+        "3,072 children took the resits",
+        "First exams: 74.22% passed"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "74,22 %",
+       "fr": "74,22 %",
+       "en": "74.22%"
+      },
+      "text": {
+       "de": "bestanden die PSAC-Prüfung 2026 beim ersten Mal, vor der Nachprüfung",
+       "fr": "de réussite au PSAC 2026 (fin du primaire), avant le rattrapage",
+       "en": "passed the 2026 PSAC primary school exam before the resits"
+      }
+     }
+    },
     {
      "zeit": "2026-12-17T18:15:00+04:00",
      "nurDatum": false,
@@ -26111,10 +26331,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-31T09:37:00+04:00",
-  "de": "Zwei Stauseen auf Mauritius nähern sich der kritischen Marke von 20 Prozent. Silvester wird heiß, an der Küste sind bis zu 36 Grad möglich. Die Polizei kontrolliert über den Jahreswechsel auch am Tag auf Alkohol.",
-  "fr": "À Maurice, deux réservoirs se rapprochent du seuil critique de 20 %. Le 31 décembre sera chaud, avec jusqu’à 36 °C sur la côte. Pour le Nouvel An, la police contrôle l’alcoolémie aussi en journée.",
-  "en": "Two reservoirs in Mauritius are nearing the critical 20% mark. New Year’s Eve will be hot, with up to 36°C on the coast. Police are testing for alcohol during the day as well over the New Year."
+  "zeit": "2026-12-31T11:36:00+04:00",
+  "de": "Auf den Straßen von Mauritius starben 2026 vor allem Motorradfahrer und Fußgänger. Zwei Stauseen nähern sich der kritischen Marke von 20 Prozent. Die Ergebnisse der PSAC-Nachprüfung kommen am 6. Januar.",
+  "fr": "En 2026, les routes mauriciennes ont surtout tué des motocyclistes et des piétons. Deux réservoirs se rapprochent du seuil critique de 20 %. Les résultats du rattrapage du PSAC sont attendus le 6 janvier.",
+  "en": "In 2026, most of those killed on the roads of Mauritius were motorcyclists and pedestrians. Two reservoirs are nearing the critical 20% mark. PSAC resit results are due on 6 January."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
