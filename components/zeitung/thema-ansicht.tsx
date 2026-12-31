@@ -19,10 +19,12 @@ interface ThemaAnsichtProps {
   dossiers?: Dossier[];
   /** Verwandte Themen (serverseitig ausgewählt). */
   verwandt?: VerwandtesThema[];
+  /** Zuletzt aktualisierte Themen (serverseitig ausgewählt). */
+  neueste?: VerwandtesThema[];
 }
 
 /** Einzelnes Thema, z. B. aus einem geteilten Link. */
-export function ThemaAnsicht({ thema, stand, dossiers = [], verwandt = [] }: ThemaAnsichtProps) {
+export function ThemaAnsicht({ thema, stand, dossiers = [], verwandt = [], neueste = [] }: ThemaAnsichtProps) {
   const [sprache, waehleSprache] = useZeitungSprache();
   const { jetzt } = useJetzt(Date.parse(stand) || 0);
   const texte = TEXTE[sprache];
@@ -50,6 +52,7 @@ export function ThemaAnsicht({ thema, stand, dossiers = [], verwandt = [] }: The
           />
         </section>
         <VerwandteThemen themen={verwandt} sprache={sprache} texte={texte} />
+        <VerwandteThemen themen={neueste} sprache={sprache} texte={texte} art="neueste" />
       </main>
       <ShopBanner texte={texte} />
       <footer className="gz-rahmen gz-fuss">

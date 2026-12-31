@@ -4,10 +4,9 @@ import path from 'node:path';
 import { ImageResponse } from 'next/og';
 
 import { findeDossier } from '@/lib/zeitung/dossiers';
-import { ladeDossiers, ladeZeitung } from '@/lib/zeitung/lade-daten';
+import { ladeDossiers, ladeThema, ladeZeitung } from '@/lib/zeitung/lade-daten';
 import { SEITEN_BESCHREIBUNGEN, SEITEN_NAME } from '@/lib/zeitung/seite';
 import { istSprache, meldungText } from '@/lib/zeitung/sprache';
-import { findeThema } from '@/lib/zeitung/teilen';
 import { TEXTE } from '@/lib/zeitung/texte';
 import type { RubrikId, Sprache } from '@/lib/zeitung/types';
 
@@ -72,7 +71,7 @@ interface Inhalt {
 
 async function inhalt(art: string, id: string, sprache: Sprache): Promise<Inhalt | null> {
   if (art === 'thema') {
-    const thema = findeThema(await ladeZeitung(), id);
+    const thema = await ladeThema(await ladeZeitung(), id);
     if (!thema) return null;
     const u = thema.updates[0];
     return {

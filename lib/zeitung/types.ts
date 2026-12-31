@@ -77,6 +77,12 @@ export interface Meldung {
 
 export type ThemaStatus = 'aktiv' | 'archiv';
 
+/** Thema, das nur noch im Langzeit-Archiv liegt (archiv/<id>.json auf dem Daten-Branch). */
+export interface ArchivVerweis {
+  id: string;
+  aktualisiert: string;
+}
+
 /** Ein Thema bündelt alle Meldungen zu einer Geschichte. */
 export type InselId = 'mauritius' | 'rodrigues' | 'reunion';
 

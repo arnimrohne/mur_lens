@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import type { Dossier, Thema, ZeitungDaten } from '@/lib/zeitung/types';
-import { verwandteThemen } from '@/lib/zeitung/verwandt';
+import { neuesteThemen, verwandteThemen } from '@/lib/zeitung/verwandt';
 
 const JETZT = Date.parse('2026-12-06T12:00:00+04:00');
 const TAG = 86_400_000;
@@ -41,5 +41,12 @@ describe('Mehr zum Thema', () => {
   it('zählt „Mauritius“ nicht als gemeinsamen Ort', () => {
     const haupt = thema('haupt', 0, { ort: 'Mauritius', rubrik: 'politik' });
     expect(verwandteThemen(daten([haupt, thema('x', 1, { ort: 'Mauritius', rubrik: 'sport' })]), haupt, [], 'de')).toEqual([]);
+  });
+});
+
+describe('Neueste Themen', () => {
+  it('zeigt die zuletzt aktualisierten ohne die schon gezeigten', () => {
+    const d = daten([thema('alt', 9), thema('haupt', 0), thema('neu', 1), thema('schon', 2), thema('mitte', 3)]);
+    expect(neuesteThemen(d, ['haupt', 'schon'], 'de', 2).map((t) => t.id)).toEqual(['neu', 'mitte']);
   });
 });

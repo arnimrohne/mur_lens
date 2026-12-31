@@ -37,5 +37,18 @@ export function verwandteThemen(daten: ZeitungDaten, thema: Thema, dossiers: Dos
     .filter(({ punkte }) => punkte > 0)
     .sort((a, b) => b.punkte - a.punkte || Date.parse(b.t.aktualisiert) - Date.parse(a.t.aktualisiert))
     .slice(0, max)
-    .map(({ t }) => ({ id: t.id, rubrik: t.rubrik, titel: meldungText(t.updates[0], 'titel', sprache), aktualisiert: t.aktualisiert, ort: t.ort }));
+    .map(({ t }) => verweis(t, sprache));
+}
+
+function verweis(t: Thema, sprache: Sprache): VerwandtesThema {
+  return { id: t.id, rubrik: t.rubrik, titel: meldungText(t.updates[0], 'titel', sprache), aktualisiert: t.aktualisiert, ort: t.ort };
+}
+
+/** „Neueste Themen“: die zuletzt aktualisierten Themen, ohne die schon gezeigten. */
+export function neuesteThemen(daten: ZeitungDaten, ohne: readonly string[], sprache: Sprache, max = 6): VerwandtesThema[] {
+  return daten.themen
+    .filter((t) => !ohne.includes(t.id))
+    .sort((a, b) => Date.parse(b.aktualisiert) - Date.parse(a.aktualisiert))
+    .slice(0, max)
+    .map((t) => verweis(t, sprache));
 }

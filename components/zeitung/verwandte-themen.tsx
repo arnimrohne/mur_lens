@@ -5,13 +5,25 @@ import type { OberflaechenTexte } from '@/lib/zeitung/texte';
 import type { Sprache } from '@/lib/zeitung/types';
 import type { VerwandtesThema } from '@/lib/zeitung/verwandt';
 
-const TITEL: Record<Sprache, string> = { de: 'Mehr zum Thema', fr: 'À lire aussi', en: 'Related stories' };
+type Art = 'verwandt' | 'neueste';
 
-export function VerwandteThemen({ themen, sprache, texte }: { themen: VerwandtesThema[]; sprache: Sprache; texte: OberflaechenTexte }) {
+const TITEL: Record<Art, Record<Sprache, string>> = {
+  verwandt: { de: 'Mehr zum Thema', fr: 'À lire aussi', en: 'Related stories' },
+  neueste: { de: 'Neueste Themen', fr: 'Derniers sujets', en: 'Latest stories' },
+};
+
+interface VerwandteThemenProps {
+  themen: VerwandtesThema[];
+  sprache: Sprache;
+  texte: OberflaechenTexte;
+  art?: Art;
+}
+
+export function VerwandteThemen({ themen, sprache, texte, art = 'verwandt' }: VerwandteThemenProps) {
   if (themen.length === 0) return null;
   return (
-    <section className="gz-verwandt" aria-labelledby="h-verwandt">
-      <h2 id="h-verwandt" className="gz-abschnitt-titel">{TITEL[sprache]}</h2>
+    <section className="gz-verwandt" aria-labelledby={`h-${art}`}>
+      <h2 id={`h-${art}`} className="gz-abschnitt-titel">{TITEL[art][sprache]}</h2>
       <ul>
         {themen.map((t) => (
           <li key={t.id} className={`gz-verwandt-${t.rubrik}`}>
