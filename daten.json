@@ -1,8 +1,131 @@
 {
  "schema": 1,
- "stand": "2026-12-31T17:22:00+04:00",
- "laeufe": 207,
+ "stand": "2026-12-31T21:37:00+04:00",
+ "laeufe": 208,
  "topics": [
+  {
+   "id": "saebelangriff-phoenix",
+   "rubrik": "justiz",
+   "titel": "Phoenix: Autofahrerin mit Säbel angegriffen",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T17:51:28+04:00",
+   "aktualisiert": "2026-12-31T17:51:28+04:00",
+   "ort": "Phoenix",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-31T17:51:28+04:00",
+     "nurDatum": false,
+     "titel": "Phoenix: Autofahrerin mit Säbel angegriffen",
+     "text": "In Phoenix ist am Mittwochvormittag eine 50-jährige Autofahrerin mit einem Säbel angegriffen worden. Sie wurde am Kopf verletzt und kam ins Krankenhaus. Kurz zuvor soll sie eine andere Frau mitgenommen haben, die zur Polizei wollte.\n\nEin Mann auf einem Motorrad soll das Auto gestoppt und eine Scheibe eingeschlagen haben. Die Polizei sucht ihn. Warum er angriff, ist nicht bekannt.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202612310479.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Phoenix : une automobiliste attaquée au sabre",
+       "text": "À Phoenix, une automobiliste de 50 ans a été attaquée au sabre mercredi matin. Blessée à la tête, elle a été hospitalisée. Peu avant, elle aurait pris à bord une autre femme qui voulait se rendre à la police.\n\nUn homme à moto aurait arrêté la voiture et brisé une vitre. La police le recherche. Le motif de l’attaque n’est pas connu."
+      },
+      "en": {
+       "titel": "Phoenix: woman driver attacked with a sabre",
+       "text": "In Phoenix, a 50-year-old woman driver was attacked with a sabre on Wednesday morning. She suffered head injuries and was taken to hospital. Shortly before, she is said to have given a lift to another woman who wanted to go to the police.\n\nA man on a motorbike allegedly stopped the car and smashed a window. Police are looking for him. The motive is not known."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Phoenix ist eine Autofahrerin mit einem Säbel angegriffen und verletzt worden. Sie wollte offenbar nur einer anderen Frau helfen. Der Angreifer kam auf einem Motorrad. Die Polizei sucht nach ihm.",
+       "stichpunkte": [
+        "50-Jährige am Kopf verletzt",
+        "Tat am Mittwochvormittag gegen 10.30 Uhr",
+        "Angreifer ist noch auf der Flucht",
+        "Motiv bisher unbekannt"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Phoenix, une automobiliste a été attaquée au sabre et blessée. Elle voulait apparemment seulement aider une autre femme. L’agresseur est arrivé à moto. La police le recherche.",
+       "stichpunkte": [
+        "Une femme de 50 ans blessée à la tête",
+        "Attaque mercredi matin vers 10 h 30",
+        "L’agresseur est toujours en fuite",
+        "Motif encore inconnu"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Phoenix, a woman driver was attacked with a sabre and injured. She apparently only wanted to help another woman. The attacker arrived on a motorbike. Police are looking for him.",
+       "stichpunkte": [
+        "50-year-old suffered head injuries",
+        "Attack on Wednesday at about 10:30 am",
+        "Attacker is still at large",
+        "Motive not yet known"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "unfall-saint-pierre-silvester-2026",
+   "rubrik": "justiz",
+   "titel": "Saint-Pierre: Motorradfahrer stirbt am Silvestertag",
+   "status": "aktiv",
+   "erstellt": "2026-12-31T19:12:39+04:00",
+   "aktualisiert": "2026-12-31T19:12:39+04:00",
+   "ort": "Moka",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2026-12-31T19:12:39+04:00",
+     "nurDatum": false,
+     "titel": "Saint-Pierre: Motorradfahrer stirbt am Silvestertag",
+     "text": "Bei einem Unfall in Saint-Pierre ist am 31. Dezember ein 46-jähriger Motorradfahrer gestorben. Auf der Hauptstraße in L’Avenir waren ein Auto und ein Motorrad beteiligt. Der Mann starb noch am Unfallort.\n\nWie es zu dem Unfall kam, ist noch nicht bekannt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/collision-saint-pierre-un-motocycliste-de-46-ans-perd-la-vie"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Saint-Pierre : un motocycliste meurt le 31 décembre",
+       "text": "Un motocycliste de 46 ans est mort dans un accident à Saint-Pierre le 31 décembre. Une voiture et une moto étaient impliquées, sur la route principale à L’Avenir. L’homme est décédé sur place.\n\nLes circonstances ne sont pas encore connues."
+      },
+      "en": {
+       "titel": "Saint-Pierre: motorcyclist dies on New Year’s Eve",
+       "text": "A 46-year-old motorcyclist died in an accident in Saint-Pierre on 31 December. A car and a motorbike were involved, on the main road at L’Avenir. The man died at the scene.\n\nIt is not yet known how the accident happened."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Saint-Pierre ist am Silvestertag ein Motorradfahrer ums Leben gekommen. An dem Unfall war auch ein Auto beteiligt. Der 46-Jährige starb noch an der Unfallstelle. Wie es dazu kam, ist noch offen.",
+       "stichpunkte": [
+        "Unfall auf der Hauptstraße in L’Avenir",
+        "Auto und Motorrad beteiligt",
+        "46-Jähriger starb am Unfallort"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Saint-Pierre, un motocycliste a perdu la vie le 31 décembre. Une voiture était aussi impliquée dans l’accident. L’homme de 46 ans est mort sur place. Les circonstances restent à établir.",
+       "stichpunkte": [
+        "Accident sur la route principale à L’Avenir",
+        "Une voiture et une moto impliquées",
+        "L’homme de 46 ans est mort sur place"
+       ]
+      },
+      "en": {
+       "sprechtext": "A motorcyclist lost his life in Saint-Pierre on New Year’s Eve. A car was also involved in the accident. The 46-year-old died at the scene. How it happened is still unclear.",
+       "stichpunkte": [
+        "Accident on the main road at L’Avenir",
+        "A car and a motorbike involved",
+        "46-year-old died at the scene"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "saebelangriff-bel-air",
    "rubrik": "justiz",
@@ -2352,7 +2475,7 @@
    "id": "cavadee-vorbereitung-2027",
    "rubrik": "alltag",
    "titel": "Thaipoosam Cavadee: Behörden bereiten das Fest vor",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T20:26:24+04:00",
    "aktualisiert": "2026-12-28T20:26:24+04:00",
    "ort": "Port-Louis",
@@ -2413,7 +2536,7 @@
    "id": "cannabis-drei-funde-dezember-2026",
    "rubrik": "justiz",
    "titel": "Polizei findet 110 Cannabispflanzen an drei Orten",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T20:19:11+04:00",
    "aktualisiert": "2026-12-28T20:19:11+04:00",
    "ort": "Curepipe",
@@ -2705,7 +2828,7 @@
    "id": "medikamentenlager-phoenix",
    "rubrik": "soziales",
    "titel": "Neues Lager in Phoenix soll Medikamente besser schützen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T18:51:53+04:00",
    "aktualisiert": "2026-12-28T18:51:53+04:00",
    "ort": "Phoenix",
@@ -6453,7 +6576,7 @@
    "id": "vermisste-arbeiterin-bangladesch",
    "rubrik": "soziales",
    "titel": "Vermisste Frau aus Bangladesch: Keine Hinweise auf eine Ausreise",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T12:00:00+04:00",
    "aktualisiert": "2026-12-28T19:00:00+04:00",
    "ort": "Mauritius",
@@ -6672,13 +6795,64 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Fünf Tage Kontrollen: 34 Fahrer mit Alkohol, 10 mit Drogen",
+   "titel": "Alkohol und Drogen am Steuer: Acht Fahrer an einem Abend gestoppt",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-31T06:21:40+04:00",
+   "aktualisiert": "2026-12-31T18:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2026-12-31T18:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Alkohol und Drogen am Steuer: Acht Fahrer an einem Abend gestoppt",
+     "text": "Die Polizei hat am Mittwoch, 30. Dezember, acht Fahrer wegen Alkohol oder Drogen am Steuer gestoppt. Nach den neuen Verkehrsregeln verlieren sie ihren Führerschein sofort vorläufig. Ein Richter kann ein Fahrverbot von meist zwei bis sechs Monaten anordnen.\n\nBei einem Schuldspruch kommt eine Geldstrafe dazu. Beim ersten Mal sind es 20.000 bis 50.000 Rupien, bei einer Wiederholung 50.000 bis 75.000. Auch Gefängnis ist möglich.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/controles-de-fin-dannee-huit-automobilistes-prives-de-permis-mercredi-soir-pour-alcoolemie-et-drogue/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Alcool et drogue au volant : huit conducteurs arrêtés en un soir",
+       "text": "La police a arrêté huit conducteurs mercredi 30 décembre pour alcool ou drogue au volant. Selon les nouvelles règles, leur permis est suspendu immédiatement. Un magistrat peut interdire de conduire, en général pour deux à six mois.\n\nEn cas de condamnation, une amende s’ajoute : de 20 000 à 50 000 roupies la première fois, de 50 000 à 75 000 en cas de récidive. La prison est aussi possible."
+      },
+      "en": {
+       "titel": "Drink and drug driving: eight drivers stopped in one evening",
+       "text": "Police stopped eight drivers on Wednesday, 30 December, for driving under the influence of alcohol or drugs. Under the new traffic rules, their licences are suspended immediately. A magistrate can impose a driving ban, usually of two to six months.\n\nIf convicted, they also face a fine: 20,000 to 50,000 rupees for a first offence, 50,000 to 75,000 for a repeat offence. Prison is possible too."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Acht Fahrer haben auf Mauritius an einem Tag ihren Führerschein vorläufig verloren. Sie waren mit Alkohol oder Drogen am Steuer unterwegs. Ein Richter kann ihnen das Fahren für mehrere Monate verbieten. Dazu kommen hohe Geldstrafen. Zuvor hatte die Polizei vom 25. bis zum 29. Dezember 34 Fahrer mit Alkohol erwischt.",
+       "stichpunkte": [
+        "Führerschein sofort vorläufig weg",
+        "Fahrverbot meist 2 bis 6 Monate",
+        "Erste Tat: Rs 20.000 bis 50.000 Strafe",
+        "Wiederholung: Rs 50.000 bis 75.000"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Huit conducteurs ont vu leur permis suspendu en une journée à Maurice. Ils conduisaient sous l’effet de l’alcool ou de la drogue. Un magistrat peut leur interdire de conduire pendant plusieurs mois. De lourdes amendes s’y ajoutent. Auparavant, la police avait surpris 34 conducteurs en état d’ivresse du 25 au 29 décembre.",
+       "stichpunkte": [
+        "Permis suspendu immédiatement",
+        "Interdiction : en général 2 à 6 mois",
+        "1re infraction : Rs 20 000 à 50 000",
+        "Récidive : Rs 50 000 à 75 000"
+       ]
+      },
+      "en": {
+       "sprechtext": "Eight drivers in Mauritius had their licences suspended in a single day. They were driving under the influence of alcohol or drugs. A magistrate can ban them from driving for several months. Heavy fines come on top. Earlier, police caught 34 drivers over alcohol between 25 and 29 December.",
+       "stichpunkte": [
+        "Licence suspended immediately",
+        "Driving ban usually 2 to 6 months",
+        "First offence: Rs 20,000 to 50,000 fine",
+        "Repeat offence: Rs 50,000 to 75,000"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-31T06:21:40+04:00",
      "nurDatum": false,
@@ -21906,12 +22080,60 @@
   {
    "id": "dorfratswahlen",
    "rubrik": "politik",
-   "status": "archiv",
-   "gewicht": 4,
-   "titel": "Dorfratswahlen auf 22. August 2027 verschoben, zehn neue Dorfräte",
+   "status": "aktiv",
+   "gewicht": 3,
+   "titel": "Dorfratswahlen: Reform Party will in bis zu 140 Dörfern antreten",
    "erstellt": "2026-12-04T12:00:00+04:00",
-   "aktualisiert": "2026-12-19T15:56:00+04:00",
+   "aktualisiert": "2026-12-31T17:34:53+04:00",
    "updates": [
+    {
+     "zeit": "2026-12-31T17:34:53+04:00",
+     "nurDatum": false,
+     "titel": "Dorfratswahlen: Reform Party will in bis zu 140 Dörfern antreten",
+     "text": "Die Oppositionspartei Reform Party will bei den Dorfratswahlen in möglichst vielen Dörfern antreten. Ihr Chef Roshi Bhadain sprach in seiner Neujahrsbotschaft von bis zu 140 Dörfern. Gewählt wird am 22. August 2027.\n\nBhadain nannte 2026 ein schwieriges Jahr. Er verwies auf Probleme mit Wasser und Strom sowie auf Drogen. Jungen Menschen rät er, bei der Berufswahl an die Folgen der künstlichen Intelligenz zu denken.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/voeux-du-nouvel-2027-roshi-bhadain-evoque-les-defis-du-pays-et-les-enjeux-lies-lintelligence"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Élections villageoises : le Reform Party vise jusqu’à 140 villages",
+       "text": "Le Reform Party, parti d’opposition, veut être présent dans le plus de villages possible aux élections villageoises. Son leader Roshi Bhadain a parlé, dans son message du Nouvel An, d’un maximum de 140 villages. Le vote aura lieu le 22 août 2027.\n\nRoshi Bhadain juge que 2026 a été une année difficile. Il cite l’eau, l’électricité et la drogue. Il conseille aux jeunes de tenir compte de l’intelligence artificielle dans le choix de leur métier."
+      },
+      "en": {
+       "titel": "Village elections: Reform Party aims to stand in up to 140 villages",
+       "text": "The opposition Reform Party wants to stand in as many villages as possible in the village elections. In his New Year message, its leader Roshi Bhadain spoke of up to 140 villages. The vote takes place on 22 August 2027.\n\nBhadain called 2026 a difficult year. He pointed to problems with water and electricity, and to drugs. He advises young people to consider the effects of artificial intelligence when choosing a career."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Reform Party will bei den Dorfratswahlen auf Mauritius in bis zu 140 Dörfern antreten. Das kündigte Parteichef Roshi Bhadain zum neuen Jahr an. Er nannte 2026 ein schwieriges Jahr, vor allem wegen Wasser, Strom und Drogen. Bereits am 18. Dezember hatte das Parlament die Wahl auf den 22. August 2027 gelegt.",
+       "stichpunkte": [
+        "Kandidaten in bis zu 140 Dörfern geplant",
+        "Neujahrsbotschaft von Roshi Bhadain",
+        "Themen: Wasser, Strom, Drogen, KI"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le Reform Party veut se présenter dans un maximum de 140 villages aux élections villageoises. Son leader Roshi Bhadain l’a annoncé pour la nouvelle année. Il juge que 2026 a été difficile, surtout à cause de l’eau, de l’électricité et de la drogue. Déjà le 18 décembre, le Parlement avait fixé le vote au 22 août 2027.",
+       "stichpunkte": [
+        "Des candidats dans un maximum de 140 villages",
+        "Message du Nouvel An de Roshi Bhadain",
+        "Thèmes : eau, électricité, drogue, IA"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Reform Party wants to stand in up to 140 villages in the village elections in Mauritius. Party leader Roshi Bhadain announced this for the new year. He called 2026 difficult, mainly because of water, electricity and drugs. Already on 18 December, parliament set the vote for 22 August 2027.",
+       "stichpunkte": [
+        "Candidates planned in up to 140 villages",
+        "New Year message from Roshi Bhadain",
+        "Issues: water, electricity, drugs, AI"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-19T15:56:00+04:00",
      "nurDatum": false,
@@ -27062,10 +27284,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-31T17:22:00+04:00",
-  "de": "Die Hitze belastet das Stromnetz, der Versorger CEB bittet ums Sparen zwischen 18 und 22 Uhr. Über Neujahr sind an der Küste bis zu 37 Grad möglich. Nach Mauritius kommen mehr Touristen, doch kleine Händler spüren davon wenig.",
-  "fr": "La chaleur pèse sur le réseau électrique : le CEB demande de consommer moins entre 18 h et 22 h. Jusqu’à 37 °C sont possibles sur la côte au Nouvel An. Les touristes sont plus nombreux, mais les petits commerçants en profitent peu.",
-  "en": "The heat is straining the power grid, and the CEB asks people to save electricity between 6 pm and 10 pm. Up to 37°C is possible on the coast over New Year. More tourists are coming, but small traders see little benefit."
+  "zeit": "2026-12-31T21:37:00+04:00",
+  "de": "Über Neujahr bleibt es sehr heiß, an der Küste sind bis zu 37 Grad möglich. Die Polizei stoppte am Mittwoch acht Fahrer mit Alkohol oder Drogen am Steuer. Ab dem 1. Januar gilt auf viele neue Versicherungen eine Steuer von 5 Prozent.",
+  "fr": "Il fera toujours très chaud au Nouvel An, avec jusqu’à 37 °C possibles sur la côte. Mercredi, la police a arrêté huit conducteurs pour alcool ou drogue au volant. Dès le 1er janvier, une taxe de 5 % s’applique à de nombreuses nouvelles assurances.",
+  "en": "It will stay very hot over New Year, with up to 37°C possible on the coast. On Wednesday, police stopped eight drivers under the influence of alcohol or drugs. From 1 January, a 5% tax applies to many new insurance policies."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
