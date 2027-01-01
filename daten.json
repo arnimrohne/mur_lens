@@ -1,8 +1,138 @@
 {
  "schema": 1,
- "stand": "2027-01-01T11:36:00+04:00",
- "laeufe": 211,
+ "stand": "2027-01-01T15:52:00+04:00",
+ "laeufe": 212,
  "topics": [
+  {
+   "id": "40-stunden-woche-2027",
+   "rubrik": "soziales",
+   "titel": "Gewerkschaftsbund MTUC will die 40-Stunden-Woche ohne Lohnkürzung",
+   "status": "aktiv",
+   "erstellt": "2027-01-01T15:00:00+04:00",
+   "aktualisiert": "2027-01-01T15:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-01T15:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Gewerkschaftsbund MTUC will die 40-Stunden-Woche ohne Lohnkürzung",
+     "text": "Der Gewerkschaftsbund MTUC ist für eine 40-Stunden-Woche auf Mauritius. Die Löhne dürften dabei nicht sinken, sagt die Koordinatorin für Gleichstellung. Vor allem Frauen würde das helfen, denn viele kümmern sich neben dem Beruf um Kinder und ältere Angehörige.\n\nDer MTUC fordert außerdem gleichen Lohn für gleichwertige Arbeit und mehr Schutz vor Belästigung im Betrieb. Die staatliche Grundrente soll weiter für alle gelten, unabhängig vom Einkommen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/priyadarshini-gupta-quedou-ramjeeawon-gender-youth-and-labour-migration-coordinator-au-mtuc-nous-sommes-en-faveur-de-la-semaine-de-40-h/726833/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Le MTUC favorable à la semaine de 40 heures sans baisse de salaire",
+       "text": "La centrale syndicale MTUC est favorable à la semaine de 40 heures à Maurice. Les salaires ne doivent pas baisser, précise sa coordinatrice pour l’égalité des genres. Les femmes surtout en profiteraient, car beaucoup s’occupent aussi des enfants et de parents âgés.\n\nLe MTUC réclame aussi un salaire égal pour un travail de valeur égale et une meilleure protection contre le harcèlement au travail. La pension de base doit rester ouverte à tous, sans condition de revenu."
+      },
+      "en": {
+       "titel": "Union body MTUC backs 40-hour week without pay cuts",
+       "text": "The union body MTUC supports a 40-hour week in Mauritius. Pay must not fall as a result, says its gender coordinator. Women in particular would benefit, as many also look after children and older relatives.\n\nThe MTUC also calls for equal pay for work of equal value and better protection against harassment at work. The basic state pension should remain available to everyone, regardless of income."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Gewerkschaftsbund MTUC wünscht sich auf Mauritius eine Arbeitswoche mit 40 Stunden. Der Lohn soll dabei gleich bleiben. Das würde besonders Frauen entlasten, die sich auch um die Familie kümmern. Der Bund verlangt außerdem gleichen Lohn für gleichwertige Arbeit.",
+       "stichpunkte": [
+        "40 Stunden pro Woche ohne weniger Lohn",
+        "Entlastung vor allem für Frauen",
+        "Mehr Schutz vor Belästigung im Betrieb",
+        "Grundrente soll für alle bleiben"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La centrale MTUC souhaite une semaine de travail de 40 heures à Maurice. Le salaire doit rester le même. Cela soulagerait surtout les femmes, qui s’occupent aussi de la famille. Le syndicat demande également un salaire égal pour un travail de valeur égale.",
+       "stichpunkte": [
+        "40 heures par semaine sans perte de salaire",
+        "Un soulagement surtout pour les femmes",
+        "Mieux protéger contre le harcèlement au travail",
+        "La pension de base doit rester pour tous"
+       ]
+      },
+      "en": {
+       "sprechtext": "The union body MTUC wants a 40-hour working week in Mauritius. Pay should stay the same. This would ease the burden on women in particular, who also look after their families. It also calls for equal pay for work of equal value.",
+       "stichpunkte": [
+        "40 hours a week with no loss of pay",
+        "Relief above all for women",
+        "Better protection against workplace harassment",
+        "Basic pension should remain for everyone"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "unglueck-pont-naturel-2027",
+   "rubrik": "alltag",
+   "titel": "Pont Naturel: Welle reißt Mann beim Selfie ins Meer",
+   "status": "aktiv",
+   "erstellt": "2027-01-01T14:29:41+04:00",
+   "aktualisiert": "2027-01-01T14:29:41+04:00",
+   "ort": "L'Escalier",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-01T14:29:41+04:00",
+     "nurDatum": false,
+     "titel": "Pont Naturel: Welle reißt Mann beim Selfie ins Meer",
+     "text": "Am Pont Naturel im Südosten von Mauritius ist ein Mann aus Nepal ins Meer gerissen worden. Nach ersten Angaben der Polizei machte er am Freitagvormittag auf den Felsen ein Selfie, als ihn eine hohe Welle traf. Er wird vermisst.\n\nEin Hubschrauber der Polizei, die Küstenwache und die Feuerwehr suchen nach ihm. Bei rauem Meer sollte niemand für Fotos auf die Felsen am Ufer steigen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/pont-naturel-un-nepalais-emporte-par-une-vague-les-selfies-sur-les-rochers-exposes-aux-vagues"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/sud-de-maurice-un-ressortissant-nepalais-porte-disparu-apres-une-chute-en-mer"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Pont Naturel : un homme emporté par une vague en plein selfie",
+       "text": "À Pont Naturel, dans le sud-est de Maurice, un Népalais a été emporté par la mer. Selon les premiers éléments de la police, il prenait un selfie sur les rochers vendredi matin quand une forte vague l’a frappé. Il est porté disparu.\n\nUn hélicoptère de la police, les garde-côtes et les pompiers le recherchent. Quand la mer est agitée, il ne faut pas monter sur les rochers pour prendre des photos."
+      },
+      "en": {
+       "titel": "Pont Naturel: wave sweeps man into the sea during selfie",
+       "text": "At Pont Naturel in the south-east of Mauritius, a man from Nepal has been swept into the sea. According to initial police information, he was taking a selfie on the rocks on Friday morning when a large wave hit him. He is missing.\n\nA police helicopter, the coast guard and firefighters are searching for him. When the sea is rough, nobody should climb onto the rocks to take photos."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Südosten von Mauritius hat eine Welle einen Mann ins Meer gerissen. Er machte gerade ein Selfie auf den Felsen am Pont Naturel. Polizei, Küstenwache und Feuerwehr suchen nach ihm. Bei hohen Wellen sollte niemand auf die Felsen steigen.",
+       "stichpunkte": [
+        "Unglück am Freitagvormittag am Pont Naturel",
+        "Mann aus Nepal wird vermisst",
+        "Suche mit Hubschrauber und Küstenwache",
+        "Bei hohen Wellen nicht auf die Felsen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans le sud-est de Maurice, une vague a emporté un homme en mer. Il prenait un selfie sur les rochers de Pont Naturel. La police, les garde-côtes et les pompiers le recherchent. Quand les vagues sont fortes, il ne faut pas monter sur les rochers.",
+       "stichpunkte": [
+        "Accident vendredi matin à Pont Naturel",
+        "Un Népalais est porté disparu",
+        "Recherches par hélicoptère et garde-côtes",
+        "Ne pas monter sur les rochers par forte houle"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the south-east of Mauritius, a wave has swept a man into the sea. He was taking a selfie on the rocks at Pont Naturel. Police, coast guard and firefighters are searching for him. Nobody should climb onto the rocks when waves are high.",
+       "stichpunkte": [
+        "Accident on Friday morning at Pont Naturel",
+        "Man from Nepal is missing",
+        "Search by helicopter and coast guard",
+        "Keep off the rocks when waves are high"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "made-in-moris-2026",
    "rubrik": "wirtschaft",
@@ -1878,7 +2008,7 @@
    "id": "kuehlgeraete-regeln-2026",
    "rubrik": "wirtschaft",
    "titel": "Kühlgeräte: Bis zu 1 Million Rupien Strafe bei Verstößen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T15:37:09+04:00",
    "aktualisiert": "2026-12-29T15:37:09+04:00",
    "ort": "Mauritius",
@@ -1942,7 +2072,7 @@
    "id": "angriff-polizist-saint-pierre-2026",
    "rubrik": "justiz",
    "titel": "Saint-Pierre: Polizist bei Verkehrskontrolle mit Helm geschlagen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T12:52:19+04:00",
    "aktualisiert": "2026-12-29T12:52:19+04:00",
    "ort": "Moka",
@@ -2062,7 +2192,7 @@
    "id": "nlta-service-2026",
    "rubrik": "alltag",
    "titel": "Nach Beschwerden: Verkehrsamt NLTA soll besser werden",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T12:00:00+04:00",
    "aktualisiert": "2026-12-29T12:00:00+04:00",
    "ort": "Port-Louis",
@@ -2125,7 +2255,7 @@
    "id": "akademien-wechsel-2027",
    "rubrik": "soziales",
    "titel": "Grade 10: Neue Anträge für Akademien am 6. und 7. Januar",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T12:39:17+04:00",
    "aktualisiert": "2026-12-29T12:39:17+04:00",
    "ort": "Mauritius",
@@ -2192,7 +2322,7 @@
    "id": "spezialoperationen-mauritius-2027",
    "rubrik": "soziales",
    "titel": "Gehirn-Operationen sollen bald auf Mauritius möglich sein",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T12:00:00+04:00",
    "aktualisiert": "2026-12-29T12:00:00+04:00",
    "ort": "Ebène",
@@ -2268,7 +2398,7 @@
    "id": "infektionen-krankenhaus-2025",
    "rubrik": "soziales",
    "titel": "Infektionen sind häufigste Todesursache in Krankenhäusern",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T14:30:00+04:00",
    "aktualisiert": "2026-12-29T14:30:00+04:00",
    "ort": "Mauritius",
@@ -4243,7 +4373,7 @@
    "id": "grossmarkt-preise-dezember-2026",
    "rubrik": "wirtschaft",
    "titel": "Großmarkt öffnet am Mittwoch, ab Neujahr drei Tage zu",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-27T05:00:00+04:00",
    "aktualisiert": "2026-12-29T12:00:00+04:00",
    "ort": "Mauritius",
@@ -6206,13 +6336,61 @@
   {
    "id": "weihnachtsbotschaft-bischof-2026",
    "rubrik": "soziales",
-   "titel": "Weihnachtsbotschaft: Bischof ruft zu mehr Dialog auf",
-   "status": "archiv",
+   "titel": "Neujahrsmesse in Camp-Levieux: Bischof wünscht sich Frieden",
+   "status": "aktiv",
    "erstellt": "2026-12-25T09:00:00+04:00",
-   "aktualisiert": "2026-12-25T09:00:00+04:00",
-   "ort": "Port-Louis",
+   "aktualisiert": "2027-01-01T13:31:00+04:00",
+   "ort": "Beau-Bassin–Rose-Hill",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2027-01-01T13:31:00+04:00",
+     "nurDatum": false,
+     "titel": "Neujahrsmesse in Camp-Levieux: Bischof wünscht sich Frieden",
+     "text": "Der katholische Bischof Jean Michaël Durhône hat sich für 2027 Frieden gewünscht. Er feierte die Neujahrsmesse in der Kirche Sainte-Odile in Camp-Levieux.\n\nDort sprach auch die junge Frau, die im Oktober bei einem Polizeieinsatz im Viertel angeschossen worden war. Sie erholt sich noch und dankte den Menschen auf Mauritius für ihre Gebete.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/messe-du-1er-janvier-mgr-durhone-appelle-une-annee-placee-sous-le-signe-de-la-paix"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Messe du Nouvel An à Camp-Levieux : l’évêque appelle à la paix",
+       "text": "L’évêque catholique Jean Michaël Durhône a souhaité une année 2027 placée sous le signe de la paix. Il a célébré la messe du Nouvel An à l’église Sainte-Odile, à Camp-Levieux.\n\nLa jeune femme blessée par balle en octobre lors d’une intervention policière dans le quartier y a aussi pris la parole. Encore en convalescence, elle a remercié les Mauriciens pour leurs prières."
+      },
+      "en": {
+       "titel": "New Year Mass in Camp-Levieux: bishop calls for peace",
+       "text": "Catholic bishop Jean Michaël Durhône has called for peace in 2027. He celebrated the New Year Mass at Sainte-Odile church in Camp-Levieux.\n\nThe young woman who was shot in October during a police operation in the neighbourhood also spoke there. She is still recovering and thanked the people of Mauritius for their prayers."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Bischof von Port-Louis hat zum neuen Jahr zum Frieden aufgerufen. Die Messe fand in Camp-Levieux statt. Dort sprach auch die Frau, die im Oktober von einem Schuss der Polizei verletzt worden war. Bereits an Weihnachten hatte der Bischof um mehr Dialog gebeten.",
+       "stichpunkte": [
+        "Neujahrsmesse in der Kirche Sainte-Odile",
+        "Bischof wünscht Frieden für 2027",
+        "Angeschossene Frau dankt für Gebete"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’évêque de Port-Louis a appelé à la paix pour la nouvelle année. La messe a eu lieu à Camp-Levieux. La femme blessée en octobre par un tir de la police y a aussi parlé. Déjà à Noël, l’évêque avait demandé plus de dialogue.",
+       "stichpunkte": [
+        "Messe du Nouvel An à l’église Sainte-Odile",
+        "L’évêque souhaite la paix pour 2027",
+        "La femme blessée remercie pour les prières"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Bishop of Port-Louis has called for peace in the new year. The Mass took place in Camp-Levieux. The woman injured by a police shot in October also spoke there. Already at Christmas, the bishop had asked for more dialogue.",
+       "stichpunkte": [
+        "New Year Mass at Sainte-Odile church",
+        "Bishop wishes for peace in 2027",
+        "Injured woman gives thanks for prayers"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T09:00:00+04:00",
      "nurDatum": false,
@@ -7962,7 +8140,7 @@
    "id": "loehne-la-tour-koenig",
    "rubrik": "soziales",
    "titel": "Real Garments: Lohn und Bonus kommen erst am Mittwoch",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T14:28:00+04:00",
    "aktualisiert": "2026-12-29T15:15:00+04:00",
    "ort": "La Tour Koenig",
@@ -11782,7 +11960,7 @@
    "aktualisiert": "2026-12-29T14:30:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "aktiv",
+   "status": "archiv",
    "titel": "Commonwealth-Gipfel 2028 in Kenia statt auf den Malediven",
    "updates": [
     {
@@ -14504,12 +14682,63 @@
   },
   {
    "id": "tourismus-zahlen",
-   "aktualisiert": "2026-12-31T16:59:16+04:00",
+   "aktualisiert": "2027-01-01T14:04:16+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "wirtschaft",
    "status": "aktiv",
-   "titel": "Mehr Touristen, aber kleine Händler verdienen kaum mehr",
+   "titel": "Tourismuswerbung: Mauritius will mehr zeigen als Strand",
    "updates": [
+    {
+     "zeit": "2027-01-01T14:04:16+04:00",
+     "nurDatum": false,
+     "titel": "Tourismuswerbung: Mauritius will mehr zeigen als Strand",
+     "text": "Mauritius soll im Ausland nicht mehr nur mit Strand und Luxushotels werben. Das sagen die beiden Chefs der Tourismusbehörde MTPA nach einem Jahr im Amt. Künftig stehen auch Kultur, Küche, Golf, Sport und Wanderwege im Mittelpunkt.\n\nDer Vorsitzende räumt ein, dass die Insel auf wichtigen Märkten lange kaum zu sehen war, anders als die Konkurrenz. Für 2027 ist eine Zusammenarbeit mit den BBC Studios geplant, darunter eine Reihe mit drei Folgen. Ausgaben werden nun jede Woche kontrolliert.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701010074.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Promotion touristique : Maurice veut montrer plus que ses plages",
+       "text": "Maurice ne veut plus faire sa promotion à l’étranger seulement avec ses plages et ses hôtels de luxe. C’est ce que disent les deux dirigeants de la MTPA après un an en poste. La culture, la cuisine, le golf, le sport et les sentiers seront aussi mis en avant.\n\nLe président reconnaît que l’île a longtemps été peu visible sur des marchés importants, contrairement à ses concurrents. Un partenariat avec BBC Studios est prévu en 2027, dont une série de trois épisodes. Les dépenses sont désormais suivies chaque semaine."
+      },
+      "en": {
+       "titel": "Tourism marketing: Mauritius wants to show more than beaches",
+       "text": "Mauritius should no longer be promoted abroad only with beaches and luxury hotels. That is what the two heads of the tourism authority MTPA say after a year in office. Culture, food, golf, sport and hiking trails will also take centre stage.\n\nThe chairman admits that the island was barely visible in key markets for a long time, unlike its competitors. A partnership with BBC Studios is planned for 2027, including a three-part series. Spending is now checked every week."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius will Urlauber künftig nicht nur mit Stränden anlocken. Die Tourismusbehörde wirbt auch mit Kultur, Küche, Golf und Wanderwegen. Für 2027 ist eine Reihe mit den BBC Studios geplant. Die Chefs geben zu, dass die Insel zuletzt zu wenig sichtbar war. Zuvor hatten Zahlen gezeigt, dass von Januar bis November gut 1,3 Millionen Besucher kamen.",
+       "stichpunkte": [
+        "Werbung mit Kultur, Küche, Golf und Natur",
+        "2027: Reihe mit den BBC Studios",
+        "Behörde sieht Rückstand bei der Werbung",
+        "Ausgaben werden jede Woche geprüft"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice veut attirer les vacanciers avec autre chose que ses plages. L’office du tourisme mise aussi sur la culture, la cuisine, le golf et les sentiers. Une série avec BBC Studios est prévue en 2027. Ses dirigeants admettent que l’île était trop peu visible. Auparavant, des chiffres avaient montré que plus de 1,3 million de visiteurs étaient venus de janvier à novembre.",
+       "stichpunkte": [
+        "Culture, cuisine, golf et nature mis en avant",
+        "2027 : une série avec BBC Studios",
+        "L’office reconnaît un retard de promotion",
+        "Dépenses contrôlées chaque semaine"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius wants to attract holidaymakers with more than beaches. The tourism authority is also promoting culture, food, golf and hiking trails. A series with BBC Studios is planned for 2027. Its leaders admit the island has not been visible enough. Earlier figures showed that more than 1.3 million visitors came from January to November.",
+       "stichpunkte": [
+        "Culture, food, golf and nature in focus",
+        "2027: series with BBC Studios",
+        "Authority admits it lagged in marketing",
+        "Spending checked every week"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-31T16:59:16+04:00",
      "nurDatum": false,
@@ -27755,10 +27984,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-01T11:36:00+04:00",
-  "de": "Der Neujahrstag ist auf Mauritius heiß, ab Samstag sind an der Küste bis zu 37 Grad möglich. Bei Verkehrskontrollen gilt seit heute nur noch der echte oder der digitale Führerschein. Oppositionspolitiker Paul Bérenger erwartet ein schwieriges Jahr 2027.",
-  "fr": "Le 1er janvier est chaud à Maurice, et jusqu’à 37 °C sont possibles sur la côte dès samedi. Depuis aujourd’hui, seul le permis original ou numérique est valable lors des contrôles routiers. L’opposant Paul Bérenger prévoit une année 2027 difficile.",
-  "en": "New Year’s Day is hot in Mauritius, and up to 37°C is possible on the coast from Saturday. From today, only the original or digital driving licence is valid at road checks. Opposition politician Paul Bérenger expects a difficult 2027."
+  "zeit": "2027-01-01T15:52:00+04:00",
+  "de": "Am Pont Naturel im Südosten hat eine hohe Welle einen Mann ins Meer gerissen, die Suche läuft. Ab Samstag sind an der Küste bis zu 37 Grad möglich. Der Gewerkschaftsbund MTUC wirbt für die 40-Stunden-Woche ohne Lohnkürzung.",
+  "fr": "À Pont Naturel, dans le sud-est, une forte vague a emporté un homme en mer ; les recherches se poursuivent. Jusqu’à 37 °C sont possibles sur la côte dès samedi. La centrale MTUC défend la semaine de 40 heures sans baisse de salaire.",
+  "en": "At Pont Naturel in the south-east, a large wave swept a man into the sea, and the search continues. Up to 37°C is possible on the coast from Saturday. The union body MTUC backs a 40-hour week without pay cuts."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
