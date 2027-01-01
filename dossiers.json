@@ -6945,7 +6945,19 @@
      "name": "Le Mauricien: rentrée 2027, priorités du ministre",
      "url": "https://www.lemauricien.com/actualites/societe/education-rentree-scolaire-gungapersad-le-bullying-et-les-maths-2-priorites-pour-2027/726498/"
     }
-   ]
+   ],
+   "video": {
+    "youtube": {
+     "de": "Y9bFo11KyWc",
+     "en": "BbbdDxKwhpI",
+     "fr": "aExLanfUcIU"
+    },
+    "vorschau": {
+     "de": "/bilder/lernvideo-pruefungsergebnisse-de.jpg",
+     "en": "/bilder/lernvideo-pruefungsergebnisse-en.jpg",
+     "fr": "/bilder/lernvideo-pruefungsergebnisse-fr.jpg"
+    }
+   }
   }
  ],
  "vorschlaege": []
