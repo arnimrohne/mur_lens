@@ -13,7 +13,7 @@ from PIL import Image
 
 import erzeuge_sendung as es
 import lernvideo as lv
-from lernvideo import B, L, ROT, Szene, T, WASSER, leinwand, phase, text, zahl_de, zu_pil
+from lernvideo import B, L, ROT, Szene, T, WASSER, leinwand, phase, runde_box, text, zahl_de, zu_pil
 from lernvideos.inflation_rupie import titel, zahl_karte, zahl_karten_texte
 from lernvideos.strom import (GELB, GELB_PIL, MINT_PIL, ROT_PIL, absatz, etikett, kasten, passend, saeulen,
                               zwei_karten)
@@ -34,7 +34,8 @@ def _dezimal(zahl: str) -> str:
 # übergeben. Abkürzungen buchstabiert er nur mit Bindestrichen. Bild und Untertitel behalten die Schreibweise.
 ELEVENLABS_SPRECHEN = {'de': {
     **{z: _dezimal(z) for z in ('74,22', '77,42', '71,06', '81,71', '73,68')},
-    **{z: num2words(int(z.replace('.', '')), lang='de') for z in ('10.163', '13.693', '3.072', '10.225')},
+    '10.163': 'zehntausend einhundert dreiundsechzig', '13.693': 'dreizehntausend sechshundert dreiundneunzig',
+    '3.072': 'dreitausend zweiundsiebzig', '10.225': 'zehntausend zweihundert fünfundzwanzig',
     **{j: num2words(int(j), lang='de') for j in ('2023', '2024', '2025', '2026', '2027')},
     'PSAC': 'P-S-A-C', 'NCE': 'N-C-E',
 }}
@@ -42,21 +43,21 @@ ELEVENLABS_SPRECHEN = {'de': {
 # Einsatzzeiten der Grafiken je Szene (Sekunden ab Szenenbeginn, an der deutschen Tonspur); lernvideo.T bildet sie über
 # ANKER auf EN/FR ab.
 CUES: dict[int, list[float]] = {
-    1: [0.5, 1.0, 5.0, 9.0, 12.0],
-    2: [0.5, 0.6, 3.0, 6.0, 9.0, 11.0],
-    3: [0.5, 1.0, 7.0],
-    4: [0.5, 1.0, 5.0, 9.0, 10.0],
-    5: [0.5, 2.5, 5.0, 7.0],
-    6: [0.5, 0.6, 3.0, 6.0, 9.0],
-    7: [0.5, 2.0, 4.0, 7.0],
-    8: [0.5, 1.5, 4.0],
-    9: [0.5, 3.0, 6.0, 8.0, 11.0],
-    10: [0.5, 2.5, 6.0, 8.0],
-    11: [0.5, 1.0, 5.0],
-    12: [0.5, 3.0, 8.0, 11.0],
-    13: [0.5, 3.0, 8.0],
-    14: [0.5, 3.0, 5.0],
-    16: [0.5, 3.7, 0.9, 4.4],
+    1: [0.5, 0.9, 4.8, 9.0, 13.0],
+    2: [0.5, 0.8, 4.0, 8.2, 11.2, 13.2],
+    3: [0.5, 2.0, 7.6],
+    4: [0.5, 9.3, 9.9, 5.2, 14.5],
+    5: [0.5, 3.3, 7.2, 8.7],
+    6: [0.5, 3.1, 5.9, 9.9, 14.3],
+    7: [0.5, 3.5, 4.9, 9.5],
+    8: [0.5, 3.1, 5.4],
+    9: [0.5, 4.6, 8.9, 13.2, 17.9],
+    10: [0.5, 3.4, 7.9, 10.5],
+    11: [0.5, 3.3, 7.5],
+    12: [0.5, 4.1, 10.5, 13.7],
+    13: [0.5, 4.5, 9.8],
+    14: [0.5, 6.1, 8.0],
+    16: [0.5, 3.3, 0.9, 4.1],
 }
 
 
@@ -254,8 +255,7 @@ def szene_11(t: float, s: Szene) -> Image.Image:
 
 def szene_12(t: float, s: Szene) -> Image.Image:
     return drei_karten(t, s, 'Was die Politik sagt und plant',
-                       [('Rund 30 %', 'der PSAC-Kandidaten verlassen die Grundschule ohne sicheres Lesen und '
-                                      'Schreiben, sagt der Minister.'),
+                       [('Rund 30 %', 'der PSAC-Kandidaten ohne sicheres Lesen und Schreiben, laut Minister.'),
                         ('Reformplan', 'Die Regierung arbeitet daran. Im Dezember war er noch in der Beratung.'),
                         ('Zur Debatte', 'Die Zukunft des NCE und eine neue Notenskala für das PSAC.')], ROT)
 
@@ -311,7 +311,7 @@ SZENEN = [
     Szene(1, 'Vier Prüfungen entscheiden auf Mauritius über den Schulweg. Ihre Ergebnisse beschäftigen jedes Jahr '
              'viele Familien. Was wird geprüft, und wie fallen die Ergebnisse aus? Stand: Anfang Januar 2027.',
           'Dossier', szene_01, pause_nach=1.4),
-    Szene(2, 'Das PSAC schließt die Grundschule ab. Das NCE folgt nach der neunten Klasse. Danach kommen zwei '
+    Szene(2, 'Das PSAC schließt die Grundschule ab. Das NCE folgt nach dem neunten Schuljahr. Danach kommen zwei '
              'Cambridge-Abschlüsse der Sekundarschule, das School Certificate und das Higher School Certificate.',
           'Dossier', szene_02),
     Szene(3, 'Die Ergebnisse bestimmen, wer in welche Klasse, welche Akademie oder welchen Ausbildungsweg wechselt. '
@@ -348,7 +348,7 @@ SZENEN = [
 ]
 
 TEXT_EN: dict[int, str] = {
-    1: 'In Mauritius, four exams decide which path a child takes through school. Their results occupy many families '
+    1: 'In Mauritius, four exams decide which path a child takes through school. The results occupy many families '
        'every year. What is tested, and how do the results turn out? As of early January 2027.',
     2: 'The PSAC marks the end of primary school. The NCE follows after Grade 9. Then come two Cambridge '
        'qualifications in secondary school, the School Certificate and the Higher School Certificate.',
@@ -360,8 +360,8 @@ TEXT_EN: dict[int, str] = {
        'geography no longer count.',
     6: 'Girls did better than boys, with 77.42 against 71.06 percent. In Rodrigues, 81.71 percent passed, and on the '
        'island of Mauritius 73.68 percent.',
-    7: 'Those who fail the PSAC can resit it or move to a support programme for reading and writing. 3,072 children '
-       'took the resit. Their results have been announced for the 6th of January.',
+    7: 'Those who fail the PSAC can take it again or move to a support programme for reading and writing. 3,072 '
+       'children took the second sitting. The results have been announced for the 6th of January.',
     8: 'In the 2026 NCE, 70.2 percent passed. That is almost as many as the year before.',
     9: 'For the School Certificate, the pass rate has been falling for years. In 2023, 73.7 percent passed, in 2024 it '
        'was 72.7, and in 2025 only 69.3 percent. The results for 2026 have been announced for the 14th of January.',
@@ -370,21 +370,21 @@ TEXT_EN: dict[int, str] = {
     11: 'In October 2026, some papers for both qualifications were cancelled. For 10,225 candidates, assessed marks '
         'are being used instead.',
     12: 'The education minister admitted in parliament that around 30 percent of children leave primary school '
-        'without secure reading and writing. The government is working on a reform plan. Under discussion are the '
-        'future of the NCE and a new grading scale for the PSAC.',
+        'without secure reading and writing. The government is working on a reform plan. The future of the NCE and a new '
+        'grading scale for the PSAC are under discussion.',
     13: 'The teachers\' unions see the causes in the system. One considers the curriculum outdated and calls for '
         'early, individual support. Another is demanding results by school and subject, a support plan, and the '
         'replacement of the minister.',
     14: 'The minister names two priorities for 2027. They are preventing bullying and better access to mathematics.',
-    15: 'How high will the PSAC pass rate be after the resit? Will the downward trend in the School Certificate '
+    15: 'How high will the PSAC pass rate be after the second sitting? Will the downward trend in the School Certificate '
         'turn around? And when will the finished reform plan be ready?',
     16: 'You will find all figures, sources and the latest news in our explainer at gazet.morisyen.de.',
 }
 
 TEXT_FR: dict[int, str] = {
-    1: "À Maurice, quatre examens décident du parcours scolaire. Leurs résultats occupent chaque année de nombreuses "
+    1: "À Maurice, quatre examens déterminent le parcours scolaire. Leurs résultats occupent chaque année de nombreuses "
        "familles. Que mesurent-ils, et quels sont les résultats ? Situation au début janvier 2027.",
-    2: "Le PSAC clôt l'école primaire. Le NCE suit après la Grade 9. Viennent ensuite deux diplômes de Cambridge au "
+    2: "Le PSAC marque la fin de l'école primaire. Le NCE suit après la Grade 9. Viennent ensuite deux diplômes de Cambridge au "
        "secondaire, le School Certificate et le Higher School Certificate.",
     3: "Les résultats déterminent qui passe dans quelle classe, quelle académie ou quelle filière de formation. Les "
        "taux de réussite servent aussi de baromètre pour les écoles.",
@@ -395,10 +395,10 @@ TEXT_FR: dict[int, str] = {
     6: "Les filles ont mieux réussi que les garçons, avec 77,42 contre 71,06 pour cent. À Rodrigues, 81,71 pour cent "
        "ont réussi, et sur l'île Maurice 73,68 pour cent.",
     7: "Ceux qui échouent au PSAC peuvent le repasser ou rejoindre un programme de soutien en lecture et en écriture. "
-       "3 072 enfants ont pris part à la session de rattrapage. Leurs résultats sont annoncés pour le 6 janvier.",
+       "Plus de 3 000 enfants ont participé à la session de rattrapage. Leurs résultats sont annoncés pour le 6 janvier.",
     8: "Au NCE 2026, 70,2 pour cent ont réussi. C'est presque autant que l'année précédente.",
-    9: "Au School Certificate, le taux baisse depuis des années. En 2023, 73,7 pour cent ont réussi, en 2024 ils "
-       "étaient 72,7 et en 2025 seulement 69,3 pour cent. Les résultats de 2026 sont annoncés pour le 14 janvier.",
+    9: "Au School Certificate, le taux baisse depuis des années. En 2023, 73,7 pour cent ont réussi, en 2024 près "
+       "de 73 pour cent et en 2025 seulement 69,3 pour cent. Les résultats de 2026 sont annoncés pour le 14 janvier.",
     10: "Au Higher School Certificate, le taux est passé de 84,4 pour cent en 2023 à 78,9 pour cent. En 2025, il "
         "était de 79,0 pour cent.",
     11: "En octobre 2026, certaines épreuves des deux diplômes ont été annulées. Pour 10 225 candidats, des notes "
@@ -419,7 +419,21 @@ TEXT_FR: dict[int, str] = {
 
 TEXTE: dict[str, dict[int, str]] = {'en': TEXT_EN, 'fr': TEXT_FR}
 
-ANKER: dict[int, list[tuple[str, str, str]]] = {}
+ANKER: dict[int, list[tuple[str, str, str]]] = {
+    1: [('Prüfungen', 'exams', 'examens')],
+    2: [('Cambridge', 'Cambridge', ''), ('School', 'School', ''), ('Higher', 'Higher', 'Higher')],
+    3: [('wer', 'who', 'qui')],
+    4: [('74', '74', '74')],
+    5: [('Naturwissenschaft', 'science', 'sciences'), ('Geschichte', 'history', 'histoire')],
+    6: [('77', '77', ''), ('71', '71', ''), ('Insel', 'island', 'île')],
+    7: [('wiederholen', 'again', 'repasser'), ('Förderprogramm', 'support', 'soutien')],
+    9: [('2024', '2024', '2024'), ('2025', '2025', '2025')],
+    10: [('84', '84', '84'), ('78', '78', '78')],
+    11: [('einzelne', 'some', 'certaines'), ('10', '10', '10')],
+    12: [('rund', 'around', 'environ')],
+    14: [('Vorbeugung', 'preventing', 'prévention'), ('besserer', 'better', 'meilleur')],
+    16: [('im', 'in', 'dans')],
+}
 
 UI_EN: dict[str, str] = {
     'Schulprüfungen auf Mauritius': 'School exams in Mauritius',
@@ -454,8 +468,8 @@ UI_EN: dict[str, str] = {
     'Kandidaten erhalten ersatzweise ermittelte Noten': 'candidates receive assessed marks instead',
     'Was die Politik sagt und plant': 'What policymakers say and plan',
     'Rund 30 %': 'Around 30%',
-    'der PSAC-Kandidaten verlassen die Grundschule ohne sicheres Lesen und Schreiben, sagt der Minister.':
-        'of PSAC candidates leave primary school without secure reading and writing, the minister says.',
+    'der PSAC-Kandidaten ohne sicheres Lesen und Schreiben, laut Minister.':
+        'of PSAC candidates lack secure reading and writing, the minister says.',
     'Reformplan': 'Reform plan',
     'Die Regierung arbeitet daran. Im Dezember war er noch in der Beratung.':
         'The government is working on it. In December it was still under discussion.',
@@ -511,8 +525,8 @@ UI_FR: dict[str, str] = {
     'Kandidaten erhalten ersatzweise ermittelte Noten': 'candidats reçoivent des notes évaluées à la place',
     'Was die Politik sagt und plant': 'Ce que disent et prévoient les responsables',
     'Rund 30 %': 'Environ 30 %',
-    'der PSAC-Kandidaten verlassen die Grundschule ohne sicheres Lesen und Schreiben, sagt der Minister.':
-        'des candidats au PSAC quittent le primaire sans maîtriser la lecture et l’écriture, selon le ministre.',
+    'der PSAC-Kandidaten ohne sicheres Lesen und Schreiben, laut Minister.':
+        'des candidats au PSAC ne maîtrisent pas la lecture et l’écriture, selon le ministre.',
     'Reformplan': 'Plan de réforme',
     'Die Regierung arbeitet daran. Im Dezember war er noch in der Beratung.':
         'Le gouvernement y travaille. En décembre, il était encore en discussion.',
@@ -528,7 +542,7 @@ UI_FR: dict[str, str] = {
     'Mobbing': 'Harcèlement', 'Vorbeugung an den Schulen.': 'Prévention dans les écoles.',
     'Mathematik': 'Mathématiques', 'Ein besserer Zugang zum Fach.': 'Un meilleur accès à la matière.',
     'Wie hoch ist die Quote nach der Nachprüfung?': 'Quel taux après le rattrapage ?',
-    'Dreht sich der Abwärtstrend?': "La baisse va-t-elle s'inverser ?",
+    'Dreht sich der Abwärtstrend?': 'La baisse va-t-elle cesser ?',
     'Wann liegt er fertig vor?': 'Quand sera-t-il prêt ?', 'Offen bleibt': 'Ce qui reste ouvert',
     'DOSSIER: SCHULPRÜFUNGEN · STAND 31.12.2026': 'DOSSIER : EXAMENS SCOLAIRES · SITUATION AU 31.12.2026',
     'Alle Zahlen, Quellen und neue Meldungen': 'Tous les chiffres, les sources et les dernières informations',
@@ -565,11 +579,11 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
     c = cairo.Context(fl)
     c.set_source_rgb(*lv.NAVY)
     c.paint()
-    x0, basis = breite - 440, 620
+    x0, basis = breite - 410, 620
     for i, farbe in enumerate([WASSER, WASSER, GELB, GELB]):
         h = 150 + i * 105
         c.set_source_rgba(*farbe, 0.95)
-        lv.runde_box(c, x0 + i * 100, basis - h, 84, h, 10)
+        runde_box(c, x0 + i * 100, basis - h, 84, h, 10)
         c.fill()
     return Image.frombuffer('RGBA', (breite, hoehe), bytes(fl.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
 
@@ -577,11 +591,11 @@ def vorschau_grafik(breite: int, hoehe: int) -> Image.Image:
 VORSCHAU_FOTO = None
 VORSCHAU = {
     'de': {'reihe': 'GAZET MORISYEN ERKLÄRT', 'titel': ['Schulprüfungen:', 'Was PSAC, NCE,', 'SC und HSC sind'],
-           'zahl': '74,22 %', 'zahl_text': 'bestanden das PSAC 2026', 'stand': 'STAND: JAN. 2027', 'foto': ''},
+           'zahl': '74,22 %', 'zahl_text': 'beim PSAC 2026', 'stand': 'STAND: JAN. 2027', 'foto': ''},
     'en': {'reihe': 'GAZET MORISYEN EXPLAINS', 'titel': ['School exams:', 'PSAC, NCE,', 'SC and HSC'],
-           'zahl': '74.22%', 'zahl_text': 'passed the 2026 PSAC', 'stand': 'AS OF JAN 2027', 'foto': ''},
+           'zahl': '74.22%', 'zahl_text': 'in the 2026 PSAC', 'stand': 'AS OF JAN 2027', 'foto': ''},
     'fr': {'reihe': 'GAZET MORISYEN EXPLIQUE', 'titel': ['Examens :', 'PSAC, NCE,', 'SC et HSC'],
-           'zahl': '74,22 %', 'zahl_text': 'de réussite au PSAC 2026', 'stand': 'SITUATION : JANV. 2027', 'foto': ''},
+           'zahl': '74,22 %', 'zahl_text': 'au PSAC 2026', 'stand': 'SITUATION : JANV. 2027', 'foto': ''},
 }
 
 YOUTUBE = {
