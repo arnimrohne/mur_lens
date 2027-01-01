@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "stand": "2027-01-01T10:10:00+04:00",
+ "stand": "2027-01-01T16:25:00+04:00",
  "dossiers": [
   {
    "id": "wasserversorgung",
@@ -5947,7 +5947,7 @@
   {
    "id": "tourismus",
    "rubrik": "wirtschaft",
-   "stand": "2027-01-01T07:10:00+04:00",
+   "stand": "2027-01-01T16:25:00+04:00",
    "titel": {
     "de": "Tourismus auf Mauritius",
     "fr": "Le tourisme à Maurice",
@@ -5964,9 +5964,9 @@
     "en": "Tourism supports hotels and restaurants, but also traders, drivers and many small operators. According to Statistics Mauritius’s expenditure survey, the average tourist spent about Rs 74,200 in 2025, up from Rs 71,000 in 2024.\n\nThe business is also vulnerable. Almost all visitors arrive by air, and crises far away are quickly felt on the island. Water shortages, coastal erosion and costs are further concerns for the industry."
    },
    "entwicklung": {
-    "de": "Nach der Pandemie erholte sich der Tourismus schnell: von 997.290 Ankünften 2022 über 1.295.410 im Jahr 2023 und 1.382.177 im Jahr 2024 auf 1.436.250 im Jahr 2025. 2025 überschritten die Einnahmen laut Zentralbankzahlen erstmals 100 Milliarden Rupien.\n\n2026 verlief ungleichmäßig. Der Konflikt im Nahen Osten ab Ende Februar störte Flugverbindungen, das zweite Quartal war schwächer, ab Juli stiegen die Zahlen wieder. Die Werbung wurde stärker auf nähere Märkte wie Indien, Südafrika und La Réunion ausgerichtet. In der ersten Dezemberhälfte kamen allerdings 3,4 Prozent weniger Gäste als ein Jahr zuvor.\n\nDie Einnahmen wuchsen kräftiger als die Ankünfte: Von Januar bis Oktober 2026 waren es 94,5 Milliarden Rupien, 16,4 Prozent mehr. Der Präsident des Hotelverbands AHRIM mahnt, dabei Wechselkurs und Kosten mitzurechnen. Für die laufende Hochsaison rechnet der Verband der kleinen und mittleren Hotels bis Ende Januar 2027 mit 80 Prozent Belegung, etwas weniger als im Dezember 2025. Ein schwächerer Euro drückt nach Angaben aus der Branche auf die Einnahmen, weil die Preise ein Jahr im Voraus vereinbart werden. Der Veranstalterverband ATO warnt zudem, dass mehr Gäste und Einnahmen noch keine Rentabilität bedeuten: Kosten und Zinsen seien gestiegen, und die Aufwertung des Euro im Jahresverlauf habe die Einnahmen in Rupien mit angehoben.\n\nFür die nächsten Jahre arbeitet das Tourismusministerium an einem Aktionsplan 2026–31, der sich auf ein Zehnjahreskonzept der Weltbank stützt. Kultur, Erbe und Ausflüge ins Inselinnere sollen mehr Gewicht bekommen. Neue Verbindungen wie die erste Direktlandung aus Usbekistan am 26. Dezember sollen die Herkunftsmärkte verbreitern.",
-    "fr": "Après la pandémie, le tourisme s'est vite redressé : de 997 290 arrivées en 2022 à 1 295 410 en 2023, 1 382 177 en 2024 et 1 436 250 en 2025. En 2025, les recettes ont dépassé pour la première fois les Rs 100 milliards, selon les chiffres de la Banque de Maurice.\n\nL'année 2026 a été irrégulière. Le conflit au Moyen-Orient, à partir de fin février, a perturbé les liaisons aériennes ; le deuxième trimestre a été plus faible et les arrivées sont reparties à la hausse dès juillet. La promotion s'est davantage tournée vers des marchés proches comme l'Inde, l'Afrique du Sud et La Réunion. La première quinzaine de décembre a toutefois enregistré un recul de 3,4 %.\n\nLes recettes ont progressé plus vite que les arrivées : Rs 94,5 milliards de janvier à octobre 2026, en hausse de 16,4 %. Le président de l'AHRIM, l'association des hôteliers, invite à tenir compte du taux de change et des coûts. Pour la haute saison en cours, l'association des petits et moyens hôtels table sur un taux d'occupation de 80 % jusqu'à fin janvier 2027, en léger repli par rapport à décembre 2025. Selon des hôteliers, le recul de l'euro pèse sur les revenus, les tarifs étant fixés un an à l'avance. L'association des opérateurs touristiques ATO prévient aussi que plus de visiteurs et de recettes ne garantissent pas la rentabilité : les coûts et les taux ont augmenté, et l'appréciation de l'euro au cours de l'année a gonflé les recettes en roupies.\n\nPour la suite, le ministère du Tourisme prépare un plan d'action 2026-31 appuyé sur un schéma directeur sur dix ans de la Banque mondiale. La culture, le patrimoine et le tourisme à l'intérieur de l'île doivent prendre plus de place. De nouvelles liaisons, comme le premier vol direct venu d'Ouzbékistan le 26 décembre, doivent élargir les marchés.",
-    "en": "After the pandemic tourism recovered quickly: from 997,290 arrivals in 2022 to 1,295,410 in 2023, 1,382,177 in 2024 and 1,436,250 in 2025. In 2025 receipts passed Rs 100 billion for the first time, according to Bank of Mauritius figures.\n\n2026 was uneven. The conflict in the Middle East from late February disrupted flights, the second quarter was weaker and numbers rose again from July. Promotion shifted more towards nearer markets such as India, South Africa and Reunion. The first half of December, however, saw 3.4% fewer visitors than a year earlier.\n\nReceipts grew faster than arrivals: Rs 94.5 billion from January to October 2026, up 16.4%. The president of the hotel association AHRIM cautions that the exchange rate and costs need to be taken into account. For the current high season the association of small and medium-sized hotels expects 80% occupancy until the end of January 2027, slightly less than in December 2025. According to hoteliers, a weaker euro is weighing on income because rates are agreed a year in advance. The tour operators' association ATO also cautions that more visitors and receipts do not guarantee profitability: costs and interest rates have risen, and the euro's appreciation over the year lifted receipts in rupees.\n\nLooking ahead, the tourism ministry is preparing a 2026–31 action plan building on a ten-year World Bank blueprint. Culture, heritage and inland tourism are to carry more weight. New links such as the first direct flight from Uzbekistan on 26 December are meant to broaden the source markets."
+    "de": "Nach der Pandemie erholte sich der Tourismus schnell: von 997.290 Ankünften 2022 über 1.295.410 im Jahr 2023 und 1.382.177 im Jahr 2024 auf 1.436.250 im Jahr 2025. 2025 überschritten die Einnahmen laut Zentralbankzahlen erstmals 100 Milliarden Rupien.\n\n2026 verlief ungleichmäßig. Der Konflikt im Nahen Osten ab Ende Februar störte Flugverbindungen, das zweite Quartal war schwächer, ab Juli stiegen die Zahlen wieder. Die Werbung wurde stärker auf nähere Märkte wie Indien, Südafrika und La Réunion ausgerichtet. In der ersten Dezemberhälfte kamen allerdings 3,4 Prozent weniger Gäste als ein Jahr zuvor.\n\nDie Einnahmen wuchsen kräftiger als die Ankünfte: Von Januar bis Oktober 2026 waren es 94,5 Milliarden Rupien, 16,4 Prozent mehr. Der Präsident des Hotelverbands AHRIM mahnt, dabei Wechselkurs und Kosten mitzurechnen. Für die laufende Hochsaison rechnet der Verband der kleinen und mittleren Hotels bis Ende Januar 2027 mit 80 Prozent Belegung, etwas weniger als im Dezember 2025. Ein schwächerer Euro drückt nach Angaben aus der Branche auf die Einnahmen, weil die Preise ein Jahr im Voraus vereinbart werden. Der Veranstalterverband ATO warnt zudem, dass mehr Gäste und Einnahmen noch keine Rentabilität bedeuten: Kosten und Zinsen seien gestiegen, und die Aufwertung des Euro im Jahresverlauf habe die Einnahmen in Rupien mit angehoben.\n\nFür die nächsten Jahre arbeitet das Tourismusministerium an einem Aktionsplan 2026–31, der sich auf ein Zehnjahreskonzept der Weltbank stützt. Kultur, Erbe und Ausflüge ins Inselinnere sollen mehr Gewicht bekommen. Neue Verbindungen wie die erste Direktlandung aus Usbekistan am 26. Dezember sollen die Herkunftsmärkte verbreitern. Die Tourismusbehörde MTPA will die Insel zudem unter dem Motto „Mauritius Beyond Beaches“ auch mit Kultur, Küche, Golf, Sport und Natur bewerben. Für 2027 ist eine Zusammenarbeit mit BBC Studios angekündigt, darunter eine dreiteilige Reihe.",
+    "fr": "Après la pandémie, le tourisme s'est vite redressé : de 997 290 arrivées en 2022 à 1 295 410 en 2023, 1 382 177 en 2024 et 1 436 250 en 2025. En 2025, les recettes ont dépassé pour la première fois les Rs 100 milliards, selon les chiffres de la Banque de Maurice.\n\nL'année 2026 a été irrégulière. Le conflit au Moyen-Orient, à partir de fin février, a perturbé les liaisons aériennes ; le deuxième trimestre a été plus faible et les arrivées sont reparties à la hausse dès juillet. La promotion s'est davantage tournée vers des marchés proches comme l'Inde, l'Afrique du Sud et La Réunion. La première quinzaine de décembre a toutefois enregistré un recul de 3,4 %.\n\nLes recettes ont progressé plus vite que les arrivées : Rs 94,5 milliards de janvier à octobre 2026, en hausse de 16,4 %. Le président de l'AHRIM, l'association des hôteliers, invite à tenir compte du taux de change et des coûts. Pour la haute saison en cours, l'association des petits et moyens hôtels table sur un taux d'occupation de 80 % jusqu'à fin janvier 2027, en léger repli par rapport à décembre 2025. Selon des hôteliers, le recul de l'euro pèse sur les revenus, les tarifs étant fixés un an à l'avance. L'association des opérateurs touristiques ATO prévient aussi que plus de visiteurs et de recettes ne garantissent pas la rentabilité : les coûts et les taux ont augmenté, et l'appréciation de l'euro au cours de l'année a gonflé les recettes en roupies.\n\nPour la suite, le ministère du Tourisme prépare un plan d'action 2026-31 appuyé sur un schéma directeur sur dix ans de la Banque mondiale. La culture, le patrimoine et le tourisme à l'intérieur de l'île doivent prendre plus de place. De nouvelles liaisons, comme le premier vol direct venu d'Ouzbékistan le 26 décembre, doivent élargir les marchés. La Mauritius Tourism Promotion Authority (MTPA) veut aussi promouvoir l'île sous le mot d'ordre « Mauritius Beyond Beaches » : culture, gastronomie, golf, sport et nature. Un partenariat avec BBC Studios, dont une série en trois épisodes, est annoncé pour 2027.",
+    "en": "After the pandemic tourism recovered quickly: from 997,290 arrivals in 2022 to 1,295,410 in 2023, 1,382,177 in 2024 and 1,436,250 in 2025. In 2025 receipts passed Rs 100 billion for the first time, according to Bank of Mauritius figures.\n\n2026 was uneven. The conflict in the Middle East from late February disrupted flights, the second quarter was weaker and numbers rose again from July. Promotion shifted more towards nearer markets such as India, South Africa and Reunion. The first half of December, however, saw 3.4% fewer visitors than a year earlier.\n\nReceipts grew faster than arrivals: Rs 94.5 billion from January to October 2026, up 16.4%. The president of the hotel association AHRIM cautions that the exchange rate and costs need to be taken into account. For the current high season the association of small and medium-sized hotels expects 80% occupancy until the end of January 2027, slightly less than in December 2025. According to hoteliers, a weaker euro is weighing on income because rates are agreed a year in advance. The tour operators' association ATO also cautions that more visitors and receipts do not guarantee profitability: costs and interest rates have risen, and the euro's appreciation over the year lifted receipts in rupees.\n\nLooking ahead, the tourism ministry is preparing a 2026–31 action plan building on a ten-year World Bank blueprint. Culture, heritage and inland tourism are to carry more weight. New links such as the first direct flight from Uzbekistan on 26 December are meant to broaden the source markets. The Mauritius Tourism Promotion Authority (MTPA) also wants to promote the island under the motto “Mauritius Beyond Beaches”, with culture, food, golf, sport and nature. A partnership with BBC Studios, including a three-part series, is announced for 2027."
    },
    "chronik": [
     {
@@ -6087,15 +6087,15 @@
      "quelle": "https://defimedia.info/aviation-maurice-ouvre-une-nouvelle-porte-vers-lasie-centrale"
     },
     {
-     "datum": "29. Dez. 2026",
+     "datum": "29.–31. Dez. 2026",
      "datumI18n": {
-      "fr": "29 déc. 2026",
-      "en": "29 Dec 2026"
+      "fr": "29-31 déc. 2026",
+      "en": "29-31 Dec 2026"
      },
      "text": {
-      "de": "Die kleinen Hotels erwarten bis Ende Januar 80 Prozent Belegung.",
-      "fr": "Les petits hôtels attendent 80 % d’occupation jusqu’à fin janvier.",
-      "en": "Small hotels expect 80% occupancy until the end of January."
+      "de": "Die kleinen Hotels erwarten bis Ende Januar 80 Prozent Belegung. Die MTPA stellt ihre neue Linie „Mauritius Beyond Beaches“ vor.",
+      "fr": "Les petits hôtels attendent 80 % d’occupation jusqu’à fin janvier. La MTPA présente sa ligne « Mauritius Beyond Beaches ».",
+      "en": "Small hotels expect 80% occupancy until the end of January. The MTPA sets out its “Mauritius Beyond Beaches” line."
      },
      "quelle": "https://defimedia.info/petits-hotels-un-taux-doccupation-de-80-attendu-jusqua-fin-janvier"
     }
@@ -6152,6 +6152,19 @@
       "en": "Its president, Ajay Jhurry, wants measures beyond arrivals and receipts, for example on small businesses and jobs, and a clear vision for the whole sector."
      },
      "quelle": "https://fr.allafrica.com/stories/202612310456.html"
+    },
+    {
+     "name": {
+      "de": "Tourismusbehörde MTPA",
+      "fr": "Mauritius Tourism Promotion Authority (MTPA)",
+      "en": "Mauritius Tourism Promotion Authority (MTPA)"
+     },
+     "position": {
+      "de": "Vorsitzender Dinesh Burrenchobay und Direktor Benoît Harter wollen das Angebot über Strand und Luxus hinaus vermarkten und kontrollieren die Ausgaben nach eigenen Angaben wöchentlich.",
+      "fr": "Son président, Dinesh Burrenchobay, et son directeur, Benoît Harter, veulent promouvoir l’île au-delà des plages et du luxe et disent suivre les dépenses chaque semaine.",
+      "en": "Its chairman, Dinesh Burrenchobay, and director, Benoît Harter, want to market the island beyond beaches and luxury and say spending is now checked weekly."
+     },
+     "quelle": "https://fr.allafrica.com/stories/202701010074.html"
     }
    ],
    "zahlen": [
@@ -6469,6 +6482,10 @@
     {
      "name": "L'Express (via allAfrica): la rentabilité en question pour les petits opérateurs",
      "url": "https://fr.allafrica.com/stories/202612310456.html"
+    },
+    {
+     "name": "L'Express (via allAfrica): MTPA, l’île, bien plus qu’une carte postale",
+     "url": "https://fr.allafrica.com/stories/202701010074.html"
     }
    ],
    "video": {
