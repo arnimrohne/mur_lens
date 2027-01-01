@@ -1,0 +1,314 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 15.909931972789117,
+  "saetze": [
+   [
+    0.5,
+    3.878503401360544,
+    "À Maurice, quatre examens déterminent le parcours scolaire."
+   ],
+   [
+    4.678503401360544,
+    7.859637188208616,
+    "Leurs résultats occupent chaque année de nombreuses familles."
+   ],
+   [
+    8.659637188208617,
+    11.283492063492064,
+    "Que mesurent-ils, et quels sont les résultats ?"
+   ],
+   [
+    12.083492063492065,
+    14.509977324263039,
+    "Situation au début janvier 2027."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 15.909931972789117,
+  "dauer": 15.253015873015872,
+  "saetze": [
+   [
+    0.5,
+    3.414104308390023,
+    "Le PSAC marque la fin de l'école primaire."
+   ],
+   [
+    4.214104308390023,
+    6.652199546485261,
+    "Le NCE suit après la Grade 9."
+   ],
+   [
+    7.452199546485261,
+    14.453015873015872,
+    "Viennent ensuite deux diplômes de Cambridge au secondaire, le School Certificate et le Higher School Certificate."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 31.16294784580499,
+  "dauer": 11.662857142857144,
+  "saetze": [
+   [
+    0.5,
+    5.608390022675737,
+    "Les résultats déterminent qui passe dans quelle classe, quelle académie ou quelle filière de formation."
+   ],
+   [
+    6.408390022675737,
+    10.262902494331065,
+    "Les taux de réussite servent aussi de baromètre pour les écoles."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 42.825804988662135,
+  "dauer": 20.198866213151927,
+  "saetze": [
+   [
+    0.5,
+    7.175736961451247,
+    "Au PSAC 2026, 74,22 pour cent des élèves ont réussi au premier passage."
+   ],
+   [
+    7.975736961451247,
+    12.410748299319728,
+    "Les deux années précédentes, le taux était d'un peu moins de 77 pour cent."
+   ],
+   [
+    13.210748299319729,
+    19.398866213151926,
+    "En 2026, cela représente 10 163 enfants sur 13 693."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 63.024671201814066,
+  "dauer": 10.80748299319728,
+  "saetze": [
+   [
+    0.5,
+    2.6478458049886617,
+    "La comparaison a une limite."
+   ],
+   [
+    3.447845804988662,
+    10.007482993197279,
+    "Depuis 2026, les évaluations modulaires en sciences et en histoire-géographie ne sont plus prises en compte."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 73.83215419501134,
+  "dauer": 16.148072562358276,
+  "saetze": [
+   [
+    0.5,
+    7.930385487528345,
+    "Les filles ont mieux réussi que les garçons, avec 77,42 contre 71,06 pour cent."
+   ],
+   [
+    8.730385487528345,
+    15.348072562358276,
+    "À Rodrigues, 81,71 pour cent ont réussi, et sur l'île Maurice 73,68 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 89.98022675736962,
+  "dauer": 15.667210884353741,
+  "saetze": [
+   [
+    0.5,
+    6.6184580498866215,
+    "Ceux qui échouent au PSAC peuvent le repasser ou rejoindre un programme de soutien en lecture et en écriture."
+   ],
+   [
+    7.418458049886621,
+    10.936281179138321,
+    "Plus de 3 000 enfants ont participé à la session de rattrapage."
+   ],
+   [
+    11.736281179138322,
+    14.267256235827665,
+    "Leurs résultats sont annoncés pour le 6 janvier."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 105.64743764172336,
+  "dauer": 9.600045351473923,
+  "saetze": [
+   [
+    0.5,
+    5.306530612244898,
+    "Au NCE 2026, 70,2 pour cent ont réussi."
+   ],
+   [
+    6.106530612244898,
+    8.800045351473923,
+    "C'est presque autant que l'année précédente."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 115.24748299319728,
+  "dauer": 21.325034013605443,
+  "saetze": [
+   [
+    0.5,
+    3.8088435374149663,
+    "Au School Certificate, le taux baisse depuis des années."
+   ],
+   [
+    4.608843537414966,
+    15.998231292517008,
+    "En 2023, 73,7 pour cent ont réussi, en 2024 près de 73 pour cent et en 2025 seulement 69,3 pour cent."
+   ],
+   [
+    16.79823129251701,
+    20.525034013605442,
+    "Les résultats de 2026 sont annoncés pour le 14 janvier."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 136.5725170068027,
+  "dauer": 15.463083900226758,
+  "saetze": [
+   [
+    0.5,
+    9.718321995464851,
+    "Au Higher School Certificate, le taux est passé de 84,4 pour cent en 2023 à 78,9 pour cent."
+   ],
+   [
+    10.518321995464852,
+    14.663083900226757,
+    "En 2025, il était de 79,0 pour cent."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 152.03560090702948,
+  "dauer": 11.929886621315193,
+  "saetze": [
+   [
+    0.5,
+    5.376190476190477,
+    "En octobre 2026, certaines épreuves des deux diplômes ont été annulées."
+   ],
+   [
+    6.1761904761904765,
+    10.529931972789115,
+    "Pour 10 225 candidats, des notes évaluées s'appliquent à la place."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 163.96548752834468,
+  "dauer": 19.37455782312925,
+  "saetze": [
+   [
+    0.5,
+    8.708253968253967,
+    "Le ministre de l'Éducation a reconnu au Parlement qu'environ 30 pour cent des enfants quittent le primaire sans maîtriser la lecture et l'écriture."
+   ],
+   [
+    9.508253968253968,
+    12.329478458049886,
+    "Le gouvernement travaille à un plan de réforme."
+   ],
+   [
+    13.129478458049887,
+    18.57455782312925,
+    "L'avenir du NCE et un nouveau barème de notation pour le PSAC sont en discussion."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 183.34004535147392,
+  "dauer": 16.971292517006802,
+  "saetze": [
+   [
+    0.5,
+    3.379274376417234,
+    "Les syndicats d'enseignants voient les causes dans le système."
+   ],
+   [
+    4.179274376417234,
+    9.310884353741496,
+    "L'un juge le programme dépassé et réclame un soutien précoce et individuel."
+   ],
+   [
+    10.110884353741497,
+    16.1712925170068,
+    "Un autre exige des résultats par école et par matière, un plan de soutien et le remplacement du ministre."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 200.31133786848073,
+  "dauer": 9.031156462585034,
+  "saetze": [
+   [
+    0.5,
+    3.715963718820862,
+    "Le ministre cite deux priorités pour 2027."
+   ],
+   [
+    4.515963718820862,
+    8.231156462585034,
+    "Ce sont la prévention du harcèlement et un meilleur accès aux mathématiques."
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 209.34249433106575,
+  "dauer": 13.60063492063492,
+  "saetze": [
+   [
+    0.5,
+    3.3328344671201817,
+    "Quel sera le taux au PSAC après le rattrapage ?"
+   ],
+   [
+    4.1328344671201815,
+    8.057006802721087,
+    "La tendance à la baisse au School Certificate va-t-elle s'inverser ?"
+   ],
+   [
+    8.857006802721088,
+    12.200680272108842,
+    "Et quand le plan de réforme définitif sera-t-il prêt ?"
+   ]
+  ]
+ },
+ {
+  "nr": 16,
+  "start": 222.9431292517007,
+  "dauer": 9.443537414965986,
+  "saetze": [
+   [
+    0.5,
+    6.943537414965987,
+    "Vous trouverez tous les chiffres, les sources et les dernières informations dans notre dossier sur gazet.morisyen.de."
+   ]
+  ]
+ }
+]

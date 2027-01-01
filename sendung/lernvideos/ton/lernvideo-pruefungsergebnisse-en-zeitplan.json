@@ -1,0 +1,314 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 17.72108843537415,
+  "saetze": [
+   [
+    0.5,
+    5.260090702947846,
+    "In Mauritius, four exams decide which path a child takes through school."
+   ],
+   [
+    6.0600907029478455,
+    8.881315192743763,
+    "The results occupy many families every year."
+   ],
+   [
+    9.681315192743766,
+    13.013378684807256,
+    "What is tested, and how do the results turn out?"
+   ],
+   [
+    13.813378684807256,
+    16.321133786848073,
+    "As of early January 2027."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 17.72108843537415,
+  "dauer": 14.765396825396826,
+  "saetze": [
+   [
+    0.5,
+    3.1702947845804985,
+    "The PSAC marks the end of primary school."
+   ],
+   [
+    3.970294784580499,
+    6.536099773242631,
+    "The NCE follows after Grade 9."
+   ],
+   [
+    7.336099773242631,
+    13.965396825396825,
+    "Then come two Cambridge qualifications in secondary school, the School Certificate and the Higher School Certificate."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 32.486485260770976,
+  "dauer": 11.639637188208617,
+  "saetze": [
+   [
+    0.5,
+    6.026349206349207,
+    "The results determine who moves on to which class, which academy or which training route."
+   ],
+   [
+    6.826349206349207,
+    10.239682539682539,
+    "The pass rates also serve as a yardstick for schools."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 44.126122448979594,
+  "dauer": 21.905532879818594,
+  "saetze": [
+   [
+    0.5,
+    6.246938775510205,
+    "In the 2026 PSAC, 74.22 percent passed at the first sitting."
+   ],
+   [
+    7.046938775510204,
+    11.725759637188208,
+    "In the two previous years, the rate was just under 77 percent."
+   ],
+   [
+    12.525759637188209,
+    21.105532879818593,
+    "In 2026, that meant 10,163 out of 13,693 children."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 66.0316553287982,
+  "dauer": 11.480861678004535,
+  "saetze": [
+   [
+    0.5,
+    2.7523356009070294,
+    "The comparison comes with a caveat."
+   ],
+   [
+    3.5523356009070293,
+    10.680861678004534,
+    "Since 2026, the modular assessments in science and in history and geography no longer count."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 77.51251700680272,
+  "dauer": 15.939092970521543,
+  "saetze": [
+   [
+    0.5,
+    6.7345578231292516,
+    "Girls did better than boys, with 77.42 against 71.06 percent."
+   ],
+   [
+    7.534557823129251,
+    15.139092970521542,
+    "In Rodrigues, 81.71 percent passed, and on the island of Mauritius 73.68 percent."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 93.45160997732427,
+  "dauer": 15.098321995464854,
+  "saetze": [
+   [
+    0.5,
+    5.968299319727891,
+    "Those who fail the PSAC can take it again or move to a support programme for reading and writing."
+   ],
+   [
+    6.768299319727891,
+    10.228072562358276,
+    "3,072 children took the second sitting."
+   ],
+   [
+    11.028072562358277,
+    13.698367346938776,
+    "The results have been announced for the 6th of January."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 108.5499319727891,
+  "dauer": 8.833786848072563,
+  "saetze": [
+   [
+    0.5,
+    4.935011337868481,
+    "In the 2026 NCE, 70.2 percent passed."
+   ],
+   [
+    5.735011337868481,
+    8.033786848072562,
+    "That is almost as many as the year before."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 117.38371882086166,
+  "dauer": 21.917142857142856,
+  "saetze": [
+   [
+    0.5,
+    4.58671201814059,
+    "For the School Certificate, the pass rate has been falling for years."
+   ],
+   [
+    5.38671201814059,
+    16.265260770975058,
+    "In 2023, 73.7 percent passed, in 2024 it was 72.7, and in 2025 only 69.3 percent."
+   ],
+   [
+    17.06526077097506,
+    21.117142857142856,
+    "The results for 2026 have been announced for the 14th of January."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 139.30086167800454,
+  "dauer": 13.617097505668934,
+  "saetze": [
+   [
+    0.5,
+    8.046485260770975,
+    "For the Higher School Certificate, the rate fell from 84.4 percent in 2023 to 78.9 percent."
+   ],
+   [
+    8.846485260770976,
+    12.817097505668933,
+    "In 2025, it stood at 79.0 percent."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 152.91795918367347,
+  "dauer": 13.601723356009071,
+  "saetze": [
+   [
+    0.5,
+    5.422630385487529,
+    "In October 2026, some papers for both qualifications were cancelled."
+   ],
+   [
+    6.222630385487529,
+    12.201768707482993,
+    "For 10,225 candidates, assessed marks are being used instead."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 166.51968253968255,
+  "dauer": 18.29482993197279,
+  "saetze": [
+   [
+    0.5,
+    8.301904761904762,
+    "The education minister admitted in parliament that around 30 percent of children leave primary school without secure reading and writing."
+   ],
+   [
+    9.101904761904763,
+    11.598049886621315,
+    "The government is working on a reform plan."
+   ],
+   [
+    12.398049886621315,
+    17.494829931972788,
+    "The future of the NCE and a new grading scale for the PSAC are under discussion."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 184.81451247165535,
+  "dauer": 17.84204081632653,
+  "saetze": [
+   [
+    0.5,
+    3.298004535147393,
+    "The teachers' unions see the causes in the system."
+   ],
+   [
+    4.098004535147393,
+    9.496643990929705,
+    "One considers the curriculum outdated and calls for early, individual support."
+   ],
+   [
+    10.296643990929706,
+    17.04204081632653,
+    "Another is demanding results by school and subject, a support plan, and the replacement of the minister."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 202.6565532879819,
+  "dauer": 9.042766439909297,
+  "saetze": [
+   [
+    0.5,
+    3.762403628117914,
+    "The minister names two priorities for 2027."
+   ],
+   [
+    4.562403628117914,
+    8.242766439909296,
+    "They are preventing bullying and better access to mathematics."
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 211.69931972789118,
+  "dauer": 13.496145124716552,
+  "saetze": [
+   [
+    0.5,
+    4.412562358276644,
+    "How high will the PSAC pass rate be after the second sitting?"
+   ],
+   [
+    5.212562358276644,
+    8.730385487528345,
+    "Will the downward trend in the School Certificate turn around?"
+   ],
+   [
+    9.530385487528344,
+    12.096190476190475,
+    "And when will the finished reform plan be ready?"
+   ]
+  ]
+ },
+ {
+  "nr": 16,
+  "start": 225.19546485260776,
+  "dauer": 9.025578231292517,
+  "saetze": [
+   [
+    0.5,
+    6.525578231292517,
+    "You will find all figures, sources and the latest news in our explainer at gazet.morisyen.de."
+   ]
+  ]
+ }
+]

@@ -1,0 +1,314 @@
+[
+ {
+  "nr": 1,
+  "start": 0.0,
+  "dauer": 17.869958333333333,
+  "saetze": [
+   [
+    0.5,
+    3.91,
+    "Vier Prüfungen entscheiden auf Mauritius über den Schulweg."
+   ],
+   [
+    4.71,
+    8.139999999999999,
+    "Ihre Ergebnisse beschäftigen jedes Jahr viele Familien."
+   ],
+   [
+    8.94,
+    12.11,
+    "Was wird geprüft, und wie fallen die Ergebnisse aus?"
+   ],
+   [
+    12.91,
+    16.47,
+    "Stand: Anfang Januar 2027."
+   ]
+  ]
+ },
+ {
+  "nr": 2,
+  "start": 17.869958333333333,
+  "dauer": 15.64,
+  "saetze": [
+   [
+    0.5,
+    2.91,
+    "Das PSAC schließt die Grundschule ab."
+   ],
+   [
+    3.71,
+    6.33,
+    "Das NCE folgt nach dem neunten Schuljahr."
+   ],
+   [
+    7.13,
+    14.84,
+    "Danach kommen zwei Cambridge-Abschlüsse der Sekundarschule, das School Certificate und das Higher School Certificate."
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "start": 33.50995833333333,
+  "dauer": 11.789958333333333,
+  "saetze": [
+   [
+    0.5,
+    6.78,
+    "Die Ergebnisse bestimmen, wer in welche Klasse, welche Akademie oder welchen Ausbildungsweg wechselt."
+   ],
+   [
+    7.58,
+    10.389999999999999,
+    "Die Quoten sind zugleich ein Gradmesser für die Schulen."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "start": 45.29991666666667,
+  "dauer": 23.33,
+  "saetze": [
+   [
+    0.5,
+    8.17,
+    "Beim PSAC bestanden 2026 im ersten Durchgang 74,22 Prozent."
+   ],
+   [
+    8.97,
+    13.219999999999999,
+    "In den beiden Jahren davor lag die Quote bei knapp 77 Prozent."
+   ],
+   [
+    14.02,
+    22.529999999999998,
+    "2026 waren es 10.163 von 13.693 Kindern."
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "start": 68.62991666666667,
+  "dauer": 12.49,
+  "saetze": [
+   [
+    0.5,
+    2.42,
+    "Der Vergleich hat eine Einschränkung."
+   ],
+   [
+    3.22,
+    11.69,
+    "Seit 2026 gehören die Modulprüfungen in Naturwissenschaft sowie Geschichte und Geografie nicht mehr dazu."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "start": 81.11991666666667,
+  "dauer": 19.16,
+  "saetze": [
+   [
+    0.5,
+    8.75,
+    "Mädchen schnitten besser ab als Jungen, mit 77,42 gegenüber 71,06 Prozent."
+   ],
+   [
+    9.55,
+    18.36,
+    "Auf Rodrigues bestanden 81,71 Prozent, auf der Insel Mauritius 73,68 Prozent."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "start": 100.27991666666667,
+  "dauer": 18.209958333333333,
+  "saetze": [
+   [
+    0.5,
+    7.69,
+    "Wer das PSAC nicht besteht, kann es wiederholen oder in ein Förderprogramm für Lesen und Schreiben wechseln."
+   ],
+   [
+    8.49,
+    12.309999999999999,
+    "An der Nachprüfung nahmen 3.072 Kinder teil."
+   ],
+   [
+    13.11,
+    16.81,
+    "Ihre Ergebnisse sind für den 6. Januar angekündigt."
+   ]
+  ]
+ },
+ {
+  "nr": 8,
+  "start": 118.489875,
+  "dauer": 8.29,
+  "saetze": [
+   [
+    0.5,
+    4.66,
+    "Das NCE bestanden 2026 70,2 Prozent."
+   ],
+   [
+    5.46,
+    7.489999999999999,
+    "Das sind fast so viele wie im Vorjahr."
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "start": 126.779875,
+  "dauer": 24.66,
+  "saetze": [
+   [
+    0.5,
+    3.8100000000000005,
+    "Beim School Certificate sinkt die Quote seit Jahren."
+   ],
+   [
+    4.61,
+    17.37,
+    "2023 bestanden 73,7 Prozent, 2024 waren es 72,7 und 2025 noch 69,3 Prozent."
+   ],
+   [
+    18.17,
+    23.86,
+    "Die Ergebnisse für 2026 sind für den 14. Januar angekündigt."
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "start": 151.439875,
+  "dauer": 15.63,
+  "saetze": [
+   [
+    0.5,
+    9.92,
+    "Beim Higher School Certificate fiel die Quote von 84,4 Prozent im Jahr 2023 auf 78,9 Prozent."
+   ],
+   [
+    10.72,
+    14.83,
+    "2025 lag sie bei 79,0 Prozent."
+   ]
+  ]
+ },
+ {
+  "nr": 11,
+  "start": 167.069875,
+  "dauer": 14.459958333333333,
+  "saetze": [
+   [
+    0.5,
+    6.42,
+    "Im Oktober 2026 wurden einzelne Prüfungen beider Abschlüsse annulliert."
+   ],
+   [
+    7.22,
+    13.059999999999999,
+    "Für 10.225 Kandidaten gelten ersatzweise ermittelte Noten."
+   ]
+  ]
+ },
+ {
+  "nr": 12,
+  "start": 181.52983333333333,
+  "dauer": 20.59,
+  "saetze": [
+   [
+    0.5,
+    9.6,
+    "Der Bildungsminister räumte im Parlament ein, dass rund 30 Prozent der Kinder die Grundschule ohne sicheres Lesen und Schreiben verlassen."
+   ],
+   [
+    10.4,
+    12.819999999999999,
+    "Die Regierung arbeitet an einem Reformplan."
+   ],
+   [
+    13.62,
+    19.79,
+    "Zur Debatte stehen die Zukunft des NCE und eine neue Notenskala für das PSAC."
+   ]
+  ]
+ },
+ {
+  "nr": 13,
+  "start": 202.11983333333333,
+  "dauer": 16.81,
+  "saetze": [
+   [
+    0.5,
+    3.67,
+    "Die Lehrergewerkschaften sehen die Ursachen im System."
+   ],
+   [
+    4.47,
+    8.899999999999999,
+    "Eine hält den Lehrplan für veraltet und fordert frühe, individuelle Förderung."
+   ],
+   [
+    9.7,
+    16.009999999999998,
+    "Eine andere verlangt Ergebnisse je Schule und Fach, einen Förderplan und die Ablösung des Ministers."
+   ]
+  ]
+ },
+ {
+  "nr": 14,
+  "start": 218.92983333333333,
+  "dauer": 10.96,
+  "saetze": [
+   [
+    0.5,
+    4.6000000000000005,
+    "Der Minister nennt für 2027 zwei Schwerpunkte."
+   ],
+   [
+    5.4,
+    10.16,
+    "Es sind die Vorbeugung gegen Mobbing und ein besserer Zugang zur Mathematik."
+   ]
+  ]
+ },
+ {
+  "nr": 15,
+  "start": 229.88983333333334,
+  "dauer": 12.179958333333333,
+  "saetze": [
+   [
+    0.5,
+    3.8100000000000005,
+    "Wie hoch ist die Quote beim PSAC nach der Nachprüfung?"
+   ],
+   [
+    4.61,
+    7.6499999999999995,
+    "Dreht sich beim School Certificate der Abwärtstrend?"
+   ],
+   [
+    8.45,
+    10.78,
+    "Und wann liegt der fertige Reformplan vor?"
+   ]
+  ]
+ },
+ {
+  "nr": 16,
+  "start": 242.06979166666667,
+  "dauer": 9.63,
+  "saetze": [
+   [
+    0.5,
+    7.13,
+    "Alle Zahlen, Quellen und neue Meldungen finden Sie im Dossier auf gazet.morisyen.de."
+   ]
+  ]
+ }
+]
