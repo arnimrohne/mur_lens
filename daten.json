@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2027-01-01T09:37:00+04:00",
- "laeufe": 210,
+ "stand": "2027-01-01T11:36:00+04:00",
+ "laeufe": 211,
  "topics": [
   {
    "id": "made-in-moris-2026",
@@ -2002,7 +2002,7 @@
    "id": "le-bouchon-smart-city",
    "rubrik": "umwelt",
    "titel": "Le Bouchon: Hotelprojekt darf weitergehen, Düne wird geschützt",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T11:35:00+04:00",
    "aktualisiert": "2026-12-29T11:35:00+04:00",
    "ort": "Grand-Port",
@@ -2361,7 +2361,7 @@
    "id": "diebstahl-pomponette-dezember-2026",
    "rubrik": "justiz",
    "titel": "Strand Pomponette: Touristen aus dem Mietwagen bestohlen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T10:54:05+04:00",
    "aktualisiert": "2026-12-29T10:54:05+04:00",
    "ort": "Savanne",
@@ -5389,13 +5389,68 @@
   {
    "id": "politik-rueckblick-2026",
    "rubrik": "politik",
-   "titel": "Rückblick 2026: Bérenger verlässt die Regierung, neuer Oppositionsführer",
-   "status": "archiv",
+   "titel": "Neujahrsbotschaft: Bérenger erwartet ein schwieriges Jahr 2027",
+   "status": "aktiv",
    "erstellt": "2026-12-26T05:00:00+04:00",
-   "aktualisiert": "2026-12-26T05:00:00+04:00",
+   "aktualisiert": "2027-01-01T10:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2027-01-01T10:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Neujahrsbotschaft: Bérenger erwartet ein schwieriges Jahr 2027",
+     "text": "Oppositionspolitiker Paul Bérenger rechnet mit einem schwierigen Jahr 2027 für Mauritius. In seiner Neujahrsbotschaft nennt er hohe Preise, Drogen sowie Probleme mit Wasser, Strom und Schulen. Sorgen machen ihm auch der Streit um die Chagos-Inseln und die neue Ermittlungsbehörde NCA.\n\nFür 2027 erwartet der Chef der Partei FMP zudem wichtige politische Entwicklungen. Einzelheiten nannte er nicht. Die Menschen rief er dazu auf, den Mut nicht zu verlieren und sich nicht spalten zu lassen.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/message-du-leader-du-fmp-berenger-evoque-des-developpements-importants-en-2027/726977/"
+      },
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/message-de-fin-dannee-paul-berenger-vre-sanzman-pou-vini/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Message du Nouvel An : Bérenger prévoit une année 2027 difficile",
+       "text": "Paul Bérenger, figure de l’opposition, s’attend à une année 2027 difficile pour Maurice. Dans son message du Nouvel An, il cite la vie chère, la drogue, l’eau, l’électricité et l’école. Il s’inquiète aussi du dossier des Chagos et de la nouvelle agence d’enquête, la NCA.\n\nLe leader du FMP prévoit en outre des développements politiques importants en 2027. Il n’a pas donné de détails. Il appelle la population à garder courage et à ne pas se laisser diviser."
+      },
+      "en": {
+       "titel": "New Year message: Bérenger expects a difficult 2027",
+       "text": "Opposition politician Paul Bérenger expects a difficult 2027 for Mauritius. In his New Year message he names high prices, drugs, and problems with water, electricity and schools. He is also concerned about the Chagos dispute and the new investigative agency, the NCA.\n\nThe leader of the FMP party also expects important political developments in 2027. He gave no details. He urged people not to lose heart and not to let themselves be divided."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Paul Bérenger sieht ein schwieriges Jahr auf Mauritius zukommen. Das sagte der Chef der Partei FMP in seiner Neujahrsbotschaft. Er nannte hohe Preise, Drogen und Probleme mit Wasser und Strom. Außerdem erwartet er wichtige politische Entwicklungen. Bereits im Jahr 2026 hatte Bérenger die Regierung verlassen.",
+       "stichpunkte": [
+        "Sorgen: Preise, Drogen, Wasser, Strom, Schulen",
+        "Auch Chagos und die Behörde NCA im Blick",
+        "Wichtige politische Entwicklungen erwartet",
+        "Aufruf: Mut behalten, nicht spalten lassen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Paul Bérenger voit venir une année difficile à Maurice. Le leader du FMP l’a dit dans son message du Nouvel An. Il a cité la vie chère, la drogue, l’eau et l’électricité. Il s’attend aussi à des développements politiques importants. Déjà en 2026, Paul Bérenger avait quitté le gouvernement.",
+       "stichpunkte": [
+        "Inquiétudes : prix, drogue, eau, électricité, école",
+        "Les Chagos et la NCA également cités",
+        "Développements politiques importants attendus",
+        "Appel à garder courage et à rester unis"
+       ]
+      },
+      "en": {
+       "sprechtext": "Paul Bérenger sees a difficult year ahead for Mauritius. The leader of the FMP party said so in his New Year message. He named high prices, drugs, and problems with water and electricity. He also expects important political developments. Already in 2026, Bérenger had left the government.",
+       "stichpunkte": [
+        "Concerns: prices, drugs, water, power, schools",
+        "Chagos and the NCA agency also mentioned",
+        "Important political developments expected",
+        "Call to keep up courage and stay united"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T05:00:00+04:00",
      "nurDatum": false,
@@ -20465,7 +20520,7 @@
   {
    "id": "muelldeponie-mare-chicose",
    "rubrik": "umwelt",
-   "status": "aktiv",
+   "status": "archiv",
    "gewicht": 3,
    "titel": "Feuer auf der Deponie Mare-Chicose ist gelöscht",
    "erstellt": "2026-12-01T12:00:00+04:00",
@@ -27700,10 +27755,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-01T09:37:00+04:00",
-  "de": "Seit heute gilt bei Verkehrskontrollen nur noch der echte oder der digitale Führerschein, keine Fotokopie. Auf viele Versicherungen kommt eine Steuer von 5 Prozent. An der Küste sind am Neujahrstag bis zu 36 Grad möglich.",
-  "fr": "Depuis aujourd’hui, seul le permis original ou numérique est valable lors des contrôles routiers, plus la photocopie. Une taxe de 5 % s’applique à de nombreuses assurances. Jusqu’à 36 °C sont possibles sur la côte le 1er janvier.",
-  "en": "From today, only the original or digital driving licence is valid at road checks, no longer a photocopy. A 5% tax applies to many insurance policies. Up to 36°C is possible on the coast on New Year’s Day."
+  "zeit": "2027-01-01T11:36:00+04:00",
+  "de": "Der Neujahrstag ist auf Mauritius heiß, ab Samstag sind an der Küste bis zu 37 Grad möglich. Bei Verkehrskontrollen gilt seit heute nur noch der echte oder der digitale Führerschein. Oppositionspolitiker Paul Bérenger erwartet ein schwieriges Jahr 2027.",
+  "fr": "Le 1er janvier est chaud à Maurice, et jusqu’à 37 °C sont possibles sur la côte dès samedi. Depuis aujourd’hui, seul le permis original ou numérique est valable lors des contrôles routiers. L’opposant Paul Bérenger prévoit une année 2027 difficile.",
+  "en": "New Year’s Day is hot in Mauritius, and up to 37°C is possible on the coast from Saturday. From today, only the original or digital driving licence is valid at road checks. Opposition politician Paul Bérenger expects a difficult 2027."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
