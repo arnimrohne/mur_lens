@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2026-12-31T21:37:00+04:00",
- "laeufe": 208,
+ "stand": "2027-01-01T06:06:00+04:00",
+ "laeufe": 209,
  "topics": [
   {
    "id": "saebelangriff-phoenix",
@@ -8045,7 +8045,7 @@
    "id": "arbeitslosigkeit-q3-2026",
    "rubrik": "wirtschaft",
    "titel": "Jeder zweite Arbeitslose hat keinen SC-Abschluss",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T11:25:00+04:00",
    "aktualisiert": "2026-12-29T05:00:24+04:00",
    "ort": "Mauritius",
@@ -22571,13 +22571,76 @@
   {
    "id": "haushaltsschulden",
    "rubrik": "wirtschaft",
-   "titel": "Haushalte leihen sich mehr Geld, vor allem fürs Wohnen",
+   "titel": "Schulden vermeiden: Drei einfache Regeln für 2027",
    "status": "aktiv",
    "erstellt": "2026-12-14T08:00:00+04:00",
-   "aktualisiert": "2026-12-31T05:00:00+04:00",
+   "aktualisiert": "2027-01-01T05:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2027-01-01T05:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Schulden vermeiden: Drei einfache Regeln für 2027",
+     "text": "Kredite sind auf Mauritius teurer geworden. Die Notenbank hat ihren Leitzins im November auf 5 Prozent erhöht, Banken verlangen 7,15 bis 8,45 Prozent. Der Ökonom Ganessen Chinnapen rät deshalb zu drei Regeln.\n\nErstens: am Zahltag sofort 500 oder 1.000 Rupien auf ein eigenes Konto legen. Zweitens: für Essen und Freizeit jede Woche eine feste Summe einplanen. Drittens: vor unnötigen Käufen 48 Stunden warten. Wer Schulden hat, sollte mit der Bank reden, bevor die erste Rate ausfällt.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/en-2027-trois-regles-dor-pour-echapper-au-piege-des-dettes-et-epargner-selon-leconomiste-ganessen-chinnapen/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Éviter les dettes : trois règles simples pour 2027",
+       "text": "À Maurice, les crédits coûtent plus cher. La Banque centrale a porté son taux directeur à 5 % en novembre, et les banques demandent 7,15 à 8,45 %. L’économiste Ganessen Chinnapen conseille donc trois règles.\n\nD’abord, mettre 500 ou 1 000 roupies de côté dès le jour de paie, sur un compte séparé. Ensuite, fixer chaque semaine une somme pour l’alimentation et les sorties. Enfin, attendre 48 heures avant un achat non nécessaire. Ceux qui ont des dettes devraient parler à leur banque avant le premier impayé."
+      },
+      "en": {
+       "titel": "Avoiding debt: three simple rules for 2027",
+       "text": "Loans in Mauritius have become more expensive. The central bank raised its key rate to 5% in November, and banks charge 7.15 to 8.45%. The economist Ganessen Chinnapen therefore recommends three rules.\n\nFirst, put 500 or 1,000 rupees into a separate account on payday. Second, set a fixed weekly sum for food and leisure. Third, wait 48 hours before any non-essential purchase. Anyone in debt should talk to the bank before missing the first payment."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Wer auf Mauritius Schulden vermeiden will, sollte drei einfache Regeln beachten. Das rät ein Ökonom zum neuen Jahr. Man soll sofort am Zahltag sparen, jede Woche ein festes Budget haben und vor Käufen zwei Tage warten. Kredite sind nämlich teurer geworden. Zuvor hatte die Notenbank gemeldet, dass die Haushalte den Banken fast 223 Milliarden Rupien schulden.",
+       "stichpunkte": [
+        "Am Zahltag Rs 500 oder 1.000 sparen",
+        "Festes Wochenbudget für Essen und Freizeit",
+        "48 Stunden warten vor unnötigen Käufen",
+        "Früh mit der Bank über Schulden reden"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Pour éviter les dettes à Maurice, il y a trois règles simples. C’est le conseil d’un économiste pour la nouvelle année. Il faut épargner dès le jour de paie, fixer un budget chaque semaine et attendre deux jours avant un achat. Les crédits sont en effet devenus plus chers. Auparavant, la Banque centrale avait indiqué que les ménages devaient près de 223 milliards de roupies aux banques.",
+       "stichpunkte": [
+        "Épargner Rs 500 ou 1 000 le jour de paie",
+        "Un budget fixe chaque semaine",
+        "48 heures d’attente avant un achat superflu",
+        "Parler tôt de ses dettes à la banque"
+       ]
+      },
+      "en": {
+       "sprechtext": "Anyone who wants to avoid debt in Mauritius should follow three simple rules. That is an economist’s advice for the new year. Save on payday, set a weekly budget and wait two days before buying. Loans have become more expensive. Earlier, the central bank reported that households owe banks almost 223 billion rupees.",
+       "stichpunkte": [
+        "Save Rs 500 or 1,000 on payday",
+        "Fixed weekly budget for food and leisure",
+        "Wait 48 hours before non-essential purchases",
+        "Talk to the bank about debts early"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "5 %",
+       "fr": "5 %",
+       "en": "5%"
+      },
+      "text": {
+       "de": "Leitzins der Notenbank von Mauritius seit November 2026",
+       "fr": "taux directeur de la Banque de Maurice depuis novembre 2026",
+       "en": "key rate of the Bank of Mauritius since November 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-31T05:00:00+04:00",
      "nurDatum": false,
@@ -24770,13 +24833,76 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Wetterdienst mahnt zur Vorsicht: bis zu 37 Grad über Neujahr",
+   "titel": "Hitze ab dem 2. Januar: Ministerium rät zu Wasser statt Alkohol",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2026-12-31T13:00:00+04:00",
+   "aktualisiert": "2027-01-01T05:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2027-01-01T05:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Hitze ab dem 2. Januar: Ministerium rät zu Wasser statt Alkohol",
+     "text": "Die größte Hitze wird auf Mauritius ab Samstag, 2. Januar, erwartet. An der Küste sind dann 36 bis 37 Grad möglich, etwa 4 Grad mehr als üblich. Das geht aus der Sondermitteilung des Wetterdienstes hervor.\n\nDas Gesundheitsministerium rät, regelmäßig Wasser zu trinken, auch ohne Durst. Alkohol und süße Getränke sollte man nur wenig trinken. Essensreste gehören schnell in den Kühlschrank. Ältere Menschen, Kinder, Schwangere und chronisch Kranke brauchen besondere Aufmerksamkeit.",
+     "quellen": [
+      {
+       "name": "ION News",
+       "url": "https://ionnews.mu/fortes-chaleurs-a-maurice-les-bons-reflexes-pour-celebrer-le-nouvel-an-sans-mettre-sa-sante-en-danger/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chaleur dès le 2 janvier : boire de l’eau, peu d’alcool",
+       "text": "Le pic de chaleur est attendu à Maurice à partir du samedi 2 janvier. Il pourrait faire 36 à 37 °C sur la côte, soit environ 4 °C de plus que la normale. C’est ce qu’indique le communiqué spécial de la météo.\n\nLe ministère de la Santé conseille de boire de l’eau régulièrement, même sans soif. Il recommande de limiter l’alcool et les boissons sucrées. Les restes de repas doivent vite aller au réfrigérateur. Les personnes âgées, les enfants, les femmes enceintes et les malades chroniques demandent une attention particulière."
+      },
+      "en": {
+       "titel": "Heat from 2 January: drink water, go easy on alcohol",
+       "text": "The strongest heat in Mauritius is expected from Saturday, 2 January. Temperatures of 36 to 37°C are then possible on the coast, about 4°C above normal. This is stated in the weather service’s special notice.\n\nThe health ministry advises drinking water regularly, even without feeling thirsty. It recommends limiting alcohol and sugary drinks. Leftovers should go into the fridge quickly. Older people, children, pregnant women and the chronically ill need special attention."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius wird es ab Samstag besonders heiß. An der Küste sind bis zu 37 Grad möglich. Das Gesundheitsministerium rät, viel Wasser zu trinken und wenig Alkohol. Auf ältere Menschen und Kinder sollte man besonders achten. Bereits am 31. Dezember hatte der Wetterdienst zur Vorsicht gemahnt.",
+       "stichpunkte": [
+        "Ab 2. Januar 36 bis 37 Grad an der Küste",
+        "Regelmäßig Wasser trinken, auch ohne Durst",
+        "Wenig Alkohol und süße Getränke",
+        "Essensreste schnell kühlen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, il fera particulièrement chaud à partir de samedi. Jusqu’à 37 degrés sont possibles sur la côte. Le ministère de la Santé conseille de boire beaucoup d’eau et peu d’alcool. Il faut surtout veiller sur les personnes âgées et les enfants. Déjà le 31 décembre, la météo avait appelé à la prudence.",
+       "stichpunkte": [
+        "Dès le 2 janvier : 36 à 37 °C sur la côte",
+        "Boire de l’eau régulièrement, même sans soif",
+        "Peu d’alcool et de boissons sucrées",
+        "Mettre vite les restes au frais"
+       ]
+      },
+      "en": {
+       "sprechtext": "It will be especially hot in Mauritius from Saturday. Up to 37 degrees is possible on the coast. The health ministry advises drinking plenty of water and little alcohol. Older people and children need particular care. Already on 31 December, forecasters urged caution.",
+       "stichpunkte": [
+        "From 2 January 36 to 37°C on the coast",
+        "Drink water regularly, even without thirst",
+        "Little alcohol and few sugary drinks",
+        "Chill leftovers quickly"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37 °C",
+       "fr": "37 °C",
+       "en": "37°C"
+      },
+      "text": {
+       "de": "an der Küste von Mauritius ab dem 2. Januar 2027 möglich",
+       "fr": "possibles sur la côte mauricienne dès le 2 janvier 2027",
+       "en": "possible on the coast of Mauritius from 2 January 2027"
+      }
+     }
+    },
     {
      "zeit": "2026-12-31T13:00:00+04:00",
      "nurDatum": false,
@@ -27284,10 +27410,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2026-12-31T21:37:00+04:00",
-  "de": "Über Neujahr bleibt es sehr heiß, an der Küste sind bis zu 37 Grad möglich. Die Polizei stoppte am Mittwoch acht Fahrer mit Alkohol oder Drogen am Steuer. Ab dem 1. Januar gilt auf viele neue Versicherungen eine Steuer von 5 Prozent.",
-  "fr": "Il fera toujours très chaud au Nouvel An, avec jusqu’à 37 °C possibles sur la côte. Mercredi, la police a arrêté huit conducteurs pour alcool ou drogue au volant. Dès le 1er janvier, une taxe de 5 % s’applique à de nombreuses nouvelles assurances.",
-  "en": "It will stay very hot over New Year, with up to 37°C possible on the coast. On Wednesday, police stopped eight drivers under the influence of alcohol or drugs. From 1 January, a 5% tax applies to many new insurance policies."
+  "zeit": "2027-01-01T06:06:00+04:00",
+  "de": "Ab Samstag, 2. Januar, sind an der Küste bis zu 37 Grad möglich, das Gesundheitsministerium rät zu viel Wasser. Ab dem 4. Januar gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser. Seit heute bekommen 469.600 Beschäftigte 1.000 Rupien mehr im Monat.",
+  "fr": "Dès samedi 2 janvier, il pourra faire jusqu’à 37 °C sur la côte ; le ministère de la Santé conseille de boire beaucoup d’eau. Dès le 4 janvier, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux. Depuis aujourd’hui, 469 600 salariés touchent 1 000 roupies de plus par mois.",
+  "en": "From Saturday, 2 January, temperatures could reach 37°C on the coast, and the health ministry advises drinking plenty of water. From 4 January, parts of the south and west will have water only every other day. From today, 469,600 employees receive 1,000 rupees more a month."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
