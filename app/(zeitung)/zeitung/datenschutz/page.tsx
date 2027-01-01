@@ -82,6 +82,42 @@ export default function DatenschutzSeite() {
         übermittelt; Ihr Browser verbindet sich nicht mit dem Wetterdienst.
       </p>
 
+      <h2 id="e-mail">Kontakt per E-Mail</h2>
+      <p>
+        Wenn Sie uns an {IMPRESSUM.email} schreiben, verarbeiten wir Ihre E-Mail-Adresse, Ihren Namen, den Betreff,
+        den Text und mögliche Anhänge, um Ihre Nachricht zu bearbeiten und zu beantworten.
+      </p>
+      <p>
+        <strong>Speicherung:</strong> Unser Postfach liegt bei der goneo Internet GmbH, Dresdener Straße 18, 32423
+        Minden. Zur Bearbeitung werden die E-Mails zusätzlich auf einem Server der Hetzner Online GmbH,
+        Industriestr. 25, 91710 Gunzenhausen, in Helsinki (Finnland) gespeichert. Beide Unternehmen sind für uns als
+        Auftragsverarbeiter tätig.
+      </p>
+      <p>
+        <strong>Unterstützung durch künstliche Intelligenz:</strong> Wir nutzen das KI-System Claude des Anbieters
+        Anthropic (Anthropic Ireland, Limited, Irland), um E-Mails einzuordnen und Antworten zu entwerfen. Dafür
+        werden Betreff, Text und Absendername an Anthropic übermittelt. Die E-Mail-Adresse des Absenders und Anhänge
+        übermitteln wir nicht. Angaben, die Sie selbst in den Text schreiben, zum Beispiel eine Telefonnummer in der
+        Unterschrift, sind darin enthalten. Claude verschickt keine E-Mails: Jede Antwort wird von einem Menschen
+        abgeschickt. Eine automatisierte Entscheidung im Sinne von Art. 22 DSGVO findet nicht statt. Dabei können
+        Daten in die USA übermittelt werden; Grundlage sind die Standardvertragsklauseln der EU-Kommission
+        (Art. 46 Abs. 2 Buchst. c DSGVO).
+      </p>
+      <p>
+        <strong>Dauer:</strong> Erledigte Gespräche löschen wir auf dem Server in Helsinki nach 180 Tagen. Im Postfach
+        bei goneo bleiben E-Mails, bis wir sie nicht mehr brauchen. Gesetzliche Aufbewahrungspflichten, zum Beispiel
+        bei Anzeigenaufträgen, bleiben unberührt.
+      </p>
+      <p>
+        <strong>Rechtsgrundlage:</strong> Unser berechtigtes Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 lit. f
+        DSGVO). Geht es um einen Vertrag, zum Beispiel über eine Anzeige, ist es Art. 6 Abs. 1 lit. b DSGVO.
+      </p>
+      <p>
+        <strong>Widerspruch und vertrauliche Hinweise:</strong> Sie können der Verarbeitung widersprechen, auch der
+        Nutzung von Claude; eine kurze Nachricht an {IMPRESSUM.email} genügt. Bitte senden Sie uns keine besonders
+        vertraulichen Angaben per E-Mail.
+      </p>
+
       <h2>Newsletter</h2>
       <p>
         Für den Newsletter verarbeiten wir Ihre E-Mail-Adresse sowie Ihre gewählte Sprache, Häufigkeit und,
