@@ -1,8 +1,194 @@
 {
  "schema": 1,
- "stand": "2027-01-01T15:52:00+04:00",
- "laeufe": 212,
+ "stand": "2027-01-01T17:22:00+04:00",
+ "laeufe": 213,
  "topics": [
+  {
+   "id": "kommunale-projekte-2027",
+   "rubrik": "politik",
+   "titel": "Gemeinden: Feuerwache und Markt lassen weiter auf sich warten",
+   "status": "aktiv",
+   "erstellt": "2027-01-01T17:11:20+04:00",
+   "aktualisiert": "2027-01-01T17:11:20+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-01T17:11:20+04:00",
+     "nurDatum": false,
+     "titel": "Gemeinden: Feuerwache und Markt lassen weiter auf sich warten",
+     "text": "Mehrere Bauprojekte der Gemeinden auf Mauritius kommen nicht voran. Es fehlen noch eine Feuerwache in Riche-Terre, ein moderner Markt in Fond-du-Sac und eine zentrale Werkstatt in Wooton. Minister Ranjiv Woochit nennt als Gründe lange Verfahren, fehlende Grundstücke und zu wenig Geld. Termine gibt es nicht.\n\nFertig sind unter anderem zwei Krematorien und die erneuerten Märkte in Pamplemousses und Chemin-Grenier. Als Nächstes sollen das Theater von Port-Louis und das Plaza wieder öffnen. Auch neue Busbahnhöfe in den fünf Städten sind geplant.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701010166.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Collectivités : caserne et marché se font attendre",
+       "text": "À Maurice, plusieurs projets des collectivités locales n’avancent pas. Il manque encore une caserne de pompiers à Riche-Terre, un marché moderne à Fond-du-Sac et un atelier central à Wooton. Le ministre Ranjiv Woochit évoque des procédures longues, des terrains manquants et un budget insuffisant. Aucune date n’est fixée.\n\nDeux crématoires et les marchés rénovés de Pamplemousses et de Chemin-Grenier sont terminés. Le théâtre de Port-Louis et le Plaza doivent ensuite rouvrir. De nouveaux terminaux urbains sont aussi prévus dans les cinq villes."
+      },
+      "en": {
+       "titel": "Local projects: fire station and market still delayed",
+       "text": "Several local government building projects in Mauritius are not moving forward. A fire station in Riche-Terre, a modern market in Fond-du-Sac and a central workshop in Wooton are still missing. Minister Ranjiv Woochit cites long procedures, a lack of land and too little money. No dates have been set.\n\nTwo crematoria and the renovated markets in Pamplemousses and Chemin-Grenier are among the completed projects. Next, the Port-Louis theatre and the Plaza are due to reopen. New urban terminals are also planned in the five towns."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius verzögern sich mehrere Projekte der Gemeinden. Dazu gehört die Feuerwache in Riche-Terre. Der zuständige Minister verweist auf lange Verfahren und fehlende Grundstücke. Zwei Krematorien und zwei erneuerte Märkte sind dagegen in Betrieb. Nun sollen das Theater von Port-Louis und das Plaza folgen.",
+       "stichpunkte": [
+        "Feuerwache in Riche-Terre fehlt noch",
+        "Markt in Fond-du-Sac ohne Termin",
+        "Fertig: 2 Krematorien und 2 Märkte",
+        "Geplant: Theater und neue Busbahnhöfe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, plusieurs projets des collectivités prennent du retard. C’est le cas de la caserne de pompiers de Riche-Terre. Le ministre évoque des procédures longues et des terrains manquants. Deux crématoires et deux marchés rénovés sont en revanche ouverts. Le théâtre de Port-Louis et le Plaza doivent suivre.",
+       "stichpunkte": [
+        "La caserne de Riche-Terre manque toujours",
+        "Marché de Fond-du-Sac : aucune date",
+        "Terminés : 2 crématoires et 2 marchés",
+        "Prévus : théâtres et terminaux urbains"
+       ]
+      },
+      "en": {
+       "sprechtext": "Several local government projects in Mauritius are delayed. They include the fire station in Riche-Terre. The minister points to long procedures and a lack of land. Two crematoria and two renovated markets, however, are open. The Port-Louis theatre and the Plaza are due to follow.",
+       "stichpunkte": [
+        "Fire station in Riche-Terre still missing",
+        "Market in Fond-du-Sac: no date set",
+        "Completed: 2 crematoria and 2 markets",
+        "Planned: theatres and urban terminals"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "beschwerdestelle-csu-2027",
+   "rubrik": "politik",
+   "titel": "Beschwerden bei Behörden: Antworten sollen schneller kommen",
+   "status": "aktiv",
+   "erstellt": "2027-01-01T17:11:20+04:00",
+   "aktualisiert": "2027-01-01T17:11:20+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-01T17:11:20+04:00",
+     "nurDatum": false,
+     "titel": "Beschwerden bei Behörden: Antworten sollen schneller kommen",
+     "text": "Wer sich auf Mauritius über eine Behörde beschwert, soll 2027 schneller eine Lösung bekommen. Die Bürgerstelle CSU will Beschwerden nicht mehr nur weiterleiten. Sie will auch prüfen, ob die Ämter in festen Fristen handeln.\n\nDazu gibt es nun eine Gruppe im Büro des Premierministers. Behörden mit vielen Beschwerden werden jeden Monat genauer betrachtet. Annehmen können Beschwerden 35 Bürgerbüros und 95 Postämter. Das Internetportal soll mehrere Sprachen und künstliche Intelligenz bekommen.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701010165.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Plaintes des citoyens : des réponses plus rapides promises",
+       "text": "À Maurice, ceux qui se plaignent d’un service public devraient obtenir une solution plus vite en 2027. Le Citizen Support Unit (CSU) ne veut plus seulement transmettre les plaintes. Il veut aussi vérifier que les services agissent dans des délais fixés.\n\nUne cellule a été créée au bureau du Premier ministre. Les institutions qui reçoivent beaucoup de plaintes seront examinées chaque mois. On peut déposer une plainte dans 35 Citizens Advice Bureaus et 95 bureaux de poste. Le portail en ligne doit devenir multilingue et utiliser l’intelligence artificielle."
+      },
+      "en": {
+       "titel": "Public complaints: authorities to respond faster",
+       "text": "Anyone in Mauritius who complains about a public service should get a solution faster in 2027. The Citizen Support Unit (CSU) no longer wants merely to pass on complaints. It also wants to check that authorities act within set deadlines.\n\nA group has been set up in the Prime Minister’s Office. Institutions with many complaints will be looked at more closely every month. Complaints can be made at 35 Citizens Advice Bureaus and 95 post offices. The online portal is to offer several languages and use artificial intelligence."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Beschwerden über Behörden sollen auf Mauritius 2027 schneller gelöst werden. Die Bürgerstelle CSU will den Ämtern feste Fristen setzen. Wo es viele Klagen gibt, wird jeden Monat genauer hingeschaut. Annehmen können Beschwerden auch 95 Postämter.",
+       "stichpunkte": [
+        "Feste Fristen für die Ämter",
+        "Gruppe im Büro des Premierministers",
+        "Anlaufstellen: 35 Bürgerbüros, 95 Postämter",
+        "Portal bald in mehreren Sprachen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les plaintes contre les services publics doivent être réglées plus vite à Maurice en 2027. Le CSU veut fixer des délais aux administrations. Là où les plaintes sont nombreuses, un contrôle aura lieu chaque mois. On peut aussi s’adresser à 95 bureaux de poste.",
+       "stichpunkte": [
+        "Des délais fixes pour les administrations",
+        "Une cellule au bureau du Premier ministre",
+        "35 bureaux d’aide et 95 bureaux de poste",
+        "Un portail bientôt multilingue"
+       ]
+      },
+      "en": {
+       "sprechtext": "Complaints about public services in Mauritius are to be resolved faster in 2027. The Citizen Support Unit wants to set deadlines for authorities. Where there are many complaints, things will be checked every month. Complaints can also be made at 95 post offices.",
+       "stichpunkte": [
+        "Fixed deadlines for authorities",
+        "Group in the Prime Minister’s Office",
+        "Contact points: 35 bureaus, 95 post offices",
+        "Portal soon in several languages"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hundeangriff-flacq-2027",
+   "rubrik": "justiz",
+   "titel": "Flacq: Kind stirbt nach Angriff eines Hundes",
+   "status": "aktiv",
+   "erstellt": "2027-01-01T15:58:23+04:00",
+   "aktualisiert": "2027-01-01T15:58:23+04:00",
+   "ort": "Flacq",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-01T15:58:23+04:00",
+     "nurDatum": false,
+     "titel": "Flacq: Kind stirbt nach Angriff eines Hundes",
+     "text": "Im Osten von Mauritius ist am Neujahrstag ein fünfjähriges Kind nach einem Hundeangriff gestorben. Es wurde in einem Ort im Bezirk Flacq schwer am Kopf verletzt. Die Ärzte im Krankenhaus konnten nur noch den Tod feststellen.\n\nNach ersten Angaben der Polizei war es ein Rottweiler. Auch der Tierschutzverband MSAW wurde informiert.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/ecroignard-un-enfant-de-cinq-ans-meurt-apres-avoir-ete-attaque-par-le-rottweiler-de-son-pere"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Flacq : un enfant meurt après l’attaque d’un chien",
+       "text": "Dans l’est de Maurice, un enfant de cinq ans est mort le jour de l’An après l’attaque d’un chien. Il a été gravement blessé à la tête dans une localité du district de Flacq. Son décès a été constaté à l’hôpital.\n\nSelon les premières informations de la police, il s’agissait d’un rottweiler. L’organisme de protection animale MSAW a aussi été informé."
+      },
+      "en": {
+       "titel": "Flacq: child dies after dog attack",
+       "text": "In the east of Mauritius, a five-year-old child died on New Year’s Day after a dog attack. The child suffered severe head injuries in a village in the Flacq district. Doctors at the hospital could only confirm the death.\n\nAccording to initial police information, the dog was a Rottweiler. The animal welfare body MSAW has also been informed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Bezirk Flacq ist am Neujahrstag ein Kind nach einem Hundeangriff gestorben. Es war fünf Jahre alt. Der Notarzt brachte es noch ins Krankenhaus. Nach ersten Angaben der Polizei war der Hund ein Rottweiler.",
+       "stichpunkte": [
+        "Unglück am 1. Januar im Osten der Insel",
+        "Kind wurde 5 Jahre alt",
+        "Polizei: Der Hund war ein Rottweiler"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans le district de Flacq, un enfant est mort le jour de l’An après l’attaque d’un chien. Il avait cinq ans. Le SAMU l’a transporté à l’hôpital. Selon les premières informations de la police, le chien était un rottweiler.",
+       "stichpunkte": [
+        "Drame le 1er janvier dans l’est de l’île",
+        "L’enfant avait 5 ans",
+        "Police : le chien était un rottweiler"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the Flacq district, a child died on New Year’s Day after a dog attack. The child was five years old. An emergency team took the child to hospital. According to initial police information, the dog was a Rottweiler.",
+       "stichpunkte": [
+        "Tragedy on 1 January in the east of the island",
+        "The child was 5 years old",
+        "Police: the dog was a Rottweiler"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "40-stunden-woche-2027",
    "rubrik": "soziales",
@@ -1765,7 +1951,7 @@
    "id": "offene-stellen-gemeinden-2026",
    "rubrik": "politik",
    "titel": "Beau-Bassin–Rose-Hill: Über 80 Stellen sollen unbesetzt sein",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T17:17:00+04:00",
    "aktualisiert": "2026-12-29T17:17:00+04:00",
    "ort": "Beau-Bassin–Rose-Hill",
@@ -1825,7 +2011,7 @@
    "id": "auslaendische-ermittler-verhoere",
    "rubrik": "justiz",
    "titel": "Polizei verzichtet in einem Fall auf ausländische Ermittler",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T16:41:47+04:00",
    "aktualisiert": "2026-12-29T16:41:47+04:00",
    "ort": "Port-Louis",
@@ -1885,7 +2071,7 @@
    "id": "luchmun-roy-gestorben",
    "rubrik": "politik",
    "titel": "Frühere Abgeordnete Subhasnee Luchmun Roy gestorben",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T17:16:05+04:00",
    "aktualisiert": "2026-12-29T17:16:05+04:00",
    "ort": "Mauritius",
@@ -1945,7 +2131,7 @@
    "id": "geldtransport-vermisst-2026",
    "rubrik": "justiz",
    "titel": "Port-Louis: Geldbote und 5 Millionen Rupien verschwunden",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T16:33:34+04:00",
    "aktualisiert": "2026-12-29T16:33:34+04:00",
    "ort": "Port-Louis",
@@ -2789,7 +2975,7 @@
    "id": "brand-ferienhaus-grand-baie",
    "rubrik": "alltag",
    "titel": "Küchenbrand in Pereybère: Zuvor roch es nach Gas",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T15:53:35+04:00",
    "aktualisiert": "2026-12-29T17:00:00+04:00",
    "ort": "Grand-Baie",
@@ -15483,12 +15669,63 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2026-12-31T06:33:30+04:00",
+   "aktualisiert": "2027-01-01T17:11:19+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Zwei Stauseen nähern sich der kritischen Marke von 20 Prozent",
+   "titel": "Quartier-Militaire: Familien seit drei Monaten ohne sicheres Wasser",
    "updates": [
+    {
+     "zeit": "2027-01-01T17:11:19+04:00",
+     "nurDatum": false,
+     "titel": "Quartier-Militaire: Familien seit drei Monaten ohne sicheres Wasser",
+     "text": "In L’Espérance bei Quartier-Militaire fehlt seit Oktober immer wieder das Wasser. Bewohner berichten, dass sie mitten in der Nacht aufstehen, um Behälter zu füllen. Die Tankwagen des Versorgers CWA kommen nach ihren Angaben unregelmäßig, manchmal auch nach mehreren Anrufen nicht.\n\nSie schlagen vor, Wasser aus Brunnen in Alma Hills zu ihnen zu leiten. Auf ihre Anfragen bekämen sie kaum Antworten. Im Süden und Westen gibt es ab dem 4. Januar an mehreren Orten nur noch jeden zweiten Tag Wasser.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701010164.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Quartier-Militaire : trois mois sans eau régulière",
+       "text": "À L’Espérance, près de Quartier-Militaire, l’eau manque régulièrement depuis octobre. Des habitants racontent qu’ils se lèvent en pleine nuit pour remplir des récipients. Selon eux, les camions-citernes de la CWA passent de façon irrégulière, parfois pas du tout malgré plusieurs appels.\n\nIls proposent d’amener l’eau des forages d’Alma Hills. Ils disent recevoir peu de réponses à leurs demandes. Dans le Sud et l’Ouest, plusieurs localités n’auront de l’eau qu’un jour sur deux dès le 4 janvier."
+      },
+      "en": {
+       "titel": "Quartier-Militaire: families without reliable water for three months",
+       "text": "In L’Espérance near Quartier-Militaire, water has been failing repeatedly since October. Residents say they get up in the middle of the night to fill containers. According to them, the water company CWA’s tanker trucks come irregularly, sometimes not at all despite several calls.\n\nThey suggest piping in water from boreholes at Alma Hills. They say they get few answers to their requests. In the south and west, several places will have water only every other day from 4 January."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In L’Espérance bei Quartier-Militaire leben Familien seit drei Monaten mit Wassermangel. Manche stehen nachts auf, um Wasser zu sammeln. Die Tankwagen kommen nach ihren Worten unregelmäßig. Sie fordern eine Leitung von nahen Brunnen. Zuvor war gemeldet worden, dass zwei große Stauseen bald unter 20 Prozent fallen könnten.",
+       "stichpunkte": [
+        "Wasser fehlt immer wieder seit Oktober",
+        "Bewohner füllen nachts Behälter",
+        "Tankwagen kommen unregelmäßig",
+        "Vorschlag: Leitung von Brunnen in Alma Hills"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À L’Espérance, près de Quartier-Militaire, des familles manquent d’eau depuis trois mois. Certains se lèvent la nuit pour en recueillir. Les camions-citernes passent irrégulièrement, disent-ils. Ils réclament une conduite depuis des forages voisins. Auparavant, on avait appris que deux grands réservoirs se rapprochaient du seuil de 20 pour cent.",
+       "stichpunkte": [
+        "L’eau manque régulièrement depuis octobre",
+        "Des habitants remplissent des récipients la nuit",
+        "Camions-citernes irréguliers",
+        "Idée : une conduite depuis Alma Hills"
+       ]
+      },
+      "en": {
+       "sprechtext": "In L’Espérance near Quartier-Militaire, families have been living with water shortages for three months. Some get up at night to collect water. Tanker trucks come irregularly, they say. They want a pipe from nearby boreholes. Earlier it was reported that two large reservoirs are nearing the 20 per cent mark.",
+       "stichpunkte": [
+        "Water has kept failing since October",
+        "Residents fill containers at night",
+        "Tanker trucks come irregularly",
+        "Proposal: pipe from Alma Hills boreholes"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-31T06:33:30+04:00",
      "nurDatum": false,
@@ -24500,7 +24737,7 @@
    "id": "rodrigues-regionalwahl-2027",
    "rubrik": "politik",
    "titel": "Rodrigues: 102 Menschen haben sich nachträglich zur Wahl eingetragen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-17T17:14:00+04:00",
    "aktualisiert": "2026-12-29T16:33:04+04:00",
    "ort": "Rodrigues",
@@ -27984,10 +28221,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-01T15:52:00+04:00",
-  "de": "Am Pont Naturel im Südosten hat eine hohe Welle einen Mann ins Meer gerissen, die Suche läuft. Ab Samstag sind an der Küste bis zu 37 Grad möglich. Der Gewerkschaftsbund MTUC wirbt für die 40-Stunden-Woche ohne Lohnkürzung.",
-  "fr": "À Pont Naturel, dans le sud-est, une forte vague a emporté un homme en mer ; les recherches se poursuivent. Jusqu’à 37 °C sont possibles sur la côte dès samedi. La centrale MTUC défend la semaine de 40 heures sans baisse de salaire.",
-  "en": "At Pont Naturel in the south-east, a large wave swept a man into the sea, and the search continues. Up to 37°C is possible on the coast from Saturday. The union body MTUC backs a 40-hour week without pay cuts."
+  "zeit": "2027-01-01T17:22:00+04:00",
+  "de": "Im Bezirk Flacq ist am Neujahrstag ein Kind nach einem Hundeangriff gestorben. In L’Espérance bei Quartier-Militaire fehlt seit Oktober immer wieder das Wasser. Ab Samstag sind an der Küste bis zu 37 Grad möglich.",
+  "fr": "Dans le district de Flacq, un enfant est mort le jour de l’An après l’attaque d’un chien. À L’Espérance, près de Quartier-Militaire, l’eau manque régulièrement depuis octobre. Jusqu’à 37 °C sont possibles sur la côte dès samedi.",
+  "en": "In the Flacq district, a child died on New Year’s Day after a dog attack. In L’Espérance near Quartier-Militaire, water has kept failing since October. Up to 37°C is possible on the coast from Saturday."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
