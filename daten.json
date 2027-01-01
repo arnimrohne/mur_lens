@@ -1,8 +1,71 @@
 {
  "schema": 1,
- "stand": "2027-01-01T06:06:00+04:00",
- "laeufe": 209,
+ "stand": "2027-01-01T09:37:00+04:00",
+ "laeufe": 210,
  "topics": [
+  {
+   "id": "made-in-moris-2026",
+   "rubrik": "wirtschaft",
+   "titel": "„Made in Moris“: 9 neue Marken und 38 kleinere Betriebe mit Siegel",
+   "status": "aktiv",
+   "erstellt": "2027-01-01T08:00:00+04:00",
+   "aktualisiert": "2027-01-01T08:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2027-01-01T08:00:00+04:00",
+     "nurDatum": false,
+     "titel": "„Made in Moris“: 9 neue Marken und 38 kleinere Betriebe mit Siegel",
+     "text": "Mehr Produkte tragen das Siegel „Made in Moris“. Es zeigt, dass eine Ware von Mauritius kommt und geprüfte Qualität hat. Im Jahr 2026 kamen neun neue Marken dazu. Weitere 38 Marken erhielten das Siegel über ein Förderprogramm für kleine und mittlere Betriebe.\n\nDie Neuen verkaufen zum Beispiel Chilipaste, Pilze, Geflügel, Kekse, Kerzen und Betonteile. Das Siegel gibt es seit 2013. Vergeben wird es vom Herstellerverband AMM.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/industrie-made-in-moris-le-savoir-faire-local-a-le-vent-en-poupe/726830/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "« Made in Moris » : neuf marques et 38 PME labellisées en 2026",
+       "text": "De plus en plus de produits portent le label « Made in Moris ». Il indique qu’un produit vient de Maurice et que sa qualité a été vérifiée. En 2026, neuf nouvelles marques l’ont rejoint. 38 autres l’ont obtenu grâce à un programme d’aide aux petites et moyennes entreprises.\n\nLes nouveaux venus vendent par exemple de la pâte de piment, des champignons, de la volaille, des biscuits, des bougies et du béton préfabriqué. Le label existe depuis 2013. Il est géré par l’association des fabricants AMM."
+      },
+      "en": {
+       "titel": "“Made in Moris”: nine brands and 38 small firms gain the label in 2026",
+       "text": "More products now carry the “Made in Moris” label. It shows that a product comes from Mauritius and meets a checked quality standard. In 2026, nine new brands joined. Another 38 gained the label through a support programme for small and medium-sized firms.\n\nThe newcomers sell products such as chilli paste, mushrooms, poultry, biscuits, candles and precast concrete. The label has existed since 2013. It is run by the manufacturers’ association AMM."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Das Siegel „Made in Moris“ wird auf Mauritius beliebter. Im Jahr 2026 kamen neun neue Marken dazu. Weitere 38 wurden über ein Programm für kleinere Betriebe aufgenommen. Das Siegel steht für Ware aus dem eigenen Land.",
+       "stichpunkte": [
+        "9 neue Marken im Jahr 2026",
+        "38 weitere über ein Förderprogramm",
+        "Von Chilipaste bis zu Betonteilen",
+        "Siegel gibt es seit 2013"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le label « Made in Moris » séduit de plus en plus. En 2026, neuf nouvelles marques l’ont rejoint. 38 autres l’ont obtenu grâce à un programme pour les petites entreprises. Le label distingue les produits du pays.",
+       "stichpunkte": [
+        "9 nouvelles marques en 2026",
+        "38 autres grâce à un programme d’aide",
+        "De la pâte de piment au béton",
+        "Le label existe depuis 2013"
+       ]
+      },
+      "en": {
+       "sprechtext": "The “Made in Moris” label is becoming more popular in Mauritius. In 2026, nine new brands joined. Another 38 came in through a programme for smaller firms. The label stands for goods made in the country.",
+       "stichpunkte": [
+        "9 new brands in 2026",
+        "38 more through a support programme",
+        "From chilli paste to precast concrete",
+        "Label has existed since 2013"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "saebelangriff-phoenix",
    "rubrik": "justiz",
@@ -7430,13 +7493,76 @@
   {
    "id": "versicherungssteuer-2027",
    "rubrik": "wirtschaft",
-   "titel": "Versicherungssteuer: Prämien, die vor Neujahr eingehen, sind frei",
+   "titel": "Versicherungssteuer gilt: Versicherer nennen den Vertragsbeginn",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:00:00+04:00",
-   "aktualisiert": "2026-12-30T12:00:00+04:00",
+   "aktualisiert": "2027-01-01T07:52:00+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2027-01-01T07:52:00+04:00",
+     "nurDatum": false,
+     "titel": "Versicherungssteuer gilt: Versicherer nennen den Vertragsbeginn",
+     "text": "Seit dem 1. Januar werden auf Mauritius 5 Prozent Steuer auf neue und verlängerte Versicherungen fällig, etwa für Auto, Haus, Gesundheit und Reise. Ein Beispiel der Firma SWAN: Bei 20.000 Rupien Jahresprämie kommen 1.000 Rupien dazu. Lebensversicherungen bleiben frei.\n\nFür Zahlungen noch im Dezember gibt es unterschiedliche Angaben. Laut Eagle Insurance zählt nur, wann der Vertrag beginnt. Die Steuerbehörde MRA hatte dagegen erklärt, dass vor Neujahr eingegangene Prämien steuerfrei sind. Im Zweifel hilft eine Nachfrage bei der MRA.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/assurances-la-taxe-de-5-entre-en-vigueur-ce-1er-janvier"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Taxe sur les assurances : la date du contrat compte, selon un assureur",
+       "text": "Depuis le 1er janvier, une taxe de 5 % s’applique à Maurice aux assurances nouvelles ou renouvelées : auto, habitation, santé, voyage. Exemple de SWAN : pour une prime annuelle de 20 000 roupies, il faut payer 1 000 roupies de plus. L’assurance-vie reste exemptée.\n\nPour les paiements faits en décembre, les informations diffèrent. Selon Eagle Insurance, seule compte la date de début du contrat. La MRA avait pourtant indiqué que les primes reçues avant le Nouvel An étaient exemptées. En cas de doute, mieux vaut demander à la MRA."
+      },
+      "en": {
+       "titel": "Insurance tax in force: start date counts, says insurer",
+       "text": "Since 1 January, a 5% tax applies in Mauritius to new and renewed insurance policies, such as motor, home, health and travel. An example from SWAN: on an annual premium of 20,000 rupees, you pay 1,000 rupees more. Life insurance remains exempt.\n\nInformation differs on payments made in December. According to Eagle Insurance, only the start date of the policy counts. The tax authority MRA, however, had said that premiums received before New Year are exempt. If in doubt, ask the MRA."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf viele Versicherungen wird auf Mauritius seit Neujahr eine Steuer von 5 Prozent fällig. Wer 20.000 Rupien im Jahr zahlt, muss 1.000 Rupien drauflegen. Lebensversicherungen sind nicht betroffen. Bei Zahlungen vom Dezember widersprechen sich die Angaben. Zuvor hatte die Steuerbehörde erklärt, dass Prämien steuerfrei sind, wenn sie vor Neujahr eingegangen sind.",
+       "stichpunkte": [
+        "Auto, Haus, Gesundheit und Reise betroffen",
+        "Beispiel: Rs 20.000 Prämie, Rs 1.000 Steuer",
+        "Lebensversicherungen sind frei",
+        "Im Zweifel bei der MRA nachfragen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Depuis le Nouvel An, une taxe de 5 pour cent s’applique à de nombreuses assurances à Maurice. Pour 20 000 roupies par an, il faut ajouter 1 000 roupies. L’assurance-vie n’est pas concernée. Pour les paiements de décembre, les informations se contredisent. Auparavant, la MRA avait expliqué que les primes reçues avant le Nouvel An étaient exemptées.",
+       "stichpunkte": [
+        "Auto, habitation, santé et voyage concernés",
+        "Exemple : prime Rs 20 000, taxe Rs 1 000",
+        "L’assurance-vie est exemptée",
+        "En cas de doute, demander à la MRA"
+       ]
+      },
+      "en": {
+       "sprechtext": "Since New Year, a 5 per cent tax applies to many insurance policies in Mauritius. Anyone paying 20,000 rupees a year must add 1,000 rupees. Life insurance is not affected. Information on December payments is contradictory. Earlier, the tax authority said that premiums received before New Year are exempt.",
+       "stichpunkte": [
+        "Motor, home, health and travel affected",
+        "Example: Rs 20,000 premium, Rs 1,000 tax",
+        "Life insurance is exempt",
+        "If in doubt, ask the MRA"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "5 %",
+       "fr": "5 %",
+       "en": "5%"
+      },
+      "text": {
+       "de": "Steuer auf viele Versicherungen auf Mauritius seit 1. Januar 2027",
+       "fr": "de taxe sur de nombreuses assurances à Maurice depuis le 1er janvier",
+       "en": "tax on many insurance policies in Mauritius since 1 January 2027"
+      }
+     }
+    },
     {
      "zeit": "2026-12-30T12:00:00+04:00",
      "nurDatum": true,
@@ -12367,12 +12493,63 @@
   },
   {
    "id": "fuehrerschein-digital",
-   "aktualisiert": "2026-11-26T12:00:00+04:00",
+   "aktualisiert": "2027-01-01T08:15:58+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "alltag",
-   "status": "archiv",
-   "titel": "Digitaler Führerschein: Gewerkschaft meldet Bedenken an",
+   "status": "aktiv",
+   "titel": "Führerschein: Seit heute gilt die Fotokopie nicht mehr",
    "updates": [
+    {
+     "zeit": "2027-01-01T08:15:58+04:00",
+     "nurDatum": false,
+     "titel": "Führerschein: Seit heute gilt die Fotokopie nicht mehr",
+     "text": "Wer auf Mauritius Auto fährt, muss seit dem 1. Januar 2027 den echten Führerschein dabeihaben. Bei Kontrollen zählt auch die digitale Fassung in der App KoreK. Eine Fotokopie reicht nicht mehr.\n\nDer digitale Führerschein lässt sich auch ohne Internet zeigen, sagt Verkehrsminister Osman Mahomed. Wer Hilfe beim Einrichten der App braucht, bekommt sie in den Postämtern.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/permis-de-conduire-les-photocopies-ne-sont-plus-acceptees-lors-des-controles-routiers"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Permis de conduire : la photocopie n’est plus valable",
+       "text": "À Maurice, les automobilistes doivent avoir leur permis original depuis le 1er janvier 2027. Lors des contrôles, la version numérique dans l’application KoreK est aussi acceptée. Une photocopie ne suffit plus.\n\nLe permis numérique peut être montré même sans internet, selon le ministre des Transports Osman Mahomed. Ceux qui ont besoin d’aide pour activer l’application peuvent aller dans un bureau de poste."
+      },
+      "en": {
+       "titel": "Driving licence: photocopies no longer accepted from today",
+       "text": "Anyone driving in Mauritius must carry their original licence from 1 January 2027. The digital version in the KoreK app is also accepted at checks. A photocopy is no longer enough.\n\nThe digital licence can be shown even without internet access, says transport minister Osman Mahomed. Anyone who needs help setting up the app can get it at post offices."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Seit Neujahr reicht bei Verkehrskontrollen auf Mauritius keine Fotokopie des Führerscheins mehr. Autofahrer müssen das Original zeigen oder die digitale Fassung in der App KoreK. Das klappt auch ohne Internet. Hilfe gibt es in den Postämtern. Zuvor hatte eine Gewerkschaft gefordert, dass der digitale Führerschein auch ohne Verbindung funktioniert.",
+       "stichpunkte": [
+        "Original oder App KoreK vorzeigen",
+        "Fotokopien gelten nicht mehr",
+        "App funktioniert auch ohne Internet",
+        "Hilfe beim Einrichten in den Postämtern"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Depuis le Nouvel An, une photocopie du permis ne suffit plus lors des contrôles à Maurice. Les automobilistes doivent montrer l’original ou la version numérique dans l’application KoreK. Cela marche aussi sans internet. Une aide est proposée dans les bureaux de poste. Auparavant, un syndicat avait demandé que le permis numérique fonctionne aussi sans connexion.",
+       "stichpunkte": [
+        "Montrer l’original ou l’application KoreK",
+        "Les photocopies ne sont plus valables",
+        "L’application marche aussi sans internet",
+        "Aide dans les bureaux de poste"
+       ]
+      },
+      "en": {
+       "sprechtext": "Since New Year, a photocopy of the driving licence is no longer enough at checks in Mauritius. Drivers must show the original or the digital version in the KoreK app. It also works without internet. Help is available at post offices. Earlier, a union had called for the digital licence to work without a connection.",
+       "stichpunkte": [
+        "Show the original or the KoreK app",
+        "Photocopies are no longer valid",
+        "App also works without internet",
+        "Help with set-up at post offices"
+       ]
+      }
+     }
+    },
     {
      "i18n": {
       "en": {
@@ -12399,7 +12576,9 @@
      "titel": "Digitaler Führerschein: Gewerkschaft meldet Bedenken an",
      "zeit": "2026-11-26T12:00:00+04:00"
     }
-   ]
+   ],
+   "ort": "Mauritius",
+   "gewicht": 5
   },
   {
    "id": "gewalt-frauen",
@@ -17194,12 +17373,63 @@
   {
    "id": "compensation-salariale-2027",
    "rubrik": "wirtschaft",
-   "titel": "1.000 Rupien mehr Lohn für 469.600 Beschäftigte, Firmen fürchten Kosten",
-   "status": "archiv",
+   "titel": "Mindestlohn: Gewerkschaft fürchtet weniger Geld ab Juni",
+   "status": "aktiv",
    "erstellt": "2026-11-27T12:00:00+04:00",
-   "aktualisiert": "2026-12-26T07:08:00+04:00",
+   "aktualisiert": "2027-01-01T07:00:00+04:00",
    "warTop": false,
    "updates": [
+    {
+     "zeit": "2027-01-01T07:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Mindestlohn: Gewerkschaft fürchtet weniger Geld ab Juni",
+     "text": "Die Gewerkschaft GWF fordert, den Mindestlohn auf Mauritius zu prüfen. Grund ist die CSG-Zulage, die 2027 wegfallen soll. Wer den Mindestlohn bekommt, hätte dann nach ihrer Rechnung 1.255 Rupien weniger im Monat. Die neue Lohnerhöhung von 1.000 Rupien wäre damit aufgebraucht.\n\nDie GWF will, dass die Regierung vor Juni 2027 handelt. Sie schlägt vor, Firmen mit sehr hohen Gewinnen stärker zu besteuern. Auch die CTSP hatte vor diesem Verlust gewarnt.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/syndicalisme-la-gwf-reclame-une-revision-du-salaire-minimum-vital/726827/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Salaire minimum : la GWF craint une baisse de revenu dès juin",
+       "text": "La fédération syndicale GWF demande de revoir le salaire minimum à Maurice. En cause : l’allocation CSG, qui doit disparaître en 2027. Selon son calcul, un salarié au salaire minimum toucherait alors 1 255 roupies de moins par mois. La nouvelle hausse de 1 000 roupies serait ainsi effacée.\n\nLa GWF veut que le gouvernement agisse avant juin 2027. Elle propose de taxer davantage les entreprises aux profits très élevés. La CTSP avait aussi mis en garde contre cette perte."
+      },
+      "en": {
+       "titel": "Minimum wage: union fears lower pay from June",
+       "text": "The GWF union federation is calling for a review of the minimum wage in Mauritius. The reason is the CSG allowance, which is due to end in 2027. By its calculation, a worker on the minimum wage would then have 1,255 rupees less a month. That would wipe out the new pay rise of 1,000 rupees.\n\nThe GWF wants the government to act before June 2027. It suggests higher taxes on companies with very large profits. The CTSP union had also warned of this loss."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Gewerkschaft GWF warnt vor weniger Geld für Menschen mit Mindestlohn. 2027 soll die CSG-Zulage wegfallen. Dann würden ihnen im Monat 1.255 Rupien fehlen. Die Gewerkschaft verlangt, dass die Regierung vorher eingreift. Zuvor war beschlossen worden, dass alle Beschäftigten ab Januar 1.000 Rupien mehr bekommen.",
+       "stichpunkte": [
+        "CSG-Zulage soll 2027 wegfallen",
+        "GWF rechnet mit Rs 1.255 weniger im Monat",
+        "Regierung soll vor Juni 2027 handeln",
+        "Vorschlag: Firmen mit hohen Gewinnen besteuern"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La fédération GWF craint une baisse de revenu pour les salariés au salaire minimum. L’allocation CSG doit disparaître en 2027. Il leur manquerait alors 1 255 roupies par mois. Le syndicat demande au gouvernement d’agir avant. Auparavant, il avait été décidé que tous les salariés toucheraient 1 000 roupies de plus dès janvier.",
+       "stichpunkte": [
+        "L’allocation CSG doit disparaître en 2027",
+        "La GWF prévoit Rs 1 255 de moins par mois",
+        "Le gouvernement doit agir avant juin 2027",
+        "Idée : taxer les entreprises très rentables"
+       ]
+      },
+      "en": {
+       "sprechtext": "The GWF union federation warns of lower incomes for people on the minimum wage. The CSG allowance is due to end in 2027. They would then be short of 1,255 rupees a month. The union wants the government to step in beforehand. Earlier it was decided that all employees would receive 1,000 rupees more from January.",
+       "stichpunkte": [
+        "CSG allowance due to end in 2027",
+        "GWF expects Rs 1,255 less a month",
+        "Government should act before June 2027",
+        "Proposal: tax companies with high profits"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-26T07:08:00+04:00",
      "nurDatum": false,
@@ -24833,13 +25063,73 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Hitze ab dem 2. Januar: Ministerium rät zu Wasser statt Alkohol",
+   "titel": "Neujahr: bis 36 Grad an der Küste, nachmittags Schauer im Westen",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2027-01-01T05:00:00+04:00",
+   "aktualisiert": "2027-01-01T06:21:19+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2027-01-01T06:21:19+04:00",
+     "nurDatum": false,
+     "titel": "Neujahr: bis 36 Grad an der Küste, nachmittags Schauer im Westen",
+     "text": "Das neue Jahr beginnt auf Mauritius heiß. Am 1. Januar sind es rund 3 Grad mehr als üblich. An der Küste werden 33 bis 36 Grad erreicht, im Hochland 28 bis 30 Grad. Am Nachmittag gibt es im Westen und in Teilen des Hochlands örtliche Schauer.\n\nAuch in der Nacht kann es im Osten, im Norden und im Hochland etwas regnen. Vor den Riffen ist das Meer mit Wellen von 2,5 Metern noch rau. Am Vormittag sollte niemand aufs offene Meer fahren. Ab Samstag wird es noch heißer.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-jusqua-36-degc-attendus-sur-les-regions-cotieres-pour-debuter-2027"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "1er janvier : jusqu’à 36 °C sur la côte, averses à l’ouest",
+       "text": "L’année commence dans la chaleur à Maurice. Le 1er janvier, il fait environ 3 °C de plus que la normale. On attend 33 à 36 °C sur la côte et 28 à 30 °C sur le plateau central. L’après-midi, des averses locales toucheront l’ouest et une partie du plateau central.\n\nLa nuit aussi, il pourra pleuvoir un peu à l’est, au nord et sur les hauteurs. Au-delà des récifs, la mer reste forte, avec des vagues de 2,5 mètres. Il vaut mieux ne pas sortir en haute mer le matin. Il fera encore plus chaud dès samedi."
+      },
+      "en": {
+       "titel": "New Year’s Day: up to 36°C on the coast, showers in the west",
+       "text": "The year begins with heat in Mauritius. On 1 January it is about 3°C warmer than normal. Highs of 33 to 36°C are expected on the coast and 28 to 30°C on the central plateau. In the afternoon there will be local showers in the west and parts of the central plateau.\n\nThere may also be a little rain at night in the east, the north and on the high ground. Beyond the reefs the sea is still rough, with waves of 2.5 metres. Nobody should head out to the open sea in the morning. It will get even hotter from Saturday."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Neujahr wird auf Mauritius heiß, mit bis zu 36 Grad an der Küste. Am Nachmittag ziehen örtliche Schauer durch den Westen. Das Meer ist am Vormittag noch rau. Bereits am 31. Dezember hatte der Wetterdienst ab Samstag bis zu 37 Grad angekündigt.",
+       "stichpunkte": [
+        "Küste 33 bis 36 Grad, Hochland 28 bis 30 Grad",
+        "Nachmittags örtliche Schauer im Westen",
+        "Vormittags nicht aufs offene Meer fahren"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le 1er janvier sera chaud à Maurice, jusqu’à 36 degrés sur la côte. L’après-midi, des averses locales passeront à l’ouest. La mer est encore forte le matin. Déjà le 31 décembre, la météo avait annoncé jusqu’à 37 degrés à partir de samedi.",
+       "stichpunkte": [
+        "Côte : 33 à 36 °C, hauteurs : 28 à 30 °C",
+        "Averses locales à l’ouest l’après-midi",
+        "Éviter la haute mer le matin"
+       ]
+      },
+      "en": {
+       "sprechtext": "New Year’s Day will be hot in Mauritius, with up to 36 degrees on the coast. In the afternoon, local showers will cross the west. The sea is still rough in the morning. Already on 31 December, forecasters announced up to 37 degrees from Saturday.",
+       "stichpunkte": [
+        "Coast 33 to 36°C, high ground 28 to 30°C",
+        "Local showers in the west in the afternoon",
+        "Avoid the open sea in the morning"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "36 °C",
+       "fr": "36 °C",
+       "en": "36°C"
+      },
+      "text": {
+       "de": "Höchstwert an der Küste von Mauritius am 1. Januar 2027",
+       "fr": "maximum attendu sur la côte mauricienne le 1er janvier 2027",
+       "en": "expected high on the coast of Mauritius on 1 January 2027"
+      }
+     }
+    },
     {
      "zeit": "2027-01-01T05:00:00+04:00",
      "nurDatum": false,
@@ -27410,10 +27700,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-01T06:06:00+04:00",
-  "de": "Ab Samstag, 2. Januar, sind an der Küste bis zu 37 Grad möglich, das Gesundheitsministerium rät zu viel Wasser. Ab dem 4. Januar gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser. Seit heute bekommen 469.600 Beschäftigte 1.000 Rupien mehr im Monat.",
-  "fr": "Dès samedi 2 janvier, il pourra faire jusqu’à 37 °C sur la côte ; le ministère de la Santé conseille de boire beaucoup d’eau. Dès le 4 janvier, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux. Depuis aujourd’hui, 469 600 salariés touchent 1 000 roupies de plus par mois.",
-  "en": "From Saturday, 2 January, temperatures could reach 37°C on the coast, and the health ministry advises drinking plenty of water. From 4 January, parts of the south and west will have water only every other day. From today, 469,600 employees receive 1,000 rupees more a month."
+  "zeit": "2027-01-01T09:37:00+04:00",
+  "de": "Seit heute gilt bei Verkehrskontrollen nur noch der echte oder der digitale Führerschein, keine Fotokopie. Auf viele Versicherungen kommt eine Steuer von 5 Prozent. An der Küste sind am Neujahrstag bis zu 36 Grad möglich.",
+  "fr": "Depuis aujourd’hui, seul le permis original ou numérique est valable lors des contrôles routiers, plus la photocopie. Une taxe de 5 % s’applique à de nombreuses assurances. Jusqu’à 36 °C sont possibles sur la côte le 1er janvier.",
+  "en": "From today, only the original or digital driving licence is valid at road checks, no longer a photocopy. A 5% tax applies to many insurance policies. Up to 36°C is possible on the coast on New Year’s Day."
  },
  "wochenrueckblick": {
   "zeit": "2026-12-30T21:38:00+04:00",
