@@ -1,8 +1,83 @@
 {
  "schema": 1,
- "stand": "2027-01-01T21:37:00+04:00",
- "laeufe": 214,
+ "stand": "2027-01-02T06:07:00+04:00",
+ "laeufe": 215,
  "topics": [
+  {
+   "id": "hochschulen-2027",
+   "rubrik": "soziales",
+   "titel": "Hochschulen: Minister nennt offene Versprechen und Ziele für 2027",
+   "status": "aktiv",
+   "erstellt": "2027-01-01T21:46:47+04:00",
+   "aktualisiert": "2027-01-01T21:46:47+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-01T21:46:47+04:00",
+     "nurDatum": false,
+     "titel": "Hochschulen: Minister nennt offene Versprechen und Ziele für 2027",
+     "text": "Hochschulminister Kaviraj Sukon räumt ein, dass drei seiner Vorhaben noch nicht geschafft sind. Ein neues Forschungsinstitut, Regeln für große ausländische Universitäten und ein ganz neues Hochschulgesetz fehlen noch. Als Gründe nennt er lange Verfahren und zu wenige Forscher.\n\n2027 soll die erste ausländische Universität nach den neuen Regeln starten. Die Zahl der viermonatigen Kurzkurse für Berufstätige soll von 13 auf 50 steigen. Auf Mauritius lernten im Juni 2026 schon 4.638 Studierende aus dem Ausland. Ziel sind 10.000.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701010214.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Enseignement supérieur : le ministre fait le point et fixe ses objectifs",
+       "text": "Le ministre de l’Enseignement supérieur, Kaviraj Sukon, reconnaît que trois de ses projets ne sont pas aboutis. Il manque encore un nouvel institut de recherche, un cadre pour les grandes universités étrangères et une nouvelle loi sur l’enseignement supérieur. Il évoque des procédures longues et un manque de chercheurs.\n\nEn 2027, une première université étrangère doit être enregistrée selon les nouvelles règles. Le nombre de formations courtes de quatre mois pour les salariés doit passer de 13 à 50. En juin 2026, Maurice comptait déjà 4 638 étudiants étrangers. L’objectif est de 10 000."
+      },
+      "en": {
+       "titel": "Universities: minister lists unkept promises and 2027 goals",
+       "text": "Higher education minister Kaviraj Sukon admits that three of his projects are not yet complete. A new research institute, rules for major foreign universities and a completely new higher education law are still missing. He cites long procedures and a shortage of researchers.\n\nIn 2027, the first foreign university is to be registered under the new rules. The number of four-month short courses for working people is to rise from 13 to 50. In June 2026, 4,638 foreign students were already studying in Mauritius. The target is 10,000."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Hochschulminister von Mauritius zieht Bilanz. Drei wichtige Vorhaben sind noch nicht fertig, sagt er selbst. Für 2027 verspricht er die erste ausländische Universität nach neuen Regeln. Auch mehr Kurzkurse für Berufstätige soll es geben. Die Zahl der Studierenden aus dem Ausland soll auf 10.000 steigen.",
+       "stichpunkte": [
+        "3 Vorhaben noch nicht geschafft",
+        "2027: erste ausländische Universität geplant",
+        "Kurzkurse: 50 statt bisher 13",
+        "Ziel: 10.000 Studierende aus dem Ausland"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le ministre de l’Enseignement supérieur dresse son bilan. Trois projets importants ne sont pas terminés, dit-il lui-même. Pour 2027, il promet une première université étrangère selon les nouvelles règles. Il veut aussi plus de formations courtes pour les salariés. Le nombre d’étudiants étrangers doit atteindre 10 000.",
+       "stichpunkte": [
+        "3 projets pas encore aboutis",
+        "2027 : une première université étrangère prévue",
+        "Formations courtes : 50 au lieu de 13",
+        "Objectif : 10 000 étudiants étrangers"
+       ]
+      },
+      "en": {
+       "sprechtext": "The higher education minister of Mauritius has taken stock. Three important projects are not finished, he says himself. For 2027 he promises the first foreign university under new rules. There are also to be more short courses for working people. The number of foreign students is to rise to 10,000.",
+       "stichpunkte": [
+        "3 projects not yet completed",
+        "2027: first foreign university planned",
+        "Short courses: 50 instead of 13",
+        "Target: 10,000 foreign students"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "4.638",
+       "fr": "4 638",
+       "en": "4,638"
+      },
+      "text": {
+       "de": "Studierende aus dem Ausland gab es im Juni 2026 auf Mauritius",
+       "fr": "étudiants étrangers à Maurice en juin 2026",
+       "en": "foreign students were in Mauritius in June 2026"
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "badeunfall-roches-noires-2027",
    "rubrik": "alltag",
@@ -4574,13 +4649,73 @@
   {
    "id": "boerse-rekord-dezember-2026",
    "rubrik": "wirtschaft",
-   "titel": "Börse von Mauritius erreicht neue Höchststände",
-   "status": "archiv",
+   "titel": "Börse: Kurse steigen 15 Handelstage in Folge",
+   "status": "aktiv",
    "erstellt": "2026-12-25T12:00:00+04:00",
-   "aktualisiert": "2026-12-25T12:00:00+04:00",
+   "aktualisiert": "2027-01-02T03:26:59+04:00",
    "ort": "Port-Louis",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2027-01-02T03:26:59+04:00",
+     "nurDatum": false,
+     "titel": "Börse: Kurse steigen 15 Handelstage in Folge",
+     "text": "Die Aktienkurse auf Mauritius sind zum Jahresende 15 Handelstage nacheinander gestiegen. Der Leitindex SEMDEX stand am Mittwoch bei 2.349,73 Punkten. Zwei Indizes, die auch Dividenden einrechnen, erreichten wieder Höchststände.\n\nVon 62 Wertpapieren gewannen in der Woche 21, zehn verloren. Alle Firmen am Hauptmarkt zusammen sind jetzt 332,2 Milliarden Rupien wert.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701010248.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Bourse : quinze séances de hausse d’affilée",
+       "text": "À Maurice, les cours de la Bourse ont progressé pendant quinze séances de suite en fin d’année. L’indice SEMDEX a terminé mercredi à 2 349,73 points. Deux indices qui intègrent les dividendes ont atteint de nouveaux sommets.\n\nSur 62 titres, 21 ont gagné sur la semaine et dix ont baissé. Les sociétés du marché officiel valent désormais 332,2 milliards de roupies au total."
+      },
+      "en": {
+       "titel": "Stock exchange: 15 trading days of gains in a row",
+       "text": "Share prices in Mauritius rose for 15 trading days in a row at the end of the year. The leading index, the SEMDEX, stood at 2,349.73 points on Wednesday. Two indices that include dividends again reached record highs.\n\nOf 62 securities, 21 gained over the week and ten fell. All companies on the main market are now worth 332.2 billion rupees together."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "An der Börse von Mauritius steigen die Kurse seit 15 Handelstagen. Zum Jahresende gab es wieder Rekorde. Alle Firmen am Hauptmarkt sind zusammen 332 Milliarden Rupien wert. Bereits in der Weihnachtswoche waren die Kurse deutlich gestiegen.",
+       "stichpunkte": [
+        "SEMDEX bei 2.349,73 Punkten",
+        "21 Wertpapiere gewannen, 10 verloren",
+        "Börsenwert: 332,2 Milliarden Rupien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À la Bourse de Maurice, les cours montent depuis quinze séances. De nouveaux records ont été atteints en fin d’année. Les sociétés du marché officiel valent 332 milliards de roupies. Déjà pendant la semaine de Noël, les cours avaient nettement progressé.",
+       "stichpunkte": [
+        "SEMDEX à 2 349,73 points",
+        "21 titres en hausse, 10 en baisse",
+        "Capitalisation : 332,2 milliards de roupies"
+       ]
+      },
+      "en": {
+       "sprechtext": "On the Mauritius stock exchange, prices have been rising for 15 trading days. New records were set at the end of the year. All companies on the main market are worth 332 billion rupees together. Already in Christmas week, prices had risen clearly.",
+       "stichpunkte": [
+        "SEMDEX at 2,349.73 points",
+        "21 securities gained, 10 fell",
+        "Market value: 332.2 billion rupees"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "332,2 Mrd. Rs",
+       "fr": "Rs 332,2 mds",
+       "en": "Rs 332.2 bn"
+      },
+      "text": {
+       "de": "Wert aller Firmen am Hauptmarkt der Börse von Mauritius Ende 2026",
+       "fr": "valeur des sociétés du marché officiel de la Bourse, fin 2026",
+       "en": "value of all firms on the main market in Mauritius, end of 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-25T12:00:00+04:00",
      "nurDatum": true,
@@ -27729,14 +27864,138 @@
   {
    "id": "wachstum-2026",
    "rubrik": "wirtschaft",
-   "titel": "Prognose 2027: Etwas mehr Wachstum, aber höhere Preise",
+   "titel": "Haushalte geben mehr aus, bekommen dafür aber kaum mehr",
    "status": "aktiv",
    "erstellt": "2026-12-23T15:35:00+04:00",
-   "aktualisiert": "2026-12-30T15:53:00+04:00",
+   "aktualisiert": "2027-01-01T21:46:46+04:00",
    "warTop": false,
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2027-01-01T21:46:46+04:00",
+     "nurDatum": false,
+     "titel": "Haushalte geben mehr aus, bekommen dafür aber kaum mehr",
+     "text": "Die Haushalte auf Mauritius haben 2026 nach Schätzungen rund 607 Milliarden Rupien ausgegeben. Im Jahr davor waren es 566,5 Milliarden. Ein großer Teil des Anstiegs kommt von den höheren Preisen. Ohne sie wuchsen die Ausgaben nur um 2,3 Prozent, 2025 waren es noch 2,7 Prozent.\n\nDie Ausgaben der Haushalte machen etwa 69 Prozent der Wirtschaftsleistung aus. Ein Teil des Geldes fließt ins Ausland, weil viele Waren eingeführt werden. Investiert wird dagegen etwas weniger. Die Zahlen stammen von Statistics Mauritius.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701010212.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Les ménages dépensent plus, sans acheter beaucoup plus",
+       "text": "Selon les estimations, les ménages mauriciens ont dépensé environ 607 milliards de roupies en 2026, contre 566,5 milliards un an plus tôt. Une grande partie de la hausse vient des prix. Sans eux, les dépenses n’ont progressé que de 2,3 %, après 2,7 % en 2025.\n\nLes dépenses des ménages représentent environ 69 % du PIB. Une partie de cet argent part à l’étranger, car beaucoup de produits sont importés. L’investissement, lui, recule légèrement. Ces chiffres viennent de Statistics Mauritius."
+      },
+      "en": {
+       "titel": "Households spend more but get little more for it",
+       "text": "Households in Mauritius spent an estimated 607 billion rupees in 2026, up from 566.5 billion the year before. Much of the increase comes from higher prices. Without them, spending grew by only 2.3%, after 2.7% in 2025.\n\nHousehold spending makes up about 69% of economic output. Part of the money flows abroad because many goods are imported. Investment, by contrast, is falling slightly. The figures come from Statistics Mauritius."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Menschen auf Mauritius haben 2026 mehr Geld ausgegeben. Zusammen waren es rund 607 Milliarden Rupien. Das liegt aber vor allem an den höheren Preisen. Gekauft wurde nur wenig mehr als im Jahr davor. Zuvor hatte eine Ratingagentur für 2027 etwas mehr Wachstum und weiter steigende Preise erwartet.",
+       "stichpunkte": [
+        "Ohne Preisanstieg nur 2,3 % mehr Ausgaben",
+        "Konsum: rund 69 % der Wirtschaftsleistung",
+        "Viele Waren werden eingeführt",
+        "Investitionen gehen leicht zurück"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les Mauriciens ont dépensé plus d’argent en 2026. Le total atteint environ 607 milliards de roupies. Mais cela vient surtout de la hausse des prix. Les achats n’ont que peu augmenté. Auparavant, une agence de notation avait prévu pour 2027 un peu plus de croissance et des prix toujours en hausse.",
+       "stichpunkte": [
+        "Hors prix, seulement 2,3 % de dépenses en plus",
+        "Consommation : environ 69 % du PIB",
+        "Beaucoup de produits sont importés",
+        "L’investissement recule légèrement"
+       ]
+      },
+      "en": {
+       "sprechtext": "People in Mauritius spent more money in 2026. The total was around 607 billion rupees. But this is mainly due to higher prices. They bought only slightly more than the year before. Earlier, a rating agency expected slightly more growth and further price rises for 2027.",
+       "stichpunkte": [
+        "Without price rises, spending up only 2.3%",
+        "Consumption: around 69% of economic output",
+        "Many goods are imported",
+        "Investment is falling slightly"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "607 Mrd. Rs",
+       "fr": "Rs 607 mds",
+       "en": "Rs 607 billion"
+      },
+      "text": {
+       "de": "Konsumausgaben der Haushalte auf Mauritius 2026 (Schätzung)",
+       "fr": "consommation des ménages mauriciens en 2026 (estimation)",
+       "en": "household consumer spending in Mauritius in 2026 (estimate)"
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Mrd. Rupien",
+       "fr": "milliards de roupies",
+       "en": "billion rupees"
+      },
+      "titel": {
+       "de": "Konsumausgaben der Haushalte",
+       "fr": "Dépenses de consommation des ménages",
+       "en": "Household consumer spending"
+      },
+      "kennzahl": {
+       "wert": {
+        "de": "607 Mrd. Rs",
+        "fr": "Rs 607 mds",
+        "en": "Rs 607 billion"
+       },
+       "text": {
+        "de": "Konsumausgaben der Haushalte auf Mauritius 2026 (Schätzung)",
+        "fr": "consommation des ménages mauriciens en 2026 (estimation)",
+        "en": "household consumer spending in Mauritius in 2026 (estimate)"
+       }
+      },
+      "werte": [
+       {
+        "wert": 489,
+        "label": {
+         "de": "2023",
+         "fr": "2023",
+         "en": "2023"
+        }
+       },
+       {
+        "wert": 531,
+        "label": {
+         "de": "2024",
+         "fr": "2024",
+         "en": "2024"
+        }
+       },
+       {
+        "wert": 566.5,
+        "label": {
+         "de": "2025",
+         "fr": "2025",
+         "en": "2025"
+        }
+       },
+       {
+        "wert": 607,
+        "hervor": true,
+        "label": {
+         "de": "2026 (Schätzung)",
+         "fr": "2026 (estimation)",
+         "en": "2026 (estimate)"
+        }
+       }
+      ],
+      "quelle": "Statistics Mauritius"
+     }
+    },
     {
      "zeit": "2026-12-30T15:53:00+04:00",
      "nurDatum": false,
@@ -28500,10 +28759,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-01T21:37:00+04:00",
-  "de": "Premierminister Navin Ramgoolam verspricht für 2027 spürbare Ergebnisse. Ab Samstag sind an der Küste bis zu 37 Grad möglich. Ab Montag gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser.",
-  "fr": "Le Premier ministre Navin Ramgoolam promet des résultats concrets pour 2027. Jusqu’à 37 °C sont possibles sur la côte dès samedi. Dès lundi, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux.",
-  "en": "Prime Minister Navin Ramgoolam promises tangible results for 2027. Up to 37°C is possible on the coast from Saturday. From Monday, parts of the south and west will have water only every other day."
+  "zeit": "2027-01-02T06:07:00+04:00",
+  "de": "Ab heute sind an der Küste von Mauritius bis zu 37 Grad möglich, das Gesundheitsministerium rät zu viel Wasser. Ab Montag gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser. Die Haushalte gaben 2026 rund 607 Milliarden Rupien aus, vor allem wegen der höheren Preise.",
+  "fr": "Dès aujourd’hui, jusqu’à 37 °C sont possibles sur la côte mauricienne ; le ministère de la Santé conseille de boire beaucoup d’eau. Dès lundi, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux. Les ménages ont dépensé environ 607 milliards de roupies en 2026, surtout à cause de la hausse des prix.",
+  "en": "From today, up to 37°C is possible on the coast of Mauritius, and the health ministry advises drinking plenty of water. From Monday, parts of the south and west will have water only every other day. Households spent around 607 billion rupees in 2026, mainly because of higher prices."
  },
  "wochenrueckblick": {
   "zeit": "2027-01-01T21:37:00+04:00",
