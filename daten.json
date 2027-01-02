@@ -1,8 +1,234 @@
 {
  "schema": 1,
- "stand": "2027-01-02T17:22:00+04:00",
- "laeufe": 219,
+ "stand": "2027-01-02T21:37:00+04:00",
+ "laeufe": 220,
  "topics": [
+  {
+   "id": "haft-ohne-drogen-goodlands-2027",
+   "rubrik": "justiz",
+   "titel": "158 Tage in Haft: Gefundene Stoffe waren keine verbotenen Drogen",
+   "status": "aktiv",
+   "erstellt": "2027-01-02T18:51:10+04:00",
+   "aktualisiert": "2027-01-02T18:51:10+04:00",
+   "ort": "Goodlands",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2027-01-02T18:51:10+04:00",
+     "nurDatum": false,
+     "titel": "158 Tage in Haft: Gefundene Stoffe waren keine verbotenen Drogen",
+     "text": "Ein Mann aus Goodlands ist nach 158 Tagen Haft gegen Kaution frei. Die Polizei hatte ihn im Juli 2026 wegen des Verdachts auf Drogenhandel festgenommen. Das Labor stellte nun fest, dass die gefundenen Stoffe keine verbotenen Drogen sind. Das Gericht entschied am 31. Dezember über die Freilassung.\n\nDer Mann hatte die Vorwürfe immer bestritten. Seine Familie will den Staat auf Schadenersatz verklagen.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701020071.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "158 jours en détention : les produits saisis n’étaient pas des drogues illicites",
+       "text": "Un homme de Goodlands est libre sous caution après 158 jours de détention. La police l’avait arrêté en juillet 2026 pour trafic de drogue présumé. Le laboratoire a maintenant établi que les produits saisis ne sont pas des drogues illicites. Le tribunal a décidé sa libération le 31 décembre.\n\nL’homme avait toujours nié les accusations. Sa famille veut poursuivre l’État pour obtenir réparation."
+      },
+      "en": {
+       "titel": "158 days in custody: seized substances were not illegal drugs",
+       "text": "A man from Goodlands is free on bail after 158 days in custody. Police had arrested him in July 2026 on suspicion of drug dealing. The laboratory has now found that the seized substances are not illegal drugs. The court ordered his release on 31 December.\n\nThe man had always denied the accusations. His family wants to sue the state for compensation."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Ein Mann aus Goodlands saß 158 Tage in Haft, obwohl die gefundenen Stoffe keine verbotenen Drogen waren. Das ergab die Untersuchung im Labor. Jetzt ist er gegen Kaution frei. Seine Familie will den Staat verklagen.",
+       "stichpunkte": [
+        "Festnahme im Juli 2026 wegen Drogenverdachts",
+        "Labor: keine verbotenen Drogen",
+        "Seit 31. Dezember frei gegen Kaution",
+        "Familie will Schadenersatz"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Un homme de Goodlands a passé 158 jours en détention alors que les produits saisis n’étaient pas des drogues illicites. C’est le résultat des analyses. Il est maintenant libre sous caution. Sa famille veut poursuivre l’État.",
+       "stichpunkte": [
+        "Arrêté en juillet 2026 pour trafic présumé",
+        "Laboratoire : pas de drogue illicite",
+        "Libre sous caution depuis le 31 décembre",
+        "La famille veut une réparation"
+       ]
+      },
+      "en": {
+       "sprechtext": "A man from Goodlands spent 158 days in custody even though the seized substances were not illegal drugs. That is what laboratory tests showed. He is now free on bail. His family wants to sue the state.",
+       "stichpunkte": [
+        "Arrested in July 2026 on drug suspicion",
+        "Laboratory: no illegal drugs",
+        "Free on bail since 31 December",
+        "Family wants compensation"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "kindersicherheit-2027",
+   "rubrik": "soziales",
+   "titel": "Drei Kinder an Neujahr gestorben: Opposition fordert strengere Regeln",
+   "status": "aktiv",
+   "erstellt": "2027-01-02T18:25:32+04:00",
+   "aktualisiert": "2027-01-02T18:25:32+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-02T18:25:32+04:00",
+     "nurDatum": false,
+     "titel": "Drei Kinder an Neujahr gestorben: Opposition fordert strengere Regeln",
+     "text": "Am 1. Januar sind auf Mauritius drei Kinder bei verschiedenen Unglücken gestorben. In Ecroignard griff ein Hund ein Kind an. In Roches-Noires ertrank nach ersten Angaben ein Kind in einem Pool. In Camp-de-Masque starb ein Säugling im Schlaf, vermutlich durch einen Unfall. Die Polizei ermittelt.\n\nOppositionsführer Chetan Baboolall fordert, die Gesetze zu überprüfen. Er erinnert auch die Eltern an ihre Verantwortung: Kinder müssten immer beaufsichtigt werden.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/deces-de-trois-enfants-le-1er-janvier-chetan-baboolall-appelle-revoir-le-cadre-legal"
+      },
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701020041.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Trois enfants morts le 1er janvier : l’opposition veut revoir la loi",
+       "text": "Le 1er janvier, trois enfants sont morts à Maurice dans des drames différents. À Écroignard, un chien a attaqué un enfant. À Roches-Noires, un enfant se serait noyé dans une piscine. À Camp-de-Masque, un nourrisson est mort dans son sommeil, sans doute par accident. La police enquête.\n\nLe leader de l’opposition, Chetan Baboolall, demande de revoir les lois. Il rappelle aussi aux parents leur responsabilité : les enfants doivent toujours être surveillés."
+      },
+      "en": {
+       "titel": "Three children died on New Year’s Day: opposition wants the law reviewed",
+       "text": "Three children died in separate tragedies in Mauritius on 1 January. In Ecroignard, a dog attacked a child. In Roches-Noires, a child is believed to have drowned in a pool. In Camp-de-Masque, a baby died during sleep, probably by accident. Police are investigating.\n\nOpposition leader Chetan Baboolall is calling for the law to be reviewed. He also reminds parents of their responsibility: children must be watched at all times."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sind am Neujahrstag drei Kinder gestorben. Es waren drei verschiedene Unglücke. Der Oppositionsführer fordert nun, die Gesetze zu prüfen. Er bittet Eltern, ihre Kinder immer im Blick zu behalten.",
+       "stichpunkte": [
+        "3 verschiedene Unglücke am 1. Januar",
+        "Polizei ermittelt",
+        "Opposition will Gesetze prüfen lassen",
+        "Appell: Kinder immer beaufsichtigen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, trois enfants sont morts le jour de l’An. Il s’agit de trois drames différents. Le leader de l’opposition demande maintenant de revoir les lois. Il appelle les parents à toujours surveiller leurs enfants.",
+       "stichpunkte": [
+        "3 drames différents le 1er janvier",
+        "La police enquête",
+        "L’opposition veut faire revoir les lois",
+        "Appel : toujours surveiller les enfants"
+       ]
+      },
+      "en": {
+       "sprechtext": "Three children died in Mauritius on New Year’s Day. They were three separate tragedies. The opposition leader now wants the laws to be reviewed. He asks parents to keep an eye on their children at all times.",
+       "stichpunkte": [
+        "3 separate tragedies on 1 January",
+        "Police are investigating",
+        "Opposition wants laws reviewed",
+        "Appeal: always supervise children"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "polizei-jahresbericht-2026",
+   "rubrik": "justiz",
+   "titel": "Polizeibericht: Mehr Straftaten, mehr tödliche Unfälle, weniger Diebstähle",
+   "status": "aktiv",
+   "erstellt": "2027-01-02T18:24:45+04:00",
+   "aktualisiert": "2027-01-02T18:24:45+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2027-01-02T18:24:45+04:00",
+     "nurDatum": false,
+     "titel": "Polizeibericht: Mehr Straftaten, mehr tödliche Unfälle, weniger Diebstähle",
+     "text": "Die Polizei auf Mauritius hat von Juli 2025 bis Juni 2026 mehr schwere Straftaten gezählt: 5.096 nach 4.735 im Jahr davor. Der Bericht führt das auf mehr Kriminalität im Internet zurück. Die Zahl der Diebstähle sank von 10.878 auf 10.415.\n\nDie Drogenfahnder stellten Ware im Wert von rund 8,9 Milliarden Rupien sicher und nahmen 2.031 Menschen fest. Auf den Straßen gab es 123 tödliche Unfälle, im Jahr davor waren es 111. Kritik gibt es an der Verwaltung: Der Rechnungshof fand Mängel von mehr als 65 Millionen Rupien.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701020048.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Rapport de la police : plus de crimes et d’accidents mortels, moins de vols",
+       "text": "De juillet 2025 à juin 2026, la police mauricienne a enregistré davantage de crimes : 5 096, contre 4 735 un an plus tôt. Le rapport l’explique par la hausse de la cybercriminalité. Les vols ont reculé de 10 878 à 10 415.\n\nLa brigade antidrogue a saisi des produits d’une valeur d’environ 8,9 milliards de roupies et arrêté 2 031 personnes. Sur les routes, il y a eu 123 accidents mortels, contre 111 l’année précédente. La gestion est critiquée : l’Audit a relevé plus de 65 millions de roupies de défaillances."
+      },
+      "en": {
+       "titel": "Police report: more crime and fatal accidents, fewer thefts",
+       "text": "Police in Mauritius recorded more serious crimes from July 2025 to June 2026: 5,096, up from 4,735 the year before. The report puts this down to a rise in cybercrime. Thefts fell from 10,878 to 10,415.\n\nThe drug squad seized goods worth around 8.9 billion rupees and arrested 2,031 people. There were 123 fatal road accidents, up from 111 the previous year. Management is criticised: the Director of Audit found failings of more than 65 million rupees."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius hat die Polizei mehr Straftaten gezählt als im Jahr davor. Das zeigt ihr Jahresbericht. Als Grund nennt sie mehr Kriminalität im Internet. Auch die Zahl der tödlichen Unfälle ist gestiegen. Diebstähle gab es dagegen weniger.",
+       "stichpunkte": [
+        "Drogen für rund 8,9 Milliarden Rupien gefunden",
+        "2.031 Festnahmen durch die Drogenfahnder",
+        "Tödliche Unfälle: 123 nach 111",
+        "Weniger Diebstähle"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, la police a enregistré plus de crimes que l’année précédente. C’est ce que montre son rapport annuel. Elle l’explique par la hausse de la cybercriminalité. Les accidents mortels ont aussi augmenté. Les vols, eux, ont reculé.",
+       "stichpunkte": [
+        "Environ 8,9 milliards de roupies de drogue saisie",
+        "2 031 arrestations par la brigade antidrogue",
+        "Accidents mortels : 123 contre 111",
+        "Moins de vols"
+       ]
+      },
+      "en": {
+       "sprechtext": "Police in Mauritius recorded more crime than the year before. That is shown by their annual report. They put it down to more cybercrime. The number of fatal accidents also rose. Thefts, however, fell.",
+       "stichpunkte": [
+        "Drugs worth about 8.9 billion rupees seized",
+        "2,031 arrests by the drug squad",
+        "Fatal accidents: 123, up from 111",
+        "Fewer thefts"
+       ]
+      }
+     },
+     "grafik": {
+      "art": "balken",
+      "einheit": {
+       "de": "Fälle",
+       "fr": "cas",
+       "en": "cases"
+      },
+      "titel": {
+       "de": "Schwere Straftaten auf Mauritius",
+       "fr": "Crimes enregistrés à Maurice",
+       "en": "Serious crimes in Mauritius"
+      },
+      "werte": [
+       {
+        "wert": 4735,
+        "label": {
+         "de": "Juli 2024 – Juni 2025",
+         "fr": "Juillet 2024 – juin 2025",
+         "en": "July 2024 – June 2025"
+        }
+       },
+       {
+        "wert": 5096,
+        "hervor": true,
+        "label": {
+         "de": "Juli 2025 – Juni 2026",
+         "fr": "Juillet 2025 – juin 2026",
+         "en": "July 2025 – June 2026"
+        }
+       }
+      ],
+      "quelle": "Mauritius Police Force"
+     }
+    }
+   ]
+  },
   {
    "id": "polizei-plaene-2027",
    "rubrik": "politik",
@@ -285,13 +511,64 @@
   {
    "id": "emirates-dubai-2027",
    "rubrik": "alltag",
-   "titel": "Dubai–Mauritius: Flüge verspätet, Botschaft hilft Gestrandeten",
+   "titel": "Krise am Golf: Tourismusminister beobachtet die Folgen für Mauritius",
    "status": "aktiv",
    "erstellt": "2027-01-02T09:11:09+04:00",
-   "aktualisiert": "2027-01-02T13:06:54+04:00",
+   "aktualisiert": "2027-01-02T19:13:48+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2027-01-02T19:13:48+04:00",
+     "nurDatum": false,
+     "titel": "Krise am Golf: Tourismusminister beobachtet die Folgen für Mauritius",
+     "text": "Die neue Krise am Golf könnte auch den Tourismus auf Mauritius treffen. Tourismusminister Richard Duval sagt, er verfolge die Lage genau und habe mit allen in der Branche gesprochen. Wenn nötig, könne man Maßnahmen ergreifen. Welche das wären, sagte er nicht.\n\nDubai ist für Mauritius ein wichtiger Umsteigeort. Normalerweise fliegt Emirates dreimal am Tag zwischen Dubai und Mauritius. Von dort gibt es Anschlüsse zu mehr als 70 Zielen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/tensions-au-moyen-orient-richard-duval-dit-suivre-de-pres-les-eventuelles-repercussions-sur-le"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Crise dans le Golfe : le ministre du Tourisme suit les effets sur Maurice",
+       "text": "La nouvelle crise dans le Golfe pourrait aussi toucher le tourisme à Maurice. Le ministre du Tourisme, Richard Duval, dit suivre la situation de près et avoir parlé à tous les acteurs du secteur. Des mesures sont possibles si nécessaire. Il n’a pas précisé lesquelles.\n\nDubaï est une escale importante pour Maurice. En temps normal, Emirates assure trois vols par jour entre Dubaï et Maurice. De là, il y a des correspondances vers plus de 70 destinations."
+      },
+      "en": {
+       "titel": "Gulf crisis: tourism minister watches the impact on Mauritius",
+       "text": "The new crisis in the Gulf could also affect tourism in Mauritius. Tourism minister Richard Duval says he is following the situation closely and has spoken to everyone in the industry. Measures could be taken if needed. He did not say which ones.\n\nDubai is an important hub for Mauritius. Emirates normally flies three times a day between Dubai and Mauritius. From there, connections lead to more than 70 destinations."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Tourismusminister von Mauritius beobachtet die Krise am Golf genau. Viele Urlauber reisen über Dubai auf die Insel. Die Regierung will handeln, falls es nötig wird. Zuvor war am Samstag ein Flug aus Dubai verschoben worden. Die Regierung rät weiter dringend von Reisen in die Golfregion ab.",
+       "stichpunkte": [
+        "Minister Duval mit der Branche in Kontakt",
+        "Maßnahmen möglich, falls nötig",
+        "Sonst 3 Emirates-Flüge am Tag ab Dubai",
+        "Dubai: Anschluss zu mehr als 70 Zielen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le ministre du Tourisme de Maurice suit de près la crise dans le Golfe. Beaucoup de vacanciers passent par Dubaï pour venir sur l’île. Le gouvernement veut agir si nécessaire. Auparavant, un vol au départ de Dubaï avait été reporté samedi. Le gouvernement déconseille toujours vivement les voyages dans le Golfe.",
+       "stichpunkte": [
+        "Le ministre Duval en contact avec le secteur",
+        "Des mesures possibles si nécessaire",
+        "D’habitude 3 vols Emirates par jour",
+        "Dubaï : plus de 70 correspondances"
+       ]
+      },
+      "en": {
+       "sprechtext": "The tourism minister of Mauritius is watching the Gulf crisis closely. Many holidaymakers travel to the island via Dubai. The government wants to act if necessary. Earlier on Saturday, a flight from Dubai was postponed. The government still strongly advises against travel to the Gulf region.",
+       "stichpunkte": [
+        "Minister Duval in contact with the industry",
+        "Measures possible if needed",
+        "Normally 3 Emirates flights a day",
+        "Dubai: connections to over 70 destinations"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2027-01-02T13:06:54+04:00",
      "nurDatum": false,
@@ -1835,7 +2112,7 @@
    "id": "falscher-vandalismus-phoenix",
    "rubrik": "justiz",
    "titel": "Phoenix: Überfall im Imbiss war nur Werbung, Chef festgenommen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-30T20:00:00+04:00",
    "aktualisiert": "2026-12-30T20:00:00+04:00",
    "ort": "Phoenix",
@@ -5712,7 +5989,7 @@
    "id": "todesfall-polizeigewahrsam-dezember-2026",
    "rubrik": "justiz",
    "titel": "Tod in Gewahrsam: Anwalt fordert eine Untersuchung durch die Justiz",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-26T12:00:00+04:00",
    "aktualisiert": "2026-12-30T21:24:29+04:00",
    "ort": "Rivière-du-Rempart",
@@ -8199,13 +8476,64 @@
   {
    "id": "polizei-feiertage-2026",
    "rubrik": "alltag",
-   "titel": "Alkohol und Drogen am Steuer: Acht Fahrer an einem Abend gestoppt",
+   "titel": "Neujahr: 501 Strafzettel und 22 Fahrer mit Alkohol oder Drogen",
    "status": "aktiv",
    "erstellt": "2026-12-24T12:39:00+04:00",
-   "aktualisiert": "2026-12-31T18:00:00+04:00",
+   "aktualisiert": "2027-01-02T17:45:12+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2027-01-02T17:45:12+04:00",
+     "nurDatum": false,
+     "titel": "Neujahr: 501 Strafzettel und 22 Fahrer mit Alkohol oder Drogen",
+     "text": "Die Polizei hat am Neujahrstag auf Mauritius mehr als 3.400 Fahrzeuge kontrolliert und 501 Strafzettel geschrieben. 17 Fahrer wurden positiv auf Alkohol getestet, 5 auf Drogen. Etwa hundert waren zu schnell unterwegs.\n\nBei verschiedenen Einsätzen nahm die Polizei an diesem Tag 34 Menschen fest.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/controle-routier-501-contraventions-dressees-sur-les-routes-le-premier-jour-de-lannee"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Nouvel An : 501 contraventions, 22 conducteurs positifs",
+       "text": "Le jour de l’An, la police a contrôlé plus de 3 400 véhicules à Maurice et dressé 501 contraventions. 17 conducteurs ont été contrôlés positifs à l’alcool, 5 à la drogue. Une centaine roulaient trop vite.\n\nLors de diverses opérations, la police a arrêté 34 personnes ce jour-là."
+      },
+      "en": {
+       "titel": "New Year’s Day: 501 fines, 22 drivers positive for alcohol or drugs",
+       "text": "On New Year’s Day, police in Mauritius checked more than 3,400 vehicles and issued 501 fines. 17 drivers tested positive for alcohol and 5 for drugs. About a hundred were speeding.\n\nIn various operations that day, police arrested 34 people."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Am Neujahrstag hat die Polizei auf Mauritius 501 Strafzettel geschrieben. 22 Fahrer wurden positiv auf Alkohol oder Drogen getestet. Viele andere fuhren zu schnell. Bereits am 30. Dezember waren an einem Tag acht Fahrer wegen Alkohol oder Drogen gestoppt worden.",
+       "stichpunkte": [
+        "Mehr als 3.400 Fahrzeuge kontrolliert",
+        "17 Fahrer mit Alkohol, 5 mit Drogen",
+        "Rund 100 Fahrer zu schnell",
+        "34 Festnahmen an einem Tag"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le jour de l’An, la police mauricienne a dressé 501 contraventions. 22 conducteurs étaient positifs à l’alcool ou à la drogue. Beaucoup d’autres roulaient trop vite. Déjà le 30 décembre, la police avait contrôlé huit conducteurs pour alcool ou drogue au volant.",
+       "stichpunkte": [
+        "Plus de 3 400 véhicules contrôlés",
+        "17 conducteurs avec alcool, 5 avec drogue",
+        "Une centaine d’excès de vitesse",
+        "34 arrestations en un jour"
+       ]
+      },
+      "en": {
+       "sprechtext": "On New Year’s Day, police in Mauritius issued 501 fines. 22 drivers tested positive for alcohol or drugs. Many others were speeding. Already on 30 December, eight drivers were stopped in one day for alcohol or drugs.",
+       "stichpunkte": [
+        "More than 3,400 vehicles checked",
+        "17 drivers with alcohol, 5 with drugs",
+        "About 100 drivers speeding",
+        "34 arrests in one day"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-31T18:00:00+04:00",
      "nurDatum": false,
@@ -9154,13 +9482,76 @@
   {
    "id": "notenbank-bilanz-2026",
    "rubrik": "wirtschaft",
-   "titel": "Notenbank macht 5 Milliarden Rupien Gewinn, Tochter MIC bleibt ein Risiko",
-   "status": "archiv",
+   "titel": "MIC zahlt 30 Milliarden Rupien an die Notenbank zurück",
+   "status": "aktiv",
    "erstellt": "2026-12-24T14:00:00+04:00",
-   "aktualisiert": "2026-12-24T14:00:00+04:00",
+   "aktualisiert": "2027-01-02T18:24:46+04:00",
    "ort": "Mauritius",
-   "gewicht": 3,
+   "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2027-01-02T18:24:46+04:00",
+     "nurDatum": false,
+     "titel": "MIC zahlt 30 Milliarden Rupien an die Notenbank zurück",
+     "text": "Die Investitionsfirma MIC hat 30 Milliarden Rupien an die Bank of Mauritius zurückgegeben. Das teilte die Notenbank am 31. Dezember mit. Das Geld stammt aus nicht genutzten Mitteln, aus Zinsen und Dividenden sowie aus vorzeitig zurückgezahlten Krediten von Firmen.\n\nDie Notenbank will sich Schritt für Schritt von ihrer Tochter trennen. Dazu hatte auch der Internationale Währungsfonds geraten. Wie viel Vermögen die MIC noch hat und wann die nächsten Schritte folgen, steht nicht in der Mitteilung.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701020049.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "La MIC rend 30 milliards de roupies à la Banque de Maurice",
+       "text": "La société d’investissement MIC a rendu 30 milliards de roupies à la Banque de Maurice, a annoncé celle-ci le 31 décembre. L’argent vient de fonds non utilisés, d’intérêts et de dividendes, ainsi que de prêts remboursés plus tôt que prévu par des entreprises.\n\nLa Banque centrale veut se séparer peu à peu de sa filiale. Le Fonds monétaire international l’avait aussi conseillé. Le communiqué ne dit pas ce que la MIC possède encore ni quand viendront les prochaines étapes."
+      },
+      "en": {
+       "titel": "MIC returns 30 billion rupees to the Bank of Mauritius",
+       "text": "The investment company MIC has returned 30 billion rupees to the Bank of Mauritius, the central bank said on 31 December. The money comes from unused funds, from interest and dividends, and from company loans that were repaid early.\n\nThe central bank wants to part with its subsidiary step by step. The International Monetary Fund had advised this too. The statement does not say what assets the MIC still holds or when the next steps will follow."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Notenbank von Mauritius hat 30 Milliarden Rupien von ihrer Tochterfirma MIC zurückbekommen. Die Firma wurde in der Pandemie gegründet, um Unternehmen zu helfen. Nun will sich die Notenbank langsam von ihr trennen. Bereits am 24. Dezember hatte sie über Verluste bei der Tochter berichtet, die aber kleiner waren als im Jahr davor.",
+       "stichpunkte": [
+        "Geld aus ungenutzten Mitteln, Zinsen, Krediten",
+        "Notenbank will sich von der MIC trennen",
+        "Währungsfonds hatte dazu geraten",
+        "Weiterer Zeitplan noch offen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La Banque de Maurice a récupéré 30 milliards de roupies de sa filiale, la MIC. Cette société a été créée pendant la pandémie pour aider les entreprises. La Banque centrale veut maintenant s’en séparer peu à peu. Déjà le 24 décembre, elle avait fait état de pertes sur cette filiale, mais plus faibles que l’année précédente.",
+       "stichpunkte": [
+        "Fonds non utilisés, intérêts et prêts remboursés",
+        "La Banque centrale veut se séparer de la MIC",
+        "Le FMI l’avait conseillé",
+        "Calendrier encore inconnu"
+       ]
+      },
+      "en": {
+       "sprechtext": "The Bank of Mauritius has got back 30 billion rupees from its subsidiary, the MIC. The company was set up during the pandemic to help businesses. The central bank now wants to part with it gradually. Already on 24 December, it reported losses on the subsidiary, though smaller than the year before.",
+       "stichpunkte": [
+        "Money from unused funds, interest and loans",
+        "Central bank wants to part with the MIC",
+        "IMF had advised this",
+        "Further timetable still open"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "30 Mrd. Rs",
+       "fr": "Rs 30 Mrd",
+       "en": "Rs 30bn"
+      },
+      "text": {
+       "de": "hat die Firma MIC Ende 2026 an die Notenbank zurückgezahlt",
+       "fr": "remboursés par la MIC à la Banque de Maurice fin 2026",
+       "en": "returned by the MIC to the Bank of Mauritius at the end of 2026"
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T14:00:00+04:00",
      "nurDatum": false,
@@ -16744,12 +17135,63 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2027-01-02T16:34:20+04:00",
+   "aktualisiert": "2027-01-02T18:14:10+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Henrietta: Ab Sonntag neue Zeiten für die Wasserversorgung",
+   "titel": "L’Espérance: Wasser nur noch jeden zweiten Tag für zwei Stunden",
    "updates": [
+    {
+     "zeit": "2027-01-02T18:14:10+04:00",
+     "nurDatum": false,
+     "titel": "L’Espérance: Wasser nur noch jeden zweiten Tag für zwei Stunden",
+     "text": "In L’Espérance bei Quartier-Militaire gibt es nur noch jeden zweiten Tag Wasser. Der Versorger CWA hat das Dorf in zwei Teile geteilt, die sich abwechseln. Der obere Teil bekommt Wasser von 14 bis 16 Uhr, der untere von 16 bis 18 Uhr.\n\nAls Grund nennt die CWA den Wassermangel. Das Wasserwerk in La Marie und ein Brunnen in Bonne-Veine liefern viel weniger, die Quelle in Dagotière steht still. Außerdem ist der Speicher in Alma Hills zu klein für das ganze Dorf.",
+     "quellen": [
+      {
+       "name": "L’Express (allAfrica)",
+       "url": "https://fr.allafrica.com/stories/202701020042.html"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "L’Espérance : de l’eau un jour sur deux, pendant deux heures",
+       "text": "À L’Espérance, près de Quartier-Militaire, l’eau n’arrive plus qu’un jour sur deux. La CWA a divisé le village en deux secteurs servis à tour de rôle. La partie haute a de l’eau de 14 h à 16 h, la partie basse de 16 h à 18 h.\n\nLa CWA invoque la crise de l’eau. La station de La Marie et un forage à Bonne-Veine produisent beaucoup moins, et la source de Dagotière est à l’arrêt. Le réservoir d’Alma Hills est aussi trop petit pour tout le village."
+      },
+      "en": {
+       "titel": "L’Espérance: water only every other day for two hours",
+       "text": "In L’Espérance near Quartier-Militaire, water now comes only every other day. The utility CWA has split the village into two parts that take turns. The upper part gets water from 2 pm to 4 pm, the lower part from 4 pm to 6 pm.\n\nThe CWA blames the water crisis. The La Marie treatment plant and a borehole at Bonne-Veine are producing much less, and the Dagotière source has stopped. The Alma Hills reservoir is also too small for the whole village."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Im Dorf L’Espérance bei Quartier-Militaire fließt nur noch jeden zweiten Tag Wasser, und dann nur zwei Stunden. Der Versorger hat das Dorf dafür in zwei Teile geteilt. Er sagt, dass Wasserwerk und Brunnen viel weniger liefern. Bereits am Freitag hatten Bewohner berichtet, dass ihnen seit Oktober immer wieder Wasser fehlt.",
+       "stichpunkte": [
+        "Oberes Dorf: 14 bis 16 Uhr",
+        "Unteres Dorf: 16 bis 18 Uhr",
+        "Brunnen und Wasserwerk liefern viel weniger",
+        "Speicher in Alma Hills zu klein"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Dans le village de L’Espérance, près de Quartier-Militaire, l’eau ne coule plus qu’un jour sur deux, pendant deux heures. La CWA a divisé le village en deux secteurs. Elle explique que la station et le forage produisent beaucoup moins. Déjà vendredi, des habitants racontaient que l’eau manque régulièrement depuis octobre.",
+       "stichpunkte": [
+        "Partie haute : de 14 h à 16 h",
+        "Partie basse : de 16 h à 18 h",
+        "Forage et station produisent beaucoup moins",
+        "Réservoir d’Alma Hills trop petit"
+       ]
+      },
+      "en": {
+       "sprechtext": "In the village of L’Espérance near Quartier-Militaire, water flows only every other day, and then for just two hours. The utility has split the village into two parts. It says the treatment plant and borehole are producing much less. Already on Friday, residents reported that water has been short again and again since October.",
+       "stichpunkte": [
+        "Upper village: 2 pm to 4 pm",
+        "Lower village: 4 pm to 6 pm",
+        "Borehole and plant producing much less",
+        "Alma Hills reservoir too small"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2027-01-02T16:34:20+04:00",
      "nurDatum": false,
@@ -29588,10 +30030,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-02T17:22:00+04:00",
-  "de": "Die Flüge zwischen Dubai und Mauritius sind gestört, die Regierung rät dringend von Reisen in die Golfregion ab. In Henrietta gelten ab Sonntag neue Zeiten für die Wasserversorgung, weil ein Brunnen weniger liefert. Im Streit um die Chagos-Inseln stehen im Januar und Februar wichtige Gespräche an.",
-  "fr": "Les vols entre Dubaï et Maurice sont perturbés ; le gouvernement déconseille vivement les voyages dans le Golfe. À Henrietta, de nouveaux horaires de distribution d’eau s’appliquent dès dimanche, car un forage fournit moins d’eau. Dans le dossier des Chagos, des discussions importantes sont prévues en janvier et février.",
-  "en": "Flights between Dubai and Mauritius are disrupted, and the government strongly advises against travel to the Gulf region. In Henrietta, new water supply times apply from Sunday because a borehole is producing less. Important talks on the Chagos Islands are due in January and February."
+  "zeit": "2027-01-02T21:37:00+04:00",
+  "de": "Die neue Krise am Golf stört weiter Flüge zwischen Dubai und Mauritius, die Regierung rät dringend von Reisen in die Region ab. Die Firma MIC hat 30 Milliarden Rupien an die Notenbank zurückgezahlt. In L’Espérance und Henrietta gelten neue Zeiten für die Wasserversorgung.",
+  "fr": "La nouvelle crise dans le Golfe perturbe toujours les vols entre Dubaï et Maurice ; le gouvernement déconseille vivement les voyages dans la région. La MIC a rendu 30 milliards de roupies à la Banque de Maurice. À L’Espérance et à Henrietta, l’eau est distribuée à de nouveaux horaires.",
+  "en": "The new Gulf crisis continues to disrupt flights between Dubai and Mauritius, and the government strongly advises against travel to the region. The MIC has returned 30 billion rupees to the Bank of Mauritius. New water supply times apply in L’Espérance and Henrietta."
  },
  "wochenrueckblick": {
   "zeit": "2027-01-01T21:37:00+04:00",
