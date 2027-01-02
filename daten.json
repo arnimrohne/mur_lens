@@ -1,8 +1,73 @@
 {
  "schema": 1,
- "stand": "2027-01-02T09:36:00+04:00",
- "laeufe": 216,
+ "stand": "2027-01-02T11:36:00+04:00",
+ "laeufe": 217,
  "topics": [
+  {
+   "id": "quallen-mont-choisy-2027",
+   "rubrik": "alltag",
+   "titel": "Quallen in Mont-Choisy: Polizei rät vom Baden ab",
+   "status": "aktiv",
+   "erstellt": "2027-01-02T11:11:14+04:00",
+   "aktualisiert": "2027-01-02T11:11:14+04:00",
+   "ort": "Mont-Choisy",
+   "gewicht": 2,
+   "updates": [
+    {
+     "zeit": "2027-01-02T11:11:14+04:00",
+     "nurDatum": false,
+     "titel": "Quallen in Mont-Choisy: Polizei rät vom Baden ab",
+     "text": "In der Lagune von Mont-Choisy im Norden von Mauritius sind Quallen gesichtet worden. Das meldete die Küstenwache am Samstag, 2. Januar.\n\nDie Polizei rät davon ab, dort zu baden oder Wassersport zu treiben. Berührungen können zu Verletzungen führen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/presence-de-meduses-dans-le-lagon-de-mont-choisy-la-baignade-deconseillee"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Méduses à Mont-Choisy : baignade déconseillée",
+       "text": "Des méduses ont été repérées dans le lagon de Mont-Choisy, dans le nord de Maurice. Les garde-côtes l’ont signalé samedi 2 janvier.\n\nLa police déconseille de s’y baigner ou d’y pratiquer des activités nautiques. Un contact peut provoquer des blessures."
+      },
+      "en": {
+       "titel": "Jellyfish at Mont-Choisy: police advise against swimming",
+       "text": "Jellyfish have been spotted in the lagoon at Mont-Choisy in the north of Mauritius. The coast guard reported this on Saturday, 2 January.\n\nPolice advise against swimming or doing water sports there. Contact can cause injuries."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Vor dem Strand von Mont-Choisy im Norden sind Quallen unterwegs. Die Küstenwache hat sie am Samstag in der Lagune gesehen. Die Polizei rät, dort nicht zu baden. Auch auf Wassersport sollte man verzichten.",
+       "stichpunkte": [
+        "Quallen in der Lagune gesichtet",
+        "Nicht baden, kein Wassersport",
+        "Warnung vom 2. Januar"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Des méduses sont présentes devant la plage de Mont-Choisy, dans le nord. Les garde-côtes les ont vues samedi dans le lagon. La police conseille de ne pas s’y baigner. Mieux vaut aussi éviter les activités nautiques.",
+       "stichpunkte": [
+        "Des méduses repérées dans le lagon",
+        "Ni baignade ni activités nautiques",
+        "Avis du 2 janvier"
+       ]
+      },
+      "en": {
+       "sprechtext": "There are jellyfish off the beach at Mont-Choisy in the north. The coast guard saw them in the lagoon on Saturday. Police advise people not to swim there. Water sports should be avoided too.",
+       "stichpunkte": [
+        "Jellyfish spotted in the lagoon",
+        "No swimming, no water sports",
+        "Warning issued on 2 January"
+       ]
+      }
+     }
+    }
+   ],
+   "koordinaten": {
+    "insel": "mauritius",
+    "lat": -20.017,
+    "lon": 57.555
+   }
+  },
   {
    "id": "ernaehrungssicherheit-2030",
    "rubrik": "umwelt",
@@ -69,13 +134,72 @@
   {
    "id": "emirates-dubai-2027",
    "rubrik": "alltag",
-   "titel": "Emirates stoppt den Check-in in Dubai: Reisende sollten sich informieren",
+   "titel": "Regierung rät dringend: Reisen in die Emirate und die Golfregion verschieben",
    "status": "aktiv",
    "erstellt": "2027-01-02T09:11:09+04:00",
-   "aktualisiert": "2027-01-02T09:11:09+04:00",
-   "ort": "Plaisance",
-   "gewicht": 4,
+   "aktualisiert": "2027-01-02T11:08:54+04:00",
+   "ort": "Mauritius",
+   "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2027-01-02T11:08:54+04:00",
+     "nurDatum": false,
+     "titel": "Regierung rät dringend: Reisen in die Emirate und die Golfregion verschieben",
+     "text": "Mauritius rät seinen Bürgern dringend, Reisen in die Vereinigten Arabischen Emirate und die übrige Golfregion zu verschieben. Das Außenministerium nennt gestörte Flüge, gesperrte Lufträume und die unsichere Lage. Der Iran hat am Samstag nach eigenen Angaben Ziele in mehreren Ländern der Region beschossen, auch in den Emiraten. In Dubai kam ein Mensch durch Trümmer ums Leben.\n\nMauritier in Not erreichen das Konsulat in Dubai unter +971 50 299 3251 oder +971 4 342 9896. Der Krisenstab in Port-Louis hat die Nummer +230 405 2576. Wer einen Flug gebucht hat, sollte bei der Fluglinie nachfragen.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3489"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/politique/tensions-dans-le-golfe-maurice-deconseille-les-deplacements-vers-les-emirats-arabes-unis-et-la-region/727027/"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/regain-de-tensions-au-moyen-orient-liran-vise-au-moins-sept-pays-en-riposte-aux-nouvelles-frappes"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Maurice conseille de reporter tout voyage aux Émirats et dans le Golfe",
+       "text": "Maurice recommande vivement à ses citoyens de reporter tout voyage aux Émirats arabes unis et dans le reste du Golfe. Le ministère des Affaires étrangères évoque des vols perturbés, des espaces aériens fermés et une situation incertaine. L’Iran dit avoir visé samedi des cibles dans plusieurs pays de la région, dont les Émirats. À Dubaï, une personne a été tuée par des débris.\n\nLes Mauriciens en difficulté peuvent joindre le consulat à Dubaï au +971 50 299 3251 ou au +971 4 342 9896. La cellule de crise à Port-Louis répond au +230 405 2576. Ceux qui ont réservé un vol devraient contacter leur compagnie."
+      },
+      "en": {
+       "titel": "Government urges: postpone travel to the UAE and the Gulf",
+       "text": "Mauritius strongly advises its citizens to postpone travel to the United Arab Emirates and the wider Gulf region. The foreign ministry cites disrupted flights, closed airspace and the uncertain situation. Iran says it struck targets in several countries in the region on Saturday, including the Emirates. In Dubai, one person was killed by debris.\n\nMauritians in distress can reach the consulate in Dubai on +971 50 299 3251 or +971 4 342 9896. The crisis cell in Port-Louis is on +230 405 2576. Anyone with a booked flight should contact the airline."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Regierung von Mauritius rät dringend davon ab, jetzt in die Golfregion zu reisen. Das gilt auch für Dubai. Grund sind gestörte Flüge, gesperrte Lufträume und Angriffe in der Region. Für Mauritier in Not gibt es einen Krisenstab in Port-Louis. Bereits am Samstagmorgen hatte Emirates in Dubai den Check-in gestoppt.",
+       "stichpunkte": [
+        "Reisen in die Golfregion verschieben",
+        "Gilt auch für Dubai und die Emirate",
+        "Krisenstab: +230 405 2576",
+        "Bei der Fluglinie nach dem Flug fragen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le gouvernement mauricien déconseille vivement de voyager maintenant dans la région du Golfe. Cela vaut aussi pour Dubaï. En cause : des vols perturbés, des espaces aériens fermés et des attaques dans la région. Une cellule de crise à Port-Louis aide les Mauriciens en difficulté. Déjà samedi matin, Emirates avait suspendu l’enregistrement à Dubaï.",
+       "stichpunkte": [
+        "Reporter les voyages dans le Golfe",
+        "Dubaï et les Émirats aussi concernés",
+        "Cellule de crise : +230 405 2576",
+        "Contacter sa compagnie aérienne"
+       ]
+      },
+      "en": {
+       "sprechtext": "The government of Mauritius strongly advises against travelling to the Gulf region now. This includes Dubai. The reasons are disrupted flights, closed airspace and attacks in the region. A crisis cell in Port-Louis helps Mauritians in distress. Already on Saturday morning, Emirates halted check-in in Dubai.",
+       "stichpunkte": [
+        "Postpone travel to the Gulf region",
+        "Includes Dubai and the Emirates",
+        "Crisis cell: +230 405 2576",
+        "Ask your airline about your flight"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2027-01-02T09:11:09+04:00",
      "nurDatum": false,
@@ -131,7 +255,10 @@
       }
      }
     }
-   ]
+   ],
+   "top": true,
+   "warTop": true,
+   "topSeit": "2027-01-02T11:36:00+04:00"
   },
   {
    "id": "hochschulen-2027",
@@ -3221,7 +3348,7 @@
    "id": "privatschulen-zuschuesse-2027",
    "rubrik": "soziales",
    "titel": "Saint Bartholomew’s College öffnet am 11. Januar wie geplant",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T07:05:12+04:00",
    "aktualisiert": "2026-12-30T10:00:00+04:00",
    "ort": "Port-Louis",
@@ -27706,7 +27833,6 @@
      }
     }
    ],
-   "top": true,
    "warTop": true,
    "topSeit": "2026-12-31T15:53:00+04:00"
   },
@@ -29004,10 +29130,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-02T09:36:00+04:00",
-  "de": "Emirates hat in Dubai den Check-in für alle Abflüge vorübergehend gestoppt, Reisende nach Mauritius sollten ihren Flug prüfen. An der Küste von Mauritius sind heute bis zu 37 Grad möglich. Ab Montag gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser.",
-  "fr": "Emirates a suspendu l’enregistrement pour tous ses départs de Dubaï ; les voyageurs vers Maurice devraient vérifier leur vol. Jusqu’à 37 °C sont possibles aujourd’hui sur la côte mauricienne. Dès lundi, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux.",
-  "en": "Emirates has temporarily halted check-in for all departures from Dubai; travellers to Mauritius should check their flight. Up to 37°C is possible on the coast of Mauritius today. From Monday, parts of the south and west will have water only every other day."
+  "zeit": "2027-01-02T11:36:00+04:00",
+  "de": "Die Regierung rät dringend, Reisen in die Emirate und die Golfregion zu verschieben, der Krisenstab ist unter +230 405 2576 erreichbar. An der Küste von Mauritius sind heute bis zu 37 Grad möglich. In Mont-Choisy rät die Polizei wegen Quallen vom Baden ab.",
+  "fr": "Le gouvernement conseille vivement de reporter tout voyage aux Émirats et dans le Golfe ; la cellule de crise répond au +230 405 2576. Jusqu’à 37 °C sont possibles aujourd’hui sur la côte mauricienne. À Mont-Choisy, la police déconseille la baignade à cause de méduses.",
+  "en": "The government strongly advises postponing travel to the Emirates and the Gulf region; the crisis cell can be reached on +230 405 2576. Up to 37°C is possible on the coast of Mauritius today. At Mont-Choisy, police advise against swimming because of jellyfish."
  },
  "wochenrueckblick": {
   "zeit": "2027-01-01T21:37:00+04:00",
