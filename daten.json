@@ -1,8 +1,159 @@
 {
  "schema": 1,
- "stand": "2027-01-02T11:36:00+04:00",
- "laeufe": 217,
+ "stand": "2027-01-02T15:52:00+04:00",
+ "laeufe": 218,
  "topics": [
+  {
+   "id": "polizei-plaene-2027",
+   "rubrik": "politik",
+   "titel": "Polizei 2027: Mehr Geld für Ausrüstung und den Kampf gegen Drogen",
+   "status": "aktiv",
+   "erstellt": "2027-01-02T14:00:00+04:00",
+   "aktualisiert": "2027-01-02T14:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-02T14:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Polizei 2027: Mehr Geld für Ausrüstung und den Kampf gegen Drogen",
+     "text": "Die Polizei auf Mauritius soll 2027 moderner werden. Im Haushalt 2026/27 stehen 531 Millionen Rupien für neue Ausrüstung. Die Drogenfahnder der ADSU sollen 436 Millionen Rupien bekommen. Für neue Fahrzeuge sind 125 Millionen vorgesehen.\n\nFür den Schutz der Küsten plant die Regierung 2,3 Milliarden Rupien. Dafür sollen ein Patrouillenschiff, vier große Boote und vier Hubschrauber kommen. Geplant ist auch eine neue Behörde gegen organisierte Kriminalität, die National Crime Agency. Dafür fehlen noch Gesetze und Fachleute.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/perspectives-2027-vers-une-police-20"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Police 2027 : plus de moyens, surtout contre la drogue",
+       "text": "La police mauricienne doit se moderniser en 2027. Le budget 2026-27 prévoit 531 millions de roupies pour de nouveaux équipements. La brigade antidrogue ADSU doit recevoir 436 millions. Pour de nouveaux véhicules, 125 millions sont prévus.\n\nPour la protection des côtes, le gouvernement prévoit 2,3 milliards de roupies. Un patrouilleur, quatre gros bateaux et quatre hélicoptères doivent être achetés. Une nouvelle agence contre le crime organisé, la National Crime Agency, est aussi prévue. Il manque encore des lois et des spécialistes."
+      },
+      "en": {
+       "titel": "Police 2027: more money for equipment and the fight against drugs",
+       "text": "The police in Mauritius are to be modernised in 2027. The 2026/27 budget sets aside 531 million rupees for new equipment. The ADSU drug squad is to receive 436 million rupees. Another 125 million is planned for new vehicles.\n\nThe government plans 2.3 billion rupees for coastal protection. This is to pay for a patrol ship, four large boats and four helicopters. A new agency against organised crime, the National Crime Agency, is also planned. Laws and specialists for it are still missing."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die Polizei auf Mauritius soll 2027 bessere Ausrüstung bekommen. Viel Geld fließt in den Kampf gegen Drogen. Auch die Küsten sollen besser überwacht werden. Geplant ist außerdem eine neue Behörde gegen organisierte Kriminalität. Bis sie starten kann, sind aber noch Gesetze nötig.",
+       "stichpunkte": [
+        "Drogenfahndung: 436 Millionen Rupien",
+        "Küstenschutz: 2,3 Milliarden Rupien",
+        "4 Hubschrauber und 1 Patrouillenschiff",
+        "Neue Behörde NCA noch ohne Gesetz"
+       ]
+      },
+      "fr": {
+       "sprechtext": "La police mauricienne doit recevoir de meilleurs équipements en 2027. Beaucoup d’argent ira à la lutte contre la drogue. Les côtes doivent aussi être mieux surveillées. Une nouvelle agence contre le crime organisé est prévue. Il faut encore des lois avant qu’elle puisse démarrer.",
+       "stichpunkte": [
+        "Brigade antidrogue : 436 millions de roupies",
+        "Protection des côtes : 2,3 milliards",
+        "4 hélicoptères et 1 patrouilleur",
+        "La future agence NCA attend encore une loi"
+       ]
+      },
+      "en": {
+       "sprechtext": "The police in Mauritius are to get better equipment in 2027. A lot of money is going into the fight against drugs. The coasts are also to be monitored more closely. A new agency against organised crime is planned too. But laws are still needed before it can start.",
+       "stichpunkte": [
+        "Drug squad: 436 million rupees",
+        "Coastal protection: 2.3 billion rupees",
+        "4 helicopters and 1 patrol ship",
+        "New NCA agency still needs a law"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "531 Mio. Rs",
+       "fr": "Rs 531 M",
+       "en": "Rs 531 million"
+      },
+      "text": {
+       "de": "sind 2026/27 für neue Ausrüstung der Polizei auf Mauritius geplant",
+       "fr": "prévus en 2026-27 pour l’équipement de la police mauricienne",
+       "en": "budgeted in 2026/27 for new equipment for the Mauritian police"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "e-health-2027",
+   "rubrik": "soziales",
+   "titel": "Digitale Patientenakte: Bis Ende 2027 in allen Krankenhäusern geplant",
+   "status": "aktiv",
+   "erstellt": "2027-01-02T15:00:00+04:00",
+   "aktualisiert": "2027-01-02T15:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2027-01-02T15:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Digitale Patientenakte: Bis Ende 2027 in allen Krankenhäusern geplant",
+     "text": "Auf Mauritius soll jeder Patient eine digitale Akte bekommen, die alle staatlichen Krankenhäuser lesen können. Gesundheitsminister Anil Bachoo will das bis Ende 2027 überall einführen. Bisher nutzen es 46 von rund 150 Einrichtungen, vor allem in Flacq.\n\nÄrzte und Pfleger finden die Idee gut, sehen aber Probleme. Die Verbindung fällt aus, und Labor und Röntgen arbeiten noch mit Papier. Außerdem fehlt Personal. Seit 2022 hat das Projekt 557 Millionen Rupien gekostet. 2027 sollen eigene Regeln für digitale Gesundheit ins Gesetz kommen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/e-health-2027-lannee-de-la-modernisation-du-service-de-sante"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Dossier médical numérique : partout d’ici fin 2027",
+       "text": "À Maurice, chaque patient doit avoir un dossier numérique lisible dans tous les hôpitaux publics. Le ministre de la Santé, Anil Bachoo, veut l’introduire partout d’ici fin 2027. Pour l’instant, 46 établissements sur environ 150 l’utilisent, surtout à Flacq.\n\nMédecins et infirmiers approuvent l’idée, mais signalent des problèmes. La connexion tombe en panne, et le laboratoire et la radiologie travaillent encore sur papier. Il manque aussi du personnel. Depuis 2022, le projet a coûté 557 millions de roupies. Des règles propres à la santé numérique doivent entrer dans la loi en 2027."
+      },
+      "en": {
+       "titel": "Digital patient records: planned everywhere by the end of 2027",
+       "text": "In Mauritius, every patient is to have a digital record that all public hospitals can read. Health minister Anil Bachoo wants to introduce it everywhere by the end of 2027. So far, 46 of around 150 facilities use it, mainly in Flacq.\n\nDoctors and nurses like the idea but see problems. The connection fails, and laboratories and X-ray departments still work on paper. Staff are also in short supply. The project has cost 557 million rupees since 2022. Specific rules on digital health are due to become law in 2027."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die staatlichen Krankenhäuser auf Mauritius sollen bis Ende 2027 auf digitale Akten umstellen. Jeder Arzt könnte dann überall die Daten eines Patienten sehen. Bisher arbeitet etwa ein Drittel der Einrichtungen damit. Ärzte und Pfleger klagen über Ausfälle und fehlendes Personal.",
+       "stichpunkte": [
+        "Ziel: eine digitale Akte für jeden Patienten",
+        "Bisher 46 von rund 150 Einrichtungen",
+        "Labor und Röntgen noch auf Papier",
+        "Kosten seit 2022: 557 Millionen Rupien"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Les hôpitaux publics de Maurice doivent passer au dossier numérique d’ici fin 2027. Chaque médecin pourrait alors consulter partout les données d’un patient. Pour l’instant, environ un tiers des établissements l’utilise. Médecins et infirmiers se plaignent de pannes et du manque de personnel.",
+       "stichpunkte": [
+        "Objectif : un dossier numérique par patient",
+        "46 établissements sur environ 150 équipés",
+        "Laboratoire et radiologie encore sur papier",
+        "Coût depuis 2022 : 557 millions de roupies"
+       ]
+      },
+      "en": {
+       "sprechtext": "Public hospitals in Mauritius are to switch to digital records by the end of 2027. Every doctor could then see a patient’s data anywhere. So far, about a third of facilities use them. Doctors and nurses complain of outages and a lack of staff.",
+       "stichpunkte": [
+        "Goal: one digital record for every patient",
+        "So far 46 of around 150 facilities",
+        "Lab and X-ray still on paper",
+        "Cost since 2022: 557 million rupees"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "46 von 150",
+       "fr": "46 sur 150",
+       "en": "46 of 150"
+      },
+      "text": {
+       "de": "staatliche Gesundheitsstellen nutzen Anfang 2027 die digitale Akte",
+       "fr": "centres de santé publics utilisent le dossier numérique début 2027",
+       "en": "public health centres use digital records at the start of 2027"
+      }
+     }
+    }
+   ],
+   "dossier": "gesundheit"
+  },
   {
    "id": "quallen-mont-choisy-2027",
    "rubrik": "alltag",
@@ -134,13 +285,68 @@
   {
    "id": "emirates-dubai-2027",
    "rubrik": "alltag",
-   "titel": "Regierung rät dringend: Reisen in die Emirate und die Golfregion verschieben",
+   "titel": "Dubai–Mauritius: Flüge verspätet, Botschaft hilft Gestrandeten",
    "status": "aktiv",
    "erstellt": "2027-01-02T09:11:09+04:00",
-   "aktualisiert": "2027-01-02T11:08:54+04:00",
+   "aktualisiert": "2027-01-02T13:06:54+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2027-01-02T13:06:54+04:00",
+     "nurDatum": false,
+     "titel": "Dubai–Mauritius: Flüge verspätet, Botschaft hilft Gestrandeten",
+     "text": "Die Flüge zwischen Dubai und Mauritius sind gestört. Der Emirates-Flug EK 703 nach Mauritius sollte am Samstag um 10 Uhr 30 in Dubai starten und wurde auf 13 Uhr 10 verschoben. Von Mauritius aus waren für heute noch drei Flüge nach Dubai geplant: EK 702 um 16 Uhr 25, EK 710 um 18 Uhr 30 und EK 704 um 22 Uhr 30.\n\nDie Zeiten können sich jederzeit ändern. Wer fliegt, sollte vor der Fahrt zum Flughafen auf der Website von Emirates nachsehen. Die Botschaft von Mauritius in Saudi-Arabien kümmert sich um Mauritier, die in der Region festsitzen. Sie steht auch mit den Fluglinien in Kontakt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/trafic-aerien-des-perturbations-sur-les-liaisons-entre-dubai-et-maurice"
+      },
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/moyen-orient-lambassade-de-maurice-en-arabie-saoudite-mobilisee-pour-aider-les-compatriotes-bloques"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Dubaï–Maurice : vols retardés, l’ambassade aide les Mauriciens bloqués",
+       "text": "Les vols entre Dubaï et Maurice sont perturbés. Le vol Emirates EK 703 vers Maurice devait quitter Dubaï samedi à 10 h 30 ; il a été reporté à 13 h 10. Au départ de Maurice, trois vols vers Dubaï étaient encore prévus aujourd’hui : EK 702 à 16 h 25, EK 710 à 18 h 30 et EK 704 à 22 h 30.\n\nCes horaires peuvent changer à tout moment. Avant d’aller à l’aéroport, il vaut mieux consulter le site d’Emirates. L’ambassade de Maurice en Arabie saoudite aide les Mauriciens bloqués dans la région. Elle est aussi en contact avec les compagnies aériennes."
+      },
+      "en": {
+       "titel": "Dubai–Mauritius: flights delayed, embassy helps stranded citizens",
+       "text": "Flights between Dubai and Mauritius are disrupted. Emirates flight EK 703 to Mauritius was due to leave Dubai at 10:30 am on Saturday and was moved to 1:10 pm. Three flights from Mauritius to Dubai were still scheduled for today: EK 702 at 4:25 pm, EK 710 at 6:30 pm and EK 704 at 10:30 pm.\n\nTimes may change at any moment. Travellers should check the Emirates website before going to the airport. The Mauritian embassy in Saudi Arabia is helping Mauritians stranded in the region. It is also in contact with the airlines."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Zwischen Dubai und Mauritius läuft der Flugverkehr nur mit Störungen. Ein Flug nach Mauritius wurde am Samstag um fast drei Stunden verschoben. Reisende sollen vor der Fahrt zum Flughafen nachsehen, ob ihr Flug geht. Die Botschaft in Saudi-Arabien hilft Mauritiern, die festsitzen. Zuvor hatte die Regierung dringend von Reisen in die Golfregion abgeraten.",
+       "stichpunkte": [
+        "EK 703 aus Dubai von 10.30 auf 13.10 Uhr verlegt",
+        "3 Flüge nach Dubai heute noch geplant",
+        "Vor der Abfahrt den Flug prüfen",
+        "Botschaft hilft Gestrandeten"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Entre Dubaï et Maurice, le trafic aérien est perturbé. Samedi, un vol vers Maurice a été reporté de près de trois heures. Les voyageurs doivent vérifier leur vol avant de partir pour l’aéroport. L’ambassade en Arabie saoudite aide les Mauriciens bloqués. Auparavant, le gouvernement avait vivement déconseillé les voyages dans le Golfe.",
+       "stichpunkte": [
+        "EK 703 de Dubaï reporté de 10 h 30 à 13 h 10",
+        "3 vols vers Dubaï encore prévus aujourd’hui",
+        "Vérifier son vol avant de partir",
+        "L’ambassade aide les Mauriciens bloqués"
+       ]
+      },
+      "en": {
+       "sprechtext": "Air traffic between Dubai and Mauritius is running with disruptions. On Saturday, a flight to Mauritius was postponed by almost three hours. Travellers should check whether their flight is operating before leaving for the airport. The embassy in Saudi Arabia is helping stranded Mauritians. Earlier, the government strongly advised against travel to the Gulf region.",
+       "stichpunkte": [
+        "EK 703 from Dubai moved from 10:30 am to 1:10 pm",
+        "3 flights to Dubai still planned today",
+        "Check your flight before leaving",
+        "Embassy helps stranded citizens"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2027-01-02T11:08:54+04:00",
      "nurDatum": false,
@@ -1818,7 +2024,7 @@
    "id": "russland-verkehr-abkommen",
    "rubrik": "politik",
    "titel": "Mauritius und Russland arbeiten beim Verkehr zusammen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-30T12:00:00+04:00",
    "aktualisiert": "2026-12-30T12:00:00+04:00",
    "ort": "Port-Louis",
@@ -1881,7 +2087,7 @@
    "id": "online-pakete-gebuehr-2026",
    "rubrik": "wirtschaft",
    "titel": "Einkaufen im Internet: Fast 1,8 Millionen Pakete in einem Jahr",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-30T14:11:09+04:00",
    "aktualisiert": "2026-12-30T14:11:09+04:00",
    "ort": "Mauritius",
@@ -2370,7 +2576,7 @@
    "id": "feuerwerk-importe-2026",
    "rubrik": "wirtschaft",
    "titel": "Weniger Feuerwerk: Krieg im Nahen Osten bremst Lieferungen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-29T17:30:00+04:00",
    "aktualisiert": "2026-12-30T13:32:56+04:00",
    "ort": "Mauritius",
@@ -6373,13 +6579,61 @@
   {
    "id": "politik-rueckblick-2026",
    "rubrik": "politik",
-   "titel": "Neujahrsbotschaft: Bérenger erwartet ein schwieriges Jahr 2027",
+   "titel": "Oppositionspolitiker Duval warnt vor einer Wirtschaftskrise",
    "status": "aktiv",
    "erstellt": "2026-12-26T05:00:00+04:00",
-   "aktualisiert": "2027-01-01T10:00:00+04:00",
+   "aktualisiert": "2027-01-02T15:13:44+04:00",
    "ort": "Mauritius",
    "gewicht": 3,
    "updates": [
+    {
+     "zeit": "2027-01-02T15:13:44+04:00",
+     "nurDatum": false,
+     "titel": "Oppositionspolitiker Duval warnt vor einer Wirtschaftskrise",
+     "text": "Der Chef der Partei PMSD, Xavier-Luc Duval, warnt vor einer schweren Wirtschaftskrise auf Mauritius. Sie würde seiner Meinung nach zuerst kleine Firmen, die Mittelschicht und ärmere Familien treffen.\n\nIn seiner Neujahrsbotschaft wirft er der Regierung vor, in zwei Jahren viele Chancen verpasst zu haben. Als Beispiele nennt er den Kampf gegen Drogen, die hohen Preise und die Hilfe für kleine Betriebe. Noch könne die Regierung handeln, sagt er.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/message-du-nouvel-xavier-luc-duval-met-en-garde-contre-le-risque-dune-crise-economique"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Xavier-Luc Duval met en garde contre une crise économique",
+       "text": "Le leader du PMSD, Xavier-Luc Duval, met en garde contre une grave crise économique à Maurice. Selon lui, elle toucherait d’abord les petites entreprises, la classe moyenne et les familles modestes.\n\nDans son message du Nouvel An, il reproche au gouvernement d’avoir manqué beaucoup d’occasions en deux ans. Il cite la lutte contre la drogue, la vie chère et l’aide aux petites entreprises. Le gouvernement peut encore agir, dit-il."
+      },
+      "en": {
+       "titel": "Opposition politician Duval warns of an economic crisis",
+       "text": "The leader of the PMSD party, Xavier-Luc Duval, warns of a severe economic crisis in Mauritius. In his view it would first hit small firms, the middle class and poorer families.\n\nIn his New Year message he accuses the government of missing many opportunities in two years. He cites the fight against drugs, high prices and support for small businesses. The government can still act, he says."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der PMSD-Chef Xavier-Luc Duval sieht Mauritius in Gefahr. Er warnt vor einer schweren Wirtschaftskrise. Der Regierung wirft er verpasste Chancen vor. Sie könne aber noch handeln, sagt er. Bereits am Freitag hatte Paul Bérenger ein schwieriges Jahr vorausgesagt.",
+       "stichpunkte": [
+        "Kleine Firmen wären zuerst betroffen",
+        "Kritik: 2 Jahre verpasste Chancen",
+        "Themen: Drogen, Preise, kleine Betriebe"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Le leader du PMSD, Xavier-Luc Duval, voit Maurice en danger. Il met en garde contre une grave crise économique. Il reproche au gouvernement des occasions manquées. Celui-ci peut encore agir, dit-il. Déjà vendredi, Paul Bérenger avait annoncé une année difficile.",
+       "stichpunkte": [
+        "Les petites entreprises touchées en premier",
+        "Critique : 2 ans d’occasions manquées",
+        "Thèmes : drogue, prix, petites entreprises"
+       ]
+      },
+      "en": {
+       "sprechtext": "PMSD leader Xavier-Luc Duval sees Mauritius in danger. He warns of a severe economic crisis. He accuses the government of missed opportunities. But it can still act, he says. Already on Friday, Paul Bérenger predicted a difficult year.",
+       "stichpunkte": [
+        "Small firms would be hit first",
+        "Criticism: 2 years of missed opportunities",
+        "Issues: drugs, prices, small businesses"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2027-01-01T10:00:00+04:00",
      "nurDatum": false,
@@ -9776,7 +10030,7 @@
    "id": "schulstart-2027",
    "rubrik": "soziales",
    "titel": "Dürre: Anwalt fordert saubere Wassertanks in den Schulen",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-23T11:55:00+04:00",
    "aktualisiert": "2026-12-30T13:01:14+04:00",
    "ort": "Mauritius",
@@ -13580,12 +13834,63 @@
   },
   {
    "id": "fuehrerschein-digital",
-   "aktualisiert": "2027-01-01T08:15:58+04:00",
+   "aktualisiert": "2027-01-02T12:00:00+04:00",
    "erstellt": "2026-11-26T12:00:00+04:00",
    "rubrik": "alltag",
    "status": "aktiv",
-   "titel": "Führerschein: Seit heute gilt die Fotokopie nicht mehr",
+   "titel": "Digitaler Führerschein: App KoreK ist überlastet, Original gilt weiter",
    "updates": [
+    {
+     "zeit": "2027-01-02T12:00:00+04:00",
+     "nurDatum": true,
+     "titel": "Digitaler Führerschein: App KoreK ist überlastet, Original gilt weiter",
+     "text": "Die App KoreK mit dem digitalen Führerschein ist zeitweise schwer zu erreichen. Seit dem 1. Januar greifen sehr viele Autofahrer gleichzeitig darauf zu, teilt das Ministerium für Informationstechnik mit. Ein technischer Fehler sei das nicht. Der echte Führerschein gilt weiter, man kann wählen.\n\nDie App kostet kein Datenguthaben. Die mobilen Daten müssen auf dem Handy aber eingeschaltet sein. Wer falsche Angaben in seinem Führerschein findet, meldet sich unter 212 6159 oder licensing@govmu.org bei der Polizei.",
+     "quellen": [
+      {
+       "name": "GIS (Regierung)",
+       "url": "https://gis.govmu.org/gis/?page_id=4022&id=3490"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Permis numérique : l’appli KoreK saturée, l’original reste valable",
+       "text": "L’application KoreK, qui contient le permis numérique, est parfois difficile d’accès. Depuis le 1er janvier, de très nombreux automobilistes s’y connectent en même temps, explique le ministère des Technologies de l’information. Il ne s’agirait pas d’une panne. Le permis original reste valable, chacun peut choisir.\n\nL’application ne consomme pas de crédit. Les données mobiles doivent toutefois être activées sur le téléphone. En cas d’erreur sur le permis, il faut contacter la police au 212 6159 ou à licensing@govmu.org."
+      },
+      "en": {
+       "titel": "Digital licence: KoreK app overloaded, original still valid",
+       "text": "The KoreK app with the digital driving licence is hard to reach at times. Since 1 January, very many drivers have been accessing it at once, says the information technology ministry. It says this is not a technical fault. The original licence remains valid, and drivers can choose.\n\nThe app does not use up data credit. Mobile data must be switched on, however. Anyone who finds wrong details in their licence can contact the police on 212 6159 or at licensing@govmu.org."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Die App mit dem digitalen Führerschein ist auf Mauritius gerade überlastet. Zu viele Autofahrer greifen gleichzeitig darauf zu. Der echte Führerschein gilt aber weiter. Für die App braucht man kein Guthaben, nur eingeschaltete mobile Daten. Bereits am 1. Januar war die Regel gestartet, dass Fotokopien nicht mehr reichen.",
+       "stichpunkte": [
+        "App KoreK zeitweise schwer erreichbar",
+        "Echter Führerschein gilt weiter",
+        "Kein Guthaben nötig, mobile Daten einschalten",
+        "Fehler melden: 212 6159"
+       ]
+      },
+      "fr": {
+       "sprechtext": "L’application du permis numérique est actuellement saturée à Maurice. Trop d’automobilistes s’y connectent en même temps. Le permis original reste toutefois valable. Il ne faut pas de crédit pour l’application, seulement les données mobiles activées. Déjà le 1er janvier, la règle interdisant les photocopies était entrée en vigueur.",
+       "stichpunkte": [
+        "Appli KoreK parfois difficile d’accès",
+        "Le permis original reste valable",
+        "Pas de crédit requis, activer les données",
+        "Signaler une erreur : 212 6159"
+       ]
+      },
+      "en": {
+       "sprechtext": "The app with the digital driving licence is currently overloaded in Mauritius. Too many drivers are accessing it at once. The original licence remains valid, however. The app needs no credit, only mobile data switched on. Already on 1 January, the rule that photocopies are no longer enough took effect.",
+       "stichpunkte": [
+        "KoreK app hard to reach at times",
+        "Original licence still valid",
+        "No credit needed, switch on mobile data",
+        "Report errors: 212 6159"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2027-01-01T08:15:58+04:00",
      "nurDatum": false,
@@ -20851,7 +21156,7 @@
    "id": "devisen-zufluesse",
    "rubrik": "wirtschaft",
    "titel": "Notenbank verkauft weitere 15 Millionen Dollar",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-01T12:00:00+04:00",
    "aktualisiert": "2026-12-30T14:20:01+04:00",
    "warTop": false,
@@ -29130,10 +29435,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-02T11:36:00+04:00",
-  "de": "Die Regierung rät dringend, Reisen in die Emirate und die Golfregion zu verschieben, der Krisenstab ist unter +230 405 2576 erreichbar. An der Küste von Mauritius sind heute bis zu 37 Grad möglich. In Mont-Choisy rät die Polizei wegen Quallen vom Baden ab.",
-  "fr": "Le gouvernement conseille vivement de reporter tout voyage aux Émirats et dans le Golfe ; la cellule de crise répond au +230 405 2576. Jusqu’à 37 °C sont possibles aujourd’hui sur la côte mauricienne. À Mont-Choisy, la police déconseille la baignade à cause de méduses.",
-  "en": "The government strongly advises postponing travel to the Emirates and the Gulf region; the crisis cell can be reached on +230 405 2576. Up to 37°C is possible on the coast of Mauritius today. At Mont-Choisy, police advise against swimming because of jellyfish."
+  "zeit": "2027-01-02T15:52:00+04:00",
+  "de": "Die Flüge zwischen Dubai und Mauritius sind gestört, die Regierung rät dringend von Reisen in die Golfregion ab. Die App mit dem digitalen Führerschein ist zeitweise überlastet, der echte Führerschein gilt weiter. Digitale Patientenakten sollen bis Ende 2027 in allen staatlichen Krankenhäusern kommen.",
+  "fr": "Les vols entre Dubaï et Maurice sont perturbés ; le gouvernement déconseille vivement les voyages dans le Golfe. L’application du permis numérique est parfois saturée, mais le permis original reste valable. Les dossiers médicaux numériques doivent arriver dans tous les hôpitaux publics d’ici fin 2027.",
+  "en": "Flights between Dubai and Mauritius are disrupted, and the government strongly advises against travel to the Gulf region. The app with the digital driving licence is overloaded at times, but the original licence remains valid. Digital patient records are due in all public hospitals by the end of 2027."
  },
  "wochenrueckblick": {
   "zeit": "2027-01-01T21:37:00+04:00",
