@@ -6590,7 +6590,7 @@
      "zeit": "2027-01-02T15:13:44+04:00",
      "nurDatum": false,
      "titel": "Oppositionspolitiker Duval warnt vor einer Wirtschaftskrise",
-     "text": "Der Chef der Partei PMSD, Xavier-Luc Duval, warnt vor einer schweren Wirtschaftskrise auf Mauritius. Sie würde seiner Meinung nach zuerst kleine Firmen, die Mittelschicht und ärmere Familien treffen.\n\nIn seiner Neujahrsbotschaft wirft er der Regierung vor, in zwei Jahren viele Chancen verpasst zu haben. Als Beispiele nennt er den Kampf gegen Drogen, die hohen Preise und die Hilfe für kleine Betriebe. Noch könne die Regierung handeln, sagt er.",
+     "text": "Der Chef der Partei PMSD, Xavier-Luc Duval, warnt vor einer schweren Wirtschaftskrise auf Mauritius, falls sich die Lage nicht bessert. Sie würde seiner Meinung nach zuerst kleine Firmen, die Mittelschicht und ärmere Familien treffen.\n\nIn seiner Neujahrsbotschaft wirft er der Regierung vor, in zwei Jahren viele Chancen verpasst zu haben. Als Beispiele nennt er den Kampf gegen Drogen, die hohen Preise und die Hilfe für kleine Betriebe. Noch könne die Regierung handeln, sagt er.",
      "quellen": [
       {
        "name": "Défi Media",
@@ -6600,16 +6600,16 @@
      "i18n": {
       "fr": {
        "titel": "Xavier-Luc Duval met en garde contre une crise économique",
-       "text": "Le leader du PMSD, Xavier-Luc Duval, met en garde contre une grave crise économique à Maurice. Selon lui, elle toucherait d’abord les petites entreprises, la classe moyenne et les familles modestes.\n\nDans son message du Nouvel An, il reproche au gouvernement d’avoir manqué beaucoup d’occasions en deux ans. Il cite la lutte contre la drogue, la vie chère et l’aide aux petites entreprises. Le gouvernement peut encore agir, dit-il."
+       "text": "Le leader du PMSD, Xavier-Luc Duval, met en garde contre une grave crise économique à Maurice si la situation ne s’améliore pas. Selon lui, elle toucherait d’abord les petites entreprises, la classe moyenne et les familles modestes.\n\nDans son message du Nouvel An, il reproche au gouvernement d’avoir manqué beaucoup d’occasions en deux ans. Il cite la lutte contre la drogue, la vie chère et l’aide aux petites entreprises. Le gouvernement peut encore agir, dit-il."
       },
       "en": {
        "titel": "Opposition politician Duval warns of an economic crisis",
-       "text": "The leader of the PMSD party, Xavier-Luc Duval, warns of a severe economic crisis in Mauritius. In his view it would first hit small firms, the middle class and poorer families.\n\nIn his New Year message he accuses the government of missing many opportunities in two years. He cites the fight against drugs, high prices and support for small businesses. The government can still act, he says."
+       "text": "The leader of the PMSD party, Xavier-Luc Duval, warns of a severe economic crisis in Mauritius if things do not improve. In his view it would first hit small firms, the middle class and poorer families.\n\nIn his New Year message he accuses the government of missing many opportunities in two years. He cites the fight against drugs, high prices and support for small businesses. The government can still act, he says."
       }
      },
      "sendung": {
       "de": {
-       "sprechtext": "Der PMSD-Chef Xavier-Luc Duval sieht Mauritius in Gefahr. Er warnt vor einer schweren Wirtschaftskrise. Der Regierung wirft er verpasste Chancen vor. Sie könne aber noch handeln, sagt er. Bereits am Freitag hatte Paul Bérenger ein schwieriges Jahr vorausgesagt.",
+       "sprechtext": "Der PMSD-Chef Xavier-Luc Duval warnt vor einer schweren Wirtschaftskrise auf Mauritius. Sie drohe, falls sich die Lage nicht bessert. Der Regierung wirft er verpasste Chancen vor. Sie könne aber noch handeln, sagt er. Bereits am Freitag hatte Paul Bérenger ein schwieriges Jahr vorausgesagt.",
        "stichpunkte": [
         "Kleine Firmen wären zuerst betroffen",
         "Kritik: 2 Jahre verpasste Chancen",
@@ -6617,7 +6617,7 @@
        ]
       },
       "fr": {
-       "sprechtext": "Le leader du PMSD, Xavier-Luc Duval, voit Maurice en danger. Il met en garde contre une grave crise économique. Il reproche au gouvernement des occasions manquées. Celui-ci peut encore agir, dit-il. Déjà vendredi, Paul Bérenger avait annoncé une année difficile.",
+       "sprechtext": "Le leader du PMSD, Xavier-Luc Duval, met en garde contre une grave crise économique à Maurice. Elle menacerait si la situation ne s’améliore pas. Il reproche au gouvernement des occasions manquées. Celui-ci peut encore agir, dit-il. Déjà vendredi, Paul Bérenger avait annoncé une année difficile.",
        "stichpunkte": [
         "Les petites entreprises touchées en premier",
         "Critique : 2 ans d’occasions manquées",
@@ -6625,7 +6625,7 @@
        ]
       },
       "en": {
-       "sprechtext": "PMSD leader Xavier-Luc Duval sees Mauritius in danger. He warns of a severe economic crisis. He accuses the government of missed opportunities. But it can still act, he says. Already on Friday, Paul Bérenger predicted a difficult year.",
+       "sprechtext": "PMSD leader Xavier-Luc Duval warns of a severe economic crisis in Mauritius. It could come if things do not improve. He accuses the government of missed opportunities. But it can still act, he says. Already on Friday, Paul Bérenger predicted a difficult year.",
        "stichpunkte": [
         "Small firms would be hit first",
         "Criticism: 2 years of missed opportunities",
