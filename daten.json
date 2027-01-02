@@ -1,8 +1,138 @@
 {
  "schema": 1,
- "stand": "2027-01-02T06:07:00+04:00",
- "laeufe": 215,
+ "stand": "2027-01-02T09:36:00+04:00",
+ "laeufe": 216,
  "topics": [
+  {
+   "id": "ernaehrungssicherheit-2030",
+   "rubrik": "umwelt",
+   "titel": "Mehr Essen von der Insel: Eco-Sud fordert Anbau mit weniger Chemie",
+   "status": "aktiv",
+   "erstellt": "2027-01-02T08:00:00+04:00",
+   "aktualisiert": "2027-01-02T08:00:00+04:00",
+   "ort": "Mauritius",
+   "gewicht": 3,
+   "updates": [
+    {
+     "zeit": "2027-01-02T08:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Mehr Essen von der Insel: Eco-Sud fordert Anbau mit weniger Chemie",
+     "text": "Mauritius soll mehr Lebensmittel selbst anbauen. Dafür hat das Landwirtschaftsministerium ein Programm für 2026 bis 2030 gestartet. Die Umweltorganisation Eco-Sud begrüßt das Ziel. Sie kritisiert aber, dass der Anbau weiter stark von Pestiziden und Kunstdünger abhängt.\n\nEco-Sud schlägt vor, Bauern bei der Umstellung auf naturnahen Anbau mit Geld und Schulungen zu helfen. Besonders schädliche Mittel sollen nach und nach verboten werden. Schulkantinen und Krankenhäuser könnten mehr Gemüse verwenden, das gut zum Klima der Insel passt.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/societe/food-security-programme-eco-sud-plaide-pour-une-strategie-fondee-sur-lagroecologie/726854/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Produire local : Eco-Sud veut moins de chimie dans l’agriculture",
+       "text": "Maurice veut produire davantage de nourriture sur place. Le ministère de l’Agro-industrie a lancé pour cela un programme de 2026 à 2030. L’ONG Eco-Sud salue l’objectif. Elle regrette cependant que l’agriculture dépende encore fortement des pesticides et des engrais chimiques.\n\nEco-Sud propose d’aider les planteurs à passer à une agriculture plus naturelle, avec de l’argent et des formations. Les produits les plus nocifs seraient interdits peu à peu. Les cantines scolaires et les hôpitaux pourraient utiliser plus de cultures adaptées au climat de l’île."
+      },
+      "en": {
+       "titel": "More home-grown food: Eco-Sud wants fewer chemicals in farming",
+       "text": "Mauritius wants to grow more of its own food. The agriculture ministry has launched a programme for 2026 to 2030. The environmental group Eco-Sud welcomes the goal. But it criticises that farming still depends heavily on pesticides and artificial fertiliser.\n\nEco-Sud suggests helping farmers switch to more natural methods with money and training. The most harmful products should be banned step by step. School canteens and hospitals could use more crops that suit the island’s climate."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius will mehr Lebensmittel selbst erzeugen. Die Umweltorganisation Eco-Sud fordert dabei weniger Chemie auf den Feldern. Bauern sollen Hilfe bei der Umstellung bekommen. Besonders schädliche Mittel sollen nach und nach verschwinden.",
+       "stichpunkte": [
+        "Regierungsprogramm läuft von 2026 bis 2030",
+        "Eco-Sud will weniger Pestizide und Kunstdünger",
+        "Hilfe und Schulungen für Bauern gefordert",
+        "Mehr heimisches Gemüse in Kantinen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice veut produire plus de nourriture sur place. L’ONG Eco-Sud demande moins de chimie dans les champs. Les planteurs devraient être aidés pour changer de méthode. Les produits les plus nocifs doivent disparaître peu à peu.",
+       "stichpunkte": [
+        "Programme du gouvernement de 2026 à 2030",
+        "Eco-Sud veut moins de pesticides et d’engrais",
+        "Aide et formations demandées pour les planteurs",
+        "Plus de légumes locaux dans les cantines"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius wants to produce more food itself. The environmental group Eco-Sud is calling for fewer chemicals in the fields. Farmers should get help with the switch. The most harmful products should gradually disappear.",
+       "stichpunkte": [
+        "Government programme runs from 2026 to 2030",
+        "Eco-Sud wants fewer pesticides and fertilisers",
+        "Support and training for farmers demanded",
+        "More local vegetables in canteens"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "emirates-dubai-2027",
+   "rubrik": "alltag",
+   "titel": "Emirates stoppt den Check-in in Dubai: Reisende sollten sich informieren",
+   "status": "aktiv",
+   "erstellt": "2027-01-02T09:11:09+04:00",
+   "aktualisiert": "2027-01-02T09:11:09+04:00",
+   "ort": "Plaisance",
+   "gewicht": 4,
+   "updates": [
+    {
+     "zeit": "2027-01-02T09:11:09+04:00",
+     "nurDatum": false,
+     "titel": "Emirates stoppt den Check-in in Dubai: Reisende sollten sich informieren",
+     "text": "Die Fluglinie Emirates hat am Samstagmorgen den Check-in für alle Abflüge aus Dubai vorübergehend gestoppt. Passagiere sollen nicht zum Flughafen fahren, bis es neue Informationen gibt. Emirates fliegt täglich zwischen Dubai und Mauritius.\n\nGrund sind neue Angriffe der USA und Israels auf den Iran. Auch die Emirate meldeten eine Bedrohung aus der Luft. Wie lange der Stopp dauert und ob Flüge nach Mauritius ausfallen, ist noch offen. Wer über Dubai reist, sollte vorher bei der Fluglinie nachsehen.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/regain-de-tensions-au-moyen-orient-emirates-suspend-temporairement-lenregistrement-des-passagers-au"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/international/moyen-orient-nouvelles-frappes-americaines-et-israeliennes-contre-liran-dans-la-soiree-du-1er-janvier/727021/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Emirates suspend l’enregistrement à Dubaï : voyageurs, renseignez-vous",
+       "text": "La compagnie Emirates a suspendu samedi matin l’enregistrement pour tous ses vols au départ de Dubaï. Les passagers ne doivent pas se rendre à l’aéroport jusqu’à nouvel ordre. Emirates relie chaque jour Dubaï et Maurice.\n\nEn cause : de nouvelles frappes des États-Unis et d’Israël contre l’Iran. Les Émirats ont aussi signalé une menace aérienne. On ne sait pas encore combien de temps durera la suspension ni si des vols vers Maurice seront annulés. Ceux qui passent par Dubaï devraient vérifier auprès de la compagnie."
+      },
+      "en": {
+       "titel": "Emirates halts check-in in Dubai: travellers should check flights",
+       "text": "The airline Emirates temporarily halted check-in for all departures from Dubai on Saturday morning. Passengers should not go to the airport until further notice. Emirates flies daily between Dubai and Mauritius.\n\nThe reason is new US and Israeli strikes on Iran. The Emirates also reported an aerial threat. It is not yet clear how long the halt will last or whether flights to Mauritius will be cancelled. Anyone travelling via Dubai should check with the airline first."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Wer über Dubai nach Mauritius reist, sollte jetzt seinen Flug prüfen. Emirates hat in Dubai den Check-in für alle Abflüge vorübergehend gestoppt. Grund sind neue Angriffe auf den Iran. Ob Flüge nach Mauritius ausfallen, ist noch nicht bekannt.",
+       "stichpunkte": [
+        "Check-in in Dubai vorübergehend gestoppt",
+        "Passagiere sollen nicht zum Flughafen fahren",
+        "Grund: neue Angriffe auf den Iran",
+        "Folgen für Mauritius noch offen"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Ceux qui voyagent vers Maurice en passant par Dubaï devraient vérifier leur vol. Emirates a suspendu l’enregistrement pour tous ses départs de Dubaï. En cause : de nouvelles frappes contre l’Iran. On ignore encore si des vols vers Maurice seront annulés.",
+       "stichpunkte": [
+        "Enregistrement suspendu à Dubaï",
+        "Les passagers ne doivent pas aller à l’aéroport",
+        "En cause : de nouvelles frappes contre l’Iran",
+        "Conséquences pour Maurice encore inconnues"
+       ]
+      },
+      "en": {
+       "sprechtext": "Anyone travelling to Mauritius via Dubai should check their flight now. Emirates has temporarily halted check-in for all departures from Dubai. The reason is new strikes on Iran. It is not yet known whether flights to Mauritius will be cancelled.",
+       "stichpunkte": [
+        "Check-in in Dubai temporarily halted",
+        "Passengers should not go to the airport",
+        "Reason: new strikes on Iran",
+        "Effects on Mauritius still unclear"
+       ]
+      }
+     }
+    }
+   ]
+  },
   {
    "id": "hochschulen-2027",
    "rubrik": "soziales",
@@ -1870,7 +2000,7 @@
    "id": "ethiopian-airlines-mauritius",
    "rubrik": "wirtschaft",
    "titel": "Ethiopian Airlines fliegt bis Juni 2027 weiter nach Mauritius",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-30T08:26:21+04:00",
    "aktualisiert": "2026-12-30T08:26:21+04:00",
    "ort": "Plaisance",
@@ -1930,7 +2060,7 @@
    "id": "cannabis-paket-curepipe-2026",
    "rubrik": "justiz",
    "titel": "Curepipe: Polizei liefert Drogenpaket aus und nimmt Empfänger fest",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-30T06:40:37+04:00",
    "aktualisiert": "2026-12-30T06:40:37+04:00",
    "ort": "Curepipe",
@@ -1990,7 +2120,7 @@
    "id": "gemuese-knappheit-2027",
    "rubrik": "umwelt",
    "titel": "Dürre: Einige Gemüsesorten könnten im Januar teurer werden",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-30T06:35:24+04:00",
    "aktualisiert": "2026-12-30T06:35:24+04:00",
    "ort": "Mauritius",
@@ -2433,13 +2563,61 @@
   {
    "id": "geldtransport-vermisst-2026",
    "rubrik": "justiz",
-   "titel": "Port-Louis: Geldbote und 5 Millionen Rupien verschwunden",
-   "status": "archiv",
+   "titel": "Verschwundener Geldbote: Polizei wertet Kameras aus",
+   "status": "aktiv",
    "erstellt": "2026-12-29T16:33:34+04:00",
-   "aktualisiert": "2026-12-29T16:33:34+04:00",
+   "aktualisiert": "2027-01-02T09:00:00+04:00",
    "ort": "Port-Louis",
    "gewicht": 2,
    "updates": [
+    {
+     "zeit": "2027-01-02T09:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Verschwundener Geldbote: Polizei wertet Kameras aus",
+     "text": "Von dem Geldboten und den rund 5 Millionen Rupien fehlte am Freitag weiter jede Spur. Die Polizei sieht sich nun Aufnahmen der öffentlichen Überwachungskameras an. Sie prüft auch, ob es ein geplanter Diebstahl war.\n\nDas Geld war für eine Wechselstube der Post in Port-Louis bestimmt. Der Mann war seit Montag nicht mehr erreichbar. Sein leerer Dienstwagen stand beim Krematorium in La Chaumière.",
+     "quellen": [
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/le-mauricien/la-chaumiere-une-mission-de-convoyage-vire-a-la-disparition-de-rs-5-millions/726932/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Convoyeur disparu : la police examine les caméras",
+       "text": "Vendredi, le convoyeur et les quelque 5 millions de roupies restaient introuvables. La police examine désormais les images des caméras de surveillance publiques. Elle vérifie aussi s’il s’agit d’un vol organisé.\n\nL’argent était destiné à un bureau de change de la poste à Port-Louis. L’homme n’était plus joignable depuis lundi. Son véhicule de service vide a été retrouvé près du crématoire de La Chaumière."
+      },
+      "en": {
+       "titel": "Missing cash courier: police check cameras",
+       "text": "On Friday there was still no trace of the cash courier or the roughly 5 million rupees. Police are now going through footage from public surveillance cameras. They are also checking whether it was a planned theft.\n\nThe money was meant for a post office currency exchange in Port-Louis. The man has been unreachable since Monday. His empty company vehicle was found near the crematorium in La Chaumière."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Auf Mauritius sucht die Polizei weiter nach einem Geldboten und 5 Millionen Rupien. Nun werden Aufnahmen von Überwachungskameras ausgewertet. Auch ein geplanter Diebstahl wird geprüft. Zuvor war der leere Dienstwagen des Mannes in La Chaumière gefunden worden.",
+       "stichpunkte": [
+        "Rund 5 Millionen Rupien weiter verschwunden",
+        "Polizei wertet Kameras aus",
+        "Geplanter Diebstahl wird geprüft"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Maurice, la police recherche toujours un convoyeur et 5 millions de roupies. Elle examine maintenant des images de vidéosurveillance. La piste d’un vol organisé est aussi étudiée. Auparavant, le véhicule de service vide avait été retrouvé à La Chaumière.",
+       "stichpunkte": [
+        "Environ 5 millions de roupies toujours disparus",
+        "La police examine les caméras",
+        "La piste d’un vol organisé est étudiée"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Mauritius, police are still looking for a cash courier and 5 million rupees. They are now going through surveillance footage. A planned theft is also being considered. Earlier, the man’s empty company vehicle was found in La Chaumière.",
+       "stichpunkte": [
+        "Around 5 million rupees still missing",
+        "Police are checking cameras",
+        "Planned theft being considered"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T16:33:34+04:00",
      "nurDatum": false,
@@ -6375,7 +6553,7 @@
    "id": "cannabis-fracht-indien",
    "rubrik": "justiz",
    "titel": "101 Kilo Cannabis: Polizei sucht einen Schiffsmakler",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-25T11:50:00+04:00",
    "aktualisiert": "2026-12-30T08:00:00+04:00",
    "ort": "Baie-du-Tombeau",
@@ -7130,7 +7308,7 @@
    "id": "feuerwerk-tierschutz-2026",
    "rubrik": "alltag",
    "titel": "Minister kündigt neue Regeln für Knaller an",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-24T18:36:00+04:00",
    "aktualisiert": "2026-12-30T07:32:53+04:00",
    "ort": "Mauritius",
@@ -25998,13 +26176,80 @@
   {
    "id": "hitzewelle-dezember-2026",
    "rubrik": "umwelt",
-   "titel": "Neujahr: bis 36 Grad an der Küste, nachmittags Schauer im Westen",
+   "titel": "Samstag bis 37 Grad, nachmittags Schauer und einzelne Gewitter",
    "status": "aktiv",
    "erstellt": "2026-12-20T12:28:00+04:00",
-   "aktualisiert": "2027-01-01T06:21:19+04:00",
+   "aktualisiert": "2027-01-02T06:57:08+04:00",
    "ort": "Mauritius",
    "gewicht": 5,
    "updates": [
+    {
+     "zeit": "2027-01-02T06:57:08+04:00",
+     "nurDatum": false,
+     "titel": "Samstag bis 37 Grad, nachmittags Schauer und einzelne Gewitter",
+     "text": "Der 2. Januar wird auf Mauritius sehr heiß. An der Küste sind 34 bis 37 Grad möglich, im Hochland 29 bis 32 Grad. Das sind rund 4 Grad mehr als üblich. Auch nachts kühlt es an der Küste nur auf 26 bis 28 Grad ab.\n\nAm Vormittag gibt es zeitweise Schauer im Norden, im Osten und im Hochland. Am Nachmittag regnet es örtlich im Süden, im Südosten und im Hochland, einzelne Gewitter sind möglich. Das Meer ist vor den Riffen bewegt, mit Wellen von rund 1,5 Metern.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/meteo-jusqua-37-degc-attendus-sur-le-littoral-ce-samedi"
+      },
+      {
+       "name": "Le Mauricien",
+       "url": "https://www.lemauricien.com/actualites/meteo-maurice-chaleur-persistante-et-averses-localisees-cet-apres-midi/727019/"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Samedi : jusqu’à 37 °C, averses et orages isolés l’après-midi",
+       "text": "Le 2 janvier sera très chaud à Maurice. Il pourrait faire 34 à 37 °C sur la côte et 29 à 32 °C sur le plateau central. C’est environ 4 °C de plus que la normale. Même la nuit, la côte ne descend qu’à 26 à 28 °C.\n\nLe matin, des averses passent par moments au nord, à l’est et sur le plateau central. L’après-midi, il pleuvra localement au sud, au sud-est et sur le plateau central, avec des orages isolés possibles. La mer est agitée au-delà des récifs, avec des vagues d’environ 1,5 mètre."
+      },
+      "en": {
+       "titel": "Saturday: up to 37°C, showers and isolated thunderstorms",
+       "text": "2 January will be very hot in Mauritius. Highs of 34 to 37°C are possible on the coast and 29 to 32°C on the central plateau. That is about 4°C above normal. Even at night the coast only cools to 26 to 28°C.\n\nIn the morning there are showers at times in the north, the east and on the central plateau. In the afternoon there will be local rain in the south, the south-east and on the central plateau, with isolated thunderstorms possible. The sea is choppy beyond the reefs, with waves of about 1.5 metres."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Der Samstag bringt auf Mauritius bis zu 37 Grad an der Küste. Auch die Nacht bleibt sehr warm. Am Nachmittag ziehen örtliche Schauer durch den Süden und das Hochland, auch Gewitter sind möglich. Bereits am 31. Dezember hatte der Wetterdienst vor dieser Hitze gewarnt.",
+       "stichpunkte": [
+        "Küste 34 bis 37 Grad, Hochland 29 bis 32 Grad",
+        "Rund 4 Grad mehr als üblich",
+        "Nachmittags Schauer, einzelne Gewitter möglich",
+        "Nachts an der Küste noch 26 bis 28 Grad"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Samedi, il pourrait faire jusqu’à 37 degrés sur la côte mauricienne. La nuit aussi restera très chaude. L’après-midi, des averses locales traverseront le sud et le plateau central, avec des orages possibles. Déjà le 31 décembre, la météo avait mis en garde contre cette chaleur.",
+       "stichpunkte": [
+        "Côte : 34 à 37 °C, hauteurs : 29 à 32 °C",
+        "Environ 4 °C de plus que la normale",
+        "Averses l’après-midi, orages isolés possibles",
+        "La nuit, encore 26 à 28 °C sur la côte"
+       ]
+      },
+      "en": {
+       "sprechtext": "Saturday brings up to 37 degrees on the coast of Mauritius. The night will stay very warm too. In the afternoon, local showers will cross the south and the central plateau, and thunderstorms are possible. Already on 31 December, forecasters warned of this heat.",
+       "stichpunkte": [
+        "Coast 34 to 37°C, high ground 29 to 32°C",
+        "About 4°C above normal",
+        "Afternoon showers, isolated storms possible",
+        "Still 26 to 28°C on the coast at night"
+       ]
+      }
+     },
+     "kennzahl": {
+      "wert": {
+       "de": "37 °C",
+       "fr": "37 °C",
+       "en": "37°C"
+      },
+      "text": {
+       "de": "Höchstwert an der Küste von Mauritius am 2. Januar 2027",
+       "fr": "maximum attendu sur la côte mauricienne le 2 janvier 2027",
+       "en": "expected high on the coast of Mauritius on 2 January 2027"
+      }
+     }
+    },
     {
      "zeit": "2027-01-01T06:21:19+04:00",
      "nurDatum": false,
@@ -28759,10 +29004,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-02T06:07:00+04:00",
-  "de": "Ab heute sind an der Küste von Mauritius bis zu 37 Grad möglich, das Gesundheitsministerium rät zu viel Wasser. Ab Montag gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser. Die Haushalte gaben 2026 rund 607 Milliarden Rupien aus, vor allem wegen der höheren Preise.",
-  "fr": "Dès aujourd’hui, jusqu’à 37 °C sont possibles sur la côte mauricienne ; le ministère de la Santé conseille de boire beaucoup d’eau. Dès lundi, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux. Les ménages ont dépensé environ 607 milliards de roupies en 2026, surtout à cause de la hausse des prix.",
-  "en": "From today, up to 37°C is possible on the coast of Mauritius, and the health ministry advises drinking plenty of water. From Monday, parts of the south and west will have water only every other day. Households spent around 607 billion rupees in 2026, mainly because of higher prices."
+  "zeit": "2027-01-02T09:36:00+04:00",
+  "de": "Emirates hat in Dubai den Check-in für alle Abflüge vorübergehend gestoppt, Reisende nach Mauritius sollten ihren Flug prüfen. An der Küste von Mauritius sind heute bis zu 37 Grad möglich. Ab Montag gibt es in Teilen des Südens und Westens nur noch jeden zweiten Tag Wasser.",
+  "fr": "Emirates a suspendu l’enregistrement pour tous ses départs de Dubaï ; les voyageurs vers Maurice devraient vérifier leur vol. Jusqu’à 37 °C sont possibles aujourd’hui sur la côte mauricienne. Dès lundi, une partie du Sud et de l’Ouest n’aura de l’eau qu’un jour sur deux.",
+  "en": "Emirates has temporarily halted check-in for all departures from Dubai; travellers to Mauritius should check their flight. Up to 37°C is possible on the coast of Mauritius today. From Monday, parts of the south and west will have water only every other day."
  },
  "wochenrueckblick": {
   "zeit": "2027-01-01T21:37:00+04:00",
