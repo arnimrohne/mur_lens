@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "stand": "2027-01-02T15:52:00+04:00",
- "laeufe": 218,
+ "stand": "2027-01-02T17:22:00+04:00",
+ "laeufe": 219,
  "topics": [
   {
    "id": "polizei-plaene-2027",
@@ -4718,7 +4718,7 @@
    "id": "serge-clair-gestorben",
    "rubrik": "politik",
    "titel": "Rodrigues nimmt Abschied von Serge Clair",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-28T09:30:50+04:00",
    "aktualisiert": "2026-12-30T16:53:29+04:00",
    "ort": "Rodrigues",
@@ -10357,13 +10357,64 @@
   {
    "id": "ceb-strategieplan-2035",
    "rubrik": "wirtschaft",
-   "titel": "CEB-Plan: Strombedarf wächst schneller als die Leistung",
-   "status": "archiv",
+   "titel": "Strom aus Flüssiggas: Gewerkschaft warnt vor langen Verträgen mit Privatfirmen",
+   "status": "aktiv",
    "erstellt": "2026-12-23T13:39:00+04:00",
-   "aktualisiert": "2026-12-24T11:05:00+04:00",
+   "aktualisiert": "2027-01-02T16:00:00+04:00",
    "ort": "Mauritius",
    "gewicht": 4,
    "updates": [
+    {
+     "zeit": "2027-01-02T16:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Strom aus Flüssiggas: Gewerkschaft warnt vor langen Verträgen mit Privatfirmen",
+     "text": "Auf Mauritius wird über ein großes Kraftwerk für Flüssiggas gesprochen. Ein Vorschlag kommt von Omnicane und der Gruppe Jean Boulle: Die Anlage hätte rund 500 Megawatt. Entschieden ist noch nichts.\n\nDer Gewerkschaftsbund GWF ist nicht gegen Gas, will aber, dass der staatliche Versorger CEB selbst baut. Lange Verträge mit Privatfirmen könnten den Strom verteuern, warnt er. Energie-Experte Sunil Dowarkasing fürchtet eine neue Abhängigkeit von Gas statt Kohle. Er fordert einen klaren Plan mit Zielen für jedes Jahr.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/transition-energetique-maurice-lepreuve-de-ses-choix-en-2027"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Électricité au gaz liquéfié : un syndicat met en garde contre de longs contrats privés",
+       "text": "À Maurice, une grande centrale au gaz naturel liquéfié est en discussion. Omnicane et le groupe Jean Boulle ont proposé une installation d’environ 500 mégawatts. Rien n’est encore décidé.\n\nLa fédération syndicale GWF n’est pas opposée au gaz, mais veut que le CEB, l’opérateur public, construise lui-même. De longs contrats avec le privé pourraient renchérir l’électricité, prévient-elle. L’expert en énergie Sunil Dowarkasing craint de voir le gaz remplacer la dépendance au charbon. Il réclame un plan clair avec des objectifs annuels."
+      },
+      "en": {
+       "titel": "Power from liquefied gas: union warns against long private contracts",
+       "text": "A large power station running on liquefied natural gas is under discussion in Mauritius. Omnicane and the Jean Boulle group have proposed a plant of around 500 megawatts. Nothing has been decided yet.\n\nThe union federation GWF is not against gas but wants the public utility CEB to build the plant itself. Long contracts with private firms could make electricity more expensive, it warns. Energy expert Sunil Dowarkasing fears that dependence on gas could replace dependence on coal. He calls for a clear plan with yearly targets."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Mauritius diskutiert über Strom aus Flüssiggas. Zwei private Gruppen schlagen ein Kraftwerk mit rund 500 Megawatt vor. Eine Gewerkschaft warnt vor langen Verträgen und höheren Preisen. Sie will, dass der staatliche Versorger selbst baut. Bereits am 23. Dezember hatte der Energieminister das Ziel genannt, bis 2035 60 Prozent des Stroms aus erneuerbaren Quellen zu gewinnen.",
+       "stichpunkte": [
+        "Vorschlag: Gaskraftwerk mit rund 500 Megawatt",
+        "Noch keine Entscheidung",
+        "Gewerkschaft will Bau durch den CEB",
+        "Experte fordert Ziele für jedes Jahr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Maurice discute de l’électricité produite au gaz liquéfié. Deux groupes privés proposent une centrale d’environ 500 mégawatts. Un syndicat met en garde contre de longs contrats et des prix plus élevés. Il veut que l’opérateur public construise lui-même. Déjà le 23 décembre, le ministre de l’Énergie avait fixé l’objectif de 60 pour cent d’électricité renouvelable d’ici 2035.",
+       "stichpunkte": [
+        "Proposition : centrale à gaz d’environ 500 MW",
+        "Aucune décision pour l’instant",
+        "Le syndicat veut une centrale du CEB",
+        "Un expert réclame des objectifs annuels"
+       ]
+      },
+      "en": {
+       "sprechtext": "Mauritius is debating electricity from liquefied gas. Two private groups propose a power station of around 500 megawatts. A union warns of long contracts and higher prices. It wants the public utility to build the plant itself. Already on 23 December, the energy minister set the goal of 60 per cent renewable electricity by 2035.",
+       "stichpunkte": [
+        "Proposal: gas plant of around 500 megawatts",
+        "No decision yet",
+        "Union wants the CEB to build",
+        "Expert calls for yearly targets"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-24T11:05:00+04:00",
      "nurDatum": false,
@@ -13065,12 +13116,63 @@
   },
   {
    "id": "chagos",
-   "aktualisiert": "2026-12-29T14:30:00+04:00",
+   "aktualisiert": "2027-01-02T17:00:00+04:00",
    "erstellt": "2026-11-06T12:00:00+04:00",
    "rubrik": "politik",
-   "status": "archiv",
-   "titel": "Commonwealth-Gipfel 2028 in Kenia statt auf den Malediven",
+   "status": "aktiv",
+   "titel": "Chagos: Im Januar und Februar stehen entscheidende Gespräche an",
    "updates": [
+    {
+     "zeit": "2027-01-02T17:00:00+04:00",
+     "nurDatum": false,
+     "titel": "Chagos: Im Januar und Februar stehen entscheidende Gespräche an",
+     "text": "Im Streit um die Chagos-Inseln könnten die nächsten Wochen wichtig werden. Mitte Januar wollen Großbritannien und die USA miteinander sprechen. Ende Januar oder Anfang Februar reist eine Delegation aus Mauritius nach London. Die Regierung hofft auf eine Lösung bis Februar.\n\nDer Vertrag vom Mai 2025 gilt noch nicht. Er sieht vor, dass die Inseln zu Mauritius gehören. Großbritannien soll den Stützpunkt auf Diego Garcia 99 Jahre lang pachten. US-Präsident Donald Trump lehnte das 2026 ab, London stoppte darauf die Zustimmung im Parlament. Ob der Vertrag geändert wird, ist nicht bekannt.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/perspectives-2027-restitution-des-chagos-le-tournant-dune-bataille-de-cinquante-ans"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Chagos : des discussions décisives en janvier et février",
+       "text": "Dans le dossier des Chagos, les prochaines semaines pourraient compter. À la mi-janvier, le Royaume-Uni et les États-Unis doivent se parler. Fin janvier ou début février, une délégation mauricienne se rendra à Londres. Le gouvernement espère une solution d’ici février.\n\nLe traité de mai 2025 n’est pas encore en vigueur. Il prévoit que les îles reviennent à Maurice et que le Royaume-Uni loue la base de Diego Garcia pendant 99 ans. En 2026, le président américain Donald Trump s’y est opposé, et Londres a suspendu l’approbation au Parlement. On ignore si le traité sera modifié."
+      },
+      "en": {
+       "titel": "Chagos: decisive talks ahead in January and February",
+       "text": "The coming weeks could be important in the Chagos Islands dispute. Britain and the United States are due to hold talks in mid-January. In late January or early February, a Mauritian delegation will travel to London. The government hopes for a solution by February.\n\nThe treaty of May 2025 is not yet in force. It provides for the islands to belong to Mauritius, with Britain leasing the Diego Garcia base for 99 years. US President Donald Trump came out against it in 2026, and London then halted approval in parliament. It is not known whether the treaty will be changed."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "Für die Chagos-Inseln beginnen entscheidende Wochen. Mitte Januar sprechen Großbritannien und die USA über den Vertrag mit Mauritius. Danach reist eine Delegation aus Mauritius nach London. Die Regierung hofft auf eine Lösung bis Februar. Bisher gilt der Vertrag nicht, weil die USA Bedenken haben.",
+       "stichpunkte": [
+        "Mitte Januar: Treffen London und Washington",
+        "Danach Delegation aus Mauritius in London",
+        "Ziel: Lösung bis Februar",
+        "Vertrag von Mai 2025 noch nicht in Kraft"
+       ]
+      },
+      "fr": {
+       "sprechtext": "Des semaines décisives commencent pour les Chagos. À la mi-janvier, le Royaume-Uni et les États-Unis parleront du traité avec Maurice. Ensuite, une délégation mauricienne ira à Londres. Le gouvernement espère une solution d’ici février. Jusqu’ici, le traité n’est pas en vigueur, car les États-Unis ont des réserves.",
+       "stichpunkte": [
+        "Mi-janvier : rencontre Londres-Washington",
+        "Puis délégation mauricienne à Londres",
+        "Objectif : une solution d’ici février",
+        "Traité de mai 2025 pas encore en vigueur"
+       ]
+      },
+      "en": {
+       "sprechtext": "Decisive weeks are beginning for the Chagos Islands. In mid-January, Britain and the United States will discuss the treaty with Mauritius. A Mauritian delegation will then travel to London. The government hopes for a solution by February. Previously, the treaty could not take effect because the United States has concerns.",
+       "stichpunkte": [
+        "Mid-January: London and Washington meet",
+        "Then Mauritian delegation in London",
+        "Goal: a solution by February",
+        "May 2025 treaty not yet in force"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2026-12-29T14:30:00+04:00",
      "nurDatum": false,
@@ -16642,12 +16744,63 @@
   },
   {
    "id": "wasserkrise",
-   "aktualisiert": "2027-01-01T17:11:19+04:00",
+   "aktualisiert": "2027-01-02T16:34:20+04:00",
    "erstellt": "2026-11-12T12:00:00+04:00",
    "rubrik": "umwelt",
    "status": "aktiv",
-   "titel": "Quartier-Militaire: Familien seit drei Monaten ohne sicheres Wasser",
+   "titel": "Henrietta: Ab Sonntag neue Zeiten für die Wasserversorgung",
    "updates": [
+    {
+     "zeit": "2027-01-02T16:34:20+04:00",
+     "nurDatum": false,
+     "titel": "Henrietta: Ab Sonntag neue Zeiten für die Wasserversorgung",
+     "text": "In Henrietta gelten ab Sonntag, 3. Januar, neue Zeiten für die Wasserversorgung. Ein Brunnen in Beard liefert viel weniger als zuvor: 4.000 statt 7.000 Kubikmeter am Tag. Das teilt der Versorger CWA mit.\n\nVon 3 bis 8 Uhr morgens bekommen Camp Roche, Camp Mapou, Camp Belin und die Henrietta Road Wasser. Von 15 bis 20 Uhr sind die höher gelegenen Teile von Henrietta, Anthurium und ein Teil der La Marie Road an der Reihe.",
+     "quellen": [
+      {
+       "name": "Défi Media",
+       "url": "https://defimedia.info/crise-hydrique-nouveaux-horaires-de-distribution-deau-henrietta"
+      }
+     ],
+     "i18n": {
+      "fr": {
+       "titel": "Henrietta : nouveaux horaires de distribution d’eau dès dimanche",
+       "text": "À Henrietta, de nouveaux horaires de distribution d’eau s’appliquent dès dimanche 3 janvier. Un forage à Beard fournit beaucoup moins d’eau qu’avant : 4 000 m³ par jour au lieu de 7 000, indique la CWA.\n\nDe 3 h à 8 h, l’eau va à Camp Roche, Camp Mapou, Camp Belin et Henrietta Road. De 15 h à 20 h, c’est le tour des hauteurs d’Henrietta, d’Anthurium et d’une partie de La Marie Road."
+      },
+      "en": {
+       "titel": "Henrietta: new water supply times from Sunday",
+       "text": "New water supply times apply in Henrietta from Sunday, 3 January. A borehole at Beard is producing far less than before: 4,000 cubic metres a day instead of 7,000, says the water utility CWA.\n\nFrom 3 am to 8 am, water goes to Camp Roche, Camp Mapou, Camp Belin and Henrietta Road. From 3 pm to 8 pm it is the turn of the higher parts of Henrietta, Anthurium and part of La Marie Road."
+      }
+     },
+     "sendung": {
+      "de": {
+       "sprechtext": "In Henrietta kommt das Wasser ab Sonntag zu neuen Zeiten. Der Grund ist ein Brunnen in Beard, der deutlich weniger liefert. Ein Teil der Haushalte bekommt morgens Wasser, der andere am Nachmittag. Bereits am 30. Dezember hatte der Versorger angekündigt, dass es in Teilen des Südens und Westens ab Montag nur noch jeden zweiten Tag Wasser gibt.",
+       "stichpunkte": [
+        "Neue Zeiten in Henrietta ab 3. Januar",
+        "Brunnen in Beard: 4.000 statt 7.000 m³ am Tag",
+        "Morgens: 3 bis 8 Uhr",
+        "Nachmittags: 15 bis 20 Uhr"
+       ]
+      },
+      "fr": {
+       "sprechtext": "À Henrietta, l’eau arrivera à de nouveaux horaires dès dimanche. En cause : un forage à Beard qui fournit nettement moins d’eau. Une partie des foyers est servie le matin, l’autre l’après-midi. Déjà le 30 décembre, la CWA avait annoncé que des régions du Sud et de l’Ouest n’auraient de l’eau qu’un jour sur deux à partir de lundi.",
+       "stichpunkte": [
+        "Nouveaux horaires à Henrietta dès le 3 janvier",
+        "Forage de Beard : 4 000 m³ par jour contre 7 000",
+        "Le matin : de 3 h à 8 h",
+        "L’après-midi : de 15 h à 20 h"
+       ]
+      },
+      "en": {
+       "sprechtext": "In Henrietta, water will come at new times from Sunday. The reason is a borehole at Beard that is producing much less. Some households get water in the morning, others in the afternoon. Already on 30 December, the utility announced that parts of the south and west would only have water every other day from Monday.",
+       "stichpunkte": [
+        "New times in Henrietta from 3 January",
+        "Beard borehole: 4,000 m³ a day, down from 7,000",
+        "Morning: 3 am to 8 am",
+        "Afternoon: 3 pm to 8 pm"
+       ]
+      }
+     }
+    },
     {
      "zeit": "2027-01-01T17:11:19+04:00",
      "nurDatum": false,
@@ -24696,7 +24849,7 @@
    "id": "13-monatsgehalt",
    "rubrik": "soziales",
    "titel": "Jahresbonus nicht bezahlt: 97 Beschwerden beim Ministerium",
-   "status": "aktiv",
+   "status": "archiv",
    "erstellt": "2026-12-16T12:00:00+04:00",
    "aktualisiert": "2026-12-30T16:36:41+04:00",
    "ort": "Mauritius",
@@ -29435,10 +29588,10 @@
  ],
  "videos": [],
  "einleitung": {
-  "zeit": "2027-01-02T15:52:00+04:00",
-  "de": "Die Flüge zwischen Dubai und Mauritius sind gestört, die Regierung rät dringend von Reisen in die Golfregion ab. Die App mit dem digitalen Führerschein ist zeitweise überlastet, der echte Führerschein gilt weiter. Digitale Patientenakten sollen bis Ende 2027 in allen staatlichen Krankenhäusern kommen.",
-  "fr": "Les vols entre Dubaï et Maurice sont perturbés ; le gouvernement déconseille vivement les voyages dans le Golfe. L’application du permis numérique est parfois saturée, mais le permis original reste valable. Les dossiers médicaux numériques doivent arriver dans tous les hôpitaux publics d’ici fin 2027.",
-  "en": "Flights between Dubai and Mauritius are disrupted, and the government strongly advises against travel to the Gulf region. The app with the digital driving licence is overloaded at times, but the original licence remains valid. Digital patient records are due in all public hospitals by the end of 2027."
+  "zeit": "2027-01-02T17:22:00+04:00",
+  "de": "Die Flüge zwischen Dubai und Mauritius sind gestört, die Regierung rät dringend von Reisen in die Golfregion ab. In Henrietta gelten ab Sonntag neue Zeiten für die Wasserversorgung, weil ein Brunnen weniger liefert. Im Streit um die Chagos-Inseln stehen im Januar und Februar wichtige Gespräche an.",
+  "fr": "Les vols entre Dubaï et Maurice sont perturbés ; le gouvernement déconseille vivement les voyages dans le Golfe. À Henrietta, de nouveaux horaires de distribution d’eau s’appliquent dès dimanche, car un forage fournit moins d’eau. Dans le dossier des Chagos, des discussions importantes sont prévues en janvier et février.",
+  "en": "Flights between Dubai and Mauritius are disrupted, and the government strongly advises against travel to the Gulf region. In Henrietta, new water supply times apply from Sunday because a borehole is producing less. Important talks on the Chagos Islands are due in January and February."
  },
  "wochenrueckblick": {
   "zeit": "2027-01-01T21:37:00+04:00",
